@@ -1,0 +1,46 @@
+id: s0707_soup_for_the_sick_room
+title: Soup for the Sick Room
+artist: a145_reverend_amos_pettigrew
+year: 1971
+genre: gospel
+mood: hopeful, tender
+energy: 3
+tod: day
+weather: any
+season: fall
+phase: any
+themes: faith, friends
+vocal: m
+bpm: 88
+style: gospel preacher blues, rolling piano, handclaps, small choir answering, booming warm male vocal, 1970s church recording, call and response
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:05
+source: library
+seed: 80207
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sister Hale took to bed in the fall
+lyrics: by noon the church came knocking, pots in hand
+lyrics: somebody swept the porch, scrubbed the hall
+lyrics: nobody asked, they all knew the plan
+[section chorus]
+bars: 12
+lyrics: Carry the soup, somebody's on the mend
+lyrics: carry the soup, don't leave her alone
+lyrics: no miracle, but you can be a friend
+lyrics: carry the soup, carry it on home
+[section verse2 < verse]
+lyrics: Brother Pike sat up with his Bible all night
+lyrics: read her every Psalm, first to last
+lyrics: the children brought wildflowers from the field
+lyrics: she squeezed his hand and held on fast
+[section bridge]
+bars: 8
+lyrics: Can I get a witness, can I get a bowl
+lyrics: love is a ladle for the weary soul
+[section outro]
+bars: 4
+

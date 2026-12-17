@@ -1,0 +1,48 @@
+# whittler on the ridge: batch B16
+id: s1756_whittler_on_the_ridge
+title: Whittler on the Ridge
+artist: a118_laurel_fork_mountain_band
+year: 1975
+genre: bluegrass
+mood: peaceful, wry
+energy: 3
+tod: day
+weather: clear
+season: fall
+phase: any
+themes: nature, memory, home
+vocal: group
+source: library
+bpm: 120
+style: progressive bluegrass, mid 1970s, banjo, mandolin, dobro, upright bass, smooth group harmonies
+seed: 44148
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:48
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Old man sits upon the ridge
+lyrics: Knife in hand and cedar chips
+lyrics: Carving something small and plain
+lyrics: Smile upon his lips
+[section chorus]
+bars: 8
+lyrics: Whittle, whittle on the ridge
+lyrics: Shaving down the day
+lyrics: Whittle, whittle on the ridge
+lyrics: Let the shavings blow away
+[section verse2 < verse]
+lyrics: Boy walks up and asks him what
+lyrics: It's gonna be, he tells the lad
+lyrics: Just a little bird that sings
+lyrics: The song of all he ever had
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Wood remembers every blade
+lyrics: Every cut a promise made
+[section outro]
+bars: 4

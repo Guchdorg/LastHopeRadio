@@ -1,0 +1,51 @@
+# hardware store waltz: batch D song
+# est 3:00
+id: s0114_hardware_store_waltz
+title: Hardware Store Waltz
+artist: a059_dell_and_josie_pardue
+year: 1979
+genre: folk
+mood: tender, wry
+energy: 2
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: love, small_town, work
+vocal: duet
+source: library
+bpm: 104
+meter: 3
+style: folk duet, acoustic guitar, mandolin, upright bass, warm close male and female harmony, gentle waltz in three, 1970s
+seed: 4106
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: He sold me a hammer in nineteen sixty-four
+lyrics: I didn't need a hammer, but I needed to be there
+lyrics: he wrapped it up in paper and he tied it with some twine
+lyrics: and he said, the nails are free if you come back
+[section chorus]
+bars: 16
+lyrics: Dance with me between the shelves,
+lyrics: by the paint and by the screws
+lyrics: the radio is playing, and there's no one here but us
+lyrics: we've built a little something out of nickels and of years
+lyrics: we're holding it together, you and me
+[section verse2]
+bars: 16
+lyrics: We've counted every washer, we've swept every aisle
+lyrics: we've watched the town go by through the glass
+lyrics: and the bell above the doorway still rings the same old way
+lyrics: every time you walk in, it's the same
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Measure twice, cut once, love
+lyrics: and sweep it clean when we are through
+[section outro]
+bars: 4

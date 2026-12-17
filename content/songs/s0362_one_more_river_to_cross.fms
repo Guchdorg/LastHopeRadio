@@ -1,0 +1,51 @@
+# one more river to cross: batch L
+# est 3:05 (185s, 80 bars)
+id: s0362_one_more_river_to_cross
+title: One More River to Cross
+artist: a146_jordan_road_singers
+year: 1983
+genre: gospel
+mood: hopeful, defiant
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: faith, river, hope
+vocal: group
+source: library
+bpm: 104
+style: southern gospel choir, piano, organ, bass, warm mixed choir harmonies, clapping, rolling mid-tempo hymn feel, early 1980s
+seed: 7379
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: We have crossed the muddy water, we have crossed the sea
+lyrics: We have walked through the valley with the Lord to carry me
+lyrics: There's a river up ahead and the banks are wide and deep
+lyrics: The shepherd knows the shallows, and his flock he'll keep
+[section chorus]
+bars: 8
+lyrics: One more river to cross, one more river to cross
+lyrics: We'll make it over with the help of the Lord
+lyrics: One more river to cross, one more river to cross
+lyrics: Glory, hallelujah, we'll be home
+[section verse2]
+bars: 8
+lyrics: Mother crossed it singing, and Father crossed it too
+lyrics: They left their little footprints in the mud for me and you
+lyrics: Don't be afraid of the water, don't be afraid of the stream
+lyrics: The one who made the river made the dreamer and the dream
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: When the evening comes, and the shadows touch the shore
+lyrics: We'll gather on the bank like we have so many times before
+lyrics: And we'll lift our voices, and we'll wade right in
+lyrics: And we'll meet them on the other side, and we'll sing again
+[section outro]
+bars: 4

@@ -1,0 +1,43 @@
+# wool socks and weather reports: est 3:20
+id: s1366_wool_socks_and_weather_reports
+title: Wool Socks and Weather Reports
+artist: a176_ada_and_silas_burkett
+year: 1980
+genre: folk
+mood: wry, tender
+energy: 2
+tod: morning
+weather: cold
+season: winter
+phase: any
+themes: home, humor, love
+vocal: duet
+source: library
+bpm: 96
+style: gentle folk duet, guitar, fiddle, light percussion, intertwined male and female voices, front porch feel, gentle folk duet, guitar, fiddle, light percussion, playful interplay between voices
+seed: 32556
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: He listens to the farm report at dawn
+lyrics: I put my wool socks on
+lyrics: Frost on the glass and the coffee's strong
+lyrics: We've been doing this for so long
+[section chorus]
+bars: 8
+lyrics: Wool socks and weather reports
+lyrics: That's how we say it's love
+lyrics: Don't need no flowers or fancy sorts
+lyrics: Just a warm kitchen above
+[section verse2 < verse]
+lyrics: He says there's snow coming by noon
+lyrics: I say it'll melt by June
+lyrics: We both are right, we both are wrong
+lyrics: But we sing the same old song
+[section solo]
+bars: 32
+[section outro]
+bars: 4

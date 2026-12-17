@@ -1,0 +1,50 @@
+# the phantom freight: est 2:58 (178s)
+id: s0535_the_phantom_freight
+title: The Phantom Freight
+artist: a122_rocky_branch_express
+year: 1989
+genre: bluegrass
+mood: tense, wry
+energy: 4
+tod: night
+weather: fog
+season: fall
+phase: any
+themes: night, memory, small_town
+vocal: group
+source: library
+bpm: 140
+style: fast newgrass, driving banjo, mandolin, fiddle, upright bass, energetic group vocals, spooky storytelling at a gallop, late 80s
+seed: 49937
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Track went dead in nineteen sixty, the company shut it down
+lyrics: But every foggy midnight you can hear it roll through town
+lyrics: Forty cars of nothing and a whistle in the mist
+lyrics: Coming down the cut at Rocky Branch like a mournful wish
+[section chorus]
+bars: 8
+lyrics: Here comes the phantom freight, rolling through the haze
+lyrics: Here comes the phantom freight, from the old days
+lyrics: No lights on the front and no man at the brake
+lyrics: Here comes the phantom freight, for old time's sake
+[section verse2]
+bars: 8
+lyrics: My grandpa was a brakeman, rode her till the end
+lyrics: Last run out of Brandenburg, he lost a dearest friend
+lyrics: And every autumn night when the fog lies thick and deep
+lyrics: He sits out on the trestle, and he doesn't sleep
+[section solo]
+bars: 48
+[section verse3]
+bars: 8
+lyrics: So if you hear it rumbling when the moon is low
+lyrics: Don't you go and wave a lantern, let the old girl go
+lyrics: She's got a train to finish and some folks to carry on
+lyrics: And she'll reach the end of the line by the break of dawn
+[section outro]
+bars: 4

@@ -1,0 +1,57 @@
+# convalescent swing: batch O
+# est 2:46
+id: s0494_convalescent_swing
+title: Convalescent Swing
+artist: a135_ellis_marchand
+year: 1979
+genre: jazz_lounge
+mood: hopeful, wry
+energy: 2
+tod: day
+weather: any
+season: any
+phase: any
+themes: hope, humor, family
+vocal: m
+source: library
+bpm: 92
+seed: 45441
+style: modern jazz vocal, electric piano, soft saxophone, bass, light drums, smooth male voice, 1970s, relaxed medium swing
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: They've got me in a bed with a view of the park
+lyrics: Where the nurse comes at nine and the nurse comes at dark
+lyrics: The pudding's a color I can't quite define
+lyrics: But I'm snapping my fingers and I'm feeling fine
+
+[section chorus]
+bars: 8
+lyrics: Swing, swing, convalescent swing
+lyrics: Take it slow and let the day begin
+lyrics: Swing, swing, tap your toe in bed
+lyrics: There's a song upon the way, in my head
+
+[section verse2]
+bars: 8
+lyrics: The doctor says, "Three weeks, and you can go home"
+lyrics: I say, "Doc, I'm not alone"
+lyrics: There's a girl at the door with a bunch of flowers
+lyrics: She's got a hundred reasons, and I've got a hundred hours
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: It's all in the mind
+lyrics: It's all in the beat
+lyrics: A little bit of rhythm
+lyrics: And a bed with clean sheets
+
+[section outro]
+bars: 4

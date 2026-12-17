@@ -1,0 +1,50 @@
+# crawdad creek courtin': batch B08
+id: s1426_crawdad_creek_courtin
+title: Crawdad Creek Courtin'
+artist: a203_opal_and_wiley_strunk
+year: 1966
+genre: bluegrass
+mood: upbeat, tender
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: love, river, nature
+vocal: duet
+source: library
+bpm: 120
+style: bluegrass duet, mandolin, banjo, guitar, dobro, close high harmony between male and female, 1960s, lively picking
+seed: 81577
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:56
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Down at Crawdad Creek I found her
+lyrics: Bare feet in the stream
+lyrics: Said she'd marry any fisherman
+lyrics: Who'd keep her in cream
+[section chorus]
+bars: 8
+lyrics: Crawdad Creek courtin' tune
+lyrics: Sweet as a mountain song
+lyrics: Crawdad Creek courtin' tune
+lyrics: Come on, take me along
+[section verse2 < verse]
+lyrics: I brought her bucket of crawdads
+lyrics: Brought her bluebell blooms
+lyrics: She laughed and tossed them back
+lyrics: Said I'd got the wrong tune
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: So I sang her a ballad
+lyrics: Picked the banjo slow
+lyrics: She tipped her head and smiled
+lyrics: And said now that's a go
+[section outro]
+bars: 8

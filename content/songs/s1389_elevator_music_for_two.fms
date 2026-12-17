@@ -1,0 +1,43 @@
+# elevator music for two: est 2:57
+id: s1389_elevator_music_for_two
+title: Elevator Music for Two
+artist: a186_walter_and_ruthie_gaines
+year: 1977
+genre: soul_rnb
+mood: tender, wry
+energy: 3
+tod: day
+weather: any
+season: spring
+phase: any
+themes: love, humor, small_town
+vocal: duet
+source: library
+bpm: 108
+style: 1970s soul duet, funky bass, wah guitar, string swells, conversational male and female vocals, 1970s soul duet, funky bass, wah guitar, string swells, conversational male and female voices
+seed: 10893
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Stuck between floors with a bag of mail
+lyrics: You're humming along with a muzzy sale
+lyrics: I say, "Nice day," you say, "Sure"
+lyrics: Neither of us knows what for
+[section chorus]
+bars: 8
+lyrics: Elevator music for two
+lyrics: Just me and you
+lyrics: Muzak playing something slow
+lyrics: Elevator music, here we go
+[section verse2 < verse]
+lyrics: Doors open up and we both look out
+lyrics: Neither one of us wants to shout
+lyrics: We take the stairs, we take our time
+lyrics: And the whole thing's turned out fine
+[section solo]
+bars: 32
+[section outro]
+bars: 4

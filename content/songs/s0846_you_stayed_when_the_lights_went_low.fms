@@ -1,0 +1,44 @@
+# you stayed when the lights went low: batch X
+id: s0846_you_stayed_when_the_lights_went_low
+title: You Stayed When the Lights Went Low
+artist: a078_verna_lee_banks
+year: 1971
+genre: soul_rnb
+mood: tender, defiant
+energy: 3
+tod: night
+weather: storm
+season: fall
+phase: any
+themes: friends, love
+vocal: f
+bpm: 96
+style: sixties soul, tambourine, horns, strings, driving bass, powerful female vocal, sixties soul, tambourine, horns and strings, driving bass, powerful female vocal, early 1970s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82270
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Storm came through and the power died
+lyrics: Everybody ran, but you stayed by my side
+lyrics: Lit a candle with a shaking hand
+lyrics: Said, I'm here, and I'll understand
+[section chorus]
+bars: 8
+lyrics: You stayed when the lights went low
+lyrics: You stayed, and I want you to know
+lyrics: That I'll stay too, through the thunder and the rain
+lyrics: You stayed, and I'm yours again
+[section verse2 < verse]
+lyrics: Fair weather friends have come and gone
+lyrics: You were the one who held me on
+lyrics: Candle flicker, storm outside
+lyrics: You were my one light inside
+[section solo]
+bars: 24
+[section outro]
+bars: 4

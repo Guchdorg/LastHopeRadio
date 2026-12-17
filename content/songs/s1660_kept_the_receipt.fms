@@ -1,0 +1,50 @@
+# kept the receipt: batch B14
+id: s1660_kept_the_receipt
+title: Kept the Receipt
+artist: a169_carolyn_westbrook
+year: 1984
+genre: soft_rock
+mood: wry, tender
+energy: 3
+tod: evening
+weather: any
+season: winter
+phase: any
+themes: love, humor, small_town
+vocal: f
+source: library
+bpm: 96
+style: 1980s adult contemporary soft rock, soaring piano, light drums, sweeping strings, clear female vocal, polished and warm
+seed: 71954
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Bought you a scarf in blue
+lyrics: Wasn't sure of the size
+lyrics: Kept the receipt just in case
+lyrics: You'd see through my disguise
+[section chorus]
+bars: 8
+lyrics: Kept the receipt, kept the receipt
+lyrics: In case you don't care for me
+lyrics: Kept the receipt, kept the receipt
+lyrics: But I hope you'll want to be
+[section verse2 < verse]
+lyrics: You wore it to the diner
+lyrics: Wrapped twice round your throat
+lyrics: I tucked the paper in my wallet
+lyrics: And I never mentioned a note
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Now it's yellow, folded small
+lyrics: Still in the same old place
+lyrics: A reason to be brave again
+lyrics: Was written on its face
+[section outro]
+bars: 8

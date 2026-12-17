@@ -1,0 +1,49 @@
+# saturday paycheck: est 3:08
+id: s0146_saturday_paycheck
+title: Saturday Paycheck
+artist: a077_leon_whitfield
+year: 1969
+genre: soul_rnb
+mood: upbeat, hopeful
+energy: 4
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: work, friends
+vocal: m
+source: library
+bpm: 112
+style: 1960s soul, punchy horn section, tight rhythm section, bright organ, upbeat shuffle groove, passionate male vocal, call and response backing
+seed: 14601
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Clocked out at the plant with the whistle still ringing
+lyrics: envelope folded in my shirt pocket, swinging
+lyrics: five long days of grease underneath my nails
+lyrics: but the corner barber's got a smile that never fails
+[section verse2 < verse]
+lyrics: Mama's got a roast in the oven by four
+lyrics: little sister's out dancing on the kitchen floor
+lyrics: I paid what I owed and I kept a little back
+lyrics: for a pair of shiny shoes and a fine cigar-box track
+[section chorus]
+bars: 8
+lyrics: It's Saturday, Saturday, payday is mine
+lyrics: put on my good hat and I'm walking down the line
+lyrics: sweat on my brow but I'm standing up tall
+lyrics: Saturday paycheck, I'm buying the hall
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Hold on, hold on, to a hard-earned dime
+lyrics: spend a little on the people who gave me their time
+lyrics: bring the whole street, I'm paying tonight
+lyrics: everybody's family when the jukebox is right
+[section outro]
+bars: 8

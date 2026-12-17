@@ -1,0 +1,30 @@
+# thumbpick lullaby: est 2:53
+id: s1138_thumbpick_lullaby
+title: Thumbpick Lullaby
+artist: a207_reuben_ashcroft
+year: 1984
+genre: instrumental
+mood: peaceful, tender
+energy: 1
+tod: night
+weather: any
+season: any
+phase: any
+themes: home, night, memory
+vocal: none
+source: library
+bpm: 72
+style: instrumental fingerstyle acoustic guitar, light pedal steel, soft upright bass, warm studio ambience, slow instrumental fingerstyle acoustic guitar lullaby, light pedal steel, soft upright bass, warm studio ambience, no vocals, 1980s
+seed: 56723
+form: intro theme theme2 bridge theme outro
+# est 2:53
+
+[section intro]
+bars: 4
+[section theme]
+bars: 12
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

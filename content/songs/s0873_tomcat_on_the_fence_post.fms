@@ -1,0 +1,44 @@
+# tomcat on the fence post: batch Y
+id: s0873_tomcat_on_the_fence_post
+title: Tomcat on the Fence Post
+artist: a033_mad_tuesday
+year: 1968
+genre: classic_rock
+mood: upbeat, wry
+energy: 4
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: humor, night
+vocal: group
+bpm: 146
+style: garage rock, fuzz guitar, rattling tambourine, raw drums, shouted male group vocals, 1960s garage rock, fuzz guitar, rattling tambourine, raw fast drums, shouted group vocal, cheeky
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:57
+source: library
+seed: 82297
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Tomcat on the fence post
+lyrics: Singing to the moon
+lyrics: Every dog in the county
+lyrics: Howling out of tune
+[section chorus]
+bars: 8
+lyrics: Yeah, yeah, tomcat
+lyrics: Yowling on the fence
+lyrics: Yeah, yeah, tomcat
+lyrics: Don't make no sense
+[section verse2 < verse]
+lyrics: Farmer throws a boot
+lyrics: Misses by a mile
+lyrics: Tomcat only grins
+lyrics: Cats do that in style
+[section solo]
+bars: 60
+[section outro]
+bars: 4

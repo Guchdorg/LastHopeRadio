@@ -1,0 +1,78 @@
+# Last Hope Radio: humor
+@humor_staff_01
+#: category=humor days=3-
+Here at Last Hope Radio, we have a very strict staff policy.
+The staff is me, and a cat who won't sign his contract.
+Management is a diesel generator who sometimes sulks.
+Our benefits package is canned peaches.
+We're hiring, but only if you're indoors and quiet.
+
+@humor_weather_dept_01
+#: category=humor days=3-
+Now for the Last Hope Radio weather department.
+It's a window, and I'm looking out of it.
+Verdict: sky.
+That's the forecast.
+Sky, with a chance of more sky.
+Our meteorologist is very proud of this report.
+Tomorrow's forecast is also sky. I'm very confident.
+
+@humor_sponsor_01
+#: category=humor
+This hour is brought to you by our sponsor, canned peaches.
+Sweet, syrupy, and absolutely unbothered by the end of the
+world.
+Canned peaches.
+They'll outlive us all.
+They did not pay for this ad.
+They are cans.
+But I'd like to think they're proud.
+
+@humor_resume_01
+#: category=humor
+I updated my resume, just in case.
+Skills: ham radio, transmitter repair,
+reading weather at three in the morning.
+New skills: ladder climbing, quiet walking,
+talking to a generator.
+Hobbies: dice, trains, regrets.
+References available upon request.
+One of them is a cat.
+
+@humor_fcc_01
+#: category=humor days=3-
+I should say my call letters on the hour, technically.
+But I'd guess the F C C has bigger problems right now.
+So we're going with the name I made up.
+Last Hope Radio, one hundred point four.
+If anyone from the government shows up,
+I'll apologize in person.
+
+@humor_complaint_01
+#: category=humor
+Our request line is open.
+Please keep in mind that it's a rotary phone with no dial
+tone.
+I can't hear a single thing you say.
+So, honestly, it's been a very smooth operation.
+No complaints yet.
+Zero.
+A perfect record.
+
+@humor_haircut_01
+#: category=humor phase=weeks,months
+I gave myself a haircut today.
+I used the kitchen scissors, a mirror,
+and a lot of confidence.
+It's uneven, and one side is shorter than the other.
+My cat gave me a long look, and then walked away.
+I think that's cat for "I'll tell no one."
+
+@humor_pickup_01
+#: category=humor
+Dad joke time, and I'm sorry in advance.
+Why did the transmitter go to therapy?
+It had too many unresolved frequencies.
+Okay, that's the best I've got.
+My generator laughed, but he laughs at everything.
+If you groaned, good. That's the intended frequency.

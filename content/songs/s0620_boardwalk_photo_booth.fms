@@ -1,0 +1,49 @@
+# boardwalk photo booth: batch R
+id: s0620_boardwalk_photo_booth
+title: Boardwalk Photo Booth
+artist: a067_dana_mercer
+year: 1988
+genre: pop80s
+mood: tender, upbeat
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: love, memory, friends
+vocal: f
+bpm: 116
+seed: 54745
+source: library
+style: dance pop, glossy synthesizers, punchy drum machine, slap bass, confident female vocal, late 1980s, carnival lights
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Four little pictures for a handful of change
+lyrics: Curtain pulled shut and our knees touch
+lyrics: You make a face that is silly and strange
+lyrics: I laugh so hard that it's too much
+[section chorus]
+bars: 16
+lyrics: Boardwalk photo booth, flash, flash
+lyrics: Smile for me and don't be rash
+lyrics: Boardwalk photo booth, one two three
+lyrics: Keep that strip and you'll keep me
+[section verse2]
+bars: 8
+lyrics: Cotton candy in a pink cloud
+lyrics: Neon lights on a Ferris ring
+lyrics: Skee ball tickets and the carnival crowd
+lyrics: Every little thing is a happy thing
+[section bridge]
+bars: 16
+lyrics: Strip comes out in the slot below
+lyrics: Still wet, still warm in my hand
+lyrics: Four small faces in a row
+lyrics: Just the way we always planned
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# time card: batch W
+id: s0817_time_card
+title: Time Card
+artist: a124_cold_harbor_switch
+year: 1983
+genre: new_wave
+mood: tense, wry
+energy: 4
+tod: morning
+weather: any
+season: any
+phase: any
+themes: work, humor
+vocal: group
+bpm: 130
+style: angular new wave, jittery guitar, synth stabs, tight drums, deadpan male vocal, mechanical and spare, early 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:05
+source: library
+seed: 82241
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Punch the card at eight
+lyrics: Punch the card at five
+lyrics: Stamp it on the line
+lyrics: Feel the hours thrive
+[section chorus]
+bars: 8
+lyrics: Time card, time card
+lyrics: Time card, time card
+lyrics: Punch it in
+lyrics: Punch it out
+[section verse2 < verse]
+lyrics: Fluorescent light
+lyrics: Coffee in a cup
+lyrics: Paper on the desk
+lyrics: Someone fills it up
+[section solo]
+bars: 52
+[section outro]
+bars: 4

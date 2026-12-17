@@ -1,0 +1,50 @@
+# parking lot observatory: batch B05
+id: s1294_parking_lot_observatory
+title: Parking Lot Observatory
+artist: a190_bourbon_static
+year: 1991
+genre: alt_rock
+mood: melancholy, hopeful
+energy: 3
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: friends, memory, night
+vocal: group
+source: library
+bpm: 108
+style: college-radio alt rock, chiming guitars, driving bass, melancholy male vocal, reverb-drenched, nostalgic night feel, early 90s
+seed: 70936
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
+
+[section verse]
+bars: 8
+lyrics: Closing time at the grocery store
+lyrics: Cart corral is empty
+lyrics: We climbed on top of your Chevrolet
+lyrics: Counting stars, like twenty
+[section chorus]
+bars: 8
+lyrics: Parking lot observatory
+lyrics: Telescopes are overrated
+lyrics: Parking lot observatory
+lyrics: Everything we hoped is waiting
+[section verse2 < verse]
+lyrics: Jenny named a constellation
+lyrics: After a boy who left in June
+lyrics: Mike said that's just a streetlamp
+lyrics: We all laughed at the moon
+[section bridge]
+bars: 8
+lyrics: Nobody's going anywhere
+lyrics: At least not tonight
+lyrics: We'll count the sky until it's day
+lyrics: And leave before it's light
+[section intro]
+bars: 4
+[section solo]
+bars: 24
+[section outro]
+bars: 4

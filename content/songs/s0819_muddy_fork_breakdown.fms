@@ -1,0 +1,44 @@
+# muddy fork breakdown: batch W
+id: s0819_muddy_fork_breakdown
+title: Muddy Fork Breakdown
+artist: a122_rocky_branch_express
+year: 1989
+genre: bluegrass
+mood: upbeat, wry
+energy: 5
+tod: day
+weather: rain
+season: spring
+phase: any
+themes: river, humor, nature
+vocal: group
+bpm: 132
+style: fast newgrass, banjo, mandolin, fiddle, upright bass, energetic group vocals, breakneck breakdown, late 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82243
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Creek's up high
+lyrics: Bridge is out
+lyrics: Mule's in mud
+lyrics: Hear him shout
+[section chorus]
+bars: 8
+lyrics: Muddy Fork
+lyrics: Muddy Fork
+lyrics: Muddy Fork breakdown
+lyrics: Muddy Fork
+[section verse2 < verse]
+lyrics: Fiddle's loud
+lyrics: Boots are wet
+lyrics: Banjo's fast
+lyrics: We ain't done yet
+[section solo]
+bars: 52
+[section outro]
+bars: 4

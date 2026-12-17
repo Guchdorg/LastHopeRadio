@@ -1,0 +1,49 @@
+# the cow knows the way: batch B11
+id: s1523_the_cow_knows_the_way
+title: The Cow Knows the Way
+artist: a015_the_lonesome_pike_ramblers
+year: 1959
+genre: country
+mood: upbeat, wry
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: humor, home, nature
+vocal: group
+bpm: 116
+style: raw early country string band, fast fiddle, upright bass, 1950s mono feel
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:02
+source: library
+seed: 71799
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Old Bessie slipped out of the gate
+lyrics: Mama says I'd better not be late
+lyrics: Down the lane past the creek and mill
+lyrics: She's munching clover on the hill
+[section chorus]
+bars: 8
+lyrics: The cow knows the way, oh yes
+lyrics: She goes where she pleases, I guess
+lyrics: You can holler and whistle and pray
+lyrics: But the cow knows the way
+[section verse2 < verse]
+lyrics: Preacher's yard had a patch of green
+lyrics: Best grass this side of the stream
+lyrics: She ate his roses, every one
+lyrics: Now I'm chasing her in the sun
+[section verse3 < verse]
+lyrics: Daddy laughed and the preacher sighed
+lyrics: Bessie chewed with her head held high
+lyrics: We led her home on a twine
+lyrics: She looked at us like we were fine
+[section solo]
+bars: 32
+[section outro]
+bars: 4

@@ -1,0 +1,48 @@
+# gym locker crush: batch B06
+id: s1333_gym_locker_crush
+title: Gym Locker Crush
+artist: a180_kyle_brandon
+year: 1988
+genre: pop80s
+mood: upbeat, tender
+energy: 3
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: love, small_town, humor
+vocal: m
+source: library
+bpm: 108
+style: teen-idol pop, glossy synth pads, drum machine, sparkling guitar riff, smooth male vocal, late 1980s, sweet and bouncy
+seed: 80600
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:58
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Slip a note under the locker door
+lyrics: Spin the combination one more time before
+lyrics: The bell rings and you're coming down the hall
+lyrics: I forget my name and my number and all
+[section chorus]
+bars: 8
+lyrics: Gym locker crush, gym locker crush
+lyrics: My heart goes thump and my knees go mush
+lyrics: Left, right, left, I'm turning the dial
+lyrics: Gym locker crush, stay a while
+[section verse2 < verse]
+lyrics: You smile at me like we're the only two
+lyrics: Notebook on your hip and a ribbon of blue
+lyrics: I drop my books and you pick them up
+lyrics: My cheeks are red like a ketchup cup
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: One of these days I'll say hello
+lyrics: One of these days I'll let it show
+[section outro]
+bars: 4

@@ -1,0 +1,201 @@
+# Last Hope Radio: who's who, repeatable newcomer-friendly clips about Big Doug (generator) and Static (cat)
+
+@whos_doug_on_01
+#: category=banter power=on days=4-
+If you're just tuning in, Big Doug is the diesel generator out back.
+Right now the grid is doing all the work, so he's on standby.
+I still go out every few days and start him up, just to say hello.
+Then I shut him off and tell him he's doing great.
+He needs to be ready for the day the lights go.
+
+@whos_doug_on_02
+#: category=banter power=on days=4-
+Quick introduction for anyone new.
+Big Doug is the big green engine behind the building, our backup power.
+He's been sitting there for years, waiting for a bad day.
+I checked his oil this morning, and he looked fine.
+I don't know what fine looks like on a generator,
+but I wrote it down in the logbook anyway.
+(laugh) Management has to be kept informed.
+
+@whos_doug_on_03
+#: category=banter power=on days=4-
+Somebody asked, in a note, who Big Doug is.
+Fair question, I say his name like everybody knows him.
+He's our emergency generator, a diesel the size of a refrigerator.
+The wall outlets run the station for now, so he mostly naps.
+Every few days I wake him up for a test run,
+so the day we need him, he doesn't have stage fright.
+
+@whos_doug_on_04
+#: category=banter power=on days=4-
+Here's my routine, in case you're new.
+Every few days I walk out back with a flashlight and a rag,
+and I start the backup generator. We call him Big Doug.
+He rumbles and the whole building hums.
+Nobody needs him tonight, the grid is still here,
+but a machine like that gets cranky if you ignore him.
+Same as a cat. Same as me, honestly.
+
+@whos_doug_on_05
+#: category=banter power=on days=4-
+Let me tell you about the senior member of our staff.
+Big Doug has been here longer than I have, and he's a generator.
+He sits behind the station under a little tin roof,
+When the power goes out, he's the one who keeps us on.
+Until then, I visit, pat his side, and say, hang in there, old friend.
+
+@whos_doug_off_01
+#: category=banter power=off
+For anybody new, let me say it plainly.
+The only reason you're hearing my voice is Big Doug,
+the diesel generator out back. The grid is gone.
+He's the whole power plant now, and he knows it.
+Listen, you can almost hear him under my words,
+a low steady hum, like a big dog breathing.
+As long as that hum keeps going, so do I.
+
+@whos_doug_off_02
+#: category=banter power=off
+Big Doug, that's our generator, if you're just joining us,
+and he's in a mood this morning.
+He's running a little rough, a cough every minute or so.
+I stood out there talking to him for twenty minutes.
+I said it's okay, we've got fuel, take your time.
+He didn't answer, but he kept running.
+With a machine, that's practically a hug.
+
+@whos_doug_off_03
+#: category=banter power=off
+Every night I count fuel like a miser.
+We run on one old diesel generator named Big Doug,
+and he's the reason every radio in the county still sings.
+He drinks a certain amount an hour, and I know the number by heart.
+So when I joke about management, that's who I mean.
+He's the boss, he's the power, and I'm the guy holding the can.
+
+@whos_doug_off_04
+#: category=banter power=off
+Do you ever just sit and listen to a machine?
+I do, with Big Doug, the backup generator that is now the main generator.
+Right now it's a steady drone, a little sleepy.
+That's the sound of a good night.
+When the pitch changes, I'm out of my chair before I know it.
+I've learned his whole vocabulary,
+and honestly, it's the longest conversation I've had all week.
+
+@whos_doug_off_05
+#: category=banter power=off
+I'm going to explain Big Doug one more time for the new listeners.
+He's a diesel engine in a shed behind the station.
+No Doug, no Milo, just a dark room and a quiet dial.
+So I'm very polite to him.
+I say please and thank you, and I never complain about the noise.
+(laugh) He's the only coworker who's never once been late.
+
+@whos_static_01
+#: category=banter days=4-
+If you've heard a thump or a long hiss in the background, that's Static.
+He's the station cat, a skinny gray tom,
+and he used to live under the dumpster out back.
+He hated me for about a week.
+Then one can of tuna, and suddenly he's moved in.
+Now he sleeps on the console like he pays rent.
+(laugh) He doesn't.
+
+@whos_static_02
+#: category=banter days=4-
+Meet the other half of the staff, a gray tomcat named Static.
+He came from under the dumpster, hungry and mean,
+and he's now asleep on a stack of cassettes six inches from my microphone.
+He walked across the faders just now.
+If you heard a little bump, that was him, mixing live.
+I'm told he has strong opinions about bass.
+
+@whos_static_03
+#: category=banter days=4-
+So, the cat.
+For anyone new, Static is a stray I coaxed in with canned tuna.
+He lived under the dumpster out back, glaring at everything.
+I left a little food out every day, and I moved the bowl closer each time.
+One night he just walked in the back door like he'd been invited.
+It's the nicest thing anyone has done for me all year.
+
+@whos_static_04
+#: category=banter days=4-
+Static is looking at me right now, if you want to know.
+He's the gray tom who adopted this building,
+and the entire reason the tuna budget is a line item.
+He's very serious about his job, which is lying on the warm equipment.
+Sometimes he blinks slowly at the microphone.
+I read somewhere that's a kind of cat affection.
+I've decided to believe it, and blink back.
+
+@whos_static_05
+#: category=banter days=4-
+This is a story I never get tired of telling.
+A scrawny gray cat was living under the dumpster behind the station.
+I named him Static, because he was loud, fuzzy and always in the way.
+He's the first thing I look for every morning.
+Then he walks off with a sigh, like I'm the one who's lucky.
+
+@whos_staff_01
+#: category=banter power=off days=3-
+Let me give you the full staff directory of Last Hope Radio.
+It's short, so don't worry.
+Big Doug, our generator, handles power and management.
+Static, our gray cat, handles supervision and naps.
+I handle the talking, the records and the worrying.
+Together we make one very small, very loyal radio station.
+We have no HR department, and honestly it shows.
+
+@whos_staff_02
+#: category=banter power=off
+Roll call, since somebody always tunes in late.
+Big Doug is the generator out back, and he's humming along nicely.
+Static is the stray cat who moved in over tuna, and he's on the console.
+That leaves me, Milo, the intern.
+Three employees, no days off, no paychecks.
+Two of us are very comfortable with that.
+The cat, though, has started asking for a raise.
+
+@whos_staff_03
+#: category=banter power=off
+I like to remember who works here.
+There's Big Doug, a diesel generator who never sleeps,
+and Static, a gray tom who sleeps constantly.
+Between them, they cover the whole twenty-four hours.
+I'm just the voice that gets to say thank you.
+Hey, you two, good work today.
+(laugh) The cat just yawned, and I'm taking it as a compliment.
+
+@whos_letter_static_01
+#: category=dedication days=4- weight=1.5
+I've got a note here from the coffee can.
+It says, "Milo, who is the cat? You talk about him like we all know him."
+Fair. That's fair.
+His name is Static. I found him living by the dumpster out back.
+At first he did not like me. He hissed, he swatted, he ate my tuna and left.
+Now, I think he tolerates me.
+Some days it might even be more than tolerating. I'm not going to push it.
+Thank you for asking. He says nothing, as usual.
+
+@whos_letter_static_02
+#: category=dedication days=4- weight=1.5
+Somebody slid a note under the back door last night.
+Very neat handwriting. It asks, "What is the cat's name, and where did he come from?"
+His name is Static, and he came from the dumpster behind the station.
+When I first met him, he wanted nothing to do with me.
+Now he sleeps on the console, two feet from my hand.
+I wouldn't call us friends yet. I'd call it tolerance with benefits.
+This next one's for you, neat handwriting. And for Static.
+
+@whos_letter_static_03
+#: category=dedication days=4- weight=1.5
+A listener question, from a folded-up grocery receipt.
+"Is Static a real cat, or a radio joke?"
+(laugh) He's very real. He's gray, he's grumpy, and he's sitting on my notes.
+I found him by the dumpster out back, and he hated me on sight.
+I brought tuna. He took the tuna and kept the hate, for a while.
+These days, I think he tolerates me. On a good day, he purrs about it.
+So yes. Real cat. Real opinions.

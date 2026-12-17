@@ -1,0 +1,47 @@
+# thirty years of mornings: est 3:04
+id: s0285_thirty_years_of_mornings
+title: Thirty Years of Mornings
+artist: a043_paul_delacroix
+year: 1977
+genre: soft_rock
+mood: tender, peaceful
+energy: 2
+tod: morning
+weather: any
+season: any
+phase: any
+themes: love, home, memory
+vocal: m
+source: library
+bpm: 78
+style: mellow soft rock, electric piano, soft saxophone, brushed drums, smooth male tenor vocal, 1970s soft rock, warm acoustic guitar, mellow electric piano, light fingerpicking, gentle brushed drums, soft male tenor vocal
+seed: 10656
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: You still wake up before me, pull the blanket tight
+lyrics: Stretch your toes toward the window and the first pale light
+lyrics: I've known that little sigh you make for thirty years or so
+lyrics: It's the sound of every morning, and I don't want to go
+[section chorus]
+bars: 8
+lyrics: Thirty years of mornings, side by side
+lyrics: You in the half-light, me in my pride
+lyrics: Thirty years of mornings, I'd take thirty more
+lyrics: Just your breathing, and the creak of the floor
+[section verse2 < verse]
+lyrics: We went from newlyweds to parents, then back to just us two
+lyrics: Through the diapers and the mortgage, and we made it through
+lyrics: Now the gray's come in your hair like frost on the lawn
+lyrics: And you're still the best thing I wake up on
+[section bridge]
+bars: 4
+lyrics: Some people want the mountain or the sea
+lyrics: I want the pillow next to me
+[section intro]
+bars: 4
+[section solo]
+bars: 8
+[section outro]
+bars: 4

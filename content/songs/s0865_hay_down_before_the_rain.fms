@@ -1,0 +1,44 @@
+# hay down before the rain: batch Y
+id: s0865_hay_down_before_the_rain
+title: Hay Down Before the Rain
+artist: a006_callie_marsh
+year: 1984
+genre: country
+mood: upbeat, hopeful
+energy: 3
+tod: day
+weather: rain
+season: summer
+phase: any
+themes: work, nature, family
+vocal: f
+bpm: 108
+style: smooth country pop, acoustic guitar, pedal steel, gentle strings, sweet clear female vocal, warm 1980s Nashville-style production, steady midtempo, bright acoustic strum, sweet female vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:57
+source: library
+seed: 82289
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Thunder's talking past the ridge
+lyrics: Daddy's squinting at the sky
+lyrics: Forty acres cut and curing
+lyrics: And the clouds are rolling by
+[section chorus]
+bars: 8
+lyrics: Get the hay in before the rain
+lyrics: Call the neighbors, hitch the team
+lyrics: Get the hay in before the rain
+lyrics: Sweet as summer, green as a dream
+[section verse2 < verse]
+lyrics: Mama brings a jug of tea
+lyrics: Cousins pass the bales up high
+lyrics: Last one lands as the first drops fall
+lyrics: We stand soaked and satisfied
+[section solo]
+bars: 32
+[section outro]
+bars: 4

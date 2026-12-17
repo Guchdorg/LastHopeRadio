@@ -1,0 +1,49 @@
+# detour through home: batch L
+# est 2:58 (178s, 92 bars)
+id: s0350_detour_through_home
+title: Detour Through Home
+artist: a106_bluff_city_drive
+year: 1991
+genre: heartland_rock
+mood: hopeful, upbeat
+energy: 4
+tod: day
+weather: any
+season: fall
+phase: any
+themes: home, road, small_town
+vocal: group
+source: library
+bpm: 124
+style: melodic heartland rock, jangling guitars, driving bass, big drums, warm group vocals, bright and swelling, early 1990s
+seed: 6743
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+
+[section intro]
+bars: 16
+[section verse]
+bars: 8
+lyrics: Orange sign says Road Closed Ahead, Detour Left
+lyrics: Arrow pointing down a road I haven't seen in years
+lyrics: I could take the long way round, and be there by the night
+lyrics: Or I could turn at Pruitt's farm and face my fears
+[section chorus]
+bars: 8
+lyrics: Take the detour, past the place where I was young
+lyrics: Take the detour, past the songs that I once sung
+lyrics: There's a lot of ways to get there, but just one is true
+lyrics: Take the detour, take the detour, that leads me back to you
+[section verse2]
+bars: 8
+lyrics: The schoolyard, the water tower, the shed
+lyrics: A kid upon the swing, and he's waving at my car
+lyrics: My mother's flower garden, and the tulips all in red
+lyrics: I was meant to be in Bowling Green, but I never got that far
+[section bridge]
+bars: 4
+lyrics: Maybe I was lost, or maybe I was found
+lyrics: Maybe it's just a detour, and I'm turning round
+[section solo]
+bars: 16
+[section outro]
+bars: 16

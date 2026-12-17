@@ -1,0 +1,62 @@
+# the ballad of hiram's pig: batch N song
+# est 3:12
+id: s0424_the_ballad_of_hirams_pig
+title: The Ballad of Hiram's Pig
+artist: a056_sparrow_hill_singers
+year: 1964
+genre: folk
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: humor, small_town, friends
+vocal: group
+source: library
+bpm: 130
+style: early 60s folk revival, strummed acoustic guitars, upright bass, banjo, hand claps, bright unison group vocals with a story-song bounce
+seed: 42416
+form: intro verse chorus verse2 chorus verse3 chorus verse4 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: Old Hiram had a pig named Pearl who thought she was a hound
+lyrics: she'd sit beside him on the truck and bark at every sound
+lyrics: she followed him to Sunday church and sat in the front row
+lyrics: she'd sing along off-key and loud,
+lyrics: and the preacher'd say, oh no
+[section chorus]
+bars: 8
+lyrics: Oh, Pearl, Pearl, the finest pig in the land
+lyrics: she'd chase a rabbit, she'd fetch a stick,
+lyrics: she'd eat out of your hand
+lyrics: Oh, Pearl, Pearl, the dog that came from a sty
+lyrics: and Hiram says she's family, and that's the reason why
+[section verse2]
+bars: 16
+lyrics: The county judge came out to see about a fine
+lyrics: for a pig who rode in the front
+lyrics: seat and refused to cross the line
+lyrics: but Pearl stood up and looked at him and gave a mighty grunt
+lyrics: and the judge threw out the paper and said,
+lyrics: she's earned her stunt
+[section verse3]
+bars: 16
+lyrics: Then came the night of the flood,
+lyrics: and the water filled the barn
+lyrics: Pearl waded out, she found the kids,
+lyrics: and she led them off from harm
+lyrics: she barked until the neighbors came and carried them to land
+lyrics: and the town built her a little house,
+lyrics: with a sign in Hiram's hand
+[section verse4]
+bars: 16
+lyrics: Now Pearl is old and gray and she sleeps beside the stove
+lyrics: she dreams of fields and thunder and the road and the grove
+lyrics: and Hiram says each evening, as he scratches her ear
+lyrics: a pig who's loved this well will always be right here
+[section outro]
+bars: 4

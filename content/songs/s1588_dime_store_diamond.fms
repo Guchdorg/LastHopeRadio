@@ -1,0 +1,44 @@
+# dime store diamond: batch B12
+id: s1588_dime_store_diamond
+title: Dime Store Diamond
+artist: a098_ricky_dale_hanover
+year: 1985
+genre: heartland_rock
+mood: hopeful, tender
+energy: 4
+tod: night
+weather: clear
+season: spring
+phase: any
+themes: love, hope, small_town
+vocal: m
+source: library
+bpm: 118
+style: heartland rock, anthemic guitar, rolling piano, saxophone, hoarse sincere male vocal, mid-1980s
+seed: 75511
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:42
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Saved up two weeks for a ring
+lyrics: Counter girl said it's glass
+lyrics: I told her glass is fine
+lyrics: If it catches the light just right
+[section chorus]
+bars: 8
+lyrics: Dime store diamond, shining bright
+lyrics: Dime store diamond, hold on tight
+lyrics: It cost me nothing but my pride
+lyrics: Dime store diamond, be my bride
+[section verse2 < verse]
+lyrics: We married by the water tower
+lyrics: Cheap champagne and borrowed shoes
+lyrics: She wears it on a chain these days
+lyrics: And says it's worth the world
+[section solo]
+bars: 32
+[section outro]
+bars: 4

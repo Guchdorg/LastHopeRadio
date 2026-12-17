@@ -1,0 +1,53 @@
+# coal dust on the hymnal: batch B13
+id: s1614_coal_dust_on_the_hymnal
+title: Coal Dust on the Hymnal
+artist: a054_hollis_greer
+year: 1969
+genre: folk
+mood: melancholy, tender
+energy: 1
+tod: evening
+weather: any
+season: winter
+phase: any
+themes: faith, loss, home
+vocal: m
+source: library
+bpm: 72
+style: 1960s appalachian folk, fingerpicked acoustic guitar, harmonica, no drums, weathered male vocal, very slow and sparse, quiet reverent feel
+seed: 41614
+form: intro verse chorus verse2 chorus bridge verse3 chorus outro
+# est 3:33
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The hymnal in the back pew
+lyrics: Has a black thumbprint on each page
+lyrics: Where fathers wiped their hands off
+lyrics: Coming from the mine's old cage
+[section chorus]
+bars: 8
+lyrics: Coal dust on the hymnal
+lyrics: Prayers worn smooth and low
+lyrics: Coal dust on the hymnal
+lyrics: Where all the good men go
+[section verse2 < verse]
+lyrics: We sang the old songs softly
+lyrics: In the shadow of the hill
+lyrics: And the preacher read the names out
+lyrics: Of the ones who're lying still
+[section bridge]
+bars: 8
+lyrics: Candles in the windows
+lyrics: Faces turned toward the door
+lyrics: Waiting for a whistle
+lyrics: That won't blow anymore
+[section verse3 < verse]
+lyrics: Now the hymnal sits in silence
+lyrics: In a church that's sold and bare
+lyrics: But the dust is still on every page
+lyrics: Like a quiet, lasting prayer
+[section outro]
+bars: 4

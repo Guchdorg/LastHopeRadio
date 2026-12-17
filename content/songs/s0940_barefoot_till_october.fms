@@ -1,0 +1,44 @@
+# barefoot till october: batch Z
+id: s0940_barefoot_till_october
+title: Barefoot Till October
+artist: a123_hickory_bend_string_band
+year: 1989
+genre: bluegrass
+mood: upbeat, wry
+energy: 5
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: friends, humor, nature
+vocal: group
+bpm: 142
+style: old-time string band, clawhammer banjo, fiddle, guitar, stomping feet, group vocals, fast bluegrass breakdown, flying banjo, fiddle, mandolin chop, bright harmonies, late 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:42
+source: library
+seed: 82364
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Shoes are in the closet
+lyrics: Mama said to wear them
+lyrics: Not a chance, I'm running
+lyrics: Down to where the creek is
+[section chorus]
+bars: 8
+lyrics: Barefoot till October
+lyrics: Barefoot, nothing on
+lyrics: Barefoot till October
+lyrics: Summer's never gone
+[section verse2 < verse]
+lyrics: Catching crawdads, climbing
+lyrics: Jumping off the dock
+lyrics: Mama's calling supper
+lyrics: Don't be late, I'm coming
+[section solo]
+bars: 48
+[section outro]
+bars: 4

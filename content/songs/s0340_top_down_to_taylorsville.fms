@@ -1,0 +1,49 @@
+# top down to taylorsville: batch L
+# est 2:52 (172s, 92 bars)
+id: s0340_top_down_to_taylorsville
+title: Top Down to Taylorsville
+artist: a072_brent_ashworth
+year: 1988
+genre: pop80s
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: road, freedom, love
+vocal: m
+source: library
+bpm: 128
+style: upbeat pop rock, synth hooks, electric guitar, big snare, clean male vocal, sunny and breezy, late 80s
+seed: 6213
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 16
+[section verse]
+bars: 8
+lyrics: Borrowed Daddy's convertible, the paint is peeling thin
+lyrics: A girl in the passenger seat with a scarf in her hair
+lyrics: Nothing but a county road and the wind that's coming in
+lyrics: And a radio that's playing like it hasn't got a care
+[section chorus]
+bars: 8
+lyrics: Top down to Taylorsville, sun on my arm
+lyrics: Top down to Taylorsville, nothing can do harm
+lyrics: Sixty miles an hour, and it feels like a hundred
+lyrics: Top down to Taylorsville, with you, with you
+[section verse2]
+bars: 8
+lyrics: We pass a roadside stand with peaches by the sack
+lyrics: An old man on a tractor gives a salute, and we salute
+lyrics: We stop and eat the whole thing and we throw the pits back
+lyrics: And the engine's clicking cool, and the day is absolute
+[section solo]
+bars: 16
+[section bridge]
+bars: 4
+lyrics: And if it rains, it rains, and if it ends, it ends
+lyrics: But we're right here right now, and we're best of friends
+[section outro]
+bars: 16

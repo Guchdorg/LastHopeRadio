@@ -1,0 +1,44 @@
+# hand drum harvest: batch B12
+id: s1573_hand_drum_harvest
+title: Hand Drum Harvest
+artist: a060_barley_moon
+year: 1984
+genre: folk
+mood: upbeat, hopeful
+energy: 3
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: nature, friends, rebuilding
+vocal: group
+source: library
+bpm: 104
+style: contemporary folk, acoustic guitars, hand drum, accordion, gentle group harmonies, mid-1980s, warm and rhythmic
+seed: 56725
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Wake the village with a hand drum
+lyrics: Orchards heavy on the hill
+lyrics: Baskets stacked beside the wagon
+lyrics: Every neighbor with a knife
+[section chorus]
+bars: 8
+lyrics: Hand drum harvest, gather round
+lyrics: Pick the apples off the ground
+lyrics: Sing it loud, we'll fill the cart
+lyrics: Hand drum harvest, open heart
+[section verse2 < verse]
+lyrics: Children climb the ladder rungs
+lyrics: Grandma sorts the good from bad
+lyrics: Cider simmers in the kettle
+lyrics: And the whole hill smells like fall
+[section solo]
+bars: 28
+[section outro]
+bars: 4

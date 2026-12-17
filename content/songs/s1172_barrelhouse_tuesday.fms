@@ -1,0 +1,44 @@
+# barrelhouse tuesday: batch B02
+id: s1172_barrelhouse_tuesday
+title: Barrelhouse Tuesday
+artist: a197_juke_joint_marrow
+year: 1986
+genre: blues
+mood: wry, upbeat
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, humor, friends
+vocal: group
+source: library
+bpm: 104
+style: electric blues, stinging guitar, barrelhouse piano, loose rhythm section, growly male vocal, 12-bar shuffle, mid 1980s
+seed: 96204
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Nothing ever happens on a Tuesday
+lyrics: Said the man at the end of the bar
+lyrics: Then the piano started rolling
+lyrics: And somebody broke a jar
+[section chorus]
+bars: 8
+lyrics: Well it's a barrelhouse Tuesday
+lyrics: Crowd's got nowhere to be
+lyrics: Barrelhouse Tuesday
+lyrics: Pour one out for me
+[section verse2 < verse]
+lyrics: Bartender's got a bad knee
+lyrics: Drummer's got a cold
+lyrics: Guitar player's got the whole room
+lyrics: In the palm of his hand, I'm told
+[section solo]
+bars: 28
+[section outro]
+bars: 4

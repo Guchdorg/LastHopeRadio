@@ -1,0 +1,53 @@
+# highway thirty-one: batch L
+# est 3:00 (180s, 72 bars)
+id: s0337_highway_thirty_one
+title: Highway Thirty-One
+artist: a063_tobias_finch
+year: 1990
+genre: folk
+mood: wry, hopeful
+energy: 3
+tod: day
+weather: any
+season: fall
+phase: any
+themes: road, home, memory
+vocal: m
+source: library
+bpm: 96
+style: modern folk, acoustic guitar, cello, light percussion, earnest male vocal, steady walking pulse, 1990s
+seed: 6054
+form: intro verse chorus verse2 chorus bridge verse3 chorus outro
+
+[section intro]
+bars: 12
+[section verse]
+bars: 8
+lyrics: Highway Thirty-One runs past the church and the farm supply
+lyrics: Past a field of cattle, and a barn that's leaning right
+lyrics: I used to count the telephone poles from the school bus
+lyrics: And never knew they led to every road in the world
+[section chorus]
+bars: 8
+lyrics: Highway Thirty-One, I'll follow you home
+lyrics: Past the creek and the gravel and the places I roamed
+lyrics: There's nothing on the radio that sounds like the tires
+lyrics: On the old two-lane, and the hum of the wires
+[section verse2]
+bars: 8
+lyrics: A hawk is on the fence post with his shoulders up like a man
+lyrics: A boy is on a tractor with a hat that's much too large
+lyrics: Every little crossroads has a name that I can tell
+lyrics: And a row of rusty mailboxes leaning at the edge
+[section bridge]
+bars: 4
+lyrics: I've been a lot of places, but I never felt the ground
+lyrics: Like I feel it on the road that brought me round
+[section verse3]
+bars: 8
+lyrics: At the county line they've painted a mural on the wall
+lyrics: Of a corn stalk and a sunset and a tractor and a plow
+lyrics: It isn't any prettier than anything at all
+lyrics: But it's mine, and I'm home, and I'll stay here now
+[section outro]
+bars: 8

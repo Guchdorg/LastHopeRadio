@@ -1,0 +1,48 @@
+# burnt match alibi: batch B09
+id: s1446_burnt_match_alibi
+title: Burnt Match Alibi
+artist: a034_lena_strickland
+year: 1979
+genre: classic_rock
+mood: tense, defiant
+energy: 4
+tod: night
+weather: storm
+season: fall
+phase: any
+themes: night, love, loss
+vocal: f
+source: library
+bpm: 118
+style: bluesy 1970s rock, slide guitar, organ, tight drums, powerful raspy female vocal, smoldering
+seed: 43023
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:58
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Matchbook from a motel bar
+lyrics: Two left, the rest are gone
+lyrics: You said you'd only stay an hour
+lyrics: Now it's almost dawn
+[section chorus]
+bars: 8
+lyrics: Burnt match alibi, burnt match lie
+lyrics: Smoke on your collar, fire in your eye
+lyrics: You can strike it, you can blow it out
+lyrics: Burnt match alibi
+[section verse2 < verse]
+lyrics: Thunder rolling down the valley
+lyrics: Neon sputters on the sign
+lyrics: Every story that you told me
+lyrics: Has a seam I'm gonna find
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Hold the flame up to the light now
+lyrics: Show me what's left of the night
+[section outro]
+bars: 8

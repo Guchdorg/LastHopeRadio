@@ -1,0 +1,67 @@
+# paper route philosophy: batch B12
+id: s1600_paper_route_philosophy
+title: Paper Route Philosophy
+artist: a209_kid_cumberland
+year: 1992
+genre: hiphop
+mood: hopeful, wry
+energy: 3
+tod: morning
+weather: any
+season: spring
+phase: any
+themes: work, small_town, hope
+vocal: m
+source: library
+bpm: 92
+style: early-90s hip hop, funky bass loop, hard snare, scratched samples, young male rap, confident and laid-back
+seed: 70540
+form: intro verse hook verse2 hook verse3 hook outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Five a.m., my bike is cold
+lyrics: Newspaper bag, a hundred strong
+lyrics: Dogs bark loud on every block
+lyrics: But I just ride on by
+lyrics: Headlines say the world is mad
+lyrics: I fold it up and throw it
+lyrics: Porches wait for what I bring
+lyrics: Little did they know
+lyrics: Sun comes up behind the church
+lyrics: I count the tips and quarters
+lyrics: Mama says the early bird
+lyrics: Gets more than just a worm
+[section hook]
+bars: 8
+lyrics: Paper route philosophy, yeah
+lyrics: Every day is a new page
+lyrics: Paper route philosophy, yeah
+lyrics: Throw it straight, don't engage
+[section verse2 < verse]
+lyrics: Mrs. Delgado waves from her window
+lyrics: Gives me cookies on the first
+lyrics: Old man Hargrove tips a dollar
+lyrics: Says don't waste it all
+lyrics: Winter mornings freeze my hands
+lyrics: But the paper's got to get there
+lyrics: Some folks read the box scores first
+lyrics: I read the faces
+lyrics: Summer mornings, sprinklers hiss
+lyrics: I learn the whole town's habits
+lyrics: Everybody's got a story
+lyrics: That the paper doesn't tell
+[section verse3 < verse]
+lyrics: Nine-to-three I'm in the school
+lyrics: Dreaming of a bigger route
+lyrics: But I know the small things matter
+lyrics: Every house is on the map
+lyrics: Someday I'll write the headlines
+lyrics: Till then I'm tossing news
+lyrics: Philosophy is real simple, man
+lyrics: Show up and do your part
+[section outro]
+bars: 4

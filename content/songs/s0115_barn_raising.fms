@@ -1,0 +1,49 @@
+# barn raising: batch D song
+# est 3:02
+id: s0115_barn_raising
+title: Barn Raising
+artist: a060_barley_moon
+year: 1983
+genre: folk
+mood: peaceful, hopeful
+energy: 2
+tod: morning, evening
+weather: any
+season: any
+phase: any
+themes: home, family, memory
+vocal: group
+source: library
+bpm: 84
+style: contemporary folk, acoustic guitars, hand drum, accordion, gentle group harmonies, warm and unhurried, 1980s
+seed: 4107
+form: intro verse chorus verse2 chorus bridge chorus solo outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Trucks come up the lane before the dew is off the grass
+lyrics: the neighbors bring their hammers and their sons
+lyrics: somebody's got a level and somebody's got a joke
+lyrics: and the first beam's on its sawhorse in the sun
+[section chorus]
+bars: 8
+lyrics: Many hands, many hands, lift it to the sky
+lyrics: nobody counts the nails, nobody asks why
+lyrics: what's too heavy for one is a song for a hundred
+lyrics: many hands, many hands
+[section verse2]
+bars: 8
+lyrics: Grandpa sets a rafter with a hand that's gone to knots
+lyrics: the little ones are passing round the pegs
+lyrics: there's a pie upon a tailgate and a jug of well-cold tea
+lyrics: and a fiddler on a hay bale tapping time
+[section bridge]
+bars: 8
+lyrics: By dark there's a roof where there was only sky
+lyrics: and we stand there in the shavings, satisfied
+[section solo]
+bars: 8
+[section outro]
+bars: 4

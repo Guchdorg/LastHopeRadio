@@ -1,0 +1,59 @@
+# both hands: est 2:57
+id: s0176_both_hands
+title: Both Hands
+artist: a149_lady_ember
+year: 1992
+genre: hiphop
+mood: defiant, hopeful
+energy: 3
+tod: morning, day
+weather: any
+season: any
+phase: weeks, months
+themes: work, hope, rebuilding
+vocal: f
+source: library
+bpm: 92
+style: 1992 smooth hip hop, mellow piano sample, deep bass, crisp snappy drums, confident female rap with clear flow, melodic sung hook, determined mood
+seed: 17632
+form: intro verse hook verse2 hook break hook outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Cold floor, dark window, light up the stove
+lyrics: grandma's got the gospel and she's rolling up her clothes
+lyrics: said you can't wait for the world to hand you a seat
+lyrics: pick it up with both hands, make it complete
+lyrics: Got a hammer in the closet, got a notebook in the drawer
+lyrics: got a dream that's a window and a lot to explore
+lyrics: bills on the table, don't let it wear you thin
+lyrics: take the weight with a rhythm and you'll let the weight in
+lyrics: First thing in the morning, put your feet on the floor
+lyrics: second thing, whisper, I can handle one more
+lyrics: don't ask what's behind me, don't ask what's next
+lyrics: just the work in my hands and the rhyme on my text
+[section verse2 < verse]
+lyrics: Neighbor's in a bind and I bring him a loaf
+lyrics: that's how the block works, that's how we cope
+lyrics: you hold up my corner, I'll hold up yours
+lyrics: that's the only treasure we got, and it's enough and more
+lyrics: Rainy day, rough day, tired and slow
+lyrics: take a little rest, then you gotta go
+lyrics: it's not about the money, it's not about the name
+lyrics: it's about the people who show up just the same
+lyrics: So I'm saying to the girl with the bags on the stair
+lyrics: lift your head up, I'll be there
+lyrics: whatever you're carrying, we'll carry it through
+lyrics: with both hands, I'm holding for you
+[section hook]
+bars: 8
+lyrics: Both hands, both hands, lift it up
+lyrics: both hands, both hands, fill the cup
+lyrics: what you build with love is gonna stand
+lyrics: take it with both hands, both hands
+[section break]
+bars: 12
+[section outro]
+bars: 4

@@ -1,0 +1,48 @@
+# twelve cents and a bus token: batch B09
+id: s1440_twelve_cents_and_a_bus_token
+title: Twelve Cents and a Bus Token
+artist: a015_the_lonesome_pike_ramblers
+year: 1958
+genre: country
+mood: melancholy, tender
+energy: 2
+tod: day
+weather: rain
+season: fall
+phase: any
+themes: road, memory, loss
+vocal: group
+source: library
+bpm: 88
+style: early 1950s string band country, fiddle, upright bass, plain close harmony, slow waltz feel
+seed: 65309
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:05
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Twelve cents and a bus token
+lyrics: That's all I carried out of town
+lyrics: Rain on the depot window
+lyrics: And the ticket man looking down
+[section chorus]
+bars: 8
+lyrics: Twelve cents and a bus token
+lyrics: Not enough to take me home
+lyrics: Twelve cents and a bus token
+lyrics: A long wet road, alone
+[section verse2 < verse]
+lyrics: Mama's letter in my pocket
+lyrics: Folded small as a prayer
+lyrics: Says the porch is swept and waiting
+lyrics: Says the supper's on the chair
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Maybe one more mile will do it
+lyrics: Maybe one more sunrise there
+[section outro]
+bars: 4

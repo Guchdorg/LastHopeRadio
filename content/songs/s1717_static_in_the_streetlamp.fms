@@ -1,0 +1,50 @@
+# static in the streetlamp: batch B15
+id: s1717_static_in_the_streetlamp
+title: Static in the Streetlamp
+artist: a199_cold_fountain
+year: 1984
+genre: new_wave
+mood: tense, melancholy
+energy: 3
+tod: night
+weather: fog
+season: any
+phase: any
+themes: night, loss
+vocal: group
+bpm: 112
+style: moody 80s new wave, chilly synth, chorused guitar, steady drum machine, cool detached male vocal
+seed: 52019
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:08
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Static in the streetlamp, buzz and flicker
+lyrics: Fog is curling round the pole
+lyrics: Empty sidewalk, windows quicker
+lyrics: Cold is in my soul
+[section chorus]
+bars: 8
+lyrics: Static in the streetlamp, glow and fade
+lyrics: Static in the streetlamp, I'm afraid
+lyrics: Footsteps echo, no one's near
+lyrics: Static in the streetlamp, I'm still here
+[section verse2 < verse]
+lyrics: A newspaper blows across the lot
+lyrics: Taxi light is gone
+lyrics: I have more than I have not
+lyrics: But the night goes on
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Flicker, flicker, hold the light
+lyrics: Flicker, flicker, through the night
+lyrics: Flicker, flicker, one more hour
+lyrics: Flicker, flicker, hold your power
+[section outro]
+bars: 4

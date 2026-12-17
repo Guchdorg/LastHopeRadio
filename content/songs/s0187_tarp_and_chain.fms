@@ -1,0 +1,54 @@
+# tarp and chain: est 2:57
+id: s0187_tarp_and_chain
+title: Tarp and Chain
+artist: a009_cumberland_switchback
+year: 1991
+genre: country
+mood: wry, defiant
+energy: 4
+tod: day, night
+weather: any
+season: any
+phase: any
+themes: road, work
+vocal: group
+bpm: 130
+style: early 90s new country, crisp acoustic strum, fiddle, punchy drums, bright electric guitar, harmony vocals, road-song drive
+seed: 18404
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+source: library
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Loaded in Paducah with a hundred tons of steel
+lyrics: nine hundred miles of promises and one gas station meal
+lyrics: there's a scale in Nashville and a bridge I've got to find
+lyrics: and a log book that's half true and a deadline in my mind
+lyrics: the white lines hum along like a song I used to know
+lyrics: and I've been talking to the dashboard since Bowling Green
+[section chorus]
+bars: 8
+lyrics: Tarp and chain, tarp and chain
+lyrics: cinch the load down tight again
+lyrics: it's a long way to Memphis and a longer way home
+lyrics: but I've got tarp and chain, I'm not alone
+[section verse2]
+bars: 12
+lyrics: Sixty hours short of sleep and a thermos made of tin
+lyrics: a picture of my Ellie in the visor, tucked in
+lyrics: she says I'm never coming home, I say I'm always there
+lyrics: in every mile and every load and every prayer
+lyrics: the trooper at the weigh station tips his hat and grins
+lyrics: and waves me through the way you wave a friend
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: Someday I'll pay the truck off and I'll park it in the yard
+lyrics: I'll sleep till the sun is high and the work won't be hard
+lyrics: but till then I'm rolling with the wind against the door
+lyrics: and the tarp and chain will tell me what it's for
+[section outro]
+bars: 8

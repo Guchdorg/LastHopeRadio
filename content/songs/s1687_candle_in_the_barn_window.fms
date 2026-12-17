@@ -1,0 +1,48 @@
+# candle in the barn window: batch B15
+id: s1687_candle_in_the_barn_window
+title: Candle in the Barn Window
+artist: a006_callie_marsh
+year: 1984
+genre: country
+mood: tender, peaceful
+energy: 1
+tod: night
+weather: snow
+season: winter
+phase: any
+themes: home, family, night
+vocal: f
+bpm: 70
+style: gentle country lullaby, soft acoustic guitar, pedal steel, light strings, sweet clear female vocal, early 1980s
+seed: 51809
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:12
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Snow is falling on the hay loft
+lyrics: Mama's gone to sleep
+lyrics: Daddy lit a candle in the window
+lyrics: For the calf we hope to keep
+[section chorus]
+bars: 8
+lyrics: Candle in the barn window
+lyrics: Keep the little ones warm
+lyrics: Candle in the barn window
+lyrics: Shine on through the storm
+[section verse2 < verse]
+lyrics: Dogs are curled up in the feed room
+lyrics: Cats upon the beam
+lyrics: The wind outside is humming softly
+lyrics: Through the hours, like a dream
+[section bridge]
+bars: 8
+lyrics: Hush now, hush now, the night is long
+lyrics: Hush now, the dawn will come
+lyrics: Hush now, hush now, the night is long
+lyrics: Sleep until the sun
+[section outro]
+bars: 4

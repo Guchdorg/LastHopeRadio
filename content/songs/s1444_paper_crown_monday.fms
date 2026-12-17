@@ -1,0 +1,48 @@
+# paper crown monday: batch B09
+id: s1444_paper_crown_monday
+title: Paper Crown Monday
+artist: a032_gideon_flatt
+year: 1984
+genre: classic_rock
+mood: defiant, hopeful
+energy: 4
+tod: morning
+weather: any
+season: spring
+phase: any
+themes: work, freedom, hope
+vocal: m
+source: library
+bpm: 136
+style: guitar-driven 1980s rock, crunchy rhythm guitar, big gated drums, gritty male vocal, anthemic
+seed: 3615
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:03
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Alarm clock buzzing like a hornet
+lyrics: Boots by the door, coffee's thin
+lyrics: Foreman's got a clipboard grin
+lyrics: Another Monday coming in
+[section chorus]
+bars: 8
+lyrics: Paper crown Monday, wear it proud
+lyrics: Paper crown Monday, shout it loud
+lyrics: Nobody hands you a golden throne
+lyrics: You fold your own and you own your own
+[section verse2 < verse]
+lyrics: Lunch pail rattles on the bus
+lyrics: Sun's a scratch on the window glass
+lyrics: Count the hours on both my hands
+lyrics: Make them each one last
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Somebody's got to show them how
+lyrics: Somebody's got to be king now
+[section outro]
+bars: 8

@@ -1,0 +1,51 @@
+# population nine hundred: batch L
+# est 3:05 (185s, 68 bars)
+id: s0324_population_nine_hundred
+title: Population Nine Hundred
+artist: a019_nell_bramlett
+year: 1990
+genre: country
+mood: tender, hopeful
+energy: 2
+tod: day
+weather: clear
+season: fall
+phase: any
+themes: small_town, home, memory
+vocal: f
+source: library
+bpm: 88
+style: neo-traditional country ballad, fiddle, acoustic guitar, gentle steel guitar, bright earnest female vocal, warm and unhurried, 1990s
+seed: 5365
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: There's a sign on the edge of town with the paint worn thin
+lyrics: The sign says nine hundred, I swear there's more than that
+lyrics: I counted twice at graduation, and I counted again today
+lyrics: A hundred ghosts on Main Street where the old men sat
+[section chorus]
+bars: 8
+lyrics: Population nine hundred, and I'm one of them
+lyrics: Home's a small, small number that I can't forget
+lyrics: Population nine hundred, count me in
+lyrics: Nine hundred and one, now I've come home again
+[section verse2]
+bars: 8
+lyrics: Mr. Tuttle's got his barbershop pole turning slow
+lyrics: The Methodist church still has the bell they couldn't sell
+lyrics: And the girl at the five-and-dime knows my name by heart
+lyrics: And she says, you look just like your mother, and she's well
+[section solo]
+bars: 8
+[section verse3]
+bars: 8
+lyrics: So I'll learn the names that have changed in my time away
+lyrics: The babies who've grown up and the old ones who have gone
+lyrics: There's room at the table and there's room in the fall
+lyrics: And the hills are waiting patient, and they carry me along
+[section outro]
+bars: 4

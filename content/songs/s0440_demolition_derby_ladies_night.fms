@@ -1,0 +1,45 @@
+# demolition derby ladies' night: batch N song
+# est 2:51
+id: s0440_demolition_derby_ladies_night
+title: Demolition Derby Ladies' Night
+artist: a104_corn_belt_revival
+year: 1986
+genre: heartland_rock
+mood: defiant, upbeat
+energy: 5
+tod: evening
+weather: any
+season: summer
+phase: any
+themes: humor, small_town, freedom
+vocal: group
+source: library
+bpm: 146
+style: hard-driving mid-80s heartland rock, crunchy guitars, pounding drums, fiery slide guitar, shouted male and female vocals, county fair energy
+seed: 44032
+form: intro verse chorus verse2 chorus solo chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 24
+lyrics: There's a grandstand full of cheering and a pit full of dust
+lyrics: there's a Buick with a number and a bumper full of rust
+lyrics: Mary Lou's got the helmet, she's got the keys in hand
+lyrics: she's driving like a tornado for the whole of the land
+[section chorus]
+bars: 8
+lyrics: Hit it, hit it, hit it hard
+lyrics: derby night, ladies' night, down in the yard
+lyrics: there's a fender in the air and a hubcap in the sun
+lyrics: and the last one rolling takes the crown
+[section verse2]
+bars: 24
+lyrics: The doors are painted red and the windows are all gone
+lyrics: she's got a pair of earmuffs and a cousin to hold on
+lyrics: the boys in the front row are quiet and they're scared
+lyrics: because Mary Lou's been practicing, and nobody's spared
+[section solo]
+bars: 16
+[section outro]
+bars: 4

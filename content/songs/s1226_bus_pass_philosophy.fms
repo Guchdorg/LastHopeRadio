@@ -1,0 +1,50 @@
+# bus pass philosophy: batch B03
+id: s1226_bus_pass_philosophy
+title: Bus Pass Philosophy
+artist: a209_kid_cumberland
+year: 1992
+genre: hiphop
+mood: wry, hopeful
+energy: 3
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: small_town, work, humor
+vocal: m
+bpm: 94
+style: early 1990s hip hop, funky bass loop, hard snare, scratched samples, young male rap, confident easy flow
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:53
+source: library
+seed: 58180
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Seven-ten bus and the window's cracked
+lyrics: Driver's got a smile and a cup of joe
+lyrics: Old lady's got a bag of tangerines
+lyrics: I watch the whole town come and go
+[section chorus]
+bars: 8
+lyrics: Bus pass philosophy, ride it all the way
+lyrics: Bus pass philosophy, learn something every day
+lyrics: Bus pass philosophy, you don't need a car
+lyrics: Just a ticket and a seat, and you'll go far
+[section verse2 < verse]
+lyrics: School kids in the back with a boom box
+lyrics: Man in a suit with a crossword
+lyrics: Girl with a guitar case on her knee
+lyrics: Everybody's heard, everybody's heard
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Yeah, I'm not rich, I'm just riding
+lyrics: Through the places that I know
+lyrics: Every stop is a little lesson
+lyrics: Every window's a free show
+[section outro]
+bars: 4

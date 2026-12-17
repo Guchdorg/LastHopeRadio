@@ -1,0 +1,48 @@
+# wash day in heaven: batch B16
+id: s1755_wash_day_in_heaven
+title: Wash Day in Heaven
+artist: a120_clinch_river_quartet
+year: 1968
+genre: bluegrass
+mood: hopeful, peaceful
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: faith, home, family
+vocal: group
+source: library
+bpm: 112
+style: bluegrass gospel, late 1960s, tight harmonies, banjo, acoustic guitar, upright bass, bright morning feel
+seed: 16600
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:51
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sheets are hanging on the line
+lyrics: Wind is blowing from the west
+lyrics: Mother's singing in the yard
+lyrics: Little ones are at their best
+[section chorus]
+bars: 8
+lyrics: Wash day in heaven, hallelujah
+lyrics: Sheets are white as the snow
+lyrics: Wash day in heaven, hallelujah
+lyrics: Where the clean waters flow
+[section verse2 < verse]
+lyrics: Pins are clicking on the rope
+lyrics: Soap is sweet upon the air
+lyrics: Angels folding up the linens
+lyrics: No more sorrow, no more care
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Hang my troubles on the line
+lyrics: Let the sunshine make them shine
+[section outro]
+bars: 4

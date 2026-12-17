@@ -1,0 +1,46 @@
+id: s0705_table_set_for_everyone
+title: Table Set for Everyone
+artist: a143_zion_hill_harmonizers
+year: 1962
+genre: gospel
+mood: hopeful, tender
+energy: 3
+tod: evening
+weather: any
+season: winter
+phase: any
+themes: faith, family
+vocal: group
+bpm: 96
+style: traditional gospel quartet, tight male harmonies, handclaps, upright bass, 1960s church recording, warm and steady swing
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:00
+source: library
+seed: 80101
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mama sets the extra plates tonight
+lyrics: you never know who's walking by in the cold
+lyrics: Daddy fed the stove to burn just right
+lyrics: there's room enough for neighbors young and old
+[section chorus]
+bars: 12
+lyrics: There's a table set for everyone
+lyrics: pull up a chair, come in from the cold
+lyrics: we'll get through this winter hand in hand
+lyrics: there's a table set for everyone
+[section verse2 < verse]
+lyrics: Grandpa says the blessing, long and slow
+lyrics: biscuits keep their warmth beneath the cloth
+lyrics: the little ones are giggling, row on row
+lyrics: and the Lord's in the steam above the broth
+[section bridge]
+bars: 8
+lyrics: Pull up another chair, Lord, we'll make it fit
+lyrics: squeeze in close, and let the Spirit sit
+[section outro]
+bars: 8
+

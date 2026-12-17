@@ -1,0 +1,44 @@
+# apples on the ground: batch Y
+id: s0878_apples_on_the_ground
+title: Apples on the Ground
+artist: a050_carter_lowell
+year: 1974
+genre: soft_rock
+mood: melancholy, tender
+energy: 2
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: loss, memory, nature
+vocal: m
+bpm: 78
+style: singer-songwriter soft rock, fingerpicked acoustic guitar, soft strings, brushed drums, gentle baritone, 1970s singer-songwriter soft rock, fingerpicked acoustic guitar, soft strings, gentle male vocal, wistful
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:04
+source: library
+seed: 82302
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Nobody picks the orchard now
+lyrics: The apples fall and the wasps come round
+lyrics: Grandpa's ladder leans on the old tree
+lyrics: Rusting where it was found
+[section chorus]
+bars: 8
+lyrics: Apples on the ground
+lyrics: Sweet and going brown
+lyrics: Nobody's left to pick them up
+lyrics: Nobody's around
+[section verse2 < verse]
+lyrics: I took one and bit it through
+lyrics: Still tasted like his hands
+lyrics: Sugar and a little bit of sorrow
+lyrics: Sweet in the way a memory stands
+[section solo]
+bars: 12
+[section outro]
+bars: 4

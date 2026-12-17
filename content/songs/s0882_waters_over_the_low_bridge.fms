@@ -1,0 +1,44 @@
+# waters over the low bridge: batch Y
+id: s0882_waters_over_the_low_bridge
+title: Waters Over the Low Bridge
+artist: a056_sparrow_hill_singers
+year: 1965
+genre: folk
+mood: tense, hopeful
+energy: 3
+tod: morning
+weather: storm
+season: spring
+phase: any
+themes: river, rain, small_town
+vocal: group
+bpm: 104
+style: traditional folk harmony, acoustic guitar, banjo, upright bass, unison group vocals, 1960s traditional folk harmony, acoustic guitar, banjo, upright bass, unison group vocals
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:04
+source: library
+seed: 82306
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Creek was up before the dawn
+lyrics: Over the low bridge by the mill
+lyrics: Schoolbus waiting on the far side
+lyrics: And the water rising still
+[section chorus]
+bars: 8
+lyrics: Waters over the low bridge
+lyrics: Walk the long way round
+lyrics: Waters over the low bridge
+lyrics: Hold your high ground
+[section verse2 < verse]
+lyrics: Farmer brought his tractor down
+lyrics: Pulled the bus across
+lyrics: Children waving from the windows
+lyrics: Nobody counting the loss
+[section solo]
+bars: 32
+[section outro]
+bars: 4

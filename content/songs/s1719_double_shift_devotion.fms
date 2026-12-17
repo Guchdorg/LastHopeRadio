@@ -1,0 +1,50 @@
+# double shift devotion: batch B15
+id: s1719_double_shift_devotion
+title: Double Shift Devotion
+artist: a223_rory_whitlock
+year: 1990
+genre: soul_rnb
+mood: upbeat, defiant
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, love
+vocal: m
+bpm: 104
+style: smooth early 90s new-jack soul, snapping drum machine, silky synth bass, warm male vocal, light harmony
+seed: 52033
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:04
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Two jobs and a bus pass
+lyrics: Dinner from a drive-thru tray
+lyrics: Clock says I'm running late, but
+lyrics: Love, I'm on my way
+[section chorus]
+bars: 8
+lyrics: Double shift devotion, I'm yours
+lyrics: Double shift devotion, close the doors
+lyrics: I'll work all night and I'll come see you
+lyrics: Double shift devotion, true
+[section verse2 < verse]
+lyrics: Stocking shelves at midnight
+lyrics: Washing dishes at eight
+lyrics: Dreaming of your window light
+lyrics: And I'll never be late
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Hold on, hold on
+lyrics: I'm coming home
+lyrics: Hold on, hold on
+lyrics: You're not alone
+[section outro]
+bars: 4

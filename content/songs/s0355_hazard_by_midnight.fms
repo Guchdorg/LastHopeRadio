@@ -1,0 +1,51 @@
+# hazard by midnight: batch L
+# est 2:52 (172s, 112 bars)
+id: s0355_hazard_by_midnight
+title: Hazard by Midnight
+artist: a122_rocky_branch_express
+year: 1989
+genre: bluegrass
+mood: upbeat, defiant
+energy: 5
+tod: night
+weather: any
+season: any
+phase: any
+themes: road, work, night
+vocal: group
+source: library
+bpm: 156
+style: fast newgrass, blazing banjo, mandolin, fiddle, upright bass, energetic group vocals, breakneck tempo, late 1980s
+seed: 7008
+form: intro verse chorus verse2 chorus solo verse3 chorus solo outro
+
+[section intro]
+bars: 16
+[section verse]
+bars: 8
+lyrics: Loaded up the truck with a ton of coal and a prayer
+lyrics: A hundred miles to Hazard and a clock that's counting down
+lyrics: There's a storm out on the ridge and a switchback in the air
+lyrics: And my brakes are smoking hot as I roll into the town
+[section chorus]
+bars: 8
+lyrics: Hazard by midnight, or I'm not coming home
+lyrics: Hazard by midnight, and I'm riding alone
+lyrics: Fast as a freight train, loud as a hound
+lyrics: Hazard by midnight, I'm Hazard bound
+[section verse2]
+bars: 8
+lyrics: Down Pine Mountain in the dark with a trailer full of load
+lyrics: Every curve a gamble and the road's a rattlesnake
+lyrics: Got a wife who's waiting up, and a baby on the way
+lyrics: And I'll be there by midnight, for my family's sake
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: The blinking caution signal, the bridge, the welcome sign
+lyrics: There's the city limits, and I'm thirty seconds late
+lyrics: I pull up to the gate with my heart a-pounding wild
+lyrics: And I'm home, I'm worn, and I'm smiling like a child
+[section outro]
+bars: 16

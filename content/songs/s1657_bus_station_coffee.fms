@@ -1,0 +1,50 @@
+# bus station coffee: batch B14
+id: s1657_bus_station_coffee
+title: Bus Station Coffee
+artist: a174_rowan_pell
+year: 1974
+genre: folk
+mood: melancholy, wry
+energy: 2
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: road, memory, night
+vocal: m
+source: library
+bpm: 92
+style: 1970s folk, fingerpicked acoustic guitar, harmonica, earnest male vocal, coffeehouse warmth, soft and rainy
+seed: 71795
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Seven cents more for cream
+lyrics: The waitress knows my name
+lyrics: Rain on the tin awning
+lyrics: Greyhound's hours late again
+[section chorus]
+bars: 8
+lyrics: Bus station coffee, black and thin
+lyrics: Bus station coffee, let me in
+lyrics: Where nobody asks where I came from
+lyrics: Or where I'm going from here
+[section verse2 < verse]
+lyrics: A soldier sleeps on his duffel bag
+lyrics: A girl writes on her knee
+lyrics: A baby cries in the corner stall
+lyrics: And the clock won't let us be
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: I've missed the last one twice now
+lyrics: I may as well stay put
+lyrics: The cup is warm between my hands
+lyrics: And that's enough to hold
+[section outro]
+bars: 8

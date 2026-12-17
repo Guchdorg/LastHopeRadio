@@ -1,0 +1,53 @@
+# the one that got away grew: batch N song
+# est 3:08
+id: s0421_the_one_that_got_away_grew
+title: The One That Got Away Grew
+artist: a046_gentle_weather
+year: 1976
+genre: soft_rock
+mood: wry, peaceful
+energy: 2
+tod: day
+weather: any
+season: any
+phase: any
+themes: humor, nature, family
+vocal: group
+source: library
+bpm: 92
+style: laid-back 70s soft rock, fingerpicked acoustic guitar, mellow electric piano, light bass, soft brush drums, relaxed close male harmonies
+seed: 42113
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Granddad's got a story about a bass by the dam
+lyrics: he says it was as long as a boat and as stubborn as a ram
+lyrics: he fought it with a bamboo pole from noon until the dark
+lyrics: and it snapped the line and left
+lyrics: him with a story and a spark
+[section chorus]
+bars: 8
+lyrics: The one that got away grew
+lyrics: every time he tells it new
+lyrics: it was twenty pounds in June
+lyrics: it was forty by the moon
+lyrics: the one that got away grew
+[section verse2]
+bars: 8
+lyrics: We were seven, we sat down by the cooler in the shade
+lyrics: and we listened to him tell it, and we weren't afraid
+lyrics: he'd spread his arms as wide as the barn door he sat in
+lyrics: and we'd gasp on the cue, and he'd begin it again
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: Now he's gone, and I'm down at the water by myself
+lyrics: I put a worm on the hook and I think of him and I felt
+lyrics: a tug that I swear shook the whole summer sky
+lyrics: and I told that one at supper, and it grew, and so did I
+[section outro]
+bars: 4

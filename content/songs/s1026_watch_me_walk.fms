@@ -1,0 +1,50 @@
+# watch me walk: batch AC
+id: s1026_watch_me_walk
+title: Watch Me Walk
+artist: a213_dee_dee_calhoun
+year: 1990
+genre: country
+mood: defiant, upbeat
+energy: 4
+tod: day, evening
+weather: clear
+season: spring
+phase: any
+themes: freedom, humor
+vocal: f
+bpm: 128
+style: early 1990s honky-tonk country, sassy uptempo, twangy telecaster, honky-tonk piano, fiddle, shuffle drums, sassy female vocal, strutting honky-tonk shuffle, bright telecaster, hand claps, confident vocal, 1990s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:52
+source: library
+seed: 68182
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: You said I'd never make it on my own
+lyrics: You said I'd come crawling to the phone
+lyrics: Well I've got a bus fare and a brand new plan
+lyrics: And I'm sorry, honey, that you don't understand
+[section chorus]
+bars: 8
+lyrics: Watch me walk, watch me walk
+lyrics: Right out the door, no more talk
+lyrics: Chin up high and my heels clicking loud
+lyrics: Watch me walk, I'm leaving proud
+[section verse2 < verse]
+lyrics: You laughed when I said I'd learn to drive
+lyrics: Now I'm the one who's feeling alive
+lyrics: I got a job and I got a key
+lyrics: And the only thing missing is you, not me
+[section solo]
+bars: 36
+[section bridge]
+bars: 8
+lyrics: Don't wave goodbye from the window pane
+lyrics: I won't turn back around again
+lyrics: The road is long and the sky is wide
+lyrics: And I'm walking out with my pride
+[section outro]
+bars: 4

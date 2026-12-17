@@ -1,0 +1,48 @@
+# slow road home to you: batch AD love ballads
+id: s1048_slow_road_home_to_you
+title: Slow Road Home to You
+artist: a216_wade_ellison
+year: 1987
+genre: soul_rnb
+mood: hopeful, tender
+energy: 2
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: love, road
+vocal: m
+bpm: 72
+style: early 1980s smooth piano ballad, warm tender male vocal, soft strings, gentle electric piano, slow and sincere, late 1980s, a touch more polished
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:07
+source: library
+seed: 41014
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The dashboard lights are glowing low
+lyrics: The highway hums along
+lyrics: I've got a quarter tank of gas
+lyrics: And a heart that's mostly strong
+[section chorus]
+bars: 8
+lyrics: It's a slow road home to you
+lyrics: But I'll take every mile
+lyrics: It's a slow road home to you
+lyrics: Worth the wait and worth the while
+[section verse2 < verse]
+lyrics: Past the water tower and the church
+lyrics: Past the field of corn
+lyrics: I swear I'm getting closer now
+lyrics: Than I have ever been before
+[section bridge]
+bars: 8
+lyrics: If I'm late, don't give up on me
+lyrics: Keep the kettle warm
+lyrics: I'll be there when the morning comes
+lyrics: Safe from every storm
+[section outro]
+bars: 4

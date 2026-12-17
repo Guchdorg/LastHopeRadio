@@ -1,0 +1,49 @@
+# coffee cup cathedral: batch T
+id: s0696_coffee_cup_cathedral
+title: Coffee Cup Cathedral
+artist: a101_maggie_delaney
+year: 1989
+genre: heartland_rock
+mood: upbeat, tender
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: small_town, friends, night
+vocal: f
+bpm: 122
+seed: 70042
+source: library
+style: female-led heartland rock, driving electric guitar, piano, big drums, tough warm vocal, 1989 production, rousing singalong
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:53
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Chrome and red vinyl and the pie's in the case
+lyrics: Waitress calls me hon with a smile on her face
+lyrics: Truckers by the window and the rain on the glass
+lyrics: Nobody's in a hurry, let the midnight pass
+[section chorus]
+bars: 8
+lyrics: Coffee cup cathedral, light the candle of the grill
+lyrics: Coffee cup cathedral, there's a seat for you still
+lyrics: Pour me one more and I'll say a little prayer
+lyrics: Coffee cup cathedral, everybody's there
+[section verse2]
+bars: 8
+lyrics: Cook's got a radio low on the shelf
+lyrics: Sailor tells a story that he tells himself
+lyrics: Kids from the high school with a milkshake to share
+lyrics: Old man at the counter with his thinning gray hair
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Somebody's leaving, somebody's here
+lyrics: Everyone's welcome when the road is near
+[section outro]
+bars: 8

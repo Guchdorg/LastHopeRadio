@@ -1,0 +1,50 @@
+# hands that worked all week: est 3:22
+id: s0227_hands_that_worked_all_week
+title: Hands That Worked All Week
+artist: a147_faith_ann_corley
+year: 1991
+genre: gospel
+mood: hopeful, tender
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: faith, work, hope
+vocal: f
+bpm: 90
+style: early 90s contemporary gospel, rich Hammond organ, gospel piano, tight drums, warm bass, powerful soulful female vocal, choir backing, uplifting
+seed: 18444
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sunday morning, pews are full of folks in their best
+lyrics: hands are folded softly, hands that never rest
+lyrics: I see the calluses and cracks, I see the scars of toil
+lyrics: and I know the grace that comes from honest soil
+[section chorus]
+bars: 8
+lyrics: Lift your hands that worked all week
+lyrics: lift them high, and let your spirit speak
+lyrics: there's a rest for the weary, a peace for the tired
+lyrics: and a joy that can't be hired
+[section verse2]
+bars: 8
+lyrics: There's a farmer by the window with a farmer's heavy hands
+lyrics: there's a nurse in the third row who understands
+lyrics: there's a boy who loads the trucks and a girl who sews
+lyrics: and we lift them to the Lord, and the Spirit flows
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Oh, the Lord is no stranger to a day of work
+lyrics: he built the world, and he did not shirk
+lyrics: he knows the weight that you carry in your hands
+lyrics: and he lifts it, and he understands
+[section outro]
+bars: 8

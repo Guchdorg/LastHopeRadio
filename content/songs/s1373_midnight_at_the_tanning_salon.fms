@@ -1,0 +1,43 @@
+# midnight at the tanning salon: est 2:40
+id: s1373_midnight_at_the_tanning_salon
+title: Midnight at the Tanning Salon
+artist: a181_moxie_rae
+year: 1991
+genre: pop80s
+mood: upbeat, wry
+energy: 4
+tod: night
+weather: any
+season: summer
+phase: any
+themes: humor, night, friends
+vocal: f
+source: library
+bpm: 120
+style: pop dance, hip drum machine, bright synth hooks, sassy female vocal, polished late-80s production, pop dance, hip drum machine, bright synth hooks, sassy female vocal, early 90s
+seed: 29369
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Bright blue bulbs and a glowing tube
+lyrics: Magazine rack and a perfume cube
+lyrics: Two in the morning, my skin's not tan
+lyrics: But I'm here for the music and the glow
+[section chorus]
+bars: 8
+lyrics: Midnight at the tanning salon
+lyrics: Everybody's glowing, everybody's on
+lyrics: Midnight at the tanning salon
+lyrics: Dance it off till the break of dawn
+[section verse2 < verse]
+lyrics: Receptionist hums to a tape deck song
+lyrics: Girlfriends giggling, it can't be wrong
+lyrics: We don't need the sun to shine
+lyrics: We've got a bulb and a good time
+[section solo]
+bars: 32
+[section outro]
+bars: 4

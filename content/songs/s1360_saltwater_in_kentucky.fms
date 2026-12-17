@@ -1,0 +1,43 @@
+# saltwater in kentucky: est 3:24
+id: s1360_saltwater_in_kentucky
+title: Saltwater in Kentucky
+artist: a039_burnt_orange_sky
+year: 1973
+genre: classic_rock
+mood: melancholy, peaceful
+energy: 2
+tod: evening
+weather: any
+season: summer
+phase: any
+themes: memory, nature, freedom
+vocal: group
+source: library
+bpm: 80
+style: laid-back southern rock, slide guitar, electric piano, loose drums, easy male group vocal, laid-back southern rock, slide guitar, electric piano, wistful male vocal, 1970s, lazy
+seed: 51632
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Brought a seashell home from a trip down south
+lyrics: Held it to my ear, heard the ocean's mouth
+lyrics: Now I'm in the hills with a blue shell
+lyrics: Telling all my neighbors what the tides can tell
+[section chorus]
+bars: 8
+lyrics: There's saltwater in Kentucky tonight
+lyrics: In a shell on a sill, in the lamplight
+lyrics: Close your eyes and you can hear it break
+lyrics: Thousand miles from the shore, but it's awake
+[section verse2 < verse]
+lyrics: My daughter says it's a pretty lie
+lyrics: The sea's too far and the hills too high
+lyrics: She holds it close when nights run long
+lyrics: And hums to sleep with the ocean's song
+[section solo]
+bars: 20
+[section outro]
+bars: 4

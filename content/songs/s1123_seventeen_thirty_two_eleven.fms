@@ -1,0 +1,50 @@
+# seventeen, thirty-two, eleven: est 2:57
+id: s1123_seventeen_thirty_two_eleven
+title: Seventeen, Thirty-Two, Eleven
+artist: a180_kyle_brandon
+year: 1989
+genre: pop80s
+mood: hopeful, upbeat
+energy: 3
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: love, memory
+vocal: m
+source: library
+bpm: 108
+style: teen-idol pop, glossy synth pads, drum machine, sparkling guitar riff, smooth male vocal, late 1980s teen-idol pop, glossy synth pads, drum machine, sparkling guitar riff, smooth male vocal, bright and bouncy
+seed: 69103
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Seventeen, thirty-two, eleven turns
+lyrics: You spin the dial and my heart burns
+lyrics: You smile at me in the hallway rush
+lyrics: And I forget my own name in the crush
+[section chorus]
+bars: 8
+lyrics: Combination, tell me yours
+lyrics: Open up the door to something more
+lyrics: Combination, one two three
+lyrics: Maybe you could open up to me
+[section verse2 < verse]
+lyrics: I wrote a note and I folded it small
+lyrics: Slipped it in the slot, down the hall
+lyrics: It said hey, and it said what's your name
+lyrics: It was the bravest thing I ever came
+[section bridge]
+bars: 8
+lyrics: Bell's gonna ring, I've got to go
+lyrics: But tomorrow I'll be here, and so
+lyrics: If the number's wrong, I'll try again
+lyrics: Seventeen, thirty-two, and then
+[section solo]
+bars: 24
+[section outro]
+bars: 4

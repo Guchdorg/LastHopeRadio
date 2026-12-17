@@ -1,0 +1,44 @@
+# the miller's third daughter: batch B02
+id: s1156_the_millers_third_daughter
+title: The Miller's Third Daughter
+artist: a173_hattie_combs
+year: 1968
+genre: folk
+mood: melancholy, tender
+energy: 1
+tod: evening
+weather: fog
+season: fall
+phase: any
+themes: family, river, memory
+vocal: f
+source: library
+bpm: 72
+style: Appalachian folk, solo banjo, unaccompanied ballad feel, clear unadorned female voice, mountain tone, slow and haunting
+seed: 96092
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:53
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The miller had three daughters
+lyrics: The oldest married well
+lyrics: The second kept the wheel house
+lyrics: The third one rang the bell
+[section chorus]
+bars: 8
+lyrics: Oh the water turns the wheel
+lyrics: And the wheel turns the stone
+lyrics: And the third one sang by the millrace
+lyrics: All night long alone
+[section verse2 < verse]
+lyrics: She sang for the ones who left her
+lyrics: She sang for the ones who stayed
+lyrics: She sang till the flour was golden
+lyrics: And the whole valley was made
+[section solo]
+bars: 4
+[section outro]
+bars: 4

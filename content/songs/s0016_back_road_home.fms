@@ -1,0 +1,50 @@
+# back road home: batch A
+id: s0016_back_road_home
+title: Back Road Home
+artist: a016_gentry_vance
+year: 1989
+genre: country
+mood: hopeful, tender
+energy: 3
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: road, home, memory
+vocal: m
+bpm: 86
+seed: 16321
+source: library
+style: new country, clean electric guitar, pedal steel, crisp drums, smooth male vocal, late 1980s polish, warm mid-tempo
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:58
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Interstate was faster but I couldn't face the lights
+lyrics: I took the exit past the feed store, past the church
+lyrics: there's a gas pump that's been broken since I was ten
+lyrics: and the creek that used to pull me from the dirt
+[section chorus]
+bars: 8
+lyrics: I'm taking the back road home, with the windows rolled down
+lyrics: past the cattle and the cornfields at the edge of town
+lyrics: I don't care how long it takes, I'm in no kind of hurry
+lyrics: I'm taking the back road home
+[section verse2 < verse]
+lyrics: Every mailbox has a name that I could say in my sleep
+lyrics: every porch has someone waving as I pass
+lyrics: I can almost hear my mother call me in for supper time
+lyrics: and the dust behind my truck is gold and slow
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: They say you can't go home again, they never took this road
+lyrics: where the headlights find the faces that you knew
+lyrics: and the people at the table pull another chair around
+lyrics: as if I'd only left an hour ago
+[section outro]
+bars: 4

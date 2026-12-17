@@ -1,0 +1,44 @@
+# broke down in harlan: batch AA
+id: s0952_broke_down_in_harlan
+title: Broke Down in Harlan
+artist: a162_black_ash_highway
+year: 1975
+genre: classic_rock
+mood: wry, defiant
+energy: 5
+tod: night
+weather: storm
+season: summer
+phase: any
+themes: road, humor, work
+vocal: group
+bpm: 132
+style: 1970s hard rock, fast boogie riff, pounding drums, screaming guitar, gritty
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:54
+source: library
+seed: 82376
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Radiator hissing, thunder rolls
+lyrics: Forty miles from nowhere, full of holes
+lyrics: Truck stop sign says open all night
+lyrics: Pocket's got a dime, no fight
+[section chorus]
+bars: 8
+lyrics: Broke down in Harlan, rain on the glass
+lyrics: Broke down in Harlan, let it pass
+lyrics: Gonna fix it with a wrench and a prayer
+lyrics: Broke down in Harlan, nowhere
+[section verse2 < verse]
+lyrics: Waitress brings me coffee black
+lyrics: Says the mechanic's coming back
+lyrics: I'll tell the band to wait a bit
+lyrics: Hell, we'll play for gas and grit
+[section solo]
+bars: 48
+[section outro]
+bars: 4

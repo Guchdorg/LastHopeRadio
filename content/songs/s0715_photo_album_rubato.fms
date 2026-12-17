@@ -1,0 +1,30 @@
+id: s0715_photo_album_rubato
+title: Photo Album Rubato
+artist: a132_the_harlan_beaumont_trio
+year: 1963
+genre: jazz_lounge
+mood: tender, peaceful
+energy: 1
+tod: night
+weather: any
+season: any
+phase: any
+themes: memory, family
+vocal: none
+bpm: 60
+style: cool jazz piano trio, gentle piano, upright bass, soft brushed drums, slow rubato ballad, nostalgic and intimate, 1960s late-night recording
+form: intro theme theme2 bridge theme outro
+# est 2:56
+source: library
+seed: 80631
+
+[section intro]
+bars: 4
+[section theme]
+bars: 8
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 8
+

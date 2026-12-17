@@ -1,0 +1,49 @@
+# deer stand sunrise: est 2:51
+id: s0366_deer_stand_sunrise
+title: Deer Stand Sunrise
+artist: a020_jimmy_ray_stallworth
+year: 1978
+genre: country
+mood: tender, peaceful
+energy: 2
+tod: morning
+weather: cold
+season: fall
+phase: any
+themes: family, nature, memory
+vocal: m
+source: library
+bpm: 84
+style: country soul, warm electric piano, steel guitar, mid-tempo drums, husky male vocal, 1970s, unhurried and reverent, steady backbeat
+seed: 36603
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Four o'clock, the truck door's cold beneath my glove
+lyrics: Dad's thermos on the dash and the heater barely up
+lyrics: We climb the rungs in darkness to a plywood seat in the oak
+lyrics: And he puts a finger to his lips before I even spoke
+[section chorus]
+bars: 8
+lyrics: Hush now, son, the woods are waking up
+lyrics: Frost is on the leaves and the light is coming slow
+lyrics: I never saw a buck that day, I never fired a shot
+lyrics: But I'd trade a hundred trophies for the quiet that we got
+[section verse2 < verse]
+lyrics: A doe stepped from the hollow, her breath hung in the air
+lyrics: A squirrel cracked a hickory nut, the only sound out there
+lyrics: Dad squeezed my knee, he wasn't there to kill
+lyrics: He was there to sit beside me while the world stood still
+[section solo]
+bars: 4
+[section bridge]
+bars: 8
+lyrics: The old stand's rotted through, and his knees are slow
+lyrics: So we park out by the fence where the morning light can show
+lyrics: He whispers in the dark just like he did when I was ten
+lyrics: Hush now, son, here comes the sun again
+[section outro]
+bars: 4

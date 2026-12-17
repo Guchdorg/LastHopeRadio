@@ -1,0 +1,56 @@
+# half the crop is yours: est 3:08
+id: s0185_half_the_crop_is_yours
+title: Half the Crop Is Yours
+artist: a008_birdie_and_roy_lyle
+year: 1974
+genre: country
+mood: upbeat, tender
+energy: 3
+tod: day
+weather: any
+season: summer
+phase: any
+themes: work, love, family
+vocal: duet
+bpm: 112
+style: 1970s country duet, bright telecaster twang, steel guitar, shuffle drums, male and female trading verses, warm harmonies
+seed: 18402
+form: intro verse chorus verse2 chorus solo bridge verse3 chorus chorus outro
+source: library
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: He plants the corn in April, I plant the garden rows
+lyrics: he fixes what the tractor breaks, I fix what nobody knows
+lyrics: he's up before the rooster, I'm up before the sun
+lyrics: and we meet at the pump at six, with the day half done
+[section chorus]
+bars: 8
+lyrics: Half the crop is yours, half the crop is mine
+lyrics: half the dirt beneath my nails is the dirt beneath your nine
+lyrics: if hail hits in August or the price comes in low
+lyrics: we split the loss like we split the load, you know
+[section verse2]
+bars: 8
+lyrics: She keeps the ledger on her lap and counts it twice for luck
+lyrics: I keep the combine going on baling wire and pluck
+lyrics: I said, hon, it's a bad year, and she said, so was the last
+lyrics: and we're still here with a mortgage and a past
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Eighteen years of bean rows, eighteen years of rain
+lyrics: a boy off at the college, a girl on the Greyhound train
+lyrics: and the land don't ask what we've got left
+lyrics: it only asks us to show up, and we've shown up yet
+[section verse3]
+bars: 8
+lyrics: When the first ear's ripe and sweet we'll eat it off the cob
+lyrics: she'll say I never mended the fence, I'll say that's my job
+lyrics: and we'll sit on the tailgate while the field goes gold
+lyrics: and be rich in the ways that can't be sold
+[section outro]
+bars: 8

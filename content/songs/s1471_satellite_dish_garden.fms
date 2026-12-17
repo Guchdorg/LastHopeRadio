@@ -1,0 +1,48 @@
+# satellite dish garden: batch B09
+id: s1471_satellite_dish_garden
+title: Satellite Dish Garden
+artist: a201_plastic_meridian
+year: 1983
+genre: new_wave
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: humor, home, hope
+vocal: group
+source: library
+bpm: 126
+style: new wave pop, angular guitar, buzzing synth, electronic drums, quirky vocal, 1980s, bright and jittery
+seed: 14474
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Neighbor poured a concrete slab
+lyrics: Mounted up a giant dish
+lyrics: Pointed at the empty sky
+lyrics: Hoping for a single wish
+[section chorus]
+bars: 8
+lyrics: Satellite dish garden, grow a show
+lyrics: Satellite dish garden, row on row
+lyrics: Channels bloom in the midday sun
+lyrics: Satellite dish garden, everyone
+[section verse2 < verse]
+lyrics: Rabbits hide beneath the rim
+lyrics: Birdbath sits inside the bowl
+lyrics: Tulips round the bolted base
+lyrics: Reception good, a little cold
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Tune it left and tune it right
+lyrics: Catch a signal from the light
+[section outro]
+bars: 8

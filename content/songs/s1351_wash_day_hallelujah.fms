@@ -1,0 +1,48 @@
+# wash day hallelujah: batch B06
+id: s1351_wash_day_hallelujah
+title: Wash Day Hallelujah
+artist: a212_sister_lorraine_tibbs
+year: 1984
+genre: gospel
+mood: upbeat, hopeful
+energy: 4
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: faith, home, family
+vocal: f
+source: library
+bpm: 112
+style: gospel soul, hammond organ, tambourine, choir backing, soaring female vocal, 1980s, joyful and clapping
+seed: 54458
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sheets on the line in the morning breeze
+lyrics: Hear the wind sing through the trees
+lyrics: Clothespins clapping like a choir
+lyrics: Pinned up pure as a holy fire
+[section chorus]
+bars: 8
+lyrics: Wash day hallelujah, hang it on the line
+lyrics: Wash day hallelujah, the Lord is mine
+lyrics: Every little shirt is a sail of grace
+lyrics: Wash day hallelujah, I'm in my place
+[section verse2 < verse]
+lyrics: Tubs in the yard and the soap is sweet
+lyrics: Children running in their bare feet
+lyrics: Scrub the sorrow, rinse the pain
+lyrics: Hang it in the sunshine, start again
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Clean, clean, clean as a bell
+lyrics: Washed in the water and all is well
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# cold coffee, warm goodbye: batch AC
+id: s1037_cold_coffee_warm_goodbye
+title: Cold Coffee, Warm Goodbye
+artist: a215_ginny_lou_hatcher
+year: 1990
+genre: country
+mood: melancholy, defiant
+energy: 3
+tod: morning
+weather: cold
+season: winter
+phase: any
+themes: home, loss
+vocal: f
+bpm: 90
+style: early 1990s neo-traditional country, fiddle, pedal steel, acoustic guitar, upright bass, clear twangy female vocal, mid-tempo neo-traditional country, weeping steel, acoustic guitar, soft fiddle, steady vocal, 1990s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:51
+source: library
+seed: 68259
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sat at the table with the cold coffee
+lyrics: Watched him lace his boots without looking at me
+lyrics: Twelve years of silence on a Sunday morning
+lyrics: I said I'd had enough that day
+[section chorus]
+bars: 8
+lyrics: Cold coffee, warm goodbye
+lyrics: I'm not even going to cry
+lyrics: Pour it out and walk away
+lyrics: Cold coffee, I'm okay
+[section verse2 < verse]
+lyrics: He asked me where I'd gone to stay
+lyrics: I said my sister's, just for a day
+lyrics: And then the day became a year
+lyrics: And the year became my own career
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Don't send flowers, don't send a note
+lyrics: I've got a bus ticket and a warm wool coat
+lyrics: A little room in a little town
+lyrics: And my feet on solid ground
+[section outro]
+bars: 4

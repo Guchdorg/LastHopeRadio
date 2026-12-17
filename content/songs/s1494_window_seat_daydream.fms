@@ -1,0 +1,50 @@
+# window seat daydream: batch B10
+id: s1494_window_seat_daydream
+title: Window Seat Daydream
+artist: a046_gentle_weather
+year: 1977
+genre: soft_rock
+mood: peaceful, hopeful
+energy: 2
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: road, freedom
+vocal: group
+source: library
+bpm: 90
+style: 1970s breezy soft rock, acoustic guitars, flute, soft bass, sweet harmony vocals, easy and floating
+seed: 53592
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:01
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Bus is rolling through the hay
+lyrics: Fields are green and gold
+lyrics: I rest my head against the glass
+lyrics: Dreaming of stories untold
+[section chorus]
+bars: 8
+lyrics: Window seat daydream
+lyrics: Carry me away
+lyrics: Window seat daydream
+lyrics: Don't end today
+[section verse2 < verse]
+lyrics: Barn roofs painted with a name
+lyrics: Cows that never look up
+lyrics: A boy waves from a fence post
+lyrics: A dog runs, a half-grown pup
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Nowhere that I have to be
+lyrics: Nothing that I have to do
+lyrics: Just the hum of the road
+lyrics: And a quiet, endless view
+[section outro]
+bars: 8

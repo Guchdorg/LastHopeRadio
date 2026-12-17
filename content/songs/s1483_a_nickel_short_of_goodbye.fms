@@ -1,0 +1,50 @@
+# a nickel short of goodbye: batch B10
+id: s1483_a_nickel_short_of_goodbye
+title: A Nickel Short of Goodbye
+artist: a152_hazel_brightwell
+year: 1966
+genre: country
+mood: melancholy, wry
+energy: 2
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: love, loss
+vocal: f
+source: library
+bpm: 96
+style: 1960s honky-tonk country, weeping steel guitar, upright bass, brushed snare, high lonesome female vocal, slow shuffle
+seed: 33112
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Standing at the pay phone in the rain
+lyrics: Digging through my purse again
+lyrics: Two dimes, a button, and a stamp
+lyrics: Not enough to call you, friend
+[section chorus]
+bars: 8
+lyrics: A nickel short of goodbye
+lyrics: A nickel short of your voice
+lyrics: A nickel short of goodbye
+lyrics: Guess I never had a choice
+[section verse2 < verse]
+lyrics: The operator says to try again
+lyrics: I say there's nothing left to try
+lyrics: The coins fall through, the line goes dead
+lyrics: Even the weather won't reply
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Maybe it's better this way
+lyrics: Some words don't need to be heard
+lyrics: But I'd have paid a dollar
+lyrics: Just to say a single word
+[section outro]
+bars: 4

@@ -1,0 +1,53 @@
+# pollen count: est 2:58
+id: s0402_pollen_count
+title: Pollen Count
+artist: a130_angular_sunday
+year: 1986
+genre: new_wave
+mood: wry, upbeat
+energy: 4
+tod: morning, day
+weather: clear
+season: spring
+phase: any
+themes: humor, nature, love
+vocal: m
+source: library
+bpm: 140
+style: jangly new wave, bright guitar, bubbling synth, danceable drums, earnest male vocal, mid 1980s, nervous and bouncy, quirky handclaps
+seed: 40233
+form: intro verse chorus verse2 chorus solo bridge chorus chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Yellow dust on the windshield, yellow dust on the cat
+lyrics: yellow dust in my coffee, and I'm sneezing where I sat
+lyrics: radio says it's record high, the highest on the scale
+lyrics: And I'm sweet on a girl who sells the flowers by the pail
+lyrics: she's a florist at the corner, I'm allergic to it all
+lyrics: but I keep on walking by her door, and I keep on in the haul
+[section chorus]
+bars: 8
+lyrics: Pollen count, pollen count, tell me what it is
+lyrics: ah, ah, ah, choo, I think I'm in love
+lyrics: pollen count, pollen count, higher than my pulse
+lyrics: ah, ah, ah, choo, and I can't stop
+[section verse2 < verse]
+lyrics: Red nose, watery eyes, a handkerchief in hand
+lyrics: I wave across the window, and she waves, and it's grand
+lyrics: she says, you ought to see a doctor, and I say, I'll be fine
+lyrics: She hands me out a daisy, and I sneeze, and she says, mine
+lyrics: Birch and oak and ragweed in a swirl above the street
+lyrics: The only thing that's bothering me is the way she's sweet
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Doctor, doctor, give me something strong
+lyrics: I can't love a girl if I can't get along
+lyrics: With the thing that makes the meadow and the garden grow
+lyrics: but she's worth every sneeze, so just let me be
+[section outro]
+bars: 8

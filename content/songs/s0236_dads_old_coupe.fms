@@ -1,0 +1,55 @@
+# dad's old coupe: est 2:58
+id: s0236_dads_old_coupe
+title: Dad's Old Coupe
+artist: a029_dirk_maloney
+year: 1982
+genre: classic_rock
+mood: melancholy, defiant
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: family, road
+vocal: m
+bpm: 118
+seed: 31416
+source: library
+style: arena rock, crunchy guitars, synth pads, punchy drums, belting male vocal, early 80s big production, anthemic and wistful
+form: intro verse prechorus chorus verse2 prechorus chorus solo bridge chorus outro
+# est 2:58
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: It's sitting in the garage with a tarp across its back
+lyrics: Eleven years of dust and a tire gone flat
+lyrics: Daddy never drove it much, he said it was for Sundays
+lyrics: Then the Sundays ran together and the years went by
+[section prechorus]
+bars: 4
+lyrics: I turned the key, it coughed twice
+lyrics: Then it caught
+[section chorus]
+bars: 8
+lyrics: Dad's old coupe, it still runs true
+lyrics: It's got his smell in the seats and his sunglasses too
+lyrics: I'm not the man he was, but I'm gripping the wheel
+lyrics: And I'll drive it down the highway till I learn how he feels
+[section verse2]
+bars: 8
+lyrics: A ticket stub in the visor from a ballgame in the fall
+lyrics: A pack of gum, a pencil stub, a lucky silver nail
+lyrics: A tape in the deck that he must have loved a lot
+lyrics: It's playing something old and loud, and I don't hit stop
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: I'm not gonna sell it, I'm not gonna sit
+lyrics: I'm gonna feed it gasoline and let it do its bit
+lyrics: Roll the windows down and let the whole road go by
+lyrics: With the old man in the passenger seat, singing to the sky
+[section outro]
+bars: 8

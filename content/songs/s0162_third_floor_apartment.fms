@@ -1,0 +1,49 @@
+# third floor apartment: est 2:55
+id: s0162_third_floor_apartment
+title: Third Floor Apartment
+artist: a089_dim_hallway
+year: 1988
+genre: alt_rock
+mood: melancholy, wry
+energy: 3
+tod: night
+weather: rain
+season: any
+phase: any
+themes: night, rain, home
+vocal: group
+source: library
+bpm: 104
+style: late 80s moody indie rock, reverb-drenched guitar, steady drums, hushed male vocal, brooding melodic bass, rainy-night atmosphere
+seed: 16218
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Rain on the fire escape, tapping out a beat
+lyrics: radiator knocking at the foot of the street
+lyrics: two chairs and a lamp and a plant that won't die
+lyrics: and the neighbor's piano playing someone's lullaby
+[section verse2 < verse]
+lyrics: The lights in the window across the way
+lyrics: someone's cooking dinner for a Wednesday
+lyrics: I wave at their shadow, they don't wave back
+lyrics: but I like knowing there's a house on that track
+[section chorus]
+bars: 8
+lyrics: Third floor apartment, nobody's home
+lyrics: third floor apartment, I'm all alone
+lyrics: but the rain is a friend and the pipes are a song
+lyrics: and I'm living here, I'm getting along
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Steam on the glass, a name that I wrote
+lyrics: it fades like a thought and a half-sung note
+lyrics: the kettle's on and the night is long
+lyrics: and somebody hums my favorite song
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+id: s0744_fever_watch_blues
+title: Fever Watch Blues
+artist: a108_mama_odessa_wray
+year: 1970
+genre: blues
+mood: tender, melancholy
+energy: 2
+tod: night
+weather: any
+season: winter
+phase: any
+themes: family, love
+vocal: f
+bpm: 66
+style: slow chicago blues, electric guitar, soft piano, shuffling brushed drums, deep soulful female vocal, 1970s, late-night and aching
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:09
+source: library
+seed: 82168
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Baby's got a fever, two o'clock at night
+lyrics: I've got a wet rag and a basin of water, cold
+lyrics: I hum the old low song that makes it right
+lyrics: I rock him in my arms, and I hold
+[section chorus]
+bars: 8
+lyrics: On the fever watch, the fever watch
+lyrics: I won't sleep, I won't rest, till morning breaks
+lyrics: it's a long, long night, but I'm holding on
+lyrics: I'm on the fever watch, for love's sake
+[section verse2 < verse]
+lyrics: The doctor's twenty miles, and the road's all snow
+lyrics: so we do the things our mothers did before
+lyrics: tea and honey and a prayer, soft and low
+lyrics: and I keep the kitchen lamp lit by the door
+[section solo]
+bars: 4
+[section outro]
+bars: 4
+

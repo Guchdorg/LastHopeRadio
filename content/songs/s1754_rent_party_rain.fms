@@ -1,0 +1,48 @@
+# rent party rain: batch B16
+id: s1754_rent_party_rain
+title: Rent Party Rain
+artist: a108_mama_odessa_wray
+year: 1971
+genre: blues
+mood: melancholy, defiant
+energy: 2
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: home, friends, night
+vocal: f
+source: library
+bpm: 76
+style: slow chicago blues, early 1970s, electric guitar, piano, shuffling drums, commanding female vocal
+seed: 20394
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:22
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rain is coming down on the Chicago street
+lyrics: Landlord's coming Friday for the due
+lyrics: So we filled the house with music
+lyrics: Dollar at the door will do
+[section chorus]
+bars: 8
+lyrics: Rent party rain, come on in
+lyrics: Pay what you can, let the night begin
+lyrics: Rent party rain, dance with me
+lyrics: Paying for the roof with melody
+[section verse2 < verse]
+lyrics: Auntie's got a pot of greens
+lyrics: Cousin plays piano by the door
+lyrics: Neighbors bring a dish and a dollar
+lyrics: Never seen the house so warm before
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: We'll stay up till the break of day
+lyrics: Rain can't wash this love away
+[section outro]
+bars: 4

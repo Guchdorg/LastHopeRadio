@@ -1,0 +1,49 @@
+# sodium streetlight sunburn: batch R
+id: s0593_sodium_streetlight_sunburn
+title: Sodium Streetlight Sunburn
+artist: a125_vera_lux
+year: 1984
+genre: new_wave
+mood: tender, wry
+energy: 3
+tod: evening, night
+weather: hot
+season: summer
+phase: any
+themes: night, love, memory
+vocal: f
+bpm: 118
+seed: 59549
+source: library
+style: stylish new wave, pulsing synthesizer, drum machine, staccato guitar, cool female vocal, mid 80s, neon glow
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:59
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Orange lamp on the pavement and the heat won't break
+lyrics: Your collar's open and your car is warm
+lyrics: I count the moths and the lines that you make
+lyrics: Sun is gone but the burn won't harm
+[section chorus]
+bars: 16
+lyrics: Sunburn in the streetlight
+lyrics: Sunburn after dark
+lyrics: Sunburn in the streetlight
+lyrics: Lit up like a spark
+[section verse2]
+bars: 8
+lyrics: Sidewalk is a stage where the cicadas play
+lyrics: Window fan is turning on a quiet block
+lyrics: I remember you saying let's drive away
+lyrics: Time moves slow on the corner clock
+[section bridge]
+bars: 16
+lyrics: Cool glass on my forehead, cold drink in my hand
+lyrics: Stars are only dim when the city's on
+lyrics: I keep the radio low and I understand
+lyrics: The summer is a song that is nearly gone
+[section outro]
+bars: 4

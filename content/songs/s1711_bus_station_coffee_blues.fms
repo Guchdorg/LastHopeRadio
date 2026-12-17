@@ -1,0 +1,48 @@
+# bus station coffee blues: batch B15
+id: s1711_bus_station_coffee_blues
+title: Bus Station Coffee Blues
+artist: a109_slim_harlan_poole
+year: 1961
+genre: blues
+mood: melancholy, wry
+energy: 2
+tod: night
+weather: rain
+season: any
+phase: any
+themes: road, loss
+vocal: m
+bpm: 66
+style: slow 1950s-60s electric blues, gentle guitar, upright bass, brushed drums, weary male vocal
+seed: 51977
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:23
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Bus station coffee tastes like tin
+lyrics: Clock on the wall says two
+lyrics: I got a ticket and no friend
+lyrics: And a hole where you went through
+[section chorus]
+bars: 8
+lyrics: Oh, bus station coffee, cold as a stone
+lyrics: Bus station coffee, I'm all alone
+lyrics: Next one leaves at half past four
+lyrics: Bus station coffee, I'm out the door
+[section verse2 < verse]
+lyrics: Old man sleeping on a bench
+lyrics: A kid with a duffel bag
+lyrics: Fluorescent buzz and a diesel stench
+lyrics: My heart's a paper bag
+[section bridge]
+bars: 8
+lyrics: Pour another, pour another
+lyrics: The night just stays the same
+lyrics: Pour another, pour another
+lyrics: I forget your name
+[section outro]
+bars: 4

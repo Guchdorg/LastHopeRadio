@@ -1,0 +1,49 @@
+# we'll fight it out at supper: batch A
+id: s0017_we_ll_fight_it_out_at_supper
+title: We'll Fight It Out at Supper
+artist: a017_faye_ledbetter_and_tom_oakes
+year: 1979
+genre: country
+mood: wry, upbeat
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: humor, love, family
+vocal: duet
+bpm: 90
+seed: 17432
+source: library
+style: country duet, strummed acoustic guitar, bouncy piano, soft steel guitar, playful male and female call and response, 1970s, light-hearted mid-tempo
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:50
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: You left your boots in the middle of the kitchen floor again
+lyrics: you said you'd fix the faucet, that was back in last July
+lyrics: you said you'd call your mother and you swore to take me out
+lyrics: I could fill a book with promises you broke, sweet and sly
+[section chorus]
+bars: 8
+lyrics: We'll fight it out at supper over biscuits and beans
+lyrics: we'll holler over gravy and say all the things we mean
+lyrics: then we'll do the dishes and we'll laugh till we are done
+lyrics: we'll fight it out at supper, and we'll both end up as one
+[section verse2 < verse]
+lyrics: You leave the lights on every room, the bill's a joke to you
+lyrics: you sing along to every song, and always miss the key
+lyrics: you drive us past the exit and you won't ask where we are
+lyrics: but I've never found a cowboy half as good as you for me
+[section solo]
+bars: 8
+[section verse3 < verse]
+lyrics: We've been at it thirty years and we'll be at it thirty more
+lyrics: I'll wave my wooden spoon, you'll duck behind the door
+lyrics: so pass the salt, my darling, and I'll pass you all my love
+lyrics: you're the only man I'd argue with, you're all I think of
+[section outro]
+bars: 4

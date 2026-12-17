@@ -1,0 +1,50 @@
+# coal oil lamp: batch B11
+id: s1524_coal_oil_lamp
+title: Coal Oil Lamp
+artist: a024_ora_mae_kincaid
+year: 1965
+genre: country
+mood: tender, melancholy
+energy: 1
+tod: night
+weather: cold
+season: winter
+phase: any
+themes: home, memory, family
+vocal: f
+bpm: 74
+style: sparse mountain ballad, one fiddle, soft acoustic guitar, plain intimate vocal, 1960s
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 3:15
+source: library
+seed: 71812
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Grandma trimmed the wick with care
+lyrics: Shadows danced across the stair
+lyrics: Wind came sighing through the cracks
+lyrics: She tucked the quilt around our backs
+[section chorus]
+bars: 8
+lyrics: Coal oil lamp, burn soft and low
+lyrics: Keep the little ones warm and slow
+lyrics: Coal oil lamp, light the way
+lyrics: Till the morning comes to stay
+[section verse2 < verse]
+lyrics: She hummed a hymn I never knew
+lyrics: Hands like bark and eyes of blue
+lyrics: I've seen electric lights since then
+lyrics: None as bright as hers back then
+[section bridge]
+bars: 8
+lyrics: The house is gone, the hollow's still
+lyrics: Frost on the ground, mist on the hill
+lyrics: I keep a lamp in my window yet
+lyrics: For anybody who might forget
+[section solo]
+bars: 4
+[section outro]
+bars: 4

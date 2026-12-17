@@ -1,0 +1,49 @@
+# funky little town: est 2:58
+id: s0151_funky_little_town
+title: Funky Little Town
+artist: a080_curtis_hightower
+year: 1976
+genre: soul_rnb
+mood: upbeat, wry
+energy: 5
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: small_town, humor, friends
+vocal: m
+source: library
+bpm: 102
+style: 1970s funk soul, wah guitar, clavinet riff, tight syncopated drums, slap bass groove, falsetto and growl male vocals, party feel
+seed: 15106
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: One stoplight blinking and it's still too bright
+lyrics: the barber knows your business and he's usually right
+lyrics: Miss Pearl's on the porch with the news by noon
+lyrics: gossip travels faster than a country tune
+[section verse2 < verse]
+lyrics: Friday night football and the whole town's there
+lyrics: grandma's in the bleachers with her lucky chair
+lyrics: pickle truck's a parade, and we cheer it on
+lyrics: we got nothing to prove and we're doing it strong
+[section chorus]
+bars: 8
+lyrics: It's a funky little town, funky little town
+lyrics: where everybody waves and nobody's down
+lyrics: gonna shake it on the main street, shake it all around
+lyrics: funky little town, funky little town
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Break it down now, one-two-three
+lyrics: Mister Baker brings the pie for free
+lyrics: break it down now, can't you see
+lyrics: everybody's family, you and me
+[section outro]
+bars: 4

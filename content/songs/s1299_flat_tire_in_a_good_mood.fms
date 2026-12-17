@@ -1,0 +1,50 @@
+# flat tire in a good mood: batch B05
+id: s1299_flat_tire_in_a_good_mood
+title: Flat Tire in a Good Mood
+artist: a197_juke_joint_marrow
+year: 1986
+genre: blues
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: road, humor, friends
+vocal: group
+source: library
+bpm: 110
+style: electric blues, stinging guitar, barrelhouse piano, loose rhythm section, growly male vocal, upbeat shuffle, 1980s
+seed: 71121
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:54
+
+[section verse]
+bars: 8
+lyrics: Sun is high, the road is long
+lyrics: Bang, there goes my wheel
+lyrics: Jack is rusted, lug nuts stuck
+lyrics: I'm grinning at the heel
+[section chorus]
+bars: 8
+lyrics: Flat tire in a good mood
+lyrics: Got a sandwich, got a view
+lyrics: Flat tire in a good mood
+lyrics: Whistling like I'm new
+[section verse2 < verse]
+lyrics: Cows come up to the fence to watch
+lyrics: I wave and offer them a drink
+lyrics: Somebody honks, I wave right back
+lyrics: That's the way I think
+[section bridge]
+bars: 8
+lyrics: Spare is bald, the day is bright
+lyrics: Nothing's gonna ruin me
+lyrics: Sit down on the running board
+lyrics: And let the day roll free
+[section intro]
+bars: 4
+[section solo]
+bars: 24
+[section outro]
+bars: 4

@@ -1,0 +1,47 @@
+# last dance at the legion hall: est 2:51 (171s)
+id: s0071_last_dance_at_the_legion_hall
+title: Last Dance at the Legion Hall
+artist: a098_ricky_dale_hanover
+year: 1990
+genre: heartland_rock
+mood: tender, melancholy
+energy: 3
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: memory, small_town, love
+vocal: m
+source: library
+bpm: 84
+style: heartland rock slow waltz-feel ballad, anthemic ringing guitar, rolling piano, soft saxophone, hearty male vocal, swaying drums, early 1990s production
+seed: 4311
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+
+[section verse]
+bars: 8
+lyrics: They're stacking up the chairs and sweeping up the floor
+lyrics: The band is packing up the amps and heading for the door
+lyrics: There's crepe paper hanging from the beams in tired loops
+lyrics: And the punch is down to its last few drops
+[section verse2 < verse]
+lyrics: You're by the coat rack with your shoes in your hand
+lyrics: Asking if I'd like the last slow song they planned
+lyrics: I said the music's over, and you said that's all right
+lyrics: We'll dance to the sound of the crickets tonight
+[section chorus]
+bars: 8
+lyrics: Last dance at the Legion Hall, take my hand
+lyrics: Last dance, we don't need a band
+lyrics: The lights are low, the floor is bare
+lyrics: Last dance, and we're the only ones there
+[section bridge]
+bars: 4
+lyrics: Hold me close, don't say a word
+lyrics: Hear the music that we heard
+[section solo]
+bars: 8
+[section intro]
+bars: 4
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# basement show math: batch B02
+id: s1169_basement_show_math
+title: Basement Show Math
+artist: a187_gristmill
+year: 1992
+genre: alt_rock
+mood: defiant, upbeat
+energy: 5
+tod: night
+weather: any
+season: any
+phase: any
+themes: friends, night, humor
+vocal: group
+source: library
+bpm: 132
+style: college alt rock, jangly distorted guitars, loud-quiet dynamics, shouted male vocal, rough lo-fi production, fast and sloppy, early 90s
+seed: 96183
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:54
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Four bucks at the door
+lyrics: Eighty kids in a room
+lyrics: The ceiling pipe is dripping
+lyrics: And the singer's out of tune
+[section chorus]
+bars: 8
+lyrics: Count it up, count it up
+lyrics: Basement show math
+lyrics: Count it up, count it up
+lyrics: Who's gonna pay for the gas
+[section verse2 < verse]
+lyrics: Pizza for the drummer
+lyrics: Cable for the amp
+lyrics: Everybody's sweating
+lyrics: Nobody's going home
+[section solo]
+bars: 48
+[section outro]
+bars: 4

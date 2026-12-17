@@ -1,0 +1,47 @@
+# lift the window: est 3:12
+id: s0152_lift_the_window
+title: Lift the Window
+artist: a081_bonnie_jean_foxworth
+year: 1977
+genre: soul_rnb
+mood: hopeful, upbeat
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: hope, faith, home
+vocal: f
+source: library
+bpm: 90
+style: 1970s gospel-tinged soul, warm Hammond organ, steady drums, brassy horn swells, soaring female vocal, choir-like backing vocals, uplifting groove
+seed: 15207
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: The winter's been long and the curtains stayed drawn
+lyrics: with a little bit of birdsong and a bit of dawn
+lyrics: I've been sitting in the shadows with my hands in my lap
+lyrics: till the sunshine came and gave my shoulder a tap
+[section verse2 < verse]
+lyrics: The smell of wet earth and the hum of the street
+lyrics: somebody's baking, somebody's tapping their feet
+lyrics: there's a whole wide morning on the other side
+lyrics: and the door's wide open if I step outside
+[section chorus]
+bars: 8
+lyrics: Lift the window, let the morning in
+lyrics: let the whole world know that I'm alive again
+lyrics: lift the window, let the sweet air blow
+lyrics: I've got room for the light and I'm letting it go
+[section bridge]
+bars: 8
+lyrics: Hallelujah to a brand new day
+lyrics: let the curtain fall away
+lyrics: whatever came, it can't stay
+lyrics: I'm opening up, come what may
+[section outro]
+bars: 8

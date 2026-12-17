@@ -1,0 +1,48 @@
+# lucid enough to notice: est 3:02 (182s)
+id: s0527_lucid_enough_to_notice
+title: Lucid Enough to Notice
+artist: a094_pale_antenna
+year: 1991
+genre: alt_rock
+mood: peaceful, tender
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, memory, hope
+vocal: group
+source: library
+bpm: 100
+style: dreamy alternative rock, shimmering chorus-drenched guitars, soft drums, whispery female and male vocals, floating and hazy, early 90s
+seed: 50929
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: I'm in the old school gym and the floor is made of sky
+lyrics: You're sitting on the bleachers, and you don't ask me why
+lyrics: I know I'm dreaming, and I'm lucid enough to notice
+lyrics: The ball is a planet, and I think I'll hold this
+[section chorus]
+bars: 8
+lyrics: Lucid enough to notice, lucid enough to stay
+lyrics: I'll hold on to the hallway for as long as I may
+lyrics: If it's only a dream, then let it be real
+lyrics: Lucid enough to notice what I feel
+[section verse2]
+bars: 8
+lyrics: The clock on the wall has got no hands
+lyrics: The windows are open on a whole other land
+lyrics: You say, You're getting older, and I say, I know
+lyrics: And you laugh like you did, long ago
+[section solo]
+bars: 20
+[section bridge]
+bars: 4
+lyrics: Don't wake me yet
+lyrics: Don't wake me yet
+[section outro]
+bars: 4

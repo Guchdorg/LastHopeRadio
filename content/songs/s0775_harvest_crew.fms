@@ -1,0 +1,44 @@
+# harvest crew: batch V
+id: s0775_harvest_crew
+title: Harvest Crew
+artist: a101_maggie_delaney
+year: 1988
+genre: heartland_rock
+mood: upbeat, hopeful
+energy: 4
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: work, small_town, friends
+vocal: f
+bpm: 124
+style: female-led heartland rock, driving electric guitar, piano, big drums, tough warm vocal, late 1980s, rolling and proud
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:50
+source: library
+seed: 82199
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Combines in the cornfield by the break of day
+lyrics: Dust like gold in the early ray
+lyrics: Neighbors pitching in with a trailer and a plan
+lyrics: Everyone's out working, hand in hand
+[section chorus]
+bars: 8
+lyrics: We're the harvest crew, we're coming through
+lyrics: Gathering the gold, the green and blue
+lyrics: Sweat on our brow and a song in our heart
+lyrics: Harvest crew, we're doing our part
+[section verse2 < verse]
+lyrics: Lunch in the field from a basket on the grass
+lyrics: Pie goes round and the hours pass
+lyrics: When the sun sets down, and the last row's done
+lyrics: We'll toast to the land, and the work that we've won
+[section solo]
+bars: 40
+[section outro]
+bars: 4

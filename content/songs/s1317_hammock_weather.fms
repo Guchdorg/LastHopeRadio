@@ -1,0 +1,49 @@
+# hammock weather: batch B06
+id: s1317_hammock_weather
+title: Hammock Weather
+artist: a039_burnt_orange_sky
+year: 1973
+genre: classic_rock
+mood: peaceful, upbeat
+energy: 2
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: nature, friends, home
+vocal: group
+source: library
+bpm: 88
+style: laid-back southern rock, slide guitar, electric piano, loose drums, easy male group vocal, 1970s, hazy and unhurried
+seed: 26846
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hung a rope between the oak and the pine
+lyrics: Pitcher of tea and a lazy sunshine
+lyrics: Cicadas are humming a one-note tune
+lyrics: Nothing to do till the afternoon
+[section chorus]
+bars: 8
+lyrics: It's hammock weather, swinging slow
+lyrics: Let the hours go where the breezes blow
+lyrics: Hammock weather, close your eyes
+lyrics: Wake me when the fireflies rise
+[section verse2 < verse]
+lyrics: Neighbor's boy is fishing in the creek
+lyrics: Dog under the shade with his tongue out, weak
+lyrics: Radio crackles from the old tin shed
+lyrics: Half a ball game and a hum instead
+[section solo]
+bars: 8
+[section verse3 < verse]
+lyrics: Someone's coming round with a bucket of peaches
+lyrics: Someone's got a guitar with a few easy reaches
+lyrics: Nobody's counting what the day brings
+lyrics: Hammock weather is the best of things
+[section outro]
+bars: 4

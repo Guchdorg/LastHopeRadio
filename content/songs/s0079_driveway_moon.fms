@@ -1,0 +1,52 @@
+# driveway moon: batch C song
+id: s0079_driveway_moon
+title: Driveway Moon
+artist: a049_silver_lake_drive
+year: 1984
+genre: soft_rock
+mood: tender, peaceful
+energy: 2
+tod: night
+weather: clear
+season: any
+phase: any
+themes: night, home, road
+vocal: group
+source: library
+bpm: 104
+style: easy rock, shimmering electric guitar, warm synthesizer pad, soft steady drums, smooth male lead with harmonies, 1980s night-drive feel
+seed: 7901
+form: intro verse pre chorus verse2 pre chorus solo bridge chorus outro
+# est 2:55
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Miles of dark behind the glass
+lyrics: the white lines humming past
+lyrics: I'm almost home, but I can't turn in
+lyrics: this song's too good to pass
+[section pre]
+bars: 4
+lyrics: So I'll sit here with the engine low
+[section chorus]
+bars: 8
+lyrics: Driveway moon, driveway moon
+lyrics: sitting in the car
+lyrics: the porch light's on, the song's not done
+lyrics: and home is not so far
+[section verse2]
+bars: 8
+lyrics: The dashboard glows a faded green
+lyrics: the radio's turned down
+lyrics: the kitchen light says someone's up
+lyrics: in this sleeping little town
+[section solo]
+bars: 8
+[section bridge]
+bars: 4
+lyrics: One more chorus, one more mile
+lyrics: that I never had to drive
+[section outro]
+bars: 8

@@ -1,0 +1,49 @@
+# concrete aquarium: batch T
+id: s0681_concrete_aquarium
+title: Concrete Aquarium
+artist: a129_lazlo_kerr
+year: 1985
+genre: new_wave
+mood: tense, melancholy
+energy: 3
+tod: night
+weather: rain
+season: any
+phase: any
+themes: night, road
+vocal: m
+bpm: 118
+seed: 70027
+source: library
+style: dark new wave, deep synth bass, tight drums, chorused guitar, dramatic baritone vocal, 1985 production, moody and cinematic
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:58
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Platform lights are green on the wet cement
+lyrics: Faces in the windows, going where they went
+lyrics: A bus pulls in like a whale in the deep
+lyrics: And the whole depot is half asleep
+[section chorus]
+bars: 8
+lyrics: Concrete aquarium, we swim in a line
+lyrics: Concrete aquarium, under the neon shine
+lyrics: Silent as the fishes in the glass
+lyrics: Concrete aquarium, let the evening pass
+[section verse2]
+bars: 8
+lyrics: A woman with an umbrella and a ticket in her hand
+lyrics: A soldier with a duffel and a line to demand
+lyrics: Coffee in the vending machine is thick as tar
+lyrics: Every arrival board is a faraway star
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Nobody speaks, but everyone knows
+lyrics: Where the current goes
+[section outro]
+bars: 8

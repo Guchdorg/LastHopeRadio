@@ -1,0 +1,61 @@
+# Last Hope Radio: funk song intros, batch AE
+
+@intro_s1065_01
+#: category=intro for_song=s1065_gold_sequin_gravity
+Gold Sequin Gravity, from Jericho Satin.
+I have never been this cool for one second of my life.
+I tried the cape. The cape tried me back.
+
+@intro_s1066_01
+#: category=intro for_song=s1066_take_the_stairs_to_saturday
+Jericho Satin, with Take the Stairs to Saturday.
+I took the stairs at the station once to feel like this.
+I got to the second floor and needed a sandwich.
+
+@intro_s1067_01
+#: category=intro for_song=s1067_lighthouse_in_my_chest
+Jericho Satin, and Lighthouse in My Chest.
+When the guitar solo starts, I would like you to stand up.
+I did. I knocked over a lamp. Worth it.
+
+@intro_s1068_01
+#: category=intro for_song=s1068_mirror_ball_sermon
+Mirror Ball Sermon, by Jericho Satin.
+It's a church service for people who can't sit still.
+That is my kind of church, honestly.
+
+@intro_s1069_01
+#: category=intro for_song=s1069_kaleidoscope_kitchen
+Kaleidoscope Kitchen, by Jericho Satin.
+It sounds exactly like my break room after the third cup of coffee.
+Static the cat is hearing colors, I think.
+
+@intro_s1070_01
+#: category=intro for_song=s1070_monday_is_cancelled
+Jericho Satin, with Monday Is Cancelled.
+I would love to cancel Monday. I have tried. I filled out a form.
+The form was also cancelled.
+
+@intro_s1071_01
+#: category=intro for_song=s1071_slow_down_sunday
+Slow Down, Sunday, by Jericho Satin.
+This is the sound of someone taking a nap on purpose.
+I admire that. I've never managed it.
+
+@intro_s1072_01
+#: category=intro for_song=s1072_cufflink_shuffle
+Cufflink Shuffle, by The Cufflink Syndicate.
+Their frontman struts like the floor owes him money.
+I once tried the shuffle. I lost a cufflink.
+
+@intro_s1073_01
+#: category=intro for_song=s1073_pinstripe_panic
+Pinstripe Panic, by The Cufflink Syndicate.
+It is a song about being late to a party, which is my whole personality.
+Hit it, fellas.
+
+@intro_s1074_01
+#: category=intro for_song=s1074_strut_like_you_mean_it
+Strut Like You Mean It, from The Cufflink Syndicate.
+I've been practicing in the hallway with a clipboard.
+The clipboard is not impressed.

@@ -1,0 +1,44 @@
+# skyline postcards: batch Z
+id: s0937_skyline_postcards
+title: Skyline Postcards
+artist: a126_the_parallel_aunts
+year: 1982
+genre: new_wave
+mood: wry, hopeful
+energy: 4
+tod: night
+weather: clear
+season: any
+phase: any
+themes: night, freedom
+vocal: group
+bpm: 126
+style: quirky new wave, jerky guitar, wobbly keyboards, tight drums, nasal male group vocals, angular early 80s new wave, jittery guitar, synth bass, tight drum machine, cool vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:03
+source: library
+seed: 82361
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Postcards of the skyline
+lyrics: Pinned up on my wall
+lyrics: Every little window
+lyrics: Lit up like a call
+[section chorus]
+bars: 8
+lyrics: Skyline postcards
+lyrics: Send me what you see
+lyrics: Skyline postcards
+lyrics: Tell me about me
+[section verse2 < verse]
+lyrics: I mail them from the mailbox
+lyrics: Never get a reply
+lyrics: Maybe that's the city's way
+lyrics: Of waving as it flies
+[section solo]
+bars: 48
+[section outro]
+bars: 4

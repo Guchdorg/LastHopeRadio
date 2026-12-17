@@ -1,0 +1,54 @@
+id: s0649_porch_swing_promise
+title: Porch Swing Promise
+artist: a045_lindsey_and_mark_aldridge
+year: 1980
+genre: soft_rock
+mood: tender, peaceful
+energy: 2
+tod: evening
+weather: clear
+season: spring
+phase: any
+themes: love, home, small_town
+vocal: duet
+source: library
+bpm: 76
+seed: 61025
+meter: 3
+style: soft rock duet, acoustic piano, light guitar, easy brushed drums, close male and female harmonies, late 1970s, warm and slow
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: He: The chains are creaking softly
+lyrics: and the swing goes to and fro
+lyrics: She: The frogs are tuning up beside the pond
+lyrics: He: I've got a little ring that I've
+lyrics: been carrying for a year or so
+lyrics: She: I've got a feeling that I'm fond
+[section chorus]
+bars: 8
+lyrics: Porch swing promise, back and forth
+lyrics: Porch swing promise, south and north
+lyrics: Whatever time we have
+lyrics: we'll spend it right here
+lyrics: Porch swing promise, year by year
+[section verse2 < verse]
+lyrics: She: Your hands have got a bit
+lyrics: of paint from fixing up the shed
+lyrics: He: Your hair smells like
+lyrics: the lilac by the door
+lyrics: She: Ask me while the fireflies
+lyrics: are waking up and bed
+lyrics: He: Will you stay with me forevermore
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Rock me slowly, rock me slow
+lyrics: There's no better place to go
+[section outro]
+bars: 4

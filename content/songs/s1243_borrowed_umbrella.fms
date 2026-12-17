@@ -1,0 +1,48 @@
+# borrowed umbrella: batch B04
+id: s1243_borrowed_umbrella
+title: Borrowed Umbrella
+artist: a168_aubrey_lane
+year: 1978
+genre: soft_rock
+mood: tender, wry
+energy: 2
+tod: evening
+weather: rain
+season: spring
+phase: any
+themes: love, rain
+vocal: m
+source: library
+bpm: 84
+style: 1970s soft rock, fingerpicked guitar, warm electric piano, gentle strings, smooth male vocal, rainy-window mellow feel
+seed: 25860
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:03
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: You lent me your umbrella at the bus stop
+lyrics: Pink and cracked, with a broken rib
+lyrics: I said I'd bring it back on Monday
+lyrics: Then I lost a week trying to find the words
+[section chorus]
+bars: 8
+lyrics: Borrowed umbrella, keep me dry
+lyrics: Borrowed umbrella, you're passing by
+lyrics: I'll bring it back, I swear I will
+lyrics: But I might keep it a little while
+[section verse2 < verse]
+lyrics: It's hanging on my kitchen door
+lyrics: Dripping on the linoleum floor
+lyrics: Every time the weather turns gray
+lyrics: I think of the way you walked away
+[section bridge]
+bars: 8
+lyrics: Maybe I'll knock on your window
+lyrics: Maybe I'll leave it on the step
+lyrics: Maybe I'll stand there in the rain
+lyrics: And let you ask me in again
+[section outro]
+bars: 8

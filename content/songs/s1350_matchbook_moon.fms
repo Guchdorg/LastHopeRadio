@@ -1,0 +1,44 @@
+# matchbook moon: batch B06
+id: s1350_matchbook_moon
+title: Matchbook Moon
+artist: a205_mavis_dupont
+year: 1961
+genre: jazz_lounge
+mood: tender, melancholy
+energy: 1
+tod: night
+weather: clear
+season: fall
+phase: any
+themes: night, love, memory
+vocal: f
+source: library
+bpm: 62
+style: smoky lounge jazz, upright bass, brushed drums, muted trumpet, soft piano, smoky female torch vocal, 1960s, slow and late
+seed: 52470
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:21
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Last table in the corner of the room
+lyrics: Candle burning down in the gloom
+lyrics: I lit my smoke with a matchbook flame
+lyrics: Wrote your number but forgot your name
+[section chorus]
+bars: 8
+lyrics: Matchbook moon, matchbook moon
+lyrics: Hanging in the window of the room
+lyrics: Matchbook moon, burning low
+lyrics: Tell me where the lonely go
+[section verse2 < verse]
+lyrics: Piano player's playing something blue
+lyrics: Bartender's wiping down the view
+lyrics: I kept the matchbook in my coat
+lyrics: A little paper boat, a little note
+[section solo]
+bars: 4
+[section outro]
+bars: 4

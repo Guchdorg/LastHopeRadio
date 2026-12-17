@@ -1,0 +1,44 @@
+# the postmistress of gray fork: batch W
+id: s0800_the_postmistress_of_gray_fork
+title: The Postmistress of Gray Fork
+artist: a062_sally_rudd
+year: 1982
+genre: folk
+mood: wry, tender
+energy: 2
+tod: morning
+weather: any
+season: any
+phase: any
+themes: small_town, work, memory
+vocal: f
+bpm: 100
+style: mountain folk, banjo, acoustic guitar, fiddle, strong clear female vocal, brisk fingerpicking, early 1980s, bright and warm
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82224
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: She sorts the mail by the first light
+lyrics: Every letter gets it right
+lyrics: Knows who's courting, knows who's sad
+lyrics: Never says a word, though she could add
+[section chorus]
+bars: 8
+lyrics: The postmistress of Gray Fork
+lyrics: Holds the town's heart in her cork
+lyrics: Stamps and seals and secrets kept
+lyrics: The postmistress never slept
+[section verse2 < verse]
+lyrics: Sunday letters from a soldier boy
+lyrics: Birthday cards and a baby's joy
+lyrics: She tucks the news in a canvas sack
+lyrics: And walks it to the folks right back
+[section solo]
+bars: 28
+[section outro]
+bars: 4

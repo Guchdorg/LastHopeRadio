@@ -1,0 +1,43 @@
+# zipper fashion show: est 3:29
+id: s1387_zipper_fashion_show
+title: Zipper Fashion Show
+artist: a200_marta_lindqvist
+year: 1985
+genre: new_wave
+mood: upbeat, wry
+energy: 5
+tod: day
+weather: any
+season: any
+phase: any
+themes: humor, friends, small_town
+vocal: f
+source: library
+bpm: 142
+style: quirky synth new wave, staccato keyboard, bouncy bass, brisk drums, cool female vocal, quirky synth new wave, staccato keyboard, bouncy bass, brisk drums, cool detached female vocal, mid 1980s
+seed: 82080
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 16
+lyrics: Parade of coats on a narrow stage
+lyrics: Everything zips and it's all the rage
+lyrics: Silver teeth and a plastic tie
+lyrics: Zipper fashion, give it a try
+[section chorus]
+bars: 16
+lyrics: Zip, zip, zipper show
+lyrics: Zip, zip, and away we go
+lyrics: Pull it up and pull it down
+lyrics: The fanciest coats in the whole wide town
+[section verse2 < verse]
+lyrics: Mannequin spins on a rolling chair
+lyrics: Model's wearing a hat of hair
+lyrics: Buttons are boring and snaps are small
+lyrics: Zippers are the answer to it all
+[section solo]
+bars: 28
+[section outro]
+bars: 8

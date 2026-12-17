@@ -1,0 +1,43 @@
+id: s0644_mud_on_my_sunday_shoes
+title: Mud on My Sunday Shoes
+artist: a121_ivy_dean_mullins
+year: 1981
+genre: bluegrass
+mood: wry, upbeat
+energy: 4
+tod: day
+weather: rain
+season: spring
+phase: any
+themes: small_town, humor, rain
+vocal: f
+source: library
+bpm: 128
+seed: 60020
+style: bluegrass, bright banjo, fiddle, mandolin chop, clear high female vocal, 1980s, brisk and good-humored
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+
+[section intro]
+bars: 16
+[section verse]
+bars: 8
+lyrics: Rain all week and the lane's a river
+lyrics: Church at ten and I'm late again
+lyrics: Hiked up my skirt and I jumped the puddle
+lyrics: Landed in the ditch and I'm in to my shin
+[section chorus]
+bars: 8
+lyrics: Mud on my Sunday shoes
+lyrics: Nothing to win and nothing to lose
+lyrics: Mud on my Sunday shoes
+lyrics: Sing it loud and don't you snooze
+[section verse2 < verse]
+lyrics: Preacher looked at me from behind the pulpit
+lyrics: Smiled like a man who's had it worse
+lyrics: Old Miss Hattie handed me a hanky
+lyrics: And somebody's boy started the verse
+[section solo]
+bars: 24
+[section outro]
+bars: 16

@@ -1,0 +1,50 @@
+# broke down on a borrowed mule: batch B15
+id: s1713_broke_down_on_a_borrowed_mule
+title: Broke Down on a Borrowed Mule
+artist: a111_willie_lee_brandt
+year: 1974
+genre: blues
+mood: wry, tender
+energy: 3
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: humor, road
+vocal: m
+bpm: 96
+style: laid-back 1970s blues, slide guitar, harmonica, loping drums, rough friendly male vocal, humorous
+seed: 51991
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:10
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Borrowed me a mule from Jim
+lyrics: Said he's gentle as a lamb
+lyrics: Mule sat down at the county's rim
+lyrics: And won't take another gram
+[section chorus]
+bars: 8
+lyrics: I broke down on a borrowed mule
+lyrics: Hot as a stove and no one to call
+lyrics: I broke down on a borrowed mule
+lyrics: Mule don't care at all
+[section verse2 < verse]
+lyrics: Tried carrots and I tried a song
+lyrics: Tried to push him around
+lyrics: Tried sweet talk, tried it long
+lyrics: He's rooted to the ground
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Hee-haw, hee-haw, tell me why
+lyrics: Hee-haw, hee-haw, don't be shy
+lyrics: Hee-haw, hee-haw, I'll just sit
+lyrics: And wait for the night
+[section outro]
+bars: 4

@@ -1,0 +1,49 @@
+# old biscuit: batch C song
+id: s0080_old_biscuit
+title: Old Biscuit
+artist: a050_carter_lowell
+year: 1974
+genre: soft_rock
+mood: tender, melancholy
+energy: 1
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: home, loss, memory
+vocal: m
+source: library
+bpm: 70
+style: 1970s singer-songwriter soft rock, fingerpicked acoustic guitar, soft strings, brushed drums, gentle weary baritone, close-miked and sparse
+seed: 8001
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:12
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: He came to me a skinny pup
+lyrics: with one ear up, one down
+lyrics: I carried him home in my coat
+lyrics: from the edge of Savannah town
+[section chorus]
+bars: 8
+lyrics: Old Biscuit, lie down by the fire
+lyrics: your gray old head on my shoe
+lyrics: I never learned to say it right
+lyrics: but I was always yours, too
+[section verse2]
+bars: 8
+lyrics: He met me at the gate each night
+lyrics: for fourteen years or more
+lyrics: now the gate swings in the wind
+lyrics: and I don't shut the door
+[section bridge]
+bars: 8
+lyrics: They say a dog don't know the time
+lyrics: but he knew when I was late
+lyrics: and I would give a lot of days
+lyrics: to be late at that gate
+[section outro]
+bars: 4

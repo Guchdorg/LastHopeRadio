@@ -1,0 +1,44 @@
+# stubborn as a fencepost: batch Z
+id: s0921_stubborn_as_a_fencepost
+title: Stubborn as a Fencepost
+artist: a061_amos_tenney
+year: 1962
+genre: folk
+mood: wry, defiant
+energy: 2
+tod: day
+weather: any
+season: any
+phase: any
+themes: home, humor, small_town
+vocal: m
+bpm: 90
+style: early folk ballad, solo acoustic guitar, deep grainy male voice, sparse and quiet, dry early 1960s folk, solo acoustic guitar, finger-picked, light harmonica, warm weathered male vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:01
+source: library
+seed: 82345
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: My neighbor says I'm stubborn
+lyrics: I say that's a compliment
+lyrics: A fencepost in the wind and rain
+lyrics: Is not a thing that's bent
+[section chorus]
+bars: 8
+lyrics: Stubborn as a fencepost
+lyrics: Still standing in the rain
+lyrics: Stubborn as a fencepost
+lyrics: I'll be here again
+[section verse2 < verse]
+lyrics: They moved the road right past me
+lyrics: Said I'd get out of the way
+lyrics: I just put up a bench instead
+lyrics: And watch the cars all day
+[section solo]
+bars: 20
+[section outro]
+bars: 4

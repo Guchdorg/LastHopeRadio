@@ -1,0 +1,15 @@
+id: j002_synth_80s
+title: Neon Dial
+genre: pop80s
+style: 80s synth-pop radio jingle, bright analog synth stabs, gated reverb snare, glossy female vocal, punchy and catchy, station ID
+bpm: 120
+seed: 102
+phase: any
+form: intro tag
+
+[section intro]
+bars: 1
+[section tag]
+bars: 3
+lyrics: Last Hope Ra-di-o,
+lyrics: one-oh-oh point four

@@ -1,0 +1,45 @@
+# ask me twice, i might say yes: est 3:02
+id: s0307_ask_me_twice_i_might_say_yes
+title: Ask Me Twice, I Might Say Yes
+artist: a109_slim_harlan_poole
+year: 1964
+genre: blues
+mood: upbeat, wry
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, humor
+vocal: m
+source: library
+bpm: 100
+style: raw electric blues, twangy guitar, upright bass, harmonica, dry laconic male vocal, 1960s electric blues, sharp electric guitar, boogie piano, upright bass, shuffle drums, warm gravelly male vocal, good-humored
+seed: 11470
+form: intro verse verse2 chorus verse3 solo chorus outro
+
+[section verse]
+bars: 12
+lyrics: Well I asked her once, and she looked at the floor
+lyrics: Yes I asked her once, and she looked at the floor
+lyrics: Said knock a little louder on my door
+[section verse2 < verse]
+lyrics: I bought her flowers, I bought her a ring
+lyrics: Bought her flowers, bought her a ring
+lyrics: She said that's nice, but it ain't the thing
+[section chorus]
+bars: 8
+lyrics: Ask me twice, I might say yes
+lyrics: Ask me twice, I won't say less
+lyrics: Ask me twice, and be on your way
+lyrics: Ask me three times, I'll say okay
+[section verse3 < verse]
+lyrics: I ain't no preacher, I ain't no king
+lyrics: Ain't no preacher, ain't no king
+lyrics: But I know what I need, and it's everything
+[section intro]
+bars: 4
+[section solo]
+bars: 16
+[section outro]
+bars: 4

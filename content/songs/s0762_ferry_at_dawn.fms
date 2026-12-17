@@ -1,0 +1,44 @@
+# ferry at dawn: batch V
+id: s0762_ferry_at_dawn
+title: Ferry at Dawn
+artist: a064_lantern_creek
+year: 1986
+genre: folk
+mood: hopeful, upbeat
+energy: 3
+tod: morning
+weather: fog
+season: spring
+phase: any
+themes: river, hope, work
+vocal: group
+bpm: 108
+style: folk rock, acoustic guitars, mandolin, light snare, bright group harmony vocals, mid 1980s, brisk and misty
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:58
+source: library
+seed: 82186
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mist on the water and the lantern's still lit
+lyrics: Old ferryman's coiling up a rope bit by bit
+lyrics: Cars line up slowly on the muddy bank
+lyrics: Coffee passed around and a joke or two prank
+[section chorus]
+bars: 8
+lyrics: Ferry at dawn, take us over
+lyrics: Ferry at dawn, to the clover
+lyrics: Water's wide, but the line is strong
+lyrics: Ferry at dawn, carry us along
+[section verse2 < verse]
+lyrics: Halfway across, the sun breaks through the gray
+lyrics: Gulls turn circles at the start of the day
+lyrics: The far shore's coming up like a promise made
+lyrics: And we roll off the ramp, and we're not afraid
+[section solo]
+bars: 32
+[section outro]
+bars: 4

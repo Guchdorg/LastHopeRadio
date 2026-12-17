@@ -1,0 +1,48 @@
+# two laps past midnight: batch B05
+id: s1289_two_laps_past_midnight
+title: Two Laps Past Midnight
+artist: a178_nikki_vale
+year: 1987
+genre: pop80s
+mood: upbeat, hopeful
+energy: 4
+tod: night
+weather: any
+season: summer
+phase: any
+themes: love, night, friends
+vocal: f
+source: library
+bpm: 124
+style: upbeat synth-pop, gated drums, punchy synth bass, sparkling keys, bright female vocal, big hook, 1987 production, roller rink dance floor energy
+seed: 70751
+form: intro verse prechorus chorus verse2 prechorus chorus solo chorus chorus outro
+# est 2:58
+
+[section verse]
+bars: 8
+lyrics: Disco ball is spinning
+lyrics: Rental skates are tight
+lyrics: Every light is pink and blue
+lyrics: I'm gliding through the night
+[section prechorus]
+bars: 4
+lyrics: One more song
+lyrics: Don't turn on the lights
+[section chorus]
+bars: 8
+lyrics: Two laps past midnight
+lyrics: We're flying
+lyrics: Two laps past midnight
+lyrics: We're not trying
+[section verse2 < verse]
+lyrics: You held my hand around the curve
+lyrics: Sparks are in the air
+lyrics: Everyone is spinning
+lyrics: And we don't care
+[section intro]
+bars: 4
+[section solo]
+bars: 28
+[section outro]
+bars: 4

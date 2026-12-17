@@ -1,0 +1,50 @@
+# detention slip: batch B14
+id: s1667_detention_slip
+title: Detention Slip
+artist: a091_fuzzbucket
+year: 1990
+genre: alt_rock
+mood: upbeat, defiant
+energy: 5
+tod: day
+weather: any
+season: spring
+phase: any
+themes: humor, freedom, friends
+vocal: group
+source: library
+bpm: 150
+style: punky alternative rock, buzzing guitars, fast drums, shouted group vocals, fast and raw
+seed: 72325
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:33
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Pink slip in my hand
+lyrics: Principal's grin is wide
+lyrics: Whole class cheers me on
+lyrics: I cannot hide
+[section chorus]
+bars: 8
+lyrics: Detention slip, detention slip
+lyrics: Tear it up and run
+lyrics: Detention slip, detention slip
+lyrics: Under the spring sun
+[section verse2 < verse]
+lyrics: Locker door is jammed again
+lyrics: Gym shorts on the floor
+lyrics: Bell rings out across the hall
+lyrics: Everyone heads for the door
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: One more year of this
+lyrics: Then I'm out the gate
+lyrics: Never coming back, I swear
+lyrics: I'll be here by eight
+[section outro]
+bars: 8

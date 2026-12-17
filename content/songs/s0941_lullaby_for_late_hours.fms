@@ -1,0 +1,44 @@
+# lullaby for late hours: batch Z
+id: s0941_lullaby_for_late_hours
+title: Lullaby for Late Hours
+artist: a133_dolores_quince
+year: 1969
+genre: jazz_lounge
+mood: tender, peaceful
+energy: 1
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, love
+vocal: f
+bpm: 68
+style: torchy jazz vocal, muted trumpet, piano, upright bass, soft drums, warm female voice, slow smoky jazz ballad, soft piano, upright bass, brushed drums, muted trumpet, hushed female vocal, late 1960s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:18
+source: library
+seed: 82365
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The club is nearly empty now
+lyrics: The piano's playing low
+lyrics: The waiter wipes the glasses down
+lyrics: And the lights are dimming slow
+[section chorus]
+bars: 8
+lyrics: Hush, it's late, the moon is low
+lyrics: Hush, it's late, the night will go
+lyrics: Rest your head, I'll hum a tune
+lyrics: Rest your head, we'll sleep till noon
+[section verse2 < verse]
+lyrics: The streets are wet and shining
+lyrics: The last cab hums away
+lyrics: Everything is quieter
+lyrics: At the end of a day
+[section solo]
+bars: 8
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# shift whistle sundown: batch B10
+id: s1504_shift_whistle_sundown
+title: Shift Whistle Sundown
+artist: a191_rick_amundsen
+year: 1987
+genre: heartland_rock
+mood: defiant, hopeful
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: work, small_town
+vocal: m
+source: library
+bpm: 122
+style: 1980s heartland rock, driving drums, ringing guitar, saxophone solo, gravelly working-man male vocal, rolling and anthemic
+seed: 80815
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:01
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Whistle blows at half past four
+lyrics: Lunch pails swing by the gate
+lyrics: Forty years the same old road
+lyrics: Home to supper by the plate
+[section chorus]
+bars: 8
+lyrics: Shift whistle sundown
+lyrics: We punch out and we go
+lyrics: Shift whistle sundown
+lyrics: The sky's on fire, we know
+[section verse2 < verse]
+lyrics: Boys are loud in the parking lot
+lyrics: Trading jokes and cigarettes
+lyrics: Mill is quiet for another night
+lyrics: The last of the day's regret
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Maybe tomorrow they'll lay us off
+lyrics: Maybe we'll build it back
+lyrics: But tonight there's a beer on the step
+lyrics: And a sky of pink and black
+[section outro]
+bars: 8

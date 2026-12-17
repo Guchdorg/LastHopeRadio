@@ -1,0 +1,50 @@
+# cabin smoke and kettle: batch B08
+id: s1427_cabin_smoke_and_kettle
+title: Cabin Smoke and Kettle
+artist: a203_opal_and_wiley_strunk
+year: 1974
+genre: bluegrass
+mood: peaceful, tender
+energy: 3
+tod: morning
+weather: cold
+season: winter
+phase: any
+themes: home, nature, family
+vocal: duet
+source: library
+bpm: 100
+style: bluegrass duet, mandolin, banjo, guitar, dobro, close high harmony between male and female, 1970s, gentle mountain morning
+seed: 64063
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Chimney sends up gray smoke
+lyrics: Kettle starts to sing
+lyrics: Frost across the window
+lyrics: Biscuits in the spring
+[section chorus]
+bars: 8
+lyrics: Cabin smoke and kettle
+lyrics: Morning on the hill
+lyrics: Cabin smoke and kettle
+lyrics: Warm and good and still
+[section verse2 < verse]
+lyrics: Wiley splits the kindling
+lyrics: Opal wakes the coals
+lyrics: Children in the loft above
+lyrics: Dreaming of the snow
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Mountains stack up white
+lyrics: Creek is made of glass
+lyrics: Still we have each other
+lyrics: And a long cold winter passes
+[section outro]
+bars: 8

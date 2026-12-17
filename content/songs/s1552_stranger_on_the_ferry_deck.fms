@@ -1,0 +1,50 @@
+# stranger on the ferry deck: batch B11
+id: s1552_stranger_on_the_ferry_deck
+title: Stranger on the Ferry Deck
+artist: a222_sapphire_embassy
+year: 1986
+genre: new_wave
+mood: tense, tender
+energy: 4
+tod: night
+weather: fog
+season: any
+phase: any
+themes: love, night, river
+vocal: m
+bpm: 118
+style: glamorous British new romantic, slap bass, shimmering synths, angular guitar, dramatic male vocal, mid-1980s, cool and mysterious
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:59
+source: library
+seed: 72176
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Fog on the water, a foghorn moans
+lyrics: Lamplit faces and travelling stones
+lyrics: You in a coat of midnight blue
+lyrics: I never caught the name, or the clue
+[section chorus]
+bars: 8
+lyrics: Stranger on the ferry deck
+lyrics: Cigarette smoke and a velvet neck
+lyrics: Stranger, take me anywhere
+lyrics: I'll follow you with a different air
+[section verse2 < verse]
+lyrics: Engine hums and the shoreline fades
+lyrics: Strangers whisper in serenade
+lyrics: You drop a matchbook on the rail
+lyrics: Seven digits, a single tale
+[section bridge]
+bars: 8
+lyrics: Dock lights wink and the crowd moves on
+lyrics: You vanish before the dawn
+lyrics: I keep the matchbook in my coat
+lyrics: And a wish for a second boat
+[section solo]
+bars: 32
+[section outro]
+bars: 4

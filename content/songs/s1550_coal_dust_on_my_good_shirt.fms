@@ -1,0 +1,49 @@
+# coal dust on my good shirt: batch B11
+id: s1550_coal_dust_on_my_good_shirt
+title: Coal Dust on My Good Shirt
+artist: a116_the_bell_creek_boys
+year: 1962
+genre: bluegrass
+mood: upbeat, wry
+energy: 5
+tod: day
+weather: clear
+season: any
+phase: any
+themes: work, humor, family
+vocal: group
+bpm: 140
+style: fast traditional bluegrass, banjo, mandolin, fiddle, upright bass, high lonesome harmony vocals, early 1960s, breakneck
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:45
+source: library
+seed: 72150
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Dressed in my best for the wedding day
+lyrics: Truck broke down so I walked the way
+lyrics: Crawled through the mine road, dust like snow
+lyrics: Every step, the wind said go
+[section chorus]
+bars: 8
+lyrics: Coal dust on my good shirt
+lyrics: Coal dust on my good shirt
+lyrics: She says it won't ever come out
+lyrics: Coal dust on my good shirt
+[section verse2 < verse]
+lyrics: Preacher laughed and the bride just smiled
+lyrics: Mama said I'd been that way a while
+lyrics: Brother tried to brush me clean
+lyrics: Made it worse, the sight was mean
+[section verse3 < verse]
+lyrics: Now we're married and the shirt stays gray
+lyrics: I wear it proud most every day
+lyrics: Hangs on a nail by the kitchen door
+lyrics: Hello coal dust, I love you more
+[section solo]
+bars: 40
+[section outro]
+bars: 4

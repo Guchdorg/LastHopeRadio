@@ -1,0 +1,44 @@
+# lamplight and distance: batch AA
+id: s0977_lamplight_and_distance
+title: Lamplight and Distance
+artist: a200_marta_lindqvist
+year: 1984
+genre: new_wave
+mood: melancholy, wry
+energy: 4
+tod: night
+weather: clear
+season: winter
+phase: any
+themes: love, night, road
+vocal: f
+bpm: 120
+style: quirky synth new wave, staccato keyboard, bouncy bass, brisk drums, cool female vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:56
+source: library
+seed: 82401
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Telegraph hum on the cold night line
+lyrics: Your voice is a map in a small design
+lyrics: Two time zones and a blinking light
+lyrics: Lamplight and distance tonight
+[section chorus]
+bars: 8
+lyrics: Lamplight and distance, lamplight and distance
+lyrics: Counting the miles in a staccato resistance
+lyrics: Send me a postcard, send me a sign
+lyrics: Lamplight and distance, mine
+[section verse2 < verse]
+lyrics: Airmail envelope, tissue thin
+lyrics: Your handwriting leaning in
+lyrics: I'll keep the window open wide
+lyrics: Waiting for a letter's tide
+[section solo]
+bars: 40
+[section outro]
+bars: 4

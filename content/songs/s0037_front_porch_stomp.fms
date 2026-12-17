@@ -1,0 +1,51 @@
+# front porch stomp: batch A
+id: s0037_front_porch_stomp
+title: Front Porch Stomp
+artist: a123_hickory_bend_string_band
+year: 1988
+genre: bluegrass
+mood: upbeat, wry
+energy: 4
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: friends, humor, home
+vocal: group
+bpm: 126
+seed: 37878
+source: library
+style: old-time string band, clawhammer banjo, fiddle, guitar, stomping feet, shouted group vocals, late 1980s, rowdy front porch feel
+form: intro verse chorus fiddle verse2 chorus banjo verse3 chorus fiddle chorus outro
+# est 3:10
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Bring your own chair if you've got one, bring a spoon
+lyrics: bring a jar of pickled beets and bring a worn-out tune
+lyrics: neighbors hear us half a mile, the dogs all howl too
+lyrics: we're sitting on the front porch with nothing else to do
+[section chorus]
+bars: 8
+lyrics: Stomp, stomp, stomp on the front porch boards
+lyrics: stomp, stomp, stomp till the whole house roars
+lyrics: the fiddle's out of tune but the music's good and loud
+lyrics: stomp, stomp, stomp, we're the happiest crowd
+[section fiddle]
+bars: 12
+[section verse2 < verse]
+lyrics: Cousin Walt can't play a note but he keeps time by shoe
+lyrics: Granny does the dishes while she's yodeling the blues
+lyrics: the preacher stopped to listen and he stayed to pass the jar
+lyrics: and we sang until the moonrise and the dawn was far
+[section banjo]
+bars: 12
+[section verse3 < verse]
+lyrics: Now the porch has got a sag, and the swing is mostly gone
+lyrics: but you can feel the music in the rafters, going on
+lyrics: every board is worn with dancing and the shoes we've left
+lyrics: and we'll stomp until the morning, we believe
+[section outro]
+bars: 4

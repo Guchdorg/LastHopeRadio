@@ -1,0 +1,48 @@
+# thunderhead choir: batch B09
+id: s1448_thunderhead_choir
+title: Thunderhead Choir
+artist: a036_cobalt_mercy
+year: 1986
+genre: classic_rock
+mood: defiant, tense
+energy: 5
+tod: evening
+weather: storm
+season: summer
+phase: any
+themes: nature, freedom, night
+vocal: group
+source: library
+bpm: 148
+style: 1980s hard rock, twin guitar harmonies, pounding drums, high soaring male vocal, big reverb
+seed: 79620
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:01
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Clouds stacked up like a mountain range
+lyrics: Barometer is sinking fast
+lyrics: Every window in the county rattles
+lyrics: This storm was built to last
+[section chorus]
+bars: 8
+lyrics: Sing, thunderhead choir, sing it down
+lyrics: Sing, thunderhead choir, shake the town
+lyrics: Lightning is the conductor's hand
+lyrics: Sing, thunderhead choir, take the stand
+[section verse2 < verse]
+lyrics: Cattle bunch against the fence line
+lyrics: Dust devils spin in the yard
+lyrics: The wind gets in my chest and shouts
+lyrics: It doesn't think it's hard
+[section solo]
+bars: 48
+[section bridge]
+bars: 8
+lyrics: Hold the sky up with your voice
+lyrics: Hold it up, we've got no choice
+[section outro]
+bars: 8

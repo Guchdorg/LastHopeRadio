@@ -1,0 +1,47 @@
+# left on the levee: batch L
+# est 2:57 (177s, 68 bars)
+id: s0351_left_on_the_levee
+title: Left on the Levee
+artist: a109_slim_harlan_poole
+year: 1962
+genre: blues
+mood: melancholy, wry
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: river, loss, road
+vocal: m
+source: library
+bpm: 92
+style: raw electric blues, twangy guitar, upright bass, harmonica, dry laconic male vocal, slow twelve-bar shuffle, early 1960s
+seed: 6796
+form: intro verse verse2 solo verse3 verse4 outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Woke up on the levee with my guitar in my lap
+lyrics: Woke up on the levee with my guitar in my lap
+lyrics: The riverboat has left me, and it's gone and took my cap
+[section verse2]
+bars: 12
+lyrics: Had a ticket downriver and a woman by my side
+lyrics: Had a ticket downriver and a woman by my side
+lyrics: Now the boat is a whistle, and the woman's a lie
+[section solo]
+bars: 12
+[section verse3]
+bars: 12
+lyrics: I'll sit here with the catfish and the mosquitoes' song
+lyrics: I'll sit here with the catfish and the mosquitoes' song
+lyrics: Won't be long, baby, till some other boat comes along
+[section verse4]
+bars: 12
+lyrics: If you see my baby, tell her that I stayed
+lyrics: If you see my baby, tell her that I stayed
+lyrics: And I'm still on the levee, and I'm still being played
+[section outro]
+bars: 4

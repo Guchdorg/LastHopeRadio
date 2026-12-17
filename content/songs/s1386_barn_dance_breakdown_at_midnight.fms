@@ -1,0 +1,43 @@
+# barn dance breakdown at midnight: est 3:16
+id: s1386_barn_dance_breakdown_at_midnight
+title: Barn Dance Breakdown at Midnight
+artist: a202_slate_creek_boys
+year: 1962
+genre: bluegrass
+mood: upbeat, defiant
+energy: 5
+tod: night
+weather: any
+season: fall
+phase: any
+themes: friends, small_town, night
+vocal: group
+source: library
+bpm: 156
+style: traditional bluegrass, fast banjo, fiddle, flat-pick guitar, upright bass, high lonesome male harmony, traditional bluegrass, fast banjo, fiddle, flat-pick guitar, upright bass, high lonesome harmony, 1960s
+seed: 10420
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 16
+lyrics: Fiddler's got a fire in his bow
+lyrics: Banjo's picking and the floor's aglow
+lyrics: Swing your partner and don't be slow
+lyrics: Round the barn we go, go, go
+[section chorus]
+bars: 16
+lyrics: Breakdown, breakdown at midnight
+lyrics: Breakdown, breakdown, hold on tight
+lyrics: Fiddle and banjo, dance till light
+lyrics: Breakdown, breakdown at midnight
+[section verse2 < verse]
+lyrics: Granny's stomping with a cane in hand
+lyrics: Boys are whooping to beat the band
+lyrics: Dust is flying in a golden spray
+lyrics: And the stars won't leave till break of day
+[section solo]
+bars: 32
+[section outro]
+bars: 8

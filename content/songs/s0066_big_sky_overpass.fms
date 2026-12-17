@@ -1,0 +1,51 @@
+# big sky overpass: est 2:52 (172s)
+id: s0066_big_sky_overpass
+title: Big Sky Overpass
+artist: a102_prairie_fire_highway
+year: 1984
+genre: heartland_rock
+mood: hopeful, upbeat
+energy: 5
+tod: day, evening
+weather: clear
+season: summer
+phase: any
+themes: freedom, road
+vocal: group
+source: library
+bpm: 128
+style: big-sky rock, soaring guitars, piano, thundering drums, anthemic group vocal, wide-open stadium feel, mid-tempo drive, mid 1980s production
+seed: 4306
+form: intro verse prechorus chorus verse2 prechorus chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Standing on the overpass, the world is wide open
+lyrics: Cornfields in the distance and the sky is unbroken
+lyrics: Trucks go roaring underneath like rivers made of steel
+lyrics: Everything we ever wanted, I can almost feel
+[section verse2 < verse]
+lyrics: Cousin's got a pickup and a tank of gas and time
+lyrics: Sunset in the mirror like a song without a rhyme
+lyrics: Take the long way, it's all the same to me
+lyrics: As long as I've got a road and the sky to set me free
+[section prechorus]
+bars: 4
+lyrics: Wind is in my hair
+lyrics: And we're going anywhere
+[section chorus]
+bars: 8
+lyrics: Big sky, big sky, over the overpass
+lyrics: Big sky, big sky, let the evening pass
+lyrics: Everything is open and everything is wide
+lyrics: Big sky overpass, take me for a ride
+[section bridge]
+bars: 4
+lyrics: Mile marker, mile marker, ticking off the sun
+lyrics: Nobody behind us, and the day's just begun
+[section solo]
+bars: 32
+[section intro]
+bars: 4
+[section outro]
+bars: 4

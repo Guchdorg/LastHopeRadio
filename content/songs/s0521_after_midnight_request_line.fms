@@ -1,0 +1,48 @@
+# after-midnight request line: est 3:02 (182s)
+id: s0521_after_midnight_request_line
+title: After-Midnight Request Line
+artist: a075_mandy_kessler
+year: 1991
+genre: pop80s
+mood: upbeat, tender
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, love, friends
+vocal: f
+source: library
+bpm: 116
+style: late-eighties pop, bright keyboards, programmed drums, bouncy bass, cheerful female vocal, radio-friendly and warm, early 90s polish
+seed: 49923
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Ten past one and the DJ's voice is low
+lyrics: He's reading out the dedications, one by one by one
+lyrics: Somebody asked for a song for a girl named Rose
+lyrics: And I'm turning up the radio in the dark to hear who goes
+[section chorus]
+bars: 8
+lyrics: Call in the after-midnight request line
+lyrics: Say what you need, and the song will be fine
+lyrics: Somebody's out there who's listening too
+lyrics: And this one's for you, this one's for you
+[section verse2]
+bars: 8
+lyrics: I never called before, but tonight I dialed it slow
+lyrics: Told the voice, Play something for a boy I used to know
+lyrics: He said, Which one, honey? and I laughed and said, The one
+lyrics: Who sang to me on the dock till the summer was done
+[section solo]
+bars: 36
+[section bridge]
+bars: 4
+lyrics: And the slow song starts
+lyrics: And the whole town hears our hearts
+[section outro]
+bars: 4

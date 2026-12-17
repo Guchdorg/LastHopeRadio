@@ -1,0 +1,57 @@
+# foundation stone: batch O
+# est 2:42
+id: s0461_foundation_stone
+title: Foundation Stone
+artist: a031_stonecutter
+year: 1977
+genre: classic_rock
+mood: defiant, hopeful
+energy: 5
+tod: day
+weather: any
+season: any
+phase: any
+themes: home, rebuilding, hope
+vocal: group
+source: library
+bpm: 112
+seed: 45408
+style: heavy boogie rock, thick guitar riffs, rolling bass, loud drums, gritty group vocals, 1970s, stomping tempo, anthemic
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: Smoke was still rising when I walked up the yard
+lyrics: Chimney standing by itself like a soldier on guard
+lyrics: Everything I owned is a pile of gray
+lyrics: But the cellar stairs go down, and that's where I'll stay
+
+[section chorus]
+bars: 8
+lyrics: Foundation stone, foundation stone
+lyrics: You can burn the house but you can't burn the bone
+lyrics: Pour it back, lay it down, make it your own
+lyrics: Foundation stone, foundation stone
+
+[section verse2]
+bars: 8
+lyrics: Brother brought a level and my father brought a plan
+lyrics: Nobody said a word about the way it began
+lyrics: We hammer to the rhythm of the beating of the heart
+lyrics: Rebuilding from the bottom, up from the very start
+
+[section solo]
+bars: 12
+
+[section bridge]
+bars: 8
+lyrics: Wood will burn and glass will crack
+lyrics: Roofs will fall in
+lyrics: But the ground holds still, and so do I
+lyrics: And we start again
+
+[section outro]
+bars: 4

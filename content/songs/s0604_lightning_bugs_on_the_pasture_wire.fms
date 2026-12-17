@@ -1,0 +1,49 @@
+# lightning bugs on the pasture wire: batch R
+id: s0604_lightning_bugs_on_the_pasture_wire
+title: Lightning Bugs on the Pasture Wire
+artist: a121_ivy_dean_mullins
+year: 1983
+genre: bluegrass
+mood: tender, hopeful
+energy: 3
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: nature, night, memory
+vocal: f
+bpm: 118
+seed: 59029
+source: library
+style: bluegrass, bright banjo, fiddle, mandolin, clear high female vocal, 1980s, moonlit pasture, gentle drive
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:59
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Down the hollow where the cows are bedded down
+lyrics: Fence posts rising like a row of old men
+lyrics: Little yellow sparks all over the ground
+lyrics: Every June they come back again
+[section chorus]
+bars: 16
+lyrics: Lightning bugs on the wire
+lyrics: Blinking on and off in time
+lyrics: Lightning bugs on the wire
+lyrics: Light the way for me and mine
+[section verse2]
+bars: 8
+lyrics: I caught a jar of them when I was seven
+lyrics: Mama made me turn them loose by ten
+lyrics: Said a little light belongs to heaven
+lyrics: And it's best to let it fly again
+[section bridge]
+bars: 16
+lyrics: I'm older now and the field is wide
+lyrics: But I still stand at the gate and stare
+lyrics: Little lights on the other side
+lyrics: Telling me somebody's still there
+[section outro]
+bars: 4

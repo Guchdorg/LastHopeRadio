@@ -1,0 +1,59 @@
+id: s0654_crocus_under_the_snow
+title: Crocus Under the Snow
+artist: a065_opal_farnsworth
+year: 1964
+genre: folk
+mood: hopeful, tender
+energy: 1
+tod: morning
+weather: snow
+season: spring
+phase: any
+themes: nature, hope
+vocal: f
+source: library
+bpm: 80
+seed: 60030
+meter: 3
+style: traditional ballad, solo autoharp, plain high female voice, 1960s, hushed and unadorned, slow waltz
+form: intro verse chorus verse2 chorus verse3 chorus outro
+# est 2:51
+
+[section intro]
+bars: 12
+[section verse]
+bars: 12
+lyrics: There's a late snow on the doorstep
+lyrics: and it's April by the date
+lyrics: The kettle's on the stove
+lyrics: and the wind is in the flue
+lyrics: But I went out in my apron
+lyrics: and I opened up the gate
+lyrics: And a little purple crocus
+lyrics: had come peeking through
+[section chorus]
+bars: 8
+lyrics: Crocus under the snow
+lyrics: Don't you worry, don't you go
+lyrics: Crocus under the snow
+lyrics: Winter doesn't have the last word, you know
+[section verse2 < verse]
+lyrics: My mother told me stories
+lyrics: of the winters long ago
+lyrics: How the lambs were born in blizzards
+lyrics: and the folks pulled through
+lyrics: She said, little one
+lyrics: the world has a way to let you know
+lyrics: That the cold can't keep what's coming
+lyrics: and it's coming for you
+[section verse3 < verse]
+lyrics: So I'll light another candle
+lyrics: and I'll wait it out in peace
+lyrics: For the sun to melt
+lyrics: the whiteness off the hill
+lyrics: There's a lot that's under snowdrifts
+lyrics: that is waiting for release
+lyrics: And the crocus knows it's spring
+lyrics: and it's standing still
+[section outro]
+bars: 12

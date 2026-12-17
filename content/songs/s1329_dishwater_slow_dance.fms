@@ -1,0 +1,44 @@
+# dishwater slow dance: batch B06
+id: s1329_dishwater_slow_dance
+title: Dishwater Slow Dance
+artist: a171_dorian_and_june_wyatt
+year: 1977
+genre: soft_rock
+mood: tender, peaceful
+energy: 2
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: love, home, family
+vocal: duet
+source: library
+bpm: 74
+style: easy duet soft rock, acoustic guitar, tasteful strings, brushed drums, sweet male and female harmony, 1970s, warm and close
+seed: 75813
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Supper dishes stacked up in the sink
+lyrics: Kids are in bed, the house is in pink
+lyrics: You wash and I dry with a dishtowel flag
+lyrics: Soap bubbles floating, nothing to brag
+[section chorus]
+bars: 8
+lyrics: Dance with me in the dishwater light
+lyrics: Slow and easy, left and right
+lyrics: Soapy hands and a steady song
+lyrics: Dishwater slow dance, all night long
+[section verse2 < verse]
+lyrics: Faucet drips a little like a metronome
+lyrics: Floor creaks the beat in a house that's home
+lyrics: You hum off key and I follow your lead
+lyrics: A little thing is everything we need
+[section solo]
+bars: 8
+[section outro]
+bars: 4

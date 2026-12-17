@@ -1,0 +1,49 @@
+# until the sun gets here: batch C song
+id: s0078_until_the_sun_gets_here
+title: Until the Sun Gets Here
+artist: a048_annette_fairbanks
+year: 1989
+genre: soft_rock
+mood: hopeful, tender
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, hope, friends
+vocal: f
+source: library
+bpm: 88
+style: polished late-80s soft rock, glossy keyboards, soft clean guitar, gentle drum machine, clear warm female vocal, slow-building chorus
+seed: 7801
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:54
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: It's three a.m., you can't sleep
+lyrics: and neither can I
+lyrics: so we talk about nothing
+lyrics: and we let the hours go by
+[section chorus]
+bars: 8
+lyrics: Stay on the line until the sun gets here
+lyrics: we'll count the stars that blink
+lyrics: we'll say the things we've never said
+lyrics: and we won't sleep, we'll think
+[section verse2]
+bars: 8
+lyrics: The streetlamp hums a low refrain
+lyrics: the coffee's gone to tar
+lyrics: somewhere the paper boy is waking up
+lyrics: and the city isn't far
+[section solo]
+bars: 8
+[section bridge]
+bars: 4
+lyrics: It gets so light so slowly
+lyrics: you don't see it come
+[section outro]
+bars: 8

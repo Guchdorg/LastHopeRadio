@@ -1,0 +1,43 @@
+# garden gate left open: est 3:28
+id: s1371_garden_gate_left_open
+title: Garden Gate Left Open
+artist: a171_dorian_and_june_wyatt
+year: 1978
+genre: soft_rock
+mood: hopeful, tender
+energy: 2
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: love, home, nature
+vocal: duet
+source: library
+bpm: 92
+style: easy duet soft rock, acoustic guitar, tasteful strings, brushed drums, sweet male and female harmony, easy duet soft rock, acoustic guitar, tasteful strings, brushed drums, smooth close harmony, 1970s
+seed: 52562
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: You left the garden gate unlatched
+lyrics: The morning's bright and the dew's all patched
+lyrics: There's a robin sitting on a post
+lyrics: And I know I love you the most
+[section chorus]
+bars: 8
+lyrics: Leave the gate open, leave it wide
+lyrics: Let the whole bright world inside
+lyrics: Leave the gate open, don't you see
+lyrics: The morning's coming for you and me
+[section verse2 < verse]
+lyrics: Tomatoes staked and the peas grow tall
+lyrics: You hum a tune by the old stone wall
+lyrics: I bring the coffee, you bring the sun
+lyrics: And the day has barely begun
+[section solo]
+bars: 32
+[section outro]
+bars: 4

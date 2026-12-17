@@ -1,0 +1,50 @@
+# tuesday after the gold watch: est 2:54
+id: s0196_tuesday_after_the_gold_watch
+title: Tuesday After the Gold Watch
+artist: a047_tom_whitacre
+year: 1989
+genre: soft_rock
+mood: wry, hopeful
+energy: 2
+tod: morning
+weather: any
+season: any
+phase: any
+themes: work, hope
+vocal: m
+bpm: 88
+style: 1980s soft rock, smooth electric piano, clean chorus guitar, light drums, warm bass, easygoing male vocal, gentle optimism
+seed: 18413
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The alarm went off at six, from a habit, not a plan
+lyrics: I stared at the ceiling, wondering who I am
+lyrics: there's no truck out front, no bus, no whistle, no reason
+lyrics: just the sound of the world changing season
+[section chorus]
+bars: 8
+lyrics: It's Tuesday after the gold watch, and I've got all day
+lyrics: nobody to answer to, nobody in my way
+lyrics: I could paint the back fence, I could learn a song
+lyrics: or I could sit right here and hum along
+[section verse2]
+bars: 8
+lyrics: My wife brought out the eggs and she raised an eyebrow
+lyrics: said, you'll drive me crazy by the time it's noon, somehow
+lyrics: I said, I'll build a birdhouse, I'll go fix the screen
+lyrics: she said, now that's the best idea you've ever seen
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Thirty years I traded hours for a wage
+lyrics: now the hours are mine, and I can't read the page
+lyrics: but the sun is coming up on a day with no line
+lyrics: and I think that I'm going to be fine
+[section outro]
+bars: 4

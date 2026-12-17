@@ -1,0 +1,47 @@
+# spring peeper evening: est 2:57
+id: s0378_spring_peeper_evening
+title: Spring Peeper Evening
+artist: a044_evening_harbor
+year: 1982
+genre: soft_rock
+mood: hopeful, upbeat
+energy: 3
+tod: evening
+weather: clear
+season: spring
+phase: any
+themes: nature, love, hope
+vocal: group
+source: library
+bpm: 108
+style: lush soft rock, layered harmonies, acoustic guitar, warm strings, gentle drums, early 1980s, lilting and bright, sing-along harmonies
+seed: 37809
+form: intro verse chorus verse2 chorus solo bridge chorus chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The pond behind the schoolhouse is a choir tonight
+lyrics: A thousand tiny voices, all singing for the spring
+lyrics: You can hear it from the road with the windows rolled down
+lyrics: It's the sound of winter ending, and of everything
+[section chorus]
+bars: 8
+lyrics: Peep, peep, peep, the little frogs are calling
+lyrics: peep, peep, peep, the cold is falling away
+lyrics: lift your head and listen, there's a whole world waking
+lyrics: peep, peep, peep, it's a gentle kind of day
+[section verse2 < verse]
+lyrics: We walked out with a flashlight and we stood in the reeds
+lyrics: And the whole thing went silent, as if we'd told them to
+lyrics: One brave voice came peeping, and the others took the lead
+lyrics: You squeezed my hand and whispered, did you hear that too
+[section solo]
+bars: 12
+[section bridge]
+bars: 4
+lyrics: Everything is thawing, even you and even me
+lyrics: let the long dark winter fall behind us like the sea
+[section outro]
+bars: 4

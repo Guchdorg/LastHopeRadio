@@ -1,0 +1,44 @@
+# sawmill whistle: batch B12
+id: s1586_sawmill_whistle
+title: Sawmill Whistle
+artist: a191_rick_amundsen
+year: 1988
+genre: heartland_rock
+mood: defiant, hopeful
+energy: 4
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: work, small_town, family
+vocal: m
+source: library
+bpm: 120
+style: heartland rock, driving drums, ringing guitar, saxophone solo, gravelly male vocal, late 1980s
+seed: 59673
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:40
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Whistle blows at half past five
+lyrics: Lunch pail swinging in my hand
+lyrics: Sawdust on my coat and hair
+lyrics: A dollar made by hand
+[section chorus]
+bars: 8
+lyrics: Sawmill whistle, call me in
+lyrics: Sawmill whistle, here we go again
+lyrics: My father heard it and his father too
+lyrics: Sawmill whistle, we make it through
+[section verse2 < verse]
+lyrics: Pine smell hangs on every street
+lyrics: The kids all wave from the school bus
+lyrics: My wife leaves coffee on the rail
+lyrics: And a note that just says home
+[section solo]
+bars: 32
+[section outro]
+bars: 4

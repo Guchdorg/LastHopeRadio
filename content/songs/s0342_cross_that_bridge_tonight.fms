@@ -1,0 +1,51 @@
+# cross that bridge tonight: batch L
+# est 2:59 (179s, 88 bars)
+id: s0342_cross_that_bridge_tonight
+title: Cross That Bridge Tonight
+artist: a078_verna_lee_banks
+year: 1968
+genre: soul_rnb
+mood: defiant, upbeat
+energy: 5
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: freedom, love, road
+vocal: f
+source: library
+bpm: 118
+style: sixties soul, tambourine, punchy horns, strings, driving bass, powerful female vocal, call-and-response backing, stomping uptempo
+seed: 6319
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+
+[section intro]
+bars: 12
+[section verse]
+bars: 8
+lyrics: He said, baby, stay a while, but I've stayed long enough
+lyrics: Packed my cardigan and heels in a paper grocery sack
+lyrics: A bridge across the river and a bus that's running rough
+lyrics: And I'm walking to the other side, and I'm not coming back
+[section chorus]
+bars: 8
+lyrics: I'm gonna cross that bridge tonight
+lyrics: Don't you try to stop me, don't you try to hold me tight
+lyrics: Cross that bridge tonight
+lyrics: Everything I want is on the other side
+[section verse2]
+bars: 8
+lyrics: Mama said be careful, but she slipped me twenty bucks
+lyrics: Daddy said nothing, but he carried down my case
+lyrics: The river's wide and dirty and the cables hum and buck
+lyrics: And the wind is at my back, and I'm not out of luck
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: Someday I'll write a song about the girl I used to be
+lyrics: Who stood on the edge of Main with her shoes in her hands
+lyrics: But tonight I'm in a hurry, and it's only me and me
+lyrics: And a bridge, and a future, and a wide, wide land
+[section outro]
+bars: 8

@@ -1,0 +1,48 @@
+# the piano player knows: batch B08
+id: s1434_the_piano_player_knows
+title: The Piano Player Knows
+artist: a205_mavis_dupont
+year: 1967
+genre: jazz_lounge
+mood: melancholy, tender
+energy: 1
+tod: night
+weather: fog
+season: fall
+phase: any
+themes: night, memory, loss
+vocal: f
+source: library
+bpm: 62
+style: smoky lounge jazz, upright bass, brushed drums, muted trumpet, piano, smoky female torch vocal, late 1960s, very slow and hushed
+seed: 29500
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:37
+
+[section intro]
+bars: 4
+[section verse]
+bars: 6
+lyrics: He's seen every lonely face
+lyrics: Come in from the cold
+lyrics: He plays what they need
+lyrics: Never says what he's told
+[section chorus]
+bars: 8
+lyrics: The piano player knows
+lyrics: Every secret in the room
+lyrics: The piano player knows
+lyrics: And plays it soft as perfume
+[section verse2 < verse]
+lyrics: Woman by the window
+lyrics: Turning her ring around slow
+lyrics: He slides into a minor key
+lyrics: And lets the whole thing sing
+[section bridge]
+bars: 8
+lyrics: No one ever tips enough
+lyrics: For what he gives away
+lyrics: But he'll be here tomorrow
+lyrics: Playing what he can't say
+[section outro]
+bars: 8

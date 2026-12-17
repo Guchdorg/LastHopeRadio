@@ -1,0 +1,50 @@
+# sailboat money: batch B14
+id: s1658_sailboat_money
+title: Sailboat Money
+artist: a170_moonlit_pines
+year: 1985
+genre: soft_rock
+mood: upbeat, hopeful
+energy: 3
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: freedom, hope, friends
+vocal: group
+source: library
+bpm: 108
+style: 1980s yacht-rock soft pop, smooth group vocals, acoustic guitars, soft sax, gentle bass, bright and breezy
+seed: 71848
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Saving quarters in a jar
+lyrics: For a boat I'll never own
+lyrics: Lake Cumberland, sunlit calm
+lyrics: And the wind's my telephone
+[section chorus]
+bars: 8
+lyrics: Sailboat money, sailboat money
+lyrics: Every dime a tiny sail
+lyrics: Sailboat money, sailboat money
+lyrics: Wind will fill us when we fail
+[section verse2 < verse]
+lyrics: Neighbor's got a rowboat
+lyrics: With a hole patched in tar
+lyrics: We splash around and call it
+lyrics: The grandest yacht by far
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Some day maybe, some day soon
+lyrics: I'll swap the jar for a mast
+lyrics: But today we float on hope
+lyrics: And hope is moving fast
+[section outro]
+bars: 8

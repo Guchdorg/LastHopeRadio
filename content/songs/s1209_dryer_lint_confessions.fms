@@ -1,0 +1,50 @@
+# dryer lint confessions: batch B03
+id: s1209_dryer_lint_confessions
+title: Dryer Lint Confessions
+artist: a189_nina_kowalczyk
+year: 1992
+genre: alt_rock
+mood: wry, defiant
+energy: 4
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: home, humor
+vocal: f
+bpm: 138
+style: early 1990s angular alt rock, abrasive guitar, tight drums, snarling female vocal, raw dry recording, stop-start dynamics
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 3:00
+source: library
+seed: 61964
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Cleaning out the lint at three a.m.
+lyrics: Found a button, found a dime
+lyrics: Found the note you wrote in pencil
+lyrics: Said you'd be back in time
+[section chorus]
+bars: 8
+lyrics: Dryer lint confessions
+lyrics: Fuzzy gray regrets
+lyrics: Dryer lint confessions
+lyrics: Everything I forget
+[section verse2 < verse]
+lyrics: Tape on the window, rain on the glass
+lyrics: Basement's got a single bulb
+lyrics: I sing to the washer, I yell at the shelf
+lyrics: I'm sick of being a lamb
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: One, two, three, spin
+lyrics: Out it goes again
+lyrics: One, two, three, spin
+lyrics: I'm getting out of this den
+[section outro]
+bars: 4

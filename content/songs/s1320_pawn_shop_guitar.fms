@@ -1,0 +1,48 @@
+# pawn shop guitar: batch B06
+id: s1320_pawn_shop_guitar
+title: Pawn Shop Guitar
+artist: a041_marcus_kane_band
+year: 1985
+genre: classic_rock
+mood: melancholy, defiant
+energy: 4
+tod: day
+weather: rain
+season: winter
+phase: any
+themes: work, loss, memory
+vocal: m
+source: library
+bpm: 126
+style: gritty rock and roll, crunchy electric guitar, bar-room piano, driving drums, hoarse male vocal, mid 1980s, rainy and stubborn
+seed: 99384
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rain on the window of the pawn shop door
+lyrics: A guitar cracked, leaning on the floor
+lyrics: Fifty bucks he said and I counted it twice
+lyrics: My pocket's got lint and a lucky dice
+[section chorus]
+bars: 8
+lyrics: I'll buy it back, I'll buy it back
+lyrics: Soon as I fix this busted track
+lyrics: Pawn shop guitar, you stay right there
+lyrics: Don't let some stranger strum you fair
+[section verse2 < verse]
+lyrics: Picked it up at a bus station sale
+lyrics: Learned my first three chords from a hobo's tale
+lyrics: Now the rent's due, and the strings are old
+lyrics: But a song is worth more than the gold
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Keep the ticket in my shoe
+lyrics: Keep the faith that I'll come through
+[section outro]
+bars: 4

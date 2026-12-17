@@ -1,0 +1,50 @@
+# skating on the reservoir: est 3:07
+id: s0198_skating_on_the_reservoir
+title: Skating on the Reservoir
+artist: a048_annette_fairbanks
+year: 1989
+genre: soft_rock
+mood: tender, hopeful
+energy: 2
+tod: evening, night
+weather: cold, snow
+season: winter
+phase: any
+themes: love, night, memory
+vocal: f
+bpm: 82
+style: late 80s adult contemporary soft rock, soft piano, lush warm synth strings, brushed drums, gentle acoustic guitar, intimate female vocal
+seed: 18415
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The town shut down at seven and the streetlamps hummed
+lyrics: you knocked twice on my window with your mittens on
+lyrics: you said the ice was holding, they had tested it at noon
+lyrics: and we walked out past the pump house underneath the moon
+[section chorus]
+bars: 8
+lyrics: Skating on the reservoir, the whole sky on the floor
+lyrics: two pairs of borrowed skates and nobody keeping score
+lyrics: if I fall you'll catch me, if you fall I'll fall too
+lyrics: skating on the reservoir with you
+[section verse2]
+bars: 8
+lyrics: The ice made sounds like whale songs from a long way down
+lyrics: you said that's just the water saying it still holds
+lyrics: I didn't know a thing about the deep or how it froze
+lyrics: I only knew your laughing and the red tip of your nose
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: They drained it in the spring of eighty-four
+lyrics: there's a parking lot and a feed store
+lyrics: but some nights when the cold comes down this hard
+lyrics: I can hear those blades cut across the yard
+[section outro]
+bars: 4

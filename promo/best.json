@@ -1,0 +1,38 @@
+{
+ "trailer_01": {
+  "seed": "1234",
+  "ms": 4000,
+  "file": "promo/build_s1234/dj/trailer_01/trailer_01.ogg",
+  "asr": 1.0
+ },
+ "trailer_02": {
+  "seed": "42",
+  "ms": 2240,
+  "file": "promo/build_s42/dj/trailer_02/trailer_02.ogg",
+  "asr": 1.0
+ },
+ "trailer_03": {
+  "seed": "1234",
+  "ms": 4000,
+  "file": "promo/build_s1234/dj/trailer_03/trailer_03.ogg",
+  "asr": 1.0
+ },
+ "trailer_04": {
+  "seed": "1234",
+  "ms": 4560,
+  "file": "promo/build_s1234/dj/trailer_04/trailer_04.ogg",
+  "asr": 1.0
+ },
+ "trailer_05": {
+  "seed": "42",
+  "ms": 5440,
+  "file": "promo/build_s42/dj/trailer_05/trailer_05.ogg",
+  "asr": 1.0
+ },
+ "trailer_06": {
+  "seed": "42",
+  "ms": 3360,
+  "file": "promo/build_s42/dj/trailer_06/trailer_06.ogg",
+  "asr": 0.9523809523809523
+ }
+}

@@ -1,0 +1,44 @@
+# foreman's whistle: batch W
+id: s0791_foreman_s_whistle
+title: Foreman's Whistle
+artist: a025_copperhead_mile
+year: 1980
+genre: classic_rock
+mood: defiant, upbeat
+energy: 5
+tod: morning
+weather: any
+season: any
+phase: any
+themes: work, freedom
+vocal: group
+bpm: 128
+style: swaggering southern rock, twin lead guitars, organ, pounding drums, raspy male vocal, driving boogie, early 1980s, loud and proud
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:08
+source: library
+seed: 82215
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Whistle blows at six o'clock
+lyrics: Boots hit the floor like a rock
+lyrics: Lunch pail swinging down the lane
+lyrics: Another day, same old chain
+[section chorus]
+bars: 8
+lyrics: Hear the foreman's whistle
+lyrics: Hear it ring
+lyrics: Hear the foreman's whistle
+lyrics: Make the whole town sing
+[section verse2 < verse]
+lyrics: Steel and sweat and a heavy hand
+lyrics: Brothers shoulder to shoulder stand
+lyrics: Gonna work it out till the sun goes down
+lyrics: Then we're loud in the heart of town
+[section solo]
+bars: 52
+[section outro]
+bars: 4

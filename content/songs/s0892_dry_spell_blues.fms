@@ -1,0 +1,44 @@
+# dry spell blues: batch Y
+id: s0892_dry_spell_blues
+title: Dry Spell Blues
+artist: a114_tin_roof_shuffle
+year: 1981
+genre: blues
+mood: melancholy, wry
+energy: 3
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: work, nature
+vocal: group
+bpm: 92
+style: swampy blues, boogie piano, slide guitar, shuffling drums, gruff male lead vocal, 1980s swampy blues, boogie piano, slide guitar, shuffling drums, gruff male vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:57
+source: library
+seed: 82316
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Ain't rained in thirty days
+lyrics: Creek bed cracked like glass
+lyrics: Corn is curled up like a fist
+lyrics: Praying that the clouds will pass
+[section chorus]
+bars: 8
+lyrics: Got the dry spell blues, got the dry spell blues
+lyrics: Pray for rain, got nothing left to lose
+lyrics: Got the dry spell blues, got the dry spell blues
+lyrics: Dust in my coffee and dust in my shoes
+[section verse2 < verse]
+lyrics: Preacher says be patient
+lyrics: Banker says he won't wait
+lyrics: I just watch the weather vane
+lyrics: Pointing at the empty gate
+[section solo]
+bars: 20
+[section outro]
+bars: 4

@@ -1,0 +1,16 @@
+id: j027_dial_rock
+title: Dial Drive
+genre: classic_rock
+style: polished rock radio station jingle, driving electric guitar riff, tight mixed vocal group harmony, big drums, professional jingle package, station ID
+bpm: 132
+seed: 307
+phase: any
+subtitle: 100.4
+form: intro tag
+
+[section intro]
+bars: 1
+[section tag]
+bars: 4
+lyrics: The hits you love,
+lyrics: on one-oh-oh point four

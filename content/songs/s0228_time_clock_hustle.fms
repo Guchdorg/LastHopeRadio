@@ -1,0 +1,58 @@
+# time clock hustle: est 3:03
+id: s0228_time_clock_hustle
+title: Time Clock Hustle
+artist: a148_mc_quickstep_and_dj_brass
+year: 1990
+genre: hiphop
+mood: upbeat, defiant
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, freedom, humor
+vocal: duet
+bpm: 94
+style: 1990 boom-bap hip hop, hard drum break, funky horn sample, deep bassline, vinyl scratches, two confident male MCs trading bars, clean
+seed: 18445
+form: intro verse chorus verse2 chorus bridge verse3 chorus outro
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Wake up at six with the sun in my face
+lyrics: bus pass in my pocket, got a long way to chase
+lyrics: punch in at seven, got a vest and a name
+lyrics: every day is the same, but I'm not the same
+lyrics: make a dollar, make a plan, make a way, make a stand
+lyrics: got a dream in my head and a pen in my hand
+[section chorus]
+bars: 8
+lyrics: It's the time clock hustle, push the card, take the time
+lyrics: nine to five, but the rhyme's all mine
+lyrics: it's the time clock hustle, I'm on the grind
+lyrics: clocking out with a beat in my mind
+[section verse2]
+bars: 12
+lyrics: Lunch is thirty minutes, got a sandwich and a song
+lyrics: scribbling on a napkin where the rhymes belong
+lyrics: my boss thinks I'm slacking but I'm working on the flow
+lyrics: and a rhyme is just a job that you can't let go
+lyrics: saving up for turntables, saving up for a mic
+lyrics: one day I'll be a legend, that's the way I like
+[section bridge]
+bars: 8
+lyrics: Check it, check it, one two, one two
+lyrics: whatever you do, do it well, you do
+lyrics: if the work is honest, it's all the same
+lyrics: punch the clock, then punch the game
+[section verse3]
+bars: 8
+lyrics: Friday at five and the whole crew's out
+lyrics: we're laughing on the corner, there's no doubt
+lyrics: we made it through the week with a smile and a rhyme
+lyrics: and we'll do it all again, in time
+[section outro]
+bars: 4

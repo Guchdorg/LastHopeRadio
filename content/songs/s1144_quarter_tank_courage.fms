@@ -1,0 +1,50 @@
+# quarter tank courage: batch B02
+id: s1144_quarter_tank_courage
+title: Quarter Tank Courage
+artist: a154_the_tater_hill_drifters
+year: 1983
+genre: country
+mood: defiant, hopeful
+energy: 3
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: road, freedom
+vocal: group
+source: library
+bpm: 104
+style: early 80s country rock, twangy telecaster, pedal steel, steady mid-tempo drums, rowdy group harmonies, open-road feel
+seed: 96008
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Needle's leaning on the letter E
+lyrics: Sun is going down behind the hill
+lyrics: I got four dollars and a map
+lyrics: And a feeling I can't kill
+[section chorus]
+bars: 8
+lyrics: Quarter tank of courage
+lyrics: Quarter pack of gum
+lyrics: Two hundred miles of nothing
+lyrics: And a place I'm going from
+[section verse2 < verse]
+lyrics: Radio's fading to a hiss
+lyrics: I sing the verses I remember
+lyrics: Mile marker twenty-two says go
+lyrics: Even in November
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Somebody left a light on
+lyrics: At the filling station door
+lyrics: I'll take that as an invitation
+lyrics: And I'll roll on some more
+[section outro]
+bars: 4

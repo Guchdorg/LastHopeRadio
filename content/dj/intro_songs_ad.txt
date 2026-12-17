@@ -1,0 +1,121 @@
+# Last Hope Radio: love ballad song intros, batch AD
+
+@intro_s1045_01
+#: category=intro for_song=s1045_porch_light_promise
+This is Porch Light Promise, by Wade Ellison.
+My mother left the porch light on for me till I was thirty.
+I'm still not over it.
+
+@intro_s1046_01
+#: category=intro for_song=s1046_stay_till_the_record_ends
+Wade Ellison, with Stay Till the Record Ends.
+I slow-danced to this one at a school dance, badly.
+I stepped on a girl named Pamela twice.
+
+@intro_s1047_01
+#: category=intro for_song=s1047_letter_in_your_handwriting
+Here's Wade Ellison, singing Letter in Your Handwriting.
+I still keep a shoebox of letters.
+It's heavier than it looks.
+
+@intro_s1048_01
+#: category=intro for_song=s1048_slow_road_home_to_you
+Slow Road Home to You, from Wade Ellison.
+Like all good ballads, it has a car and a feeling.
+It's a slow song, so settle in.
+
+@intro_s1049_01
+#: category=intro for_song=s1049_every_light_left_on
+This is Every Light Left On, by Wade Ellison.
+Okay, I'll admit it.
+This is one of my karaoke songs, and I do the strings part too.
+
+@intro_s1050_01
+#: category=intro for_song=s1050_neon_over_the_parking_lot
+Cole Prentiss, with Neon Over the Parking Lot.
+This one has synthesizers and a very big drum at the end.
+The drum is the best part. Wait for it.
+
+@intro_s1051_01
+#: category=intro for_song=s1051_waiting_on_the_wire
+Waiting on the Wire is Cole Prentiss.
+It's about a phone cord and a lot of nerve.
+I've been that man by a phone.
+
+@intro_s1052_01
+#: category=intro for_song=s1052_glass_between_us
+Here's Glass Between Us, by Cole Prentiss.
+He sings it like a man pressing his hand to a window.
+I know that feeling, strangely.
+
+@intro_s1053_01
+#: category=intro for_song=s1053_last_bus_out_of_your_town
+Cole Prentiss is next, with Last Bus Out of Your Town.
+He used to be a drummer, and you can hear it.
+He hits those drums like he's leaving the station.
+
+@intro_s1054_01
+#: category=intro for_song=s1054_midnight_won_t_wait
+This is Midnight Won't Wait, by Cole Prentiss.
+It sounds like the end of a movie I'd rent.
+Tissues are optional. Mine are ready.
+
+@intro_s1055_01
+#: category=intro for_song=s1055_one_candle_in_the_window
+Dirk Maloney, with One Candle in the Window.
+Lighters up, fellow indoor enthusiasts.
+If you've only got a flashlight, that counts.
+
+@intro_s1056_01
+#: category=intro for_song=s1056_your_name_on_the_dashboard
+Cobalt Mercy's next, with Your Name on the Dashboard.
+A very loud band sings a very quiet thing.
+The guitar solo gets me every time.
+
+@intro_s1057_01
+#: category=intro for_song=s1057_still_yours_in_the_morning
+Here's Brass Knuckle Choir with Still Yours in the Morning.
+Yes, the name is a lot, and the song is a hug.
+Sing along on the chorus. Nobody's listening.
+
+@intro_s1058_01
+#: category=intro for_song=s1058_wait_for_me_at_the_gate
+Wolf Hollow, with Wait for Me at the Gate.
+Big guitars and a bigger heart.
+I do this one in the shower, with an air guitar.
+
+@intro_s1059_01
+#: category=intro for_song=s1059_the_sky_is_wide_enough_for_two
+Annette Fairbanks sings The Sky Is Wide Enough for Two.
+Watch for the key change at the end.
+It lifts the whole room by about a foot.
+
+@intro_s1060_01
+#: category=intro for_song=s1060_say_it_again_slowly
+Toni Rae Pickett, with Say It Again Slowly.
+She takes her time, and she's earned it.
+She takes her time, and the key change is a mountain.
+
+@intro_s1061_01
+#: category=intro for_song=s1061_lay_your_head_down_easy
+Moonlit Pines, with Lay Your Head Down Easy.
+If you're tired, this is your song.
+If you're not tired yet, give it three minutes.
+
+@intro_s1062_01
+#: category=intro for_song=s1062_two_names_on_one_mailbox
+This is Two Names on One Mailbox, by Jordan and Vee.
+He sings first, she sings second, and then they're both in it.
+I've tried both parts alone in the car. It went badly.
+
+@intro_s1063_01
+#: category=intro for_song=s1063_meet_me_at_the_last_reel
+Lamar and Denise Pryor, with Meet Me at the Last Reel.
+It belongs in a movie, and I'd watch that movie.
+Bring a napkin for the popcorn and the tears.
+
+@intro_s1064_01
+#: category=intro for_song=s1064_whatever_road_you_re_on
+Dorian and June Wyatt, with Whatever Road You're On.
+He sings a verse, then she answers him.
+It's the kind of song that makes you call someone.

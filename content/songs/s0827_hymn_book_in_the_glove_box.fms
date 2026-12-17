@@ -1,0 +1,44 @@
+# hymn book in the glove box: batch X
+id: s0827_hymn_book_in_the_glove_box
+title: Hymn Book in the Glove Box
+artist: a020_jimmy_ray_stallworth
+year: 1976
+genre: country
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: faith, road
+vocal: m
+bpm: 74
+style: country soul, warm electric piano, steel guitar, mid-tempo drums, husky male vocal, slow country soul, electric piano and weeping steel, mid 1970s, quiet and searching
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:01
+source: library
+seed: 82251
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: There's a hymn book in my glove box
+lyrics: Pages soft from Mama's hands
+lyrics: I don't know what I believe now
+lyrics: But I keep it where it stands
+[section chorus]
+bars: 8
+lyrics: I pray a little, I doubt a lot
+lyrics: I drive through the dark with what I've got
+lyrics: Lord, if you're listening, I'm still here
+lyrics: Hymn book in the glove box, year after year
+[section verse2 < verse]
+lyrics: Rain on the windshield, the road is long
+lyrics: I hum the verse, I forget the song
+lyrics: Something in me still sits in the pew
+lyrics: Waiting on a word to come through
+[section solo]
+bars: 8
+[section outro]
+bars: 4

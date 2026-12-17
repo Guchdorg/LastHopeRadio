@@ -1,0 +1,44 @@
+# windshield wipers: batch W
+id: s0797_windshield_wipers
+title: Windshield Wipers
+artist: a047_tom_whitacre
+year: 1985
+genre: soft_rock
+mood: tender, peaceful
+energy: 2
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: road, rain, home
+vocal: m
+bpm: 84
+style: adult contemporary rock, clean electric guitar, piano, warm bass, smooth male vocal, slow and steady, mid 1980s, quiet and warm
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:03
+source: library
+seed: 82221
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Wipers swing across the glass
+lyrics: Headlights stretch down the pass
+lyrics: Radio low and the heater on
+lyrics: I'm halfway home and the night is long
+[section chorus]
+bars: 8
+lyrics: Windshield wipers keeping time
+lyrics: Windshield wipers, steady chime
+lyrics: Every drop is a mile behind
+lyrics: Windshield wipers, peace of mind
+[section verse2 < verse]
+lyrics: Little town sleeping in the rain
+lyrics: One porch light and the window pane
+lyrics: I'll be there before the clock strikes one
+lyrics: Wipers waving, the day is done
+[section solo]
+bars: 16
+[section outro]
+bars: 4

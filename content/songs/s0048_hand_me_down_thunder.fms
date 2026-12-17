@@ -1,0 +1,47 @@
+# hand me down thunder: est 2:57 (177s)
+id: s0048_hand_me_down_thunder
+title: Hand Me Down Thunder
+artist: a032_gideon_flatt
+year: 1986
+genre: classic_rock
+mood: tender, hopeful
+energy: 3
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: family, memory, road
+vocal: m
+source: library
+bpm: 92
+style: guitar-driven rock, crunchy rhythm guitar, big drums, gritty male vocal, mid-tempo anthemic build, warm bass, stadium guitar solo, mid 1980s production
+seed: 4202
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+
+[section verse]
+bars: 8
+lyrics: Daddy's old Ford had a dent in the door
+lyrics: A radio stuck on the ballgame score
+lyrics: Two hundred thousand miles, and it ran sweet a while
+lyrics: Every road I know he drove with a smile
+[section verse2 < verse]
+lyrics: Now I'm in the seat with his hat on the dash
+lyrics: Teaching my boy how to ease on the gas
+lyrics: He's got his feet up and the window rolled down
+lyrics: And he's learning the names of all the roads in town
+[section chorus]
+bars: 8
+lyrics: Hand me down thunder, hand me down rain
+lyrics: Hand me down every road in the lane
+lyrics: Everything my father had is mine to give away
+lyrics: Hand me down thunder, and I'll hand it down someday
+[section bridge]
+bars: 8
+lyrics: Some things don't rust and some things don't break
+lyrics: Some things you carry for somebody's sake
+[section solo]
+bars: 12
+[section intro]
+bars: 4
+[section outro]
+bars: 4

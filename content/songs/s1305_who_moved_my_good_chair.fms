@@ -1,0 +1,50 @@
+# who moved my good chair: batch B05
+id: s1305_who_moved_my_good_chair
+title: Who Moved My Good Chair
+artist: a186_walter_and_ruthie_gaines
+year: 1976
+genre: soul_rnb
+mood: wry, upbeat
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: home, humor, love
+vocal: duet
+source: library
+bpm: 98
+style: 1970s soul duet, funky bass, wah guitar, string swells, conversational male and female vocals, playful and groovy
+seed: 71343
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:56
+
+[section verse]
+bars: 8
+lyrics: I come home from the plant
+lyrics: Where'd you sit down, dear
+lyrics: The chair is gone, I swear
+lyrics: I moved it over here
+[section chorus]
+bars: 8
+lyrics: Who moved my good chair
+lyrics: Who moved my good chair
+lyrics: I'm not moving the chair
+lyrics: Ruthie, I'm just standing there
+[section verse2 < verse]
+lyrics: It was in the way, my love
+lyrics: It was in the way of me
+lyrics: Sit on the couch, you stubborn man
+lyrics: Yes, dear, as you see
+[section bridge]
+bars: 8
+lyrics: We've been fighting over that chair for years
+lyrics: Both of us laughing through our tears
+lyrics: Put it back, put it back
+lyrics: I'll sit on the floor, we'll call it a pact
+[section intro]
+bars: 4
+[section solo]
+bars: 16
+[section outro]
+bars: 4

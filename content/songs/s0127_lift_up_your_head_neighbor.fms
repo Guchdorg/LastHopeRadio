@@ -1,0 +1,52 @@
+# lift up your head, neighbor: batch D song
+# est 2:52
+id: s0127_lift_up_your_head_neighbor
+title: Lift Up Your Head, Neighbor
+artist: a147_faith_ann_corley
+year: 1990
+genre: gospel
+mood: hopeful, upbeat
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: hope, friends, faith
+vocal: f
+source: library
+bpm: 100
+style: contemporary gospel, piano, light synth pad, soft drums, uplifting female vocal and choir, warm late-80s production
+seed: 4205
+form: intro verse prechorus chorus verse2 prechorus chorus bridge chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I saw you at the market with your eyes cast on the ground
+lyrics: you haven't been to meeting in a month
+lyrics: I know that you've been hurting and I know you've lost a lot
+lyrics: but I'm telling you you're not alone
+[section prechorus]
+bars: 4
+lyrics: Take my hand, take my hand
+lyrics: I'll walk with you where you stand
+[section chorus]
+bars: 8
+lyrics: Lift up your head, neighbor, there's a morning in your eyes
+lyrics: lift up your head, neighbor, there's a mercy in the skies
+lyrics: we are stronger side by side than anyone alone
+lyrics: lift up your head, neighbor, we are going home
+[section verse2]
+bars: 8
+lyrics: Remember when the flood came and you opened up your door
+lyrics: you fed a dozen strangers off a single pot of rice
+lyrics: the good you've done is written
+lyrics: on the walls of this whole town
+lyrics: and it's coming back to you in kind
+[section bridge]
+bars: 8
+lyrics: One more mile and one more day
+lyrics: the Lord will make a way
+[section outro]
+bars: 4

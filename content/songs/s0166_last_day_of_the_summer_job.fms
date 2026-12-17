@@ -1,0 +1,49 @@
+# last day of the summer job: est 2:56
+id: s0166_last_day_of_the_summer_job
+title: Last Day of the Summer Job
+artist: a092_hollow_cassette
+year: 1989
+genre: alt_rock
+mood: upbeat, hopeful
+energy: 4
+tod: day, evening
+weather: hot
+season: summer
+phase: any
+themes: work, freedom, friends
+vocal: group
+source: library
+bpm: 120
+style: late 80s college rock, bright jangly guitars, steady bass, clean drums, earnest male vocal, bouncy and nostalgic, big singalong chorus
+seed: 16622
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Hose coiled up in the back of the shed
+lyrics: sunburn on my neck and a ball cap on my head
+lyrics: three months of mowing and a check in my hand
+lyrics: and a whole last Friday with nothing planned
+[section verse2 < verse]
+lyrics: The boss shakes my hand like I'm the man
+lyrics: tells me come back next June if I can
+lyrics: I grin and I nod and I'm already gone
+lyrics: down the road with the windows rolled down
+[section chorus]
+bars: 8
+lyrics: It's the last day of the summer job
+lyrics: the last time I'll punch the clock
+lyrics: tomorrow I'm a free man, free as a bird
+lyrics: the last day of the summer job
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Tan lines and gas money and a mix tape
+lyrics: a pocket full of plans I have yet to make
+lyrics: I'll miss the guys, I'll miss the heat
+lyrics: I'll miss the sweat and the lemonade sweet
+[section outro]
+bars: 8

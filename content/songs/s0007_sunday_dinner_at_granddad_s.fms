@@ -1,0 +1,49 @@
+# sunday dinner at granddad's: batch A
+id: s0007_sunday_dinner_at_granddad_s
+title: Sunday Dinner at Granddad's
+artist: a007_lonnie_gaither
+year: 1962
+genre: country
+mood: tender, wry
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: family, memory
+vocal: m
+bpm: 88
+seed: 7420
+source: library
+style: early country, slap bass, twangy clean guitar, brushed snare, plainspoken baritone male vocal, 1960s mono recording warmth, easy two-step feel
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:54
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Fourteen cousins on the porch and a dog beneath the swing
+lyrics: Aunt Pearl is slicing ham and she's got something to say
+lyrics: Granddad says the blessing and he takes his own sweet time
+lyrics: and the biscuits get a little cold, but nobody'd complain
+[section chorus]
+bars: 8
+lyrics: Sunday dinner at Granddad's, pass the beans around
+lyrics: a chair for every one of us and one more on the ground
+lyrics: he never counted heads, he just set another plate
+lyrics: Sunday dinner at Granddad's, nobody's ever late
+[section verse2 < verse]
+lyrics: The men talk about weather and the price of feed and corn
+lyrics: the women talk of everything they never say out loud
+lyrics: kids run the cornfield till the dinner bell is rung
+lyrics: and Granddad winks and tells us that he's never seen a crowd
+[section solo]
+bars: 8
+[section verse3 < verse]
+lyrics: Now the house is sold and empty and the porch has gone
+lyrics: I drove out there last summer just to sit and hold my hat
+lyrics: I swear I smelled the cornbread and I heard him laugh
+lyrics: and I set the table in my head, and there was room for that
+[section outro]
+bars: 4

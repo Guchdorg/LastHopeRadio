@@ -1,0 +1,15 @@
+id: j006_lounge_late
+title: Lounge Late
+genre: jazz_lounge
+style: smooth lounge jazz jingle, brushed drums, upright bass, warm electric piano, silky crooner vocal, late night station ID
+bpm: 84
+seed: 106
+phase: any
+form: intro tag
+
+[section intro]
+bars: 1
+[section tag]
+bars: 3
+lyrics: Last Hope Radio, one hundred point four,
+lyrics: still here, still talking

@@ -1,0 +1,57 @@
+# everybody brought a little: batch O
+# est 2:40
+id: s0463_everybody_brought_a_little
+title: Everybody Brought a Little
+artist: a037_sundown_parade
+year: 1972
+genre: classic_rock
+mood: hopeful, peaceful
+energy: 3
+tod: evening
+weather: any
+season: winter
+phase: any
+themes: friends, small_town, home
+vocal: group
+source: library
+bpm: 96
+seed: 45410
+style: folk rock, jangling twelve-string guitar, warm organ, loose drums, mellow group harmony vocals, 1970s, shuffling gentle groove
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: Betty lost her husband and the winter's been long
+lyrics: The cupboard's looking empty and the pantry's all wrong
+lyrics: So we knocked on every door along Maple Lane
+lyrics: Said bring what's in your hands, and bring it all the same
+
+[section chorus]
+bars: 8
+lyrics: Everybody brought a little
+lyrics: A can of beans, a loaf of bread
+lyrics: Everybody brought a little
+lyrics: And now the table's spread
+
+[section verse2]
+bars: 8
+lyrics: There was salt from Mrs. Henry and a candle from the Smiths
+lyrics: A sack of flour, a jar of jam, a bag of dried-up figs
+lyrics: Nobody had a whole lot, but when we put it down
+lyrics: We had enough for Betty, and enough for the town
+
+[section bridge]
+bars: 8
+lyrics: A little here, a little there
+lyrics: It adds up to a feast
+lyrics: When you've got a street that shares
+lyrics: There's always more than enough
+
+[section solo]
+bars: 8
+
+[section outro]
+bars: 4

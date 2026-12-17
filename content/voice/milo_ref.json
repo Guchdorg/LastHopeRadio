@@ -1,0 +1,6 @@
+{
+ "ref_audio": "milo_ref.wav",
+ "ref_text": "Morning, fellow indoor enthusiasts. (clears throat) It's raining on Irvington, which means the roof gutter is singing again. I put a pot under it. (laugh) Free water is free water.",
+ "origin": "Breeze TTS 2 Voice Design, design d4_kentucky_hint, seed 42, cfg 4",
+ "design_instruction": "A gentle young man from rural Kentucky, late twenties, with a light Southern lilt and a mid-range voice. Plain-spoken, warm and wry, never theatrical, like a small-town radio announcer."
+}

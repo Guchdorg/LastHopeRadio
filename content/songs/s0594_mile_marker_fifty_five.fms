@@ -1,0 +1,49 @@
+# mile marker fifty-five: batch R
+id: s0594_mile_marker_fifty_five
+title: Mile Marker Fifty-Five
+artist: a128_digital_zoo
+year: 1983
+genre: new_wave
+mood: upbeat, wry
+energy: 4
+tod: day, night
+weather: clear
+season: summer
+phase: any
+themes: road, freedom
+vocal: group
+bpm: 132
+seed: 50951
+source: library
+style: robotic synth new wave, sequenced synthesizers, drum machine, playful vocoder-like group vocals, early 1980s, road trip energy
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Dashboard blinking, tank is full
+lyrics: Green sign flashing, mile after mile
+lyrics: Counting posts like a chorus pull
+lyrics: Highway stretching in a straight line style
+[section chorus]
+bars: 16
+lyrics: Mile marker fifty-five
+lyrics: Mile marker fifty-five
+lyrics: Keep the engine alive
+lyrics: Mile marker fifty-five
+[section verse2]
+bars: 12
+lyrics: Truck stop coffee in a paper cup
+lyrics: Radio static between two towns
+lyrics: Windows down and the wind is up
+lyrics: Sun is melting and the evening drowns
+[section bridge]
+bars: 16
+lyrics: Zero, one, two, three, four
+lyrics: Numbers on the white post count
+lyrics: Every mile is one mile more
+lyrics: Every mile is a great amount
+[section outro]
+bars: 8

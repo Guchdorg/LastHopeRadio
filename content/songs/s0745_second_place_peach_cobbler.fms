@@ -1,0 +1,44 @@
+# second place peach cobbler: batch V
+id: s0745_second_place_peach_cobbler
+title: Second Place Peach Cobbler
+artist: a004_darlene_tuckett
+year: 1976
+genre: country
+mood: wry, upbeat
+energy: 3
+tod: day
+weather: any
+season: summer
+phase: any
+themes: small_town, humor
+vocal: f
+bpm: 112
+style: classic country shuffle, steel guitar, brushed drums, warm female vocal with a slight twang, 1970s, playful and bright
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82169
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mabel's got the blue ribbon, she's had it nine years
+lyrics: Me, I've got a cobbler and a lot of nerve, it appears
+lyrics: The judge took a bite and he wiped off his chin
+lyrics: And he said, honey, it's close, but you didn't win
+[section chorus]
+bars: 8
+lyrics: Second place peach cobbler, I'm proud of it still
+lyrics: Second place peach cobbler on the fairground hill
+lyrics: Let Mabel have her ribbon, I'll take the crowd
+lyrics: Second place peach cobbler and I'm laughing out loud
+[section verse2 < verse]
+lyrics: Next year I'll add cinnamon and a pinch of pride
+lyrics: I'll bring a bigger dish and I'll stand there by her side
+lyrics: Folks lined up with forks 'fore the judging was through
+lyrics: Said the ribbon's for Mabel, but the plate's all for you
+[section solo]
+bars: 36
+[section outro]
+bars: 4

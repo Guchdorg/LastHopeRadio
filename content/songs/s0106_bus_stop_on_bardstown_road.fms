@@ -1,0 +1,51 @@
+# bus stop on bardstown road: batch C song
+id: s0106_bus_stop_on_bardstown_road
+title: Bus Stop on Bardstown Road
+artist: a130_angular_sunday
+year: 1987
+genre: new_wave
+mood: upbeat, hopeful
+energy: 4
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: small_town, friends, memory
+vocal: group
+source: library
+bpm: 138
+style: jangly new wave, bright ringing guitar, bubbling synthesizer, danceable drums, earnest male vocal, 1987 Louisville college-radio sound
+seed: 10601
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:46
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: The number seventeen is late
+lyrics: the sky is turning blue
+lyrics: I've got a quarter and a tape
+lyrics: and a thing I want to do
+[section chorus]
+bars: 8
+lyrics: Bus stop on Bardstown Road
+lyrics: there's a song in my head
+lyrics: bus stop on Bardstown Road
+lyrics: I've got somewhere to be instead
+[section verse2]
+bars: 8
+lyrics: A girl in yellow boots walks by
+lyrics: a boy is selling flowers
+lyrics: the whole street smells of coffee
+lyrics: and we're waiting here for hours
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Everybody gets on eventually
+lyrics: everybody finds their stop
+lyrics: but this is my best moment
+lyrics: at the corner and the top
+[section outro]
+bars: 12

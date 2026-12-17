@@ -1,0 +1,44 @@
+# glitter tax: batch B02
+id: s1163_glitter_tax
+title: Glitter Tax
+artist: a178_nikki_vale
+year: 1988
+genre: pop80s
+mood: upbeat, wry
+energy: 5
+tod: night
+weather: any
+season: any
+phase: any
+themes: humor, friends, night
+vocal: f
+source: library
+bpm: 126
+style: upbeat synth-pop, gated drums, punchy synth bass, sparkling keys, bright female vocal, big hook, late 1980s dance floor
+seed: 96141
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hair spray cloud in the bathroom
+lyrics: Sequins on the floor
+lyrics: Ten more minutes, don't rush me
+lyrics: I'm almost out the door
+[section chorus]
+bars: 8
+lyrics: Pay the glitter tax
+lyrics: Everything I own sparkles
+lyrics: Pay the glitter tax
+lyrics: Get on the floor
+[section verse2 < verse]
+lyrics: Girls are in the parking lot
+lyrics: Singing at the stars
+lyrics: Someone's got a boom box going
+lyrics: On the hood of a car
+[section solo]
+bars: 44
+[section outro]
+bars: 4

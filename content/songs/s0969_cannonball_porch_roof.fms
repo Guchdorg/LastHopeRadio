@@ -1,0 +1,44 @@
+# cannonball porch roof: batch AA
+id: s0969_cannonball_porch_roof
+title: Cannonball Porch Roof
+artist: a188_paper_hymnal
+year: 1992
+genre: alt_rock
+mood: wry, melancholy
+energy: 3
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: memory, friends, humor
+vocal: group
+bpm: 110
+style: fuzzy 1990s indie rock, detuned guitars, wandering bass, loose drums, mumbled male vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:03
+source: library
+seed: 82393
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: We climbed up on the porch roof, drunk on Kool-Aid and dares
+lyrics: Summer in the gutter, shingles in our hair
+lyrics: Dave had a flashlight, I had a bad plan
+lyrics: Somebody's mom was shouting, we ran
+[section chorus]
+bars: 8
+lyrics: Cannonball porch roof, cannonball porch roof
+lyrics: We jumped and we didn't ask for proof
+lyrics: Skinned knees and a laughing sound
+lyrics: Cannonball porch roof, hit the ground
+[section verse2 < verse]
+lyrics: Fifteen years until I come back through
+lyrics: The roof is gone, the yard looks new
+lyrics: A kid I don't know waves from the lawn
+lyrics: And I wave back, all gone
+[section solo]
+bars: 36
+[section outro]
+bars: 4

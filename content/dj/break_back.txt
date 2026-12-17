@@ -1,0 +1,29 @@
+# Last Hope Radio: back from break
+@breakback_fuel_01
+#: category=break_back power=off
+Okay, I'm back. Big Doug is fed and happy.
+He sounds smoother already.
+I smell like diesel, which is not a great look.
+But we're still on the air, so that counts as a win.
+
+@breakback_lunch_01
+#: category=break_back tod=day lead=yes
+And I'm back. Lunch was peaches and a few crackers.
+It was fine. It was food.
+If you're eating something good right now, don't tell me.
+Anyway. Let's get back to the music.
+
+@breakback_roof_01
+#: category=break_back
+Back from the roof.
+My knees are tired, but the view was calm.
+Nothing moving that I could see, which is how I like it.
+The news desk reports no news.
+That's the best news there is.
+
+@breakback_static_01
+#: category=break_back days=3- lead=yes
+Okay, I'm back. The cat got his tuna.
+He ate it, looked at me, and walked away.
+That's the thank-you I get.
+Last Hope Radio staff meeting adjourned. Back to the records.

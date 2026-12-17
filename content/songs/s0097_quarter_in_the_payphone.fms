@@ -1,0 +1,54 @@
+# quarter in the payphone: batch C song
+id: s0097_quarter_in_the_payphone
+title: Quarter in the Payphone
+artist: a002_june_halloway
+year: 1989
+genre: pop80s
+mood: hopeful, tender
+energy: 4
+tod: night
+weather: rain
+season: any
+phase: any
+themes: love, night
+vocal: f
+source: library
+bpm: 118
+style: glossy late-80s dance pop, pulsing synth bass, shimmering chords, crisp drum machine, emotive female vocal, bittersweet but danceable
+seed: 9701
+form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
+# est 2:50
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Rain on the glass of the corner booth
+lyrics: a quarter in my palm
+lyrics: the number's burned inside my head
+lyrics: and I'm trying to stay calm
+[section pre]
+bars: 4
+lyrics: Ring, ring, ring, ring
+[section chorus]
+bars: 8
+lyrics: Quarter in the payphone, I'm calling you
+lyrics: quarter in the payphone, tell me what to do
+lyrics: the line is busy but I'll stay
+lyrics: a quarter in the payphone, night turns into day
+[section verse2]
+bars: 8
+lyrics: Taxis spray the avenue
+lyrics: a streetlight starts to hum
+lyrics: I'm talking to the dial tone
+lyrics: and saying all I should have said
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: If you pick up, I'll say hello
+lyrics: if you don't, I'll understand
+lyrics: I'll hang up softly, hold the line
+lyrics: with the receiver in my hand
+[section outro]
+bars: 4

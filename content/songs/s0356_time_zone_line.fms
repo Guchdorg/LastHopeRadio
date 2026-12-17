@@ -1,0 +1,47 @@
+# time zone line: batch L
+# est 2:52 (172s, 76 bars)
+id: s0356_time_zone_line
+title: Time Zone Line
+artist: a124_cold_harbor_switch
+year: 1983
+genre: new_wave
+mood: wry, tense
+energy: 4
+tod: any
+weather: any
+season: any
+phase: any
+themes: road, humor, memory
+vocal: group
+source: library
+bpm: 106
+style: angular new wave, jittery guitar, synth stabs, tight drums, deadpan male vocal, staccato and nervy, early 80s
+seed: 7061
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 16
+[section verse]
+bars: 8
+lyrics: Cross the county line and an hour disappears
+lyrics: Nobody asked me, nobody sent a warning
+lyrics: Sixty minutes gone, and I'm still on the road
+lyrics: Clock on the dashboard says I'm out of time
+[section chorus]
+bars: 8
+lyrics: Time zone line, time zone line
+lyrics: One side's later, one side's mine
+lyrics: Lose an hour, lose a day
+lyrics: Time zone line, I'm on my way
+[section verse2]
+bars: 8
+lyrics: Gas station on the border with two clocks on the wall
+lyrics: One says half past nine and one says half past ten
+lyrics: The clerk says, which one's right, and she shrugs at it all
+lyrics: And I buy a pack of gum, and I go through again
+[section bridge]
+bars: 4
+lyrics: Tick, tick, going backward
+lyrics: Tick, tick, going forward
+[section outro]
+bars: 16

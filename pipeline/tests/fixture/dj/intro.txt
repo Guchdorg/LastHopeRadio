@@ -1,0 +1,8 @@
+@intro_s0001_iron_road_01
+#: category=intro for_song=s0001_iron_road
+#: weight=1
+Here's one for anybody out on the road tonight. This is Iron Road, by Rust County Line.
+
+@intro_generic_01
+#: category=intro tod=night
+Alright, let's turn it up a little. This next one has been rattling around my head all week.

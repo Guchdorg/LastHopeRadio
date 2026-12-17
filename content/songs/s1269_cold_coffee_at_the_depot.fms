@@ -1,0 +1,50 @@
+# cold coffee at the depot: batch B05
+id: s1269_cold_coffee_at_the_depot
+title: Cold Coffee at the Depot
+artist: a152_hazel_brightwell
+year: 1961
+genre: country
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: love, loss, road
+vocal: f
+source: library
+bpm: 84
+style: 1950s honky-tonk country ballad, weeping steel guitar, upright bass, brushed snare, high lonesome female vocal, mono feel, slow and sad
+seed: 70011
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section verse]
+bars: 8
+lyrics: Ticket's in my glove, the bus is late
+lyrics: Rain is on the awning, drip by drip
+lyrics: Counter girl keeps pouring what she's got
+lyrics: I keep sipping and I keep my grip
+[section chorus]
+bars: 8
+lyrics: Cold coffee at the depot
+lyrics: You said you'd meet me by the door
+lyrics: Cold coffee at the depot
+lyrics: And I don't know what I'm waiting for
+[section verse2 < verse]
+lyrics: Man in a hat is reading yesterday
+lyrics: Baby on a bench has found her thumb
+lyrics: Every time the headlights sweep the glass
+lyrics: I stand up straight, and it's no one
+[section bridge]
+bars: 8
+lyrics: If you come I'll say I just got in
+lyrics: If you don't I'll say I never planned
+lyrics: Either way I'll wear the same old smile
+lyrics: And tip the girl a dime for understanding
+[section intro]
+bars: 4
+[section solo]
+bars: 8
+[section outro]
+bars: 4

@@ -1,0 +1,43 @@
+# depot girl: batch Y
+id: s0887_depot_girl
+title: Depot Girl
+artist: a081_bonnie_jean_foxworth
+year: 1976
+genre: soul_rnb
+mood: wry, melancholy
+energy: 3
+tod: morning
+weather: clear
+season: any
+phase: any
+themes: love, small_town, memory
+vocal: f
+bpm: 96
+style: gospel-tinged soul, organ, horns, steady drums, soaring female vocal, 1970s soul, punchy horns, clavinet, funky bass, tight drums, strong female vocal, groovy and sly
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82311
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: She works the ticket window on the early shift
+lyrics: Smile for every man in a hat
+lyrics: Loves a boy who rides the six o'clock
+lyrics: Never mind where he's at
+[section chorus]
+bars: 8
+lyrics: Depot girl, depot girl
+lyrics: Ticket in a whirl
+lyrics: Depot girl, waiting for her world
+[section verse2 < verse]
+lyrics: Seen a hundred leaving, she's kept a hundred hands
+lyrics: Never held a one for long
+lyrics: Tomorrow's train is rolling in
+lyrics: Hope she's singing her own song
+[section solo]
+bars: 24
+[section outro]
+bars: 4

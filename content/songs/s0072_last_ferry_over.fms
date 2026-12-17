@@ -1,0 +1,49 @@
+# last ferry over: batch C song
+id: s0072_last_ferry_over
+title: Last Ferry Over
+artist: a042_sheila_navarro
+year: 1982
+genre: soft_rock
+mood: hopeful, tender
+energy: 2
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: home, night, hope
+vocal: f
+source: library
+bpm: 72
+style: smooth soft rock ballad, slow electric piano, gentle acoustic guitar, light brushed drums, warm silky female vocal, intimate late 1970s-80s studio sound
+seed: 7201
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:06
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The landing's got a rope and a rusted bell
+lyrics: a thermos and a blanket on the plank
+lyrics: the water's gone to pewter and the gulls are gone to roost
+lyrics: and I'm counting every ripple off the bank
+[section chorus]
+bars: 8
+lyrics: Wait for the last ferry over
+lyrics: she always comes in late
+lyrics: bring me the one I'm missing
+lyrics: across the water, safe
+[section verse2]
+bars: 8
+lyrics: The ferryman is smoking by his engine
+lyrics: he says the river's slow but never lies
+lyrics: there's a truck behind me idling with its radio low
+lyrics: and a sliver of the moon is on the rise
+[section bridge]
+bars: 8
+lyrics: Maybe the current's got her
+lyrics: maybe she missed the turn
+lyrics: but the river has a habit
+lyrics: of giving back what's hers
+[section outro]
+bars: 4

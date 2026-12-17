@@ -1,0 +1,44 @@
+# read the whole sleeve: batch B02
+id: s1157_read_the_whole_sleeve
+title: Read the Whole Sleeve
+artist: a174_rowan_pell
+year: 1972
+genre: folk
+mood: wry, tender
+energy: 2
+tod: day
+weather: any
+season: spring
+phase: any
+themes: memory, friends, humor
+vocal: m
+source: library
+bpm: 96
+style: 1960s folk revival, fingerpicked acoustic guitar, harmonica, earnest male vocal, coffeehouse warmth, early 70s
+seed: 96099
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:50
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I bought it for the cover art
+lyrics: A girl and a crooked tree
+lyrics: Took it home and read each line
+lyrics: Who played drums, who played keys
+[section chorus]
+bars: 8
+lyrics: Read the whole sleeve, read the whole sleeve
+lyrics: Somebody's name is in the thanks
+lyrics: Read the whole sleeve, read the whole sleeve
+lyrics: That's how you find your friends
+[section verse2 < verse]
+lyrics: Thanks to Jesse for the loan
+lyrics: Thanks to Ann for the van
+lyrics: The names go on in tiny type
+lyrics: Like a map of who they ran
+[section solo]
+bars: 20
+[section outro]
+bars: 4

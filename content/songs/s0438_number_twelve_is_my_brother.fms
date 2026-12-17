@@ -1,0 +1,53 @@
+# number twelve is my brother: batch N song
+# est 2:56
+id: s0438_number_twelve_is_my_brother
+title: Number Twelve Is My Brother
+artist: a099_steel_town_hearts
+year: 1985
+genre: heartland_rock
+mood: hopeful, upbeat
+energy: 4
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: family, small_town, hope
+vocal: group
+source: library
+bpm: 120
+style: anthemic mid-80s heartland rock, ringing guitars, pounding drums, rolling piano, saxophone, earnest male vocal with gang backing, stadium-lit feel
+seed: 43830
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: He's a hundred and forty pounds
+lyrics: of nerve and muscle and shake
+lyrics: he's never missed a practice, he's never made a mistake
+lyrics: the mill's got the Friday shift and Dad can't make the game
+lyrics: but he's up on the hill with a thermos, calling out the name
+[section chorus]
+bars: 8
+lyrics: Number twelve is my brother
+lyrics: and he's running for the town
+lyrics: number twelve is my brother
+lyrics: and nobody's going to bring him down
+lyrics: he's not the fastest, he's not the best
+lyrics: but he's the one that I'm going to follow
+[section verse2]
+bars: 16
+lyrics: Mom's got the quilt, she's got the horn
+lyrics: she's yelling from the fifty like the day he was born
+lyrics: the whole town knows him from the
+lyrics: bake sale and the paper route
+lyrics: and now he's carrying the ball and the hope of the crowd
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Through the mud, through the cold
+lyrics: through the stories that we've told
+[section outro]
+bars: 4

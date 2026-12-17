@@ -1,0 +1,44 @@
+# carry me over the creek: batch B04
+id: s1267_carry_me_over_the_creek
+title: Carry Me Over the Creek
+artist: a211_the_mount_zion_gleaners
+year: 1964
+genre: gospel
+mood: hopeful, tender
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: faith, hope, river
+vocal: group
+source: library
+bpm: 92
+style: traditional gospel quartet, tight four-part male harmony, upright piano, handclaps, mono church recording, 1960s
+seed: 9119
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:08
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The water's rising and the bridge is gone
+lyrics: I can hear the song of the other side
+lyrics: The ones before me crossed in the dawn
+lyrics: And I'll cross, too, with the Lord as my guide
+[section chorus]
+bars: 8
+lyrics: Carry me over the creek
+lyrics: Carry me over, I'm weak
+lyrics: Carry me over the water wide
+lyrics: To the green, green other side
+[section verse2 < verse]
+lyrics: My feet are tired and the stones are wet
+lyrics: But I haven't given up yet
+lyrics: A hand in the dark, a voice in the rain
+lyrics: Says come on over, come again
+[section solo]
+bars: 20
+[section outro]
+bars: 8

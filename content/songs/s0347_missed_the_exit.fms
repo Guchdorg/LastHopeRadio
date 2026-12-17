@@ -1,0 +1,51 @@
+# missed the exit: batch L
+# est 2:55 (175s, 96 bars)
+id: s0347_missed_the_exit
+title: Missed the Exit
+artist: a092_hollow_cassette
+year: 1988
+genre: alt_rock
+mood: wry, hopeful
+energy: 3
+tod: day
+weather: clear
+season: any
+phase: any
+themes: road, humor, friends
+vocal: group
+source: library
+bpm: 132
+style: college rock, jangly guitars, steady bass, clean drums, earnest male vocal, brisk and bright, late 1980s
+seed: 6584
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 16
+[section verse]
+bars: 8
+lyrics: Headed to the lake and we were singing with the radio
+lyrics: I was supposed to watch the sign, but I was watching you
+lyrics: The exit slid behind us, and we said, ah well, here we go
+lyrics: And now we're in a county nobody knew
+[section chorus]
+bars: 8
+lyrics: Missed the exit, missed the exit
+lyrics: Best thing that I ever did
+lyrics: Missed the exit, missed the exit
+lyrics: Now we're lost, and we're glad
+[section verse2]
+bars: 8
+lyrics: A diner with a plastic chicken on the sign
+lyrics: A man who sells us worms and tells us where to turn
+lyrics: A creek we couldn't find on any map or any line
+lyrics: And we sit there on the bank, and we don't learn
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: By dark we're on a gravel road with nothing but the moon
+lyrics: We've got a flat, a spare, and no idea of where
+lyrics: The lake can wait until next week, or maybe after June
+lyrics: We're out here in the middle of nowhere, and we're there
+[section outro]
+bars: 16

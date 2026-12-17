@@ -1,0 +1,49 @@
+# two chairs on the lawn: batch C song
+id: s0085_two_chairs_on_the_lawn
+title: Two Chairs on the Lawn
+artist: a045_lindsey_and_mark_aldridge
+year: 1985
+genre: soft_rock
+mood: tender, peaceful
+energy: 2
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: love, home, family
+vocal: duet
+source: library
+bpm: 76
+style: gentle soft rock duet, warm acoustic piano, fingerpicked guitar, soft strings, brushed drums, intertwined male and female harmonies, mid-1980s
+seed: 8501
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:56
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Forty years of spring and fall
+lyrics: a house we made our own
+lyrics: the paint is peeling on the rail
+lyrics: but the porch light's always shone
+[section chorus]
+bars: 8
+lyrics: Two chairs on the lawn
+lyrics: where we sit and watch the stars
+lyrics: you reach for me, I reach for you
+lyrics: and neither of us is far
+[section verse2]
+bars: 8
+lyrics: The kids are grown and gone away
+lyrics: the dog is slow and old
+lyrics: you still can make me laugh out loud
+lyrics: with a story that I've been told
+[section bridge]
+bars: 8
+lyrics: Some people want the mountain view
+lyrics: some want the ocean spray
+lyrics: I only want a quiet yard
+lyrics: and you at the end of the day
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# coat check confessions: est 3:19
+id: s0223_coat_check_confessions
+title: Coat Check Confessions
+artist: a131_gloria_winslow
+year: 1965
+genre: jazz_lounge
+mood: tender, wry
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, night, memory
+vocal: f
+bpm: 82
+style: 1960s smoky jazz lounge, brushed drums, upright bass, soft piano, muted trumpet, intimate smoky female vocal, late-night torch song
+seed: 18440
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I take your coat and I give you a ticket
+lyrics: you say you'll be a minute, and I know you're not
+lyrics: I've held a thousand furs and a thousand secrets
+lyrics: and the ones in the pockets are what I've got
+[section chorus]
+bars: 8
+lyrics: Coat check confessions, a number and a name
+lyrics: everybody hands me what they came in with, the same
+lyrics: a hat, a glove, a heart, a pair of keys
+lyrics: and I give it all back, if you please
+[section verse2]
+bars: 8
+lyrics: There's a man who comes in lonely every Saturday at ten
+lyrics: he leaves his hat with me and he says it's all he's got then
+lyrics: and a girl in a green dress who is crying in the hall
+lyrics: and I hand her tissues and nothing else at all
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: At two the room is empty and the band is packing up
+lyrics: I count my tips and the dregs of a cup
+lyrics: and a single glove is hanging on the rack
+lyrics: and I'll hold it till somebody comes back
+[section outro]
+bars: 4

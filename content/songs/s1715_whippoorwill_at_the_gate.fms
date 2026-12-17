@@ -1,0 +1,50 @@
+# whippoorwill at the gate: batch B15
+id: s1715_whippoorwill_at_the_gate
+title: Whippoorwill at the Gate
+artist: a119_dwight_ellard
+year: 1967
+genre: bluegrass
+mood: melancholy, tender
+energy: 2
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: memory, nature
+vocal: m
+bpm: 92
+style: slow mournful bluegrass, high lonesome male vocal, mandolin, fiddle, soft banjo, upright bass, 1960s
+seed: 52005
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:07
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The whippoorwill sings at the gate
+lyrics: The way it did in sixty-one
+lyrics: Mama said the hour is late
+lyrics: And wiped her hands when the day was done
+[section chorus]
+bars: 8
+lyrics: Whippoorwill at the gate
+lyrics: Sing me home before it's late
+lyrics: Whippoorwill at the gate
+lyrics: The lonesome ones will wait
+[section verse2 < verse]
+lyrics: Dad is in the family plot
+lyrics: The road is gone to grass
+lyrics: I still remember all we've got
+lyrics: How the sweet days pass
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Sing, sing, sing again
+lyrics: The woods are listening
+lyrics: Sing, sing, sing again
+lyrics: The night is on the wing
+[section outro]
+bars: 4

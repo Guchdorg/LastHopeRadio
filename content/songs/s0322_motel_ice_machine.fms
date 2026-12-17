@@ -1,0 +1,47 @@
+# motel ice machine: batch L
+# est 2:56 (176s, 72 bars)
+id: s0322_motel_ice_machine
+title: Motel Ice Machine
+artist: a006_callie_marsh
+year: 1985
+genre: country
+mood: wry, melancholy
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: road, night, humor
+vocal: f
+source: library
+bpm: 98
+style: smooth country pop, acoustic guitar, pedal steel, gentle strings, sweet clear female vocal with a wry smile, mid-tempo, polished mid-80s Nashville
+seed: 5259
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 16
+[section verse]
+bars: 8
+lyrics: Room nineteen at the Starlite with a bedspread from the past
+lyrics: Painting of a sailboat that has never seen the sea
+lyrics: Down the hall the ice machine is rattling like a ghost
+lyrics: It's the only thing in this place that's talking to me
+[section chorus]
+bars: 8
+lyrics: Motel ice machine, humming down the hall
+lyrics: Singing me the only song I got at all
+lyrics: Rattle, drop and shudder, never says goodbye
+lyrics: Motel ice machine, we're both a little dry
+[section verse2]
+bars: 8
+lyrics: Man in number twelve is practicing a speech out loud
+lyrics: Somebody's baby's crying through the wall
+lyrics: A truck outside is idling, and it's all that I can hear
+lyrics: But the ice machine is humming, and that's better than none
+[section bridge]
+bars: 4
+lyrics: Tomorrow I'll be Louisville bound with a trunk and a tape
+lyrics: Tonight I'm just a woman with a plastic cup in hand
+[section outro]
+bars: 12

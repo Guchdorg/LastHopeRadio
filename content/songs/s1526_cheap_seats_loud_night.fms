@@ -1,0 +1,49 @@
+# cheap seats, loud night: batch B11
+id: s1526_cheap_seats_loud_night
+title: Cheap Seats, Loud Night
+artist: a032_gideon_flatt
+year: 1984
+genre: classic_rock
+mood: upbeat, defiant
+energy: 5
+tod: night
+weather: clear
+season: any
+phase: any
+themes: friends, night, freedom
+vocal: m
+bpm: 132
+style: guitar-driven arena rock, crunchy rhythm guitar, big drums, singalong chorus, 1980s
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:55
+source: library
+seed: 71838
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pooled our cash for the back row
+lyrics: Couldn't see but we could still go
+lyrics: Stamped our feet on the metal stand
+lyrics: Whole crowd roaring, hand in hand
+[section chorus]
+bars: 8
+lyrics: Cheap seats, loud night
+lyrics: Everybody on their feet
+lyrics: Cheap seats, loud night
+lyrics: Feel the bass in the concrete
+[section verse2 < verse]
+lyrics: Ticket stub in my back pocket
+lyrics: Ears are ringing like a rocket
+lyrics: Friend lost a shoe, found a girl
+lyrics: Spinning round in a happy whirl
+[section verse3 < verse]
+lyrics: Walking out to a parking lot
+lyrics: Voices hoarse and heads still hot
+lyrics: We'll talk about this for a year
+lyrics: Cheap seats, and the best night here
+[section solo]
+bars: 40
+[section outro]
+bars: 4

@@ -1,0 +1,15 @@
+id: j004_rock_sting
+title: Rock Sting
+genre: classic_rock
+style: hard rock station sting, crunchy distorted guitar power chords, big live drums, shouted male group vocal, short and loud
+bpm: 132
+seed: 104
+phase: any
+form: intro tag
+
+[section intro]
+bars: 1
+[section tag]
+bars: 3
+lyrics: Last Hope Radio!
+lyrics: One hundred point four!

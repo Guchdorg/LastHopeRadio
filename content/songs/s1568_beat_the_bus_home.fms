@@ -1,0 +1,44 @@
+# beat the bus home: batch B12
+id: s1568_beat_the_bus_home
+title: Beat the Bus Home
+artist: a033_mad_tuesday
+year: 1968
+genre: classic_rock
+mood: upbeat, defiant
+energy: 5
+tod: evening
+weather: any
+season: spring
+phase: any
+themes: freedom, friends, small_town
+vocal: group
+source: library
+bpm: 140
+style: garage rock, fuzz guitar, rattling tambourine, raw drums, shouted male vocal, 1960s, fast and sloppy
+seed: 17130
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:44
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: School's out, the bell's gone dead
+lyrics: Books in a pile, pedal to the floor
+lyrics: Race you down to the corner store
+lyrics: Before the yellow comes around
+[section chorus]
+bars: 8
+lyrics: Beat the bus home, beat the bus home
+lyrics: Run it to the end of the road
+lyrics: Beat the bus home, beat the bus home
+lyrics: We're gonna make it, we know
+[section verse2 < verse]
+lyrics: Johnny's got a bike with no chain
+lyrics: Carol's got her daddy's old pickup
+lyrics: We tear down the gravel in a cloud
+lyrics: Laughing at the stop sign
+[section solo]
+bars: 40
+[section outro]
+bars: 8

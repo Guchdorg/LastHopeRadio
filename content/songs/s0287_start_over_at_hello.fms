@@ -1,0 +1,47 @@
+# start over at hello: est 3:02
+id: s0287_start_over_at_hello
+title: Start Over at Hello
+artist: a048_annette_fairbanks
+year: 1989
+genre: soft_rock
+mood: hopeful, tender
+energy: 2
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, hope
+vocal: f
+source: library
+bpm: 84
+style: polished soft rock, glossy keyboards, soft guitar, gentle drum machine, clear female vocal, late 1980s adult contemporary soft rock, warm electric piano, shimmering clean guitar, soft drum machine and snare, silky female vocal, sincere chorus
+seed: 11730
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: I saw you at the bus stop with your collar turned up
+lyrics: Looking like a man who's had enough of luck
+lyrics: I wanted to walk past you, I wanted to stay strong
+lyrics: But I said your name, and it came out wrong
+[section chorus]
+bars: 8
+lyrics: Can we start over at hello
+lyrics: Pretend we never had the fight that made us go
+lyrics: Can we start over, just you and me
+lyrics: Hello, it's been a long time, how've you been
+[section verse2 < verse]
+lyrics: I miss the way you hum when you can't find your keys
+lyrics: And the way you take the long way past the trees
+lyrics: I've been practicing my pride, and I'm tired of it now
+lyrics: I'd trade it for one minute of your smile somehow
+[section bridge]
+bars: 4
+lyrics: I don't need an answer
+lyrics: Just a little time and a seat
+[section intro]
+bars: 4
+[section solo]
+bars: 12
+[section outro]
+bars: 4

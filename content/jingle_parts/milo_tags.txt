@@ -1,0 +1,32 @@
+# Last Hope Radio: Milo's spliced-on tags for the cut-down Hometown jingles (not aired on their own)
+@jtag_01
+#: category=station_id
+Last Hope Radio!
+
+@jtag_02
+#: category=station_id
+Last Hope Radio.
+
+@jtag_03
+#: category=station_id
+This is Last Hope Radio.
+
+@jtag_04
+#: category=station_id
+Last Hope Radio. That's us.
+
+@jtag_05
+#: category=station_id
+Last Hope... Radio.
+
+@jtag_06
+#: category=station_id
+Last Hope Radio. Still here.
+
+@jtag_07
+#: category=station_id
+Um. Last Hope Radio.
+
+@jtag_08
+#: category=station_id
+Last Hope Radio! (laugh)

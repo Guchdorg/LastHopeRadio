@@ -1,0 +1,51 @@
+# parking ticket boogie: batch N song
+# est 3:05
+id: s0443_parking_ticket_boogie
+title: Parking Ticket Boogie
+artist: a114_tin_roof_shuffle
+year: 1984
+genre: blues
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: humor, work, small_town
+vocal: group
+source: library
+bpm: 140
+style: fast 80s Chicago-style blues boogie, honky piano, stinging guitar, swinging shuffle drums, walking bass, harmonica, rowdy male vocal
+seed: 44335
+form: intro verse chorus verse2 chorus solo chorus verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 20
+lyrics: Got a ticket on my windshield, said I parked too long
+lyrics: I was only gone a minute, honey, I swear that's all wrong
+lyrics: there's a meter maid in a hat who's laughing at my car
+lyrics: she says it's fifteen dollars, and she's kind of a star
+[section chorus]
+bars: 8
+lyrics: Parking ticket boogie, I've got the parking ticket blues
+lyrics: parking ticket boogie, I've got nothing left to lose
+lyrics: the meter's got my quarter and the judge has got my name
+lyrics: parking ticket boogie, and I'm to blame
+[section verse2]
+bars: 20
+lyrics: I went down to the courthouse, I stood in a long line
+lyrics: there were forty other fellows, and we were doing fine
+lyrics: the clerk said, step up, sir, and I said, give me a break
+lyrics: she said, it's fifteen dollars, for goodness' sake
+[section solo]
+bars: 8
+[section verse3]
+bars: 20
+lyrics: Now I take the bus to work, I walk to the store
+lyrics: I'm a model citizen, I park nowhere anymore
+lyrics: but I swear, when I get rich, I'll buy that whole street
+lyrics: and I'll park anywhere I want, in my own happy seat
+[section outro]
+bars: 4

@@ -1,0 +1,45 @@
+# keep the dog, keep the truck: est 3:00
+id: s0306_keep_the_dog_keep_the_truck
+title: Keep the Dog, Keep the Truck
+artist: a113_roxanne_teal
+year: 1989
+genre: blues
+mood: wry, defiant
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, loss, humor
+vocal: f
+source: library
+bpm: 96
+style: blues rock, fiery electric guitar, organ, solid drums, smoky female vocal, electric blues shuffle, slide guitar, barrelhouse piano, walking bass, shuffle drums, sassy powerful female vocal, late 1980s
+seed: 11433
+form: intro verse verse2 chorus verse3 solo chorus outro
+
+[section verse]
+bars: 12
+lyrics: You can keep the dog, and you can keep the truck
+lyrics: You can keep the dog, and you can keep the truck
+lyrics: But I'm taking the quilt, and I'm taking my luck
+[section verse2 < verse]
+lyrics: You can have the record player and the lousy chair
+lyrics: Have the record player and that lousy chair
+lyrics: I'm taking the good dishes, and I'm going somewhere
+[section chorus]
+bars: 8
+lyrics: Keep the dog, keep the truck
+lyrics: I'm going where I want to
+lyrics: Keep the dog, keep the truck
+lyrics: And I'll be fine without you
+[section verse3 < verse]
+lyrics: You said I was cold, and I said you were mean
+lyrics: Said I was cold, and I said you were mean
+lyrics: We're the best-matched pair that I ever seen
+[section intro]
+bars: 4
+[section solo]
+bars: 12
+[section outro]
+bars: 4

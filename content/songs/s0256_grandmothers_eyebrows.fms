@@ -1,0 +1,51 @@
+# grandmother's eyebrows: est 2:52
+id: s0256_grandmothers_eyebrows
+title: Grandmother's Eyebrows
+artist: a094_pale_antenna
+year: 1991
+genre: alt_rock
+mood: wry, tender
+energy: 3
+tod: any
+weather: any
+season: any
+phase: any
+themes: family, memory
+vocal: group
+bpm: 100
+seed: 34036
+source: library
+style: dreamy alternative rock, shimmering guitars, soft drums, whispered male and female vocals, early 90s, hazy and wry
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I looked into the bathroom mirror and she looked back at me
+lyrics: The eyebrows from the photograph, in nineteen forty-three
+lyrics: The set jaw, and the stubbornness, the crooked little smile
+lyrics: The sigh I give through my nose, I've had it all along
+[section chorus]
+bars: 8
+lyrics: I've got my grandmother's eyebrows, my father's frown
+lyrics: I've got my mother's laughing, that I've never put down
+lyrics: It's a hand-me-down body, and I wear it all the same
+lyrics: I've got my grandmother's eyebrows, and her name
+[section verse2]
+bars: 8
+lyrics: There's a cousin in Ohio who walks just like I do
+lyrics: And an uncle that I never met who sings off-key like you
+lyrics: Every gene's a little letter from the dead to the alive
+lyrics: Saying here's what we've learned, and here's how to survive
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: I used to want to be somebody who was new
+lyrics: Born without a history, with nobody to be true to
+lyrics: Now I smooth them down with water, and I let them be
+lyrics: They're not just eyebrows, they're a family
+[section outro]
+bars: 4

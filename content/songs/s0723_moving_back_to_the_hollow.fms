@@ -1,0 +1,48 @@
+id: s0723_moving_back_to_the_hollow
+title: Moving Back to the Hollow
+artist: a118_laurel_fork_mountain_band
+year: 1976
+genre: bluegrass
+mood: hopeful, tender
+energy: 3
+tod: morning
+weather: any
+season: spring
+phase: any
+themes: home, rebuilding
+vocal: group
+bpm: 112
+style: progressive bluegrass, banjo, mandolin, dobro, upright bass, warm group vocal with harmony, mid 70s, hopeful and rolling
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 81055
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: I sold the apartment, loaded up a truck
+lyrics: the city had its lights, but I missed the sky
+lyrics: Daddy's house is leaning, but the roof's got luck
+lyrics: and the porch light's on, so I won't ask why
+lyrics: the old hound limps down to the gate
+lyrics: like he knew that I'd be late
+[section chorus]
+bars: 12
+lyrics: Moving back to the hollow, water running clear
+lyrics: back to the garden and the old wood fence
+lyrics: we'll patch the porch together, year by year
+lyrics: moving back to the hollow, where it makes sense
+[section verse2 < verse]
+lyrics: Brother brings the hammer, sister brings the paint
+lyrics: cousins bring the folding chairs
+lyrics: there's a pie on every windowsill
+lyrics: and a neighbor on the stairs
+lyrics: we'll patch the roof in the light of day
+lyrics: and start again, we're here to stay
+[section solo]
+bars: 16
+[section outro]
+bars: 4
+

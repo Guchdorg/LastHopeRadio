@@ -1,0 +1,44 @@
+# lord, i'm not so sure tonight: batch X
+id: s0852_lord_im_not_so_sure_tonight
+title: Lord, I'm Not So Sure Tonight
+artist: a109_slim_harlan_poole
+year: 1961
+genre: blues
+mood: melancholy, wry
+energy: 2
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: faith, night
+vocal: m
+bpm: 66
+style: raw electric blues, twangy guitar, upright bass, harmonica, dry laconic male vocal, raw electric blues, twangy guitar, upright bass, harmonica, dry laconic male vocal, early 1960s, slow shuffle
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:09
+source: library
+seed: 82276
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Went to church and I sang along
+lyrics: Didn't feel the words, they felt wrong
+lyrics: Rain is falling on the tin
+lyrics: Hoping something lets me in
+[section chorus]
+bars: 8
+lyrics: Lord, I'm not so sure tonight
+lyrics: Can you leave on a little light
+lyrics: I will wait and I will sing
+lyrics: Lord, I'm not so sure of a thing
+[section verse2 < verse]
+lyrics: Preacher says to just believe
+lyrics: Easy for him, I can't deceive
+lyrics: I'm a sinner and I'm tired
+lyrics: Take my hand, I'm tired
+[section solo]
+bars: 4
+[section outro]
+bars: 4

@@ -1,0 +1,58 @@
+# Last Hope Radio: dedications
+@dedication_unknown_01
+#: category=dedication days=3- lead=yes
+This next one goes out to whoever's listening alone tonight.
+No name, no address, just a person with a radio.
+I don't know you, but I'm glad you're there.
+I hope this song feels like a hand on your shoulder.
+It's from Last Hope Radio, one hundred point four.
+
+@dedication_staff_01
+#: category=dedication tod=evening,night lead=yes
+This next song is for the people I used to work with.
+The ones who stopped showing up.
+I don't know where they went, and I hope they're okay.
+If you ever hear this,
+the board is warm and your chair is still here.
+Okay.
+Here's the music.
+
+@dedication_cat_01
+#: category=dedication lead=yes
+I'm dedicating this song to Static, the cat.
+He's currently asleep on a box of cassettes.
+He doesn't know it's his song,
+but he'll feel it in his whiskers.
+The music is for everyone, of course.
+But especially for him.
+
+@dedication_mom_01
+#: category=dedication tod=morning,day lead=yes
+This one goes out to my mom.
+I don't know where she is right now,
+and I'm trying not to think about it.
+She used to hum when she cooked,
+and this song sounds like that.
+Mom, if you're out there, I'm still here.
+I'm still at the station.
+The light's on.
+
+@dedication_stranger_01
+#: category=dedication lead=yes
+Dedication time, and it's for the guy on the shortwave.
+The one who told me he's living in a grain elevator.
+I hope the corn is holding up, friend.
+This is for you,
+and for anyone with a very odd place to sleep.
+You're doing great.
+
+@dedication_listener_01
+#: category=dedication days=15- lead=yes
+#: weight=1
+Here's a request from a listener I'll never meet.
+Not a real request, since I can't hear you.
+I just imagined it.
+It went, "Play something that makes me feel like it's
+Saturday."
+So here's the most Saturday song I've got.
+Hope your Saturday's a good one, wherever you are.

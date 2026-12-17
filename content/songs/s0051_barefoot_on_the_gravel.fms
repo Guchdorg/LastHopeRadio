@@ -1,0 +1,47 @@
+# barefoot on the gravel: est 2:54 (174s)
+id: s0051_barefoot_on_the_gravel
+title: Barefoot on the Gravel
+artist: a034_lena_strickland
+year: 1976
+genre: classic_rock
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: freedom, small_town
+vocal: f
+source: library
+bpm: 110
+style: bluesy rock, slide guitar, organ, tight mid-tempo drums, powerful raspy female vocal, rolling groove, 1970s sound, handclaps on the chorus
+seed: 4205
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Shoes in my hand and the sun in my hair
+lyrics: Walking down the road with nothing but air
+lyrics: Tar on my heels and a grin on my face
+lyrics: Nobody in this county is in any kind of race
+[section verse2 < verse]
+lyrics: Creek by the bridge where the little fish play
+lyrics: Dust on the wind and a long summer day
+lyrics: A truck rolls by and the driver just waves
+lyrics: Lord, there's a lot to be said for a slow summer day
+[section chorus]
+bars: 8
+lyrics: I'm barefoot on the gravel, feeling every stone
+lyrics: Barefoot on the gravel, and I'm all alone
+lyrics: But it's all right, it's all right, it's all mine
+lyrics: Barefoot on the gravel, and the sun's so fine
+[section bridge]
+bars: 4
+lyrics: Hey, hey, hey
+lyrics: Let the whole world look the other way
+[section solo]
+bars: 28
+[section intro]
+bars: 4
+[section outro]
+bars: 4

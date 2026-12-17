@@ -1,0 +1,30 @@
+# down the river road: batch W
+id: s0822_down_the_river_road
+title: Down the River Road
+artist: a138_cal_sutherland
+year: 1970
+genre: instrumental
+mood: peaceful, hopeful
+energy: 3
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: river, road, nature
+vocal: none
+bpm: 104
+style: instrumental country guitar, clean twangy electric lead melody, steel guitar swells, light brushed drums, walking bass, easy and bright, 1970s, no vocals
+form: intro theme theme2 bridge theme outro
+# est 2:55
+source: library
+seed: 82246
+
+[section intro]
+bars: 4
+[section theme]
+bars: 20
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

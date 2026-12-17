@@ -1,0 +1,49 @@
+# late july lullaby: batch R
+id: s0597_late_july_lullaby
+title: Late July Lullaby
+artist: a131_gloria_winslow
+year: 1969
+genre: jazz_lounge
+mood: tender, peaceful
+energy: 1
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: home, night, memory
+vocal: f
+bpm: 68
+seed: 50615
+source: library
+style: smoky jazz vocal ballad, piano trio, upright bass, brushed drums, rich female alto, late 1960s, hushed and slow
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:18
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Window up and the curtain moves
+lyrics: A fan turns slow on the bedroom floor
+lyrics: Crickets tune their tiny grooves
+lyrics: And a train goes by to the distant shore
+[section chorus]
+bars: 8
+lyrics: Hush now, late July
+lyrics: The night is warm and wide
+lyrics: Hush now, late July
+lyrics: I'll hum you off to the other side
+[section verse2]
+bars: 8
+lyrics: Peaches on the sill in a blue glass bowl
+lyrics: Daddy's on the porch with his evening smoke
+lyrics: Mama's got a song for every soul
+lyrics: Slow and soft as a summer cloak
+[section bridge]
+bars: 8
+lyrics: A firefly blinks at the dark and goes
+lyrics: Where the hours are slow as honey now
+lyrics: Whatever tomorrow may bring or close
+lyrics: Tonight I'll sing you a long soft vow
+[section outro]
+bars: 4

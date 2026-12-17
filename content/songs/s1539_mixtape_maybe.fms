@@ -1,0 +1,49 @@
+# mixtape maybe: batch B11
+id: s1539_mixtape_maybe
+title: Mixtape Maybe
+artist: a002_june_halloway
+year: 1986
+genre: pop80s
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: love, friends, memory
+vocal: f
+bpm: 124
+style: bright synth-pop, shimmering keys, upbeat drum machine, clear female vocal, mid-1980s, sparkling and danceable
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:58
+source: library
+seed: 72007
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Taped it off the radio
+lyrics: Pressed the buttons, nice and slow
+lyrics: Twelve songs that say what I can't
+lyrics: Slid it in his locker, shaky hand
+[section chorus]
+bars: 8
+lyrics: Mixtape, maybe he'll hear
+lyrics: Mixtape, maybe he'll care
+lyrics: Every song is a secret I wrote
+lyrics: Mixtape, maybe, I hope
+[section verse2 < verse]
+lyrics: Wrote the titles in purple pen
+lyrics: Counted the minutes, then again
+lyrics: Side A is bold, side B is shy
+lyrics: Don't let him see me walk by
+[section verse3 < verse]
+lyrics: Monday morning he's at my door
+lyrics: Holding the tape like never before
+lyrics: Says he played it twenty times
+lyrics: Maybe is a word that rhymes
+[section solo]
+bars: 36
+[section outro]
+bars: 4

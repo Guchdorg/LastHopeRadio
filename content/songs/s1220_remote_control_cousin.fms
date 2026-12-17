@@ -1,0 +1,50 @@
+# remote control cousin: batch B03
+id: s1220_remote_control_cousin
+title: Remote Control Cousin
+artist: a201_plastic_meridian
+year: 1984
+genre: new_wave
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: humor, family, home
+vocal: group
+bpm: 132
+style: mid 80s new wave pop, angular guitar, buzzing synth, electronic drums, nasal male vocal, jerky danceable beat
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:54
+source: library
+seed: 92645
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Cousin Dale's got the clicker in his hand
+lyrics: Cable box is blinking one-two-three
+lyrics: He flips the channel every ten seconds
+lyrics: Nobody's watching, nobody's free
+[section chorus]
+bars: 8
+lyrics: Remote control cousin, click-click-click
+lyrics: Remote control cousin, make it quick
+lyrics: Change the station, change the show
+lyrics: Remote control cousin, where'd it go
+[section verse2 < verse]
+lyrics: Dinner's on the table and the news is on mute
+lyrics: Grandma's asking what's the score
+lyrics: Dale's got the batteries stashed in his sock
+lyrics: And he's not giving anymore
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Hey, let's all take turns
+lyrics: Hey, give the clicker back
+lyrics: Hey, the weather's on at six
+lyrics: Hey, no more cousin attack
+[section outro]
+bars: 4

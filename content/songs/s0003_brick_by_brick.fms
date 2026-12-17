@@ -1,0 +1,57 @@
+# brick by brick: pilot song (rendered in FourierMusic)
+id: s0003_brick_by_brick
+title: Brick by Brick
+artist: a003_the_mason_street_crew
+year: 1991
+genre: hiphop
+mood: defiant, hopeful
+energy: 3
+tod: day, evening
+weather: any
+season: any
+phase: weeks, months
+themes: rebuilding, family, work
+vocal: group
+source: library
+bpm: 90
+style: hip hop, boom bap drums, deep warm bass, dusty piano loop, confident male rapper with clear flow, catchy sung hook
+seed: 45
+form: intro verse hook verse2 hook outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Started from the corner with a notebook and a pen
+lyrics: writing out my future on the back of what I spend
+lyrics: Mama said be patient, every season gotta turn
+lyrics: every bridge I ever burned was another way to learn
+lyrics: Late night, street lights, humming like a bassline
+lyrics: counting every blessing while I'm working on the grind
+lyrics: nobody gave me nothing, so I built it with my hands
+lyrics: turned a rumor to a record, turned a whisper to a plan
+lyrics: Cold mornings, warm coffee, never hit the snooze
+lyrics: got a playlist full of reasons and a pocket full of blues
+lyrics: now the city know my name, but I'm the same kid inside
+lyrics: brick by brick I build it, and I'm building it with pride
+[section verse2 < verse]
+lyrics: Second floor, new view, but I remember the stairs
+lyrics: all the friends who held me down when nobody else cared
+lyrics: little brother watching, so I gotta move right
+lyrics: every verse is a lantern for the ones still in the night
+lyrics: They said dreams don't pay the rent, so I did both
+lyrics: worked the double shift, still I wrote, never broke the oath
+lyrics: rhyme scheme tight like a blueprint on the table
+lyrics: every beat's a foundation, every bar makes it stable
+lyrics: Took the long way home just to see how far we came
+lyrics: corner store got my picture hanging up in a frame
+lyrics: never chasing the fame, I'm just chasing the craft
+lyrics: brick by brick I built a house where we can laugh
+[section hook]
+bars: 8
+lyrics: Brick by brick, yeah, we building it up
+lyrics: day by day, never giving it up
+lyrics: from the bottom to the top, gonna never stop
+lyrics: brick by brick, yeah, we building it up
+[section outro]
+bars: 4

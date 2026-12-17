@@ -1,0 +1,44 @@
+# summer night fuzz: batch AA
+id: s0953_summer_night_fuzz
+title: Summer Night Fuzz
+artist: a164_the_vinyl_wolves
+year: 1968
+genre: classic_rock
+mood: upbeat, wry
+energy: 4
+tod: night
+weather: hot
+season: summer
+phase: any
+themes: night, friends, freedom
+vocal: group
+bpm: 126
+style: 1960s garage psych, fuzz guitar, farfisa organ, tambourine, snarling
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82377
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Backyard party, the hose is on
+lyrics: Sparklers waving until the dawn
+lyrics: Neighbor's radio, a tinny sound
+lyrics: Dancing barefoot on the ground
+[section chorus]
+bars: 8
+lyrics: Summer night, turn it up
+lyrics: Summer night, fill the cup
+lyrics: Fuzz in the air and the stars so near
+lyrics: Summer night, we're all here
+[section verse2 < verse]
+lyrics: Girl next door has a Chevy van
+lyrics: Boy from church has a rubber band
+lyrics: Someone lights the fireworks wrong
+lyrics: Everyone laughs and sings along
+[section solo]
+bars: 48
+[section outro]
+bars: 4

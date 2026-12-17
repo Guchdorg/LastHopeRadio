@@ -1,0 +1,51 @@
+# over the gap by morning: batch L
+# est 2:52 (172s, 96 bars)
+id: s0354_over_the_gap_by_morning
+title: Over the Gap by Morning
+artist: a119_dwight_ellard
+year: 1971
+genre: bluegrass
+mood: upbeat, hopeful
+energy: 5
+tod: any
+weather: any
+season: any
+phase: any
+themes: road, home, freedom
+vocal: m
+source: library
+bpm: 134
+style: bluegrass, driving banjo, mandolin, fiddle, upright bass, high lonesome male vocal, fast and bright, 1970s
+seed: 6955
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 16
+[section verse]
+bars: 8
+lyrics: Saddle up the mule, boys, we'll be gone before the sun
+lyrics: Got word from my mother that the harvest has begun
+lyrics: Forty miles of ridge road, and I'll be there in time
+lyrics: Got a fiddle on my back and a banjo for a rhyme
+[section chorus]
+bars: 8
+lyrics: Over the gap by morning, over the gap by dawn
+lyrics: Over the gap by morning, and the dark will all be gone
+lyrics: I'll be home for breakfast, I'll be home for the day
+lyrics: Over the gap by morning, and I'm on my way
+[section verse2]
+bars: 8
+lyrics: Cold wind in the hollow, hoot owl in the pine
+lyrics: Creek is running quiet, and the moon is looking fine
+lyrics: Crossing at the ford with the water at my knee
+lyrics: And the ridge is rising black against the stars, I see
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: The church, the schoolhouse, and the field
+lyrics: There's my father in the doorway, and his eyes are filled
+lyrics: He says, son, you came on over, and I'm proud of you
+lyrics: Over the gap by morning, and the day is new
+[section outro]
+bars: 16

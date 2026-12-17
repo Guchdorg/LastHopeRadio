@@ -1,0 +1,50 @@
+# punch card sunday: est 3:09
+id: s0221_punch_card_sunday
+title: Punch Card Sunday
+artist: a124_cold_harbor_switch
+year: 1984
+genre: new_wave
+mood: wry, tense
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, humor
+vocal: group
+bpm: 132
+style: early 80s new wave, angular jittery guitar, pulsing synth bass, tight drum machine, cold analog keyboards, deadpan vocals, robotic precision
+seed: 18438
+form: intro verse chorus verse2 chorus solo bridge chorus solo chorus outro
+source: library
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Hole in the card, hole in the day
+lyrics: the machine reads me and it sends me away
+lyrics: column twelve says I'm punctual, column nine says I'm slow
+lyrics: the computer in the basement has a lot to know
+[section chorus]
+bars: 8
+lyrics: Punch card Sunday, nobody home
+lyrics: the building's humming and I'm alone
+lyrics: every pattern is a person, every person is a hole
+lyrics: punch card Sunday, on the roll
+[section verse2]
+bars: 8
+lyrics: Somewhere there's a ledger with a number that is me
+lyrics: and a man who never meets me and a drawer with a key
+lyrics: I'm a sequence in a stack, I'm a fold in the stream
+lyrics: and the tape is turning slowly in a dream
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: I can hear the reel go round, I can hear the click
+lyrics: there's a rhythm in the system and it's thick
+lyrics: and I'd like to be a bent card, just for once
+lyrics: something the machine can't take at a glance
+[section outro]
+bars: 8

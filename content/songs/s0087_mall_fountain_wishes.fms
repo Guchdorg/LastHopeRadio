@@ -1,0 +1,54 @@
+# mall fountain wishes: batch C song
+id: s0087_mall_fountain_wishes
+title: Mall Fountain Wishes
+artist: a074_crystal_avenue
+year: 1988
+genre: pop80s
+mood: hopeful, upbeat
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: friends, small_town, hope
+vocal: group
+source: library
+bpm: 118
+style: polished 1988 pop, layered synthesizers, clean chiming guitar, electronic drums, female group harmonies, shimmering chorus
+seed: 8701
+form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
+# est 2:50
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Saturday at half past two
+lyrics: we've got a dollar and a dream
+lyrics: the food court's full of friends we know
+lyrics: and the sun's on every seam
+[section pre]
+bars: 4
+lyrics: Pennies in my open hand
+[section chorus]
+bars: 8
+lyrics: Mall fountain wishes, toss them in the air
+lyrics: mall fountain wishes, anyone could be there
+lyrics: make it a good one, make it come true
+lyrics: the water keeps the secrets, so they're safe with you
+[section verse2]
+bars: 8
+lyrics: New shoes in a shiny box
+lyrics: a poster for my wall
+lyrics: a quarter for the carousel
+lyrics: and a lipstick for the fall
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: When the lights go down and the gates come shut
+lyrics: we'll still be wishing on
+lyrics: everything we couldn't buy
+lyrics: but a song to sing along
+[section outro]
+bars: 4

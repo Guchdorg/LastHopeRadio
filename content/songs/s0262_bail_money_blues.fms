@@ -1,0 +1,51 @@
+# bail money blues: est 2:52
+id: s0262_bail_money_blues
+title: Bail Money Blues
+artist: a113_roxanne_teal
+year: 1988
+genre: blues
+mood: wry, defiant
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: family, humor
+vocal: f
+bpm: 100
+seed: 34822
+source: library
+style: modern blues rock, fiery electric guitar, organ, solid drums, powerful female vocal, late 80s, swagger and heat
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: My baby brother called me at a quarter past three
+lyrics: Said, "Sis, I'm in a little trouble, come and get me"
+lyrics: I put my shoes on slowly, and I took the car downtown
+lyrics: He was sitting on a bench with a broken-hearted frown
+[section chorus]
+bars: 8
+lyrics: Bail money blues, I got the bail money blues
+lyrics: Every time he gets in trouble I'm the one who pays the dues
+lyrics: He's got Mama's smile and Daddy's lack of sense
+lyrics: Bail money blues, and it's out of my pocket again
+[section verse2]
+bars: 8
+lyrics: Last time it was a fight, and the time before, a fine
+lyrics: Now it's a motorcycle, and a girl, and a sign
+lyrics: I said, "Little brother, someday you'll run out of luck"
+lyrics: He grinned and said, "That's what a sister's for"
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: I took him home, fed him eggs, and told him what I thought
+lyrics: He listened, head hung low, till the lesson was taught
+lyrics: But I know he'll call me Tuesday, and I'll go down again
+lyrics: That's what family does, and that's how it's been
+[section outro]
+bars: 4

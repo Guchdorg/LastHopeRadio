@@ -1,0 +1,31 @@
+# gym floor twist: batch Q
+id: s0583_gym_floor_twist
+title: Fast Break Stomp
+artist: a142_the_reverb_rangers
+year: 1964
+genre: instrumental
+mood: upbeat, wry
+energy: 5
+tod: evening
+weather: any
+season: winter
+phase: any
+themes: small_town, friends
+vocal: none
+bpm: 150
+seed: 44119
+source: library
+style: surf guitar instrumental, twangy reverb lead, driving drums, bass, bright and fast, no vocals, 1960s sock-hop energy
+form: intro theme theme2 theme bridge theme2 theme outro
+# est 2:46
+
+[section intro]
+bars: 8
+[section theme]
+bars: 16
+[section theme2]
+bars: 16
+[section bridge]
+bars: 8
+[section outro]
+bars: 8

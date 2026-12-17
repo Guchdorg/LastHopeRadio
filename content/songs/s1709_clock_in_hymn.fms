@@ -1,0 +1,50 @@
+# clock-in hymn: batch B15
+id: s1709_clock_in_hymn
+title: Clock-In Hymn
+artist: a103_jack_loomis_and_the_night_shift
+year: 1986
+genre: heartland_rock
+mood: defiant, upbeat
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, friends
+vocal: group
+bpm: 126
+style: anthemic heartland rock, chiming guitars, saxophone, pounding drums, raspy male vocal with gang backing, mid 1980s
+seed: 51963
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Time card punched at ten to eleven
+lyrics: Coffee black as the road
+lyrics: Forklift's humming, we're in heaven
+lyrics: Carrying the heavy load
+[section chorus]
+bars: 12
+lyrics: Clock-in hymn, we sing it loud
+lyrics: Clock-in hymn, we're a crowd
+lyrics: The night's our own and the work is true
+lyrics: Clock-in hymn, we'll see it through
+[section verse2 < verse]
+lyrics: Foreman jokes about the clock
+lyrics: Vending machine for supper
+lyrics: Fluorescent hum and the sixth-hour knock
+lyrics: Nothing's ever rougher
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Eight more hours, eight more hours
+lyrics: Dawn is on its way
+lyrics: Eight more hours, eight more hours
+lyrics: We'll make it through the day
+[section outro]
+bars: 4

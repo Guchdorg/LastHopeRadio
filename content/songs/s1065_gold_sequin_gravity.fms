@@ -1,0 +1,50 @@
+# gold sequin gravity: batch AE funk
+id: s1065_gold_sequin_gravity
+title: Gold Sequin Gravity
+artist: a218_jericho_satin
+year: 1981
+genre: soul_rnb
+mood: upbeat, defiant
+energy: 5
+tod: night, evening
+weather: any
+season: any
+phase: any
+themes: night, humor
+vocal: m
+bpm: 126
+style: early 1980s Minneapolis synth-funk, Linn-style drum machine, chicken-scratch funk guitar, slap synth bass, synth horn stabs, falsetto male vocal that jumps to a scream, 1981
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:40
+source: library
+seed: 61011
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Lights go down
+lyrics: Bass goes low
+lyrics: Shoes get shined
+lyrics: Here we go
+[section chorus]
+bars: 8
+lyrics: Gold sequin gravity
+lyrics: Pull me to the floor
+lyrics: Gold sequin gravity
+lyrics: Give me more, more, more
+[section verse2 < verse]
+lyrics: Floor goes wild
+lyrics: Horns go bang
+lyrics: Sister smiles
+lyrics: Whole room sang
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Hands up high
+lyrics: Count it off
+lyrics: One, two, three
+lyrics: Don't stop
+[section outro]
+bars: 4

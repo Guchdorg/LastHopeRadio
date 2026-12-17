@@ -1,0 +1,44 @@
+# parking lot summer: batch Z
+id: s0929_parking_lot_summer
+title: Parking Lot Summer
+artist: a088_static_orchard
+year: 1991
+genre: alt_rock
+mood: wry, defiant
+energy: 4
+tod: night
+weather: hot
+season: summer
+phase: any
+themes: friends, humor, small_town
+vocal: group
+bpm: 128
+style: noisy alternative rock, fuzzy guitar, melodic bass, crashing drums, raw male vocal, early 90s indie guitar rock, jangly distorted guitars, loose drums, shouted group vocals, hazy
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82353
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sat on the hood of Ray's car
+lyrics: Watched the pizza place close
+lyrics: Nobody knows where to go
+lyrics: So we go nowhere slow
+[section chorus]
+bars: 8
+lyrics: Parking lot summer
+lyrics: Nothing here to do
+lyrics: Parking lot summer
+lyrics: But I'm with you
+[section verse2 < verse]
+lyrics: Someone's boombox plays too loud
+lyrics: The streetlight flickers twice
+lyrics: Security guard drives by
+lyrics: Gives us a look, polite
+[section solo]
+bars: 48
+[section outro]
+bars: 4

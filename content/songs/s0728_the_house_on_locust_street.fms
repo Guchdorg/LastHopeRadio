@@ -1,0 +1,44 @@
+id: s0728_the_house_on_locust_street
+title: The House on Locust Street
+artist: a064_lantern_creek
+year: 1987
+genre: folk
+mood: melancholy, hopeful
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: home, memory
+vocal: group
+bpm: 108
+style: folk rock, acoustic guitars, mandolin, light snare, bright group harmonies, late 80s, wistful and warm, steady strum
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:58
+source: library
+seed: 81320
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: I drove past the house on Locust Street
+lyrics: someone's painted it a different green
+lyrics: there's a swing set where my father's garden grew
+lyrics: but the maple's taller than I've ever seen
+[section chorus]
+bars: 12
+lyrics: The house on Locust Street, I carry it with me
+lyrics: my name's in the grain of the kitchen floor
+lyrics: the house on Locust Street, wherever I may be
+lyrics: and I'd know that porch in the dark, for sure
+[section verse2 < verse]
+lyrics: My height's in pencil on the pantry frame
+lyrics: did the new folks paint it over every line
+lyrics: but I'd know them in the dark, all the same
+lyrics: by the way the whole house seems to shine
+[section solo]
+bars: 12
+[section outro]
+bars: 8
+

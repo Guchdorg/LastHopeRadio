@@ -1,0 +1,30 @@
+# last vibraphone in the hall: batch B02
+id: s1182_last_vibraphone_in_the_hall
+title: Last Vibraphone in the Hall
+artist: a206_the_corner_table_quartet
+year: 1963
+genre: jazz_lounge
+mood: peaceful, melancholy
+energy: 1
+tod: night
+weather: rain
+season: any
+phase: any
+themes: night, memory
+vocal: none
+source: library
+bpm: 72
+style: instrumental cool jazz, vibraphone, upright bass, brushed drums, soft piano, late-night club feel, early 1960s, hushed and smoky, no vocals
+seed: 96274
+form: intro theme theme2 bridge theme outro
+# est 2:53
+
+[section intro]
+bars: 4
+[section theme]
+bars: 12
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

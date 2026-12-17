@@ -1,0 +1,47 @@
+# gone to cincinnati and back: est 2:56
+id: s0310_gone_to_cincinnati_and_back
+title: Gone to Cincinnati and Back
+artist: a121_ivy_dean_mullins
+year: 1984
+genre: bluegrass
+mood: hopeful, wry
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: love, road, hope
+vocal: f
+source: library
+bpm: 120
+style: bluegrass, bright banjo, fiddle, mandolin, clear high female vocal, 1980s bluegrass, fast banjo, flatpicked guitar, fiddle, dobro, upright bass, clear high female vocal, bright and driving
+seed: 11581
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: I left you in the doorway with your hands in your coat
+lyrics: Took the bus to Cincinnati with a bag and a note
+lyrics: I thought I'd find a new life where the bright lights shine
+lyrics: But all I found was strangers, and I missed what was mine
+[section chorus]
+bars: 8
+lyrics: I've gone to Cincinnati and back, back to you
+lyrics: With a ticket stub and nothing else, nothing to do
+lyrics: I've gone to Cincinnati and back, back to stay
+lyrics: Can you love a woman who walked away
+[section verse2 < verse]
+lyrics: I rented a room above a barber shop
+lyrics: Heard the trains and the traffic and a bell that won't stop
+lyrics: I wrote you every night but I never sent a word
+lyrics: And the loneliest song's the one that's never heard
+[section bridge]
+bars: 8
+lyrics: Now the bus is pulling in, and my heart's in my hand
+lyrics: And I see you on the platform, and I understand
+[section intro]
+bars: 8
+[section solo]
+bars: 24
+[section outro]
+bars: 8

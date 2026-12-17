@@ -1,0 +1,48 @@
+# telex from nowhere: batch B16
+id: s1758_telex_from_nowhere
+title: Telex From Nowhere
+artist: a125_vera_lux
+year: 1983
+genre: new_wave
+mood: tense, wry
+energy: 4
+tod: night
+weather: any
+season: winter
+phase: any
+themes: night, loss, road
+vocal: f
+source: library
+bpm: 116
+style: stylish new wave, early 1980s, pulsing synthesizer, drum machine, staccato guitar, cool female vocal
+seed: 44913
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:46
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Machine is clicking in the dark
+lyrics: Paper curling off the spool
+lyrics: Message says no sender known
+lyrics: I read it twice, I feel the cool
+[section chorus]
+bars: 8
+lyrics: Telex from nowhere, telex from nowhere
+lyrics: Tell me who is standing there
+lyrics: Telex from nowhere, telex from nowhere
+lyrics: Static on the wire
+[section verse2 < verse]
+lyrics: Words are cut in capital letters
+lyrics: Stop is used for every pause
+lyrics: Coming home, don't wait, don't call
+lyrics: Stop. No reason. No cause.
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Send me back a single line
+lyrics: Tell me everything is fine
+[section outro]
+bars: 4

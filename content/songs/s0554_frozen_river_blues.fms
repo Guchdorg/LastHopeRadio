@@ -1,0 +1,45 @@
+# frozen river blues: batch Q
+id: s0554_frozen_river_blues
+title: Frozen River Blues
+artist: a110_the_delta_salt_kings
+year: 1970
+genre: blues
+mood: melancholy, tense
+energy: 3
+tod: day, evening
+weather: cold
+season: winter
+phase: any
+themes: river, loss, nature
+vocal: group
+bpm: 78
+seed: 43887
+source: library
+style: juke joint blues, stomping rhythm, slide guitar, harmonica, gruff male group vocals, slow shuffle, 1970s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:04
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The river's frozen over, ice is thick as my wrist
+lyrics: Boat is in the shed and the fish ain't biting once
+lyrics: The river's frozen over, ice is thick as my wrist
+lyrics: Nothing on the water but the cold and the mist
+[section chorus]
+bars: 8
+lyrics: Oh, frozen river, won't you let me through
+lyrics: Frozen river, I got work to do
+lyrics: Frozen river, you hold the whole town still
+lyrics: And I got nothing but time and a bill
+[section verse2]
+bars: 8
+lyrics: The barge ain't running, coal is piling on the shore
+lyrics: Neighbors out of money, they ain't hiring anymore
+lyrics: The barge ain't running, coal is piling on the shore
+lyrics: I'll sit by the stove and wait until the thaw
+[section solo]
+bars: 8
+[section outro]
+bars: 8

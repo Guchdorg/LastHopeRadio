@@ -1,0 +1,51 @@
+# everybody's somebody's cousin: est 2:55
+id: s0260_everybodys_somebodys_cousin
+title: Everybody's Somebody's Cousin
+artist: a106_bluff_city_drive
+year: 1990
+genre: heartland_rock
+mood: upbeat, wry
+energy: 4
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: family, small_town
+vocal: group
+bpm: 126
+seed: 34560
+source: library
+style: melodic heartland rock, jangling guitars, driving bass, big drums, group shouted choruses, early 90s, bright and rowdy
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: You can't go to the grocery without somebody's wave
+lyrics: The sheriff is your uncle, the mayor's your aunt's friend
+lyrics: You date a girl from Ludlow, she's your cousin twice removed
+lyrics: The whole town is related, and it's all been well approved
+[section chorus]
+bars: 8
+lyrics: Everybody's somebody's cousin, everybody's somebody's kin
+lyrics: Every face along Main Street is a face you've seen
+lyrics: Some of us are cousins by the blood, and some by the street
+lyrics: And we all know your business, so you might as well come eat
+[section verse2]
+bars: 8
+lyrics: There's a wedding every summer and a funeral every fall
+lyrics: The same old folks show up to both and bring the pie
+lyrics: Your mother knows your business before you've even done it
+lyrics: That's the price of being loved: you can't outrun it
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: I tried leaving once, but I got a thousand miles
+lyrics: A stranger on the bus said, "You're Jim's boy," with a smile
+lyrics: Turns out his wife's my cousin's sister's uncle's friend
+lyrics: Everybody's somebody's, and it never ends
+[section outro]
+bars: 8

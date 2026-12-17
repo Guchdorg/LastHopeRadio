@@ -1,0 +1,44 @@
+# porch light lullaby: batch Z
+id: s0910_porch_light_lullaby
+title: Porch Light Lullaby
+artist: a020_jimmy_ray_stallworth
+year: 1975
+genre: country
+mood: tender, peaceful
+energy: 1
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: family, home
+vocal: m
+bpm: 72
+style: country soul, warm electric piano, steel guitar, mid-tempo drums, husky male vocal, soft country waltz-feel ballad, gentle acoustic guitar, brushed drums, low steel, hushed warm vocal, 1970s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:07
+source: library
+seed: 82334
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hush now, little darling
+lyrics: The crickets sing along
+lyrics: The porch light's burning yellow
+lyrics: All night, all night long
+[section chorus]
+bars: 8
+lyrics: Close your eyes, the moon is high
+lyrics: The old dog's by the door
+lyrics: Your daddy's checked the windows
+lyrics: And he'll check them once more
+[section verse2 < verse]
+lyrics: The fireflies are winking
+lyrics: Like they're saying goodnight
+lyrics: Sleep till the morning
+lyrics: The porch will keep its light
+[section solo]
+bars: 8
+[section outro]
+bars: 4

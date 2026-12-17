@@ -1,0 +1,44 @@
+# porch light till three: batch X
+id: s0830_porch_light_till_three
+title: Porch Light Till Three
+artist: a024_ora_mae_kincaid
+year: 1966
+genre: country
+mood: melancholy, peaceful
+energy: 1
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: night, home
+vocal: f
+bpm: 70
+style: mountain country, acoustic guitar, fiddle, plain unadorned female vocal, sparse percussion, sparse mountain country, plain acoustic guitar, lonesome fiddle, 1960s, hushed late night
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:58
+source: library
+seed: 82254
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I leave the porch light burning
+lyrics: Past the hour that folks go to bed
+lyrics: Moths are at the screen door
+lyrics: And I've nobody else to be fed
+[section chorus]
+bars: 8
+lyrics: Porch light till three, in case you come
+lyrics: Porch light till three, I hum
+lyrics: Not a soul on the road tonight
+lyrics: But I leave it on for you, the light
+[section verse2 < verse]
+lyrics: Whippoorwill is calling soft
+lyrics: Down the hollow, down below
+lyrics: The kettle's warm, the chair is near
+lyrics: The night is long, and I know
+[section solo]
+bars: 4
+[section outro]
+bars: 4

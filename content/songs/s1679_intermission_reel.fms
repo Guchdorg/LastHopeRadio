@@ -1,0 +1,30 @@
+# intermission reel: batch B14
+id: s1679_intermission_reel
+title: Intermission Reel
+artist: a208_the_starlight_drive_in_sound
+year: 1964
+genre: instrumental
+mood: upbeat
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: road, memory, night
+vocal: none
+source: library
+bpm: 140
+style: 1960s instrumental surf and twang, reverb-drenched electric guitar, driving drums, bright and playful, no vocals
+seed: 72961
+form: intro theme theme2 bridge theme outro
+# est 2:51
+
+[section intro]
+bars: 4
+[section theme]
+bars: 28
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

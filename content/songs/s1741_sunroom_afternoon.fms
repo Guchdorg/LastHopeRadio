@@ -1,0 +1,48 @@
+# sunroom afternoon: batch B16
+id: s1741_sunroom_afternoon
+title: Sunroom Afternoon
+artist: a042_sheila_navarro
+year: 1983
+genre: soft_rock
+mood: peaceful, hopeful
+energy: 2
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: home, love, hope
+vocal: f
+source: library
+bpm: 90
+style: smooth soft rock, early 1980s, electric piano, gentle acoustic guitar, light drums, silky female vocal
+seed: 74276
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:51
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sunroom windows streaked with light
+lyrics: Lemonade is sweating on the sill
+lyrics: Fern is stirring in the breeze
+lyrics: The whole house is quiet and still
+[section chorus]
+bars: 8
+lyrics: Sunroom afternoon, take your time
+lyrics: Nowhere I need to be
+lyrics: Sunroom afternoon, take your time
+lyrics: Just the sunlight and me
+[section verse2 < verse]
+lyrics: Cat is sleeping on the cushion
+lyrics: Radio is humming down low
+lyrics: Pages of a paperback turning
+lyrics: Dust motes dancing in the glow
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Let the hours slip away
+lyrics: Nothing's wrong on a day like today
+[section outro]
+bars: 4

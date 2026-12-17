@@ -1,0 +1,43 @@
+# paper boy blues for mister lyle: est 3:25
+id: s1357_paper_boy_blues_for_mister_lyle
+title: Paper Boy Blues for Mister Lyle
+artist: a024_ora_mae_kincaid
+year: 1964
+genre: country
+mood: melancholy, tender
+energy: 2
+tod: morning
+weather: any
+season: fall
+phase: any
+themes: memory, small_town, loss
+vocal: f
+source: library
+bpm: 84
+style: mountain country, acoustic guitar, fiddle, plain unadorned female vocal, sparse percussion, mountain country ballad, fiddle and plain guitar, unadorned female voice, 1960s
+seed: 66943
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I threw his paper to the screen door slap
+lyrics: Every morning with a rubber band snap
+lyrics: Mister Lyle waved from behind the glass
+lyrics: And I thought forever would always pass
+[section chorus]
+bars: 8
+lyrics: Where's the wave, Mister Lyle
+lyrics: Where's the coffee cup and the smile
+lyrics: The paper's piled on the empty stair
+lyrics: And I stand there like you're standing there
+[section verse2 < verse]
+lyrics: Now I'm grown and the route is gone
+lyrics: But I wake at five, the light comes on
+lyrics: Some people leave a hole that's shaped
+lyrics: Like a small wave, and a morning draped
+[section solo]
+bars: 24
+[section outro]
+bars: 4

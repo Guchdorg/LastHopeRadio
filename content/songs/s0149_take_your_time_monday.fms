@@ -1,0 +1,43 @@
+# take your time, monday: est 3:00
+id: s0149_take_your_time_monday
+title: Take Your Time, Monday
+artist: a078_verna_lee_banks
+year: 1967
+genre: soul_rnb
+mood: upbeat, wry
+energy: 5
+tod: morning
+weather: any
+season: any
+phase: any
+themes: work, humor
+vocal: f
+source: library
+bpm: 112
+style: 1960s uptempo soul, driving bass, handclaps, tambourine, bright horn stabs, sassy powerful female vocal, danceable backbeat
+seed: 15904
+form: intro verse chorus verse2 chorus solo chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Alarm clock's yelling like it owes me money
+lyrics: coffee's too weak and the toast ain't honey
+lyrics: bus is running late but I'm running later
+lyrics: my shoes don't match and I'm no spectator
+[section verse2 < verse]
+lyrics: Boss in the doorway with a folder and a frown
+lyrics: I smile real sweet and I turn it all around
+lyrics: say I'll have it by noon, say it's coming to you
+lyrics: then I hum a little tune and I see it through
+[section chorus]
+bars: 8
+lyrics: Take your time, Monday, don't rush me
+lyrics: take your time, Monday, don't crush me
+lyrics: I got a groove and a good cup of tea
+lyrics: take your time, Monday, wait for me
+[section solo]
+bars: 16
+[section outro]
+bars: 12

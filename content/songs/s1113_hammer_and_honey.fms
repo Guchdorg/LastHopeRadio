@@ -1,0 +1,50 @@
+# hammer and honey: est 2:55
+id: s1113_hammer_and_honey
+title: Hammer and Honey
+artist: a165_sable_cross
+year: 1982
+genre: classic_rock
+mood: defiant, tender
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, work, home
+vocal: f
+source: library
+bpm: 104
+style: bluesy hard rock, raw electric guitar, hammond organ, thick drums, powerful smoky female vocal, bluesy hard rock, raw electric guitar, hammond organ, thick drums, powerful smoky female vocal, slow-burn groove
+seed: 95842
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: You come home with sawdust in your hair
+lyrics: I've got supper and a bruise to spare
+lyrics: We don't say much but we say it loud
+lyrics: You hold me close like a thunder cloud
+[section chorus]
+bars: 8
+lyrics: Hammer and honey, that's what we are
+lyrics: Hard as a nail, sweet as a jar
+lyrics: Hammer and honey, down to the bone
+lyrics: Never alone, never alone
+[section verse2 < verse]
+lyrics: You built the table where the babies ate
+lyrics: I painted the walls a color called late
+lyrics: The roof still leaks but the bed is warm
+lyrics: We've weathered every single storm
+[section bridge]
+bars: 8
+lyrics: If the sky comes down and the beams give way
+lyrics: I'll hold the ladder and you'll hold the day
+lyrics: Hammer and honey, that's all we've got
+lyrics: It's more than enough, and a whole lot
+[section solo]
+bars: 20
+[section outro]
+bars: 4

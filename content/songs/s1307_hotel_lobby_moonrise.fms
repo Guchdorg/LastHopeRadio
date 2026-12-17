@@ -1,0 +1,30 @@
+# hotel lobby moonrise: batch B05
+id: s1307_hotel_lobby_moonrise
+title: Hotel Lobby Moonrise
+artist: a225_denny_z
+year: 1989
+genre: instrumental
+mood: tender, peaceful
+energy: 2
+tod: night
+weather: clear
+season: any
+phase: any
+themes: night, love, memory
+vocal: none
+source: library
+bpm: 74
+style: late 1980s smooth jazz, breathy soprano saxophone lead, soft drum machine, electric piano, fretless bass, quiet storm ballad, no vocals
+seed: 71417
+form: intro theme theme2 bridge theme outro
+# est 3:14
+
+[section intro]
+bars: 4
+[section theme]
+bars: 16
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

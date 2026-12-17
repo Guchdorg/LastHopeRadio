@@ -1,0 +1,50 @@
+# counting fence posts till morning: est 3:09 (189s)
+id: s0499_counting_fence_posts_till_morning
+title: Counting Fence Posts Till Morning
+artist: a004_darlene_tuckett
+year: 1976
+genre: country
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, home, memory
+vocal: f
+source: library
+bpm: 76
+style: classic country ballad, weeping steel guitar, brushed drums, warm female vocal with a slight twang, slow and lonesome, 1970s production
+seed: 49901
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Clock on the dresser says a quarter past two
+lyrics: Sleep went walking and I don't know where to
+lyrics: So I start at the gate where the old cattle guard hums
+lyrics: And I walk the whole fence line till morning comes
+[section chorus]
+bars: 8
+lyrics: One post, two posts, three posts, four
+lyrics: Daddy set them straight the summer after the war
+lyrics: Five, six, seven, I'm halfway to the creek
+lyrics: Counting fence posts till morning, till I finally sleep
+[section verse2]
+bars: 8
+lyrics: There's a leaning one by the elm where the wire hangs slack
+lyrics: Daddy said that one would hold till the stars came back
+lyrics: Every post I pass is a Saturday gone
+lyrics: Him with the digger and me singing along
+[section solo]
+bars: 4
+[section verse3]
+bars: 8
+lyrics: Forty-one, forty-two, and the cedar's turned gray
+lyrics: There's a crow on the next one and he won't go away
+lyrics: Sixty, sixty-one, a rooster, and gray in the pane
+lyrics: And I never reach the end before the day comes round again
+[section outro]
+bars: 4

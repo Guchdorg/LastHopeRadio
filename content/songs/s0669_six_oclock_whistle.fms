@@ -1,0 +1,62 @@
+# six o'clock whistle: batch T
+id: s0669_six_oclock_whistle
+title: Six O'Clock Whistle
+artist: a003_the_mason_street_crew
+year: 1991
+genre: hiphop
+mood: upbeat, hopeful
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, small_town, freedom
+vocal: group
+bpm: 98
+seed: 70015
+source: library
+style: boom-bap hip hop, dusty drum breaks, warm bass, group raps with shouted hook, early 90s production, bright horn sample, clean
+form: intro verse hook verse2 hook verse3 hook outro
+# est 3:15
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: Hear it from the river, hear it from the yard
+lyrics: The whistle blows at six and the day's been hard
+lyrics: Gates swing open and the boots hit the street
+lyrics: Everybody's walking with a rhythm in their feet
+lyrics: Dust on my shoulders, grease on my hands
+lyrics: Soap at the sink and I'm making some plans
+lyrics: Sunset on the brick and the sky goes pink
+lyrics: Home and a shower and a cold drink
+[section hook]
+bars: 8
+lyrics: Six o'clock whistle, hear it blow
+lyrics: Six o'clock whistle, time to go
+lyrics: Hands in the air, now let it ring
+lyrics: Six o'clock whistle, sing, sing, sing
+[section verse2]
+bars: 16
+lyrics: Crew on the corner with a boombox on the wall
+lyrics: Drummer in the doorway, he's got a bucket for the ball
+lyrics: Cook in the diner flips a patty to the beat
+lyrics: Waitress taps her pencil on the counter and her feet
+lyrics: Half the town is moving when the whistle starts to wail
+lyrics: A river of workers and a parade you can't stop
+lyrics: Old man salutes from his porch chair
+lyrics: Says he blew that whistle once, and he was there
+[section verse3]
+bars: 16
+lyrics: Dark comes down and the streetlights flare
+lyrics: Neon on the avenue, music in the air
+lyrics: Friday or Monday, it's the same sweet sound
+lyrics: Six o'clock whistle, go and get around
+lyrics: Mason Street has got the mic, hear it ring
+lyrics: Every voice on the block is gonna sing
+lyrics: Take the day behind you and the night is yours
+lyrics: Six o'clock whistle opens up the doors
+[section outro]
+bars: 4
+lyrics: Six o'clock whistle, Mason Street

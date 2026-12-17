@@ -1,0 +1,50 @@
+# eat something first: batch D song
+# est 2:52
+id: s0129_eat_something_first
+title: Eat Something First
+artist: a108_mama_odessa_wray
+year: 1965
+genre: blues
+mood: wry, upbeat
+energy: 3
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: humor, family, love
+vocal: f
+source: library
+bpm: 100
+style: chicago blues, electric guitar, piano, shuffling drums, commanding female vocal, swaggering shuffle, mid 1960s
+seed: 4302
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: You come in here at midnight with your hat down on your eyes
+lyrics: talking about heartbreak and the way the world's unfair
+lyrics: well, sit down at my table, honey, take your coat off
+lyrics: and eat something first, then tell me all about her
+[section chorus]
+bars: 8
+lyrics: Eat something first, eat something first
+lyrics: you can't cry on an empty stomach, child
+lyrics: eat something first, eat something first
+lyrics: then we'll talk about the trouble for a while
+[section verse2]
+bars: 8
+lyrics: I've got greens on the burner and I've got a chicken fried
+lyrics: I've got coffee on the stove and a pie if you can wait
+lyrics: there's not a trouble in this city
+lyrics: that a plate won't make look smaller
+lyrics: so quit your sighing, baby, and go clean that plate
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Now you're smiling, now you're sighing
+lyrics: now you're asking for a second helping
+[section outro]
+bars: 4

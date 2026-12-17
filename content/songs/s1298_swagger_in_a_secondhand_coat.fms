@@ -1,0 +1,50 @@
+# swagger in a secondhand coat: batch B05
+id: s1298_swagger_in_a_secondhand_coat
+title: Swagger in a Secondhand Coat
+artist: a196_pearl_ann_sutter
+year: 1964
+genre: blues
+mood: defiant, wry
+energy: 3
+tod: night
+weather: any
+season: winter
+phase: any
+themes: freedom, humor, night
+vocal: f
+source: library
+bpm: 96
+style: Chicago electric blues, harmonica, shuffling drums, walking bass, big female blues belter, 1960s, swaggering slow shuffle
+seed: 71084
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section verse]
+bars: 8
+lyrics: Paid three dollars for the thing
+lyrics: Moth hole in the sleeve
+lyrics: Walk down Maxwell like a queen
+lyrics: Nobody can believe
+[section chorus]
+bars: 8
+lyrics: I got swagger in a secondhand coat
+lyrics: Ain't got money, got a note
+lyrics: Swagger in a secondhand coat
+lyrics: Watch me walk, y'all take note
+[section verse2 < verse]
+lyrics: Fur is thin along the collar
+lyrics: But my head is up and high
+lyrics: Men turn round to look and holler
+lyrics: I just blow them a kiss and sigh
+[section bridge]
+bars: 8
+lyrics: Rich girls got their fancy clothes
+lyrics: But they ain't got my stride
+lyrics: I could wear a burlap sack
+lyrics: And still walk with my pride
+[section intro]
+bars: 4
+[section solo]
+bars: 16
+[section outro]
+bars: 4

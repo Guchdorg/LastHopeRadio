@@ -1,0 +1,50 @@
+# tomcat serenade: batch AF tribute acts
+id: s1094_tomcat_serenade
+title: Tomcat Serenade
+artist: a224_the_pale_umbrellas
+year: 1991
+genre: alt_rock
+mood: upbeat, wry
+energy: 4
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: humor, night
+vocal: m
+bpm: 126
+style: early 1990s whimsical upbeat jangle-pop, chorus-drenched guitar, bouncing melodic bass, handclaps, wistful playful male vocal, 1991
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+source: library
+seed: 7969
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Midnight roof
+lyrics: Yellow eyes
+lyrics: Cat on a fence
+lyrics: Sings to the skies
+[section chorus]
+bars: 8
+lyrics: Tomcat serenade
+lyrics: Sing it to the moon
+lyrics: Tomcat serenade
+lyrics: Out of tune, in tune
+[section verse2 < verse]
+lyrics: Moonlight spills
+lyrics: Stars align
+lyrics: Cat gets love
+lyrics: I get mine
+[section solo]
+bars: 36
+[section bridge]
+bars: 8
+lyrics: Garbage can
+lyrics: Drumbeat loud
+lyrics: Neighbor shouts
+lyrics: Cat's quite proud
+[section outro]
+bars: 4

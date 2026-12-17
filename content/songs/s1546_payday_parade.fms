@@ -1,0 +1,49 @@
+# payday parade: batch B11
+id: s1546_payday_parade
+title: Payday Parade
+artist: a221_the_payroll_horns
+year: 1986
+genre: heartland_rock
+mood: upbeat, wry
+energy: 5
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: friends, work, humor
+vocal: group
+bpm: 128
+style: good-time bar-band pop-rock, punchy sax and horns, doo-wop harmonies, harmonica, warm everyman male lead, 1980s, bouncy and loud
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:00
+source: library
+seed: 72098
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Friday check in my shirt pocket
+lyrics: Boss said thanks and I said watch it
+lyrics: Line out the door at the corner bar
+lyrics: Everybody's rich, at least a quarter
+[section chorus]
+bars: 8
+lyrics: Payday parade, down the main street
+lyrics: Payday parade, with a swing in my feet
+lyrics: Horns are honking, the sun is low
+lyrics: Payday parade, let's go
+[section verse2 < verse]
+lyrics: Barber's got his chair on the sidewalk
+lyrics: Waitress waves and starts to talk
+lyrics: Kids with ice cream cones in the shade
+lyrics: Everybody's smiling, bills are paid
+[section verse3 < verse]
+lyrics: Monday morning we'll be back at it
+lyrics: Sleepy eyes and a time clock habit
+lyrics: Tonight we dance in a conga line
+lyrics: Payday parade, you're doing fine
+[section solo]
+bars: 40
+[section outro]
+bars: 4

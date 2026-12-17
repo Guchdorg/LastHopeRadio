@@ -1,0 +1,49 @@
+# skyline after closing: batch T
+id: s0702_skyline_after_closing
+title: Skyline After Closing
+artist: a069_glass_metro
+year: 1985
+genre: pop80s
+mood: melancholy, peaceful
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, memory, river
+vocal: m
+bpm: 104
+seed: 70048
+source: library
+style: new-romantic synth-pop, cold synthesizers, arpeggios, electronic drums, smooth male vocal, 1985 production, shimmering and lonely
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Pulling down the shutters on the final shift
+lyrics: Counting out the drawer and the quarters I sift
+lyrics: Windows full of lights on the river below
+lyrics: Every little office has a story I know
+[section chorus]
+bars: 8
+lyrics: Skyline after closing, glowing on the water
+lyrics: Skyline after closing, nothing to be taught
+lyrics: Glass and steel are whispering goodnight
+lyrics: Skyline after closing, leave on the light
+[section verse2]
+bars: 8
+lyrics: Elevator humming and the lobby's cold
+lyrics: Security guard's reading in the glow of the gold
+lyrics: I'll catch the last bus on the bridge to the coast
+lyrics: With the city shining like a quiet ghost
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Some of us are working, some of us are gone
+lyrics: But the skyline's waiting till the dawn
+[section outro]
+bars: 4

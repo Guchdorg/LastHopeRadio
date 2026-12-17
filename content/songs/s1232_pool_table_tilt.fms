@@ -1,0 +1,44 @@
+# pool table tilt: batch B04
+id: s1232_pool_table_tilt
+title: Pool Table Tilt
+artist: a160_shady_grove_gamblers
+year: 1986
+genre: country
+mood: upbeat, defiant
+energy: 5
+tod: night
+weather: any
+season: any
+phase: any
+themes: humor, friends, night
+vocal: group
+source: library
+bpm: 138
+style: 1980s honky-tonk country rock, boogie piano, twin guitars, driving shuffle, rough group vocals, barroom stomp
+seed: 95504
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:08
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The table leans a quarter inch
+lyrics: Every ball rolls toward the door
+lyrics: Bobby calls it home field edge
+lyrics: Nobody's won there since before
+[section chorus]
+bars: 16
+lyrics: Tilt, tilt, tilt, it's the pool table tilt
+lyrics: Rack 'em up and let 'em roll
+lyrics: Tilt, tilt, tilt, it's the pool table tilt
+lyrics: Eight ball's headed for the hole
+[section verse2 < verse]
+lyrics: Chalk dust hanging in the neon haze
+lyrics: A dollar on the rail and a quarter in the slot
+lyrics: Linda sinks the corner with her eyes closed
+lyrics: She's lived on this slope a lot
+[section solo]
+bars: 32
+[section outro]
+bars: 8

@@ -1,0 +1,44 @@
+# milk crock in the springhouse: batch B06
+id: s1343_milk_crock_in_the_springhouse
+title: Milk Crock in the Springhouse
+artist: a203_opal_and_wiley_strunk
+year: 1973
+genre: bluegrass
+mood: peaceful, tender
+energy: 2
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: family, memory, nature
+vocal: duet
+source: library
+bpm: 96
+style: bluegrass duet, mandolin, soft banjo, guitar, dobro, close high harmony between male and female, 1970s, gentle and sunny
+seed: 63317
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Down by the hill where the cold water flows
+lyrics: A little stone house where the cool wind blows
+lyrics: Butter and milk in a crock on a shelf
+lyrics: Hot as the afternoon, cool as itself
+[section chorus]
+bars: 8
+lyrics: Milk crock in the springhouse, cold as the snow
+lyrics: Spring water running where the green ferns grow
+lyrics: Take me back to the stone and the shade
+lyrics: Milk crock in the springhouse, summer's made
+[section verse2 < verse]
+lyrics: Grandma sends me down with a dipper and pail
+lyrics: Barefoot on the moss on the winding trail
+lyrics: Cold on my feet, chill on my hand
+lyrics: The sweetest place in all the land
+[section solo]
+bars: 24
+[section outro]
+bars: 4

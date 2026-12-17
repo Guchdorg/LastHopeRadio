@@ -1,0 +1,44 @@
+# somebody on the radio loves me: batch Z
+id: s0928_somebody_on_the_radio_loves_me
+title: Somebody on the Radio Loves Me
+artist: a082_sweet_harbor_revue
+year: 1976
+genre: soul_rnb
+mood: tender, hopeful
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, love, friends
+vocal: group
+bpm: 92
+style: disco-tinged soul, strings, congas, bouncy bass, group vocals with falsetto lead, warm 70s group soul, electric piano, sweet strings, smooth harmonies, mellow groove
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:08
+source: library
+seed: 82352
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Lying in the dark tonight
+lyrics: Just the dial's glow
+lyrics: Somebody is talking low
+lyrics: Like they really know
+[section chorus]
+bars: 8
+lyrics: Somebody on the radio loves me
+lyrics: Plays my song and says my name
+lyrics: Somebody on the radio loves me
+lyrics: And nothing is the same
+[section verse2 < verse]
+lyrics: I never met the man at all
+lyrics: But he knows what I need
+lyrics: A slow song for the lonely
+lyrics: And a promise I can keep
+[section solo]
+bars: 24
+[section outro]
+bars: 4

@@ -1,0 +1,48 @@
+# thrift store jacket: batch B09
+id: s1462_thrift_store_jacket
+title: Thrift Store Jacket
+artist: a087_paper_lanterns_burn
+year: 1990
+genre: alt_rock
+mood: wry, hopeful
+energy: 3
+tod: day
+weather: any
+season: fall
+phase: any
+themes: memory, humor, friends
+vocal: group
+source: library
+bpm: 116
+style: jangly alternative rock, chiming guitars, loose drums, mumbled male vocal, early 1990s
+seed: 52574
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Found a jacket on the dollar rack
+lyrics: Smelled like someone else's summer
+lyrics: Pockets held a bus transfer stub
+lyrics: And a ticket for a drummer
+[section chorus]
+bars: 8
+lyrics: Thrift store jacket, who were you
+lyrics: Thrift store jacket, tell me true
+lyrics: Somebody danced in these old sleeves
+lyrics: Thrift store jacket, take me with you
+[section verse2 < verse]
+lyrics: The lining's torn along the seam
+lyrics: Button missing from the cuff
+lyrics: It fits me like a stranger's dream
+lyrics: And still it's warm enough
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Wear it out and wear it in
+lyrics: Start the song again
+[section outro]
+bars: 8

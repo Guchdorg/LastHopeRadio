@@ -1,0 +1,50 @@
+# overtime don't love you back: est 2:43
+id: s0208_overtime_don_t_love_you_back
+title: Overtime Don't Love You Back
+artist: a083_marcellus_odom
+year: 1985
+genre: soul_rnb
+mood: wry, defiant
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, love
+vocal: m
+bpm: 94
+style: 1980s urban soul groove, slinky bass, drum machine and live hi-hats, glossy synth keys, clean funk guitar, smooth male vocal with ad-libs
+seed: 18425
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Foreman wants a double, says the order's got to ship
+lyrics: I've got a pot of dinner and a woman with a lip
+lyrics: I'm choosing every Friday between the floor and her door
+lyrics: and the floor never asks what I'm sorry for
+[section chorus]
+bars: 8
+lyrics: Overtime don't love you back
+lyrics: it'll take your hands, your hours, your slack
+lyrics: a paycheck can't hold you when the night gets cold
+lyrics: overtime don't love you back, I'm told
+[section verse2]
+bars: 8
+lyrics: I've got a drawer of watches that I've stopped winding up
+lyrics: and a photograph of Sunday that I keep in the cup
+lyrics: and I'm saying yes to money and I'm saying no to rest
+lyrics: and it's the second one that hurts the most
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: So I'm clocking out at five tonight, you hear me, boss
+lyrics: I'm going home to hold her, whatever it costs
+lyrics: there's money in the overtime, there's more in her smile
+lyrics: and I've been working for the other kind a while
+[section outro]
+bars: 4

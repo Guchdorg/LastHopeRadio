@@ -1,0 +1,48 @@
+# salt creek ferry: batch B09
+id: s1451_salt_creek_ferry
+title: Salt Creek Ferry
+artist: a064_lantern_creek
+year: 1987
+genre: folk
+mood: melancholy, hopeful
+energy: 3
+tod: day
+weather: fog
+season: winter
+phase: any
+themes: river, memory, road
+vocal: group
+source: library
+bpm: 104
+style: folk rock, acoustic guitars, mandolin, light snare, bright group harmonies, 1980s
+seed: 99624
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:04
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Ferry man keeps a rusted bell
+lyrics: Hangs it low above the rope
+lyrics: Calls it twice for every crossing
+lyrics: Ties the cable like a vow
+[section chorus]
+bars: 8
+lyrics: Salt Creek ferry, take me over
+lyrics: Fog so thick I cannot see
+lyrics: Salt Creek ferry, take me over
+lyrics: Bring me back where I should be
+[section verse2 < verse]
+lyrics: Two old trucks and a church bus
+lyrics: Wait their turn along the bank
+lyrics: The water's gray and slow and honest
+lyrics: Every mile I take, I thank
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Pull the line and watch the shoreline
+lyrics: Slide away like a dream
+[section outro]
+bars: 8

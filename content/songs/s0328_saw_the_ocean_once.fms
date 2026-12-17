@@ -1,0 +1,51 @@
+# saw the ocean once: batch L
+# est 3:05 (185s, 80 bars)
+id: s0328_saw_the_ocean_once
+title: Saw the Ocean Once
+artist: a030_highway_sparrow
+year: 1980
+genre: classic_rock
+mood: hopeful, melancholy
+energy: 3
+tod: any
+weather: any
+season: any
+phase: any
+themes: memory, road, nature
+vocal: m
+source: library
+bpm: 104
+style: melodic rock, bright electric guitars, steady bass, crisp drums, smooth male vocal with harmony, wide-open sing-along chorus, late 1970s
+seed: 5577
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 12
+[section verse]
+bars: 8
+lyrics: I was seventeen, we drove all night from Bowling Green
+lyrics: The old Ford wagon overheating all the way
+lyrics: Five of us asleep with the glass all steamed up clean
+lyrics: And I woke to something silver at the break of day
+[section chorus]
+bars: 8
+lyrics: I saw the ocean once, and it never stopped
+lyrics: I saw the ocean once, and the whole world dropped
+lyrics: It was bigger than the sky, it was louder than my pride
+lyrics: I saw the ocean once, and I never was the same
+[section verse2]
+bars: 8
+lyrics: We took our shoes off at the edge and ran into the foam
+lyrics: Cold enough to stop your heart, and none of us would say
+lyrics: A gull took half a sandwich and we laughed all the way home
+lyrics: I've been inland ever since, but it hasn't gone away
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: Now I've got a mortgage and a kid who's learning how to swim
+lyrics: In a pool behind the high school that we pay a dollar for
+lyrics: Sometimes I close my eyes and the whole thing starts to spin
+lyrics: Salt and wind and silver, and I'm seventeen once more
+[section outro]
+bars: 8

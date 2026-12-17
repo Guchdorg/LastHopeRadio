@@ -1,0 +1,52 @@
+# hog calling contest: batch N song
+# est 3:03
+id: s0444_hog_calling_contest
+title: Hog Calling Contest
+artist: a118_laurel_fork_mountain_band
+year: 1975
+genre: bluegrass
+mood: upbeat, wry
+energy: 5
+tod: day
+weather: any
+season: fall
+phase: any
+themes: humor, small_town, nature
+vocal: group
+source: library
+bpm: 168
+style: blazing mountain bluegrass, fast banjo rolls, driving fiddle, flat-picked guitar, mandolin chops, upright bass, high lonesome male vocals with tight harmonies
+seed: 44436
+form: intro verse chorus verse2 chorus solo verse3 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 24
+lyrics: Old Ezra Pitts is a hog caller, his voice is a mighty thing
+lyrics: when he calls his hogs at feeding
+lyrics: time the whole valley starts to sing
+lyrics: he can sook, sook, sook from the barn door to the hill
+lyrics: and a hundred pigs come running, and they're running still
+[section chorus]
+bars: 8
+lyrics: Hog calling contest, who's got the loudest holler
+lyrics: hog calling contest, win a silver dollar
+lyrics: sooey, sooey, sooey down the line
+lyrics: hog calling contest, and the winner's mine
+[section verse2]
+bars: 24
+lyrics: The mayor tried his best, but he sounded like a goose
+lyrics: Miss Alma tried a falsetto that nearly set them loose
+lyrics: the judges stopped their ears and one of them just ran
+lyrics: but Ezra stepped up to the mic, and he was the man
+[section solo]
+bars: 8
+[section verse3]
+bars: 24
+lyrics: He took a mighty breath, he threw back his head
+lyrics: and the sound that came out was like the thunder, they said
+lyrics: a hog from three farms over came and sat down at his feet
+lyrics: and the crowd went wild and the judges wept, so sweet
+[section outro]
+bars: 4

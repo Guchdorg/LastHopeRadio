@@ -1,0 +1,48 @@
+# raccoon moon: est 2:59
+id: s0399_raccoon_moon
+title: Raccoon Moon
+artist: a116_the_bell_creek_boys
+year: 1962
+genre: bluegrass
+mood: upbeat, wry
+energy: 5
+tod: night
+weather: clear
+season: fall
+phase: any
+themes: nature, friends, night
+vocal: group
+source: library
+bpm: 150
+style: traditional bluegrass, fast banjo, mandolin, fiddle, upright bass, high lonesome harmony vocals, 1960s, breakneck tempo, driving and playful
+seed: 39930
+form: intro verse chorus solo verse2 chorus solo verse3 chorus chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Moon's so bright you can read by it, boys
+lyrics: Uncle Tom's old hound dog's making noise
+lyrics: they're baying down the ridge and baying through the draw
+lyrics: they've got a coon treed up an oak, the biggest that I saw
+[section chorus]
+bars: 8
+lyrics: Raccoon moon, raccoon moon
+lyrics: hear them hounds a-singing up the hollow tune
+lyrics: round the ridge and through the corn
+lyrics: raccoon moon until the morn
+[section verse2 < verse]
+lyrics: Climbed up the tree with a lantern and a pole
+lyrics: found a sleepy bandit looking in a hole
+lyrics: he took one look at the lantern and the howling of the crowd
+lyrics: and he winked, and then he slid down a hickory, very proud
+[section solo]
+bars: 20
+[section verse3 < verse]
+lyrics: Hounds lie down at the trunk, tongues hanging to the ground
+lyrics: We passed around a plug as the stars came wheeling round
+lyrics: nobody brought a coon home, we just let him go
+lyrics: It was never the supper, it was the hollering and glow
+[section outro]
+bars: 4

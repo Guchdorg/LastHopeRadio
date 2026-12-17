@@ -1,0 +1,57 @@
+# landing on my feet: batch O
+# est 2:46
+id: s0476_landing_on_my_feet
+title: Landing on My Feet
+artist: a074_crystal_avenue
+year: 1988
+genre: pop80s
+mood: upbeat, defiant
+energy: 4
+tod: any
+weather: any
+season: any
+phase: any
+themes: hope, freedom, work
+vocal: group
+source: library
+bpm: 104
+seed: 45423
+style: polished pop, layered synthesizers, clean guitar, electronic drums, female group vocals, 1988 gloss, bright uptempo, big hook
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: Lost the job in March, lost the car in May
+lyrics: Packed the little suitcase and I never looked away
+lyrics: Fell down in the parking lot, got up in the street
+lyrics: And I'm singing to the subway like it's got a beat
+
+[section chorus]
+bars: 8
+lyrics: Landing on my feet, landing on my feet
+lyrics: I fell a long way down, but I'm back out on the street
+lyrics: Landing on my feet, landing on my feet
+lyrics: Every fall's a lesson, and the lesson's got a beat
+
+[section verse2]
+bars: 8
+lyrics: Slept upon a friend's couch for a hundred nights or more
+lyrics: Learned to fix a bicycle and learned to love the floor
+lyrics: Then a letter came that said "We have a place for you"
+lyrics: Never thought a Tuesday could make my whole life new
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: Nobody's gonna save me
+lyrics: I'll do the saving myself
+lyrics: Nobody's gonna tell me
+lyrics: I'm anybody else
+
+[section outro]
+bars: 4

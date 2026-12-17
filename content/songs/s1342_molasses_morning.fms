@@ -1,0 +1,44 @@
+# molasses morning: batch B06
+id: s1342_molasses_morning
+title: Molasses Morning
+artist: a203_opal_and_wiley_strunk
+year: 1965
+genre: bluegrass
+mood: upbeat, hopeful
+energy: 3
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: family, work, home
+vocal: duet
+source: library
+bpm: 118
+style: bluegrass duet, mandolin, banjo, guitar, dobro, close high harmony between male and female, 1960s, bright and brisk
+seed: 44649
+form: intro verse chorus verse2 chorus solo chorus chorus outro
+# est 2:59
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Cane mill turning in the early light
+lyrics: Mule goes round till the juice runs right
+lyrics: Skimming off the foam with a wooden spoon
+lyrics: Sweet as the day, slow as the moon
+[section chorus]
+bars: 8
+lyrics: Molasses morning, thick and slow
+lyrics: Pour it on a biscuit, watch it flow
+lyrics: Molasses morning, golden brown
+lyrics: Sweetest thing in the whole wide town
+[section verse2 < verse]
+lyrics: Granddad hums a tune to the boiling pot
+lyrics: Little sister steals a sticky lot
+lyrics: Sorghum on her fingers and her face
+lyrics: Nobody's in a hurry to leave the place
+[section solo]
+bars: 32
+[section outro]
+bars: 4

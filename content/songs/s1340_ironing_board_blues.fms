@@ -1,0 +1,49 @@
+# ironing board blues: batch B06
+id: s1340_ironing_board_blues
+title: Ironing Board Blues
+artist: a196_pearl_ann_sutter
+year: 1964
+genre: blues
+mood: wry, defiant
+energy: 3
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: home, humor, work
+vocal: f
+source: library
+bpm: 100
+style: Chicago electric blues shuffle, harmonica, walking bass, shuffling drums, big female blues belter, 1960s, swaggering
+seed: 71609
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Got shirts piled high past the door
+lyrics: Iron in my hand, hot to the core
+lyrics: Steam in my face and a man to feed
+lyrics: Got the ironing board blues, yes indeed
+[section chorus]
+bars: 8
+lyrics: Ironing board blues, I press and I sigh
+lyrics: Ironing board blues, the creases don't lie
+lyrics: Pressing every collar till the day is done
+lyrics: Ironing board blues, I'm the one
+[section verse2 < verse]
+lyrics: He says honey, can you starch my shirt
+lyrics: I say sugar, can you wash my dirt
+lyrics: Spray and press and a pinch of salt
+lyrics: It's his shirt but it's my fault
+[section solo]
+bars: 20
+[section verse3 < verse]
+lyrics: Radio plays a tune that I like
+lyrics: I swing the iron and I swing it right
+lyrics: Fold it neat and hang it high
+lyrics: Ironing board blues, bye-bye
+[section outro]
+bars: 4

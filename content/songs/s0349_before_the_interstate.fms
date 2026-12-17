@@ -1,0 +1,51 @@
+# before the interstate: batch L
+# est 2:56 (176s, 88 bars)
+id: s0349_before_the_interstate
+title: Before the Interstate
+artist: a101_maggie_delaney
+year: 1987
+genre: heartland_rock
+mood: defiant, hopeful
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: small_town, road, work
+vocal: f
+source: library
+bpm: 120
+style: female-led heartland rock, driving electric guitar, piano, big drums, tough warm vocal, anthemic and urgent, 1980s
+seed: 6690
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 12
+[section verse]
+bars: 8
+lyrics: Used to be the old road was the only road in town
+lyrics: Every trucker stopped at Dolly's for a slice of pie
+lyrics: Now there's a ribbon in the distance, rolling past the town
+lyrics: And the neon sign at Dolly's is the color of a bruise
+[section chorus]
+bars: 8
+lyrics: Before the interstate, we had a Main Street
+lyrics: Before the interstate, we had a beat
+lyrics: Now they're building bridges over everything we had
+lyrics: Before the interstate, it wasn't half as bad
+[section verse2]
+bars: 8
+lyrics: My daddy pumped the gas at the station by the bend
+lyrics: Now it's boarded up, and he's sitting on the step
+lyrics: He keeps the pumps all polished for the cars that never come
+lyrics: And he waves at every bumper that goes by without a stop
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: I'll drive the old road one more time before it's gone
+lyrics: With the glass rolled down and the radio loud
+lyrics: Past the barber and the church and the dying neon
+lyrics: And I'll honk at every house, and I'll make them proud
+[section outro]
+bars: 12

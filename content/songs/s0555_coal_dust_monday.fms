@@ -1,0 +1,43 @@
+# coal dust monday: batch Q
+id: s0555_coal_dust_monday
+title: Coal Dust Monday
+artist: a108_mama_odessa_wray
+year: 1966
+genre: blues
+mood: wry, defiant
+energy: 3
+tod: morning
+weather: any
+season: fall, winter
+phase: any
+themes: work, family, small_town
+vocal: f
+bpm: 100
+seed: 43895
+source: library
+style: chicago blues, electric guitar, piano, shuffling drums, commanding female vocal, slow strut, 1960s
+form: intro verse chorus verse2 chorus chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Alarm goes off at five, I pull the kitchen shade
+lyrics: Pack his lunch pail, make the coffee strong
+lyrics: Coal dust on his collar from the shift that never ended
+lyrics: He was gone before the dawn, and he won't be home long
+[section chorus]
+bars: 16
+lyrics: It's a coal dust Monday, same old song
+lyrics: Coal dust Monday, comes around so long
+lyrics: I scrub his shirts on the washboard, hang them in the cold
+lyrics: Coal dust Monday, never getting old
+[section verse2]
+bars: 8
+lyrics: The whistle blows at seven and the whole town stirs
+lyrics: Women on the porches with the coffee in their hands
+lyrics: We don't say much about it, honey, that's the way it works
+lyrics: We just get on with it, as best we can
+[section outro]
+bars: 8

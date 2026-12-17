@@ -1,0 +1,48 @@
+# gold lame heartbreak: batch B09
+id: s1470_gold_lame_heartbreak
+title: Gold Lame Heartbreak
+artist: a222_sapphire_embassy
+year: 1985
+genre: new_wave
+mood: melancholy, wry
+energy: 3
+tod: night
+weather: any
+season: winter
+phase: any
+themes: love, night, loss
+vocal: m
+source: library
+bpm: 116
+style: 1980s glamorous British new romantic, slap bass, shimmering synths, dramatic male vocal, stylish drums
+seed: 40340
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Mirrored ballroom, empty chairs
+lyrics: Champagne gone flat in the glass
+lyrics: I wear the jacket she once loved
+lyrics: Waiting for the moment to pass
+[section chorus]
+bars: 8
+lyrics: Gold lame heartbreak, shine on me
+lyrics: Gold lame heartbreak, set me free
+lyrics: Glitter on the floor like tears
+lyrics: Gold lame heartbreak, through the years
+[section verse2 < verse]
+lyrics: Chandelier flickers once and dies
+lyrics: Violins pack up and go
+lyrics: I dance alone on a polished floor
+lyrics: A king of nothing I know
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Turn the lights back up for morning
+lyrics: Let the pretty ruin show
+[section outro]
+bars: 8

@@ -1,0 +1,44 @@
+# barometer falling: batch Y
+id: s0898_barometer_falling
+title: Barometer Falling
+artist: a127_mirror_hotel
+year: 1985
+genre: new_wave
+mood: tense
+energy: 3
+tod: day
+weather: storm
+season: any
+phase: any
+themes: rain, nature
+vocal: group
+bpm: 116
+style: sleek new wave, shimmering synths, driving bass, crisp drums, detached male vocal, mid-1980s new wave, shimmering synths, chorused guitar, steady drums, cool male vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82322
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Needle's dropping on the wall
+lyrics: Birds are flying low
+lyrics: Clouds are gathering at the edge
+lyrics: Of everything I know
+[section chorus]
+bars: 8
+lyrics: Barometer falling, falling
+lyrics: Something's coming, calling
+lyrics: Barometer falling, falling
+lyrics: Hold me while it's falling
+[section verse2 < verse]
+lyrics: Window shutters, window latch
+lyrics: Radio says take care
+lyrics: Leave the lights on in the hall
+lyrics: We'll wait for it there
+[section solo]
+bars: 40
+[section outro]
+bars: 4

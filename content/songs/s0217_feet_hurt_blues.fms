@@ -1,0 +1,50 @@
+# feet hurt blues: est 3:16
+id: s0217_feet_hurt_blues
+title: Feet Hurt Blues
+artist: a113_roxanne_teal
+year: 1988
+genre: blues
+mood: wry, melancholy
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, humor
+vocal: f
+bpm: 78
+style: 1980s slow electric blues, sultry guitar, lazy shuffle, warm organ, low smoky female vocal, late-night barroom feel
+seed: 18434
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: On my feet since six, Lord, and it's half past two
+lyrics: carried forty plates of eggs and a hundred cups of brew
+lyrics: my arches are collapsing and my shoes are full of sand
+lyrics: and I'm too tired to cry, and I can barely stand
+[section chorus]
+bars: 8
+lyrics: I got the feet hurt blues, mama, from my toes to my knee
+lyrics: the feet hurt blues, mama, can't nobody help me
+lyrics: I'd trade my tips for a bathtub and a chair
+lyrics: the feet hurt blues, and nobody cares
+[section verse2]
+bars: 8
+lyrics: A man left me a dime and a note that said, thank you
+lyrics: I put the dime in my pocket and I cried a little too
+lyrics: the cook's got a radio and he's playing me a song
+lyrics: and I dance for just a minute, all night long
+[section solo]
+bars: 8
+[section verse3]
+bars: 8
+lyrics: When I get home tonight I'll soak them in the sink
+lyrics: and I'll count my tips and try not to think
+lyrics: tomorrow I'll be smiling at the six o'clock rush
+lyrics: and my feet will keep on screaming, hush
+[section outro]
+bars: 4

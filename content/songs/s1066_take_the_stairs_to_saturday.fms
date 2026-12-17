@@ -1,0 +1,50 @@
+# take the stairs to saturday: batch AE funk
+id: s1066_take_the_stairs_to_saturday
+title: Take the Stairs to Saturday
+artist: a218_jericho_satin
+year: 1982
+genre: soul_rnb
+mood: upbeat, wry
+energy: 4
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: friends, night
+vocal: m
+bpm: 118
+style: early 1980s Minneapolis synth-funk, Linn-style drum machine, sparse chicken-scratch guitar, bright synth stabs, synth bass, playful falsetto male vocal, 1982
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:42
+source: library
+seed: 61012
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Friday's got a limp
+lyrics: Payday's in my shoe
+lyrics: Take the stairs with me
+lyrics: I'll show you what to do
+[section chorus]
+bars: 8
+lyrics: Take the stairs to Saturday
+lyrics: One step, two step, hey
+lyrics: Take the stairs to Saturday
+lyrics: It's a long way up, so play
+[section verse2 < verse]
+lyrics: Elevator's stuck
+lyrics: Busy with the blues
+lyrics: Take the stairs with me
+lyrics: Got my dancing shoes
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Don't look down
+lyrics: Look at me
+lyrics: Count the steps
+lyrics: Count to three
+[section outro]
+bars: 4

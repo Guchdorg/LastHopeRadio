@@ -1,0 +1,45 @@
+# bring the wood in before dark: batch Q
+id: s0568_bring_the_wood_in_before_dark
+title: Bring the Wood In Before Dark
+artist: a143_zion_hill_harmonizers
+year: 1968
+genre: gospel
+mood: peaceful, hopeful
+energy: 3
+tod: evening
+weather: cold
+season: fall, winter
+phase: any
+themes: faith, home, work
+vocal: group
+bpm: 96
+seed: 43999
+source: library
+style: traditional gospel quartet, tight male harmonies, clapping, light piano, soulful lead vocal, steady and warm, 1960s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Bring the wood in before dark, Lord, the night is coming on
+lyrics: Stack it by the fire in the quiet of the hall
+lyrics: Bring the wood in before dark, let the work be done
+lyrics: He who made the winter made us all
+[section chorus]
+bars: 8
+lyrics: Bring it in, bring it in, bring it in before the night
+lyrics: Bring it in, bring it in, the Lord will keep us warm
+lyrics: Bring it in, bring it in, bring it in before the night
+lyrics: Bring it in, bring it in, safe from every storm
+[section verse2]
+bars: 8
+lyrics: Mother's at the window with the lamp upon the sill
+lyrics: Children at the fireside with their hands to the glow
+lyrics: Father says the blessing, and the world is calm and still
+lyrics: Thanks be to the Giver of the warmth that we know
+[section solo]
+bars: 16
+[section outro]
+bars: 8

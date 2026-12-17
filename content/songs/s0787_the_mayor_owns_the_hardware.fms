@@ -1,0 +1,44 @@
+# the mayor owns the hardware: batch W
+id: s0787_the_mayor_owns_the_hardware
+title: The Mayor Owns the Hardware
+artist: a010_ray_don_whitlow
+year: 1982
+genre: country
+mood: wry, upbeat
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: humor, small_town, work
+vocal: m
+bpm: 118
+style: outlaw country, gravelly baritone, twin acoustic guitars, harmonica, laid-back swinging drums, dry humor, early 1980s, loose and funny
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:07
+source: library
+seed: 82211
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mayor's got a hat and a hammer
+lyrics: Runs the town from behind the counter
+lyrics: Ask for a permit, he says aisle nine
+lyrics: Bring your own nails and we'll be fine
+[section chorus]
+bars: 8
+lyrics: The mayor owns the hardware
+lyrics: Hardware, hardware, he's everywhere
+lyrics: Pay your tax with a box of screws
+lyrics: The mayor owns the hardware, ain't that news
+[section verse2 < verse]
+lyrics: He ran for office on a coupon deal
+lyrics: Won the vote with a wooden wheel
+lyrics: Council meets by the paint-mix stand
+lyrics: Passing laws with a level in hand
+[section solo]
+bars: 44
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# mill whistle at six: batch B02
+id: s1170_mill_whistle_at_six
+title: Mill Whistle at Six
+artist: a191_rick_amundsen
+year: 1987
+genre: heartland_rock
+mood: hopeful, defiant
+energy: 4
+tod: morning
+weather: any
+season: fall
+phase: any
+themes: work, small_town
+vocal: m
+source: library
+bpm: 118
+style: heartland rock, driving drums, ringing guitar, saxophone solo, gravelly working-man male vocal, late 1980s, proud and steady
+seed: 96190
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:50
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Whistle blows at six o'clock
+lyrics: Men in boots are walking
+lyrics: Thermos swinging at their sides
+lyrics: Nobody's talking
+[section chorus]
+bars: 8
+lyrics: Mill whistle at six
+lyrics: Fifty years of doing this
+lyrics: Mill whistle at six
+lyrics: Still not something I'd miss
+[section verse2 < verse]
+lyrics: Daddy had the same old route
+lyrics: Grandpa had it too
+lyrics: You keep your hands in your own pockets
+lyrics: And you do what you do
+[section solo]
+bars: 36
+[section outro]
+bars: 4

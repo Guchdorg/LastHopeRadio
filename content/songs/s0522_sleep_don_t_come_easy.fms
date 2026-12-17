@@ -1,0 +1,46 @@
+# sleep don't come easy: est 3:09 (189s)
+id: s0522_sleep_don_t_come_easy
+title: Sleep Don't Come Easy
+artist: a079_the_velvet_dials
+year: 1970
+genre: soul_rnb
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, love, loss
+vocal: group
+source: library
+bpm: 66
+style: smooth vocal soul ballad, lush strings, mellow guitar, soft drums, silky male group harmony, slow and aching, 1970s
+seed: 49924
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Oh, sleep don't come easy since you been gone
+lyrics: I toss and I turn till it's almost dawn
+lyrics: The pillow's too soft and the bed's too wide
+lyrics: And I keep reaching over to your side
+[section chorus]
+bars: 8
+lyrics: Sleep don't come easy, no no
+lyrics: Sleep don't come easy, oh
+lyrics: All I got is a prayer and a radio
+lyrics: Sleep don't come easy, no no
+[section verse2]
+bars: 8
+lyrics: Now I used to snore, you used to laugh
+lyrics: Said a freight train's quieter, on its path
+lyrics: Now the quiet's so loud I can hear the street
+lyrics: And every little sound is a missing beat
+[section bridge]
+bars: 4
+lyrics: Come back, come back to me
+lyrics: Come back, come back to me
+[section outro]
+bars: 4

@@ -1,0 +1,49 @@
+# hydrant season: batch R
+id: s0585_hydrant_season
+title: Hydrant Season
+artist: a149_lady_ember
+year: 1991
+genre: hiphop
+mood: upbeat, wry
+energy: 3
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: friends, small_town
+vocal: f
+bpm: 92
+seed: 55306
+source: library
+style: smooth boom-bap hip hop, mellow samples, deep bass, crisp drums, confident female rap, late 80s early 90s production, summer block party feel
+form: intro verse chorus verse2 chorus verse3 chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Ninety-five degrees and the asphalt's soft
+lyrics: Super in the stairwell with a wrench for the cap
+lyrics: Kids on the curb with their sneakers kicked off
+lyrics: Wait for the water like a drum roll, snap
+[section chorus]
+bars: 12
+lyrics: Hydrant season, open it wide
+lyrics: Hydrant season, the whole block's outside
+lyrics: Hydrant season, jump in the spray
+lyrics: Hydrant season, it's a cool kind of day
+[section verse2]
+bars: 8
+lyrics: Mrs. Bell on her stoop with a paper fan
+lyrics: Granddad's got a radio on the windowsill
+lyrics: Little cousin Dee in a soaking-wet cap
+lyrics: Even the mailman says take your time, take your fill
+[section verse3]
+bars: 8
+lyrics: Streetlights hum and the water runs thin
+lyrics: Moms call names from the third-floor rail
+lyrics: Sun goes down, but nobody's going in
+lyrics: Puddles on the sidewalk like a silver trail
+[section outro]
+bars: 4

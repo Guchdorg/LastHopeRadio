@@ -1,0 +1,44 @@
+# show me a sign: batch X
+id: s0864_show_me_a_sign
+title: Show Me a Sign
+artist: a147_faith_ann_corley
+year: 1989
+genre: gospel
+mood: hopeful, tender
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: faith, hope
+vocal: f
+bpm: 86
+style: contemporary gospel, piano, light synth, soft drums, uplifting female vocal and choir, contemporary gospel, piano, light synth, soft drums, uplifting female vocal and choir, late 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:58
+source: library
+seed: 82288
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Lord, I woke up with a question
+lyrics: Heavy on my mind
+lyrics: I've been looking for an answer
+lyrics: Haven't got the time
+[section chorus]
+bars: 8
+lyrics: Show me a sign, show me a sign
+lyrics: Tell me you're still there
+lyrics: Show me a sign, one little sign
+lyrics: Answer my prayer
+[section verse2 < verse]
+lyrics: Then the sun comes through the window
+lyrics: Gold across the floor
+lyrics: Maybe that's the answer
+lyrics: Maybe it's something more
+[section solo]
+bars: 16
+[section outro]
+bars: 4

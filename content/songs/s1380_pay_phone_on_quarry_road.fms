@@ -1,0 +1,43 @@
+# pay phone on quarry road: est 3:08
+id: s1380_pay_phone_on_quarry_road
+title: Pay Phone on Quarry Road
+artist: a194_last_call_mercantile
+year: 1989
+genre: heartland_rock
+mood: melancholy, hopeful
+energy: 3
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: road, love, memory
+vocal: group
+source: library
+bpm: 102
+style: bar-band heartland rock, jangly guitars, organ, rolling bass, worn male vocal, late-night feel, bar-band heartland rock, jangly guitars, organ, rolling bass, worn male vocal
+seed: 1707
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I dropped a dime in the pay phone slot
+lyrics: Dialed a number I should have forgot
+lyrics: It rang four times, then your mother said
+lyrics: "She's out of town, I'll tell her you called"
+[section chorus]
+bars: 8
+lyrics: Pay phone on Quarry Road
+lyrics: Carrying everything I owe
+lyrics: I'll call again when the evening's cold
+lyrics: Pay phone on Quarry Road
+[section verse2 < verse]
+lyrics: Gravel's loud and the sky's turned gray
+lyrics: Truck's idling, I don't know what to say
+lyrics: But I stand there with the receiver high
+lyrics: Hoping you hear me say goodbye
+[section solo]
+bars: 32
+[section outro]
+bars: 4

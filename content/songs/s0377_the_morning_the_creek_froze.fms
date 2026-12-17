@@ -1,0 +1,49 @@
+# the morning the creek froze: est 3:00
+id: s0377_the_morning_the_creek_froze
+title: The Morning the Creek Froze
+artist: a052_claire_dunmore
+year: 1979
+genre: soft_rock
+mood: tender, peaceful
+energy: 1
+tod: morning
+weather: cold
+season: winter
+phase: any
+themes: nature, memory, family
+vocal: f
+source: library
+bpm: 72
+meter: 3
+style: tender soft rock waltz ballad, piano, gentle strings, light drums, expressive female vocal, 1970s, hushed and glittering, slow three-four feel
+seed: 37708
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: We woke to a silence like the world had been unplugged
+lyrics: The sound of Pike Creek rushing wasn't coming through
+lyrics: My brother pulled his boots on and ran out in the cold
+lyrics: And there it lay like diamonds, stopped in time, held fast
+[section chorus]
+bars: 8
+lyrics: Hold still, hold still, the creek is made of light
+lyrics: every leaf is frozen in a pane of clear and white
+lyrics: don't you break it, don't you break it, just look
+lyrics: the morning the creek froze, we all stood still
+[section verse2 < verse]
+lyrics: Mama brought a kettle and she poured it on the bank
+lyrics: Steam went up like prayers in the pale and rising sun
+lyrics: Daddy tapped it gently and we heard the ice sing out
+lyrics: A long and lovely whistle, and we thought the winter won
+[section solo]
+bars: 16
+[section verse3 < verse]
+lyrics: By noon it started cracking in a thousand silver seams
+lyrics: By night the water's rushing and the world was loud again
+lyrics: But I keep that frozen morning in the pocket of my dreams
+lyrics: When the whole family went quiet and stood together then
+[section outro]
+bars: 4

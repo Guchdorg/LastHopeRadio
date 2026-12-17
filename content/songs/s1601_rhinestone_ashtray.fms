@@ -1,0 +1,53 @@
+# rhinestone ashtray: batch B13
+id: s1601_rhinestone_ashtray
+title: Rhinestone Ashtray
+artist: a159_lyle_stamper
+year: 1974
+genre: country
+mood: melancholy, wry
+energy: 2
+tod: night
+weather: any
+season: fall
+phase: any
+themes: love, loss
+vocal: m
+source: library
+bpm: 78
+style: 1970s countrypolitan, smooth crooning male vocal, finger-snap rhythm, piano, soft strings, brushed drums, slow late-night barroom feel
+seed: 41601
+form: intro verse chorus verse2 chorus bridge verse3 chorus outro
+# est 3:16
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The jukebox hums a tune we knew
+lyrics: Your lipstick's still on the glass
+lyrics: A rhinestone ashtray holds the ends
+lyrics: Of every hour that I let pass
+[section chorus]
+bars: 8
+lyrics: Rhinestone ashtray, shine for me
+lyrics: Tell me where she's gone tonight
+lyrics: Rhinestone ashtray, shine for me
+lyrics: Till the barroom turns off its light
+[section verse2 < verse]
+lyrics: The bartender knows my usual
+lyrics: He never asks me why
+lyrics: I turn that little ashtray round
+lyrics: And watch it catch the sky
+[section bridge]
+bars: 8
+lyrics: Funny how a cheap bright thing
+lyrics: Outlasts the one you swore
+lyrics: Would be the last light in your life
+lyrics: Through every closing door
+[section verse3 < verse]
+lyrics: Now the neon's burning low
+lyrics: And the stools are turned up high
+lyrics: I leave my change beside the glass
+lyrics: And whisper a goodbye
+[section outro]
+bars: 4

@@ -1,0 +1,48 @@
+# the long way past your door: batch B13
+id: s1604_the_long_way_past_your_door
+title: The Long Way Past Your Door
+artist: a214_rhonda_faye_whitlow
+year: 1991
+genre: country
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: love, loss, road
+vocal: f
+source: library
+bpm: 68
+style: early 1990s country pop power ballad, piano, swelling strings, glossy electric guitar, powerful female vocal, slow and emotional
+seed: 41604
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:17
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The wipers keep a steady time
+lyrics: On the road I know by heart
+lyrics: I could turn left at the light
+lyrics: But I always drive apart
+[section chorus]
+bars: 8
+lyrics: I take the long way past your door
+lyrics: Just to see your window glow
+lyrics: I take the long way past your door
+lyrics: Cause leaving's the hardest road
+[section verse2 < verse]
+lyrics: Your porch swing's in the shadows
+lyrics: Your truck is in the lane
+lyrics: I slow down to a whisper
+lyrics: Then I'm gone back in the rain
+[section bridge]
+bars: 8
+lyrics: One of these nights I'll stop
+lyrics: And knock upon the glass
+lyrics: But tonight I keep on driving
+lyrics: Till the lonely hours pass
+[section outro]
+bars: 4

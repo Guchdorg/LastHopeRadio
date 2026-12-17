@@ -1,0 +1,48 @@
+# eleven mile quiet: batch B14
+id: s1645_eleven_mile_quiet
+title: Eleven Mile Quiet
+artist: a214_rhonda_faye_whitlow
+year: 1991
+genre: country
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: any
+season: winter
+phase: any
+themes: love, family, night
+vocal: f
+source: library
+bpm: 68
+style: early 1990s country pop power ballad, piano, swelling strings, glossy guitar, powerful female vocal, slow and emotional
+seed: 71159
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:17
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Eleven miles from the diner
+lyrics: Not a word between us
+lyrics: The heater ticks like a clock
+lyrics: And the dash lights hum along
+[section chorus]
+bars: 8
+lyrics: Eleven miles of quiet
+lyrics: Is longer than a year
+lyrics: You reach across the seat
+lyrics: And I let you take my hand here
+[section verse2 < verse]
+lyrics: Snow along the fence rows
+lyrics: Whitening the posts
+lyrics: I practiced fifty speeches
+lyrics: And I lost them one by one
+[section bridge]
+bars: 8
+lyrics: Say something, say it plain
+lyrics: The way you did at twenty
+lyrics: Our whole road is a short one
+lyrics: When the two of us are ready
+[section outro]
+bars: 4

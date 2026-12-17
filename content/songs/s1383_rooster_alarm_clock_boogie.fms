@@ -1,0 +1,43 @@
+# rooster alarm clock boogie: est 2:30
+id: s1383_rooster_alarm_clock_boogie
+title: Rooster Alarm Clock Boogie
+artist: a110_the_delta_salt_kings
+year: 1969
+genre: blues
+mood: upbeat, wry
+energy: 4
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: humor, home, work
+vocal: group
+source: library
+bpm: 128
+style: juke joint blues, stomping rhythm, slide guitar, harmonica, gruff male group vocals, juke joint blues, stomping rhythm, slide guitar, harmonica, gruff male vocal, 1960s
+seed: 77340
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rooster crows at a quarter to four
+lyrics: Wakes the whole house and the neighbors' door
+lyrics: I told him, "Bird, it's too dang early"
+lyrics: He just flapped and he got more surly
+[section chorus]
+bars: 8
+lyrics: Rooster alarm clock, boogie all day
+lyrics: Rooster alarm clock, shoo him away
+lyrics: Wake me up at the crack of dawn
+lyrics: Rooster alarm clock, I'm moving on
+[section verse2 < verse]
+lyrics: Mama says it's good for the soul
+lyrics: Daddy says, "Where's the pot and the bowl?"
+lyrics: I'm in the barnyard with my boots half-laced
+lyrics: Chasing a bird in a feathered race
+[section solo]
+bars: 32
+[section outro]
+bars: 4

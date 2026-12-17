@@ -1,0 +1,50 @@
+# wire and smoke: batch B02
+id: s1155_wire_and_smoke
+title: Wire and Smoke
+artist: a165_sable_cross
+year: 1982
+genre: classic_rock
+mood: melancholy, defiant
+energy: 3
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: love, night
+vocal: f
+source: library
+bpm: 84
+style: bluesy hard rock, raw electric guitar, hammond organ, thick drums, powerful smoky female vocal, slow burn, early 80s
+seed: 96085
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:51
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The phone line hums in the dark hall
+lyrics: The cord is wound around my wrist
+lyrics: I dial your number and I stop
+lyrics: Halfway, with a hiss
+[section chorus]
+bars: 8
+lyrics: Wire and smoke, wire and smoke
+lyrics: That's all that's left of what we spoke
+lyrics: Wire and smoke, wire and smoke
+lyrics: I let the line go slack
+[section verse2 < verse]
+lyrics: Cigarette burned to the end
+lyrics: Ashtray full of my mistakes
+lyrics: I'll sit and wait for the ring tonight
+lyrics: Even if it breaks
+[section solo]
+bars: 4
+[section bridge]
+bars: 8
+lyrics: Say my name one more time
+lyrics: Let it carry through the rain
+lyrics: I'll be here in the kitchen
+lyrics: Holding on to the chain
+[section outro]
+bars: 4

@@ -1,0 +1,49 @@
+# same bench, same blanket: est 2:56
+id: s0289_same_bench_same_blanket
+title: Same Bench, Same Blanket
+artist: a055_wren_ashby
+year: 1974
+genre: folk
+mood: tender, peaceful
+energy: 1
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, memory, nature
+vocal: f
+source: library
+bpm: 90
+meter: 3
+style: acoustic folk, nylon guitar, soft fiddle, delicate female vocal, minimal percussion, 1970s folk waltz, fingerpicked acoustic guitar, soft fiddle, upright bass, clear gentle female vocal, intimate and warm
+seed: 10804
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section verse]
+bars: 8
+lyrics: Down at the end of the park by the pond
+lyrics: There's an old couple sitting with the ducks beyond
+lyrics: He spreads out a blanket with a patch on the seam
+lyrics: She pours him tea, and they sit there in a dream
+[section chorus]
+bars: 8
+lyrics: Same bench, same blanket, same view
+lyrics: Same old hands, and the same I do
+lyrics: They don't say much, but they say it all
+lyrics: Same bench, same blanket, till the leaves fall
+[section verse2 < verse]
+lyrics: I asked him once what the secret might be
+lyrics: He looked at the water and looked back at me
+lyrics: Said I don't know a thing but she laughs at my jokes
+lyrics: Even the ones I've told since we were young folks
+[section verse3 < verse]
+lyrics: When the geese go over and the first frost comes
+lyrics: They'll be there in coats, humming old tunes
+lyrics: And the bench will be cold but the blanket will do
+lyrics: Two cups, and a story for two
+[section solo]
+bars: 24
+[section intro]
+bars: 8
+[section outro]
+bars: 8

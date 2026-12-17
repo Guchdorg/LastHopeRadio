@@ -1,0 +1,50 @@
+# radiator summer: batch B15
+id: s1689_radiator_summer
+title: Radiator Summer
+artist: a038_rex_halvorsen
+year: 1983
+genre: classic_rock
+mood: defiant, upbeat
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: road, freedom
+vocal: m
+bpm: 134
+style: driving classic rock, crunchy guitar riff, pounding drums, gritty male vocal, early 1980s
+seed: 51823
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:06
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Radiator steaming on the county line
+lyrics: Hood is up and the sun is mean
+lyrics: Thumb out and a pocket full of dimes
+lyrics: Best day of the summer I've seen
+[section chorus]
+bars: 12
+lyrics: It's a radiator summer
+lyrics: Hot as a skillet, wild and free
+lyrics: Radiator summer
+lyrics: Nobody's coming after me
+[section verse2 < verse]
+lyrics: Cooler's full of root beer and ice
+lyrics: Cassette is stuck on side one
+lyrics: We'll fix it with a coat hanger twice
+lyrics: And chase the evening sun
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Steam, steam, let it roll
+lyrics: Cool the engine, cool the soul
+lyrics: Steam, steam, let it roll
+lyrics: Out of control
+[section outro]
+bars: 4

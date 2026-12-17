@@ -1,0 +1,50 @@
+# my name on the lease: batch AC
+id: s1031_my_name_on_the_lease
+title: My Name on the Lease
+artist: a214_rhonda_faye_whitlow
+year: 1991
+genre: country
+mood: upbeat, hopeful
+energy: 3
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: home, freedom
+vocal: f
+bpm: 108
+style: early 1990s country pop power ballads, piano, swelling strings, glossy guitar, powerful female vocal, polished mid-tempo country pop, bright piano, jangly electric guitar, big chorus, confident vocal, 1990s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:49
+source: library
+seed: 68217
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Two rooms and a window over the street
+lyrics: A second-hand couch and a radiator heat
+lyrics: The landlord said sign right here, miss
+lyrics: I signed my own name and I loved it like this
+[section chorus]
+bars: 8
+lyrics: My name on the lease, my name on the door
+lyrics: My name on the mailbox, who could ask for more
+lyrics: No one to tell me what to do
+lyrics: My name on the lease, and a key that's new
+[section verse2 < verse]
+lyrics: I hung my own curtains the color of June
+lyrics: I danced in my socks to a country tune
+lyrics: I stacked the dishes the way I like
+lyrics: And nobody hollered about my bike
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: It isn't a castle, it isn't grand
+lyrics: But I'm the one who made the plans
+lyrics: Every Friday I pay the rent
+lyrics: And every cent is money well spent
+[section outro]
+bars: 4

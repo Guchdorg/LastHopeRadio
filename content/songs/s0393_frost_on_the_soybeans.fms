@@ -1,0 +1,53 @@
+# frost on the soybeans: est 2:53
+id: s0393_frost_on_the_soybeans
+title: Frost on the Soybeans
+artist: a099_steel_town_hearts
+year: 1986
+genre: heartland_rock
+mood: defiant, hopeful
+energy: 4
+tod: morning
+weather: cold
+season: fall
+phase: any
+themes: work, family, small_town
+vocal: group
+source: library
+bpm: 122
+style: working-class rock, ringing guitars, pounding drums, organ, earnest male group vocals, mid 1980s, anthemic and gritty, big singalong chorus
+seed: 39324
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: First hard frost came a week before the combine ever rolled
+lyrics: Soybeans were still green, and the bank was still on hold
+lyrics: Daddy stood out by the fence with his hat down in his hand
+lyrics: looking at a field of silver that was meant to be our land
+lyrics: Mama brought the coffee, but he never said a word
+lyrics: we watched the sun come up over everything we'd heard
+[section chorus]
+bars: 8
+lyrics: Frost on the soybeans, white upon the field
+lyrics: you can't afford to quit, and you can't afford to yield
+lyrics: frost on the soybeans, and we've been here before
+lyrics: you get up in the morning and you work some more
+[section verse2 < verse]
+lyrics: Neighbors started coming by in pickups, one by one
+lyrics: Hank brought his combine and the Millers brought a son
+lyrics: they didn't say a thing about the money or the loss
+lyrics: they just went out and started cutting what was left across
+lyrics: Dust and frost and diesel in the cold November light
+lyrics: and a line of lonely headlamps burning on into the night
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Whatever's lost is lost, but whatever's left is ours
+lyrics: we'll bring it in together under all the winter stars
+lyrics: and the town will hold a supper in the church on Saturday
+lyrics: and somebody will pass the plate and nobody will pay
+[section outro]
+bars: 8

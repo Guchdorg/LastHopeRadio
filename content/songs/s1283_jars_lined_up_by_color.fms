@@ -1,0 +1,50 @@
+# jars lined up by color: batch B05
+id: s1283_jars_lined_up_by_color
+title: Jars Lined Up by Color
+artist: a176_ada_and_silas_burkett
+year: 1984
+genre: folk
+mood: tender, peaceful
+energy: 2
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: home, family, memory
+vocal: duet
+source: library
+bpm: 96
+style: gentle folk duet, guitar, fiddle, light percussion, intertwined male and female voices, cozy harvest feel, warm and unhurried
+seed: 70529
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section verse]
+bars: 8
+lyrics: Green beans on the top shelf
+lyrics: Tomatoes in the middle row
+lyrics: Peaches at the bottom
+lyrics: Gold as a candle's glow
+[section chorus]
+bars: 8
+lyrics: Jars lined up by color
+lyrics: Sealed against the cold
+lyrics: Jars lined up by color
+lyrics: Summer, bottled, to hold
+[section verse2 < verse]
+lyrics: Snap, we hear the lid pop
+lyrics: That's the sound of a job done right
+lyrics: Steam on the kitchen window
+lyrics: And the supper smell takes flight
+[section bridge]
+bars: 8
+lyrics: When the snow's on the cellar door
+lyrics: And the wind is at the pane
+lyrics: We'll open one for each other
+lyrics: And summer will come again
+[section intro]
+bars: 4
+[section solo]
+bars: 16
+[section outro]
+bars: 4

@@ -1,0 +1,57 @@
+# broke but elegant: batch O
+# est 2:54
+id: s0493_broke_but_elegant
+title: Broke but Elegant
+artist: a133_dolores_quince
+year: 1968
+genre: jazz_lounge
+mood: wry, tender
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: humor, love, night
+vocal: f
+source: library
+bpm: 88
+seed: 45440
+style: torchy jazz vocal, muted trumpet, piano, upright bass, soft drums, warm and smoky female voice, 1960s lounge, slow swing
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: My gloves are mended and my pearls are glass
+lyrics: I've got a silk scarf from a flea market stall
+lyrics: There's soup on the stove and a candle burning low
+lyrics: And I'm dressed to the nines with nowhere to go
+
+[section chorus]
+bars: 8
+lyrics: Broke but elegant, that's me
+lyrics: Broke but elegant, you see
+lyrics: I can't afford a thing but I carry it well
+lyrics: Broke but elegant, and doing swell
+
+[section verse2]
+bars: 8
+lyrics: I'll take a bus to the ball, I'll walk to the show
+lyrics: I'll sip my water like it's champagne
+lyrics: There's nothing in the bank, but I've got a good coat
+lyrics: And a smile that could make a poor man float
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: Dignity is cheap
+lyrics: It's the only thing I keep
+lyrics: Pressed and folded, neat and bright
+lyrics: Wear it proud and hold it tight
+
+[section outro]
+bars: 4

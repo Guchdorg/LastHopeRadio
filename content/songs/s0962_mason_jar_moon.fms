@@ -1,0 +1,44 @@
+# mason jar moon: batch AA
+id: s0962_mason_jar_moon
+title: Mason Jar Moon
+artist: a176_ada_and_silas_burkett
+year: 1982
+genre: folk
+mood: peaceful, tender
+energy: 2
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: night, nature, love
+vocal: duet
+bpm: 86
+style: 1980s folk duet, front porch guitar, fiddle, light percussion, sweet harmonies
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:58
+source: library
+seed: 82386
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: We caught the lightning bugs in glass
+lyrics: Sat on the steps and watched them pass
+lyrics: The moon came up like a canning lid
+lyrics: Full of the summer we once hid
+[section chorus]
+bars: 8
+lyrics: Mason jar moon, mason jar moon
+lyrics: Hum along to a cricket tune
+lyrics: Open the lid and let it fly
+lyrics: Mason jar moon in the sky
+[section verse2 < verse]
+lyrics: You held my hand on the wooden stair
+lyrics: The dog was asleep and we didn't care
+lyrics: Somewhere a screen door softly shut
+lyrics: Summer was a gentle rut
+[section solo]
+bars: 16
+[section outro]
+bars: 4

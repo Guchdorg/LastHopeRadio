@@ -1,0 +1,44 @@
+# hydrant fountain days: batch B06
+id: s1352_hydrant_fountain_days
+title: Hydrant Fountain Days
+artist: a210_tru_element
+year: 1991
+genre: hiphop
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: friends, small_town, home
+vocal: group
+source: library
+bpm: 94
+style: hip hop crew, jazzy samples, heavy drum break, deep bass, tag-team group raps, early 1990s, laid-back and bright
+seed: 89166
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:54
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Ninety-five in the shade of the block
+lyrics: Cut-off shorts and a pair of white socks
+lyrics: Hydrant's open and the cold goes wide
+lyrics: Every kid's out for the ride
+[section chorus]
+bars: 8
+lyrics: Hydrant fountain days, spray it high
+lyrics: Hydrant fountain days, touch the sky
+lyrics: Water on the concrete, laughter in the street
+lyrics: Hydrant fountain days, feel the beat
+[section verse2 < verse]
+lyrics: Granddad's on the stoop with a paper fan
+lyrics: Auntie's got the grill and a pan
+lyrics: Beat on a bucket, flip on a lid
+lyrics: Making our own music, like we always did
+[section solo]
+bars: 20
+[section outro]
+bars: 4

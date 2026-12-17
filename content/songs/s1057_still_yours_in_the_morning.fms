@@ -1,0 +1,50 @@
+# still yours in the morning: batch AD love ballads
+id: s1057_still_yours_in_the_morning
+title: Still Yours in the Morning
+artist: a166_brass_knuckle_choir
+year: 1988
+genre: classic_rock
+mood: defiant, tender
+energy: 3
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: love, memory
+vocal: group
+bpm: 76
+style: 1980s arena rock power ballad, clean arpeggio guitar verses, big distorted chorus, soaring guitar solo after second chorus, lighters-up, slow tempo, late 1980s, gang vocals on the chorus
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:22
+source: library
+seed: 43013
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: We said some things we can't take back
+lyrics: We shouted down the hall
+lyrics: But in the quiet after that
+lyrics: I heard you start to call
+[section chorus]
+bars: 8
+lyrics: I'm still yours in the morning
+lyrics: Still yours when it's dark
+lyrics: I'm still yours in the morning
+lyrics: You have always had my heart
+[section verse2 < verse]
+lyrics: The door was slammed, the lights went out
+lyrics: I sat there on the floor
+lyrics: I'd give up every song I've sung
+lyrics: To see you at the door
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Come on, raise your voices high
+lyrics: Sing it to the ones you miss
+lyrics: Every wrong can be forgiven
+lyrics: With a word, with a kiss
+[section outro]
+bars: 4

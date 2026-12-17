@@ -1,0 +1,44 @@
+# quarter in the jukebox: batch AA
+id: s0947_quarter_in_the_jukebox
+title: Quarter in the Jukebox
+artist: a156_rufus_tackett
+year: 1989
+genre: country
+mood: melancholy, wry
+energy: 3
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: loss, humor, work
+vocal: m
+bpm: 96
+style: neo-traditional 1980s country, shuffle, fiddle and steel, rueful
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82371
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Lost the job on a Friday at noon
+lyrics: Lost the truck by the end of June
+lyrics: Got a quarter and a barstool seat
+lyrics: Ain't much left but a minor beat
+[section chorus]
+bars: 8
+lyrics: One quarter in the jukebox, one song to get me by
+lyrics: One quarter in the jukebox, and a cold rain in the sky
+lyrics: Tomorrow I'll start over
+lyrics: Tonight I'll let it ride
+[section verse2 < verse]
+lyrics: The waitress knows my name by now
+lyrics: She tops the coffee, don't ask how
+lyrics: I'll find some work down at the mill
+lyrics: Till then I'll sit here, sitting still
+[section solo]
+bars: 24
+[section outro]
+bars: 4

@@ -1,0 +1,56 @@
+id: s0658_rebuilding_the_fence_line
+title: Rebuilding the Fence Line
+artist: a018_silver_spur_express
+year: 1982
+genre: country
+mood: tender, hopeful
+energy: 3
+tod: morning, day
+weather: any
+season: spring
+phase: any
+themes: family, rebuilding, home
+vocal: m
+source: library
+bpm: 100
+seed: 60034
+style: western country rock, driving drums, twangy electric guitar, steel guitar, earnest male vocal, early 1980s, steady mid-tempo
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Me and Daddy haven't talked
+lyrics: since the funeral last fall
+lyrics: Fence line down between us
+lyrics: where the creek ran high
+lyrics: This morning I drove over
+lyrics: with a post-hole digger, that's all
+lyrics: And he met me at the gate without a why
+[section chorus]
+bars: 12
+lyrics: We're rebuilding the fence line
+lyrics: one post at a time
+lyrics: Wire and staples
+lyrics: and the sorrow starts to climb
+lyrics: Rebuilding the fence line, side by side
+lyrics: There's a gate in the middle, left open wide
+[section verse2 < verse]
+lyrics: He handed me his gloves
+lyrics: and I handed him the wire
+lyrics: We never said a word about
+lyrics: the bitter things we said
+lyrics: The sun came up behind us
+lyrics: and the barbed strands caught the fire
+lyrics: And a quiet understanding
+lyrics: passed between us instead
+[section solo]
+bars: 4
+[section bridge]
+bars: 8
+lyrics: Hammer in the staple, stretch the line
+lyrics: Mending what was yours and what is mine
+[section outro]
+bars: 4

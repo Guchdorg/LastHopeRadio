@@ -1,0 +1,44 @@
+# barometer boy: batch W
+id: s0818_barometer_boy
+title: Barometer Boy
+artist: a129_lazlo_kerr
+year: 1984
+genre: new_wave
+mood: melancholy, wry
+energy: 3
+tod: evening
+weather: storm
+season: fall
+phase: any
+themes: nature, humor, night
+vocal: m
+bpm: 122
+style: dark new wave, deep synth bass, tight drums, chorused guitar, dramatic baritone vocal, brooding, mid 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:09
+source: library
+seed: 82242
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The barometer drops at dusk
+lyrics: He taps the glass and he feels the husk
+lyrics: Of a storm that's rolling over the hill
+lyrics: He always knows, and he's always still
+[section chorus]
+bars: 8
+lyrics: Barometer boy, barometer boy
+lyrics: Reading the clouds with a quiet joy
+lyrics: Barometer boy, barometer boy
+lyrics: Reads the weather like a toy
+[section verse2 < verse]
+lyrics: Neighbors ask him if it will rain
+lyrics: He says, it's only a little pain
+lyrics: Then the thunder comes and they all cheer
+lyrics: Barometer boy, the weather's here
+[section solo]
+bars: 48
+[section outro]
+bars: 4

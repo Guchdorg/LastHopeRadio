@@ -1,0 +1,50 @@
+# grandpa's tuning fork: est 3:00
+id: s1134_grandpas_tuning_fork
+title: Grandpa's Tuning Fork
+artist: a204_big_sandy_pickers
+year: 1990
+genre: bluegrass
+mood: tender, hopeful
+energy: 3
+tod: morning
+weather: any
+season: any
+phase: any
+themes: family, memory, faith
+vocal: group
+source: library
+bpm: 112
+style: progressive bluegrass, banjo, fiddle, mandolin, tight harmonies, bright modern recording, progressive bluegrass, banjo, fiddle, mandolin, tight harmonies, bright 1990s recording, warm and unhurried
+seed: 49343
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Grandpa had a tuning fork in his vest
+lyrics: He tapped it on his knee, and he did his best
+lyrics: To find the note for a Sunday hymn
+lyrics: Before the lights in the church went dim
+[section chorus]
+bars: 8
+lyrics: Grandpa's tuning fork, ring so true
+lyrics: Pass it down, I'll pass it on to you
+lyrics: One clear note, steady and warm
+lyrics: Calms the heart in any storm
+[section verse2 < verse]
+lyrics: He gave it to me when I turned eleven
+lyrics: Said keep it close and you'll hear heaven
+lyrics: I hold it to my ear on the road
+lyrics: And the old man's voice, it takes my load
+[section bridge]
+bars: 8
+lyrics: Every mandolin's a little off
+lyrics: Every singer clears a cough
+lyrics: But the note he found is still the best
+lyrics: In a vest, in a vest
+[section solo]
+bars: 28
+[section outro]
+bars: 4

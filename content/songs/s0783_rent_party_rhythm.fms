@@ -1,0 +1,44 @@
+# rent party rhythm: batch V
+id: s0783_rent_party_rhythm
+title: Rent Party Rhythm
+artist: a149_lady_ember
+year: 1992
+genre: hiphop
+mood: upbeat, defiant
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: friends, small_town
+vocal: f
+bpm: 92
+style: smooth hip hop, mellow samples, deep bass, crisp drums, confident female rap, early 1990s, warm and rolling
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:57
+source: library
+seed: 82207
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Fold the table, bring the chairs, apartment's packed tonight
+lyrics: Neighbors with a dish or two, the stereo's turned right
+lyrics: Auntie's on the keyboard, and the kids are on the floor
+lyrics: Somebody's paying rent, and we're asking for more
+[section chorus]
+bars: 8
+lyrics: Rent party rhythm, move your feet
+lyrics: Rent party rhythm, feel the beat
+lyrics: Everybody's giving what they can
+lyrics: Rent party rhythm, hand in hand
+[section verse2 < verse]
+lyrics: Little brother's spinning on a cardboard sheet
+lyrics: Cousin brought the records and a bag of treats
+lyrics: We pass the hat around, and we laugh till late
+lyrics: Rent party rhythm, can't be beat
+[section solo]
+bars: 20
+[section outro]
+bars: 4

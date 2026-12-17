@@ -1,0 +1,47 @@
+# snow day morning: batch Q
+id: s0552_snow_day_morning
+title: Snow Day Morning
+artist: a053_neal_everett
+year: 1988
+genre: soft_rock
+mood: upbeat, hopeful
+energy: 3
+tod: morning
+weather: snow
+season: winter
+phase: any
+themes: small_town, freedom, home
+vocal: m
+bpm: 112
+seed: 43871
+source: library
+style: sunny soft rock, bright acoustic guitar, light synth, bouncy drums, breezy male vocal, cheerful and carefree, late 80s production
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Radio says the buses aren't running
+lyrics: Six inches of white on the garden gate
+lyrics: Mama's got the pancakes in the skillet
+lyrics: And nobody's in any hurry to be late
+[section chorus]
+bars: 16
+lyrics: It's a snow day morning, no place to go
+lyrics: Sled by the back door and a whole hill to know
+lyrics: It's a snow day morning, let the world slow down
+lyrics: Nothing but blue sky and white all around
+[section verse2]
+bars: 8
+lyrics: Boots by the heater and a mitten on the rail
+lyrics: Neighbor kids are calling from the lane
+lyrics: We'll build a fort and slide till we're frozen through
+lyrics: Then come home and thaw out in the rain
+[section bridge]
+bars: 8
+lyrics: Nobody's counting hours, nobody's keeping score
+lyrics: A day that's been handed to us, who could ask for more
+[section outro]
+bars: 8

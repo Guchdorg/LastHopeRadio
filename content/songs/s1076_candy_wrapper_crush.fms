@@ -1,0 +1,50 @@
+# candy wrapper crush: batch AF tribute acts
+id: s1076_candy_wrapper_crush
+title: Candy Wrapper Crush
+artist: a220_tavia_sterling
+year: 1985
+genre: pop80s
+mood: upbeat, hopeful
+energy: 5
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: love, freedom
+vocal: f
+bpm: 132
+style: mid-1980s bubblegum dance-pop, bright synth hook, handclaps, punchy drum machine, bouncy bass, sassy female vocal, 1985
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+source: library
+seed: 7843
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pool is blue
+lyrics: Sun is high
+lyrics: You wave hello
+lyrics: I say hi
+[section chorus]
+bars: 8
+lyrics: It's a candy wrapper crush
+lyrics: Crinkle, crinkle, sweet
+lyrics: It's a candy wrapper crush
+lyrics: My heart skips a beat
+[section verse2 < verse]
+lyrics: Ice cream drips
+lyrics: Radio's loud
+lyrics: I'm on my own
+lyrics: And I'm proud
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: I'll pick the song
+lyrics: I'll pick the spot
+lyrics: I know what I want
+lyrics: And I want a lot
+[section outro]
+bars: 4

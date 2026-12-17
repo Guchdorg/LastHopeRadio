@@ -1,0 +1,44 @@
+# roller skate telegram: batch B12
+id: s1580_roller_skate_telegram
+title: Roller Skate Telegram
+artist: a002_june_halloway
+year: 1987
+genre: pop80s
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: love, friends, humor
+vocal: f
+source: library
+bpm: 124
+style: bright synth-pop, shimmering keys, upbeat drum machine, clear female vocal, late 1980s, bouncy and sparkly
+seed: 12159
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:58
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: She rolled up to my driveway fast
+lyrics: With a note she wrote in glitter
+lyrics: It said meet me at the rink at nine
+lyrics: And bring your best moves
+[section chorus]
+bars: 8
+lyrics: Roller skate telegram, come on in
+lyrics: Spin around, let the fun begin
+lyrics: Roller skate telegram, I got the news
+lyrics: Dancing on the wheels, no time to lose
+[section verse2 < verse]
+lyrics: Disco ball is hanging in the dark
+lyrics: Neon laces and a pair of rented skates
+lyrics: I fell twice and she laughed twice
+lyrics: And I asked her if she'd stay
+[section solo]
+bars: 36
+[section outro]
+bars: 8

@@ -1,0 +1,49 @@
+# cold mornings, warm kitchen: batch Q
+id: s0574_cold_mornings_warm_kitchen
+title: Cold Mornings, Warm Kitchen
+artist: a149_lady_ember
+year: 1992
+genre: hiphop
+mood: tender, hopeful
+energy: 2
+tod: morning
+weather: cold
+season: winter
+phase: any
+themes: home, family, memory
+vocal: f
+bpm: 88
+seed: 44047
+source: library
+style: smooth hip hop, mellow samples, deep bass, crisp drums, confident female rap, clean lyrics, warm and reflective, early 90s
+form: intro verse chorus verse2 chorus verse3 chorus outro
+# est 2:54
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Window's got a frost like lace
+lyrics: Grandma's at the stove, she's got that look on her face
+lyrics: Biscuits in the oven, bacon in the pan
+lyrics: Radio is humming, it's the morning plan
+[section chorus]
+bars: 8
+lyrics: Cold mornings, warm kitchen
+lyrics: Everything I need is right here in it
+lyrics: Cold mornings, warm kitchen
+lyrics: Love is the thing that she's been giving
+[section verse2]
+bars: 8
+lyrics: Ice on the pump and the dog by the door
+lyrics: Little cousins fighting on the cracked linoleum floor
+lyrics: Granddaddy's reading from the paper, slow
+lyrics: Says the winter's coming and the cold winds blow
+[section verse3]
+bars: 8
+lyrics: I don't need much, I just need this
+lyrics: The steam and the laughter and a morning kiss
+lyrics: Take me back to the kitchen where I'm known
+lyrics: Cold mornings, I'm home
+[section outro]
+bars: 8

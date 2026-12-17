@@ -1,0 +1,50 @@
+# the cat ate the casserole: batch B08
+id: s1395_the_cat_ate_the_casserole
+title: The Cat Ate the Casserole
+artist: a022_buck_tolliver
+year: 1981
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: humor, home, family
+vocal: m
+source: library
+bpm: 128
+style: bouncy novelty country, banjo, honky-tonk piano, shuffle drums, cheerful male vocal, 1980s, spirited two-step
+seed: 24928
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Mama made a dish for the church supper
+lyrics: Set it on the sill to cool
+lyrics: Tabby smelled it from the barn
+lyrics: Now Tabby's nobody's fool
+[section chorus]
+bars: 8
+lyrics: The cat ate the casserole
+lyrics: Every noodle, every pea
+lyrics: The cat ate the casserole
+lyrics: And she's grinning back at me
+[section verse2 < verse]
+lyrics: Preacher showed up hungry as a bear
+lyrics: Holding out his plate
+lyrics: Mama pointed at the tabby
+lyrics: Said you're about an hour late
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Now we're eating cornbread and beans
+lyrics: Cat's asleep on the stove
+lyrics: Some folks lose a whole good dinner
+lyrics: Some folks lose the whole alcove
+[section outro]
+bars: 8

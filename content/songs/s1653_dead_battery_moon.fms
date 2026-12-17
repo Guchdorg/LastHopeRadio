@@ -1,0 +1,50 @@
+# dead battery moon: batch B14
+id: s1653_dead_battery_moon
+title: Dead Battery Moon
+artist: a026_johnny_vandergriff
+year: 1975
+genre: classic_rock
+mood: wry, tense
+energy: 4
+tod: night
+weather: clear
+season: fall
+phase: any
+themes: road, humor, night
+vocal: m
+source: library
+bpm: 120
+style: 1970s blues-based hard rock, fuzzy guitar riffs, thumping bass, big drums, wailing male vocal, swaggering mid-tempo
+seed: 71583
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:04
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Car won't turn and I'm out of luck
+lyrics: Halfway to Frankfort town
+lyrics: A full moon hangs on the pine tree
+lyrics: And she's watching me go down
+[section chorus]
+bars: 8
+lyrics: Dead battery moon, shine on me
+lyrics: Dead battery moon, I'm stuck, can't you see
+lyrics: Jump me with your silver light
+lyrics: Dead battery moon tonight
+[section verse2 < verse]
+lyrics: Dog barks on a hill somewhere
+lyrics: Cricket choir sings
+lyrics: A trucker slows and shakes his head
+lyrics: He's got his own sad things
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: I'll sleep upon the vinyl seat
+lyrics: And dream of a spark
+lyrics: Tomorrow I'll find a garage
+lyrics: But tonight I own the dark
+[section outro]
+bars: 8

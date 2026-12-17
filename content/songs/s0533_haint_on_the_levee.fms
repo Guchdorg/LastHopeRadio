@@ -1,0 +1,50 @@
+# haint on the levee: est 3:02 (182s)
+id: s0533_haint_on_the_levee
+title: Haint on the Levee
+artist: a114_tin_roof_shuffle
+year: 1982
+genre: blues
+mood: tense, wry
+energy: 3
+tod: night
+weather: fog
+season: any
+phase: any
+themes: night, river, memory
+vocal: group
+source: library
+bpm: 100
+style: swampy blues, boogie piano, slide guitar, shuffling drums, gruff male lead vocal, spooky storytelling, early 80s
+seed: 49935
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Down by the river where the fog lies thick as wool
+lyrics: There's a woman on the levee, and her eyes are full
+lyrics: She's been waiting for a steamboat since eighteen eighty-two
+lyrics: And she'll ask you, Mister, has the boat come through
+[section chorus]
+bars: 8
+lyrics: Oh, the haint on the levee, she don't mean no harm
+lyrics: She just can't get used to the water being calm
+lyrics: Oh, the haint on the levee, walk on by
+lyrics: She's a little bit lonesome and a little bit shy
+[section verse2]
+bars: 8
+lyrics: Old Pete swore he talked to her one night after dark
+lyrics: Said she smelled like roses and she answered like a lark
+lyrics: She said her husband left for the cotton and the sea
+lyrics: She's got a supper still waiting, and it's cold as can be
+[section solo]
+bars: 20
+[section verse3]
+bars: 8
+lyrics: So if you're ever walking by the water late
+lyrics: Tip your hat to the lady at the gate
+lyrics: Say, Evening, ma'am, I hope your man comes in
+lyrics: And the fog will lift, a little, and she'll grin
+[section outro]
+bars: 4

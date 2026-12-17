@@ -1,0 +1,45 @@
+# lord warm the cold pew: batch Q
+id: s0570_lord_warm_the_cold_pew
+title: Lord Warm the Cold Pew
+artist: a145_reverend_amos_pettigrew
+year: 1975
+genre: gospel
+mood: wry, hopeful
+energy: 3
+tod: day
+weather: cold
+season: winter
+phase: any
+themes: faith, humor, small_town
+vocal: m
+bpm: 88
+seed: 44015
+source: library
+style: gospel preacher blues, piano, handclaps, choir, booming male vocal, call and response, 1970s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:05
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The furnace broke on Saturday, the church is cold as stone
+lyrics: Deacon's in the basement with a wrench and a groan
+lyrics: Folks in coats and mittens in the pews, they're all alone
+lyrics: But we came, Lord, we came
+[section chorus]
+bars: 8
+lyrics: Lord, warm the cold pew, Lord, warm the cold pew
+lyrics: Warm it with Your spirit and the singing of the few
+lyrics: Lord, warm the cold pew, Lord, warm the cold pew
+lyrics: We came to be together, that's the thing we do
+[section verse2]
+bars: 8
+lyrics: Breath is hanging in the air when the choir starts to sing
+lyrics: Sister's tambourine is frozen, she shakes it just the same
+lyrics: Little children giggle at the steam of everything
+lyrics: And the Spirit moves among us like a flame
+[section solo]
+bars: 16
+[section outro]
+bars: 8

@@ -1,0 +1,47 @@
+# fifteen years and still fussing: est 3:00
+id: s0299_fifteen_years_and_still_fussing
+title: Fifteen Years and Still Fussing
+artist: a085_lamar_and_denise_pryor
+year: 1984
+genre: soul_rnb
+mood: upbeat, wry
+energy: 4
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: love, humor, home
+vocal: duet
+source: library
+bpm: 96
+style: soul duet ballad, warm electric piano, soft strings, slow drums, intertwined male and female vocals, 1980s soul duet, tight funk guitar, bubbling bass, handclaps, brass stabs, male and female voices trading verses with sass, groovy and warm
+seed: 11174
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: You squeeze the toothpaste from the middle every time
+lyrics: You leave your shoes where I can't find mine
+lyrics: You say I hog the covers and I snore like a train
+lyrics: But I'd take that train through the sunshine and the rain
+[section chorus]
+bars: 8
+lyrics: Fifteen years and still fussing
+lyrics: Fifteen years and still discussing
+lyrics: Who left the lid up, who left the door
+lyrics: Fifteen years, and I love you more
+[section verse2 < verse]
+lyrics: You sing in the shower, and you sing off key
+lyrics: I'd miss it if it stopped, so don't you stop for me
+lyrics: We've had our share of tears and our share of cheer
+lyrics: And the fussing is the proof that you're still here
+[section bridge]
+bars: 4
+lyrics: Hush now, hush now, give me a kiss
+lyrics: Then we'll fuss some more over this
+[section intro]
+bars: 4
+[section solo]
+bars: 20
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# bar tab angel: batch B14
+id: s1643_bar_tab_angel
+title: Bar Tab Angel
+artist: a160_shady_grove_gamblers
+year: 1986
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: night
+weather: any
+season: summer
+phase: any
+themes: friends, humor, small_town
+vocal: group
+source: library
+bpm: 134
+style: 1980s honky-tonk country rock, boogie piano, twin guitars, driving shuffle, rough group vocals, barroom feel
+seed: 71053
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:44
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Millie keeps a tab for me
+lyrics: Written on a coaster
+lyrics: Says I owe her forty-one
+lyrics: And that's with the discount
+[section chorus]
+bars: 8
+lyrics: Bar tab angel, pour it slow
+lyrics: Bar tab angel, I'll pay you tomorrow
+lyrics: Bar tab angel, shine on down
+lyrics: The best bad habit in town
+[section verse2 < verse]
+lyrics: Jukebox plays the same old song
+lyrics: Every dime a dare
+lyrics: Fiddle player lost his hat
+lyrics: Somebody found it in a chair
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Close the door, turn out the light
+lyrics: Count the change we owe
+lyrics: Millie just smiles and winks at me
+lyrics: And says come back and go
+[section outro]
+bars: 8

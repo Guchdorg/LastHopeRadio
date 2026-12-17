@@ -1,0 +1,50 @@
+# counting the till: est 2:52
+id: s1129_counting_the_till
+title: Counting the Till
+artist: a194_last_call_mercantile
+year: 1991
+genre: heartland_rock
+mood: melancholy, wry
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, night, small_town
+vocal: group
+source: library
+bpm: 100
+style: bar-band heartland rock, jangly guitars, organ, rolling bass, worn male vocal, late-night feel, bar-band heartland rock, jangly guitars, organ, rolling bass, worn male vocal, late-night feel, early 1990s
+seed: 41862
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Lock the door and flip the sign
+lyrics: The beer signs hum and the floors are fine
+lyrics: Nine hundred dollars and a roll of dimes
+lyrics: Counting the money for the hundredth time
+[section chorus]
+bars: 8
+lyrics: Counting the till at the end of the night
+lyrics: Everybody's gone and the stools are right
+lyrics: Nobody's left but the dust and me
+lyrics: Counting the till, one two three
+[section verse2 < verse]
+lyrics: The jukebox plays itself to sleep
+lyrics: The last guy's tab is a promise to keep
+lyrics: I wipe the bar with a gray rag
+lyrics: And I fold the night in a canvas bag
+[section bridge]
+bars: 8
+lyrics: Tomorrow it's just the same again
+lyrics: Pour the drinks and call them friends
+lyrics: But right now there's a quiet hum
+lyrics: And a mercantile where the good ones come
+[section solo]
+bars: 16
+[section outro]
+bars: 4

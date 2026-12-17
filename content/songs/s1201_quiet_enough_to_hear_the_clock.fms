@@ -1,0 +1,48 @@
+# quiet enough to hear the clock: batch B03
+id: s1201_quiet_enough_to_hear_the_clock
+title: Quiet Enough to Hear the Clock
+artist: a177_fern_hollis
+year: 1991
+genre: folk
+mood: peaceful, tender
+energy: 1
+tod: night
+weather: any
+season: winter
+phase: any
+themes: home, night
+vocal: f
+bpm: 72
+style: early 1990s intimate indie folk, soft acoustic guitar, cello, breathy female vocal, quiet bedroom feel
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:06
+source: library
+seed: 47921
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The house is so still I can hear the clock
+lyrics: Hear the fridge hum a note
+lyrics: Hear the floor sigh when the heat comes up
+lyrics: Hear the dust settle, I think I wrote
+[section chorus]
+bars: 8
+lyrics: Quiet enough to hear the clock
+lyrics: Quiet enough to hear my heart
+lyrics: Quiet enough to hear the snow
+lyrics: Fall on the fence and start
+[section verse2 < verse]
+lyrics: I used to run from a room like this
+lyrics: Turn on the TV, fill the air
+lyrics: Now I sit with a cup of tea
+lyrics: And listen to nothing there
+[section bridge]
+bars: 8
+lyrics: There's something in the silence
+lyrics: That sounds a lot like a hand
+lyrics: Resting on the back of my shoulder
+lyrics: Saying, you understand
+[section outro]
+bars: 4

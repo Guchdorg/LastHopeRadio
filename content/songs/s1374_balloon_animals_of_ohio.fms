@@ -1,0 +1,43 @@
+# balloon animals of ohio: est 2:30
+id: s1374_balloon_animals_of_ohio
+title: Balloon Animals of Ohio
+artist: a181_moxie_rae
+year: 1990
+genre: pop80s
+mood: upbeat, tender
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: humor, small_town, memory
+vocal: f
+source: library
+bpm: 128
+style: pop dance, hip drum machine, bright synth hooks, sassy female vocal, polished late-80s production, pop dance, hip drum machine, bright synth hooks, sassy female vocal, playful
+seed: 97019
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Clown at the fair with a rubber balloon
+lyrics: Twisted me a poodle by the afternoon
+lyrics: I was five, and I kept it a week
+lyrics: Till the air got out with a squeak
+[section chorus]
+bars: 8
+lyrics: Oh, balloon animals of Ohio
+lyrics: Dogs and giraffes and a pink flamingo
+lyrics: Oh, balloon animals, don't let go
+lyrics: Fill me up and let me go
+[section verse2 < verse]
+lyrics: Now I'm grown with a job in town
+lyrics: Sometimes I feel like I'm letting down
+lyrics: But I think of that clown's careful hand
+lyrics: I tie a knot and I make my stand
+[section solo]
+bars: 32
+[section outro]
+bars: 4

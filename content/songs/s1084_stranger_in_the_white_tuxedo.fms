@@ -1,0 +1,50 @@
+# stranger in the white tuxedo: batch AF tribute acts
+id: s1084_stranger_in_the_white_tuxedo
+title: Stranger in the White Tuxedo
+artist: a222_sapphire_embassy
+year: 1984
+genre: new_wave
+mood: tense, wry
+energy: 4
+tod: night
+weather: fog
+season: fall
+phase: any
+themes: night, love
+vocal: m
+bpm: 132
+style: mid-1980s British new wave, funky slap bass, glassy synth arpeggios, angular jangling guitar, dramatic male vocal, 1984
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+source: library
+seed: 7899
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Casino lights
+lyrics: Foggy quay
+lyrics: A man in white
+lyrics: Looks my way
+[section chorus]
+bars: 8
+lyrics: Stranger in the white tuxedo
+lyrics: Who are you tonight
+lyrics: Stranger in the white tuxedo
+lyrics: Gone by morning light
+[section verse2 < verse]
+lyrics: Fog rolls in
+lyrics: Ship horns call
+lyrics: He's gone before
+lyrics: I know it all
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Gold cigarette
+lyrics: Silver case
+lyrics: A secret smile
+lyrics: On his face
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# forgive me, monday morning: batch AB
+id: s1006_forgive_me_monday_morning
+title: Forgive Me, Monday Morning
+artist: a183_clarence_dupree
+year: 1966
+genre: soul_rnb
+mood: hopeful, tender
+energy: 3
+tod: morning
+weather: any
+season: any
+phase: any
+themes: love, work, hope
+vocal: m
+bpm: 88
+style: 1960s Memphis soul, punchy horn section, tight bass, organ, passionate male tenor, live-in-the-room feel, 1960s Memphis soul, punchy horn section, tight bass, organ, passionate male tenor, mid tempo, live-in-the-room feel
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:54
+source: library
+seed: 82430
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Saturday I was a fool
+lyrics: Sunday I was prayin'
+lyrics: Now it's Monday morning, baby
+lyrics: And I've got to say I'm sorry
+[section chorus]
+bars: 8
+lyrics: Forgive me, Monday morning
+lyrics: Let me start again
+lyrics: Forgive me, Monday morning
+lyrics: I'll be your best friend
+[section verse2 < verse]
+lyrics: Alarm clock rattling the dawn
+lyrics: Lunch pail by the door
+lyrics: I'll work an extra shift for you
+lyrics: And then I'll work some more
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Ooh, I know I done you wrong
+lyrics: But a man can change his ways
+lyrics: Give me one more Monday
+lyrics: And I'll stay all of my days
+[section outro]
+bars: 4

@@ -1,0 +1,55 @@
+id: s0625_let_the_hem_down_for_sunday
+title: Let the Hem Down for Sunday
+artist: a144_sister_odell_barnett
+year: 1963
+genre: gospel
+mood: hopeful, upbeat
+energy: 3
+tod: morning
+weather: any
+season: spring
+phase: any
+themes: faith, family
+vocal: f
+source: library
+bpm: 96
+seed: 60001
+style: 1960s gospel, church organ, tambourine, piano, handclaps, strong female lead with choir backing, mid-tempo swaying groove
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Mama's got the ironing board out in the hall
+lyrics: Taking down the hem
+lyrics: on my little sister's dress
+lyrics: Pins between her teeth
+lyrics: and a hymn she half-hums
+lyrics: Winter's finally gone
+lyrics: and we're all in our best
+[section chorus]
+bars: 8
+lyrics: Let the hem down, Lord, for Sunday
+lyrics: Let the sorrow down, let the gladness in
+lyrics: Let the hem down, Lord, for Sunday
+lyrics: We are growing up and starting again
+[section verse2 < verse]
+lyrics: Daddy shined his shoes
+lyrics: on the back porch steps
+lyrics: The redbud's blooming pink
+lyrics: along the church house wall
+lyrics: Old Brother Calvin
+lyrics: is singing through his hat
+lyrics: There's room in the pew
+lyrics: for the great and the small
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: What was torn is mended
+lyrics: what was lost is found
+lyrics: Put your good shoes on and come on down
+[section outro]
+bars: 4

@@ -1,0 +1,30 @@
+# saturday night cruise: batch X
+id: s0862_saturday_night_cruise
+title: Saturday Night Cruise
+artist: a142_the_reverb_rangers
+year: 1963
+genre: instrumental
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: road, freedom
+vocal: none
+bpm: 150
+style: surf guitar instrumental, twangy reverb lead, driving drums, bass, bright and fast, no vocals, surf guitar instrumental, twangy reverb lead, driving drums, bass, bright and fast, early 1960s, no vocals
+form: intro theme theme2 bridge theme outro
+# est 2:59
+source: library
+seed: 82286
+
+[section intro]
+bars: 4
+[section theme]
+bars: 32
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

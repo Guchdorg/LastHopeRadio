@@ -1,0 +1,49 @@
+# willow hour: est 2:54
+id: s0404_willow_hour
+title: Willow Hour
+artist: a135_ellis_marchand
+year: 1979
+genre: jazz_lounge
+mood: peaceful, tender
+energy: 2
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: nature, river, love
+vocal: m
+source: library
+bpm: 132
+meter: 3
+style: modern jazz waltz vocal, electric piano, soft saxophone, bass, light drums, smoky male baritone, 1970s, brushed swing in three, easy and glowing
+seed: 40435
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 16
+lyrics: Down by the river where the light goes soft
+lyrics: there's a willow that bends and a breeze up aloft
+lyrics: it trails its green fingers in the evening stream
+lyrics: like a woman who's thinking, half in a dream
+[section chorus]
+bars: 16
+lyrics: It's the willow hour, it's the slow gold hour
+lyrics: when the swallows swoop low and the water turns to flower
+lyrics: take my hand and we'll stay, in the green and the gray
+lyrics: it's the willow hour, let it have its way
+[section verse2 < verse]
+lyrics: Cicadas are tuning up the closing of the day
+lyrics: and a heron lifts up slowly from its shadow in the bay
+lyrics: we sit beneath the branches with our shoes upon the shore
+lyrics: and I couldn't ask for one thing more
+[section solo]
+bars: 16
+[section verse3 < verse]
+lyrics: Soon the stars will come out, soon the moon will rise
+lyrics: but for now it's only willows and the blush upon the skies
+lyrics: and your hand is in my hand, and the water's gliding slow
+lyrics: in the willow hour glow
+[section outro]
+bars: 8

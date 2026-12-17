@@ -1,0 +1,49 @@
+# ohio river shift change: batch T
+id: s0694_ohio_river_shift_change
+title: Ohio River Shift Change
+artist: a098_ricky_dale_hanover
+year: 1987
+genre: heartland_rock
+mood: hopeful, defiant
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: river, work, small_town
+vocal: m
+bpm: 126
+seed: 70040
+source: library
+style: heartland rock, anthemic guitar, rolling piano, saxophone, hoarse sincere male vocal, 1987 production, big and steady
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:47
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Barge lights shimmer on the Ohio tonight
+lyrics: Gate's about to open, you can feel the light
+lyrics: Day crew's tired, the night crew's strong
+lyrics: Handing off the evening like an old, old song
+[section chorus]
+bars: 8
+lyrics: Shift change on the river, shift change on the shore
+lyrics: One man hands it off and one man takes the oar
+lyrics: Shift change, shift change, everybody's got a place
+lyrics: On the river, on the river, in the lantern's glow of grace
+[section verse2]
+bars: 8
+lyrics: Welder at the dry dock wipes his brow and grins
+lyrics: Diner on the levee where the late shift begins
+lyrics: Lunch pails clinking in a long yellow line
+lyrics: Everybody's waving and it's all gonna be fine
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Hold the light till the next one comes
+lyrics: Hold the rope till the day is done
+[section outro]
+bars: 8

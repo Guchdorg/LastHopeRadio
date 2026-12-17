@@ -1,0 +1,48 @@
+# behind the welder's mask: batch B06
+id: s1322_behind_the_welders_mask
+title: Behind the Welder's Mask
+artist: a166_brass_knuckle_choir
+year: 1989
+genre: classic_rock
+mood: tense, defiant
+energy: 5
+tod: night
+weather: clear
+season: winter
+phase: any
+themes: work, night, freedom
+vocal: group
+source: library
+bpm: 140
+style: late 1980s hard rock, screaming lead guitar, pounding drums, gang vocals, glossy production, driving and anthemic
+seed: 18147
+form: intro verse chorus solo verse2 chorus solo bridge chorus chorus outro
+# est 2:58
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sparks on the floor
+lyrics: Steel in the night
+lyrics: Punch the clock, shut the door
+lyrics: Hold the line tight
+[section chorus]
+bars: 8
+lyrics: Behind the welder's mask
+lyrics: I see a different sky
+lyrics: Behind the welder's mask
+lyrics: Where the blue sparks fly
+[section solo]
+bars: 20
+[section verse2 < verse]
+lyrics: Hands burn, eyes sting
+lyrics: Sweat on the glass
+lyrics: Pay's all it can bring
+lyrics: Time's about to pass
+[section bridge]
+bars: 8
+lyrics: One more weld, one more seam
+lyrics: Every bead a little gleam
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# antenna friend: batch Z
+id: s0938_antenna_friend
+title: Antenna Friend
+artist: a130_angular_sunday
+year: 1986
+genre: new_wave
+mood: tender, wry
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, friends
+vocal: group
+bpm: 118
+style: jangly new wave, bright guitar, bubbling synth, danceable drums, earnest male vocal, moody mid 80s new wave, chorused guitar, synthesizer, tight drums, deadpan male vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:07
+source: library
+seed: 82362
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I made an antenna out of wire
+lyrics: Strung up from the eaves
+lyrics: Somewhere there's a person
+lyrics: Who can hear what I believe
+[section chorus]
+bars: 8
+lyrics: Antenna friend, are you out there
+lyrics: Antenna friend, I'm here
+lyrics: Send me a song or a sentence
+lyrics: Just something I can hear
+[section verse2 < verse]
+lyrics: I turn the dial a little
+lyrics: Past the static and the hum
+lyrics: And the voice that comes in clearly
+lyrics: Feels like someone's come
+[section solo]
+bars: 44
+[section outro]
+bars: 4

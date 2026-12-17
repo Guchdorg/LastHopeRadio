@@ -1,0 +1,50 @@
+# title in my name: batch AC
+id: s1036_title_in_my_name
+title: Title in My Name
+artist: a215_ginny_lou_hatcher
+year: 1993
+genre: country
+mood: defiant, upbeat
+energy: 4
+tod: morning, day
+weather: clear
+season: summer
+phase: any
+themes: road, freedom
+vocal: f
+bpm: 126
+style: early 1990s neo-traditional country, fiddle, pedal steel, acoustic guitar, upright bass, clear twangy female vocal, bright neo-traditional country, driving acoustic guitar, fiddle, steel, proud vocal, 1990s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+source: library
+seed: 68252
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Saved my tips from the diner for two long years
+lyrics: Counted every dollar, laughed through the tears
+lyrics: Walked on the lot on a Saturday sun
+lyrics: And I paid cash for the red one
+[section chorus]
+bars: 8
+lyrics: It's a pickup truck with the title in my name
+lyrics: Fifteen years old and it ain't to blame
+lyrics: Windows down and the radio up high
+lyrics: Title in my name, nobody can say goodbye
+[section verse2 < verse]
+lyrics: The seat's a little worn, the clutch is stiff
+lyrics: The paint is faded but I like it like this
+lyrics: He told me I'd never learn to drive
+lyrics: Well I'm headed out to Bardstown, alive
+[section solo]
+bars: 36
+[section bridge]
+bars: 8
+lyrics: Nobody's gonna ask me where I've been
+lyrics: Nobody's gonna tell me when
+lyrics: I fill the tank and I turn the key
+lyrics: And the road belongs to me
+[section outro]
+bars: 4

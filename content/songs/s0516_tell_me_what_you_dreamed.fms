@@ -1,0 +1,50 @@
+# tell me what you dreamed: est 3:02 (182s)
+id: s0516_tell_me_what_you_dreamed
+title: Tell Me What You Dreamed
+artist: a059_dell_and_josie_pardue
+year: 1980
+genre: folk
+mood: tender, upbeat
+energy: 2
+tod: morning
+weather: any
+season: any
+phase: any
+themes: love, home, night
+vocal: duet
+source: library
+bpm: 100
+style: folk duet, acoustic guitar, mandolin, upright bass, warm close male and female harmony, light and affectionate, 1970s
+seed: 49918
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I woke you up with my elbow, didn't I
+lyrics: You were kicking at a dragon about ten feet high
+lyrics: It was a horse, and I was riding it to Spain
+lyrics: Well, you were doing fine till you started to complain
+[section chorus]
+bars: 8
+lyrics: Tell me what you dreamed, tell me what you saw
+lyrics: Tell me what you whispered when you couldn't hear at all
+lyrics: Every night we part ways at the edge of the bed
+lyrics: Tell me where you went, and what was in your head
+[section verse2]
+bars: 8
+lyrics: I dreamed I was a fisherman on a quiet silver lake
+lyrics: And what was on your line? Your name, for goodness' sake
+lyrics: You caught me? I did, and I let you swim away
+lyrics: No, no, I'd rather be kept, if it's all the same today
+[section solo]
+bars: 20
+[section verse3]
+bars: 8
+lyrics: We could count up the years of the dreams we've shared
+lyrics: All the silly ones, and all the ones we scared
+lyrics: But I'll take the telling, half awake and slow
+lyrics: Of the places in the night where we both get to go
+[section outro]
+bars: 4

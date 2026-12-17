@@ -1,0 +1,44 @@
+# banjo on the back forty: batch AA
+id: s0979_banjo_on_the_back_forty
+title: Banjo on the Back Forty
+artist: a202_slate_creek_boys
+year: 1962
+genre: bluegrass
+mood: upbeat, wry
+energy: 5
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: work, friends, humor
+vocal: group
+bpm: 132
+style: traditional 1960s bluegrass, fast banjo, fiddle, flat-pick guitar, upright bass, high lonesome harmony
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:54
+source: library
+seed: 82403
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hoe the corn and pick the beans
+lyrics: Banjo ringing through the greens
+lyrics: Cousin Jed on the old tin lid
+lyrics: Nobody's saying what he did
+[section chorus]
+bars: 8
+lyrics: Banjo on the back forty, pick it fast
+lyrics: Banjo on the back forty, make it last
+lyrics: Dance with the dust and the summer sun
+lyrics: Banjo on the back forty, run
+[section verse2 < verse]
+lyrics: Supper bell and the dishes clink
+lyrics: Neighbors on the porch for a drink
+lyrics: Fiddle up and the strings are tight
+lyrics: Pick till the moon is bright
+[section solo]
+bars: 48
+[section outro]
+bars: 4

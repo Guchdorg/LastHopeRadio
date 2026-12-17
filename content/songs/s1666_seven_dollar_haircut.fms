@@ -1,0 +1,50 @@
+# seven-dollar haircut: batch B14
+id: s1666_seven_dollar_haircut
+title: Seven-Dollar Haircut
+artist: a097_gravel_saint
+year: 1992
+genre: alt_rock
+mood: wry, defiant
+energy: 4
+tod: morning
+weather: any
+season: spring
+phase: any
+themes: humor, small_town, freedom
+vocal: group
+source: library
+bpm: 118
+style: early 90s gritty alternative rock, buzzy guitar, pounding bass, snarling male vocal, loose and sardonic
+seed: 72272
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:58
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Barber's got a crooked chair
+lyrics: Sells me fifteen minutes of peace
+lyrics: Scissors snip, the radio talks
+lyrics: About the price of grease
+[section chorus]
+bars: 8
+lyrics: Seven-dollar haircut, seven-dollar haircut
+lyrics: Clipped and cut and free
+lyrics: Seven-dollar haircut, seven-dollar haircut
+lyrics: Looks like just me
+[section verse2 < verse]
+lyrics: Mirror cracked across my face
+lyrics: Hair falls on my shoe
+lyrics: Old man wants to talk about the war
+lyrics: I nod like I knew
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Walk outside, the wind comes in
+lyrics: Chills my naked neck
+lyrics: I feel like a brand new man
+lyrics: Or a very small wreck
+[section outro]
+bars: 8

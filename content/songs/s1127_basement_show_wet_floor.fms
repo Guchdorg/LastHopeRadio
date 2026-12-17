@@ -1,0 +1,50 @@
+# basement show, wet floor: est 2:59
+id: s1127_basement_show_wet_floor
+title: Basement Show, Wet Floor
+artist: a187_gristmill
+year: 1992
+genre: alt_rock
+mood: defiant, upbeat
+energy: 5
+tod: night
+weather: storm
+season: spring
+phase: any
+themes: friends, night, humor
+vocal: group
+source: library
+bpm: 150
+style: college alt rock, jangly distorted guitars, loud-quiet dynamics, shouted male vocal, rough lo-fi production, early 1990s college alt rock, jangly distorted guitars, loud-quiet dynamics, shouted male vocal, rough lo-fi basement production, fast and loose
+seed: 41274
+form: intro verse chorus verse2 chorus bridge solo chorus chorus outro
+# est 2:59
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Water in the corner, up to my shoe
+lyrics: Forty kids in the dark and nothing to do
+lyrics: Amp is plugged in with a duct-tape cord
+lyrics: We play it loud, we play it for the floor
+[section chorus]
+bars: 8
+lyrics: Basement show, wet floor
+lyrics: Wet floor, give me more
+lyrics: Basement show, wet floor
+lyrics: Shout it out, hit the door
+[section verse2 < verse]
+lyrics: Drummer's kit is sliding on the tile
+lyrics: Singer's got a bucket and a crooked smile
+lyrics: Somebody's mom yells from the stair
+lyrics: Turn it down, but nobody cares
+[section bridge]
+bars: 8
+lyrics: Thunder shakes the pipes and the dust
+lyrics: We go on, we go on, we must
+lyrics: Wet socks, loud noise, best night of the year
+lyrics: Everybody's here, everybody's here
+[section solo]
+bars: 48
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# depot clock stopped at four: batch Y
+id: s0874_depot_clock_stopped_at_four
+title: Depot Clock Stopped at Four
+artist: a038_rex_halvorsen
+year: 1985
+genre: classic_rock
+mood: melancholy
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: loss, memory, small_town
+vocal: m
+bpm: 100
+style: roots rock, rhythmic guitar, piano, solid drums, raspy male vocal, 1980s roots rock, rhythmic guitar, piano, solid drums, raspy male vocal, slow burn
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82298
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The depot clock stopped at four
+lyrics: The day you left on the train
+lyrics: The hands are still pointing at nothing
+lyrics: Like I'm pointing at the rain
+[section chorus]
+bars: 8
+lyrics: Depot clock stopped at four
+lyrics: Nobody winds it anymore
+lyrics: I keep a ticket in my coat
+lyrics: For a train that won't come back
+[section verse2 < verse]
+lyrics: Stationmaster says he'll fix it
+lyrics: But he never finds the time
+lyrics: Maybe some things ought to stay broken
+lyrics: To keep a memory fine
+[section solo]
+bars: 28
+[section outro]
+bars: 4

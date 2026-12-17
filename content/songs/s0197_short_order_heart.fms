@@ -1,0 +1,50 @@
+# short order heart: est 3:00
+id: s0197_short_order_heart
+title: Short Order Heart
+artist: a049_silver_lake_drive
+year: 1986
+genre: soft_rock
+mood: tender, wry
+energy: 3
+tod: morning, day
+weather: any
+season: any
+phase: any
+themes: work, love, small_town
+vocal: group
+bpm: 96
+style: 1980s soft rock, glossy guitars, warm synth pads, steady mid-tempo drums, smooth male harmonies, easy-going radio sound
+seed: 18414
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Two over easy, a rye toast, and a smile
+lyrics: she's been working this counter for a while
+lyrics: there's a spatula in her hand and the grill's on fire
+lyrics: and she calls everybody honey and never tires
+[section chorus]
+bars: 8
+lyrics: She's got a short order heart, she can turn it on a dime
+lyrics: she's flipping through the orders and she's keeping time
+lyrics: you can feel it in the bacon, you can hear it in the plate
+lyrics: a short order heart, and it's never late
+[section verse2]
+bars: 8
+lyrics: There's a farmer in the corner with his hat in his hand
+lyrics: a trucker with a map he doesn't understand
+lyrics: she knows what they want before they say a word
+lyrics: and she slides it hot across the counter, unheard
+[section solo]
+bars: 8
+[section verse3]
+bars: 8
+lyrics: The sign says open all night, but she's closing at three
+lyrics: she wipes the counter down and she makes a cup of tea
+lyrics: and she looks at the empty stools and the dim neon sign
+lyrics: and she says, tomorrow I'll be fine
+[section outro]
+bars: 4

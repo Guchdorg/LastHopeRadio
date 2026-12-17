@@ -1,0 +1,48 @@
+# the sky is wide enough for two: batch AD love ballads
+id: s1059_the_sky_is_wide_enough_for_two
+title: The Sky Is Wide Enough for Two
+artist: a048_annette_fairbanks
+year: 1990
+genre: soft_rock
+mood: hopeful, tender
+energy: 2
+tod: evening, night
+weather: clear
+season: spring
+phase: any
+themes: love, hope
+vocal: f
+bpm: 68
+style: early 1990s soaring pop diva ballad, piano and sweeping strings, powerful clear female vocal, truck-driver key change into final chorus, 1990s
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:18
+source: library
+seed: 44011
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I used to think that love was small
+lyrics: A room with just one door
+lyrics: But then you opened up the sky
+lyrics: And I could not ask more
+[section chorus]
+bars: 8
+lyrics: The sky is wide enough for two
+lyrics: Wide enough for you and me
+lyrics: The sky is wide enough for two
+lyrics: Come and fly with me
+[section verse2 < verse]
+lyrics: I held my heart for such a time
+lyrics: Like a bird behind a pane
+lyrics: But you were patient, you were kind
+lyrics: You let me out again
+[section bridge]
+bars: 8
+lyrics: And if the wind should turn on us
+lyrics: If the clouds should come to stay
+lyrics: I'll be the one beside you
+lyrics: To the end of the day
+[section outro]
+bars: 4

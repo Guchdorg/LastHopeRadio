@@ -1,0 +1,31 @@
+# last call at the rail hotel: batch Q
+id: s0579_last_call_at_the_rail_hotel
+title: Last Call at the Rail Hotel
+artist: a136_sapphire_room_sextet
+year: 1960
+genre: jazz_lounge
+mood: melancholy, wry
+energy: 3
+tod: night
+weather: any
+season: fall, winter
+phase: any
+themes: night, road, memory
+vocal: none
+bpm: 112
+seed: 44087
+source: library
+style: bebop-flavored jazz, saxophone, trumpet, piano, upright bass, drums, instrumental, smoky late-night swing, 1960s, no vocals
+form: intro theme theme2 theme bridge theme2 theme outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section theme]
+bars: 16
+[section theme2]
+bars: 8
+[section bridge]
+bars: 8
+[section outro]
+bars: 8

@@ -1,0 +1,30 @@
+# last table by the radiator: batch B05
+id: s1308_last_table_by_the_radiator
+title: Last Table by the Radiator
+artist: a206_the_corner_table_quartet
+year: 1962
+genre: jazz_lounge
+mood: peaceful, tender
+energy: 1
+tod: night
+weather: snow
+season: winter
+phase: any
+themes: night, memory, love
+vocal: none
+source: library
+bpm: 66
+style: instrumental cool jazz, vibraphone, upright bass, brushed drums, soft piano, late-night club feel, hushed and warm, 1960s, no vocals
+seed: 71454
+form: intro theme theme2 solo theme outro
+# est 3:23
+
+[section intro]
+bars: 4
+[section theme]
+bars: 12
+[section theme2 < theme]
+[section solo]
+bars: 12
+[section outro]
+bars: 4

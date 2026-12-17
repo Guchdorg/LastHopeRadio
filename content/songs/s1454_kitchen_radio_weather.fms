@@ -1,0 +1,48 @@
+# kitchen radio weather: batch B09
+id: s1454_kitchen_radio_weather
+title: Kitchen Radio Weather
+artist: a047_tom_whitacre
+year: 1988
+genre: soft_rock
+mood: hopeful, tender
+energy: 3
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: home, hope, memory
+vocal: m
+source: library
+bpm: 100
+style: adult contemporary 1980s, clean electric guitar, piano, warm male vocal, light drum machine, easy feel
+seed: 11000
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Radio on the windowsill
+lyrics: Dial stuck on a station I like
+lyrics: Eggs on the stove and the porch screen open
+lyrics: Sunrise rolling up on a bike
+[section chorus]
+bars: 8
+lyrics: Kitchen radio weather, clear and bright
+lyrics: Kitchen radio weather, set it right
+lyrics: Nothing's wrong that coffee can't mend
+lyrics: Kitchen radio weather, don't let it end
+[section verse2 < verse]
+lyrics: Dishes clink in the dripping sink
+lyrics: Cat on the counter blinks at the day
+lyrics: Somebody sings a half-forgotten line
+lyrics: And the whole kitchen sings away
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Turn it up, we've got all morning
+lyrics: Turn it up, there's no warning
+[section outro]
+bars: 8

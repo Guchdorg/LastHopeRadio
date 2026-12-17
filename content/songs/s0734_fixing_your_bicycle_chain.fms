@@ -1,0 +1,46 @@
+id: s0734_fixing_your_bicycle_chain
+title: Fixing Your Bicycle Chain
+artist: a047_tom_whitacre
+year: 1987
+genre: soft_rock
+mood: tender, hopeful
+energy: 3
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: family, memory
+vocal: m
+bpm: 104
+style: adult contemporary rock, clean electric guitar, piano, warm male vocal, late 80s production, easy mid-tempo, sincere and bright
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:55
+source: library
+seed: 81638
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: On my knees in the driveway, grease to my wrist
+lyrics: you hold the handlebars, steady and still
+lyrics: the chain's off the sprocket, I take my time
+lyrics: so you'll stay beside me a little while
+[section chorus]
+bars: 12
+lyrics: I'll fix your bicycle chain, as long as you need
+lyrics: I'll fix your bicycle chain, then let you go
+lyrics: roads I can't follow, things I can't undo
+lyrics: but I'll fix your bicycle chain, you know
+[section verse2 < verse]
+lyrics: You say you'll do it yourself, I say you can
+lyrics: I hand you the wrench, watch the last turn
+lyrics: you pump the tire, then shoot down the lane
+lyrics: and I wave, learning what I'm meant to learn
+[section bridge]
+bars: 8
+lyrics: Ride out as far as you want to go
+lyrics: the driveway's still here when you come home
+[section outro]
+bars: 8
+

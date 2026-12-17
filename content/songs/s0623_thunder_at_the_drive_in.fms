@@ -1,0 +1,51 @@
+# thunder at the drive-in: batch R
+id: s0623_thunder_at_the_drive_in
+title: Thunder at the Drive-In
+artist: a026_johnny_vandergriff
+year: 1974
+genre: classic_rock
+mood: tense, defiant
+energy: 5
+tod: night
+weather: storm
+season: summer
+phase: any
+themes: night, freedom, small_town
+vocal: m
+bpm: 118
+seed: 58859
+source: library
+style: blues-based hard rock, fuzzy guitar riffs, thumping bass, big drums, wailing male vocal, mid 1970s, stormy night
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:59
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Screen goes dark when the lightning hits
+lyrics: Speaker on the glass starts to crackle and moan
+lyrics: Somebody honks in the dripping mist
+lyrics: And the crowd all freezes in the stone
+[section chorus]
+bars: 8
+lyrics: Thunder at the drive-in, roll on through
+lyrics: Thunder at the drive-in, shake the screen
+lyrics: Thunder at the drive-in, something new
+lyrics: Loudest show you've ever seen
+[section verse2]
+bars: 8
+lyrics: Rain on the hood and the heat gone cold
+lyrics: Wipers go slap on the windshield pane
+lyrics: Young love's burning in a Chevy old
+lyrics: And the picture's showing nothing but rain
+[section solo]
+bars: 16
+[section bridge]
+bars: 16
+lyrics: Flash, and the sky goes white
+lyrics: Boom, and the whole field shakes
+lyrics: Hold me close through the longest night
+lyrics: Ride it out for the sunrise's sake
+[section outro]
+bars: 8

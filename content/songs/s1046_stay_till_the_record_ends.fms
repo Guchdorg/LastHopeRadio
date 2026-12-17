@@ -1,0 +1,48 @@
+# stay till the record ends: batch AD love ballads
+id: s1046_stay_till_the_record_ends
+title: Stay Till the Record Ends
+artist: a216_wade_ellison
+year: 1984
+genre: soul_rnb
+mood: tender, peaceful
+energy: 1
+tod: night
+weather: any
+season: winter
+phase: any
+themes: love, night
+vocal: m
+bpm: 64
+style: early 1980s smooth piano ballad, warm tender male vocal, soft strings, gentle electric piano, slow and sincere, 1980s, slow-dance groove
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:30
+source: library
+seed: 41012
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: You came by after the party closed
+lyrics: Your coat still wet with snow
+lyrics: I put an old record on low
+lyrics: And you didn't say you'd go
+[section chorus]
+bars: 8
+lyrics: Stay till the record ends, my love
+lyrics: Stay till the needle lifts
+lyrics: Then stay a little longer still
+lyrics: That's the only thing I wish
+[section verse2 < verse]
+lyrics: The needle's circling near the end
+lyrics: The room is warm and dim
+lyrics: I'll flip it over if you ask
+lyrics: And start the song again
+[section bridge]
+bars: 8
+lyrics: Some folks want the whole wide world
+lyrics: Some folks want the stars
+lyrics: I only want this crooked room
+lyrics: And you right where you are
+[section outro]
+bars: 4

@@ -1,0 +1,62 @@
+# friday check cashed: batch T
+id: s0667_friday_check_cashed
+title: Friday Check Cashed
+artist: a149_lady_ember
+year: 1991
+genre: hiphop
+mood: upbeat, hopeful
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, friends
+vocal: f
+bpm: 94
+seed: 70013
+source: library
+style: smooth hip hop, mellow samples, deep bass, crisp drums, confident female rap, early 90s production, relaxed swagger, clean
+form: intro verse hook verse2 hook verse3 hook outro
+# est 3:14
+
+[section intro]
+bars: 2
+[section verse]
+bars: 16
+lyrics: Envelope in my hand, little window, little line
+lyrics: Teller counts it twice and says the number's looking fine
+lyrics: Ember in the doorway with a hundred in my shoe
+lyrics: Rent is in the mail and I've got something left to do
+lyrics: Not a lot of cash but it's mine, all mine
+lyrics: Dollar for the bus and a dollar for the shine
+lyrics: Walking down the avenue with my head up high
+lyrics: Friday's got a rhythm and I'm riding it by
+[section hook]
+bars: 8
+lyrics: Friday check cashed, now the whole block glows
+lyrics: Friday check cashed, everybody knows
+lyrics: Heels on the pavement and the bass is slow
+lyrics: Friday check cashed, here we go
+[section verse2]
+bars: 16
+lyrics: Corner store sells a soda and a slice of pie
+lyrics: Ladies from the hospital are waving as they pass by
+lyrics: Laundromat's a sauna and the dryers hum a tune
+lyrics: Folding up my week underneath the neon moon
+lyrics: Barber on the corner got his radio loud
+lyrics: Old men on the stoop are drawing a crowd
+lyrics: Everybody's talking about a place to go tonight
+lyrics: Roller rink or record shop, anywhere with light
+[section verse3]
+bars: 16
+lyrics: Monday I'll be early and Tuesday I'll be tired
+lyrics: But Friday's got a fire that I've been hired
+lyrics: To carry through the weekend like a lantern in the street
+lyrics: Pay the folks I owe and the rest is mine to keep
+lyrics: That's the whole math and it adds up right
+lyrics: Work all week and dance all night
+lyrics: Ember on the mic, let the bassline ride
+lyrics: Friday check cashed, with a whole lot of pride
+[section outro]
+bars: 2
+lyrics: Friday check cashed, you know the rest

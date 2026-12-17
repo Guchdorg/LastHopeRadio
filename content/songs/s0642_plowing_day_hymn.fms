@@ -1,0 +1,60 @@
+id: s0642_plowing_day_hymn
+title: Plowing Day Hymn
+artist: a120_clinch_river_quartet
+year: 1967
+genre: bluegrass
+mood: peaceful, hopeful
+energy: 2
+tod: morning
+weather: any
+season: spring
+phase: any
+themes: faith, work, nature
+vocal: group
+source: library
+bpm: 96
+seed: 60018
+style: bluegrass gospel, tight a cappella harmonies with sparse banjo and acoustic guitar, 1960s mountain quartet, warm and unhurried
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: The mule is at the harness
+lyrics: and the dew is on the hill
+lyrics: The furrow's long and crooked
+lyrics: but we'll make it straight
+lyrics: Granddaddy's hands remember
+lyrics: what the new ones haven't yet
+lyrics: It takes a patient morning
+lyrics: for the ground to say it's great
+[section chorus]
+bars: 8
+lyrics: Lord, bless the plowing day
+lyrics: Turn the old ground over
+lyrics: Lord, bless the plowing day
+lyrics: Send us rain and clover
+[section verse2 < verse]
+lyrics: Mama brings the water jug
+lyrics: at noon beneath the tree
+lyrics: We eat our bread and bacon
+lyrics: with the blackbirds all around
+lyrics: There's a long row left to finish
+lyrics: but it's good enough for me
+lyrics: When the Lord provides the sunshine
+lyrics: and the rain on the ground
+[section solo]
+bars: 12
+[section verse3 < verse]
+lyrics: Come the evening
+lyrics: set the plow down in the shed
+lyrics: Wash the soil off, boys
+lyrics: and put the lantern on
+lyrics: We have done our part
+lyrics: and so the work is spread
+lyrics: Now the Lord can do His
+lyrics: from dusk until dawn
+[section outro]
+bars: 4

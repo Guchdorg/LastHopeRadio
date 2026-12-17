@@ -1,0 +1,47 @@
+# take it back tuesday: est 2:58
+id: s0284_take_it_back_tuesday
+title: Take It Back Tuesday
+artist: a041_marcus_kane_band
+year: 1984
+genre: classic_rock
+mood: hopeful, defiant
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: love, hope
+vocal: m
+source: library
+bpm: 118
+style: gritty rock and roll, saxophone, driving guitars, bar-room piano, hoarse male vocal, mid 1980s radio rock, bright overdriven guitar, solid backbeat, punchy bass, keyboard stabs, earnest male vocal, uplifting chorus
+seed: 10619
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Monday I was loud and Monday I was wrong
+lyrics: I said you didn't listen, I said it all along
+lyrics: You said I'd best be leaving and I did, I slammed the door
+lyrics: And I sat in my car in the lot, not knowing what for
+[section chorus]
+bars: 8
+lyrics: I want to take it back, take it back on Tuesday
+lyrics: Every word I said when I was mad and mean
+lyrics: I want to take it back, I want to make it right
+lyrics: Let me start again before the daylight's through
+[section verse2 < verse]
+lyrics: Tuesday the sun came up like nothing had occurred
+lyrics: I could hear the neighbors and the mockingbird
+lyrics: I bought you a sandwich at the corner shop
+lyrics: And I stood outside your door, not able to stop
+[section bridge]
+bars: 8
+lyrics: Knock once, knock twice
+lyrics: Say I'm a fool, and I'll say it twice
+[section intro]
+bars: 8
+[section solo]
+bars: 24
+[section outro]
+bars: 8

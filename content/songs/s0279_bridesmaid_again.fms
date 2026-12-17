@@ -1,0 +1,47 @@
+# bridesmaid again: est 3:01
+id: s0279_bridesmaid_again
+title: Bridesmaid Again
+artist: a021_the_calloway_sisters
+year: 1961
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: love, humor, friends
+vocal: group
+source: library
+bpm: 132
+style: 1950s country harmony, acoustic guitar, upright bass, soft snare, three-part female vocals, 1960s country harmony group, sprightly twangy guitar, honky-tonk piano, snappy snare, close three-part female harmonies, playful and brisk
+seed: 10434
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Pink taffeta dress and a bunch of daisies
+lyrics: Shoes dyed to match, and my feet are crazy
+lyrics: I've walked down the aisle a dozen times
+lyrics: Not once for me, and not once for mine
+[section chorus]
+bars: 8
+lyrics: Bridesmaid again, bridesmaid again
+lyrics: Holding the flowers and the hairpins and then
+lyrics: Everybody's dancing while I'm fixing a veil
+lyrics: Bridesmaid again, but there's a man at the rail
+[section verse2 < verse]
+lyrics: The best man caught my eye by the punch bowl line
+lyrics: Asked was I single, and I said all the time
+lyrics: He said I like your dress, and I said it's the worst
+lyrics: He said I like you in it, and I laughed out first
+[section bridge]
+bars: 8
+lyrics: Next June they'll all stand in a row
+lyrics: In some other color, and I'll steal the show
+[section intro]
+bars: 8
+[section solo]
+bars: 36
+[section outro]
+bars: 8

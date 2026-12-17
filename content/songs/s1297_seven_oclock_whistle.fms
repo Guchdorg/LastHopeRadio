@@ -1,0 +1,47 @@
+# seven o'clock whistle: batch B05
+id: s1297_seven_oclock_whistle
+title: Seven O'Clock Whistle
+artist: a192_blue_collar_sky
+year: 1988
+genre: heartland_rock
+mood: hopeful, defiant
+energy: 4
+tod: morning
+weather: clear
+season: any
+phase: any
+themes: work, hope, small_town
+vocal: group
+source: library
+bpm: 118
+style: anthemic heartland rock, piano, jangly guitar, steady drums, big group singalong, rousing and warm, late 80s
+seed: 71047
+form: intro verse prechorus chorus verse2 prechorus chorus solo chorus chorus outro
+# est 2:58
+
+[section verse]
+bars: 8
+lyrics: Lunch pail on the counter
+lyrics: Kiss the kids goodbye
+lyrics: Mill's got a whistle waiting
+lyrics: Up against the sky
+[section prechorus]
+bars: 4
+lyrics: Stand up, stand tall
+[section chorus]
+bars: 8
+lyrics: Seven o'clock whistle
+lyrics: Call us in
+lyrics: Seven o'clock whistle
+lyrics: Let it begin
+[section verse2 < verse]
+lyrics: We've been laid off, we've been told
+lyrics: The old days are gone
+lyrics: But we're lining up at the gate
+lyrics: And we're singing along
+[section intro]
+bars: 4
+[section solo]
+bars: 24
+[section outro]
+bars: 4

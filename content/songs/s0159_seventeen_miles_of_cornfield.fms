@@ -1,0 +1,49 @@
+# seventeen miles of cornfield: est 3:02
+id: s0159_seventeen_miles_of_cornfield
+title: Seventeen Miles of Cornfield
+artist: a087_paper_lanterns_burn
+year: 1989
+genre: alt_rock
+mood: wry, melancholy
+energy: 3
+tod: day, evening
+weather: any
+season: summer
+phase: any
+themes: road, small_town, memory
+vocal: group
+source: library
+bpm: 116
+style: late 80s jangly alternative rock, chiming guitars, loose drums, mumbled male vocal, melodic bass, driving but laid-back, college radio feel
+seed: 15915
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Seventeen miles of cornfield to the nearest town
+lyrics: my cousin's pickup rattles like it's falling down
+lyrics: we got a six-pack of root beer and a cassette we know
+lyrics: and the sky is stretching out like a road to go
+[section verse2 < verse]
+lyrics: There's a water tower painted with a name nobody's seen
+lyrics: the speed limit's a suggestion and the dashboard's green
+lyrics: we pass a hand-lettered sign for tomatoes and peace
+lyrics: and nothing in this county ever seems to cease
+[section chorus]
+bars: 8
+lyrics: Seventeen miles and I can't turn around
+lyrics: seventeen miles to the nearest town
+lyrics: windows down and the tape plays slow
+lyrics: nowhere's far when you've got somewhere to go
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: And the corn goes by like a crowd
+lyrics: green and tall and polite and loud
+lyrics: every row says wait for me
+lyrics: every row says that's the way to be
+[section outro]
+bars: 8

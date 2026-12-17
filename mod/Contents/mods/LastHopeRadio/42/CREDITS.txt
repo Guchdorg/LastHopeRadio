@@ -1,0 +1,30 @@
+LAST HOPE RADIO - 100.4 FM
+A radio station mod for Project Zomboid (Build 42)
+
+THIS MOD IS 100% AI-GENERATED
+Every song, lyric, voice, jingle and line of script was made with AI tools,
+directed and hand-curated by one person. All artists, songs, DJs and the
+station itself are fictional. No real artist's work and no real person's
+voice was copied.
+
+MUSIC AND JINGLES
+  Generated with ACE-Step 1.5 (the model is released under the MIT License).
+  Lyrics written with AI (Claude, by Anthropic).
+  License for the songs and lyrics: CC BY-NC 4.0 (non-commercial).
+
+DJ VOICES (Milo Pratt, Hal Whitaker)
+  Synthesized with Breeze TTS 2 by BreezeBlue.
+  Breeze TTS 2 is licensed under the BreezeBlue Research and Non-Commercial
+  License Agreement (v1.1). Its outputs, including every DJ clip in this mod,
+  are for research and non-commercial use only.
+  The voices were designed from scratch and do not clone any real person.
+  Scripts written with AI (Claude, by Anthropic); license CC BY-NC 4.0.
+
+CODE
+  Written with AI (Claude, by Anthropic). License: MIT.
+
+Every audio file also carries these credits in its own tags
+(ARTIST, COMMENT, LICENSE, GENERATOR, AI_GENERATED).
+
+Last Hope Radio is free and always will be. It may not be sold, bundled into
+paid products, or used to earn money.

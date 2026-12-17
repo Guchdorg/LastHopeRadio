@@ -1,0 +1,43 @@
+# the purple elevator: est 3:12
+id: s1363_the_purple_elevator
+title: The Purple Elevator
+artist: a028_velvet_hammer_union
+year: 1971
+genre: classic_rock
+mood: wry, upbeat
+energy: 3
+tod: day
+weather: any
+season: spring
+phase: any
+themes: humor, memory, freedom
+vocal: group
+source: library
+bpm: 100
+style: psychedelic hard rock, wah guitar, swirling organ, heavy drums, group vocals, psychedelic rock, wah guitar, swirling organ, heavy drums, group chant vocals, 1970s
+seed: 87319
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Went up thirteen floors in a velvet box
+lyrics: Doors opened out on a field of clocks
+lyrics: A man in a hat said, "Check your name"
+lyrics: I forgot it there, and it's all the same
+[section chorus]
+bars: 8
+lyrics: The purple elevator goes sideways
+lyrics: Purple elevator, take me away
+lyrics: Up is down and down is high
+lyrics: The purple elevator, wave goodbye
+[section verse2 < verse]
+lyrics: Lunch in the lobby with a talking cat
+lyrics: Bellhop's singing in a baseball hat
+lyrics: Dial turns slow and the colors run
+lyrics: And the sixties are over, but we've just begun
+[section solo]
+bars: 32
+[section outro]
+bars: 4

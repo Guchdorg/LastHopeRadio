@@ -1,0 +1,50 @@
+# mud on the slide: batch B03
+id: s1195_mud_on_the_slide
+title: Mud on the Slide
+artist: a162_black_ash_highway
+year: 1981
+genre: classic_rock
+mood: tender, peaceful
+energy: 3
+tod: evening
+weather: rain
+season: spring
+phase: any
+themes: friends, memory, river
+vocal: group
+bpm: 96
+style: early 1980s southern rock, dual slide guitars, organ, steady drums, gritty male vocal, warm and unhurried
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+source: library
+seed: 76245
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Played a show in a barn by the Green River bend
+lyrics: Mud up to the hubcaps, mud on the stage
+lyrics: Fifteen people, a dog and a fiddle
+lyrics: Best night we ever played, we say
+[section chorus]
+bars: 8
+lyrics: Mud on the slide, mud on the strings
+lyrics: Mud on the slide, and the whole barn sings
+lyrics: Rain on the roof, rain on the tin
+lyrics: Mud on the slide, let the night in
+[section verse2 < verse]
+lyrics: Slide guitar's slick but the notes come through
+lyrics: Bass drum's soaked, the beat still holds
+lyrics: Girl in the front row's barefoot and spinning
+lyrics: We didn't get paid, but we got gold
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Some night when the road's all washed away
+lyrics: I'll hear that sound in my head
+lyrics: The barn, the rain, and the dog in the corner
+lyrics: Slide on the strings, nothing said
+[section outro]
+bars: 4

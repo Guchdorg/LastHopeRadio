@@ -1,0 +1,54 @@
+# second wind: batch C song
+id: s0093_second_wind
+title: Second Wind
+artist: a072_brent_ashworth
+year: 1988
+genre: pop80s
+mood: defiant, hopeful
+energy: 5
+tod: day, morning
+weather: any
+season: any
+phase: any
+themes: road, freedom, hope
+vocal: m
+source: library
+bpm: 128
+style: upbeat pop rock, bright synth hooks, crunchy electric guitar, big gated snare, clean confident male vocal, anthemic chorus with a rising key change, 1988
+seed: 9301
+form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
+# est 2:52
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: I was down on mile marker nine
+lyrics: with a blown tire and a burned-out light
+lyrics: the sun came up on the county road
+lyrics: and I didn't feel like a fight
+[section pre]
+bars: 4
+lyrics: Something stirred, something broke
+[section chorus]
+bars: 8
+lyrics: I caught my second wind, I caught it on the hill
+lyrics: I caught my second wind and I'm running still
+lyrics: the road was long, the night was black
+lyrics: but I turned my face and I'm coming back
+[section verse2]
+bars: 8
+lyrics: There's a diner at the edge of town
+lyrics: a waitress with a kind of grace
+lyrics: she poured the coffee, said, hey, honey
+lyrics: you've got a lot of space
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Everybody falls at least once
+lyrics: everybody has a day
+lyrics: but the sun comes up on the broken ones
+lyrics: and it lights the way
+[section outro]
+bars: 8

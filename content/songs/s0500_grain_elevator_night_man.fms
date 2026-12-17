@@ -1,0 +1,50 @@
+# grain elevator night man: est 2:54 (175s)
+id: s0500_grain_elevator_night_man
+title: Grain Elevator Night Man
+artist: a005_wade_pruitt_and_the_dry_fork_boys
+year: 1971
+genre: country
+mood: wry, upbeat
+energy: 4
+tod: evening, night
+weather: any
+season: fall
+phase: any
+themes: work, night, small_town
+vocal: group
+source: library
+bpm: 132
+style: honky-tonk country shuffle, twangy electric guitar, fiddle, shuffle drums, rough male lead with harmonies, fun and swinging, 1970s
+seed: 49902
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I clock in at ten when the last truck rolls away
+lyrics: Me and the dust and a radio that's hard to play
+lyrics: Soybeans in the hopper and the moon on the tin
+lyrics: Sixty feet of nothing and I'm counting it again
+[section chorus]
+bars: 8
+lyrics: I'm the grain elevator night man
+lyrics: Highest man in town, I'm sixty feet up
+lyrics: Got a lunch pail, a flashlight and a plan
+lyrics: To stay awake till the sun comes up
+[section verse2]
+bars: 8
+lyrics: There's a barn owl who thinks he's the boss of me
+lyrics: He roosts on the catwalk and he stares at me for free
+lyrics: The only other soul is a mouse named Leroy
+lyrics: We split a ham sandwich, he's a good-looking boy
+[section solo]
+bars: 40
+[section verse3]
+bars: 8
+lyrics: From the top of the leg you can see the whole county glow
+lyrics: Every farmhouse dark but one, and I'd like to know
+lyrics: Who's up like me with a worry on their mind
+lyrics: Hey, whoever you are, I'm up here, and I'm fine
+[section outro]
+bars: 4

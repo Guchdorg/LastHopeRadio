@@ -1,0 +1,31 @@
+# Last Hope Radio: break-outs (leaving the mic)
+@breakout_fuel_01
+#: category=break_out power=off
+Okay, folks. I've got to go feed Big Doug.
+He's making the noise that means he's hungry.
+Ten minutes, tops. Here's some music to keep you company.
+Don't touch that dial. Not that you can touch it from there.
+
+@breakout_lunch_01
+#: category=break_out tod=day days=3-
+It's lunch time at Last Hope Radio.
+That means a can of peaches and whatever's behind the
+peaches.
+I'll be right back after I stare into the cabinet.
+Here's a song while I eat. Stay put.
+
+@breakout_roof_01
+#: category=break_out tod=day,evening
+I'm going up on the roof for a few minutes.
+It's time for the news desk to file a report.
+I'll take the binoculars and try not to fall off.
+Enjoy the music. I'll be back with the view.
+
+@breakout_static_01
+#: category=break_out
+Hold on a second. The cat is scratching at the door.
+He wants something, and I think it's tuna.
+I'll be right back. Here's some music while I negotiate.
+This is one hundred point four, and you are in good hands.
+Paws.
+Whatever.

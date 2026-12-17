@@ -1,0 +1,49 @@
+# forty acres and a fence post: est 2:54
+id: s0232_forty_acres_and_a_fence_post
+title: Forty Acres and a Fence Post
+artist: a016_gentry_vance
+year: 1990
+genre: country
+mood: melancholy, hopeful
+energy: 2
+tod: evening
+weather: any
+season: any
+phase: any
+themes: family, home
+vocal: m
+bpm: 88
+seed: 30892
+source: library
+style: new country, clean electric guitar, pedal steel, crisp drums, warm resonant male vocal, 1990s polish, reflective midtempo ballad
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:54
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Daddy cut the land in three, and he wrote it down in pen
+lyrics: Forty acres to my sister, forty to my brother
+lyrics: A creek bed, a hayfield, and a barn that's seen it all
+lyrics: And for me, because I stayed, the house and what's inside
+[section chorus]
+bars: 8
+lyrics: Forty acres and a fence post, the sum of what he built
+lyrics: A little bit of dirt, and a little bit of guilt
+lyrics: We stood out in the pasture where the lines were never drawn
+lyrics: We split it down the middle and the hay kept coming on
+[section verse2]
+bars: 8
+lyrics: My sister wants to sell hers, she's got a place in town
+lyrics: My brother wants to farm it, but his back is nearly gone
+lyrics: I said we'll lease it out for now and see what comes of it
+lyrics: Then I saw Daddy's old hat and I heard, "Go slow"
+[section bridge]
+bars: 8
+lyrics: You can't cut up a sunrise, you can't draw a line in rain
+lyrics: You can't tell a field of clover who it belongs to now
+lyrics: We signed the paper anyway and we shook it with our hands
+lyrics: And the land just kept on growing like it always knew how
+[section outro]
+bars: 8

@@ -1,0 +1,50 @@
+# counting fence posts to frankfort: batch B05
+id: s1282_counting_fence_posts_to_frankfort
+title: Counting Fence Posts to Frankfort
+artist: a174_rowan_pell
+year: 1972
+genre: folk
+mood: hopeful, peaceful
+energy: 2
+tod: day
+weather: clear
+season: fall
+phase: any
+themes: road, memory, freedom
+vocal: m
+source: library
+bpm: 90
+style: 1960s folk revival, fingerpicked acoustic guitar, harmonica, earnest male vocal, coffeehouse warmth, walking tempo, bright and clear
+seed: 70492
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:01
+
+[section verse]
+bars: 8
+lyrics: Bus window's dusty, seat is hard
+lyrics: Leaves are turning gold
+lyrics: Every post along the pasture line
+lyrics: Has a story to be told
+[section chorus]
+bars: 8
+lyrics: One, two, three, a thousand more
+lyrics: Counting fence posts to Frankfort
+lyrics: Four, five, six, and out the door
+lyrics: Counting fence posts to Frankfort
+[section verse2 < verse]
+lyrics: Lady with a basket of peaches
+lyrics: Sleeps against the glass
+lyrics: A boy with a harmonica
+lyrics: Plays a tune for the passing grass
+[section bridge]
+bars: 8
+lyrics: I don't know what's waiting there
+lyrics: A job, a friend, a street
+lyrics: But the posts keep standing in a row
+lyrics: And that keeps me on my feet
+[section intro]
+bars: 4
+[section solo]
+bars: 12
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+id: s0738_sunday_pot_roast_soul
+title: Sunday Pot Roast Soul
+artist: a077_leon_whitfield
+year: 1968
+genre: soul_rnb
+mood: upbeat, tender
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: family, home
+vocal: m
+bpm: 108
+style: classic soul, punchy horns, tight rhythm section, organ, passionate male vocal, 1960s, warm and grooving
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:58
+source: library
+seed: 81850
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Roast goes in when the church bell rings
+lyrics: carrots in the pot, potatoes too
+lyrics: Mama's got her apron and the whole house sings
+lyrics: and the smell comes drifting through
+[section chorus]
+bars: 12
+lyrics: It's that Sunday pot roast soul, gonna make it right
+lyrics: it's that Sunday pot roast soul, gonna set you free
+lyrics: round the table, hold hands, hold on tight
+lyrics: it's that Sunday pot roast soul, for you and me
+[section verse2 < verse]
+lyrics: Daddy carves it slow with his father's knife
+lyrics: thanks the Lord for the week gone by
+lyrics: laughter, gravy, and nobody's sad
+lyrics: and it's the best table of my life
+[section solo]
+bars: 12
+[section outro]
+bars: 8
+

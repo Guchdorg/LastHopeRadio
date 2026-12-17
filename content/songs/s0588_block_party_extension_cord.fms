@@ -1,0 +1,49 @@
+# block party extension cord: batch R
+id: s0588_block_party_extension_cord
+title: Block Party Extension Cord
+artist: a150_easy_mike_rollins
+year: 1990
+genre: hiphop
+mood: peaceful, upbeat
+energy: 3
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: friends, home
+vocal: m
+bpm: 88
+seed: 50792
+source: library
+style: laid-back hip hop, jazzy samples, soft drum break, deep bass, relaxed male rap, 1990 production, warm evening groove
+form: intro verse chorus verse2 chorus verse3 chorus outro
+# est 3:05
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Orange cord from the second-floor sill
+lyrics: Down to the turntable on a card table stand
+lyrics: Moms bring the casseroles, nobody's ill
+lyrics: Everybody's here with a plate in hand
+[section chorus]
+bars: 12
+lyrics: Plug it in, plug it in, stretch it down the street
+lyrics: Plug it in, plug it in, feel the beat
+lyrics: Plug it in, the whole block's one
+lyrics: Block party light till the day is done
+[section verse2]
+bars: 8
+lyrics: Mister Fields with the tray of peach cobbler
+lyrics: Double dutch ropes going snap in the heat
+lyrics: Little man's trying a spin on his shoulder
+lyrics: Old folks nodding with their tapping feet
+[section verse3]
+bars: 8
+lyrics: Cops roll by and they just wave on
+lyrics: Porch light shines like a yellow moon
+lyrics: Crates of records till the night is gone
+lyrics: Sing it low, we'll be back by noon
+[section outro]
+bars: 4

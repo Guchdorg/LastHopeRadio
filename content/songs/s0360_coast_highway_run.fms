@@ -1,0 +1,31 @@
+# coast highway run: batch L
+# est 3:03 (183s, 116 bars)
+id: s0360_coast_highway_run
+title: Coast Highway Run
+artist: a142_the_reverb_rangers
+year: 1964
+genre: instrumental
+mood: upbeat, hopeful
+energy: 5
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: road, freedom, nature
+vocal: none
+source: library
+bpm: 152
+style: surf guitar instrumental, twangy reverb lead, driving drums, pulsing bass, bright and fast, crashing wave energy, no vocals, early 1960s
+seed: 7273
+form: intro theme theme2 theme solo theme2 theme outro
+
+[section intro]
+bars: 12
+[section theme]
+bars: 16
+[section theme2]
+bars: 16
+[section solo]
+bars: 16
+[section outro]
+bars: 8

@@ -1,0 +1,59 @@
+# watch your step, darlin': batch N song
+# est 3:06
+id: s0414_watch_your_step_darlin
+title: Watch Your Step, Darlin'
+artist: a009_cumberland_switchback
+year: 1989
+genre: country
+mood: upbeat, tender
+energy: 5
+tod: night, evening
+weather: any
+season: any
+phase: any
+themes: love, humor, friends
+vocal: group
+source: library
+bpm: 150
+style: 1980s country line-dance tune, bright electric guitars, fiddle, crisp snare, rolling bass, energetic male lead with group backing, handclaps
+seed: 41406
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 20
+lyrics: Saturday night at the sawdust barn,
+lyrics: they're lined up in a row
+lyrics: the caller says heel-toe, you bet, and everybody goes
+lyrics: you stepped right on my boot, my dear, I'm not even mad
+lyrics: that's the best thing that has happened
+lyrics: since the last good week I had
+[section chorus]
+bars: 8
+lyrics: Watch your step, darlin', watch your step
+lyrics: I'm not here to stand beside the wall
+lyrics: we'll turn left, turn right,
+lyrics: till the band packs up and quits
+lyrics: and I'll catch you if you fall
+[section verse2]
+bars: 20
+lyrics: There's a grandpa on the dance floor
+lyrics: who's the best one in the room
+lyrics: he's got the moves of twenty-five and a lady in a plume
+lyrics: the band plays one more fiddle
+lyrics: tune and the sawdust starts to fly
+lyrics: and the whole hall's one big
+lyrics: heartbeat underneath the rafters high
+[section solo]
+bars: 16
+[section verse3]
+bars: 20
+lyrics: The clock says one, the floor is warm,
+lyrics: the fiddler's down to three
+lyrics: he's got a blister and a grin and he won't let us be
+lyrics: so take my hand and spin me round, we'll do it one more time
+lyrics: and tomorrow we'll be sore and tired,
+lyrics: and tonight we'll feel fine
+[section outro]
+bars: 4

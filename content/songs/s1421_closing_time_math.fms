@@ -1,0 +1,50 @@
+# closing time math: batch B08
+id: s1421_closing_time_math
+title: Closing Time Math
+artist: a194_last_call_mercantile
+year: 1989
+genre: heartland_rock
+mood: wry, melancholy
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, small_town, work
+vocal: group
+source: library
+bpm: 112
+style: bar-band heartland rock, jangly guitars, organ, rolling bass, worn male vocal, late-night feel, late 1980s
+seed: 1642
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Bartender flips the lights
+lyrics: Chairs go up on tables
+lyrics: Counting up the evening
+lyrics: Adding all the fables
+[section chorus]
+bars: 8
+lyrics: Closing time math, plus and minus
+lyrics: Two plus two is you
+lyrics: Closing time math, plus and minus
+lyrics: Minus one is blue
+[section verse2 < verse]
+lyrics: Pool balls clack their last
+lyrics: Jukebox hums a soft goodnight
+lyrics: Everybody's slow to leave
+lyrics: Nobody wants the light
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Seven beers and a story
+lyrics: Five old friends who stayed
+lyrics: Divide it by the dawn
+lyrics: It adds up, anyway
+[section outro]
+bars: 8

@@ -1,0 +1,51 @@
+# rain crow morning: batch D song
+# est 2:40
+id: s0117_rain_crow_morning
+title: Rain Crow Morning
+artist: a062_sally_rudd
+year: 1981
+genre: folk
+mood: upbeat, hopeful
+energy: 4
+tod: morning, day
+weather: clear
+season: summer
+phase: any
+themes: nature, small_town, home
+vocal: f
+source: library
+bpm: 120
+style: mountain folk, driving banjo, acoustic guitar, fiddle, strong clear female vocal, bright and fast, 1980s Kentucky string band feel
+seed: 4109
+form: intro verse chorus verse2 chorus solo bridge chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The rain crow's calling from the poplar,
+lyrics: says there's weather on the way
+lyrics: I hung my wash out anyhow, I never was a sensible girl
+lyrics: the hens have all gone quiet and the creek is running high
+lyrics: the whole holler's holding its breath
+[section chorus]
+bars: 8
+lyrics: Sing it, rain crow, sing it loud
+lyrics: bring the thunder, bring the cloud
+lyrics: I'll be dancing on the porch till the lightning's through
+lyrics: sing it, rain crow, I'll sing too
+[section verse2]
+bars: 8
+lyrics: Granny says the knee don't lie and Granny's never wrong
+lyrics: the cows are standing facing east,
+lyrics: and that's a sign for sure
+lyrics: I've got a pie in the oven and a porch that's mostly dry
+lyrics: let the sky do what it likes, I'm ready
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Dry the corn, drown the dust
+lyrics: wet or dry, I'll do what I must
+[section outro]
+bars: 4

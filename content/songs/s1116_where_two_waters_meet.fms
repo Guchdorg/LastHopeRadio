@@ -1,0 +1,50 @@
+# where two waters meet: est 2:57
+id: s1116_where_two_waters_meet
+title: Where Two Waters Meet
+artist: a175_two_rivers_ramblers
+year: 1992
+genre: folk
+mood: hopeful, upbeat
+energy: 3
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: river, friends, nature
+vocal: group
+source: library
+bpm: 108
+style: modern folk, acoustic guitars, mandolin, upright bass, tight group harmonies, bright natural recording, early 1990s modern folk, bright acoustic guitars, mandolin, upright bass, tight group harmonies, natural recording, spirited strum
+seed: 29791
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: One comes down from the mountain, clear and cold
+lyrics: One comes in from the valley, slow and old
+lyrics: We stood on the gravel bar with our shoes in hand
+lyrics: Watching them come together on the sand
+[section chorus]
+bars: 8
+lyrics: Where two waters meet
+lyrics: Brown and green, bitter and sweet
+lyrics: Nothing is lost, nothing is gone
+lyrics: Where two waters meet, they roll on
+[section verse2 < verse]
+lyrics: Fisherman waved from his flat-bottom boat
+lyrics: Kids on the bridge with a sandwich to float
+lyrics: We named a rock for each of our names
+lyrics: And laughed at the river for playing games
+[section bridge]
+bars: 8
+lyrics: I used to think that the end was the sea
+lyrics: But it's the meeting that's the mystery
+lyrics: Two currents braided in a single stream
+lyrics: Carry us on like a waking dream
+[section solo]
+bars: 24
+[section outro]
+bars: 4

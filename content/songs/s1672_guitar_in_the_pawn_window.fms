@@ -1,0 +1,50 @@
+# guitar in the pawn window: batch B14
+id: s1672_guitar_in_the_pawn_window
+title: Guitar in the Pawn Window
+artist: a111_willie_lee_brandt
+year: 1974
+genre: blues
+mood: melancholy, defiant
+energy: 3
+tod: day
+weather: clear
+season: winter
+phase: any
+themes: work, loss, freedom
+vocal: m
+source: library
+bpm: 92
+style: 1970s Texas blues, stinging electric guitar, horn section, rolling drums, soulful male vocal, slow and proud
+seed: 72590
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Cherry red and scratched in half
+lyrics: Hanging by a wire
+lyrics: Forty dollars on the tag
+lyrics: And a heart that could catch fire
+[section chorus]
+bars: 8
+lyrics: Guitar in the pawn window, glowing there
+lyrics: Guitar in the pawn window, that's my prayer
+lyrics: I sold it for the rent last June
+lyrics: Now I'm waiting on the tune
+[section verse2 < verse]
+lyrics: Pawnbroker tips his hat to me
+lyrics: Says it's not been touched
+lyrics: I count the bills in my pocket
+lyrics: And it's never much
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Some day I'll walk in the door
+lyrics: Lay the cash upon the glass
+lyrics: Hear the strings ring out again
+lyrics: Like the days that did not pass
+[section outro]
+bars: 8

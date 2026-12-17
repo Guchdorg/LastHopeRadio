@@ -1,0 +1,44 @@
+# last table at closing: batch X
+id: s0861_last_table_at_closing
+title: Last Table at Closing
+artist: a134_lucky_ferrante
+year: 1963
+genre: jazz_lounge
+mood: melancholy, peaceful
+energy: 1
+tod: night
+weather: clear
+season: fall
+phase: any
+themes: night, memory
+vocal: m
+bpm: 62
+style: swinging lounge jazz, big band horns, walking bass, snappy drums, suave male vocal, swinging lounge jazz ballad, muted trumpet, brushed drums, walking bass, suave male vocal, early 1960s, hushed
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:21
+source: library
+seed: 82285
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Chairs go up and the lights go down
+lyrics: Piano's playing to nobody in town
+lyrics: Last table's got a dying flame
+lyrics: And one soft whisper of your name
+[section chorus]
+bars: 8
+lyrics: Last table at closing
+lyrics: Last glass of rye
+lyrics: Last table at closing
+lyrics: One more goodbye
+[section verse2 < verse]
+lyrics: Bartender wipes the same wet ring
+lyrics: Somewhere a clock starts to sing
+lyrics: I stay for the final bar
+lyrics: Of a song, wherever you are
+[section solo]
+bars: 4
+[section outro]
+bars: 4

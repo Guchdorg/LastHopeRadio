@@ -1,0 +1,49 @@
+# union hall saturday night: batch T
+id: s0688_union_hall_saturday_night
+title: Union Hall Saturday Night
+artist: a077_leon_whitfield
+year: 1969
+genre: soul_rnb
+mood: upbeat, defiant
+energy: 4
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: work, friends, freedom
+vocal: m
+bpm: 118
+seed: 70034
+source: library
+style: classic soul, punchy horns, tight rhythm section, organ, passionate male vocal, 1969 production, hot dance-floor groove
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:58
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: They put up the flag and they strung up the light
+lyrics: Folding chairs in a row, it's a Saturday night
+lyrics: Brother with a trumpet and a sister with a drum
+lyrics: Everybody's coming 'cause the weekend's come
+[section chorus]
+bars: 8
+lyrics: Union hall, Saturday night, shake it loose
+lyrics: Union hall, put out the light and the worry too
+lyrics: Dancing with the fellow from the line
+lyrics: Union hall, we're doing fine
+[section verse2]
+bars: 8
+lyrics: Hand in hand with the foreman's wife
+lyrics: Paper cups and punch and the best of life
+lyrics: Old men cut a rug that's as good as new
+lyrics: Everybody's loving what the band can do
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Stand up, stand tall
+lyrics: Everybody here belongs to all
+[section outro]
+bars: 8

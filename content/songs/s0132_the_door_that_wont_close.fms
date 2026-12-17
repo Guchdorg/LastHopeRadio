@@ -1,0 +1,48 @@
+# the door that won't close: batch D song
+# est 3:06
+id: s0132_the_door_that_wont_close
+title: The Door That Won't Close
+artist: a111_willie_lee_brandt
+year: 1974
+genre: blues
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, loss, night
+vocal: m
+source: library
+bpm: 72
+style: texas blues, stinging electric guitar, horn section, rolling drums, soulful male vocal, slow twelve-eight feel, 1970s
+seed: 4305
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: You left your coat on the hook and your shoes by the bed
+lyrics: I keep meaning to move them, but I never do
+lyrics: the wind comes through the doorway, rattles every pane
+lyrics: and I swear I hear you coming down the hall
+[section chorus]
+bars: 8
+lyrics: It's the door that won't close,
+lyrics: it's the door that won't close
+lyrics: I turn the key and it drifts back wide
+lyrics: it's the door that won't close,
+lyrics: it's the door that won't close
+lyrics: maybe it knows you're still outside
+[section verse2]
+bars: 8
+lyrics: I planed the edge, oiled the hinge,
+lyrics: pushed it with my shoulder
+lyrics: but it swings back open every time it's shut
+lyrics: I guess some doors were built to let the light in
+lyrics: and some are built to say you can come back
+[section solo]
+bars: 8
+[section outro]
+bars: 4

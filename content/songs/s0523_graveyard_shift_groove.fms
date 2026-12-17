@@ -1,0 +1,50 @@
+# graveyard shift groove: est 2:57 (178s)
+id: s0523_graveyard_shift_groove
+title: Graveyard Shift Groove
+artist: a080_curtis_hightower
+year: 1978
+genre: soul_rnb
+mood: upbeat, wry
+energy: 4
+tod: night, evening
+weather: any
+season: any
+phase: any
+themes: work, night, friends
+vocal: m
+source: library
+bpm: 108
+style: funky soul, wah guitar, clavinet, tight drums, falsetto and growl male vocals, strutting groove, 1970s
+seed: 49925
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Punch the clock at eleven with a snap and a grin
+lyrics: Put my lunch on the shelf and the shift begins
+lyrics: Forklift Floyd with a limp in his dance
+lyrics: Got the whole loading dock in a trance
+[section chorus]
+bars: 8
+lyrics: It's the graveyard shift groove, everybody move
+lyrics: Sun don't know our name, so we make our own light
+lyrics: It's the graveyard shift groove, got a lot to prove
+lyrics: Let the day folks sleep, we're gonna work all night
+[section verse2]
+bars: 8
+lyrics: Sally on the packing line, she got that sway
+lyrics: Hands like lightning, she can pack till day
+lyrics: Mister Dunn in the office eating cold chicken wings
+lyrics: Hear him tapping on the desk when the whole line sings
+[section solo]
+bars: 24
+[section verse3]
+bars: 8
+lyrics: At six the whistle blows and the sun starts to climb
+lyrics: We walk out in the gold like we've done it all the time
+lyrics: Go home, pull the shade, hit the pillow like a stone
+lyrics: The graveyard shift groove, in my bones
+[section outro]
+bars: 4

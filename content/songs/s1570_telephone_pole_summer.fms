@@ -1,0 +1,44 @@
+# telephone pole summer: batch B12
+id: s1570_telephone_pole_summer
+title: Telephone Pole Summer
+artist: a035_the_ohio_fuse
+year: 1969
+genre: classic_rock
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: friends, small_town, memory
+vocal: group
+source: library
+bpm: 132
+style: late-sixties rock, jangly guitar, combo organ, driving drums, harmonized male vocals, bright and sun-baked
+seed: 32968
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:54
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: We climbed the poles on Elm and Third
+lyrics: Carved our names in the creosote
+lyrics: Dared each other to touch the wire
+lyrics: Dared each other to say it first
+[section chorus]
+bars: 8
+lyrics: Telephone pole summer, oh yeah
+lyrics: Everybody's young and hot
+lyrics: Telephone pole summer, oh yeah
+lyrics: Nobody's counting what we've got
+[section verse2 < verse]
+lyrics: Tar bubbles on the blacktop road
+lyrics: Kids on bicycles in a line
+lyrics: The ice cream truck plays one sad song
+lyrics: Over and over till dark
+[section solo]
+bars: 40
+[section outro]
+bars: 8

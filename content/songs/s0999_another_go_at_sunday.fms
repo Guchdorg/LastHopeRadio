@@ -1,0 +1,50 @@
+# another go at sunday: batch AB
+id: s0999_another_go_at_sunday
+title: Another Go at Sunday
+artist: a171_dorian_and_june_wyatt
+year: 1978
+genre: soft_rock
+mood: hopeful, tender
+energy: 2
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: love, hope, home
+vocal: duet
+bpm: 84
+style: easy duet soft rock, acoustic guitar, tasteful strings, brushed drums, sweet male and female harmony, easy duet soft rock, acoustic guitar, tasteful strings, brushed drums, sweet male and female harmony, 1970s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+source: library
+seed: 82423
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: We missed church and we missed lunch
+lyrics: And missed the chance to say sorry
+lyrics: The week got long, the words got short
+lyrics: But Sunday's here to try again
+[section chorus]
+bars: 8
+lyrics: Let's take another go at Sunday
+lyrics: Sit on the porch and start anew
+lyrics: Let's take another go at Sunday
+lyrics: I've got a chair, and one for you
+[section verse2 < verse]
+lyrics: Neighbor's mowing, bees in clover
+lyrics: Lemonade is sweating cold
+lyrics: We're older now, a little slower
+lyrics: But the best things never get old
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Nothing's lost that can't be found
+lyrics: Nothing's broke that can't be mended
+lyrics: Put your hand in mine, sweet June
+lyrics: The week is finally ended
+[section outro]
+bars: 4

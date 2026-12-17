@@ -1,0 +1,44 @@
+# mail route mary: batch W
+id: s0820_mail_route_mary
+title: Mail Route Mary
+artist: a121_ivy_dean_mullins
+year: 1982
+genre: bluegrass
+mood: upbeat, hopeful
+energy: 3
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: work, road, small_town
+vocal: f
+bpm: 104
+style: bluegrass, bright banjo, fiddle, mandolin, clear high female vocal, bouncy and bright, early 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:05
+source: library
+seed: 82244
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mary drives the rural route
+lyrics: Mailbox, mailbox, in and out
+lyrics: Dogs bark hello and the roosters crow
+lyrics: She knows each name from the row to row
+[section chorus]
+bars: 8
+lyrics: Mail route Mary, bright and fast
+lyrics: Mail route Mary, first and last
+lyrics: Letters rolling in her bag
+lyrics: Mail route Mary, never lag
+[section verse2 < verse]
+lyrics: Rain or shine or flooded creek
+lyrics: She gets there by the end of the week
+lyrics: A card for Grandma, a bill for Pop
+lyrics: Mary never stops, she never will stop
+[section solo]
+bars: 32
+[section outro]
+bars: 4

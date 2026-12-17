@@ -1,0 +1,50 @@
+# letter i never mailed: batch B10
+id: s1495_letter_i_never_mailed
+title: Letter I Never Mailed
+artist: a047_tom_whitacre
+year: 1986
+genre: soft_rock
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: any
+season: winter
+phase: any
+themes: love, memory, loss
+vocal: m
+source: library
+bpm: 82
+style: 1980s adult contemporary rock, clean electric guitar, piano, warm bass, smooth male vocal, slow and late-night
+seed: 24356
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:07
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: It's in the drawer beneath the stamps
+lyrics: Four pages, folded twice
+lyrics: Wrote it on a Tuesday night
+lyrics: When I couldn't sleep or think
+[section chorus]
+bars: 8
+lyrics: Letter I never mailed
+lyrics: Words I couldn't say
+lyrics: Letter I never mailed
+lyrics: Still waiting after all these days
+[section verse2 < verse]
+lyrics: I'd say I'm sorry for the door
+lyrics: I'd say I miss the way you laugh
+lyrics: But pride's a heavy envelope
+lyrics: And I never found the past
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Maybe you wrote one too
+lyrics: Maybe it's in a drawer
+lyrics: Two people on two roads
+lyrics: Never knocking on the door
+[section outro]
+bars: 4

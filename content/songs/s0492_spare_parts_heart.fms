@@ -1,0 +1,57 @@
+# spare parts heart: batch O
+# est 2:52
+id: s0492_spare_parts_heart
+title: Spare Parts Heart
+artist: a127_mirror_hotel
+year: 1985
+genre: new_wave
+mood: hopeful, wry
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: hope, love, rebuilding
+vocal: group
+source: library
+bpm: 100
+seed: 45439
+style: sleek new wave, shimmering synths, driving bass, crisp drums, detached cool group vocals, 1985, glossy and pulsing
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: I was taken apart on a Tuesday night
+lyrics: Every wire loose and every gear out of sight
+lyrics: A sprocket from a clock and a switch from a radio
+lyrics: A little bit of solder and a place to go
+
+[section chorus]
+bars: 8
+lyrics: I've got a spare parts heart, spare parts heart
+lyrics: Put it back together, make a brand new start
+lyrics: Spare parts heart, spare parts heart
+lyrics: Every broken piece plays a part
+
+[section verse2]
+bars: 8
+lyrics: A cable and a socket and a spark across the gap
+lyrics: Hum and then a flicker, and a motor starts to turn
+lyrics: Waking up the circuits that were silent for so long
+lyrics: And somewhere in the chassis, I begin to learn
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: Tick, tick, tick
+lyrics: Put me back together
+lyrics: Tick, tick, tick
+lyrics: Better than before
+
+[section outro]
+bars: 4

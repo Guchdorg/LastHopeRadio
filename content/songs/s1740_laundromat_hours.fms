@@ -1,0 +1,48 @@
+# laundromat hours: batch B16
+id: s1740_laundromat_hours
+title: Laundromat Hours
+artist: a052_claire_dunmore
+year: 1979
+genre: soft_rock
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: any
+season: fall
+phase: any
+themes: night, memory, love
+vocal: f
+source: library
+bpm: 74
+style: tender soft rock ballad, late 1970s, piano, gentle strings, light drums, expressive female vocal
+seed: 23878
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:28
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Midnight at the laundromat, dryers turning slow
+lyrics: Quarters in my pocket, nowhere else to go
+lyrics: Your shirt is folded in my hand
+lyrics: Still smells like the plans we made
+[section chorus]
+bars: 8
+lyrics: Laundromat hours, round and round
+lyrics: Warm and quiet, no one's around
+lyrics: Laundromat hours, soft and low
+lyrics: Watching all my memories go
+[section verse2 < verse]
+lyrics: Fluorescent light is humming, the soap machine is out
+lyrics: Somebody left a sock behind here
+lyrics: Maybe I should call you, maybe leave it be
+lyrics: Fold the clothes and drive on home
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Some things shrink in the heat
+lyrics: Some just fade away
+[section outro]
+bars: 4

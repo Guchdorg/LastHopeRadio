@@ -1,0 +1,44 @@
+# hay barn heartland: batch AA
+id: s0972_hay_barn_heartland
+title: Hay Barn Heartland
+artist: a192_blue_collar_sky
+year: 1988
+genre: heartland_rock
+mood: hopeful, upbeat
+energy: 4
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: work, home, small_town
+vocal: group
+bpm: 126
+style: anthemic heartland rock, piano, jangly guitar, steady drums, big group singalong
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82396
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Up before the sun with a bale on my back
+lyrics: Neighbors on the truck and a rope in the stack
+lyrics: Sweat on the brow and the hay in the hair
+lyrics: Everyone's working, everyone's there
+[section chorus]
+bars: 8
+lyrics: Hay barn heartland, we're getting it in
+lyrics: Hay barn heartland, let the work begin
+lyrics: Raise it to the rafters, line the loft
+lyrics: Hay barn heartland, tired and soft
+[section verse2 < verse]
+lyrics: Lemonade is passing, bread is on the bench
+lyrics: Old men tell the same jokes by the trench
+lyrics: When the last bale lands and the barn is full
+lyrics: We sit and watch the evening pull
+[section solo]
+bars: 48
+[section outro]
+bars: 4

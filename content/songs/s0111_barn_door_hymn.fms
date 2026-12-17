@@ -1,0 +1,60 @@
+# barn door hymn: batch D song
+# est 2:51
+id: s0111_barn_door_hymn
+title: Barn Door Hymn
+artist: a056_sparrow_hill_singers
+year: 1963
+genre: folk
+mood: upbeat, hopeful
+energy: 4
+tod: day, evening
+weather: any
+season: summer, fall
+phase: any
+themes: friends, small_town, faith
+vocal: group
+source: library
+bpm: 112
+style: traditional folk harmony, acoustic guitar, banjo, upright bass, unison group vocals, foot stomps, hootenanny feel, early 1960s live recording
+seed: 4103
+form: intro verse chorus verse2 chorus solo verse3 chorus bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Bring a jar of peaches, bring a fiddle if you've got one
+lyrics: bring your grandpa's hat and your sister's baby too
+lyrics: the hayloft's swept, the lanterns
+lyrics: hung, the neighbors all arriving
+lyrics: there's room for every one of you
+[section chorus]
+bars: 8
+lyrics: Open the barn door wide, wide, wide
+lyrics: everybody's coming in from the countryside
+lyrics: sing it loud, sing it plain, sing it once again
+lyrics: open the barn door wide
+[section verse2]
+bars: 8
+lyrics: Old Man Tucker's bringing pie, his wife is bringing worry
+lyrics: the preacher's boy is tuning up
+lyrics: a guitar with four good strings
+lyrics: we'll sing until the rafters shake and cows begin to wonder
+lyrics: what a barn can hold when everybody sings
+[section solo]
+bars: 8
+[section verse3]
+bars: 8
+lyrics: Hang your coat on the hay hook,
+lyrics: leave your troubles by the gate
+lyrics: they'll keep until the morning,
+lyrics: and they'll keep until it's late
+lyrics: lift a voice, lift a neighbor,
+lyrics: and take hold of someone's hand
+lyrics: there's no stranger here that couldn't be a friend
+[section bridge]
+bars: 8
+lyrics: When the night gets long and the road gets steep
+lyrics: we will gather here with the songs we keep
+[section outro]
+bars: 4

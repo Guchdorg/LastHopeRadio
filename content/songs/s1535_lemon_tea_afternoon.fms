@@ -1,0 +1,50 @@
+# lemon tea afternoon: batch B11
+id: s1535_lemon_tea_afternoon
+title: Lemon Tea Afternoon
+artist: a046_gentle_weather
+year: 1976
+genre: soft_rock
+mood: peaceful, tender
+energy: 2
+tod: day
+weather: rain
+season: spring
+phase: any
+themes: home, love, rain
+vocal: group
+bpm: 92
+style: breezy soft rock, acoustic guitars, flute, soft bass, sweet harmony vocals, mid-1970s, airy and unhurried
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:57
+source: library
+seed: 71955
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rain on the greenhouse, drumming slow
+lyrics: You on the sofa with a book
+lyrics: Kettle sings in the kitchen light
+lyrics: Lemon and honey, everything's right
+[section chorus]
+bars: 8
+lyrics: Lemon tea afternoon, nowhere to be
+lyrics: Lemon tea afternoon, you and me
+lyrics: Let the clouds do what they do
+lyrics: Lemon tea afternoon, my love, with you
+[section verse2 < verse]
+lyrics: Cat on the windowsill, tail in a curl
+lyrics: Dust in the sunbeam, a lazy swirl
+lyrics: Phone doesn't ring and the clock goes slow
+lyrics: Who needs the world when the roses grow
+[section bridge]
+bars: 8
+lyrics: Years from now when I'm old and gray
+lyrics: I'll remember this rainy day
+lyrics: The steam, the smile, the sound of rain
+lyrics: And the way you said, again, again
+[section solo]
+bars: 12
+[section outro]
+bars: 4

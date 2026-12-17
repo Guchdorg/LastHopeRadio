@@ -1,0 +1,47 @@
+# heron at the shallows: est 2:54
+id: s0375_heron_at_the_shallows
+title: Heron at the Shallows
+artist: a043_paul_delacroix
+year: 1978
+genre: soft_rock
+mood: peaceful, tender
+energy: 2
+tod: morning
+weather: fog
+season: summer
+phase: any
+themes: nature, river, love
+vocal: m
+source: library
+bpm: 88
+style: mellow soft rock, electric piano, soft saxophone, brushed drums, smooth male tenor vocal, 1970s, slow and glassy, gentle groove
+seed: 37506
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mist is still sleeping on the Salt River bend
+lyrics: and a gray bird stands in the shallows like a thought
+lyrics: one leg folded under, not a ripple, not a sound
+lyrics: teaching me the trick of waiting that I never got
+[section chorus]
+bars: 8
+lyrics: Stand like the heron, let the river come to you
+lyrics: don't chase the silver, let the silver choose
+lyrics: everything you're hungry for is swimming past your feet
+lyrics: stand like the heron, and be still
+[section verse2 < verse]
+lyrics: I've been rushing after something since I was nineteen years
+lyrics: spent my mornings running and my evenings drowning fears
+lyrics: and the heron never hurries, and it never goes to bed hungry
+lyrics: it just knows that the water will bring what it should bring
+[section solo]
+bars: 12
+[section bridge]
+bars: 4
+lyrics: Then a flash, a lunge, a wingbeat, and it's gone
+lyrics: leaving rings upon the water, widening on and on
+[section outro]
+bars: 4

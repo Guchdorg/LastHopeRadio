@@ -1,0 +1,49 @@
+# borrowed cologne: batch B13
+id: s1637_borrowed_cologne
+title: Borrowed Cologne
+artist: a223_rory_whitlock
+year: 1989
+genre: soul_rnb
+mood: tender, wry
+energy: 3
+tod: evening
+weather: any
+season: spring
+phase: any
+themes: love, humor, memory
+vocal: m
+source: library
+bpm: 90
+style: late 1980s blue-eyed soul pop, smooth soulful male vocal, warm electric piano, soft drum machine, gentle bass groove, romantic and playful
+seed: 41637
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:01
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Splashed on a little too much
+lyrics: From the bottle in the hall
+lyrics: My dad's old Friday night special
+lyrics: Smelling like the mall
+[section chorus]
+bars: 8
+lyrics: Borrowed cologne
+lyrics: Walking to your door
+lyrics: Borrowed cologne
+lyrics: Hoping for much more
+[section verse2 < verse]
+lyrics: Knocked three times and straightened up
+lyrics: Your mother raised her brow
+lyrics: I said good evening, ma'am
+lyrics: She said what is that now
+[section solo]
+bars: 12
+[section verse3 < verse]
+lyrics: You came down in a yellow dress
+lyrics: Smiled and shook your head
+lyrics: Said I like you more without it
+lyrics: So I washed it off instead
+[section outro]
+bars: 4

@@ -1,0 +1,47 @@
+# sparrow in the snow: est 3:12
+id: s0388_sparrow_in_the_snow
+title: Sparrow in the Snow
+artist: a084_toni_rae_pickett
+year: 1991
+genre: soul_rnb
+mood: tender, hopeful
+energy: 2
+tod: night, evening
+weather: snow
+season: winter
+phase: any
+themes: nature, hope, love
+vocal: f
+source: library
+bpm: 70
+style: contemporary rhythm and blues, synth bass, programmed beat, lush keys, smooth female vocal, early 1990s, slow-jam, velvet and intimate
+seed: 38819
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Snow is falling soft and it's covering the street
+lyrics: and a little brown sparrow is hopping on the sill
+lyrics: it's puffed up like a pillow with its feathers to the freeze
+lyrics: So small and so determined, and it's singing, singing still
+[section chorus]
+bars: 8
+lyrics: Sparrow in the snow, tell me how you do it
+lyrics: you don't have a blanket, you don't have a stove
+lyrics: sparrow in the snow, I could learn from you
+lyrics: how to hold on tight and keep your song
+[section verse2 < verse]
+lyrics: I've been feeling heavy since the leaves fell down
+lyrics: wrapped in all my worry like a coat two sizes too large
+lyrics: and I scatter crumbs of bread on the white and frozen ground
+lyrics: You take them like a blessing, and you lift into the dark
+[section solo]
+bars: 4
+[section bridge]
+bars: 4
+lyrics: Spring is somewhere underneath, spring is on its way
+lyrics: and you and I will meet it if we make it through today
+[section outro]
+bars: 4

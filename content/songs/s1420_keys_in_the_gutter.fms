@@ -1,0 +1,50 @@
+# keys in the gutter: batch B08
+id: s1420_keys_in_the_gutter
+title: Keys in the Gutter
+artist: a096_jade_sorenson
+year: 1992
+genre: alt_rock
+mood: defiant, tense
+energy: 5
+tod: evening, night
+weather: rain
+season: fall
+phase: any
+themes: freedom, small_town, night
+vocal: f
+source: library
+bpm: 138
+style: raw alternative rock, scratchy guitar, loud drums, powerful angry female vocal, early 1990s, fast and furious
+seed: 38347
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:47
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Threw them down the storm drain
+lyrics: Every key I own
+lyrics: House and car and office
+lyrics: Never going back home again
+[section chorus]
+bars: 8
+lyrics: Keys in the gutter
+lyrics: Let them wash away
+lyrics: Keys in the gutter
+lyrics: I've got nothing left to say
+[section verse2 < verse]
+lyrics: Boss can have the building
+lyrics: Landlord can have the lock
+lyrics: I'm walking in the downpour
+lyrics: Never looking back at all
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Water's loud and honest
+lyrics: Pulling at my sleeve
+lyrics: Everything I've carried so long
+lyrics: Finally I leave it all
+[section outro]
+bars: 8

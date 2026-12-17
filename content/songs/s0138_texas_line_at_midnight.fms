@@ -1,0 +1,53 @@
+# texas line at midnight: batch D song
+# est 2:58
+id: s0138_texas_line_at_midnight
+title: Texas Line at Midnight
+artist: a111_willie_lee_brandt
+year: 1980
+genre: blues
+mood: tense, defiant
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: road, freedom, night
+vocal: m
+source: library
+bpm: 118
+style: texas blues, stinging electric guitar, horn section, rolling drums, soulful male vocal, driving uptempo shuffle, early 1980s
+seed: 4311
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: Left Houston with a full tank and an empty bank account
+lyrics: the radio was dying, so I sang along with the wheels
+lyrics: a diner at the border had a sign that read, still open
+lyrics: and I ordered up a coffee and a slice
+[section chorus]
+bars: 8
+lyrics: Texas line at midnight, headlights on the sky
+lyrics: Texas line at midnight, I'm not saying goodbye
+lyrics: I'm just rolling down the highway, with the window wide open
+lyrics: Texas line at midnight, and I'm free
+[section verse2]
+bars: 16
+lyrics: The waitress knew my story just by looking at my face
+lyrics: she said, honey, there's a road
+lyrics: for every trouble that you've got
+lyrics: I tipped her with a quarter and a promise to come back
+lyrics: and I headed for the line
+[section solo]
+bars: 8
+[section verse3]
+bars: 16
+lyrics: There's a moon over the highway and it's chasing me home
+lyrics: there's a guitar on the back
+lyrics: seat that's the only thing I own
+lyrics: I don't know what's waiting, but I know it's not behind me
+lyrics: and the engine hums a tune I know
+[section outro]
+bars: 4

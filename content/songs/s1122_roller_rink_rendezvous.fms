@@ -1,0 +1,50 @@
+# roller rink rendezvous: est 2:56
+id: s1122_roller_rink_rendezvous
+title: Roller Rink Rendezvous
+artist: a179_chrome_parade
+year: 1986
+genre: pop80s
+mood: upbeat, defiant
+energy: 5
+tod: evening
+weather: any
+season: summer
+phase: any
+themes: friends, love, freedom
+vocal: group
+source: library
+bpm: 120
+style: dance pop, slap bass synth, electronic drums, shiny synth stabs, group chant chorus, 1980s dance pop, slap bass synth, electronic drums, shiny synth stabs, group chant chorus, glitter-ball energy
+seed: 82672
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:56
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Wheels on the maple, lights on the floor
+lyrics: Meet me at the rail by the snack bar door
+lyrics: Laces tied tight and the speakers are loud
+lyrics: Spinning in a circle with the Friday crowd
+[section chorus]
+bars: 8
+lyrics: Roller rink rendezvous
+lyrics: Skate with me, skate with you
+lyrics: Round and round and round we go
+lyrics: Roller rink rendezvous, oh oh
+[section verse2 < verse]
+lyrics: Couples' skate and the lights go low
+lyrics: Backwards boy with a heart on show
+lyrics: Glitter ball dropping stars on my hair
+lyrics: I'm flying, and I don't have a care
+[section bridge]
+bars: 8
+lyrics: Hey hey, take my hand
+lyrics: We'll skate forever, we'll skate on sand
+lyrics: Hey hey, never stop
+lyrics: Until the DJ calls the last drop
+[section solo]
+bars: 32
+[section outro]
+bars: 4

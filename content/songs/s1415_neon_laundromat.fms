@@ -1,0 +1,50 @@
+# neon laundromat: batch B08
+id: s1415_neon_laundromat
+title: Neon Laundromat
+artist: a181_moxie_rae
+year: 1989
+genre: pop80s
+mood: upbeat, defiant
+energy: 5
+tod: night
+weather: any
+season: summer
+phase: any
+themes: night, friends, small_town
+vocal: f
+source: library
+bpm: 122
+style: pop dance, hip drum machine, bright synth hooks, sassy female vocal, polished late-80s production, four-on-the-floor
+seed: 51462
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:01
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Midnight in the wash and fold
+lyrics: Dryers spinning round like gold
+lyrics: Sign is buzzing pink and green
+lyrics: Everybody's feeling kind of bold
+[section chorus]
+bars: 8
+lyrics: Neon laundromat, spin me tonight
+lyrics: Spin me round tonight
+lyrics: Neon laundromat, spin me tonight
+lyrics: Everything's gonna be alright
+[section verse2 < verse]
+lyrics: Boys on the folding table
+lyrics: Girls in borrowed shoes
+lyrics: Quarters in the jukebox
+lyrics: Nothing left to lose
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Clean clothes, dirty dancing
+lyrics: Soap suds on the floor
+lyrics: Cycle after cycle after cycle
+lyrics: Who could ask for more
+[section outro]
+bars: 8

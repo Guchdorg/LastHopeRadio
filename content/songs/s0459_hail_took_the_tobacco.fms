@@ -1,0 +1,57 @@
+# hail took the tobacco: batch O
+# est 2:46
+id: s0459_hail_took_the_tobacco
+title: Hail Took the Tobacco
+artist: a007_lonnie_gaither
+year: 1965
+genre: country
+mood: wry, defiant
+energy: 3
+tod: day
+weather: storm
+season: summer
+phase: any
+themes: work, nature, humor
+vocal: m
+source: library
+bpm: 104
+seed: 45406
+style: early country, slap bass, twangy electric guitar, brushed snare, plainspoken male baritone, 1960s honky-tonk swing, fiddle fills
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: Well the sky turned green about half past three
+lyrics: And the wind picked up its feet
+lyrics: Hail the size of a hen's egg came to the whole back forty
+lyrics: And chewed up every leaf
+
+[section chorus]
+bars: 8
+lyrics: Hail took the tobacco, but it left me the barn
+lyrics: Hail took the tobacco, but it didn't do no harm
+lyrics: To the wife and the kids and the mule named Pearl
+lyrics: Hail took the tobacco, and I'll plant it all again
+
+[section verse2]
+bars: 8
+lyrics: The banker said "I'm sorry" like he's sorry for a dime
+lyrics: I said, "Don't be sorry, partner, I got plenty of time"
+lyrics: There's a hundred acres on the hill the sun ain't took away
+lyrics: And a mule named Pearl who's mighty good at hauling hay
+
+[section solo]
+bars: 8
+
+[section verse3]
+bars: 8
+lyrics: Come the spring I'll plant it twice, I'll plant it in rain
+lyrics: I'll sweat it out in August and I'll do it all again
+lyrics: You can't beat a farmer with a handful of ice from the sky
+lyrics: He'll set his jaw and wave the storm goodbye
+
+[section outro]
+bars: 4

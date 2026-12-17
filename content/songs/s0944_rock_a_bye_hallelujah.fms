@@ -1,0 +1,44 @@
+# rock-a-bye hallelujah: batch Z
+id: s0944_rock_a_bye_hallelujah
+title: Rock-a-Bye Hallelujah
+artist: a146_jordan_road_singers
+year: 1983
+genre: gospel
+mood: peaceful, tender
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: faith, family, home
+vocal: group
+bpm: 76
+style: southern gospel choir, piano, organ, bass, warm mixed choir harmonies, gentle gospel lullaby, soft piano, warm organ, brushed drums, tender choir harmonies, 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:09
+source: library
+seed: 82368
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rock-a-bye, hallelujah
+lyrics: The Lord is near tonight
+lyrics: Rock-a-bye, hallelujah
+lyrics: Keep you till daylight
+[section chorus]
+bars: 8
+lyrics: Hush, little one, hush now
+lyrics: Angels stand and sing
+lyrics: Hush, little one, hush now
+lyrics: Peace is a soft thing
+[section verse2 < verse]
+lyrics: Mama's got a prayer for you
+lyrics: Daddy's got one too
+lyrics: The whole house is praying
+lyrics: Because we love you
+[section solo]
+bars: 12
+[section outro]
+bars: 4

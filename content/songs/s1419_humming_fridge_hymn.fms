@@ -1,0 +1,50 @@
+# humming fridge hymn: batch B08
+id: s1419_humming_fridge_hymn
+title: Humming Fridge Hymn
+artist: a188_paper_hymnal
+year: 1993
+genre: alt_rock
+mood: peaceful, wry
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, home, humor
+vocal: group
+source: library
+bpm: 86
+style: fuzzy indie rock, detuned guitars, wandering bass, loose drums, mumbled male vocal, 1990s, drowsy and slow
+seed: 69767
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:59
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Three a.m. in the kitchen light
+lyrics: Fridge is singing flat
+lyrics: Leftover rice and a jar of pickles
+lyrics: That's about the whole of that
+[section chorus]
+bars: 8
+lyrics: Humming fridge hymn, low drone
+lyrics: Low and steady drone
+lyrics: Humming fridge hymn, low drone
+lyrics: Sing me safely home
+[section verse2 < verse]
+lyrics: Magnet holds a coupon
+lyrics: Calendar's two months behind
+lyrics: I stand there in my slippers
+lyrics: Peace of a sort I find
+[section solo]
+bars: 4
+[section bridge]
+bars: 8
+lyrics: Nothing in the world is wrong
+lyrics: For as long as the motor runs
+lyrics: The cold light on my face
+lyrics: Is as good as the sun
+[section outro]
+bars: 8

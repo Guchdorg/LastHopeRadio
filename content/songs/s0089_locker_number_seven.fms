@@ -1,0 +1,54 @@
+# locker number seven: batch C song
+id: s0089_locker_number_seven
+title: Locker Number Seven
+artist: a068_chip_valentine
+year: 1987
+genre: pop80s
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: love, small_town
+vocal: m
+source: library
+bpm: 132
+style: teen pop, shiny synthesizers, bouncy drum machine, sugary male vocal, big sing-along hooks, handclaps, 1987 sound
+seed: 8901
+form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
+# est 2:54
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Second period, I see you there
+lyrics: with your books against your chest
+lyrics: you smiled at me in the hall today
+lyrics: and I forgot the rest
+[section pre]
+bars: 4
+lyrics: Lost my words in the crowd
+[section chorus]
+bars: 8
+lyrics: Locker number seven, that's where I'll be
+lyrics: locker number seven, come stand next to me
+lyrics: I'll put a note in your math book
+lyrics: if you'll look at me and say hi
+[section verse2]
+bars: 8
+lyrics: I practiced what to say all week
+lyrics: in front of the bathroom glass
+lyrics: I'll say hey, can I walk with you
+lyrics: if I don't trip on the grass
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Bell rings out and everyone runs
+lyrics: but I stand frozen still
+lyrics: if you don't look I won't ever know
+lyrics: and I guess I never will
+[section outro]
+bars: 8

@@ -1,0 +1,44 @@
+# low water blues: batch W
+id: s0814_low_water_blues
+title: Low Water Blues
+artist: a109_slim_harlan_poole
+year: 1963
+genre: blues
+mood: melancholy, wry
+energy: 2
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: river, nature, memory
+vocal: m
+bpm: 76
+style: raw electric blues, twangy guitar, upright bass, harmonica, dry laconic male vocal, slow and lazy, early 1960s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:09
+source: library
+seed: 82238
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: River's down to a trickle now
+lyrics: Barge can't pass, don't know how
+lyrics: Cattle standing in the muddy bank
+lyrics: Sun is high and the sky is blank
+[section chorus]
+bars: 8
+lyrics: Got the low water blues
+lyrics: Nothing to float, nothing to lose
+lyrics: Wish it'd rain, wish it'd pour
+lyrics: Low water blues, I can't take more
+[section verse2 < verse]
+lyrics: Fish are gasping in the shade
+lyrics: Old man says it's a debt unpaid
+lyrics: Maybe tomorrow the thunder will break
+lyrics: Low water blues, for goodness' sake
+[section solo]
+bars: 12
+[section outro]
+bars: 4

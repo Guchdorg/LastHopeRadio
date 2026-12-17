@@ -1,0 +1,115 @@
+# Last Hope Radio: story arcs (pilot / style reference)
+@story_static_01
+#: category=story arc=static step=1 once=yes
+Okay, small news from the station.
+There's a gray cat living under the dumpster out back.
+He's skinny and mean, and he hissed at me.
+I left him a little tuna. I'm calling him Static.
+
+@story_static_02
+#: category=story arc=static step=2 once=yes
+Update on Static, the cat.
+He ate the tuna. He did not thank me.
+But today he sat by the back door and watched me work.
+I think that's cat for "we're friends now." Probably.
+
+@story_static_03
+#: category=story arc=static step=3 once=yes
+Big news from the back door.
+Static let me touch him.
+Just one finger, one time, right between the ears.
+He froze, and I froze,
+and then he purred like a tiny motorboat.
+I didn't move for a full minute.
+I think that's the best minute I've had in days.
+
+@story_static_04
+#: category=story arc=static step=4 once=yes
+Static followed me to the door this morning.
+Not to the dumpster.
+All the way to the door.
+He sat on the mat and looked inside as if it were a very
+bad restaurant.
+I left the door open.
+He did not come in.
+But he looked, and for a cat, that's basically a speech.
+
+@story_static_05
+#: category=story arc=static step=5 once=yes
+Static came inside tonight.
+He walked in slowly, sniffed everything twice,
+and sat under the console.
+He's a lot smaller indoors.
+Gray fur, big nervous eyes.
+I put down a bowl of tuna and acted very casual.
+I'm not casual.
+I'm shaking.
+But the cat is inside.
+
+@story_static_06
+#: category=story arc=static step=6 once=yes days=3-
+Static is asleep on the console right now.
+He's curled up on a stack of cassettes,
+right next to the microphone.
+If you hear a little rumble, that's him.
+Last Hope Radio now has a full staff of two.
+He still won't sign anything.
+But he stays.
+That's enough.
+
+@story_bigdoug_01
+#: category=story arc=bigdoug step=1 once=yes power=off
+I need to talk about Big Doug.
+That's the generator.
+He's a good old diesel,
+and he's been running our whole show.
+Today he coughed.
+Twice.
+Like a man about to give bad news.
+I patted his side and told him we're a team.
+He didn't answer, but he did keep running.
+
+@story_bigdoug_02
+#: category=story arc=bigdoug step=2 once=yes power=off
+Big Doug is running low on fuel.
+I checked the tank this morning,
+and it's lower than I'd like.
+Across the street there's a gas station,
+with pumps and an underground tank.
+I have a little can, and a lot of nerves.
+I'm going to think about it.
+Then think about it some more.
+
+@story_bigdoug_03
+#: category=story arc=bigdoug step=3 once=yes power=off
+I did it.
+I went to the gas station.
+I crossed the street, very slowly, with an empty can.
+There were two of them near the pumps,
+wandering in slow circles.
+I waited behind a car until they drifted off,
+and then I filled up.
+My hands are still shaking.
+But Big Doug is happy.
+
+@story_bigdoug_04
+#: category=story arc=bigdoug step=4 once=yes power=off
+Big Doug got upset today.
+He gave a big shudder and went quiet for a moment.
+It might be bad fuel.
+Might be a clogged filter.
+I wiped everything down and talked softly to him for a long
+time.
+Then he roared back to life.
+I think he just needed to be heard.
+
+@story_bigdoug_05
+#: category=story arc=bigdoug step=5 once=yes power=off days=3-
+Second fuel run, and it went better.
+I know the way now.
+I know where to hide and where to hurry.
+I filled two cans and walked home without being seen.
+Big Doug drank every last drop,
+and hummed like a happy engine.
+Last Hope Radio lives another week.
+Thank you, Doug.

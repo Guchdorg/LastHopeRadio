@@ -1,0 +1,48 @@
+# plant gate at six: batch B16
+id: s1751_plant_gate_at_six
+title: Plant Gate at Six
+artist: a105_tommy_rourke
+year: 1988
+genre: heartland_rock
+mood: defiant, hopeful
+energy: 3
+tod: morning
+weather: cold
+season: winter
+phase: any
+themes: work, family, hope
+vocal: m
+source: library
+bpm: 112
+style: earnest heartland rock, late 1980s, acoustic and electric guitars, piano, steady drums, urgent male vocal
+seed: 71520
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:51
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Frost on the hood of the pickup
+lyrics: Plant gate opens up at six
+lyrics: Thermos steaming on the dash
+lyrics: Boots on gravel, clock to fix
+[section chorus]
+bars: 8
+lyrics: Plant gate at six, plant gate at six
+lyrics: Everybody's got a reason to be here
+lyrics: Plant gate at six, plant gate at six
+lyrics: We keep the whole town running
+[section verse2 < verse]
+lyrics: Little girl is waiting up at home
+lyrics: Wife is working nights at the diner
+lyrics: We pass each other at the door
+lyrics: Love in half-hour increments
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Every paycheck's got a face
+lyrics: Every shift a holding place
+[section outro]
+bars: 4

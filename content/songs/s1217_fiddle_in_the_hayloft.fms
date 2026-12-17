@@ -1,0 +1,50 @@
+# fiddle in the hayloft: batch B03
+id: s1217_fiddle_in_the_hayloft
+title: Fiddle in the Hayloft
+artist: a202_slate_creek_boys
+year: 1962
+genre: bluegrass
+mood: upbeat, wry
+energy: 5
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: humor, friends, small_town
+vocal: group
+bpm: 128
+style: 1960s traditional bluegrass, fast banjo, fiddle, flat-pick guitar, upright bass, high lonesome male tenor harmonies
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 3:00
+source: library
+seed: 61947
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Fiddle in the hayloft, Lord have mercy
+lyrics: Cousin Lee's been up there since noon
+lyrics: Dust on the strings and chaff in the rosin
+lyrics: Playing like he's seen the moon
+[section chorus]
+bars: 8
+lyrics: Come on down, come on down
+lyrics: Fiddle in the hayloft, hear that sound
+lyrics: Come on down, come on down
+lyrics: Fiddle in the hayloft, turn around
+[section verse2 < verse]
+lyrics: Hens are dancing and the cow's gone quiet
+lyrics: Farmer's hat is spinning on his head
+lyrics: Banjo's picking and the mandolin's chopping
+lyrics: Everyone's out of bed
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Break it down now, break it down
+lyrics: Take it to the barn door
+lyrics: Pick it clean and pick it twice
+lyrics: Then we'll pick some more
+[section outro]
+bars: 4

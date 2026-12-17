@@ -1,0 +1,44 @@
+# ceiling fan island: batch B04
+id: s1250_ceiling_fan_island
+title: Ceiling Fan Island
+artist: a182_pleasure_cruise
+year: 1988
+genre: pop80s
+mood: upbeat, wry
+energy: 3
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: freedom, humor, home
+vocal: group
+source: library
+bpm: 108
+style: latin-tinged synth pop, congas, shimmering synth, funky bass, breezy group vocals, hot-weather vacation feel, 1980s
+seed: 76355
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:07
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: August in Kentucky, ninety-six degrees
+lyrics: The fan is spinning, and I'm on my knees
+lyrics: Lemonade ice cubes in a plastic cup
+lyrics: A picture of the ocean on the can
+[section chorus]
+bars: 8
+lyrics: Ceiling fan island, let me stay
+lyrics: Ceiling fan island, far away
+lyrics: Ceiling fan island, spin it slow
+lyrics: Sand in my sock and nowhere to go
+[section verse2 < verse]
+lyrics: Paper umbrella in my iced tea
+lyrics: The cat on the couch is melting, like me
+lyrics: Tropical tape in the stereo
+lyrics: Palm trees waving in the cassette glow
+[section solo]
+bars: 32
+[section outro]
+bars: 8

@@ -1,0 +1,44 @@
+# second shift disco: batch B12
+id: s1582_second_shift_disco
+title: Second Shift Disco
+artist: a067_dana_mercer
+year: 1989
+genre: pop80s
+mood: defiant, upbeat
+energy: 5
+tod: night
+weather: any
+season: winter
+phase: any
+themes: freedom, night, friends
+vocal: f
+source: library
+bpm: 122
+style: dance pop, glossy synthesizers, punchy drum machine, slap bass, confident female vocal, late 1980s, club sheen
+seed: 27997
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:37
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Everybody says Monday's for sleeping
+lyrics: I put my boots on and I go
+lyrics: Nobody's at the club but me
+lyrics: And the ball turns just for us
+[section chorus]
+bars: 8
+lyrics: Second shift disco, spin it round
+lyrics: Second shift disco, lose the frown
+lyrics: Throw the week out on the floor
+lyrics: Dance like it's Saturday night
+[section verse2 < verse]
+lyrics: The bartender nods and starts the tape
+lyrics: A stranger claps along in time
+lyrics: We own the floor till closing hour
+lyrics: And I don't need a partner
+[section solo]
+bars: 32
+[section outro]
+bars: 4

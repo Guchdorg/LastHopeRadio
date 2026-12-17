@@ -1,0 +1,44 @@
+# pickup in the fog: batch W
+id: s0816_pickup_in_the_fog
+title: Pickup in the Fog
+artist: a100_dakota_fenn
+year: 1991
+genre: heartland_rock
+mood: peaceful, hopeful
+energy: 3
+tod: morning
+weather: fog
+season: fall
+phase: any
+themes: road, home, nature
+vocal: m
+bpm: 108
+style: plainspoken heartland rock, acoustic strumming, harmonica, steady drums, raspy male vocal, steady and low, early 1990s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:07
+source: library
+seed: 82240
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Fog is thick on the county road
+lyrics: Pickup rattles with a heavy load
+lyrics: Headlights fading in the milk
+lyrics: Feels like driving through silk
+[section chorus]
+bars: 8
+lyrics: Pickup in the fog
+lyrics: Rolling slow, rolling on
+lyrics: Pickup in the fog
+lyrics: Home is just beyond
+[section verse2 < verse]
+lyrics: Cows are shadows, trees are gray
+lyrics: Wipers working all the way
+lyrics: Then a rooster sings from far away
+lyrics: And the fog begins to fray
+[section solo]
+bars: 36
+[section outro]
+bars: 4

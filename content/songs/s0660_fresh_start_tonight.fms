@@ -1,0 +1,55 @@
+id: s0660_fresh_start_tonight
+title: Fresh Start Tonight
+artist: a067_dana_mercer
+year: 1989
+genre: pop80s
+mood: upbeat, defiant
+energy: 5
+tod: evening, night
+weather: any
+season: spring
+phase: any
+themes: hope, freedom, friends
+vocal: f
+source: library
+bpm: 124
+seed: 60036
+style: dance pop, glossy synthesizers, punchy drum machine, slap bass, confident female vocal, late 1980s, bright and energetic
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:05
+
+[section intro]
+bars: 12
+[section verse]
+bars: 12
+lyrics: I tore the page out of the book
+lyrics: and I folded it in two
+lyrics: Packed a little suitcase
+lyrics: left the old keys on the shelf
+lyrics: There's a brand new town tonight
+lyrics: and the city's wide and new
+lyrics: And I'm going to be somebody
+lyrics: I'm going to be myself
+[section chorus]
+bars: 8
+lyrics: Fresh start tonight
+lyrics: Turn on every light
+lyrics: Fresh start tonight
+lyrics: Everything's gonna be all right
+[section verse2 < verse]
+lyrics: I'm wearing my best jacket
+lyrics: and a smile that I can't hide
+lyrics: The subway hums beneath me
+lyrics: and a stranger tips his hat
+lyrics: I don't have a single dollar
+lyrics: but I've got a lot of pride
+lyrics: And I'm certain that tonight
+lyrics: is where it's at
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Yesterday is far away
+lyrics: I'm gonna dance till break of day
+[section outro]
+bars: 12

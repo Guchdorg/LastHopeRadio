@@ -1,0 +1,50 @@
+# cellar stack hum: batch B15
+id: s1707_cellar_stack_hum
+title: Cellar Stack Hum
+artist: a097_gravel_saint
+year: 1992
+genre: alt_rock
+mood: tense, defiant
+energy: 4
+tod: night
+weather: rain
+season: any
+phase: any
+themes: friends, night
+vocal: group
+bpm: 128
+style: gritty early 90s alt-rock, heavy fuzz guitars, thumping bass, crashing drums, raw group vocals
+seed: 51949
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:07
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Rain on the cellar window well
+lyrics: The amp is warming slow
+lyrics: Four guys and a broken bell
+lyrics: And nowhere else to go
+[section chorus]
+bars: 12
+lyrics: Cellar stack hum, turn it loud
+lyrics: Cellar stack hum, shake the cloud
+lyrics: Concrete walls and a duct tape stack
+lyrics: Cellar stack hum, we're not going back
+[section verse2 < verse]
+lyrics: Mom yells down for us to quit
+lyrics: The neighbor bangs the pipe
+lyrics: We just crank it up a bit
+lyrics: And write another type
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Hum, hum, hum
+lyrics: Under the floor
+lyrics: Hum, hum, hum
+lyrics: Who's keeping score
+[section outro]
+bars: 4

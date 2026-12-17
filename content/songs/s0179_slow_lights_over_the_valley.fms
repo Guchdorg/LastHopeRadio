@@ -1,0 +1,29 @@
+# slow lights over the valley: est 2:48
+id: s0179_slow_lights_over_the_valley
+title: Slow Lights Over the Valley
+artist: a139_starling_keys
+year: 1989
+genre: instrumental
+mood: peaceful, hopeful
+energy: 1
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, nature
+vocal: none
+source: library
+bpm: 74
+style: ambient synth instrumental, slow warm pads, soft arpeggios, gentle pulse, spacious reverb, late 80s production, dreamy and calm, no vocals
+seed: 17935
+form: intro theme theme2 bridge theme outro
+
+[section intro]
+bars: 4
+[section theme]
+bars: 12
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

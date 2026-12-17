@@ -1,0 +1,51 @@
+# thumb and a duffel bag: batch L
+# est 3:01 (181s, 80 bars)
+id: s0323_thumb_and_a_duffel_bag
+title: Thumb and a Duffel Bag
+artist: a016_gentry_vance
+year: 1991
+genre: country
+mood: hopeful, wry
+energy: 3
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: road, freedom, friends
+vocal: m
+source: library
+bpm: 106
+style: new country, clean electric guitar, pedal steel, crisp drums, smooth male vocal, easygoing and sincere, early 90s radio polish, steady mid-tempo
+seed: 5312
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 12
+[section verse]
+bars: 8
+lyrics: Stood at the overpass with a duffel bag and a sign
+lyrics: Cardboard from a boot box, said Anywhere But Here
+lyrics: Seven cars went by me before a truck began to slow
+lyrics: A farmer in a feed cap with a face I won't forget
+[section chorus]
+bars: 8
+lyrics: All I had was a thumb and a duffel bag
+lyrics: A pocketful of nickels and a faded flag
+lyrics: He said, where you headed? I said, wherever you're going
+lyrics: And he laughed and said, well, it's a long way, so get in
+[section verse2]
+bars: 8
+lyrics: We talked about the weather and the price of hay
+lyrics: He said he'd hauled a thousand strangers over thirty years
+lyrics: He told me which diners wouldn't water down the tea
+lyrics: And he never asked my story, and he calmed my fears
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: He let me out at Elizabethtown with a ten-dollar bill
+lyrics: Said somebody did the same for him in nineteen-sixty-two
+lyrics: I've been trying to repay it, and I always say I will
+lyrics: So if you see me stopping, well, I'm stopping just for you
+[section outro]
+bars: 8

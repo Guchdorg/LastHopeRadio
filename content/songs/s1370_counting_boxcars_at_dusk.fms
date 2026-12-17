@@ -1,0 +1,43 @@
+# counting boxcars at dusk: est 3:30
+id: s1370_counting_boxcars_at_dusk
+title: Counting Boxcars at Dusk
+artist: a172_teddy_larkin
+year: 1991
+genre: soft_rock
+mood: peaceful, melancholy
+energy: 2
+tod: evening
+weather: any
+season: summer
+phase: any
+themes: memory, road, home
+vocal: m
+source: library
+bpm: 82
+style: late-80s soft rock, glossy keyboards, saxophone fills, gentle drum machine and drums, earnest male tenor, late-80s soft rock, glossy keyboards, saxophone fills, soft drum machine, gentle male vocal
+seed: 68026
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Waiting at the crossing in my father's truck
+lyrics: Counting every boxcar, hoping for luck
+lyrics: Seventy-two, then an engine's cry
+lyrics: Dad says, "Son, let the whole world by"
+[section chorus]
+bars: 8
+lyrics: Counting boxcars, counting years
+lyrics: Slow as the dusk and the summer tears
+lyrics: Everything passes if you wait right here
+lyrics: Counting boxcars, never fear
+[section verse2 < verse]
+lyrics: Now I'm the one with a child beside
+lyrics: And I'm counting aloud, a familiar beat
+lyrics: She says, "Daddy, can we count them twice?"
+lyrics: And I say, "Yes, and the stars will suffice"
+[section solo]
+bars: 24
+[section outro]
+bars: 4

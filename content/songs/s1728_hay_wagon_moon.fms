@@ -1,0 +1,48 @@
+# hay wagon moon: batch B16
+id: s1728_hay_wagon_moon
+title: Hay Wagon Moon
+artist: a012_the_prewitt_brothers
+year: 1966
+genre: country
+mood: peaceful, hopeful
+energy: 2
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: family, nature, home
+vocal: group
+source: library
+bpm: 112
+style: gentle country shuffle, mid 1960s, tight brother harmonies, acoustic guitars, upright bass
+seed: 50280
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:51
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Last bale loaded as the sun goes down
+lyrics: Daddy clucks the team toward home
+lyrics: Mother's calling from the kitchen window
+lyrics: Stars come out as the horses roam
+[section chorus]
+bars: 8
+lyrics: Roll on, hay wagon moon
+lyrics: Orange over the barn
+lyrics: Roll on, hay wagon moon
+lyrics: Carry us home from the farm
+[section verse2 < verse]
+lyrics: Little brother's sleeping on the straw
+lyrics: Big brother hums a tune
+lyrics: Corn shocks standing in the stubble
+lyrics: Cricket song beneath the moon
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Every harvest ends the same way
+lyrics: With supper waiting at the end of the day
+[section outro]
+bars: 4

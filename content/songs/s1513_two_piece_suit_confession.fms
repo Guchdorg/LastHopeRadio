@@ -1,0 +1,50 @@
+# two-piece suit confession: batch B10
+id: s1513_two_piece_suit_confession
+title: Two-Piece Suit Confession
+artist: a219_the_cufflink_syndicate
+year: 1987
+genre: soul_rnb
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: any
+season: summer
+phase: any
+themes: love, humor
+vocal: group
+source: library
+bpm: 112
+style: 1980s Minneapolis synth-funk, drum machine, synth stabs, slap bass, swaggering male frontman, group shouts, strutting groove
+seed: 65670
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pressed my pants and shined my shoes
+lyrics: Cufflinks glinting in the light
+lyrics: Got a confession, baby, listen
+lyrics: I can't dance, but I look right
+[section chorus]
+bars: 8
+lyrics: Two-piece suit confession
+lyrics: Yeah, I'm all dressed up
+lyrics: Two-piece suit confession
+lyrics: Can't dance, but I'm in love
+[section verse2 < verse]
+lyrics: Your sister says I move like a door
+lyrics: Your brother says I'm a clown
+lyrics: But when I hold you in the dark
+lyrics: I never let you down
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Take my hand, don't look at my feet
+lyrics: Follow the beat of my heart
+lyrics: I'll sweat through every seam
+lyrics: Just to make a start
+[section outro]
+bars: 8

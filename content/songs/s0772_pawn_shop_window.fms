@@ -1,0 +1,44 @@
+# pawn shop window: batch V
+id: s0772_pawn_shop_window
+title: Pawn Shop Window
+artist: a111_willie_lee_brandt
+year: 1976
+genre: blues
+mood: melancholy, wry
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: loss, memory
+vocal: m
+bpm: 80
+style: texas blues, stinging electric guitar, horn section, rolling drums, soulful male vocal, 1970s, slow and smoky
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82196
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: There's a guitar in the pawn shop window, looks like mine
+lyrics: Same scratch on the neck, same old sign
+lyrics: I hocked it for the rent in the middle of June
+lyrics: Now it hangs there singing a lonesome tune
+[section chorus]
+bars: 8
+lyrics: Pawn shop window, don't you cry
+lyrics: Pawn shop window, I'll be by
+lyrics: When the money comes, I'll take it back
+lyrics: Pawn shop window, don't go black
+[section verse2 < verse]
+lyrics: I stop there every night on my way back home
+lyrics: And I look at those six strings, and I'm all alone
+lyrics: The man inside just nods like he understands
+lyrics: Pawn shop window, in my hands
+[section solo]
+bars: 12
+[section outro]
+bars: 4

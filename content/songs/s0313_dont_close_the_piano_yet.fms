@@ -1,0 +1,45 @@
+# don't close the piano yet: est 2:58
+id: s0313_dont_close_the_piano_yet
+title: Don't Close the Piano Yet
+artist: a133_dolores_quince
+year: 1969
+genre: jazz_lounge
+mood: tender, melancholy
+energy: 1
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, memory
+vocal: f
+source: library
+bpm: 70
+style: torchy jazz vocal, muted trumpet, piano, upright bass, soft drums, warm female voice, 1960s late-night jazz lounge ballad, soft piano trio, brushed drums, upright bass, muted trumpet, smoky intimate female vocal
+seed: 11692
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: The chairs are on the tables and the bartender's gone
+lyrics: There's one old couple dancing to the very last song
+lyrics: The pianist is tired and he's reaching for his hat
+lyrics: But they're not done yet, and that is that
+[section chorus]
+bars: 8
+lyrics: Don't close the piano yet
+lyrics: One more slow one, don't forget
+lyrics: Don't close the piano yet
+lyrics: They're still dancing, and the night's not set
+[section verse2 < verse]
+lyrics: He holds her like the first time in an old dance hall
+lyrics: She rests her head upon his shoulder, that's all
+lyrics: The waiter turns the lights down to a low blue glow
+lyrics: And lets them have the floor, and lets them go slow
+[section bridge]
+bars: 4
+lyrics: Play it soft, play it low
+lyrics: For the ones with nowhere to go
+[section intro]
+bars: 4
+[section outro]
+bars: 4

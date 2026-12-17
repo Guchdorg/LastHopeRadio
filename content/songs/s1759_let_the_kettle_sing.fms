@@ -1,0 +1,48 @@
+# let the kettle sing: batch B16
+id: s1759_let_the_kettle_sing
+title: Let the Kettle Sing
+artist: a183_clarence_dupree
+year: 1967
+genre: soul_rnb
+mood: hopeful, upbeat
+energy: 3
+tod: morning
+weather: any
+season: winter
+phase: any
+themes: home, love, hope
+vocal: m
+source: library
+bpm: 106
+style: 1960s Memphis soul, punchy horn section, tight bass, organ, passionate male tenor, mid-tempo
+seed: 9954
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Morning on the stove and the kettle's on
+lyrics: Steam is rising up in the cold
+lyrics: Baby's in the doorway in her robe
+lyrics: Smile that never gets old
+[section chorus]
+bars: 8
+lyrics: Let the kettle sing, sing, sing
+lyrics: Let the morning bring what it brings
+lyrics: Let the kettle sing, sing, sing
+lyrics: Love is a beautiful thing
+[section verse2 < verse]
+lyrics: Toast is burning and the radio's low
+lyrics: Horns are warming up outside
+lyrics: Grab my hand and let's go round
+lyrics: Kitchen's where we feel alive
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Nothing in the world to prove
+lyrics: Just a little love and a groove
+[section outro]
+bars: 4

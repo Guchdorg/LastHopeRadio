@@ -1,0 +1,49 @@
+# dial tone heart: est 2:56
+id: s0156_dial_tone_heart
+title: Dial Tone Heart
+artist: a084_toni_rae_pickett
+year: 1990
+genre: soul_rnb
+mood: wry, hopeful
+energy: 4
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: love, humor
+vocal: f
+source: library
+bpm: 98
+style: 1990s contemporary rhythm and blues, synth bass, programmed new jack swing beat, lush keys, layered smooth female vocal, polished late-night groove
+seed: 15611
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I've got a pocket full of quarters at the corner store phone
+lyrics: dialed your number twice and I hung up alone
+lyrics: cord is twisted tight around my nervous hand
+lyrics: practicing the words that I hope you understand
+[section verse2 < verse]
+lyrics: Cars slide past in the neon and the rain
+lyrics: and a stranger tips his hat like he knows my pain
+lyrics: I'm leaning on the glass and I'm thinking of your smile
+lyrics: I'll be brave in a minute, just a little while
+[section chorus]
+bars: 8
+lyrics: Dial tone heart, beating in my ear
+lyrics: dial tone heart, will you answer, dear
+lyrics: I've got one more quarter and a whole lot to say
+lyrics: dial tone heart, don't hang up on me today
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Ring, ring, ring, ring
+lyrics: is that you, is that you
+lyrics: ring, ring, ring, ring
+lyrics: say my name, I'll come through
+[section outro]
+bars: 4

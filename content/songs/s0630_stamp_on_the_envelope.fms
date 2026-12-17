@@ -1,0 +1,49 @@
+id: s0630_stamp_on_the_envelope
+title: Stamp on the Envelope
+artist: a003_the_mason_street_crew
+year: 1990
+genre: hiphop
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: any
+season: spring
+phase: any
+themes: friends, love, hope
+vocal: group
+source: library
+bpm: 98
+seed: 60006
+style: boom-bap hip hop, dusty drum breaks, warm bass, confident group raps trading verses, late 80s production, friendly and bouncy
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:06
+
+[section intro]
+bars: 12
+[section verse]
+bars: 12
+lyrics: Walked to the box with a letter in my hand
+lyrics: Three pages front and back
+lyrics: tried to make it grand
+lyrics: Said I'm sorry for the quiet
+lyrics: said I missed the crew
+lyrics: Licked the stamp and prayed
+lyrics: that it would get to you
+[section chorus]
+bars: 8
+lyrics: Stamp on the envelope, hope on the line
+lyrics: Words on a page crossing town in time
+lyrics: Stamp on the envelope, hope on the line
+lyrics: Open up the mailbox, let the sunshine shine
+[section verse2 < verse]
+lyrics: Three days later, you know the mailman came
+lyrics: Blue paper, my name
+lyrics: the handwriting the same
+lyrics: Said I'm sorry too, come around Sunday
+lyrics: We'll fix up the stoop like a brand new day
+[section bridge]
+bars: 8
+lyrics: Mail it, mail it, don't you wait
+lyrics: Better early than too late
+[section outro]
+bars: 12

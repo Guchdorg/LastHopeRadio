@@ -1,0 +1,50 @@
+# pay phone heartbeat: batch B10
+id: s1499_pay_phone_heartbeat
+title: Pay Phone Heartbeat
+artist: a066_neon_carousel
+year: 1985
+genre: pop80s
+mood: tense, upbeat
+energy: 4
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: love, night
+vocal: group
+source: library
+bpm: 126
+style: 1980s upbeat synth-pop, sparkling keyboards, gated drums, funky bass, bright group vocals, punchy and danceable
+seed: 44283
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:03
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Quarter in the slot, dial tone hums
+lyrics: Seven digits on my hand
+lyrics: Heart is racing in my chest
+lyrics: Busy signal, hold on, stand
+[section chorus]
+bars: 8
+lyrics: Pay phone heartbeat
+lyrics: Ring, ring, pick it up
+lyrics: Pay phone heartbeat
+lyrics: Don't hang up
+[section verse2 < verse]
+lyrics: Wrote your number in the dust
+lyrics: On the back of a movie stub
+lyrics: If you answer, I will freeze
+lyrics: If you don't, I will rub
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Static in the line, counting down
+lyrics: Seven rings, then someone breathes
+lyrics: Hello, hello, is that you
+lyrics: I can't believe
+[section outro]
+bars: 4

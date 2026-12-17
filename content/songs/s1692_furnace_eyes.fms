@@ -1,0 +1,50 @@
+# furnace eyes: batch B15
+id: s1692_furnace_eyes
+title: Furnace Eyes
+artist: a027_tin_cathedral
+year: 1976
+genre: classic_rock
+mood: tense, defiant
+energy: 5
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, night
+vocal: group
+bpm: 150
+style: heavy 1970s hard rock, thick riffs, thundering drums, wailing guitar solo, powerful group vocals
+seed: 51844
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:52
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Midnight at the open hearth
+lyrics: Orange glow on every face
+lyrics: Boots on iron, sweat on earth
+lyrics: Steel is what we trade for grace
+[section chorus]
+bars: 12
+lyrics: Furnace eyes, furnace eyes
+lyrics: Burning through the dark
+lyrics: Furnace eyes, furnace eyes
+lyrics: Lighting up the park
+[section verse2 < verse]
+lyrics: Foreman checks the molten flow
+lyrics: Whistle cuts the night
+lyrics: Every man knows what to know
+lyrics: And keeps the line in sight
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Pour it, pour it, pour it down
+lyrics: Heavy as the world
+lyrics: Pour it, pour it, pour it down
+lyrics: Till the morning hurled
+[section outro]
+bars: 4

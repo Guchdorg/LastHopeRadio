@@ -1,0 +1,49 @@
+# photocopy of a summer: batch B13
+id: s1626_photocopy_of_a_summer
+title: Photocopy of a Summer
+artist: a187_gristmill
+year: 1992
+genre: alt_rock
+mood: melancholy, wry
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: memory, friends, small_town
+vocal: group
+source: library
+bpm: 124
+style: early 1990s college alt rock, jangly distorted guitars, loud-quiet dynamics, shouted male vocal, rough lo-fi production, fuzzy nostalgia
+seed: 41626
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+# est 2:50
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Thumbtacked to my dorm room wall
+lyrics: A page from last July
+lyrics: Everybody squinting
+lyrics: At a faded, flat blue sky
+[section chorus]
+bars: 8
+lyrics: Photocopy of a summer
+lyrics: A little blurred and gray
+lyrics: Photocopy of a summer
+lyrics: Fading anyway
+[section verse2 < verse]
+lyrics: You can see the lake behind us
+lyrics: Where we jumped in the rain
+lyrics: You can't see the way it felt
+lyrics: Or the summer's cold refrain
+[section solo]
+bars: 24
+[section verse3 < verse]
+lyrics: Someone left the toner running
+lyrics: Smudged the edge of town
+lyrics: Still I keep it on the wall
+lyrics: Where the light comes down
+[section outro]
+bars: 4

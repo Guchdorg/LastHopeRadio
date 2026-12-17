@@ -1,0 +1,248 @@
+# Last Hope Radio: song intros, batch B13
+
+@intro_s1601_01
+#: category=intro for_song=s1601_rhinestone_ashtray
+Lyle Stamper croons about a rhinestone ashtray.
+It's sad and sparkly, which is a hard combination.
+I respect that.
+
+@intro_s1602_01
+#: category=intro for_song=s1602_truck_stop_valentine
+The Shady Grove Gamblers have Truck Stop Valentine.
+It was written over pie and bad coffee.
+Romance is where you find it, apparently.
+
+@intro_s1603_01
+#: category=intro for_song=s1603_hand_me_down_boots
+Dee Dee Calhoun is wearing Hand-Me-Down Boots.
+They came from her big sister and were too big at first.
+Now they fit, and that's a whole philosophy.
+
+@intro_s1604_01
+#: category=intro for_song=s1604_the_long_way_past_your_door
+Rhonda Faye Whitlow sings The Long Way Past Your Door.
+We have all driven that route once.
+Some of us still know every pothole on it.
+
+@intro_s1605_01
+#: category=intro for_song=s1605_tobacco_barn_lullaby
+Ginny Lou Hatcher sings Tobacco Barn Lullaby.
+Her granddaddy hung leaves in that barn every August.
+That sweet smell never quite leaves a person.
+
+@intro_s1606_01
+#: category=intro for_song=s1606_kitchen_table_preacher
+Callie Marsh gives us Kitchen Table Preacher.
+In my case, the preacher was my mother.
+She had opinions about eggs, too.
+
+@intro_s1607_01
+#: category=intro for_song=s1607_gravel_pit_holiday
+Rex Halvorsen throws a party at the Gravel Pit Holiday.
+Nobody brought a swimsuit.
+Everybody got in the water anyway.
+
+@intro_s1608_01
+#: category=intro for_song=s1608_dime_store_thunder
+Johnny Vandergriff has some dime store thunder for you.
+Turn it up, but not past the neighbors.
+The neighbors can hear it anyway.
+
+@intro_s1609_01
+#: category=intro for_song=s1609_the_clockmaker_s_weather
+Tin Cathedral wrote The Clockmaker's Weather.
+It runs seven minutes on the record.
+We trimmed it a little, to keep the clockmaker honest.
+
+@intro_s1610_01
+#: category=intro for_song=s1610_paper_sun_revival
+Velvet Hammer Union and the Paper Sun Revival.
+I'm told there was a tent and a lot of tambourines.
+I wasn't there. I was at school.
+
+@intro_s1611_01
+#: category=intro for_song=s1611_twelve_strings_and_a_borrowed_van
+Sundown Parade, with Twelve Strings and a Borrowed Van.
+Somebody's uncle never got that van back.
+Here's hoping the music was worth it.
+
+@intro_s1612_01
+#: category=intro for_song=s1612_hammer_sky
+Wolf Hollow, with Hammer Sky.
+That is an actual forecast for tonight.
+Please keep your amps off the porch.
+
+@intro_s1613_01
+#: category=intro for_song=s1613_hickory_smoke_almanac
+Two Rivers Ramblers consult a hickory smoke almanac.
+It says the winter will be long.
+It said that last year too.
+
+@intro_s1614_01
+#: category=intro for_song=s1614_coal_dust_on_the_hymnal
+Hollis Greer brings us coal dust on the hymnal.
+It is a quiet song.
+Take your hat off if you have one.
+
+@intro_s1615_01
+#: category=intro for_song=s1615_wash_day_round
+The Sparrow Hill Singers sing a wash day round.
+It's a work song with soap in it.
+Please do not try this with the whites.
+
+@intro_s1616_01
+#: category=intro for_song=s1616_moon_in_the_rain_barrel
+Margaret Quill found the moon in the rain barrel.
+She sings about it softly.
+Don't stir the water. You might scare it.
+
+@intro_s1617_01
+#: category=intro for_song=s1617_postmark_weather
+Sheila Navarro wrote Postmark Weather.
+It's about a letter that took three weeks to arrive.
+I'd forgotten how long that used to take.
+
+@intro_s1618_01
+#: category=intro for_song=s1618_houseboat_weekend
+Evening Harbor takes a houseboat weekend.
+I assume there is a lake and a cooler involved.
+There always is.
+
+@intro_s1619_01
+#: category=intro for_song=s1619_blue_mug_chipped_mug
+Lindsey and Mark Aldridge, with Blue Mug, Chipped Mug.
+It's the most romantic thing I can think of.
+Don't tell anyone I said that.
+
+@intro_s1620_01
+#: category=intro for_song=s1620_letter_to_the_man_i_ll_be
+Carter Lowell writes a Letter to the Man I'll Be.
+He's probably read it by now.
+I'd like to know if the old guy wrote back.
+
+@intro_s1621_01
+#: category=intro for_song=s1621_spin_cycle_neon
+Glass Metro, with Spin Cycle Neon.
+Late-night laundry is underrated.
+The dryers are warm and nobody judges your socks.
+
+@intro_s1622_01
+#: category=intro for_song=s1622_food_court_pennies
+Crystal Avenue sings Food Court Pennies.
+It's about wishes in a mall fountain.
+Mostly pennies, I think.
+I once wished for a bicycle. I got socks.
+
+@intro_s1623_01
+#: category=intro for_song=s1623_bubblegum_telegram
+Pastel Riot sends a bubblegum telegram.
+It has chewy lyrics.
+I can't stop humming it, and it is stuck.
+
+@intro_s1624_01
+#: category=intro for_song=s1624_dishwater_anthem
+Fuzzbucket have a Dishwater Anthem.
+It was written during an actual dish shift.
+The soap suds are still on the tape.
+
+@intro_s1625_01
+#: category=intro for_song=s1625_cinderblock_lullaby
+Gravel Saint, with Cinderblock Lullaby.
+It's loud, but the title says lullaby, so it's loud and sleepy.
+That's my favorite combination.
+
+@intro_s1626_01
+#: category=intro for_song=s1626_photocopy_of_a_summer
+Gristmill, with Photocopy of a Summer.
+The photocopy came out a little gray.
+That's how memory works, if you think about it.
+
+@intro_s1627_01
+#: category=intro for_song=s1627_punch_clock_prayer
+Jack Loomis and the Night Shift have a punch clock prayer.
+Mine would be short. Please let the coffee be hot.
+That's pretty much it.
+
+@intro_s1628_01
+#: category=intro for_song=s1628_grain_elevator_moon
+Blue Collar Sky, with Grain Elevator Moon.
+If you've seen one in October, you know.
+It looks like a lighthouse for farmers.
+
+@intro_s1629_01
+#: category=intro for_song=s1629_water_tower_promise
+Prairie Fire Highway swears a Water Tower Promise.
+Both sets of initials are up there in paint.
+Paint outlasts most things, as it turns out.
+
+@intro_s1630_01
+#: category=intro for_song=s1630_mule_don_t_know_it_s_monday
+Big Eddie Moss says the Mule Don't Know It's Monday.
+Lucky mule.
+I always know, and it ruins the whole morning.
+
+@intro_s1631_01
+#: category=intro for_song=s1631_cold_coffee_boulevard
+Slim Harlan Poole walks down Cold Coffee Boulevard.
+It's a rough street.
+The cups are always half empty.
+
+@intro_s1632_01
+#: category=intro for_song=s1632_sorghum_time_in_the_hollow
+Laurel Fork Mountain Band, with Sorghum Time in the Hollow.
+If you've never tasted fresh sorghum, I'm sorry.
+You've been missing something sticky and good.
+
+@intro_s1633_01
+#: category=intro for_song=s1633_whippoorwill_telegram
+Dwight Ellard has a whippoorwill telegram.
+The bird delivers it at dusk.
+He's never once been late.
+
+@intro_s1634_01
+#: category=intro for_song=s1634_calculator_romance
+Digital Zoo and Calculator Romance.
+It's about a girl made of numbers.
+I relate. I also have a calculator watch.
+
+@intro_s1635_01
+#: category=intro for_song=s1635_streetlamp_semaphore
+Cold Fountain, with Streetlamp Semaphore.
+It's a signal song for a very foggy night.
+I'm not sure who is signaling whom.
+
+@intro_s1636_01
+#: category=intro for_song=s1636_biscuits_and_second_chances
+Walter and Ruthie Gaines, with Biscuits and Second Chances.
+They are both on the menu.
+I'd like one of each, with butter.
+
+@intro_s1637_01
+#: category=intro for_song=s1637_borrowed_cologne
+Rory Whitlock, with Borrowed Cologne.
+We've all borrowed our dad's cologne once.
+It was a lot, and we regretted it.
+
+@intro_s1638_01
+#: category=intro for_song=s1638_garden_hose_bossa
+Glen Ames Ensemble, with Garden Hose Bossa.
+There's no singing. Just a vibraphone watering the tomatoes.
+Good plants, those. Very patient.
+
+@intro_s1639_01
+#: category=intro for_song=s1639_eleven_forty_trolley
+The Harlan Beaumont Trio, with Eleven-Forty Trolley.
+It's a quiet one.
+Pretend you've missed the late bus and enjoy it.
+
+@intro_s1640_01
+#: category=intro for_song=s1640_table_for_one_at_nine
+The Corner Table Quartet reserved a table for one at nine.
+It has a candle and a small view.
+I've eaten there.
+
+@intro_s1641_01
+#: category=intro for_song=s1641_lunch_line_legend
+Kid Cumberland, with Lunch Line Legend.
+He's rapping about a cafeteria.
+It's a rough crowd. The tater tots are at stake.

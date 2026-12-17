@@ -1,0 +1,54 @@
+# fiddle contest at rough river: batch N song
+# est 3:00
+id: s0445_fiddle_contest_at_rough_river
+title: Fiddle Contest at Rough River
+artist: a123_hickory_bend_string_band
+year: 1988
+genre: bluegrass
+mood: upbeat, defiant
+energy: 5
+tod: day, evening
+weather: any
+season: summer
+phase: any
+themes: humor, river, friends
+vocal: group
+source: library
+bpm: 160
+style: fast late-80s bluegrass, roaring banjo, sawing fiddle, flat-picked guitar, mandolin, dobro, upright bass, lively male group vocals
+seed: 44537
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 24
+lyrics: Old Man Hargis has won it nine years running now
+lyrics: he's got a bow like a razor and a smile like a plow
+lyrics: but a girl from Sulphur Creek has walked up to the stage
+lyrics: she's twelve years old and holding her fiddle like a sage
+[section chorus]
+bars: 8
+lyrics: Rosin up your bow, fiddle down by the river
+lyrics: rosin up your bow, make the whole crowd shiver
+lyrics: the best man wins, or the best girl, they say
+lyrics: fiddle contest at Rough River, and it's judgment day
+[section verse2]
+bars: 24
+lyrics: Old Hargis tears into a tune that makes the dancers fly
+lyrics: the girl just waits and watches and she doesn't bat an eye
+lyrics: then she lifts her bow and plays the same, but twice as fast
+lyrics: and a hush falls over everyone, and the winner's cast
+[section solo]
+bars: 8
+[section verse3]
+bars: 24
+lyrics: She took the ribbon and the cash
+lyrics: and she took old Hargis' hand
+lyrics: he said, I've been waiting twenty
+lyrics: years for someone in this land
+lyrics: who could play it like I wanted, and here's my crown for you
+lyrics: and he played one more with her,
+lyrics: and the whole crowd cheered, too
+[section outro]
+bars: 4

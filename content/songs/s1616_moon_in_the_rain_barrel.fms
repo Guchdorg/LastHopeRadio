@@ -1,0 +1,53 @@
+# moon in the rain barrel: batch B13
+id: s1616_moon_in_the_rain_barrel
+title: Moon in the Rain Barrel
+artist: a058_margaret_quill
+year: 1968
+genre: folk
+mood: peaceful, tender
+energy: 1
+tod: night
+weather: rain
+season: spring
+phase: any
+themes: nature, night, rain
+vocal: f
+source: library
+bpm: 76
+style: late 1960s early folk revival, acoustic guitar, dulcimer, pure clear female soprano vocal, very quiet and sparse, hushed night feel
+seed: 41616
+form: intro verse chorus verse2 chorus bridge verse3 chorus outro
+# est 3:22
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rain's been falling since the dusk
+lyrics: On the tin roof overhead
+lyrics: The barrel at the corner brims
+lyrics: Like a silver cup instead
+[section chorus]
+bars: 8
+lyrics: There's a moon in the rain barrel
+lyrics: Floating small and bright
+lyrics: There's a moon in the rain barrel
+lyrics: Keeping watch tonight
+[section verse2 < verse]
+lyrics: A ripple from a falling drop
+lyrics: Breaks it into pieces
+lyrics: Then it gathers whole again
+lyrics: And the silver never ceases
+[section bridge]
+bars: 8
+lyrics: Everything we lose by morning
+lyrics: Finds its way back in the dark
+lyrics: Like the moon inside a bucket
+lyrics: Like a lamp inside a spark
+[section verse3 < verse]
+lyrics: So I'll leave the lid off the barrel
+lyrics: And I'll sleep with the window wide
+lyrics: And the moon can have the whole night
+lyrics: With the rain on the other side
+[section outro]
+bars: 4

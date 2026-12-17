@@ -1,0 +1,50 @@
+# cellar door fuzz: batch B10
+id: s1486_cellar_door_fuzz
+title: Cellar Door Fuzz
+artist: a033_mad_tuesday
+year: 1968
+genre: classic_rock
+mood: defiant, upbeat
+energy: 5
+tod: night
+weather: any
+season: summer
+phase: any
+themes: freedom, friends
+vocal: group
+source: library
+bpm: 146
+style: 1960s garage rock, fuzz guitar, rattling tambourine, raw drums, shouted male group vocals, fast and sloppy
+seed: 53840
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:04
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: Down the steps, the cellar's hot
+lyrics: Amps are humming, wires tangled
+lyrics: Four of us and a borrowed drum
+lyrics: Mom's upstairs, we're making noise
+[section chorus]
+bars: 8
+lyrics: Turn it up, turn it up
+lyrics: Shake the dust off the shelves
+lyrics: Turn it up, turn it up
+lyrics: We'll play till the walls cave in
+[section verse2 < verse]
+lyrics: Neighbor knocks, we turn it more
+lyrics: Pickle jars rattle on the rack
+lyrics: First gig is Friday at the rink
+lyrics: We don't know a single chord
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Yeah, we're loud, we're not so good
+lyrics: But we mean it every night
+lyrics: One day they'll hear us far away
+lyrics: Right now, just the cellar light
+[section outro]
+bars: 4

@@ -1,0 +1,862 @@
+# Last Hope Radio: song intros, batch W part 1
+
+@intro_s0005_w1_01
+#: category=intro for_song=s0005_dry_fork_shuffle
+Wade Pruitt and the Dry Fork Boys, with Dry Fork Shuffle.
+Somebody's boots are about to wear a hole in a floor. Might as well be yours, in the kitchen.
+
+@intro_s0008_w1_01
+#: category=intro for_song=s0008_two_rooms_and_a_porch
+Two rooms and a porch. That's a whole house, if you're honest about it.
+Birdie and Roy Lyle, with Two Rooms and a Porch.
+
+@intro_s0010_w1_01
+#: category=intro for_song=s0010_late_for_nothing
+Ray Don Whitlow is in no hurry, and today I'm borrowing that.
+This is Late for Nothing.
+
+@intro_s0012_w1_01
+#: category=intro for_song=s0012_tobacco_barn_summer
+Hot barns, long rows, and a lot of brothers.
+The Prewitt Brothers, Tobacco Barn Summer.
+
+@intro_s0015_w1_01
+#: category=intro for_song=s0015_cold_spring_water
+I wash my hands before I touch this record. I'm not joking.
+Cold Spring Water, by The Lonesome Pike Ramblers.
+
+@intro_s0016_w1_01
+#: category=intro for_song=s0016_back_road_home tod=evening
+It's getting toward evening, and this one is about finding the road home.
+Gentry Vance, Back Road Home.
+
+@intro_s0018_w1_01
+#: category=intro for_song=s0018_wind_out_of_wyoming
+Here's a big, windy one for anybody feeling a little boxed in.
+Wind Out of Wyoming, Silver Spur Express.
+
+@intro_s0020_w1_01
+#: category=intro for_song=s0020_ferryman_s_daughter tod=evening
+Jimmy Ray Stallworth, Ferryman's Daughter.
+Pour something warm for this one. It's a slow river kind of song.
+
+@intro_s0021_w1_01
+#: category=intro for_song=s0021_sunday_hat
+My aunt would have put on her best hat for this.
+The Calloway Sisters, with Sunday Hat.
+
+@intro_s0023_w1_01
+#: category=intro for_song=s0023_gravel_road_anthem power=off
+Big Doug is humming along nicely, so Painted Gate gets the next slot.
+This is Gravel Road Anthem.
+
+@intro_s0025_w1_01
+#: category=intro for_song=s0025_dust_on_the_dashboard
+Dust on the Dashboard, Ray Don Whitlow.
+I haven't cleaned my car's dashboard since June. Nobody's judging.
+
+@intro_s0027_w1_01
+#: category=intro for_song=s0027_dance_hall_saturday tod=evening
+A Saturday night dance, from Dub Garrison.
+Dance Hall Saturday. Find a partner or a broom. I won't tell.
+
+@intro_s0028_w1_01
+#: category=intro for_song=s0028_long_distance_collect
+Callie Marsh sings about a phone call, which I miss more than I expected.
+Long Distance Collect.
+
+@intro_s0029_w1_01
+#: category=intro for_song=s0029_plant_it_anyway
+Nell Bramlett says plant it anyway.
+I've got a coffee can and one very optimistic bean. This is Plant It Anyway.
+
+@intro_s0031_w1_01
+#: category=intro for_song=s0031_feed_store_waltz
+Roscoe and Alma Teague, Feed Store Waltz.
+Three-quarter time. Please waltz carefully near the generator.
+
+@intro_s0032_w1_01
+#: category=intro for_song=s0032_mist_on_the_mountain tod=morning
+Early light, a little fog, and the Laurel Fork Mountain Band.
+Mist on the Mountain.
+
+@intro_s0035_w1_01
+#: category=intro for_song=s0035_hand_me_down_banjo
+Ivy Dean Mullins plays a banjo somebody handed down.
+I wish I had one of those. Hand-Me-Down Banjo.
+
+@intro_s0036_w1_01
+#: category=intro for_song=s0036_beat_the_dark_home tod=evening
+Get inside before dark. That's good advice and also this song.
+Beat the Dark Home, Rocky Branch Express.
+
+@intro_s0038_w1_01
+#: category=intro for_song=s0038_stack_the_wood_high
+Stack the Wood High, by Ivy Dean Mullins.
+I'm not a woodpile guy, but I respect the effort.
+
+@intro_s0039_w1_01
+#: category=intro for_song=s0039_fair_grounds_friday
+Rust County Line, Fair Grounds Friday.
+Fried dough, loud guitars, and a stranger's hand on your shoulder. I do miss it.
+
+@intro_s0041_w1_01
+#: category=intro for_song=s0041_pawnshop_guitar
+Everybody has a guitar story, and this is Johnny Vandergriff's. Somebody sold it, somebody bought it, and now it gets to tell the tale.
+Pawnshop Guitar.
+
+@intro_s0043_w1_01
+#: category=intro for_song=s0043_clocktower_honey tod=night
+Velvet Hammer Union, with Clocktower Honey.
+It's a late one. Keep the volume low and the curtains shut.
+
+@intro_s0044_w1_01
+#: category=intro for_song=s0044_second_shift_heroes
+Dirk Maloney sings for everyone who ever punched a clock.
+Second Shift Heroes.
+
+@intro_s0045_w1_01
+#: category=intro for_song=s0045_porch_light tod=night
+Somebody left the light on for you. Highway Sparrow, Porch Light.
+Mine's on too. Just a lamp.
+
+@intro_s0047_w1_01
+#: category=intro for_song=s0047_alibi_number_nine
+Alibi Number Nine is Gideon Flatt, and I will be air guitaring. Alone.
+Please don't picture it.
+
+@intro_s0048_w1_01
+#: category=intro for_song=s0048_hand_me_down_thunder
+Gideon Flatt, Hand Me Down Thunder.
+Some things get passed along, like a family quarrel or a good record.
+
+@intro_s0050_w1_01
+#: category=intro for_song=s0050_seven_chairs
+Lena Strickland is setting the table for Seven Chairs.
+I only have one chair, but I'm counting listeners.
+
+@intro_s0051_w1_01
+#: category=intro for_song=s0051_barefoot_on_the_gravel
+Take your shoes off for this one.
+Lena Strickland, Barefoot on the Gravel. Watch your step. Honestly, watch it.
+
+@intro_s0052_w1_01
+#: category=intro for_song=s0052_saturday_matinee_girl
+The Ohio Fuse, Saturday Matinee Girl.
+I once sat through a double feature for a girl who wasn't even there. No regrets.
+
+@intro_s0054_w1_01
+#: category=intro for_song=s0054_where_the_creek_bends
+Sundown Parade has a quiet spot by the water for you.
+Where the Creek Bends.
+
+@intro_s0055_w1_01
+#: category=intro for_song=s0055_walking_home_from_the_garage
+Rex Halvorsen's car broke down, and he's walking home.
+Walking Home from the Garage. I've been there, in sandals.
+
+@intro_s0057_w1_01
+#: category=intro for_song=s0057_lemonade_hours
+It's Lemonade Hours with Burnt Orange Sky.
+I only have water, but pretend it's got a lemon in it.
+
+@intro_s0058_w1_01
+#: category=intro for_song=s0058_hammer_down_hollow power=off
+Wolf Hollow, Hammer Down Hollow.
+Big Doug is running steady, so I feel brave. Briefly. Let's go.
+
+@intro_s0060_w1_01
+#: category=intro for_song=s0060_rain_on_the_tour_bus_roof tod=night
+Rain on the roof, a long way from anywhere. Johnny Vandergriff, Rain on the Tour Bus Roof.
+It's a lonely sound. It's also kind of nice.
+
+@intro_s0063_w1_01
+#: category=intro for_song=s0063_dust_and_dandelions
+Dakota Fenn knows how cold a place can get.
+Dust and Dandelions.
+
+@intro_s0064_w1_01
+#: category=intro for_song=s0064_yellow_window tod=evening
+I can see one lit window from the roof, and it's not mine.
+That's what Maggie Delaney is singing about in Yellow Window.
+
+@intro_s0065_w1_01
+#: category=intro for_song=s0065_eighteen_and_out_the_door
+Maggie Delaney, Eighteen and Out the Door.
+Every kid in Irvington has that day circled in their head. I did.
+
+@intro_s0067_w1_01
+#: category=intro for_song=s0067_friday_night_payroll
+Jack Loomis and the Night Shift with Friday Night Payroll.
+I work nights too, and my pay is mostly canned peaches.
+
+@intro_s0068_w1_01
+#: category=intro for_song=s0068_combine_season
+Combine Season, Corn Belt Revival.
+The fields around here are doing their own thing this year. This is how it used to go.
+
+@intro_s0070_w1_01
+#: category=intro for_song=s0070_ohio_river_fog tod=morning
+There's fog this morning in my head, at least.
+Bluff City Drive, Ohio River Fog.
+
+@intro_s0071_w1_01
+#: category=intro for_song=s0071_last_dance_at_the_legion_hall
+Ricky Dale Hanover plays Last Dance at the Legion Hall.
+Grab whoever is nearest. If it's the cat, be gentle.
+
+@intro_s0073_w1_01
+#: category=intro for_song=s0073_second_cup_of_coffee tod=morning
+Second cup of coffee. That's the whole plan for the morning.
+Paul Delacroix has the song.
+
+@intro_s0074_w1_01
+#: category=intro for_song=s0074_orange_hour
+Evening Harbor, Orange Hour.
+The light on the roof is nice right now. It's a good time to be quiet.
+
+@intro_s0076_w1_01
+#: category=intro for_song=s0076_paper_boats
+Paper Boats, from Gentle Weather.
+I folded one once from a liner card. It sank immediately.
+
+@intro_s0077_w1_01
+#: category=intro for_song=s0077_county_fair_parking_lot tod=evening
+Tom Whitacre sings about a parking lot full of memories. County Fair Parking Lot.
+Everybody has a parking lot like that.
+
+@intro_s0078_w1_01
+#: category=intro for_song=s0078_until_the_sun_gets_here tod=night
+Annette Fairbanks has a promise for the night shift.
+Until the Sun Gets Here. Stay with me.
+
+@intro_s0081_w1_01
+#: category=intro for_song=s0081_church_picnic_weather
+Maple Street Social would like you to bring a covered dish.
+This is Church Picnic Weather.
+
+@intro_s0083_w1_01
+#: category=intro for_song=s0083_windows_down_summer
+Neal Everett, with Windows Down Summer.
+I'd roll mine down, if I had a car and a reason.
+
+@intro_s0084_w1_01
+#: category=intro for_song=s0084_letters_i_didn_t_send
+Letters I Didn't Send, Sheila Navarro.
+I have a drawer of those. We all do.
+
+@intro_s0085_w1_01
+#: category=intro for_song=s0085_two_chairs_on_the_lawn tod=evening
+Two chairs, a lawn, and the day winding down.
+Lindsey and Mark Aldridge, Two Chairs on the Lawn.
+
+@intro_s0087_w1_01
+#: category=intro for_song=s0087_mall_fountain_wishes
+Crystal Avenue, Mall Fountain Wishes.
+I threw so many pennies in a fountain once. I think the janitor and I were the only winners.
+
+@intro_s0088_w1_01
+#: category=intro for_song=s0088_clock_out_dance
+Dana Mercer, with Clock-Out Dance.
+Stand up. Shake it out. I'll wait right here.
+
+@intro_s0091_w1_01
+#: category=intro for_song=s0091_sticker_on_my_notebook
+Kimi Laurent, Sticker on My Notebook.
+I still have a notebook like that. It's got a dinosaur on it.
+
+@intro_s0093_w1_01
+#: category=intro for_song=s0093_second_wind
+Second Wind. Brent Ashworth.
+If you've run out of the first wind, we'll just borrow this one.
+
+@intro_s0094_w1_01
+#: category=intro for_song=s0094_slow_dance_in_the_kitchen tod=evening
+Slow Dance in the Kitchen, by Jordan and Vee.
+Pull the table back. Put the pot down. It's worth the minute.
+
+@intro_s0095_w1_01
+#: category=intro for_song=s0095_sun_through_the_screen_door tod=morning
+The sun is coming through a screen, somewhere. Mandy Kessler, Sun Through the Screen Door.
+Let's call it a good omen.
+
+@intro_s0096_w1_01
+#: category=intro for_song=s0096_gym_floor_confetti
+Pastel Riot, Gym Floor Confetti.
+That's a high school dance if I ever heard one. The punch was always warm.
+
+@intro_s0098_w1_01
+#: category=intro for_song=s0098_slow_down_sunrise tod=morning
+Slow Down, Sunrise, by Dana Mercer.
+I would love for the morning to take its time today, too.
+
+@intro_s0103_w1_01
+#: category=intro for_song=s0103_room_four_twelve tod=night
+Mirror Hotel, Room Four-Twelve.
+Pretend you're in a movie. Check the hallway. Okay, it's empty. Good.
+
+@intro_s0104_w1_01
+#: category=intro for_song=s0104_tape_loop_heart
+Digital Zoo, Tape Loop Heart.
+I've made a tape loop once or twice. It never ended well for the tape.
+
+@intro_s0106_w1_01
+#: category=intro for_song=s0106_bus_stop_on_bardstown_road
+Angular Sunday sings about a bus stop on Bardstown Road.
+I waited at one like it for forty minutes once. Worth it.
+
+@intro_s0107_w1_01
+#: category=intro for_song=s0107_paper_cut_summer
+Mara Vesper, Paper Cut Summer.
+Small cuts sting more than they should. So do summers, apparently.
+
+@intro_s0108_w1_01
+#: category=intro for_song=s0108_the_long_way_to_sleep tod=night
+Lazlo Kerr, The Long Way to Sleep.
+I took the long way too, tonight. Hello, fellow insomniacs.
+
+@intro_s0110_w1_01
+#: category=intro for_song=s0110_wren_in_the_rafters
+Wren Ashby, with Wren in the Rafters.
+If you hear a bird in your attic, say hello. It's probably nice.
+
+@intro_s0111_w1_01
+#: category=intro for_song=s0111_barn_door_hymn
+The Sparrow Hill Singers brought a barn full of voices.
+This is Barn Door Hymn.
+
+@intro_s0112_w1_01
+#: category=intro for_song=s0112_mountain_mail
+Mountain Mail, from Eli Montrose.
+I'd love a letter right now. Even one that says nothing.
+
+@intro_s0114_w1_01
+#: category=intro for_song=s0114_hardware_store_waltz tod=evening
+Dell and Josie Pardue ran a hardware store, and they'll waltz you around the aisles.
+Hardware Store Waltz.
+
+@intro_s0115_w1_01
+#: category=intro for_song=s0115_barn_raising
+Barn Raising, by Barley Moon.
+A lot of hands, no hurry, and everyone fed by dark. That's my kind of project.
+
+@intro_s0117_w1_01
+#: category=intro for_song=s0117_rain_crow_morning tod=morning
+Rain Crow Morning, Sally Rudd.
+My grandmother said a crow calling means rain. She was right more than the weather service was.
+
+@intro_s0118_w1_01
+#: category=intro for_song=s0118_letters_to_lexington
+Tobias Finch is writing from the road. Letters to Lexington.
+Mail was a wonderful invention.
+
+@intro_s0120_w1_01
+#: category=intro for_song=s0120_cold_snap_in_may tod=night
+Opal Farnsworth, Cold Snap in May.
+It's the kind of cold that surprises the flowers. A quiet, sad one.
+
+@intro_s0122_w1_01
+#: category=intro for_song=s0122_leave_the_gate_open tod=evening
+Leave the Gate Open, Hollis Greer.
+A gate left open means somebody's still coming home. That's all I'll say.
+
+@intro_s0123_w1_01
+#: category=intro for_song=s0123_carry_me_to_the_landing
+Carry Me to the Landing, from the Shiloh Road Harmonizers.
+My grandmother hummed this over the dishes. It's still the best harmony I've heard.
+
+@intro_s0125_w1_01
+#: category=intro for_song=s0125_walk_on_till_evening
+Reverend Amos Pettigrew, with Walk On Till Evening.
+No sermon today. Just the walking.
+
+@intro_s0127_w1_01
+#: category=intro for_song=s0127_lift_up_your_head_neighbor
+Faith Ann Corley, Lift Up Your Head, Neighbor.
+Consider it a polite instruction. I'm doing it too.
+
+@intro_s0128_w1_01
+#: category=intro for_song=s0128_dry_creek_blues
+Big Eddie Moss, Dry Creek Blues.
+The creek out back has been low lately. Eddie understands.
+
+@intro_s0131_w1_01
+#: category=intro for_song=s0131_floor_shaking_saturday tod=evening
+The Delta Salt Kings, Floor Shaking Saturday.
+Watch the shelves, and please be a little quiet about it.
+
+@intro_s0134_w1_01
+#: category=intro for_song=s0134_third_shift_woman tod=night
+Roxanne Teal knows the night shift. This is Third Shift Woman.
+Hi. I'm third shift too. Nice to see you.
+
+@intro_s0136_w1_01
+#: category=intro for_song=s0136_three_am_radio tod=night
+Jubal Frye, Three A.M. Radio.
+If you're up and hearing this, you and me have something in common. Neither of us has a good excuse.
+
+@intro_s0137_w1_01
+#: category=intro for_song=s0137_mamas_last_dime
+Mama Odessa Wray sings about the last dime.
+Mama's Last Dime. Eat something afterward. She'd insist.
+
+@intro_s0138_w1_01
+#: category=intro for_song=s0138_texas_line_at_midnight
+Texas Line at Midnight, Willie Lee Brandt.
+I have never been to Texas. But I'd like a map.
+
+@intro_s0139_w1_01
+#: category=intro for_song=s0139_late_train_home tod=night
+Gloria Winslow, Late Train Home.
+The last train is a kind of promise. I like trains. Even the ones I'm just imagining.
+
+@intro_s0141_w1_01
+#: category=intro for_song=s0141_sunday_linen
+Sunday Linen, The Harlan Beaumont Trio.
+Clean sheets, open windows, a slow morning. Let's have it.
+
+@intro_s0144_w1_01
+#: category=intro for_song=s0144_wise_enough_to_wait tod=evening
+Ellis Marchand, Wise Enough to Wait.
+I'm working on being wise. I'm in the waiting part.
+
+@intro_s0145_w1_01
+#: category=intro for_song=s0145_back_booth_bop tod=night
+Back Booth Bop, Sapphire Room Sextet.
+It's a smoky little room of a song. Snap your fingers quietly.
+
+@intro_s0146_w1_01
+#: category=intro for_song=s0146_saturday_paycheck
+Leon Whitfield, Saturday Paycheck.
+Payday meant a nice dinner in my house. These days it's whatever's in the pantry.
+
+@intro_s0150_w1_01
+#: category=intro for_song=s0150_slow_down_the_sunset tod=evening
+The Velvet Dials, Slow Down the Sunset.
+I tried to hold the sun up with a broom once. This is cheaper.
+
+@intro_s0152_w1_01
+#: category=intro for_song=s0152_lift_the_window tod=morning
+Bonnie Jean Foxworth sings Lift the Window.
+Go on. Open one a crack. Smell the morning.
+
+@intro_s0153_w1_01
+#: category=intro for_song=s0153_river_be_gentle
+Bonnie Jean Foxworth, River Be Gentle.
+It's a prayer for the river, and for whoever's out on it.
+
+@intro_s0154_w1_01
+#: category=intro for_song=s0154_streetlights_come_on tod=evening
+Sweet Harbor Revue, Streetlights Come On.
+I know the streetlights aren't coming on, but I can pretend. It's my radio show.
+
+@intro_s0156_w1_01
+#: category=intro for_song=s0156_dial_tone_heart
+Dial Tone Heart. Toni Rae Pickett.
+I'd give a lot to hear a dial tone right now. It was a good sound.
+
+@intro_s0157_w1_01
+#: category=intro for_song=s0157_still_the_same_old_chair
+Lamar and Denise Pryor, Still the Same Old Chair.
+Some people are comfortable in the same place for forty years. It's a beautiful thing.
+
+@intro_s0158_w1_01
+#: category=intro for_song=s0158_walk_her_home
+Deacon Rhodes, Walk Her Home.
+Somebody out there is walking somebody home tonight. I hope it's quiet.
+
+@intro_s0160_w1_01
+#: category=intro for_song=s0160_borrowed_sweater
+Paper Lanterns Burn, Borrowed Sweater.
+I never returned a sweater, either. If you're reading this, I'm sorry.
+
+@intro_s0161_w1_01
+#: category=intro for_song=s0161_loud_is_not_the_same_as_lost tod=night
+Static Orchard, Loud Is Not the Same as Lost.
+Turn it up a little, but not too much. Remember, the walls have ears.
+
+@intro_s0163_w1_01
+#: category=intro for_song=s0163_basement_birthday
+Basement Birthday, by Nora Pike.
+She recorded in a closet. I've recorded in worse places.
+
+@intro_s0165_w1_01
+#: category=intro for_song=s0165_mixtape_for_the_bus_ride tod=morning
+Hollow Cassette, Mixtape for the Bus Ride.
+I once made one that was ninety minutes long. It was all one song, twice.
+
+@intro_s0166_w1_01
+#: category=intro for_song=s0166_last_day_of_the_summer_job
+Last Day of the Summer Job, Hollow Cassette.
+I know the feeling. I was an intern. Technically I still am.
+
+@intro_s0168_w1_01
+#: category=intro for_song=s0168_honey_in_the_fog tod=morning
+Pale Antenna, Honey in the Fog.
+Slow, sweet and a little hazy. Perfect for this hour.
+
+@intro_s0170_w1_01
+#: category=intro for_song=s0170_say_it_to_my_face tod=night
+Say It to My Face, Jade Sorenson.
+I have no one to yell at but the cat, so here's Jade instead.
+
+@intro_s0171_w1_01
+#: category=intro for_song=s0171_hometown_hangover
+Hometown Hangover, by Gravel Saint.
+For everybody who ever woke up on a couch they grew up on.
+Drink some water. That goes double now.
+
+@intro_s0174_w1_01
+#: category=intro for_song=s0174_sunday_slow tod=morning
+Easy Mike Rollins, Sunday Slow.
+No place to be. A rare luxury.
+
+@intro_s0175_w1_01
+#: category=intro for_song=s0175_block_party_rules
+Block Party Rules, The Mason Street Crew.
+Rule one is to be kind to the neighbors. They're all we've got.
+
+@intro_s0177_w1_01
+#: category=intro for_song=s0177_evening_on_the_lake_road tod=evening
+Harmon Lake Orchestra, Evening on the Lake Road.
+It's a drive I'd like to take. I'll just listen.
+
+@intro_s0178_w1_01
+#: category=intro for_song=s0178_bottomland_sunrise tod=morning
+Cal Sutherland, Bottomland Sunrise.
+No words. The guitar does the talking. It's polite that way.
+
+@intro_s0179_w1_01
+#: category=intro for_song=s0179_slow_lights_over_the_valley tod=night
+Starling Keys, Slow Lights Over the Valley.
+A late one with no words. Turn the lamp low.
+
+@intro_s0181_w1_01
+#: category=intro for_song=s0181_letters_never_sent tod=night
+Sandra Whitlock at the piano, with Letters Never Sent.
+No words, which suits a letter you never sent.
+
+@intro_s0183_w1_01
+#: category=intro for_song=s0183_quiet_machinery tod=morning
+Quiet Machinery, by Starling Keys.
+It's a title I understand. Mine hums, too, and sometimes it's the generator.
+
+@intro_s0184_w1_01
+#: category=intro for_song=s0184_sawdust_in_my_cuffs tod=evening
+Lonnie Gaither, Sawdust in My Cuffs.
+My grandfather played these on Sundays. The house smelled like pipe tobacco and bread.
+
+@intro_s0185_w1_01
+#: category=intro for_song=s0185_half_the_crop_is_yours
+Half the Crop Is Yours, Birdie and Roy Lyle.
+It's a fair deal, in a song and in the real world. Share what you can.
+
+@intro_s0187_w1_01
+#: category=intro for_song=s0187_tarp_and_chain
+Cumberland Switchback, Tarp and Chain.
+I'm not the guy you want tying down a load. I'd just hold the rope.
+
+@intro_s0189_w1_01
+#: category=intro for_song=s0189_sheet_cake_and_a_handshake
+Gentry Vance, Sheet Cake and a Handshake.
+Every office has one. The cake was always dry, and we always ate it.
+
+@intro_s0190_w1_01
+#: category=intro for_song=s0190_pour_at_midnight tod=night
+Pour at Midnight. Copperhead Mile.
+Volume at six, curtains closed. You know the rules.
+
+@intro_s0192_w1_01
+#: category=intro for_song=s0192_diesel_gospel power=off
+Dirk Maloney, with Diesel Gospel.
+I like a song where an engine gets a hallelujah. Big Doug approves.
+
+@intro_s0194_w1_01
+#: category=intro for_song=s0194_cage_goes_down_at_six tod=morning
+Cage Goes Down at Six. Wolf Hollow.
+A whistle, a lunch pail, and a long day underground. Thank you to everybody who did that work.
+
+@intro_s0195_w1_01
+#: category=intro for_song=s0195_heel_and_sole
+Paul Delacroix, Heel and Sole.
+My dad resoled his shoes until they were mostly glue. This one's for him.
+
+@intro_s0197_w1_01
+#: category=intro for_song=s0197_short_order_heart tod=morning
+Silver Lake Drive, Short Order Heart.
+Somebody's making eggs and keeping a song in their head. That's every diner I loved.
+
+@intro_s0199_w1_01
+#: category=intro for_song=s0199_shuttle_and_thread
+Hollis Greer, Shuttle and Thread.
+Somebody wove all the blankets I own. I never thanked them. Thank you.
+
+@intro_s0200_w1_01
+#: category=intro for_song=s0200_forty_quarts_of_beans
+Forty Quarts of Beans, Wren Ashby.
+That's a lot of beans. I hope someone saved me a jar.
+
+@intro_s0202_w1_01
+#: category=intro for_song=s0202_gate_eight tod=morning
+Gate Eight, Tobias Finch.
+Airports. Remember them? Lines and a coffee. Listen to this one.
+
+@intro_s0204_w1_01
+#: category=intro for_song=s0204_name_tag_summer
+Chip Valentine, Name Tag Summer.
+I wore a name tag every day of my first job. Hello, my name is Milo, and I'm still here.
+
+@intro_s0205_w1_01
+#: category=intro for_song=s0205_corner_office_someday
+Corner Office Someday, Kimi Laurent.
+I'd settle for a desk without a fan on it.
+
+@intro_s0207_w1_01
+#: category=intro for_song=s0207_fade_and_fix
+Curtis Hightower, with Fade and Fix.
+A good friend with a good tool is a wonderful thing. Hold that thought.
+
+@intro_s0209_w1_01
+#: category=intro for_song=s0209_cash_my_check_and_dance tod=evening
+Cash My Check and Dance. Toni Rae Pickett.
+Evening and a little money in your pocket. I can't give you money, but here's the dance.
+
+@intro_s0210_w1_01
+#: category=intro for_song=s0210_temp_till_further_notice
+Dim Hallway, Temp Till Further Notice.
+I was a temp once. I also had a temp's sense of humor.
+
+@intro_s0212_w1_01
+#: category=intro for_song=s0212_vending_machine_philosophy
+Pale Antenna, Vending Machine Philosophy.
+I owe a lot of wisdom to a vending machine. And forty cents.
+
+@intro_s0214_w1_01
+#: category=intro for_song=s0214_auction_day
+Auction Day, Dakota Fenn.
+Everything on a table, everybody looking. That's a quiet kind of sad. This is a quiet song.
+
+@intro_s0215_w1_01
+#: category=intro for_song=s0215_silo_shadow
+Corn Belt Revival, Silo Shadow.
+That tall, long shadow is a Kentucky clock. I read it all the time from the roof.
+
+@intro_s0217_w1_01
+#: category=intro for_song=s0217_feet_hurt_blues tod=night
+Feet Hurt Blues, Roxanne Teal.
+If you've been on your feet all day, sit down. I'll wait. This one's for you.
+
+@intro_s0219_w1_01
+#: category=intro for_song=s0219_tipple_breakdown
+Laurel Fork Mountain Band with Tipple Breakdown.
+Banjo's already tuned up, and so is the grin on my face.
+
+@intro_s0220_w1_01
+#: category=intro for_song=s0220_get_the_hay_in
+Get the Hay In. Rocky Branch Express.
+The rain's coming, so get a move on. I'd help if I could lift a bale.
+
+@intro_s0222_w1_01
+#: category=intro for_song=s0222_inventory_man tod=night
+Lazlo Kerr, with Inventory Man.
+I counted the carts in the library the other night. Twice. Cheerful stuff.
+
+@intro_s0224_w1_01
+#: category=intro for_song=s0224_tuning_the_upright
+Ellis Marchand, Tuning the Upright.
+A piano that's out of tune is a long way from being useless. Nice thought, I think.
+
+@intro_s0225_w1_01
+#: category=intro for_song=s0225_freight_dock_swing
+Freight Dock Swing, Cal Sutherland.
+Forklifts and horns and a happy bass line. Let's go to work.
+
+@intro_s0227_w1_01
+#: category=intro for_song=s0227_hands_that_worked_all_week
+Hands That Worked All Week. Faith Ann Corley.
+Take a second and look at yours. They've done a lot.
+
+@intro_s0229_w1_01
+#: category=intro for_song=s0229_granddaddys_pocketknife
+Granddaddy's Pocketknife, from Lonnie Gaither.
+I'd give a lot to have mine. It was dull, but it was his.
+
+@intro_s0230_w1_01
+#: category=intro for_song=s0230_raising_her_brothers_girl tod=evening
+Darlene Tuckett sings about taking in someone else's kid. Raising Her Brother's Girl.
+It's a love song in a different shape.
+
+@intro_s0232_w1_01
+#: category=intro for_song=s0232_forty_acres_and_a_fence_post tod=evening
+Gentry Vance, Forty Acres and a Fence Post.
+Some places belong to families a long time. Keep this one in mind.
+
+@intro_s0234_w1_01
+#: category=intro for_song=s0234_ours_anyhow
+Faye Ledbetter and Tom Oakes with Ours Anyhow.
+A little house, a little yard, ours anyhow. I like this song's math.
+
+@intro_s0235_w1_01
+#: category=intro for_song=s0235_little_brother_plugs_in
+Little Brother Plugs In. Copperhead Mile.
+Every family has one kid who turns it up. That kid was my cousin.
+
+@intro_s0237_w1_01
+#: category=intro for_song=s0237_sister_takes_the_wheel
+Highway Sparrow, Sister Takes the Wheel.
+I let my sister drive once. We got there faster and I got quieter.
+
+@intro_s0239_w1_01
+#: category=intro for_song=s0239_last_row_of_the_bleachers tod=evening
+The Marty Kovac Band, Last Row of the Bleachers.
+The best seat was the last one. You could see everything from there.
+
+@intro_s0240_w1_01
+#: category=intro for_song=s0240_measure_me_against_the_doorframe
+Measure Me Against the Doorframe, by Carter Lowell.
+My mom kept the pencil marks on the door until the day we moved. I wonder if the door's still there.
+
+@intro_s0242_w1_01
+#: category=intro for_song=s0242_your_grandfathers_whistle tod=evening
+Claire Dunmore, Your Grandfather's Whistle.
+A whistle you recognize across a yard, over a hundred years. That's a good sound.
+
+@intro_s0244_w1_01
+#: category=intro for_song=s0244_named_for_ruth tod=morning
+Named for Ruth, Wren Ashby.
+My middle name is my grandfather's. I never liked it until now.
+
+@intro_s0245_w1_01
+#: category=intro for_song=s0245_the_fish_got_bigger
+The Fish Got Bigger. Eli Montrose.
+Stories improve every time they're told. Mine are no exception.
+
+@intro_s0247_w1_01
+#: category=intro for_song=s0247_the_ledger_in_the_barn tod=evening
+The Ledger in the Barn, Tobias Finch.
+Every family has a book somewhere with the numbers nobody wants to look at. Here's one.
+
+@intro_s0249_w1_01
+#: category=intro for_song=s0249_big_sister_rules
+Kimi Laurent, Big Sister Rules.
+If you have a big sister, you know. If you are one, you definitely know.
+
+@intro_s0250_w1_01
+#: category=intro for_song=s0250_dad_dances_anyway tod=evening
+Brent Ashworth, Dad Dances Anyway.
+Every dad has a move. Mine was a slow circle with a spatula.
+
+@intro_s0252_w1_01
+#: category=intro for_song=s0252_grandma_still_gets_down
+Curtis Hightower, with Grandma Still Gets Down.
+My grandmother had hips that outlasted her knees. She never admitted either.
+
+@intro_s0254_w1_01
+#: category=intro for_song=s0254_we_took_him_in tod=evening
+Lamar and Denise Pryor, We Took Him In.
+Some of the best family members showed up on the porch. Here's a song about that.
+
+@intro_s0255_w1_01
+#: category=intro for_song=s0255_half_sister_at_the_funeral tod=night
+Nora Pike, Half-Sister at the Funeral.
+It's heavy, and it's honest. Listen if you've got room tonight.
+
+@intro_s0257_w1_01
+#: category=intro for_song=s0257_not_her_echo
+Jade Sorenson, Not Her Echo.
+Being your own person is hard work, and it's worth the trouble. Here we go.
+
+@intro_s0259_w1_01
+#: category=intro for_song=s0259_he_stayed_i_left tod=evening
+Tommy Rourke, He Stayed, I Left.
+It's about two brothers. I'm an only child, so I'll just listen.
+
+@intro_s0260_w1_01
+#: category=intro for_song=s0260_everybodys_somebodys_cousin
+Everybody's Somebody's Cousin. Bluff City Drive.
+In Kentucky it's true. Check any town. I'm related to at least four of you.
+
+@intro_s0262_w1_01
+#: category=intro for_song=s0262_bail_money_blues tod=night
+Roxanne Teal, Bail Money Blues.
+I have never once been bailed out. I'd like it on record.
+
+@intro_s0264_w1_01
+#: category=intro for_song=s0264_great_granddads_fiddle_case
+Great-Granddad's Fiddle Case, Laurel Fork Mountain Band.
+Somebody once kept a fiddle in there. And probably a sandwich.
+
+@intro_s0265_w1_01
+#: category=intro for_song=s0265_little_sisters_wedding_day
+Dwight Ellard, Little Sister's Wedding Day.
+Static just left the room, so I know it's a high one. Weddings are good news.
+
+@intro_s0267_w1_01
+#: category=intro for_song=s0267_same_birthday_different_sky
+Angular Sunday sings Same Birthday, Different Sky.
+If you're out there under another sky tonight, here's a candle.
+
+@intro_s0269_w1_01
+#: category=intro for_song=s0269_uncle_teddy_at_the_piano tod=evening
+Uncle Teddy at the Piano, from Ellis Marchand.
+Every family has an uncle who plays after dinner, and nobody asks him to stop.
+
+@intro_s0270_w1_01
+#: category=intro for_song=s0270_lullaby_for_someone_not_yet_born tod=night
+Sandra Whitlock, Lullaby for Someone Not Yet Born.
+It's a quiet, hopeful piece. Ask it nicely and maybe it will make tomorrow easier.
+
+@intro_s0272_w1_01
+#: category=intro for_song=s0272_her_prayers_are_still_standing
+Her Prayers Are Still Standing, Jordan Road Singers.
+It's a good line. I think I'll keep it somewhere.
+
+@intro_s0274_w1_01
+#: category=intro for_song=s0274_third_time_asking
+Third Time Asking, Gentry Vance.
+He's persistent, which I admire, and also a little afraid of.
+
+@intro_s0275_w1_01
+#: category=intro for_song=s0275_forty_years_of_fixing_it tod=evening
+Forty Years of Fixing It, Darlene Tuckett.
+It's about patience and a toolbox. And, of course, love.
+
+@intro_s0277_w1_01
+#: category=intro for_song=s0277_second_chance_saturday
+Faye Ledbetter and Tom Oakes with Second Chance Saturday.
+I believe in a second chance. I give out at least three a day, mostly to the generator.
+
+@intro_s0279_w1_01
+#: category=intro for_song=s0279_bridesmaid_again
+The Calloway Sisters, Bridesmaid Again.
+Always the bridesmaid, never the... well, you'll hear. It's funnier than I can explain.
+
+@intro_s0280_w1_01
+#: category=intro for_song=s0280_drive_in_double_feature tod=evening
+Drive-In Double Feature, Copperhead Mile.
+Two movies and a speaker on the window. Somebody remembers it better than I do.
+
+@intro_s0282_w1_01
+#: category=intro for_song=s0282_borrowed_tuxedo
+Borrowed Tuxedo, Cobalt Mercy.
+The sleeves were too short and the pants too long. That's every prom photo I own.
+
+@intro_s0284_w1_01
+#: category=intro for_song=s0284_take_it_back_tuesday
+Marty Kovac Band, Take It Back Tuesday.
+Yes, you can take it back. Whatever you said. I'll take some of mine too.
+
+@intro_s0285_w1_01
+#: category=intro for_song=s0285_thirty_years_of_mornings tod=morning
+Paul Delacroix, Thirty Years of Mornings.
+That's a lot of coffee, a lot of toast, and one person across the table.
+
+@intro_s0287_w1_01
+#: category=intro for_song=s0287_start_over_at_hello tod=evening
+Start Over at Hello, Annette Fairbanks.
+Hello is a good word. I use it a lot on here.
+
+@intro_s0289_w1_01
+#: category=intro for_song=s0289_same_bench_same_blanket tod=evening
+Wren Ashby, Same Bench, Same Blanket.
+Some people keep the same seat for fifty years. And I think that's lovely.

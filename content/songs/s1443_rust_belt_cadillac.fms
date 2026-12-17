@@ -1,0 +1,48 @@
+# rust belt cadillac: batch B09
+id: s1443_rust_belt_cadillac
+title: Rust Belt Cadillac
+artist: a031_stonecutter
+year: 1977
+genre: classic_rock
+mood: defiant, upbeat
+energy: 5
+tod: day
+weather: any
+season: summer
+phase: any
+themes: road, freedom, work
+vocal: group
+source: library
+bpm: 142
+style: heavy boogie rock, 1970s, thick fuzz riffs, rolling bass, loud drums, shout-along chorus
+seed: 1479
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Bought it off a man in Dayton
+lyrics: Fender dented, headlight cracked
+lyrics: Eight cylinders and a mouthful of dust
+lyrics: Never once gonna turn it back
+[section chorus]
+bars: 8
+lyrics: Rust belt Cadillac, roll on
+lyrics: Rust belt Cadillac, big and strong
+lyrics: Every mile is a medal on the hood
+lyrics: Rust belt Cadillac, roll on
+[section verse2 < verse]
+lyrics: Smoke from the tailpipe writing letters
+lyrics: Mud flaps swinging like a flag
+lyrics: Clutch is gone but the radio's good
+lyrics: Got a quart of oil in a paper bag
+[section solo]
+bars: 44
+[section bridge]
+bars: 8
+lyrics: Shake it, break it, keep it running
+lyrics: Bring it home on the weekend
+[section outro]
+bars: 8

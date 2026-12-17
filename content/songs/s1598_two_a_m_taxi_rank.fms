@@ -1,0 +1,42 @@
+# two a.m. taxi rank: batch B12
+id: s1598_two_a_m_taxi_rank
+title: Two A.M. Taxi Rank
+artist: a205_mavis_dupont
+year: 1963
+genre: jazz_lounge
+mood: melancholy, wry
+energy: 2
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: night, love, memory
+vocal: f
+source: library
+bpm: 66
+style: smoky lounge jazz, upright bass, brushed drums, muted trumpet, piano, smoky female torch vocal, 1960s, slow and late
+seed: 54702
+form: intro verse chorus verse2 chorus chorus outro
+# est 2:54
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Last bar's closed, the lamps are low
+lyrics: Taxi rank and nobody home
+lyrics: I light a match and watch it fade
+lyrics: Like all the promises tonight
+[section chorus]
+bars: 8
+lyrics: Two A.M. taxi rank
+lyrics: Nobody coming, nobody gone
+lyrics: Two A.M. taxi rank
+lyrics: I'll wait here till the dawn
+[section verse2 < verse]
+lyrics: A cabbie reads the racing news
+lyrics: The rain drums on his roof
+lyrics: He asks where to and I just smile
+lyrics: And tell him round the block
+[section outro]
+bars: 4

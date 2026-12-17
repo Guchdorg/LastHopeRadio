@@ -1,0 +1,49 @@
+# apple butter morning: batch B06
+id: s1326_apple_butter_morning
+title: Apple Butter Morning
+artist: a058_margaret_quill
+year: 1968
+genre: folk
+mood: upbeat, tender
+energy: 2
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: family, memory, home
+vocal: f
+source: library
+bpm: 84
+style: early folk revival, acoustic guitar, dulcimer, pure clear female soprano vocal, 1960s, bright and unhurried
+seed: 15348
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:03
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Copper kettle bubbling in the yard
+lyrics: Granny stirs it slow and she stirs it hard
+lyrics: Cinnamon and cloves and a paddle of wood
+lyrics: Cousins running round just as they should
+[section chorus]
+bars: 8
+lyrics: Apple butter morning, sweet and slow
+lyrics: Stir it with the paddle, let it flow
+lyrics: Apple butter morning, fall's in the air
+lyrics: Jars on the table, your seat there
+[section verse2 < verse]
+lyrics: Uncle plays the banjo with a three-string grin
+lyrics: Somebody's baby is learning to spin
+lyrics: We peel till our fingers go sticky and brown
+lyrics: The sun comes up over the whole hill town
+[section solo]
+bars: 8
+[section verse3 < verse]
+lyrics: When the winter comes with its icy hand
+lyrics: We'll open a jar and remember the land
+lyrics: Spread it on a biscuit, close your eyes
+lyrics: Taste the whole of the morning, taste the skies
+[section outro]
+bars: 4

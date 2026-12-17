@@ -1,0 +1,49 @@
+# warehouse sunrise: est 2:57
+id: s0167_warehouse_sunrise
+title: Warehouse Sunrise
+artist: a093_the_third_shift
+year: 1992
+genre: alt_rock
+mood: tense, hopeful
+energy: 4
+tod: morning
+weather: any
+season: any
+phase: any
+themes: work, night, hope
+vocal: group
+source: library
+bpm: 92
+style: 1992 grunge-leaning alternative rock, heavy distorted guitar, thudding drums, growling male vocal, quiet verses and loud explosive chorus
+seed: 16723
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Forklift humming in a sodium glow
+lyrics: eleven hours in, there's still hours to go
+lyrics: boxes stacked high as a church steeple
+lyrics: I just want to sleep and I'm tired of people
+[section verse2 < verse]
+lyrics: Break room's got coffee that tastes like a tire
+lyrics: the clock keeps crawling like a flickering wire
+lyrics: the guy on the next line hums an old tune
+lyrics: we're all just waiting on the afternoon
+[section chorus]
+bars: 8
+lyrics: Then the big door lifts, and there's the light
+lyrics: warehouse sunrise, orange and white
+lyrics: I forgot the world was out here waiting
+lyrics: warehouse sunrise, I'm still breathing
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Walk out slow, don't say a word
+lyrics: the whole sky's singing and it's never been heard
+lyrics: one more shift and then it's done
+lyrics: here comes the morning, here comes the sun
+[section outro]
+bars: 4

@@ -1,0 +1,51 @@
+# grounded till graduation: est 2:53
+id: s0248_grounded_till_graduation
+title: Grounded Till Graduation
+artist: a068_chip_valentine
+year: 1988
+genre: pop80s
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: family, humor
+vocal: m
+bpm: 122
+seed: 32988
+source: library
+style: teen pop, shiny synthesizers, bouncy drum machine, sugary male vocal hooks, 1980s, handclaps, playful and bright
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:53
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Came home at midnight, it was half past one
+lyrics: Mom was in the doorway and the lecture had begun
+lyrics: Dad was in the background trying not to laugh
+lyrics: Said, "Son, you're grounded," and my summer split in half
+[section chorus]
+bars: 8
+lyrics: Grounded till graduation, no phone and no car
+lyrics: Grounded till graduation, I can't go very far
+lyrics: I'm staring at the ceiling, counting every tile
+lyrics: Grounded till graduation, in a very sulky style
+[section verse2]
+bars: 8
+lyrics: My little sister's grinning like she won the lottery
+lyrics: She's got the TV all to herself and the remote to me
+lyrics: I tried the window, and the dog began to bark
+lyrics: Now I'm learning that my family can't be fooled in the dark
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: But Mom slides a plate of cookies underneath the door
+lyrics: And I hear her whisper "I was scared" and my heart is sore
+lyrics: Okay, okay, I get it, I will call you next time
+lyrics: Grounded till graduation, but I'm fine
+[section outro]
+bars: 8

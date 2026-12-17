@@ -1,0 +1,56 @@
+id: s0648_knock_twice_like_before
+title: Knock Twice Like Before
+artist: a081_bonnie_jean_foxworth
+year: 1977
+genre: soul_rnb
+mood: tender, hopeful
+energy: 3
+tod: evening, night
+weather: any
+season: spring
+phase: any
+themes: love, home, memory
+vocal: f
+source: library
+bpm: 82
+seed: 60024
+style: gospel-tinged soul, organ, horns, steady drums, soaring female vocal, 1970s, slow-burning ballad building to a belting chorus
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:07
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Three years and a thousand
+lyrics: miles since I locked this door
+lyrics: There's a light on in the kitchen
+lyrics: and I don't know whose
+lyrics: Your name's still on the mailbox
+lyrics: the same chipped paint as before
+lyrics: I stand here with my suitcase
+lyrics: and nothing left to lose
+[section chorus]
+bars: 8
+lyrics: Knock twice like before
+lyrics: Knock twice like before
+lyrics: If you want me, if you want me
+lyrics: I'll be standing at the door
+lyrics: Knock twice like before
+[section verse2 < verse]
+lyrics: I remember how you'd listen
+lyrics: for the old familiar sound
+lyrics: Two short knocks and a laugh
+lyrics: from the other side
+lyrics: I was young and I was running
+lyrics: and I never looked around
+lyrics: Now I'm old enough to know
+lyrics: that I was wrong to hide
+[section solo]
+bars: 4
+[section bridge]
+bars: 8
+lyrics: Open it slowly, open it wide
+lyrics: Let me in, let me in, from the cold outside
+[section outro]
+bars: 4

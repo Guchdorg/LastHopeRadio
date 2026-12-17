@@ -1,0 +1,53 @@
+# monarch weather: est 2:53
+id: s0383_monarch_weather
+title: Monarch Weather
+artist: a070_kimi_laurent
+year: 1990
+genre: pop80s
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: clear
+season: fall
+phase: any
+themes: nature, freedom, love
+vocal: f
+source: library
+bpm: 122
+style: dance pop, bright synths, snappy drums, backing vocals, playful female vocal, early 1990s, sparkling and breezy, hooky chorus
+seed: 38314
+form: intro verse prechorus chorus verse2 prechorus chorus bridge solo chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Orange on the goldenrod, a thousand on the breeze
+lyrics: Drifting past the schoolyard, floating through the trees
+lyrics: Mexico's a long way, but they know it in their wings
+lyrics: They're leaving every autumn like a summer on a string
+[section prechorus]
+bars: 4
+lyrics: Feel it in the air, feel it start to turn
+lyrics: something in me's lifting up, and I don't need to learn
+[section chorus]
+bars: 8
+lyrics: It's monarch weather, take me with you
+lyrics: it's monarch weather, I'm light as a feather
+lyrics: stained glass wings in the afternoon
+lyrics: it's monarch weather, and I'm coming too
+[section verse2 < verse]
+lyrics: Little scraps of sunset on a southbound sunny stream
+lyrics: Nobody drew the map for them, they carry it in dreams
+lyrics: I'm standing in the clover with my arms held to the sun
+lyrics: A hundred fluttering ambers say that anyone can run
+[section bridge]
+bars: 8
+lyrics: Settle on my shoulder, rest a while on me
+lyrics: you've got a thousand miles ahead, and I've got every tree
+lyrics: ooh, ooh, little traveler, don't look back
+lyrics: ooh, ooh, little traveler, you're on track
+[section outro]
+bars: 8
+[section solo]
+bars: 16

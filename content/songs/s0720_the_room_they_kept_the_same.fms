@@ -1,0 +1,46 @@
+id: s0720_the_room_they_kept_the_same
+title: The Room They Kept the Same
+artist: a129_lazlo_kerr
+year: 1986
+genre: new_wave
+mood: melancholy, tender
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: home, memory
+vocal: m
+bpm: 104
+style: dark new wave, deep synth bass, tight drums, chorused guitar, brooding deep male vocal, mid 80s production, cold but yearning
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:55
+source: library
+seed: 80896
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: The bedspread's the one I hated at ten
+lyrics: my trophy's on the shelf, a little dusty
+lyrics: the desk lamp still flickers now and then
+lyrics: the closet smells of cedar, warm and musty
+[section chorus]
+bars: 12
+lyrics: They kept the room the same
+lyrics: in case I ever came back through the door
+lyrics: they kept the room the same
+lyrics: I never knew they wanted me home more
+[section verse2 < verse]
+lyrics: Mother cracked the window the way I like it
+lyrics: Father's got a tape from my school play
+lyrics: they stand in the hall, hands in their pockets
+lyrics: trying not to say what they want to say
+[section bridge]
+bars: 8
+lyrics: You think they've let you go
+lyrics: but they leave the porch light low
+[section outro]
+bars: 8
+

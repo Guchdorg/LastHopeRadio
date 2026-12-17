@@ -1,0 +1,44 @@
+# warehouse lights: batch W
+id: s0809_warehouse_lights
+title: Warehouse Lights
+artist: a093_the_third_shift
+year: 1991
+genre: alt_rock
+mood: tense, melancholy
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, night, small_town
+vocal: group
+bpm: 112
+style: grunge-leaning alternative, heavy distorted guitar, thudding drums, growling male vocal, brooding, early 1990s, gritty
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:09
+source: library
+seed: 82233
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Forklift hums in the cold
+lyrics: Boxes stacked a hundred old
+lyrics: Clock says three, the night drags on
+lyrics: Coffee's gone, so's the dawn
+[section chorus]
+bars: 8
+lyrics: Warehouse lights
+lyrics: Burn all night
+lyrics: Warehouse lights
+lyrics: Hold on tight
+[section verse2 < verse]
+lyrics: Pallets creaking, rain on the roof
+lyrics: Nobody here to give me proof
+lyrics: One more truck and then I'm done
+lyrics: Walking home to meet the sun
+[section solo]
+bars: 40
+[section outro]
+bars: 4

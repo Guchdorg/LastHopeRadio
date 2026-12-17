@@ -1,0 +1,48 @@
+# mudflap sunday: est 2:53 (173s)
+id: s0046_mudflap_sunday
+title: Mudflap Sunday
+artist: a031_stonecutter
+year: 1977
+genre: classic_rock
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: humor, road, friends
+vocal: group
+source: library
+bpm: 138
+style: heavy boogie rock, thick guitar riffs, rolling bass, loud shuffling drums, gritty male vocal, barroom piano, stomping chorus, 1970s sound
+seed: 4108
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section verse]
+bars: 8
+lyrics: Pickup truck is washed and the radio is loud
+lyrics: Got a six-foot sandwich and a one-man crowd
+lyrics: Mud flaps shining with a chrome-plated girl
+lyrics: Sunday's got a promise and it's mine for the world
+[section verse2 < verse]
+lyrics: Brother-in-law's riding with a map on his knee
+lyrics: Says he knows a shortcut to the land of the free
+lyrics: We've been lost since breakfast and we're having the time
+lyrics: Of our lives on a road with no reason or rhyme
+[section verse3 < verse]
+lyrics: Stopped for gas and a pie at a place called Lou's
+lyrics: Waitress knew our names and our taste in the blues
+lyrics: Back in the cab with a belly of cheer
+lyrics: Sunday's got a way of ending good out here
+[section chorus]
+bars: 8
+lyrics: Mudflap Sunday, rolling slow
+lyrics: Nowhere to be and nowhere to go
+lyrics: Mudflap Sunday, let it run
+lyrics: Chasing the day till it's all done
+[section solo]
+bars: 44
+[section intro]
+bars: 4
+[section outro]
+bars: 4

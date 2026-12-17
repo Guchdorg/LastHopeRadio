@@ -1,0 +1,44 @@
+# hay wagon summer: batch Z
+id: s0906_hay_wagon_summer
+title: Hay Wagon Summer
+artist: a012_the_prewitt_brothers
+year: 1966
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: day, evening
+weather: clear
+season: summer
+phase: any
+themes: friends, humor, small_town
+vocal: group
+bpm: 132
+style: vintage country harmony, acoustic guitars, upright bass, light snare, tight brother harmonies, bright honky-tonk, twangy electric guitar, fiddle, brisk train beat, cheerful harmonies, 1960s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:55
+source: library
+seed: 82330
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Skipped the Sunday dinner
+lyrics: Hid behind the barn
+lyrics: Three boys on a hay wagon
+lyrics: Cooking up some harm
+[section chorus]
+bars: 8
+lyrics: Hay wagon summer
+lyrics: Jumping in the pond
+lyrics: Hay wagon summer
+lyrics: Every day's a song
+[section verse2 < verse]
+lyrics: Sheriff caught us fishing
+lyrics: In the Hendersons' creek
+lyrics: He said "Boys, I'm looking"
+lyrics: And then he winked at me
+[section solo]
+bars: 48
+[section outro]
+bars: 4

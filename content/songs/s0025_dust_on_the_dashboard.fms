@@ -1,0 +1,49 @@
+# dust on the dashboard: batch A
+id: s0025_dust_on_the_dashboard
+title: Dust on the Dashboard
+artist: a010_ray_don_whitlow
+year: 1986
+genre: country
+mood: melancholy, wry
+energy: 2
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: loss, road, memory
+vocal: m
+bpm: 78
+seed: 25210
+source: library
+style: outlaw country, gravelly baritone male vocal, twin acoustic guitars, harmonica, slow steady drums, mid 1980s, lonesome and dusty
+form: intro verse chorus verse2 chorus harmonica verse3 chorus outro
+# est 3:16
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I haven't washed the truck since the day we laid her down
+lyrics: there's a heart drawn in the windshield by her hand
+lyrics: the dust has settled over every mile we ever drove
+lyrics: and I won't be wiping it away
+[section chorus]
+bars: 8
+lyrics: There's dust on the dashboard, and her name is in the dust
+lyrics: I can't make myself erase it, and I don't think I must
+lyrics: the miles keep on coming and the years will turn to rust
+lyrics: dust on the dashboard, that's all I have of her
+[section verse2 < verse]
+lyrics: I drove to Amarillo and I drove to Santa Fe
+lyrics: I looked at every sunset like she might be in the sky
+lyrics: the radio's still playing her favorite old refrain
+lyrics: and I sing it with the window down
+[section harmonica]
+bars: 8
+[section verse3 < verse]
+lyrics: Somebody at the filling station offered me a rag
+lyrics: I thanked him and I told him that I'd think about it twice
+lyrics: some things in this life you just can't wipe away
+lyrics: and the dust is the last thing I own
+[section outro]
+bars: 4

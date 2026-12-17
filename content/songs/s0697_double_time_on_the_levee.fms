@@ -1,0 +1,49 @@
+# double time on the levee: batch T
+id: s0697_double_time_on_the_levee
+title: Double Time on the Levee
+artist: a102_prairie_fire_highway
+year: 1984
+genre: heartland_rock
+mood: defiant, upbeat
+energy: 5
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: work, river, friends
+vocal: group
+bpm: 138
+seed: 70043
+source: library
+style: big-sky rock, soaring guitars, piano, thundering drums, anthemic male group vocals, 1984 production, driving and sweaty
+form: intro verse chorus verse2 chorus solo bridge chorus chorus chorus chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Sandbags stacked from the pier to the hill
+lyrics: Everybody's lifting, everybody's still
+lyrics: Sun on the shoulders and the water getting high
+lyrics: Hand to hand to hand, we're passing it by
+[section chorus]
+bars: 8
+lyrics: Double time on the levee, double time, let's go
+lyrics: Double time on the levee, hold the river's flow
+lyrics: One more bag and one more line
+lyrics: Double time on the levee, we'll be fine
+[section verse2]
+bars: 8
+lyrics: Church bell ringing and the pickups lined up
+lyrics: Girls with the water and a sandwich in a cup
+lyrics: Old man with a shovel calls the count out loud
+lyrics: Everybody's grinning in the dust and the cloud
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Thirty miles of muddy brown
+lyrics: We're not letting it take our town
+[section outro]
+bars: 8

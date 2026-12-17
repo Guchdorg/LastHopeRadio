@@ -1,0 +1,50 @@
+# the blue plate after midnight: batch AB
+id: s0989_the_blue_plate_after_midnight
+title: The Blue Plate After Midnight
+artist: a155_bobbi_sue_hargis
+year: 1982
+genre: country
+mood: wry, upbeat
+energy: 3
+tod: night
+weather: any
+season: summer
+phase: any
+themes: night, humor, small_town
+vocal: f
+bpm: 112
+style: 1980s country pop, polished electric guitars, gentle synth pad, big drums, sassy female vocal, 1980s country pop, snappy backbeat, twangy guitar, playful female vocal, diner jukebox feel
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+source: library
+seed: 82413
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hash browns sizzling at the midnight hour
+lyrics: Cook's got a radio, the grill's got flair
+lyrics: I dodged my ex by the pie display
+lyrics: Hiding behind a plastic menu there
+[section chorus]
+bars: 8
+lyrics: The Blue Plate after midnight
+lyrics: Everybody's got a story
+lyrics: Eggs over easy, heart over hard
+lyrics: The Blue Plate after midnight
+[section verse2 < verse]
+lyrics: A couple's splitting a slice of cherry
+lyrics: A trucker's drawing a map on a napkin
+lyrics: The waitress tops off every cup twice
+lyrics: And nobody says a word about it
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Sugar packets stacked like a house
+lyrics: Neon buzzing in the glass
+lyrics: If you can't sleep, come sit with us
+lyrics: The night is gonna pass
+[section outro]
+bars: 4

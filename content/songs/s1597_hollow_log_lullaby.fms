@@ -1,0 +1,30 @@
+# hollow log lullaby: batch B12
+id: s1597_hollow_log_lullaby
+title: Hollow Log Lullaby
+artist: a207_reuben_ashcroft
+year: 1983
+genre: instrumental
+mood: peaceful, tender
+energy: 1
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: nature, night
+vocal: none
+source: library
+bpm: 72
+style: instrumental fingerstyle acoustic guitar, light pedal steel, soft upright bass, warm studio ambience, slow and drowsy, early 1980s, no vocals
+seed: 46783
+form: intro theme theme2 bridge theme outro
+# est 2:53
+
+[section intro]
+bars: 4
+[section theme]
+bars: 12
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

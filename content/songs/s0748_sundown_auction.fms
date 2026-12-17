@@ -1,0 +1,44 @@
+# sundown auction: batch V
+id: s0748_sundown_auction
+title: Sundown Auction
+artist: a019_nell_bramlett
+year: 1991
+genre: country
+mood: melancholy, tender
+energy: 2
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: memory, loss, small_town
+vocal: f
+bpm: 76
+style: neo-traditional country, fiddle, acoustic guitar, weeping steel guitar, bright earnest female vocal, early 1990s, wistful and slow
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:57
+source: library
+seed: 82172
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: They're selling off the plow mules and the kitchen table too
+lyrics: A man with a fast tongue calling out what he's been through
+lyrics: Daddy stands by the fence in his good Sunday hat
+lyrics: Pretending that he isn't counting every single bid at that
+[section chorus]
+bars: 8
+lyrics: Going once, going twice, sold at sundown
+lyrics: Everything we had is being carried through the town
+lyrics: Mama kept the quilt and I kept the clock
+lyrics: Going once, going twice, and the day's come to a stop
+[section verse2 < verse]
+lyrics: The neighbors bring a casserole and don't say much at all
+lyrics: A boy drives off the tractor that he rode when he was small
+lyrics: Daddy shakes the buyer's hand and tips his hat one more
+lyrics: Then he walks out to the porch and he closes the door
+[section solo]
+bars: 8
+[section outro]
+bars: 4

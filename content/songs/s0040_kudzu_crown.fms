@@ -1,0 +1,47 @@
+# kudzu crown: est 2:56 (176s)
+id: s0040_kudzu_crown
+title: Kudzu Crown
+artist: a025_copperhead_mile
+year: 1979
+genre: classic_rock
+mood: melancholy, wry
+energy: 3
+tod: day, evening
+weather: hot
+season: summer
+phase: any
+themes: nature, home, memory
+vocal: group
+source: library
+bpm: 98
+style: swaggering southern rock, twin lead guitars, greasy organ, pounding mid-tempo drums, raspy male vocal, slide guitar fills, 1970s sound
+seed: 4102
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Granddaddy's porch is leaning, there's green up in the eaves
+lyrics: Green is up the chimney and it's creeping through the leaves
+lyrics: Used to be a farmhouse, now it's something from a dream
+lyrics: Everything we planted, it just wanted to be green
+[section verse2 < verse]
+lyrics: Mama hung her wash out on a line that's not there now
+lyrics: The swing we tied to the sycamore is hanging from a bough
+lyrics: Bees have got the kitchen and the wasps have got the stair
+lyrics: Still I hear the screen door, somebody in her chair
+[section chorus]
+bars: 8
+lyrics: Kudzu crown, kudzu crown
+lyrics: Wearing the old house like a thing it found
+lyrics: Let it climb, let it hold, let it keep what we let go
+lyrics: Kudzu crown on the home I used to know
+[section bridge]
+bars: 4
+lyrics: Don't you cut it back, don't you pull it down
+lyrics: It's the only thing still holding on to this town
+[section solo]
+bars: 20
+[section intro]
+bars: 4
+[section outro]
+bars: 4

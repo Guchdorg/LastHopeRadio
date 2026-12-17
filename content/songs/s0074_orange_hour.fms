@@ -1,0 +1,49 @@
+# orange hour: batch C song
+id: s0074_orange_hour
+title: Orange Hour
+artist: a044_evening_harbor
+year: 1980
+genre: soft_rock
+mood: peaceful, tender
+energy: 2
+tod: evening
+weather: clear
+season: any
+phase: any
+themes: family, home, memory
+vocal: group
+source: library
+bpm: 78
+style: lush 1970s soft rock, layered group harmonies, fingerpicked acoustic guitar, warm strings, gentle drums, golden-hour feel
+seed: 7401
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Dishes done and the porch swing creaks
+lyrics: Grandpa's telling the one about the mule
+lyrics: the kids are chasing fireflies down the lane
+lyrics: barefoot in the cooling dew
+[section chorus]
+bars: 8
+lyrics: Oh, it's the orange hour
+lyrics: when the light slides down the wall
+lyrics: and everybody that I love
+lyrics: is close enough to call
+[section verse2]
+bars: 8
+lyrics: Mama hums the thing she always hums
+lyrics: the sky goes peach and rose
+lyrics: somebody's setting the table for six
+lyrics: and I wish that nobody goes
+[section bridge]
+bars: 8
+lyrics: I know the dark is coming in
+lyrics: I know the light won't stay
+lyrics: but let me keep this evening
+lyrics: a little while today
+[section outro]
+bars: 4

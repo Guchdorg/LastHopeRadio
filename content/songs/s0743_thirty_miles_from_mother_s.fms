@@ -1,0 +1,48 @@
+id: s0743_thirty_miles_from_mother_s
+title: Thirty Miles From Mother's
+artist: a101_maggie_delaney
+year: 1989
+genre: heartland_rock
+mood: hopeful, upbeat
+energy: 4
+tod: evening
+weather: any
+season: winter
+phase: any
+themes: home, road
+vocal: f
+bpm: 126
+style: female-led heartland rock, driving electric guitar, piano, big drums, strong clear vocal, late 80s, anthemic and warm
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:55
+source: library
+seed: 82115
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Snow's coming down on the county road
+lyrics: the wipers are fighting a losing war
+lyrics: I've got a thermos and a heavy load
+lyrics: and I know what I'm driving for
+lyrics: mile markers slide by in the white
+lyrics: toward one yellow kitchen light
+[section chorus]
+bars: 12
+lyrics: Thirty miles from Mother's, and the porch light's on
+lyrics: thirty miles from Mother's, I can feel it glow
+lyrics: she's waiting up with biscuits and a Christmas song
+lyrics: thirty miles from Mother's, I'm coming home
+[section verse2 < verse]
+lyrics: There's a lamp in every window on the hill
+lyrics: and the whole white county's holding still
+lyrics: chimney smoke is climbing in the night
+lyrics: up toward the stars, so small and bright
+lyrics: I'd drive this road a hundred miles more
+lyrics: just to find that kitchen door
+[section solo]
+bars: 16
+[section outro]
+bars: 8
+

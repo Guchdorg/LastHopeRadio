@@ -1,0 +1,43 @@
+# paper umbrella weather: est 2:42
+id: s1372_paper_umbrella_weather
+title: Paper Umbrella Weather
+artist: a053_neal_everett
+year: 1988
+genre: soft_rock
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: rain
+season: spring
+phase: any
+themes: rain, love, small_town
+vocal: m
+source: library
+bpm: 118
+style: sunny soft rock, bright acoustic guitar, light synth, bouncy drums, breezy male vocal, sunny soft rock, bright acoustic guitar, light synth, bouncy drums, breezy male vocal, late 80s
+seed: 45110
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Raindrops tapping on a corner stand
+lyrics: Little paper umbrella in my hand
+lyrics: You're laughing under a newspaper roof
+lyrics: And the whole wet world is proof
+[section chorus]
+bars: 8
+lyrics: It's paper umbrella weather
+lyrics: Let's get soaked together
+lyrics: It's paper umbrella weather
+lyrics: And nothing lasts forever
+[section verse2 < verse]
+lyrics: Puddle jump past the barbershop
+lyrics: Dripping down on the ice cream shop
+lyrics: We're a mess, but we're feeling fine
+lyrics: Rain on your hair, and the world's all mine
+[section solo]
+bars: 32
+[section outro]
+bars: 4

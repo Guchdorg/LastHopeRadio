@@ -1,0 +1,339 @@
+# Last Hope Radio: generic song intros (any song)
+
+@intro_gen_g_01
+#: category=intro lead=yes
+Okay, I'm nervous about the next one for no reason.
+Deep breath.
+Here it is.
+
+@intro_gen_g_02
+#: category=intro lead=yes
+Static is staring at the speaker again.
+He's got opinions.
+Let's hear it.
+
+@intro_gen_g_03
+#: category=intro lead=yes
+Hang on, let me find the right fader.
+There.
+Here we go.
+
+@intro_gen_g_04
+#: category=intro lead=yes
+If you've got somewhere to sit, sit.
+If not, lean.
+Here's the next one.
+
+@intro_gen_g_05
+#: category=intro lead=yes
+My hand is hovering over the button like it's a big decision.
+It's not.
+Press. Go.
+
+@intro_gen_g_06
+#: category=intro lead=yes tod=night power=off
+Big Doug is humming along with the board tonight.
+Let's give him something to hum.
+
+@intro_gen_g_07
+#: category=intro lead=yes
+Fellow indoor enthusiasts, this next one is for you.
+Here it is.
+
+@intro_gen_g_08
+#: category=intro lead=yes
+I've been looking forward to this one all day.
+That's a sad thing to say out loud.
+Anyway, listen.
+
+@intro_gen_g_09
+#: category=intro lead=yes
+Turn it up a little.
+Not a lot.
+We keep it low. Okay, here it goes.
+
+@intro_gen_g_10
+#: category=intro lead=yes
+Quick break from my talking.
+You're welcome.
+Here's the next one.
+
+@intro_gen_g_11
+#: category=intro lead=yes
+Pour something warm if you've got it.
+This one deserves a good mug.
+Here we go.
+
+@intro_gen_g_12
+#: category=intro lead=yes
+Cue light's on, which means I'm supposed to stop talking.
+Stopping.
+Enjoy this.
+
+@intro_gen_g_13
+#: category=intro lead=yes tod=night
+Somebody out there needed this one tonight.
+I don't know who.
+Maybe me. Let's hear it.
+
+@intro_gen_g_14
+#: category=intro lead=yes
+Alright, no speech this time.
+I promise.
+Just this.
+
+@intro_gen_g_15
+#: category=intro lead=yes
+I tried writing a clever intro for this one and gave up.
+Here it is.
+
+@intro_gen_g_16
+#: category=intro lead=yes
+The needle's down, or the disc is spinning, or whatever the equivalent is.
+Enjoy.
+
+@intro_gen_g_17
+#: category=intro lead=yes
+Let me set the mood.
+Dim the lights.
+Lower the voices. Perfect. Roll it.
+
+@intro_gen_g_18
+#: category=intro lead=yes
+Here's something to do while you're stuck inside.
+Listen to this.
+That's the whole list.
+
+@intro_gen_g_19
+#: category=intro lead=yes
+You know that feeling when a song starts and the room changes?
+Let's find out.
+
+@intro_gen_g_20
+#: category=intro lead=yes
+One more before I lose my nerve to talk.
+Here we go.
+
+@intro_gen_g_21
+#: category=intro lead=yes
+My mom used to say music fixes about half of everything.
+Time to test it.
+
+@intro_gen_g_22
+#: category=intro lead=yes
+This is the part where I step out of the way.
+Stepping.
+Enjoy.
+
+@intro_gen_g_23
+#: category=intro lead=yes
+Whoever you're sitting with right now, even if it's a cat, share this one.
+Here it is.
+
+@intro_gen_g_24
+#: category=intro lead=yes
+Dusting off my announcer voice for this.
+Ahem.
+Ladies and gentlemen, the next one.
+
+@intro_gen_g_25
+#: category=intro lead=yes
+I think I've talked enough for a minute.
+Never thought I'd say that.
+Here it comes.
+
+@intro_gen_g_26
+#: category=intro lead=yes
+Ready or not, here's the next one.
+I'm ready.
+Mostly.
+
+@intro_gen_g_27
+#: category=intro lead=yes
+Let's take a breather together.
+In, out, and press play.
+
+@intro_gen_g_28
+#: category=intro lead=yes
+Take your shoes off, if you're allowed.
+Get comfortable.
+Here it goes.
+
+@intro_gen_g_29
+#: category=intro lead=yes
+(clears throat) Okay.
+Smooth transition coming up.
+Smooth. Here it is.
+
+@intro_gen_g_30
+#: category=intro lead=yes tod=night
+The window's dark, the board is warm, and the next one is ready.
+Let's hear it.
+
+@intro_gen_g_31
+#: category=intro lead=yes
+Could be my favorite of the hour.
+Could be yours too.
+Only one way to find out.
+
+@intro_gen_g_32
+#: category=intro lead=yes
+Not to be dramatic, but this next one is going to be good.
+Okay, a little dramatic.
+Go.
+
+@intro_gen_g_33
+#: category=intro lead=yes
+Pretend we're in the car, windows down, nowhere to be.
+Here's the next one.
+
+@intro_gen_g_34
+#: category=intro lead=yes
+Listen close if you want, or just let it run in the background.
+Either way, here it is.
+
+@intro_gen_g_35
+#: category=intro lead=yes
+Okay, who's ready for some company?
+That's me.
+I'm the company. Here's the next one.
+
+@intro_gen_g_36
+#: category=intro lead=yes tod=night
+Soft landing for your evening, coming right up.
+Let's hear it.
+
+@intro_gen_g_37
+#: category=intro lead=yes
+My shift's been long, and I bet yours has too.
+This one's on the house.
+
+@intro_gen_g_38
+#: category=intro lead=yes
+Here's a little something to get through the next few minutes.
+I'll be right here after.
+
+@intro_gen_g_39
+#: category=intro lead=yes
+Just a heads up, I may hum along.
+Please don't tell anyone.
+Here it is.
+
+@intro_gen_g_40
+#: category=intro lead=yes
+Let me read the card.
+Okay, it says play the next one.
+Easy. Doing that now.
+
+@intro_gen_g_41
+#: category=intro lead=yes
+Doors locked, lights low, volume reasonable.
+Perfect conditions.
+Here we go.
+
+@intro_gen_g_42
+#: category=intro lead=yes
+Think of this as a little vacation for your ears.
+No luggage required.
+Enjoy.
+
+@intro_gen_g_43
+#: category=intro lead=yes
+I almost skipped ahead to this one.
+Almost.
+Patience paid off. Here it is.
+
+@intro_gen_g_44
+#: category=intro lead=yes
+Mid-shift confession: I get a little emotional about the next one.
+Don't tell the cat.
+
+@intro_gen_g_45
+#: category=intro lead=yes
+Count with me.
+Three, two, one.
+Okay, I counted alone. Go.
+
+@intro_gen_g_46
+#: category=intro lead=yes
+The generator's steady, the signal's clean, and I'm out of things to say.
+Perfect.
+Let's hear it.
+
+@intro_gen_g_47
+#: category=intro lead=yes tod=night
+Let's keep the evening moving.
+Next up, no explanation needed.
+Here it is.
+
+@intro_gen_g_48
+#: category=intro lead=yes
+Stretch your shoulders, unclench your jaw, and settle in.
+Here comes the next one.
+
+@intro_gen_g_49
+#: category=intro lead=yes tod=night
+There's a little crackle in the air tonight.
+Might be the board.
+Might be hope. Let's hear it.
+
+@intro_gen_g_50
+#: category=intro lead=yes
+Alright, hands up, if you're reading this over the radio.
+Nope, can't see you.
+Here it is.
+
+@intro_gen_g_51
+#: category=intro lead=yes
+This next one has got my whole attention, and I'm easily distracted.
+Listen up.
+
+@intro_gen_g_52
+#: category=intro lead=yes
+Sometimes the best thing I can do is get out of the way.
+Moving.
+Here it is.
+
+@intro_gen_g_53
+#: category=intro lead=yes
+Picture a front porch with nobody watching.
+That's the feeling.
+Here we go.
+
+@intro_gen_g_54
+#: category=intro lead=yes
+Okay, one quick thing before it starts.
+Nope, forgot it.
+Must not have mattered. Go.
+
+@intro_gen_g_55
+#: category=intro lead=yes
+The next three minutes belong to you.
+No news, no worries.
+Just this.
+
+@intro_gen_g_56
+#: category=intro lead=yes tod=night
+Wherever you are tonight, I hope you're warm.
+Here's the next one.
+
+@intro_gen_g_57
+#: category=intro lead=yes
+I double-checked the levels, triple-checked the cables, and now I'm just stalling.
+Here it is.
+
+@intro_gen_g_58
+#: category=intro lead=yes
+Little confession, I love this part of the job.
+Pressing the button.
+Press.
+
+@intro_gen_g_59
+#: category=intro lead=yes
+Whatever kind of day it was, this next one can sit with you.
+Here it goes.
+
+@intro_gen_g_60
+#: category=intro lead=yes
+Alright, enough about me.
+Let's hear the next one.

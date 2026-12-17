@@ -1,0 +1,49 @@
+# layaway on main street: batch Q
+id: s0576_layaway_on_main_street
+title: Layaway on Main Street
+artist: a003_the_mason_street_crew
+year: 1992
+genre: hiphop
+mood: wry, hopeful
+energy: 3
+tod: day
+weather: cold
+season: winter
+phase: any
+themes: family, small_town, work
+vocal: group
+bpm: 90
+seed: 44063
+source: library
+style: boom-bap hip hop, dusty drum breaks, warm bass, confident group raps, clean lyrics, reflective storytelling, early 90s
+form: intro verse chorus verse2 chorus verse3 chorus outro
+# est 2:50
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Down on Main at the five and dime
+lyrics: A little red bike on layaway, it's time
+lyrics: Pop paid two dollars every other week
+lyrics: Counting every nickel, never gonna speak
+[section chorus]
+bars: 8
+lyrics: Layaway on Main Street
+lyrics: Two dollars at a time
+lyrics: Layaway on Main Street
+lyrics: A little bit's a lot, it's fine
+[section verse2]
+bars: 8
+lyrics: Mama knits the scarf for her sister's boy
+lyrics: Working overtime to buy a little toy
+lyrics: Snow is on the window of the shop so bright
+lyrics: Everything we've got we'll make it right
+[section verse3]
+bars: 8
+lyrics: Christmas Eve, the bike is wrapped in the shed
+lyrics: Pop's got a smile on his face instead
+lyrics: It ain't about the price, it's about the care
+lyrics: Layaway love is everywhere
+[section outro]
+bars: 8

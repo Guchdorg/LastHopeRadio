@@ -1,0 +1,50 @@
+# quarters in the dryer: batch B14
+id: s1662_quarters_in_the_dryer
+title: Quarters in the Dryer
+artist: a217_cole_prentiss
+year: 1987
+genre: pop80s
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: night, loss, memory
+vocal: m
+source: library
+bpm: 92
+style: mid-1980s moody synth ballad, atmospheric synth pads, drum machine, gated reverb snare, male vocal, late-night and rainy
+seed: 72060
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Quarters spin in the dryer drum
+lyrics: Neon hums in pink
+lyrics: I watch our shirts go round
+lyrics: And I try not to think
+[section chorus]
+bars: 8
+lyrics: Quarters in the dryer, quarters in the dryer
+lyrics: Warm and lonely light
+lyrics: Quarters in the dryer, quarters in the dryer
+lyrics: Tumbling through the night
+[section verse2 < verse]
+lyrics: Rain runs down the front glass
+lyrics: A stranger folds a sheet
+lyrics: The soap machine is out of change
+lyrics: And I'm out of defeat
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Soon your shirt will be dry
+lyrics: And I'll fold it with care
+lyrics: Place it on a shelf somewhere
+lyrics: And pretend you're still there
+[section outro]
+bars: 8

@@ -1,0 +1,50 @@
+# kudzu on the fenceline: est 2:52
+id: s1111_kudzu_on_the_fenceline
+title: Kudzu on the Fenceline
+artist: a162_black_ash_highway
+year: 1981
+genre: classic_rock
+mood: wry, peaceful
+energy: 3
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: nature, home, small_town
+vocal: group
+source: library
+bpm: 100
+style: southern-tinged rock, dual slide guitars, organ, steady drums, gritty male vocal, long jam feel, southern-tinged rock, dual slide guitars, organ, steady drums, long jam feel, gritty vocal, hazy summer groove
+seed: 99303
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Kudzu climbed the fence and ate the shed
+lyrics: Swallowed up the swing set, ate the bed
+lyrics: We stood there watching with a glass of tea
+lyrics: It was only a vine, then it was a tree
+[section chorus]
+bars: 8
+lyrics: Kudzu on the fenceline, green all around
+lyrics: Taking back the pasture, taking back the ground
+lyrics: Kudzu on the fenceline, nothing to be done
+lyrics: It just keeps on coming in the sun
+[section verse2 < verse]
+lyrics: Granddad swore he'd cut it with a rusty saw
+lyrics: Grandma swore it was just nature's law
+lyrics: Now the mailbox wears a coat of leaves
+lyrics: And the cat sits on a throne of weaves
+[section bridge]
+bars: 8
+lyrics: Some things can't be stopped or tamed
+lyrics: Some things grow and come in a flame
+lyrics: Green on green on green
+lyrics: Prettiest thing we ever seen
+[section solo]
+bars: 16
+[section outro]
+bars: 4

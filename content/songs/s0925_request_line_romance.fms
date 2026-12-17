@@ -1,0 +1,44 @@
+# request line romance: batch Z
+id: s0925_request_line_romance
+title: Request Line Romance
+artist: a076_pastel_riot
+year: 1989
+genre: pop80s
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, humor, night
+vocal: group
+bpm: 120
+style: quirky synth-pop, chirpy keyboards, drum machine, jangly guitar, mixed group vocals, bubbly late 80s dance pop, bright synth bass, handclaps, glossy female-fronted group vocals
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:04
+source: library
+seed: 82349
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I called the station twice tonight
+lyrics: Busy signal, busy signal
+lyrics: Third time lucky, here we go
+lyrics: The DJ says hello
+[section chorus]
+bars: 8
+lyrics: Play it for the boy in row two
+lyrics: Play it for the boy I knew
+lyrics: Request line romance
+lyrics: Give my heart a chance
+[section verse2 < verse]
+lyrics: He's listening in his bedroom
+lyrics: With his headphones on
+lyrics: I hope he knows it's me
+lyrics: When the chorus comes along
+[section solo]
+bars: 44
+[section outro]
+bars: 4

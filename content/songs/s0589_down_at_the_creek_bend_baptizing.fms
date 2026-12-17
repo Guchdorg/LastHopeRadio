@@ -1,0 +1,51 @@
+# down at the creek bend baptizing: batch R
+id: s0589_down_at_the_creek_bend_baptizing
+title: Down at the Creek Bend Baptizing
+artist: a143_zion_hill_harmonizers
+year: 1962
+genre: gospel
+mood: hopeful, peaceful
+energy: 3
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: faith, river, family
+vocal: group
+bpm: 96
+seed: 51187
+source: library
+style: traditional gospel quartet, tight male harmonies, clapping, light piano, soulful lead voice, early 1960s, warm and joyful
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sunday after meeting we walked down to the bank
+lyrics: Sisters in white with their hands held high
+lyrics: Preacher in the water where the cool willows sank
+lyrics: Sunlight on the ripples and a wide blue sky
+[section chorus]
+bars: 8
+lyrics: Wade on in, the water's fine
+lyrics: Wade on in, the Lord is mine
+lyrics: Wade on in, wash it away
+lyrics: Come up singing on a brand new day
+[section verse2]
+bars: 8
+lyrics: Mama on the gravel with a towel on her arm
+lyrics: Deacon Hall is humming in a deep low tone
+lyrics: Little ones are laughing, there's no cause for alarm
+lyrics: Nobody walks down this river alone
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Every sorrow I carried by the shore
+lyrics: I left it on the rocks and I left it there
+lyrics: I come up lighter than I ever was before
+lyrics: Singing out loud in the summer air
+[section outro]
+bars: 4

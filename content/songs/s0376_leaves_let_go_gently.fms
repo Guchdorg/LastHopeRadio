@@ -1,0 +1,47 @@
+# leaves let go gently: est 3:00
+id: s0376_leaves_let_go_gently
+title: Leaves Let Go Gently
+artist: a048_annette_fairbanks
+year: 1988
+genre: soft_rock
+mood: melancholy, hopeful
+energy: 2
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: nature, loss, hope
+vocal: f
+source: library
+bpm: 96
+style: polished soft rock, glossy keyboards, soft guitar, gentle drum machine, clear female vocal, late 1980s, wistful sweeping ballad, warm and airy
+seed: 37607
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The sugar maple on the corner turns the color of a flame
+lyrics: and I walk beneath it, scuffing through the same old street
+lyrics: October doesn't ask us if we want things to remain
+lyrics: it just loosens every stem and lets them fall at my feet
+[section chorus]
+bars: 8
+lyrics: Leaves let go so gently, like they've known it all along
+lyrics: No struggle, no goodbye, just a turning in the wind
+lyrics: The tree won't mourn them, it just keeps on standing strong
+lyrics: Leaves let go so gently, and the branches dream again
+[section verse2 < verse]
+lyrics: I held on to a hundred things I should have set aside
+lyrics: an old address, a photograph, a name I used to know
+lyrics: but the oak outside my window taught me that you can't hide
+lyrics: from the season, and it's lovely when you finally let go
+[section solo]
+bars: 12
+[section bridge]
+bars: 4
+lyrics: Under all that gold and red there's a bare and patient grain
+lyrics: holding all the green it needs for when it comes again
+[section outro]
+bars: 4

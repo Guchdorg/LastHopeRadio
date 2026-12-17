@@ -1,0 +1,47 @@
+# lamp in the window: est 3:16
+id: s0148_lamp_in_the_window
+title: Lamp in the Window
+artist: a078_verna_lee_banks
+year: 1971
+genre: soul_rnb
+mood: melancholy, hopeful
+energy: 3
+tod: night, evening
+weather: any
+season: any
+phase: any
+themes: home, love, night
+vocal: f
+source: library
+bpm: 88
+style: 1960s soul, tambourine, rolling bass, swelling strings, subtle horns, powerful female vocal building from soft to soaring
+seed: 14803
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: The supper's gone cold on the back of the stove
+lyrics: and the clock on the wall keeps on counting
+lyrics: I've swept every step and I've wiped every pane
+lyrics: still I'm listening for your footsteps mounting
+[section verse2 < verse]
+lyrics: The neighbors have turned out their lights one by one
+lyrics: and the road's got a hush like a prayer
+lyrics: but I put on my sweater and I sit by the glass
+lyrics: because I know somebody's coming from somewhere
+[section chorus]
+bars: 8
+lyrics: There is a lamp in the window for you
+lyrics: it don't matter how long it's been
+lyrics: There is a lamp in the window for you
+lyrics: and the latch is off, come on in
+[section bridge]
+bars: 8
+lyrics: Moths are circling, the moon hangs low
+lyrics: but I've got a place where you can go
+lyrics: if you're lost, look for the glow
+lyrics: someone's here who loves you so
+[section outro]
+bars: 8

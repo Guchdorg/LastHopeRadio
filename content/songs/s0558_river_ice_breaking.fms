@@ -1,0 +1,47 @@
+# river ice breaking: batch Q
+id: s0558_river_ice_breaking
+title: River Ice Breaking
+artist: a062_sally_rudd
+year: 1989
+genre: folk
+mood: hopeful, melancholy
+energy: 2
+tod: morning
+weather: cold
+season: winter
+phase: any
+themes: river, nature, memory
+vocal: f
+bpm: 84
+seed: 43919
+source: library
+style: mountain folk, banjo, acoustic guitar, fiddle, strong clear female vocal, slow and sweeping, 1980s
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Standing on the riverbank at dawn, the sound goes through me
+lyrics: A crack like rifle thunder and a groan along the shore
+lyrics: The ice that held the winter's weight is free
+lyrics: It's moving like a promise down toward the mouth once more
+[section chorus]
+bars: 8
+lyrics: River ice is breaking
+lyrics: Hear her rolling on
+lyrics: River ice is breaking
+lyrics: All the cold is gone
+[section verse2]
+bars: 8
+lyrics: Grandpa said the river keeps a calendar of its own
+lyrics: It knows the day to freeze, it knows the day to run
+lyrics: He'd stand here with his hat off and a coffee in his hand
+lyrics: Say a prayer for the thaw and the season just begun
+[section bridge]
+bars: 8
+lyrics: What is held can be released
+lyrics: Winter does not last
+[section outro]
+bars: 8

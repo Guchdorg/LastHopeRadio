@@ -1,0 +1,54 @@
+# thunderhead country: est 2:59
+id: s0370_thunderhead_country
+title: Thunderhead Country
+artist: a025_copperhead_mile
+year: 1979
+genre: classic_rock
+mood: tense, defiant
+energy: 5
+tod: day, evening
+weather: storm
+season: summer
+phase: any
+themes: nature, freedom, road
+vocal: group
+source: library
+bpm: 134
+style: swaggering southern rock, twin lead guitars, organ, pounding drums, raspy male vocal, 1970s, rolling thunder groove, heavy and anthemic
+seed: 37001
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Built up tall by noon like a mountain made of steam
+lyrics: Flat white crown on top and a bruise underneath
+lyrics: Cattle all are bunching and the dogs have gone to ground
+lyrics: There's a taste of copper in the wind that's turning around
+lyrics: I'm on a two-lane blacktop with the windows rolled down
+lyrics: And the sky's about to open over my hometown
+[section chorus]
+bars: 8
+lyrics: This is thunderhead country, let her roll
+lyrics: she'll shake the whole damn valley to its soul
+lyrics: you can hide or you can holler, you can pray or you can run
+lyrics: this is thunderhead country, till it's done
+[section verse2 < verse]
+lyrics: First big drop hit the dust like a bullet in the sand
+lyrics: Then hail came dancing sideways off the hood and off my hand
+lyrics: I pulled under an overpass with a trucker and his wife
+lyrics: We passed a bottle round, watched lightning cut the night
+lyrics: Nobody said a word as the whole world lit up white
+lyrics: Thunder hit the bridge like a freight train in the light
+[section solo]
+bars: 16
+[section verse3 < verse]
+lyrics: It moved on east toward Louisville, purple banner trailing
+lyrics: Grass came up like silver, and the creek ran loud
+lyrics: A rainbow stood on the cornfield, the trucker tipped his hat
+lyrics: His wife just laughed and said, well, how about that
+lyrics: We drove out of the shelter in the steaming evening light
+lyrics: Ready for the next one, ready for the fight
+[section outro]
+bars: 8

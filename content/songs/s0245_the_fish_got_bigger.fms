@@ -1,0 +1,51 @@
+# the fish got bigger: est 2:52
+id: s0245_the_fish_got_bigger
+title: The Fish Got Bigger
+artist: a057_eli_montrose
+year: 1976
+genre: folk
+mood: wry, tender
+energy: 3
+tod: any
+weather: any
+season: any
+phase: any
+themes: family, humor
+vocal: m
+bpm: 100
+seed: 32595
+source: library
+style: singer-songwriter folk, steel-string guitar, harmonica, light brushed drums, warm conversational male vocal, 1970s, easy and humorous
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Granddad caught a bass one time, in nineteen thirty-four
+lyrics: It weighed about two pounds, he said, then three, then four
+lyrics: Every Thanksgiving it grew another inch or two
+lyrics: By the time I was a teenager it was longer than a canoe
+[section chorus]
+bars: 8
+lyrics: The fish got bigger every year
+lyrics: The story grew with every cheer
+lyrics: But I never doubted him, not even once
+lyrics: He was half a liar and half a saint
+[section verse2]
+bars: 8
+lyrics: He told about the winter that the river froze so hard
+lyrics: He drove a team across it with a wagon and a yard
+lyrics: Of firewood and a goat and a cousin from the hills
+lyrics: The ice sang like a fiddle, and it gave him chills
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: Now I tell it to my grandkids, and I swear it's all true
+lyrics: The fish was nearly six feet long and weighed as much as you
+lyrics: They look at me all wide-eyed, and I know what I've done
+lyrics: I've turned into my granddad, and it's every bit of fun
+[section outro]
+bars: 4

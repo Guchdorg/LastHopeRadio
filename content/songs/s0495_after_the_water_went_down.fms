@@ -1,0 +1,35 @@
+# after the water went down: batch O
+# est 3:12
+id: s0495_after_the_water_went_down
+title: After the Water Went Down
+artist: a141_sandra_whitlock
+year: 1989
+genre: instrumental
+mood: melancholy, hopeful
+energy: 1
+tod: any
+weather: any
+season: spring
+phase: any
+themes: rebuilding, river, hope
+vocal: none
+source: library
+bpm: 80
+seed: 45442
+style: solo piano instrumental, gentle melodic piano, light reverb, no drums, tender and reflective, 1980s, slow, rising quietly toward hope, no vocals
+form: intro theme theme2 bridge theme outro
+
+[section intro]
+bars: 4
+
+[section theme]
+bars: 16
+
+[section theme2]
+bars: 16
+
+[section bridge]
+bars: 8
+
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# fox in the henhouse breakdown: batch Y
+id: s0899_fox_in_the_henhouse_breakdown
+title: Fox in the Henhouse Breakdown
+artist: a123_hickory_bend_string_band
+year: 1988
+genre: bluegrass
+mood: upbeat
+energy: 5
+tod: morning
+weather: clear
+season: any
+phase: any
+themes: humor, nature, family
+vocal: group
+bpm: 148
+style: old-time string band, clawhammer banjo, fiddle, guitar, stomping feet, group vocals, late 1980s bluegrass breakdown, fast banjo rolls, driving fiddle, flat-picked guitar, bright group vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:01
+source: library
+seed: 82323
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Fox in the henhouse
+lyrics: Sneaking in at dawn
+lyrics: Granny's got a broom
+lyrics: And the fox is gone
+[section chorus]
+bars: 8
+lyrics: Run, fox, run
+lyrics: Hens are on the roof
+lyrics: Run, fox, run
+lyrics: Granny's got the proof
+[section verse2 < verse]
+lyrics: Rooster crowing loud
+lyrics: Dog is half asleep
+lyrics: Fox is halfway home
+lyrics: With one feather to keep
+[section solo]
+bars: 64
+[section outro]
+bars: 4

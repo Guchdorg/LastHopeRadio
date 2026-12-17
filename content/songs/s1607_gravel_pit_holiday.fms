@@ -1,0 +1,49 @@
+# gravel pit holiday: batch B13
+id: s1607_gravel_pit_holiday
+title: Gravel Pit Holiday
+artist: a038_rex_halvorsen
+year: 1983
+genre: classic_rock
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: friends, freedom, small_town
+vocal: m
+source: library
+bpm: 118
+style: early 1980s roots rock, rhythmic guitar, barroom piano, solid drums, raspy male vocal, loose sunny swagger
+seed: 41607
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+# est 2:50
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rolled the cooler to the edge
+lyrics: Where the rope swing hangs so low
+lyrics: Tommy's brother climbed the tree
+lyrics: And he gave us all a show
+[section chorus]
+bars: 8
+lyrics: It's a gravel pit holiday
+lyrics: Sun on the water, mud on my shoes
+lyrics: It's a gravel pit holiday
+lyrics: Nothing to lose, nothing to prove
+[section verse2 < verse]
+lyrics: Radio in the truck bed
+lyrics: Playing something loud and free
+lyrics: Cannonball off the rim
+lyrics: It's the best day for me
+[section solo]
+bars: 20
+[section verse3 < verse]
+lyrics: When the sun went down in orange
+lyrics: We were warm and tired and brown
+lyrics: Dad's old truck went home the long way
+lyrics: Through our little town
+[section outro]
+bars: 4

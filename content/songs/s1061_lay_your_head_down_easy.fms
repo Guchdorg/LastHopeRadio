@@ -1,0 +1,48 @@
+# lay your head down easy: batch AD love ballads
+id: s1061_lay_your_head_down_easy
+title: Lay Your Head Down Easy
+artist: a170_moonlit_pines
+year: 1987
+genre: soft_rock
+mood: tender, peaceful
+energy: 1
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, night
+vocal: group
+bpm: 64
+style: late 1980s vocal group harmony slow jam, warm electric piano, soft bass, brushed drums, lush layered group harmonies, soft sax, slow and smooth, 1980s
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:30
+source: library
+seed: 44013
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The day was long and the road was rough
+lyrics: You're tired to the bone
+lyrics: Come sit beside me on the couch
+lyrics: You don't have to be alone
+[section chorus]
+bars: 8
+lyrics: Lay your head down easy
+lyrics: Rest here on my shoulder
+lyrics: Lay your head down easy
+lyrics: Let me hold you closer
+[section verse2 < verse]
+lyrics: I'll turn the lamp down low, my dear
+lyrics: I'll pull the blanket round
+lyrics: There's not a worry in the world
+lyrics: That can't wait for the morning light
+[section bridge]
+bars: 8
+lyrics: Sleep now, love, and dream of me
+lyrics: I'll be here when you wake
+lyrics: There's no storm we can't weather
+lyrics: For each other's sake
+[section outro]
+bars: 4

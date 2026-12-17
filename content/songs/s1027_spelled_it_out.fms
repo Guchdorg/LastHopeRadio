@@ -1,0 +1,50 @@
+# spelled it out: batch AC
+id: s1027_spelled_it_out
+title: Spelled It Out
+artist: a213_dee_dee_calhoun
+year: 1992
+genre: country
+mood: defiant, wry
+energy: 4
+tod: evening, night
+weather: any
+season: fall
+phase: any
+themes: humor, love
+vocal: f
+bpm: 136
+style: early 1990s honky-tonk country, sassy uptempo, twangy telecaster, honky-tonk piano, fiddle, shuffle drums, sassy female vocal, punchy uptempo honky-tonk, snappy snare, steel guitar licks, sassy spoken-sung delivery, 1990s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:49
+source: library
+seed: 68189
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: He leans on the jukebox with a grin
+lyrics: Says baby, let me buy you one more gin
+lyrics: I say I'm fine, I'm with my friends
+lyrics: He says the night is young, it never ends
+[section chorus]
+bars: 8
+lyrics: I spelled it out for you, N and O
+lyrics: Two little letters, nice and slow
+lyrics: I said it once and I said it plain
+lyrics: Don't make me spell it out again
+[section verse2 < verse]
+lyrics: He tipped his hat and he combed his hair
+lyrics: He said I've been watching you from there
+lyrics: I said the watching has to stop
+lyrics: Go take your hat back to your spot
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Now every girl in this old bar
+lyrics: Is laughing at you from afar
+lyrics: So take your hat and take your cue
+lyrics: Nobody here is waiting on you
+[section outro]
+bars: 4

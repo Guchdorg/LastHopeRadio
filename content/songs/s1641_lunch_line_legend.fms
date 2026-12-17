@@ -1,0 +1,59 @@
+# lunch line legend: batch B13
+id: s1641_lunch_line_legend
+title: Lunch Line Legend
+artist: a209_kid_cumberland
+year: 1992
+genre: hiphop
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: any
+season: fall
+phase: any
+themes: humor, friends, small_town
+vocal: m
+source: library
+bpm: 94
+style: early 1990s hip hop, funky bass loop, hard snare, scratched samples, young male rap, bouncy and playful, boom bap
+seed: 41641
+form: intro verse chorus verse2 chorus verse3 chorus outro
+# est 3:24
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: Tray in my hands, I'm first in line
+lyrics: Mystery meat, but I feel fine
+lyrics: Rolling with the crew, we're six deep
+lyrics: Fruit cup gets traded, nothing cheap
+lyrics: Milk carton chilling, straw in the back
+lyrics: Got my pizza square, no time to slack
+lyrics: Walk through the room like I own the floor
+lyrics: Everybody knows me, they want more
+[section chorus]
+bars: 8
+lyrics: Lunch line legend
+lyrics: Rolling down the hall
+lyrics: Lunch line legend
+lyrics: Tater tots for all
+[section verse2 < verse]
+lyrics: Table in the corner, that's my throne
+lyrics: Peanut butter queen on the phone
+lyrics: Teacher walks by, we all freeze
+lyrics: Then we crack up with a sneeze
+lyrics: Bell is ringing, trays go flying
+lyrics: Nobody's lying, we're all trying
+lyrics: Back to class with a smile and a grin
+lyrics: Come tomorrow, we begin
+[section verse3 < verse]
+lyrics: Years from now, I'll tell the kids
+lyrics: About the legend of the lunch ladies' bids
+lyrics: Cold green beans and a slice of pie
+lyrics: Wave that spork up to the sky
+lyrics: Hall monitor gives me the eye
+lyrics: I just tip my hat and say goodbye
+lyrics: Cafeteria king, the stories grow
+lyrics: Lunch line legend, don't you know
+[section outro]
+bars: 4

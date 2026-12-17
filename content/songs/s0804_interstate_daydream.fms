@@ -1,0 +1,44 @@
+# interstate daydream: batch W
+id: s0804_interstate_daydream
+title: Interstate Daydream
+artist: a072_brent_ashworth
+year: 1987
+genre: pop80s
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: road, freedom, memory
+vocal: m
+bpm: 118
+style: upbeat pop rock, synth hooks, electric guitar, big snare, clean male vocal, bright and breezy, late 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:07
+source: library
+seed: 82228
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Windows down on a summer road
+lyrics: Sunglasses and a lighter load
+lyrics: Radio's playing our favorite song
+lyrics: Thinking about where we belong
+[section chorus]
+bars: 8
+lyrics: Interstate daydream
+lyrics: Roll on, roll on
+lyrics: Interstate daydream
+lyrics: Singing till the dawn
+[section verse2 < verse]
+lyrics: Mile markers fly like falling stars
+lyrics: Past the barn and the old cars
+lyrics: I could drive forever on this ride
+lyrics: With you right here by my side
+[section solo]
+bars: 44
+[section outro]
+bars: 4

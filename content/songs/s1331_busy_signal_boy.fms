@@ -1,0 +1,48 @@
+# busy signal boy: batch B06
+id: s1331_busy_signal_boy
+title: Busy Signal Boy
+artist: a181_moxie_rae
+year: 1990
+genre: pop80s
+mood: wry, upbeat
+energy: 4
+tod: evening
+weather: clear
+season: spring
+phase: any
+themes: love, humor, small_town
+vocal: f
+source: library
+bpm: 118
+style: pop dance, hip drum machine, bright synth hooks, sassy female vocal, polished 1990 production, snappy and fun
+seed: 72166
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:59
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I dial your number, nine times in a row
+lyrics: All I get is beep, beep, beep, oh no
+lyrics: Who are you talking to, who?
+lyrics: Is she in the hall, cord in tow
+[section chorus]
+bars: 8
+lyrics: Busy signal boy, busy signal boy
+lyrics: I'm twirling the cord, I'm losing my joy
+lyrics: Hang it up, hang it up, call me back
+lyrics: Busy signal boy, you're off the track
+[section verse2 < verse]
+lyrics: Slip a note in the locker, spray perfume
+lyrics: Tape it to the dashboard, to the room
+lyrics: Sit by the phone, nails in a row
+lyrics: Busy signal boy, don't you know
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Ring ring, pick up, pick up
+lyrics: Ring ring, don't give up
+[section outro]
+bars: 4

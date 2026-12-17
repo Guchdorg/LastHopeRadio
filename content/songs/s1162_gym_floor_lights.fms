@@ -1,0 +1,48 @@
+# gym floor lights: batch B02
+id: s1162_gym_floor_lights
+title: Gym Floor Lights
+artist: a169_carolyn_westbrook
+year: 1983
+genre: soft_rock
+mood: tender, melancholy
+energy: 2
+tod: evening
+weather: any
+season: spring
+phase: any
+themes: love, memory
+vocal: f
+source: library
+bpm: 66
+style: adult contemporary soft rock, soaring piano, light drums, sweeping strings, clear female vocal, slow dance ballad, early 80s
+seed: 96134
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:23
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Crepe paper and a mirror ball
+lyrics: The floor smells like wax
+lyrics: You took my hand across the room
+lyrics: And I lost track of facts
+[section chorus]
+bars: 8
+lyrics: Under the gym floor lights
+lyrics: We were nineteen forever
+lyrics: Under the gym floor lights
+lyrics: Nothing mattered but together
+[section verse2 < verse]
+lyrics: Chaperone was dozing off
+lyrics: The band played one more slow
+lyrics: Your corsage wilted on my wrist
+lyrics: And I never let it go
+[section bridge]
+bars: 8
+lyrics: I wonder if you still remember
+lyrics: The last song of the night
+lyrics: How the whole gym held its breath
+lyrics: And dimmed the lights
+[section outro]
+bars: 4

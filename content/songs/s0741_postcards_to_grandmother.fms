@@ -1,0 +1,50 @@
+id: s0741_postcards_to_grandmother
+title: Postcards to Grandmother
+artist: a069_glass_metro
+year: 1985
+genre: pop80s
+mood: tender, hopeful
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: family, memory
+vocal: group
+bpm: 116
+style: new-romantic synth-pop, cold synthesizers, arpeggios, electronic drums, smooth yearning group vocal, mid 80s production, glossy and wistful
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:02
+source: library
+seed: 82009
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: I send her a postcard from every town
+lyrics: a harbor, a bridge, or a field of grain
+lyrics: she lines them on the mantel, row by row
+lyrics: and reads them to the neighbors when it rains
+lyrics: a pin on her map for each place I've been
+lyrics: so she says she's seen what I've seen
+[section chorus]
+bars: 12
+lyrics: Postcards to Grandmother, wish you were here
+lyrics: postcards to Grandmother, I'll be home soon
+lyrics: tell her I'm well, and the nights are clear
+lyrics: postcards to Grandmother, under the moon
+[section verse2 < verse]
+lyrics: She writes me back in pencil, shaky and slow
+lyrics: the cat is fine, the garden's coming in
+lyrics: she's keeping supper warm, just so I know
+lyrics: she'd have me home, but she's proud of me
+lyrics: the last line says, wear your coat, it's cold
+lyrics: I fold it small, like I'm ten years old
+[section bridge]
+bars: 12
+lyrics: Stamp it, send it, count the days
+lyrics: there's a light on in her window, always
+[section outro]
+bars: 8
+

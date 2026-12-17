@@ -1,0 +1,50 @@
+# transfer at fifth and nowhere: est 2:58
+id: s1135_transfer_at_fifth_and_nowhere
+title: Transfer at Fifth and Nowhere
+artist: a199_cold_fountain
+year: 1984
+genre: new_wave
+mood: melancholy, wry
+energy: 3
+tod: morning
+weather: fog
+season: winter
+phase: any
+themes: road, night, loss
+vocal: group
+source: library
+bpm: 118
+style: moody new wave, chorus guitar, driving synth bass, tight drum machine, deadpan male vocal, moody 1980s new wave, chorus guitar, driving synth bass, tight drum machine, deadpan male vocal, cold and spacious
+seed: 80070
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:58
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Waiting for a bus that never comes
+lyrics: Transfer in my pocket, hands in my gums
+lyrics: Fog on the street and a clock on the wall
+lyrics: Everybody's here and no one's at all
+[section chorus]
+bars: 8
+lyrics: Transfer at Fifth and Nowhere
+lyrics: Transfer at Fifth and Nowhere
+lyrics: Is anyone there, is anyone there
+lyrics: Transfer at Fifth and Nowhere
+[section verse2 < verse]
+lyrics: Driver nods but he doesn't say
+lyrics: The route number's blurred and I'm turned away
+lyrics: Ticket's soft from the folding it takes
+lyrics: I hold on to what the morning makes
+[section bridge]
+bars: 8
+lyrics: One more stop, then I'm on my own
+lyrics: The sidewalk's wet, and I'm all alone
+lyrics: Walking in step with a distant light
+lyrics: Everything is gray, and it's right
+[section solo]
+bars: 32
+[section outro]
+bars: 4

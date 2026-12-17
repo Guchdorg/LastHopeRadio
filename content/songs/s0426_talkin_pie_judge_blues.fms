@@ -1,0 +1,59 @@
+# talkin' pie judge blues: batch N song
+# est 3:15
+id: s0426_talkin_pie_judge_blues
+title: Talkin' Pie Judge Blues
+artist: a061_amos_tenney
+year: 1963
+genre: folk
+mood: wry, upbeat
+energy: 3
+tod: day
+weather: any
+season: summer
+phase: any
+themes: humor, small_town, work
+vocal: m
+source: library
+bpm: 118
+style: talking blues folk, single fingerpicked acoustic guitar with a steady thumb bass, spoken-sung dry male vocal, harmonica fills, 1950s coffeehouse
+seed: 42618
+form: intro verse chorus verse2 chorus verse3 chorus verse4 outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: Well, they asked me to be the pie
+lyrics: judge at the county fair this year
+lyrics: I said it's a hard job, but somebody's gotta be here
+lyrics: there were forty-two pies on a table in the sun
+lyrics: and a hundred eyes watching, and I'd just begun
+[section chorus]
+bars: 8
+lyrics: Lord, I'm just a pie judge, talkin' pie judge blues
+lyrics: I can't pick a winner, I'll be the one who loses
+lyrics: if I say the peach, the apple's gonna cry
+lyrics: if I say the cherry, there'll be a fight by and by
+[section verse2]
+bars: 16
+lyrics: First I tried the lemon, and it nearly shut my eyes
+lyrics: then the rhubarb from the widow, and I asked for a surprise
+lyrics: she watched me chew, her arms were crossed,
+lyrics: her chin was held up high
+lyrics: I said, ma'am, that is a masterpiece,
+lyrics: and she said, I know why
+[section verse3]
+bars: 16
+lyrics: By the thirty-ninth, I was a mess, I felt about as full
+lyrics: as a tick on a hound dog who'd been eating bull
+lyrics: I took a seat, I took a breath, I took a sip of tea
+lyrics: and I looked at the table and it looked right back at me
+[section verse4]
+bars: 16
+lyrics: So I gave them all a ribbon, I said, blue is for you
+lyrics: and red is for you, and so is the white and the other hue
+lyrics: and they chased me out the gate
+lyrics: with a rolling pin and a spoon
+lyrics: I ran all the way home and I'm still running, as of noon
+[section outro]
+bars: 4

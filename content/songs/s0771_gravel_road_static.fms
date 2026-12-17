@@ -1,0 +1,44 @@
+# gravel road static: batch V
+id: s0771_gravel_road_static
+title: Gravel Road Static
+artist: a093_the_third_shift
+year: 1992
+genre: alt_rock
+mood: tense, defiant
+energy: 5
+tod: evening
+weather: storm
+season: any
+phase: any
+themes: road, rain
+vocal: group
+bpm: 132
+style: grunge-leaning alternative, heavy distorted guitar, thudding drums, growling male vocal, early 1990s, noisy and thick
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:40
+source: library
+seed: 82195
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Truck radio crackles when the lightning's near
+lyrics: Gravel spitting up as I shift gear
+lyrics: Every station's blurring into one long hiss
+lyrics: There's something out there that I can't miss
+[section chorus]
+bars: 8
+lyrics: Gravel road static, in my head
+lyrics: Gravel road static, ringing red
+lyrics: Turn it up, turn it up
+lyrics: Gravel road static, can't give up
+[section verse2 < verse]
+lyrics: Wipers going double, but the rain won't stop
+lyrics: Headlights catch a mailbox, and a row of crop
+lyrics: I don't know where I'm going, but I know I'm there
+lyrics: Gravel road static, in the air
+[section solo]
+bars: 40
+[section outro]
+bars: 4

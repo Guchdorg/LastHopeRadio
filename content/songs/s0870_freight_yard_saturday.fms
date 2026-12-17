@@ -1,0 +1,44 @@
+# freight yard saturday: batch Y
+id: s0870_freight_yard_saturday
+title: Freight Yard Saturday
+artist: a018_silver_spur_express
+year: 1982
+genre: country
+mood: upbeat
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: work, friends, road
+vocal: group
+bpm: 134
+style: western country rock, driving drums, twangy electric guitar, fiddle, group vocals, early 1980s country rock, fast shuffle, twangy lead guitar, barroom piano, short punchy lines
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:59
+source: library
+seed: 82294
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Switch engine kicks up dust
+lyrics: Boxcars line the track
+lyrics: Saturday night in the freight yard
+lyrics: Nobody's looking back
+[section chorus]
+bars: 8
+lyrics: Freight yard Saturday
+lyrics: Let the engines play
+lyrics: Pay is in my pocket
+lyrics: And the night's a mile away
+[section verse2 < verse]
+lyrics: Brakeman tips his cap
+lyrics: Trades his lantern for a song
+lyrics: Fiddle on a tailgate
+lyrics: We'll be dancing all night long
+[section solo]
+bars: 52
+[section outro]
+bars: 4

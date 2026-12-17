@@ -1,0 +1,388 @@
+# Last Hope Radio: Hal Whitaker, generic (Hometown 100.4, can air any time in his era)
+
+@hal_station_id_01
+#: category=station_id voice=hal
+This is Hometown one hundred point four.
+Serving Knox County, one song at a time.
+
+@hal_station_id_02
+#: category=station_id voice=hal
+Hometown one hundred point four, Irvington.
+Good music, good company, and a voice you know.
+
+@hal_station_id_03
+#: category=station_id voice=hal
+You're tuned to Hometown one-oh-oh point four.
+The sound of the county, all day long.
+
+@hal_station_id_04
+#: category=station_id voice=hal
+Hometown one hundred point four.
+From Irvington to Brandenburg, we've got you covered.
+
+@hal_station_id_05
+#: category=station_id voice=hal lead=yes
+You're listening to Hometown one hundred point four.
+Stay right where you are. Here's some music.
+
+@hal_station_id_06
+#: category=station_id voice=hal lead=yes
+Hometown one-oh-oh point four, here in Irvington.
+Settle in, friends. This one's on the house.
+
+@hal_station_id_07
+#: category=station_id voice=hal lead=yes
+That's Hometown one hundred point four, your friend on the dial.
+Let's keep the afternoon moving. Here we go.
+
+@hal_station_id_08
+#: category=station_id voice=hal lead=yes
+This is Hometown one hundred point four.
+I'm Hal Whitaker, and the next one's a good one.
+
+@hal_greeting_01
+#: category=greeting voice=hal tod=morning
+Good morning, Knox County.
+It's a fine summer morning here at Hometown one hundred point four.
+Pour yourself something hot, and let's get started.
+
+@hal_greeting_02
+#: category=greeting voice=hal tod=morning
+Rise and shine, folks. This is Hal Whitaker.
+The coffee's on, the sun's up, and so are we.
+
+@hal_greeting_03
+#: category=greeting voice=hal tod=day
+Good afternoon, everybody.
+Hal Whitaker here on Hometown one hundred point four.
+Hope you found some shade.
+
+@hal_greeting_04
+#: category=greeting voice=hal tod=day
+Hello again, Knox County.
+Middle of the day, and the radio's right where you left it.
+
+@hal_greeting_05
+#: category=greeting voice=hal tod=evening
+Good evening, folks.
+The sun's going down over the county, and we're still here.
+Easy listening, coming right up.
+
+@hal_greeting_06
+#: category=greeting voice=hal tod=evening
+Evening, neighbors. Hal Whitaker with you.
+Kick your shoes off. The heat can wait till tomorrow.
+
+@hal_greeting_07
+#: category=greeting voice=hal tod=night
+Good evening, and good night, if you're one of the early ones.
+This is Hometown one hundred point four.
+We'll keep the light on for you.
+
+@hal_greeting_08
+#: category=greeting voice=hal tod=night
+It's late, and you're still up. So am I.
+Hal Whitaker, Hometown one-oh-oh point four.
+Let's keep each other company.
+
+@hal_weather_01
+#: category=weather voice=hal
+Another hot one in Knox County today.
+Highs in the middle nineties, and the air's thick as gravy.
+Drink water, and stay out of the afternoon sun.
+
+@hal_weather_02
+#: category=weather voice=hal tod=morning
+Here's your weather. It's already eighty out there, and it's not even ten.
+Plan on a high near ninety-five.
+Do your outdoor chores early, folks.
+
+@hal_weather_03
+#: category=weather voice=hal tod=day
+It's a scorcher out there. Ninety-six at the airport.
+If your porch thermometer says more than that, don't argue with it.
+Just move into the shade.
+
+@hal_weather_04
+#: category=weather voice=hal weather=rain
+We've got rain moving through the county.
+It won't cool things off for long, but it's a pleasure to hear on the roof.
+Drive slow, and keep your lights on.
+
+@hal_weather_05
+#: category=weather voice=hal weather=rain
+A light rain's falling over Irvington and out toward Ekron.
+The gardens will be happy, and so will anyone who's been waiting on it.
+Enjoy it while it lasts.
+
+@hal_weather_06
+#: category=weather voice=hal weather=storm
+We've got thunderstorms rolling across the county.
+Heavy rain, a lot of lightning, and some gusty wind.
+Stay indoors, unplug what you can, and keep away from the windows.
+
+@hal_weather_07
+#: category=weather voice=hal weather=storm tod=evening
+There's a line of storms coming in from the west this evening.
+Muldraugh and West Point should see it first.
+Pull the chairs in off the porch, folks.
+
+@hal_weather_08
+#: category=weather voice=hal tod=night
+Tonight will be muggy and still, with a low near seventy-two.
+Open a window if it's safe, and let the fan do the talking.
+Tomorrow looks a lot like today.
+
+@hal_bulletin_01
+#: category=bulletin voice=hal
+I have a statement from the county, and I'll read it exactly as it was given to us.
+"Residents are asked to remain indoors until further notice."
+That's the whole statement, friends. I'll pass along more as I get it.
+
+@hal_bulletin_02
+#: category=bulletin voice=hal
+A word from county officials.
+"Residents are asked to keep their doors locked and to avoid unnecessary travel."
+Nothing else was added. Take care of each other out there.
+
+@hal_bulletin_03
+#: category=bulletin voice=hal
+Here's a notice, read as received.
+"A boil-water advisory is in effect for all of Knox County."
+That means boil your water for at least one full minute before you drink it.
+Do that, and you'll be just fine.
+
+@hal_bulletin_04
+#: category=bulletin voice=hal
+This just came in.
+"Roadblocks have been established on the highway near Muldraugh. Drivers are asked to use alternate routes."
+Those are the words they gave us. If you can stay home, that's the easiest route of all.
+
+@hal_bulletin_05
+#: category=bulletin voice=hal
+The county has issued the following.
+"The situation is described as contained."
+That's the sentence, folks, and I'll leave it for you to weigh.
+I'll keep the radio on and keep reading what comes in.
+
+@hal_bulletin_06
+#: category=bulletin voice=hal
+Here's a message for all of Knox County.
+"Residents are asked to check on their neighbors by telephone, and not in person."
+Pick up the phone and call someone today. It means a lot to hear a familiar voice.
+
+@hal_bulletin_07
+#: category=bulletin voice=hal
+Officials have announced that emergency shelters are being arranged.
+The locations are, quote, "to be announced."
+When I know where, you'll know where. Until then, stay home and stay calm.
+
+@hal_bulletin_08
+#: category=bulletin voice=hal
+Here is the latest from the county, word for word.
+"Residents are asked to conserve water and to keep radios tuned for updates."
+Well, that last part's easy. We're not going anywhere.
+
+@hal_intro_01
+#: category=intro voice=hal lead=yes
+Something smooth for a warm afternoon.
+Here's one for you.
+
+@hal_intro_02
+#: category=intro voice=hal lead=yes
+This next one's been on the shelf here a long time.
+It still sounds fine to me. Here we go.
+
+@hal_intro_03
+#: category=intro voice=hal lead=yes
+If you're driving the back roads right now, this one's for you.
+Keep your hands at ten and two.
+
+@hal_intro_04
+#: category=intro voice=hal lead=yes
+A little slow and easy, to take the edge off the day.
+Sit back. Here it is.
+
+@hal_intro_05
+#: category=intro voice=hal lead=yes
+Here's a song for anybody who's sitting on a porch right now.
+Enjoy the breeze, if you've got one.
+
+@hal_intro_06
+#: category=intro voice=hal lead=yes
+You know, they don't write them like this anymore.
+Well, maybe they do. I just like this one.
+
+@hal_intro_07
+#: category=intro voice=hal lead=yes
+This one goes out to anyone who's worked a long day.
+You've earned it. Here's a little something.
+
+@hal_intro_08
+#: category=intro voice=hal lead=yes
+I've played this one many times, and I never get tired of it.
+That's how you know it's a good one. Here you go.
+
+@hal_intro_09
+#: category=intro voice=hal lead=yes
+Let's turn the dial a little warmer.
+Here's something to hum along with.
+
+@hal_intro_10
+#: category=intro voice=hal lead=yes
+A good song makes the kitchen feel bigger.
+So here's a good song.
+
+@hal_intro_11
+#: category=intro voice=hal lead=yes
+If you've got somebody close, give them a nod.
+If you don't, I'll keep you company. Here's the next one.
+
+@hal_intro_12
+#: category=intro voice=hal lead=yes
+Nothing fancy, just a tune with a nice swing to it.
+Tap your foot, folks.
+
+@hal_intro_13
+#: category=intro voice=hal lead=yes
+Let's slow things down a notch.
+Close your eyes if it's safe to. Here's the next one.
+
+@hal_intro_14
+#: category=intro voice=hal lead=yes
+This one's got a bit of a smile in it.
+I think we could all use that. Here's one for you.
+
+@hal_backsell_01
+#: category=backsell voice=hal
+Now, wasn't that a pleasant one?
+You're listening to Hometown one hundred point four.
+
+@hal_backsell_02
+#: category=backsell voice=hal
+That one never gets old.
+Hal Whitaker here, and there's plenty more where that came from.
+
+@hal_backsell_03
+#: category=backsell voice=hal
+Sweet and easy, just the way I like it.
+Hometown one-oh-oh point four, staying right here with you.
+
+@hal_backsell_04
+#: category=backsell voice=hal
+Well, that was a good stretch of road.
+You're listening to Hometown one hundred point four.
+
+@hal_backsell_05
+#: category=backsell voice=hal
+I hope you caught every note of that.
+I know I did. More coming up.
+
+@hal_backsell_06
+#: category=backsell voice=hal
+Lovely. Just lovely.
+I'm Hal Whitaker, and this is Hometown one hundred point four.
+
+@hal_backsell_07
+#: category=backsell voice=hal
+Somebody out there just smiled. I could feel it.
+Stay with me, Knox County.
+
+@hal_backsell_08
+#: category=backsell voice=hal
+That's the kind of music that makes a long day shorter.
+More to come, right here.
+
+@hal_backsell_09
+#: category=backsell voice=hal
+There you go, folks.
+Hometown one hundred point four, keeping you company.
+
+@hal_backsell_10
+#: category=backsell voice=hal
+Well now. That's a fine way to spend a few minutes.
+Don't go anywhere.
+
+@hal_banter_01
+#: category=banter voice=hal
+My wife June says I talk to the radio more than I talk to her.
+I told her that's because the radio doesn't interrupt.
+(laugh) I'm still working on the apology.
+
+@hal_banter_02
+#: category=banter voice=hal
+I stopped by the feed store the other day, and Walt asked me what I thought of the weather.
+I said, Walt, I'm a professional. I'll tell you tomorrow.
+He didn't laugh either.
+
+@hal_banter_03
+#: category=banter voice=hal
+Good luck to the high-school ball team this weekend.
+I hear the pitcher's got an arm like a garden hose. Plenty of pressure, a little unpredictable.
+Go get them, boys.
+
+@hal_banter_04
+#: category=banter voice=hal
+The church supper was a big success last week.
+I counted four kinds of potato salad and I sampled every one, strictly for the listeners.
+June says that's not a real reason.
+
+@hal_banter_05
+#: category=banter voice=hal
+Twenty-five years I've been on this station.
+I've seen three owners, two transmitters, and one very stubborn coffee maker.
+The coffee maker is the only thing that hasn't changed.
+
+@hal_banter_06
+#: category=banter voice=hal
+Here's one for the dads.
+Why did the scarecrow get a promotion?
+Because he was outstanding in his field. (laugh) Thank you, thank you.
+
+@hal_banter_07
+#: category=banter voice=hal
+June planted tomatoes this year, and they're coming in so fast, I'm leaving bags of them on the neighbors' porches.
+If you get a bag and you don't know who sent it, it was probably us.
+Eat up.
+
+@hal_banter_08
+#: category=banter voice=hal
+Somebody asked me once what the secret to staying on the air for twenty-five years is.
+I said, get up before the birds and be nice to the engineer.
+It's the early hours, friends, and they've been good to me.
+
+@hal_tip_01
+#: category=tip voice=hal
+A little advice from your neighbor Hal.
+In this heat, drink water before you feel thirsty.
+By the time you're thirsty, you're already behind.
+
+@hal_tip_02
+#: category=tip voice=hal
+If you've got an older neighbor, pick up the phone today.
+Just ask how they're holding up, and if they need anything.
+That small call can do a world of good.
+
+@hal_tip_03
+#: category=tip voice=hal
+Keep a few jugs of clean water filled in the cupboard.
+It's cheap, it's easy, and you'll be glad it's there.
+That's all it takes.
+
+@hal_tip_04
+#: category=tip voice=hal
+If it's too hot to sleep, try a damp cloth on your neck and a fan by the window.
+It won't fix everything, but it'll take the edge off.
+Rest is important, folks.
+
+@hal_tip_05
+#: category=tip voice=hal
+A good habit in uncertain times: keep a battery radio in the kitchen, with fresh batteries.
+That way you always know where to find us.
+We'll always be here.
+
+@hal_tip_06
+#: category=tip voice=hal
+Check your flashlight batteries this week.
+Then check them again next week.
+You'll thank me later. Trust me.

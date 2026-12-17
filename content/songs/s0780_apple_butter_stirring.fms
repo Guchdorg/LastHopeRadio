@@ -1,0 +1,44 @@
+# apple butter stirring: batch V
+id: s0780_apple_butter_stirring
+title: Apple Butter Stirring
+artist: a121_ivy_dean_mullins
+year: 1984
+genre: bluegrass
+mood: peaceful, upbeat
+energy: 3
+tod: day
+weather: clear
+season: fall
+phase: any
+themes: friends, memory, work
+vocal: f
+bpm: 118
+style: bluegrass, bright banjo, fiddle, mandolin, clear high female vocal, mid 1980s, warm and rolling
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:59
+source: library
+seed: 82204
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Copper kettle bubbling on the backyard fire
+lyrics: Stir it with a paddle that's as long as a wire
+lyrics: Cinnamon and cloves and a bushel of fruit
+lyrics: Neighbors come with jars in a line to the root
+[section chorus]
+bars: 8
+lyrics: Stir it slow, stir it round
+lyrics: Apple butter bubbling down
+lyrics: Fall is here, and the leaves are red
+lyrics: Stir it slow, and be fed
+[section verse2 < verse]
+lyrics: Grandma tells a story as the sun slides low
+lyrics: Children lick the spoon with a sticky glow
+lyrics: When it's thick enough to mound up on a plate
+lyrics: We'll spread it on a biscuit, and we'll celebrate
+[section solo]
+bars: 40
+[section outro]
+bars: 4

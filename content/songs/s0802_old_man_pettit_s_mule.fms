@@ -1,0 +1,44 @@
+# old man pettit's mule: batch W
+id: s0802_old_man_pettit_s_mule
+title: Old Man Pettit's Mule
+artist: a054_hollis_greer
+year: 1970
+genre: folk
+mood: wry, upbeat
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: humor, small_town, work
+vocal: m
+bpm: 110
+style: appalachian folk, fingerpicked acoustic guitar, harmonica, no drums, weathered male vocal, bouncy and dry, early 1970s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:03
+source: library
+seed: 82226
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Old man Pettit had a mule named Jane
+lyrics: Stubborn as a stone in the rain
+lyrics: She wouldn't plow and she wouldn't pull
+lyrics: Sat down in the road with a mouth full
+[section chorus]
+bars: 8
+lyrics: Oh, Old Man Pettit's mule
+lyrics: Oh, she's nobody's fool
+lyrics: She'll go where she wants to go
+lyrics: And that's all anybody knows
+[section verse2 < verse]
+lyrics: He begged and he sang and he gave her pie
+lyrics: She just looked at him with a mule's-eye
+lyrics: Finally he sat and he shared the shade
+lyrics: And Jane got up when she was ready, I'm afraid
+[section solo]
+bars: 36
+[section outro]
+bars: 4

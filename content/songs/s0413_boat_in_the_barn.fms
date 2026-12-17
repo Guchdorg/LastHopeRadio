@@ -1,0 +1,59 @@
+# boat in the barn: batch N song
+# est 2:55
+id: s0413_boat_in_the_barn
+title: Boat in the Barn
+artist: a018_silver_spur_express
+year: 1982
+genre: country
+mood: wry, hopeful
+energy: 3
+tod: any
+weather: any
+season: any
+phase: any
+themes: humor, small_town, hope
+vocal: group
+source: library
+bpm: 104
+style: easygoing country shuffle, clean electric guitar, steel guitar, brushed drums, walking bass, warm male lead with harmonies, early 80s
+seed: 41305
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Uncle Boone built a boat in the
+lyrics: barn the summer it didn't rain
+lyrics: forty miles from any creek, and he said it was no strain
+lyrics: the neighbors drove on by and
+lyrics: laughed and tooted at the sight
+lyrics: he'd just wave and keep on sanding by a lantern every night
+[section chorus]
+bars: 8
+lyrics: There's a boat in the barn, a boat in the barn
+lyrics: and the sky's been dry for a year
+lyrics: but Boone just smiles and checks his lines
+lyrics: he says, boys, one day it's gonna be here
+[section verse2]
+bars: 12
+lyrics: He painted on a name in red, a name I can't recall
+lyrics: and he stocked it up with beans and
+lyrics: rope and a flashlight and a ball
+lyrics: we'd ask him why, he'd tip his
+lyrics: hat and look off down the road
+lyrics: and say a man ought to be ready
+lyrics: for whatever the Lord's got stowed
+[section solo]
+bars: 8
+[section verse3]
+bars: 12
+lyrics: Well, the skies went black in April
+lyrics: and the creek came up the hill
+lyrics: it took the fence, it took the shed,
+lyrics: and the neighbors stood there still
+lyrics: and out came Boone with a grin like the sun after the rain
+lyrics: and he rowed the whole street out to
+lyrics: dry on the roof of Miller's train
+[section outro]
+bars: 4

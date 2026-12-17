@@ -1,0 +1,48 @@
+# skate floor rendezvous: batch B09
+id: s1458_skate_floor_rendezvous
+title: Skate Floor Rendezvous
+artist: a066_neon_carousel
+year: 1985
+genre: pop80s
+mood: upbeat, hopeful
+energy: 5
+tod: evening
+weather: any
+season: summer
+phase: any
+themes: love, friends, small_town
+vocal: group
+source: library
+bpm: 126
+style: upbeat 1980s synth-pop, sparkling keyboards, gated drums, funky bass, bright group vocals, dance floor feel
+seed: 89066
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Disco ball is spinning slow
+lyrics: Skates are laced up tight
+lyrics: Couples glide beneath the lights
+lyrics: Everything feels right
+[section chorus]
+bars: 8
+lyrics: Skate floor rendezvous, meet me there
+lyrics: Skate floor rendezvous, spin in the air
+lyrics: Wheels are humming, hearts are racing
+lyrics: Skate floor rendezvous, nowhere else to be
+[section verse2 < verse]
+lyrics: Snack bar pizza by the rail
+lyrics: Quarter in the jukebox slot
+lyrics: You hold out your hand to me
+lyrics: Say come on, give it a shot
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Backward, forward, round we go
+lyrics: Round we go
+[section outro]
+bars: 8

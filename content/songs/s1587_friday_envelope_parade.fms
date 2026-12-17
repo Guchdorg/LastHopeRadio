@@ -1,0 +1,44 @@
+# friday envelope parade: batch B12
+id: s1587_friday_envelope_parade
+title: Friday Envelope Parade
+artist: a221_the_payroll_horns
+year: 1984
+genre: heartland_rock
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: any
+season: summer
+phase: any
+themes: work, friends, humor
+vocal: group
+source: library
+bpm: 128
+style: 1980s good-time bar-band pop-rock, punchy sax and horns, doo-wop harmonies, bouncy piano, rowdy
+seed: 67592
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:52
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Friday's here and the envelope's thin
+lyrics: But we march down to the bar
+lyrics: Brass in the street, hats in the air
+lyrics: Somebody's trombone is flat
+[section chorus]
+bars: 8
+lyrics: Friday envelope parade, parade
+lyrics: Everybody's poor but everybody's paid
+lyrics: Friday parade, honk your horn
+lyrics: Spend it all before it's morn
+[section verse2 < verse]
+lyrics: The foreman buys the first round
+lyrics: The janitor claims the pool table
+lyrics: The waitress dances on her tiptoes
+lyrics: And the jukebox winks along
+[section solo]
+bars: 36
+[section outro]
+bars: 8

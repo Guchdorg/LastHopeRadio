@@ -1,0 +1,44 @@
+# polaroid summer: batch X
+id: s0844_polaroid_summer
+title: Polaroid Summer
+artist: a074_crystal_avenue
+year: 1987
+genre: pop80s
+mood: upbeat, tender
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: memory, love
+vocal: group
+bpm: 120
+style: polished pop, layered synthesizers, clean guitar, electronic drums, female group harmonies, polished pop, layered synthesizers, clean guitar, electronic drums, female group harmonies, late 1980s, glossy
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:56
+source: library
+seed: 82268
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Shake it, shake it, watch it grow
+lyrics: Faces float up, faded slow
+lyrics: You at the pier with your sunglasses on
+lyrics: A summer long gone, but not gone
+[section chorus]
+bars: 8
+lyrics: Polaroid summer, white edge frame
+lyrics: Polaroid summer, you called my name
+lyrics: Hold it up to the evening light
+lyrics: Polaroid summer, shining bright
+[section verse2 < verse]
+lyrics: Salt on my lips and sand on my feet
+lyrics: Ice cream melting in the summer heat
+lyrics: Somebody took it and gave it to me
+lyrics: A little piece of the sea
+[section solo]
+bars: 40
+[section outro]
+bars: 4

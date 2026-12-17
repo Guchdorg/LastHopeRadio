@@ -1,0 +1,44 @@
+# barn dance by lantern light: batch X
+id: s0860_barn_dance_by_lantern_light
+title: Barn Dance by Lantern Light
+artist: a118_laurel_fork_mountain_band
+year: 1974
+genre: bluegrass
+mood: upbeat, hopeful
+energy: 5
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: small_town, friends
+vocal: group
+bpm: 146
+style: progressive bluegrass, banjo, mandolin, dobro, upright bass, smooth group harmonies, progressive bluegrass, fast banjo, mandolin, dobro, upright bass, smooth group harmonies, mid 1970s, lively barn dance
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:57
+source: library
+seed: 82284
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hay bales set in a ring
+lyrics: Fiddle starts to sing
+lyrics: Lanterns hung from the rafter beams
+lyrics: Boots keep time like old dreams
+[section chorus]
+bars: 8
+lyrics: Barn dance, barn dance
+lyrics: Take a chance
+lyrics: Swing your partner
+lyrics: Lantern light, lantern light
+[section verse2 < verse]
+lyrics: Dust is rising, grin is wide
+lyrics: Everyone's on the dance floor side
+lyrics: Do-si-do and promenade
+lyrics: Dancing till the night is spent
+[section solo]
+bars: 60
+[section outro]
+bars: 4

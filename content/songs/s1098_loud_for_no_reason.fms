@@ -1,0 +1,54 @@
+# loud for no reason: batch AG grunge trio
+id: s1098_loud_for_no_reason
+title: Loud for No Reason
+artist: a226_slugbark
+year: 1991
+genre: alt_rock
+mood: defiant, wry
+energy: 5
+tod: night, evening
+weather: rain
+season: any
+phase: any
+themes: small_town, freedom
+vocal: m
+bpm: 116
+style: 1991 grunge anthem, quiet mumbled verse, building pre-chorus, huge screamed chorus, noisy distorted guitar, crashing drums
+form: intro verse prechorus chorus verse2 prechorus chorus solo bridge chorus outro
+# est 2:45
+source: library
+seed: 18356
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Nobody's up
+lyrics: Nobody's home
+lyrics: Gas station glow
+lyrics: Hum of the phone
+[section prechorus]
+bars: 4
+lyrics: Something's coming
+lyrics: Don't know what
+[section chorus]
+bars: 8
+lyrics: Loud for no reason
+lyrics: Loud, loud, loud
+lyrics: Nobody asked us
+lyrics: We're loud
+[section verse2 < verse]
+lyrics: Rain on the lot
+lyrics: Boots on the curb
+lyrics: Say what you mean
+lyrics: Or don't say a word
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Yeah, I'm fine
+lyrics: Yeah, I'm fine
+lyrics: Ask me later
+lyrics: I'll be fine
+[section outro]
+bars: 4

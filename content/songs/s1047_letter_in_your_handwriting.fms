@@ -1,0 +1,48 @@
+# letter in your handwriting: batch AD love ballads
+id: s1047_letter_in_your_handwriting
+title: Letter in Your Handwriting
+artist: a216_wade_ellison
+year: 1983
+genre: soul_rnb
+mood: melancholy, tender
+energy: 1
+tod: morning, day
+weather: rain
+season: fall
+phase: any
+themes: love, memory
+vocal: m
+bpm: 68
+style: early 1980s smooth piano ballad, warm tender male vocal, soft strings, gentle electric piano, slow and sincere, 1980s, bittersweet
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:18
+source: library
+seed: 41013
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The mailman left it by my door
+lyrics: A blue stamp, a crooked line
+lyrics: I know the way you cross your t's
+lyrics: I've known them for a time
+[section chorus]
+bars: 8
+lyrics: Letter in your handwriting
+lyrics: I read it twice, then twice more
+lyrics: Letter in your handwriting
+lyrics: Like you're standing at my door
+[section verse2 < verse]
+lyrics: You wrote about the garden gate
+lyrics: The dog that's gone gray
+lyrics: You wrote that you were doing fine
+lyrics: And I know what that means today
+[section bridge]
+bars: 8
+lyrics: I'll write back before the night is through
+lyrics: I'll tell you what I know
+lyrics: That I still keep your picture near
+lyrics: And I never let you go
+[section outro]
+bars: 4

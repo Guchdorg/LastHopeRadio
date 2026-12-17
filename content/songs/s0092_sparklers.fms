@@ -1,0 +1,54 @@
+# sparklers: batch C song
+id: s0092_sparklers
+title: Sparklers
+artist: a071_rocket_summer_club
+year: 1985
+genre: pop80s
+mood: upbeat, hopeful
+energy: 5
+tod: evening, night
+weather: clear
+season: summer
+phase: any
+themes: friends, night
+vocal: group
+source: library
+bpm: 130
+style: bouncy one-hit synth-pop, sparkly keys, handclaps, drum machine, big group chant chorus, 1985 summer-party energy
+seed: 9201
+form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
+# est 2:49
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Fourth of July and the grass is warm
+lyrics: the neighbors brought the lawn chairs out
+lyrics: the dogs are barking at the sky
+lyrics: and everybody's out and about
+[section pre]
+bars: 4
+lyrics: Light it, light it, here it comes
+[section chorus]
+bars: 8
+lyrics: Hey, hey, sparklers in the night
+lyrics: write your name in the dark, make it bright
+lyrics: hey, hey, sparklers in the night
+lyrics: one more summer, hold it tight
+[section verse2]
+bars: 8
+lyrics: Paper hats and the lemonade
+lyrics: somebody's playing a radio
+lyrics: the baby points at every spark
+lyrics: and claps along real slow
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: When the last one burns down to your hand
+lyrics: shake it, let it go
+lyrics: we'll all be here next year again
+lyrics: at least that's what I know
+[section outro]
+bars: 8

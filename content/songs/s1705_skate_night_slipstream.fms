@@ -1,0 +1,50 @@
+# skate night slipstream: batch B15
+id: s1705_skate_night_slipstream
+title: Skate Night Slipstream
+artist: a076_pastel_riot
+year: 1987
+genre: pop80s
+mood: upbeat, defiant
+energy: 5
+tod: evening
+weather: any
+season: summer
+phase: any
+themes: friends, memory
+vocal: group
+bpm: 132
+style: high-energy 80s dance-pop, pumping synths, handclap drum machine, bubbly group vocals, disco-tinged bass
+seed: 51935
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:09
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Rental skates and a glitter ball
+lyrics: Couples drift the floor
+lyrics: Disc jockey gives the call
+lyrics: Everybody wants one more
+[section chorus]
+bars: 12
+lyrics: Skate night slipstream, take me back
+lyrics: Skate night slipstream, find the track
+lyrics: Spin around and don't look down
+lyrics: Skate night slipstream, in this town
+[section verse2 < verse]
+lyrics: Pink and green on the carpet wall
+lyrics: Lace-up laces, tight
+lyrics: Sweet sixteen and the slow song call
+lyrics: Everything feels right
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Backwards, backwards, glide
+lyrics: Backwards, backwards, glide
+lyrics: Hold my hand and don't let go
+lyrics: Let the music slide
+[section outro]
+bars: 4

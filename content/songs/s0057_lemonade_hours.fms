@@ -1,0 +1,49 @@
+# lemonade hours: est 2:57 (177s)
+id: s0057_lemonade_hours
+title: Lemonade Hours
+artist: a039_burnt_orange_sky
+year: 1973
+genre: classic_rock
+mood: peaceful, upbeat
+energy: 2
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: home, nature, friends
+vocal: group
+source: library
+bpm: 92
+style: laid-back southern rock, slide guitar, electric piano, loose lazy drums, easy male group vocal, warm harmonies, hazy 1970s afternoon feel
+seed: 4211
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Pitcher on the porch rail sweating in the sun
+lyrics: Nobody's got a plan and nobody's got a gun
+lyrics: A hammock and a hound dog and the long afternoon
+lyrics: Cicadas in the cedar and a half-remembered tune
+[section verse2 < verse]
+lyrics: Neighbor's got a ball game on the radio
+lyrics: Sound drifts across the yard in a tired kind of flow
+lyrics: Little girl in a sundress with a basket of peas
+lyrics: Counting out the minutes in the shade of the trees
+[section chorus]
+bars: 8
+lyrics: Lemonade hours, drift on by
+lyrics: Nothing's wrong beneath this sky
+lyrics: Lemonade hours, take your time
+lyrics: Everything's sweet and everything's fine
+[section bridge]
+bars: 8
+lyrics: Let the ice melt down
+lyrics: Let the day run slow
+lyrics: Everybody's right here
+lyrics: And there's nowhere to go
+[section solo]
+bars: 12
+[section intro]
+bars: 4
+[section outro]
+bars: 4

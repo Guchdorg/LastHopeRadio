@@ -1,0 +1,48 @@
+# cold coffee weather: batch AG grunge trio
+id: s1099_cold_coffee_weather
+title: Cold Coffee Weather
+artist: a226_slugbark
+year: 1992
+genre: alt_rock
+mood: melancholy, tender
+energy: 2
+tod: night, evening
+weather: rain
+season: fall
+phase: any
+themes: small_town, memory
+vocal: m
+bpm: 72
+style: 1992 acoustic grunge ballad, clean strummed guitar, warm cello, soft brushed drums, cracked tender male vocal
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:06
+source: library
+seed: 62214
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Porch light's out
+lyrics: Cup's gone cold
+lyrics: Rain taps slow
+lyrics: Like it's been told
+[section chorus]
+bars: 8
+lyrics: It's cold coffee weather
+lyrics: Stay a while
+lyrics: Cold coffee weather
+lyrics: Nowhere to be
+[section verse2 < verse]
+lyrics: Dog's asleep
+lyrics: Road's gone quiet
+lyrics: Nobody calls
+lyrics: I don't mind it
+[section bridge]
+bars: 8
+lyrics: All the old songs
+lyrics: Sound the same
+lyrics: But I know them all
+lyrics: By name
+[section outro]
+bars: 4

@@ -1,0 +1,55 @@
+# the man with the telescope: batch N song
+# est 2:55
+id: s0422_the_man_with_the_telescope
+title: The Man with the Telescope
+artist: a050_carter_lowell
+year: 1974
+genre: soft_rock
+mood: tender, wry
+energy: 2
+tod: night, evening
+weather: any
+season: any
+phase: any
+themes: humor, night, small_town
+vocal: m
+source: library
+bpm: 66
+meter: 3
+style: warm 70s singer-songwriter soft rock, acoustic guitar, soft piano, gentle strings, brushed drums, intimate male vocal
+seed: 42214
+form: intro verse chorus verse2 chorus bridge verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mister Abbott, next door down, he's got a telescope
+lyrics: on the roof of his garage, and he's got a hope
+lyrics: that someday he will find a star nobody's seen
+lyrics: he stays up late and counts them all,
+lyrics: on a little green screen
+[section chorus]
+bars: 8
+lyrics: Come on up, come on up, and see the moon
+lyrics: he says it's just as close as a kiss in June
+lyrics: the neighbors say he's crazy
+lyrics: I say he's the only man who's looking up
+[section verse2]
+bars: 8
+lyrics: He gave me Saturn once, a ring of ice and light
+lyrics: I stood there on the ladder shaking in the night
+lyrics: he said the light you're seeing left before you were born
+lyrics: and it's still on its way, like a train that's slow
+[section bridge]
+bars: 8
+lyrics: Everybody's got a lens on something far away
+lyrics: mine is just a neighbor and a different kind of day
+[section verse3]
+bars: 8
+lyrics: Now the street is dark and the yards are still
+lyrics: but there's a small red lamp on a garage-top hill
+lyrics: and I climb that ladder sometimes just to say hello
+lyrics: to the man with the telescope and the stars below
+[section outro]
+bars: 4

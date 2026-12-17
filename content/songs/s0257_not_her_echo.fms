@@ -1,0 +1,51 @@
+# not her echo: est 2:56
+id: s0257_not_her_echo
+title: Not Her Echo
+artist: a096_jade_sorenson
+year: 1992
+genre: alt_rock
+mood: defiant, tense
+energy: 5
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: family, freedom
+vocal: f
+bpm: 152
+seed: 34167
+source: library
+style: raw alternative rock, scratchy guitar, loud drums, powerful shouted female vocal, 1992, fast and abrasive
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:56
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: You call me by her name when you're angry at the door
+lyrics: You say I'm just like her, and you've said it all before
+lyrics: Her way of leaving, and her way of staying quiet
+lyrics: I'm sick of being compared to a ghost that I can't buy
+[section chorus]
+bars: 8
+lyrics: I'm not her echo, I'm not her ghost
+lyrics: I'm not the thing you loved and lost the most
+lyrics: Call me by my own name, say it clear and loud
+lyrics: I'm not her echo, and I'm not her cloud
+[section verse2]
+bars: 8
+lyrics: I've got her hands, I've got her temper, I've got her mouth
+lyrics: But I've got a different road that I'm headed south
+lyrics: You can look at me and see her, if you must
+lyrics: But look again, and see the one you can trust
+[section solo]
+bars: 32
+[section bridge]
+bars: 16
+lyrics: I'm not her echo, I'm the voice
+lyrics: I'm the one who gets to make the choice
+lyrics: And maybe someday you will see
+lyrics: That she lives in me, but I am me
+[section outro]
+bars: 16

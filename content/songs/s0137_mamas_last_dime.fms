@@ -1,0 +1,50 @@
+# mama's last dime: batch D song
+# est 2:56
+id: s0137_mamas_last_dime
+title: Mama's Last Dime
+artist: a108_mama_odessa_wray
+year: 1972
+genre: blues
+mood: tender, melancholy
+energy: 2
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: family, memory, home
+vocal: f
+source: library
+bpm: 68
+style: chicago blues, electric guitar, piano, slow shuffling drums, commanding female vocal, deep soulful slow blues, early 1970s
+seed: 4310
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: She had a coin purse made of
+lyrics: leather and a dime that she kept hid
+lyrics: underneath the sugar sack, behind the flour tin
+lyrics: she said, it's not for spending,
+lyrics: child, it's for the day you need it
+lyrics: and I never knew what she was saving it for
+[section chorus]
+bars: 8
+lyrics: Mama's last dime, Mama's last dime
+lyrics: it's the richest thing I ever held
+lyrics: she gave me all she had, and then she gave me more
+lyrics: Mama's last dime, Mama's last dime
+[section verse2]
+bars: 8
+lyrics: When the winter took the coal and my daddy lost his shift
+lyrics: she put that dime into my hand and said, go find us bread
+lyrics: it bought a loaf, a little bag of
+lyrics: beans, and half a pound of hope
+lyrics: and we ate it by the fire in the dark
+[section bridge]
+bars: 4
+lyrics: I've got a few dollars now, and a coat, and a name
+lyrics: but I'd trade the whole sum for that kitchen again
+[section outro]
+bars: 2

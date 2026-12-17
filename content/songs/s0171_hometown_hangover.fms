@@ -1,0 +1,49 @@
+# hometown hangover: est 3:08
+id: s0171_hometown_hangover
+title: Hometown Hangover
+artist: a097_gravel_saint
+year: 1992
+genre: alt_rock
+mood: defiant, wry
+energy: 5
+tod: night, day
+weather: any
+season: any
+phase: any
+themes: small_town, memory, road
+vocal: group
+source: library
+bpm: 112
+style: 1992 gritty alternative rock, buzzy distorted guitar, pounding bass, snarling male vocal, loud big choruses, gang shouts
+seed: 17127
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Came back for the weekend and it all came back
+lyrics: same old diner, same old shack
+lyrics: the football field's smaller than I remember
+lyrics: the grass is still green in the fall and September
+[section verse2 < verse]
+lyrics: Old teacher waves from a pickup truck
+lyrics: says I look all grown up, and I say good luck
+lyrics: my first love's got three kids and a Buick
+lyrics: and a smile that tells me, hey, it's not a gimmick
+[section chorus]
+bars: 8
+lyrics: It's a hometown hangover, I can't shake it off
+lyrics: it's a hometown hangover, I'm never far enough
+lyrics: every road I take leads right back here
+lyrics: hometown hangover, and I don't mind it, dear
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Pour me another cup of memory
+lyrics: I've got a long way down to be
+lyrics: nobody leaves, not really
+lyrics: not when they love it this dearly
+[section outro]
+bars: 8

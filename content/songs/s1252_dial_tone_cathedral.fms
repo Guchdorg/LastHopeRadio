@@ -1,0 +1,48 @@
+# dial tone cathedral: batch B04
+id: s1252_dial_tone_cathedral
+title: Dial Tone Cathedral
+artist: a190_bourbon_static
+year: 1991
+genre: alt_rock
+mood: melancholy, tender
+energy: 3
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: loss, night, memory
+vocal: group
+source: library
+bpm: 116
+style: college-radio alt rock, chiming guitars, driving bass, melancholy male vocal, reverb-drenched, early 90s
+seed: 84412
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Pay phone on the corner by the closed Dairy Dip
+lyrics: Receiver cold against my lip
+lyrics: I dial your number, hang up on the third
+lyrics: The dial tone hums like a hymn unheard
+[section chorus]
+bars: 16
+lyrics: Dial tone cathedral, I stand and pray
+lyrics: Dial tone cathedral, don't walk away
+lyrics: Dial tone cathedral, one more dime
+lyrics: I'll say it all if you pick up this time
+[section verse2 < verse]
+lyrics: Rain drips on the little glass door
+lyrics: I count the quarters and the stars, no more
+lyrics: Somewhere your phone is ringing in the hall
+lyrics: Nobody there to answer at all
+[section bridge]
+bars: 8
+lyrics: I could hang up and go
+lyrics: I could stay here till dawn
+lyrics: The line's a long, long hum
+lyrics: And I'm the only one it's on
+[section outro]
+bars: 8

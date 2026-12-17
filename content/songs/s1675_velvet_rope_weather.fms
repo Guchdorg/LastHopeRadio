@@ -1,0 +1,50 @@
+# velvet rope weather: batch B14
+id: s1675_velvet_rope_weather
+title: Velvet Rope Weather
+artist: a222_sapphire_embassy
+year: 1985
+genre: new_wave
+mood: tense, wry
+energy: 4
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: night, love, humor
+vocal: m
+source: library
+bpm: 120
+style: 1980s glamorous British new romantic band, slap bass, shimmering synths, angular guitar, sleek male vocal, dramatic and stylish
+seed: 72749
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:04
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Doorman wears a silver coat
+lyrics: Rain on his black hat
+lyrics: Velvet rope across the night
+lyrics: And I'm shut out, just like that
+[section chorus]
+bars: 8
+lyrics: Velvet rope weather, velvet rope weather
+lyrics: Hold me in the rain
+lyrics: Velvet rope weather, velvet rope weather
+lyrics: Waiting is my game
+[section verse2 < verse]
+lyrics: Taxi light bleeds on the street
+lyrics: Puddles hold the city
+lyrics: Someone laughs behind the glass
+lyrics: And the music's cold and pretty
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Maybe I'll get in at last
+lyrics: Maybe I'll go home
+lyrics: The night is just a stage and I
+lyrics: Am just a man alone
+[section outro]
+bars: 8

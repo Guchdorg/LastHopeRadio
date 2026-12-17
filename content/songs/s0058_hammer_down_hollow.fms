@@ -1,0 +1,51 @@
+# hammer down hollow: est 2:52 (172s)
+id: s0058_hammer_down_hollow
+title: Hammer Down Hollow
+artist: a040_wolf_hollow
+year: 1987
+genre: classic_rock
+mood: defiant, tense
+energy: 5
+tod: night, day
+weather: any
+season: any
+phase: any
+themes: freedom, work
+vocal: group
+source: library
+bpm: 150
+style: heavy rock, razor-sharp guitar riffs, bass-heavy rhythm, double-kick drums, powerful male vocal, shout-along chorus, fast and aggressive, late 1980s metal-tinged production
+seed: 4212
+form: intro verse prechorus chorus verse2 prechorus chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Born in a valley where the sun comes late
+lyrics: Mother worked the mill and Daddy worked the gate
+lyrics: Learned how to fight with a grin and a fist
+lyrics: Learned how to stand where the weak get missed
+[section verse2 < verse]
+lyrics: Hills hold the thunder and the thunder holds a name
+lyrics: Nobody gets to bend us or to put us to shame
+lyrics: Every man, every woman, every kid on the street
+lyrics: Got a hammer in the heart and a drum in the feet
+[section prechorus]
+bars: 4
+lyrics: Raise it high, bring it down
+lyrics: Hear it from the edge of town
+[section chorus]
+bars: 8
+lyrics: Hammer down, hammer down in the hollow
+lyrics: Hammer down, and the whole crowd follows
+lyrics: Hammer down, till the mountains shake
+lyrics: Hammer down for the ones who stay awake
+[section bridge]
+bars: 4
+lyrics: Hear the echo, hear it ring
+lyrics: Hear the hollow start to sing
+[section solo]
+bars: 48
+[section intro]
+bars: 4
+[section outro]
+bars: 4

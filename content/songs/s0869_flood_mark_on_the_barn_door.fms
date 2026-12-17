@@ -1,0 +1,44 @@
+# flood mark on the barn door: batch Y
+id: s0869_flood_mark_on_the_barn_door
+title: Flood Mark on the Barn Door
+artist: a020_jimmy_ray_stallworth
+year: 1979
+genre: country
+mood: melancholy, defiant
+energy: 2
+tod: evening
+weather: storm
+season: spring
+phase: any
+themes: memory, river, family
+vocal: m
+bpm: 88
+style: country soul, warm electric piano, steel guitar, mid-tempo drums, husky male vocal, 1970s country soul, warm electric piano, weeping steel guitar, husky male vocal, slow and heavy
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:54
+source: library
+seed: 82293
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: In sixty-one the river came
+lyrics: Up past the porch and the cottonwood tree
+lyrics: Daddy scratched a line in the barn door
+lyrics: At the height of the water, he showed me
+[section chorus]
+bars: 8
+lyrics: Flood mark on the barn door
+lyrics: Higher than I'm tall
+lyrics: Reminds me what the water took
+lyrics: And what it left us all
+[section verse2 < verse]
+lyrics: Neighbors came in johnboats
+lyrics: Hauled our hogs up to the ridge
+lyrics: We lost the garden, kept the church
+lyrics: And built the barn by the first snow
+[section solo]
+bars: 16
+[section outro]
+bars: 4

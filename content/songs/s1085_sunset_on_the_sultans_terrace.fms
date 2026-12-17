@@ -1,0 +1,50 @@
+# sunset on the sultans terrace: batch AF tribute acts
+id: s1085_sunset_on_the_sultans_terrace
+title: Sunset on the Sultan's Terrace
+artist: a222_sapphire_embassy
+year: 1986
+genre: new_wave
+mood: tender, wry
+energy: 3
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: love, memory
+vocal: m
+bpm: 96
+style: mid-1980s lush synth new romantic, shimmering pads, melodic slap bass, chiming guitar, dramatic yearning male vocal, 1986
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+source: library
+seed: 7906
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Orange sky
+lyrics: Tea on gold
+lyrics: Distant bells
+lyrics: Never old
+[section chorus]
+bars: 8
+lyrics: Sunset on the terrace
+lyrics: Let it burn so slow
+lyrics: Sunset on the terrace
+lyrics: Where the strangers go
+[section verse2 < verse]
+lyrics: Camel bells
+lyrics: Lanterns lit
+lyrics: Say you'll stay
+lyrics: Just a bit
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Silk and spice
+lyrics: Sails in view
+lyrics: Every sunset
+lyrics: Reminds me of you
+[section outro]
+bars: 4

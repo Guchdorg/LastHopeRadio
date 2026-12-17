@@ -1,0 +1,51 @@
+# sunglasses and gasoline: batch R
+id: s0622_sunglasses_and_gasoline
+title: Sunglasses and Gasoline
+artist: a001_rust_county_line
+year: 1985
+genre: classic_rock
+mood: upbeat, defiant
+energy: 5
+tod: day, evening
+weather: hot
+season: summer
+phase: any
+themes: road, freedom, friends
+vocal: m
+bpm: 132
+seed: 52364
+source: library
+style: gritty bar-band hard rock, twin distorted guitars, driving drums, shout-along choruses, mid 1980s, windows down
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Left the town at noon with a six-string and a plan
+lyrics: Radio on loud and the road going wide
+lyrics: Dust on the dashboard and a tan on my hand
+lyrics: Sun comes in through the open side
+[section chorus]
+bars: 12
+lyrics: Sunglasses and gasoline, wheels on the road
+lyrics: Sunglasses and gasoline, a long way to go
+lyrics: Sunglasses and gasoline, let it fly
+lyrics: Sunglasses and gasoline, under the sky
+[section verse2]
+bars: 8
+lyrics: Truck stop breakfast at a counter bar
+lyrics: Fill the tank up and a map on my knee
+lyrics: Every little town has a neon star
+lyrics: And a cold beer waiting for me
+[section solo]
+bars: 16
+[section bridge]
+bars: 16
+lyrics: Gonna drive till the engine cries
+lyrics: Gonna sing till the sunset goes
+lyrics: Gonna roll with the open skies
+lyrics: Where the highway goes, nobody knows
+[section outro]
+bars: 8

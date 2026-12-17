@@ -1,0 +1,253 @@
+# Last Hope Radio: song intros, batch B03
+
+@intro_s1185_01
+#: category=intro for_song=s1185_thirty_cents_a_dozen
+Hazel Brightwell, with Thirty Cents a Dozen.
+I've been overcharging for eggs in my head all morning.
+Turns out Mama's price was fair.
+
+@intro_s1186_01
+#: category=intro for_song=s1186_radiator_water
+The Tater Hill Drifters want you to know about Radiator Water.
+My rule is, never trust a truck on a hot night.
+Tonight I'm making an exception for this one.
+
+@intro_s1187_01
+#: category=intro for_song=s1187_hand_me_down_hat
+Rufus Tackett sings about a hat, and I respect a hat song.
+It's about what gets passed along.
+It's rarely money. It's usually a hat.
+
+@intro_s1188_01
+#: category=intro for_song=s1188_both_names_on_the_mailbox
+Dale and Wynona Fisk sing Both Names on the Mailbox.
+I have opinions about mail and almost none about marriage.
+This one makes me think marriage might be a decent idea.
+
+@intro_s1189_01
+#: category=intro for_song=s1189_gravel_dust_girl
+Cheyenne Mabry is on the gravel with Gravel Dust Girl.
+Every road in this county gets dusty in July.
+I'm told mine is dusty too. I never go anywhere.
+
+@intro_s1190_01
+#: category=intro for_song=s1190_penciled_in
+Lyle Stamper, with Penciled In.
+It's a song about a table for two and one chair that stays empty.
+I've sat at that table. The pie was fine.
+
+@intro_s1191_01
+#: category=intro for_song=s1191_last_coin_in_the_jukebox
+Shady Grove Gamblers have Last Coin in the Jukebox.
+It's the loudest song I've played all week.
+I turned it down once. Then I turned it back up. Nobody knows.
+
+@intro_s1192_01
+#: category=intro for_song=s1192_lanterns_on_the_overpass
+Dennis Hollister, Lanterns on the Overpass.
+I've been on the roof with binoculars but never with a lantern.
+That sounds like a better plan, actually.
+
+@intro_s1193_01
+#: category=intro for_song=s1193_nickel_ride_to_nowhere
+Kerosene Saints, with Nickel Ride to Nowhere.
+It's a boogie and it doesn't care where it's going.
+Sometimes that's the best kind of directions.
+
+@intro_s1194_01
+#: category=intro for_song=s1194_iron_sky_weather
+Granite Ridge, with Iron Sky Weather.
+I checked the sky from the roof earlier and it looks the same.
+Not that I'm making comparisons. Mostly.
+
+@intro_s1195_01
+#: category=intro for_song=s1195_mud_on_the_slide
+Black Ash Highway sing about Mud on the Slide.
+That's a slide guitar with a very specific problem.
+I hear it still sounds good. I believe it.
+
+@intro_s1196_01
+#: category=intro for_song=s1196_paper_moon_parade
+The Vinyl Wolves, with Paper Moon Parade.
+This is a song for anybody who ever marched around a town at midnight.
+I haven't. I'm considering it.
+
+@intro_s1197_01
+#: category=intro for_song=s1197_salt_on_the_table
+Sable Cross sings Salt on the Table.
+There's a lot of kitchen in this song and not one cheerful thing in it.
+It's good. It's very good. I'm going to go sit in the dark now.
+
+@intro_s1198_01
+#: category=intro for_song=s1198_seven_stones_in_the_creek
+Hattie Combs, Seven Stones in the Creek.
+It's just a woman and a banjo and some wet rocks.
+I like that. Not everything needs a drummer.
+
+@intro_s1199_01
+#: category=intro for_song=s1199_the_night_ferryman_s_lamp
+Rowan Pell sings The Night Ferryman's Lamp.
+It's about a man who kept a light on for strangers.
+I find that I'm not sure what to say about that.
+
+@intro_s1200_01
+#: category=intro for_song=s1200_mandolin_in_the_mudroom
+Two Rivers Ramblers have Mandolin in the Mudroom.
+Everyone should have a room for stomping the snow off and picking something up.
+Mine has a cat in it. Close enough.
+
+@intro_s1201_01
+#: category=intro for_song=s1201_quiet_enough_to_hear_the_clock
+Fern Hollis, with Quiet Enough to Hear the Clock.
+I know that exact quiet. I have a clock too.
+Mine ticks louder than I'd like, honestly.
+
+@intro_s1202_01
+#: category=intro for_song=s1202_paper_boats_in_april
+Aubrey Lane, with Paper Boats in April.
+Folding paper into boats is a skill that serves you in rain, and I've mostly got the rain part.
+Good song.
+
+@intro_s1203_01
+#: category=intro for_song=s1203_slow_dance_in_the_laundromat
+Moonlit Pines, with Slow Dance in the Laundromat.
+It's a love song set among the lost socks, which is more realistic than most.
+I don't judge. I own socks.
+
+@intro_s1204_01
+#: category=intro for_song=s1204_letters_i_kept_in_the_piano_bench
+Carolyn Westbrook, Letters I Kept in the Piano Bench.
+Keep your letters. I mean it. Somebody will want to read them someday.
+Anyway, here's a ballad.
+
+@intro_s1205_01
+#: category=intro for_song=s1205_pocket_full_of_tokens
+Nikki Vale has Pocket Full of Tokens.
+That's an arcade, and I spent a lot of my teen years in one.
+I regret nothing, and also a lot of quarters.
+
+@intro_s1206_01
+#: category=intro for_song=s1206_skate_key_summer
+Chrome Parade, Skate Key Summer.
+I wore the key on a shoelace around my neck, like a very small, very optimistic dog tag.
+Anyway, roll.
+
+@intro_s1207_01
+#: category=intro for_song=s1207_stuck_locker_door
+Kyle Brandon, with Stuck Locker Door.
+I could never get mine open on the first try, and it was gym class, which made everything worse.
+That's a feeling, I think.
+
+@intro_s1208_01
+#: category=intro for_song=s1208_siesta_by_the_sprinkler
+Pleasure Cruise with Siesta by the Sprinkler.
+It's a song with no worries in it, and that is a skill.
+I'd like to learn it. Lawn chair, anyone?
+
+@intro_s1209_01
+#: category=intro for_song=s1209_dryer_lint_confessions
+Nina Kowalczyk, with Dryer Lint Confessions.
+I'd like to think nobody has found my own lint secrets, but I've been wrong before.
+Turn it up. It's loud.
+
+@intro_s1210_01
+#: category=intro for_song=s1210_cashier_number_three
+Bourbon Static, Cashier Number Three.
+It's a song for everyone who's ever stood behind a register on a long shift.
+Thank you. I mean that, really.
+
+@intro_s1211_01
+#: category=intro for_song=s1211_over_the_fire_code
+Gristmill with Over the Fire Code.
+This is a basement show, and I'm told the basement was very full.
+I'm in a basement too, but I'm alone and extremely compliant.
+
+@intro_s1212_01
+#: category=intro for_song=s1212_time_clock_sunrise
+Rick Amundsen with Time Clock Sunrise.
+I've never punched a time clock. I've logged a lot of carts, which is related.
+This one's for everybody who gets up early.
+
+@intro_s1213_01
+#: category=intro for_song=s1213_friday_night_floodlights
+Blue Collar Sky with Friday Night Floodlights.
+I was not an athlete. I was the kid running the scoreboard clock, and I was good at it.
+Here we go.
+
+@intro_s1214_01
+#: category=intro for_song=s1214_mule_kicked_my_alarm_clock
+Juke Joint Marrow, with Mule Kicked My Alarm Clock.
+I've had worse mornings. Not many, and none with a mule.
+It's a blues, so it works out fine.
+
+@intro_s1215_01
+#: category=intro for_song=s1215_leaking_roof_rhythm
+Lightnin' Cleve Harbison, Leaking Roof Rhythm.
+I put a pot under the gutter this morning, so I'm basically a percussionist now.
+Please clap.
+
+@intro_s1216_01
+#: category=intro for_song=s1216_thirteen_cents_and_a_train_whistle
+Blind Henry Tolbert, Thirteen Cents and a Train Whistle.
+This is old, old blues, and it sounds like it's been waiting for you.
+Sit with it for a bit.
+
+@intro_s1217_01
+#: category=intro for_song=s1217_fiddle_in_the_hayloft
+Slate Creek Boys, Fiddle in the Hayloft.
+It's a bluegrass song with a barn in it, which is the correct number of barns.
+Hold on to your hat.
+
+@intro_s1218_01
+#: category=intro for_song=s1218_low_water_crossing
+Big Sandy Pickers, Low-Water Crossing.
+I've been watching the creek behind the station and I think it's rising. Probably nothing.
+Here's a banjo to take your mind off it.
+
+@intro_s1219_01
+#: category=intro for_song=s1219_fluorescent_hours
+Cold Fountain, Fluorescent Hours.
+This is a song for everyone who's ever been the last one in the building.
+I'm familiar with the feeling. And the lights.
+
+@intro_s1220_01
+#: category=intro for_song=s1220_remote_control_cousin
+Plastic Meridian with Remote Control Cousin.
+Everybody has that relative. If you don't, it's you.
+I'm sorry. I'm kidding. Probably.
+
+@intro_s1221_01
+#: category=intro for_song=s1221_answering_machine_valentine
+Tasha Monroe with Answering Machine Valentine.
+I own an answering machine. It has never once left a message that made me smile like this.
+Okay, go on.
+
+@intro_s1222_01
+#: category=intro for_song=s1222_frost_on_the_strings
+Reuben Ashcroft plays Frost on the Strings, no words, just guitar.
+It's cold out, and this makes the room feel a degree warmer.
+Not scientifically. Emotionally.
+
+@intro_s1223_01
+#: category=intro for_song=s1223_reverb_rodeo
+The Starlight Drive-In Sound, with Reverb Rodeo.
+It's a surf guitar going full tilt, and there's no ocean for hundreds of miles.
+That's Kentucky for you. We bring our own waves.
+
+@intro_s1224_01
+#: category=intro for_song=s1224_last_olive_in_the_glass
+The Corner Table Quartet, Last Olive in the Glass.
+It's the quietest kind of jazz, the kind you play when the room has mostly emptied out.
+Pull a chair up.
+
+@intro_s1225_01
+#: category=intro for_song=s1225_leave_the_corners
+The Mount Zion Gleaners, with Leave the Corners.
+It's an old harvest idea: don't take everything. Leave something for whoever comes next.
+I think about that more than I used to.
+
+@intro_s1226_01
+#: category=intro for_song=s1226_bus_pass_philosophy
+Kid Cumberland, Bus Pass Philosophy.
+I've never ridden a bus in the dark, which sounds like a different song.
+This one's morning, and it's good.

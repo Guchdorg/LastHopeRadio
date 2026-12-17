@@ -1,0 +1,50 @@
+# seventeen cents and a stamp: est 2:51
+id: s1106_seventeen_cents_and_a_stamp
+title: Seventeen Cents and a Stamp
+artist: a152_hazel_brightwell
+year: 1961
+genre: country
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: loss, memory, love
+vocal: f
+source: library
+bpm: 84
+style: honky-tonk country, weeping steel guitar, upright bass, brushed snare, high lonesome female vocal, mono 1950s feel, 1950s-style mono honky-tonk ballad, weeping steel guitar, upright bass, brushed snare, high lonesome vocal, one-take feel
+seed: 21646
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:51
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I found a dime and a nickel in my purse
+lyrics: Two pennies more, and I could do worse
+lyrics: Than write you a line to say I'm still here
+lyrics: Stamp's in the drawer, and the ink's still clear
+[section chorus]
+bars: 8
+lyrics: Seventeen cents and a stamp
+lyrics: Is all I've got left of the lamp
+lyrics: That you carried through the door
+lyrics: Seventeen cents, and nothing more
+[section verse2 < verse]
+lyrics: The postman passes by without a stop
+lyrics: I watch him from the front-room window top
+lyrics: There's rain on the mailbox and it's bent
+lyrics: Like all the things we never meant
+[section bridge]
+bars: 8
+lyrics: If this letter finds you, don't write back
+lyrics: Just send a sign on a railroad track
+lyrics: A whistle, a lamp, a light on the hill
+lyrics: I'll know you're well and I'll be still
+[section solo]
+bars: 4
+[section outro]
+bars: 4

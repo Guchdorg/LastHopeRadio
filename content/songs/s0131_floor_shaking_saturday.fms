@@ -1,0 +1,50 @@
+# floor shaking saturday: batch D song
+# est 2:49
+id: s0131_floor_shaking_saturday
+title: Floor Shaking Saturday
+artist: a110_the_delta_salt_kings
+year: 1969
+genre: blues
+mood: upbeat, defiant
+energy: 5
+tod: night, evening
+weather: any
+season: any
+phase: any
+themes: friends, work, freedom
+vocal: group
+source: library
+bpm: 130
+style: juke joint blues, stomping rhythm, slide guitar, harmonica, gruff male group vocals, fast boogie shuffle, late 1960s
+seed: 4304
+form: intro verse chorus solo verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Paid on Friday, plowed on the day before
+lyrics: I scrubbed up good and I'm headed to the door
+lyrics: the joint's got a floor made of pine and nails
+lyrics: and by midnight it's gonna be a wreck
+[section chorus]
+bars: 8
+lyrics: Floor shaking Saturday, everybody's out
+lyrics: floor shaking Saturday, hear the people shout
+lyrics: we worked six days for the right to say
+lyrics: floor shaking Saturday, let the good times play
+[section solo]
+bars: 8
+[section verse2]
+bars: 12
+lyrics: Cousin's on the guitar, uncle's on the drum
+lyrics: the whole damn county's gonna come
+lyrics: we'll sweat through our collars
+lyrics: and we'll shout through our hats
+lyrics: and nobody's gonna remember where they sat
+[section bridge]
+bars: 8
+lyrics: Sunday's gonna come with its hymn and its pew
+lyrics: but tonight, boys, tonight we do what we do
+[section outro]
+bars: 8

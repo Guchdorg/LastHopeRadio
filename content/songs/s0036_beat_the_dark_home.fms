@@ -1,0 +1,51 @@
+# beat the dark home: batch A
+id: s0036_beat_the_dark_home
+title: Beat the Dark Home
+artist: a122_rocky_branch_express
+year: 1989
+genre: bluegrass
+mood: tense, upbeat
+energy: 5
+tod: evening
+weather: any
+season: any
+phase: any
+themes: road, home, night
+vocal: group
+bpm: 152
+seed: 36767
+source: library
+style: fast newgrass, rapid banjo, mandolin, fiddle, upright bass, energetic group vocals, late 80s, racing breakdown tempo
+form: intro verse chorus banjo verse2 chorus fiddle verse3 chorus banjo chorus outro
+# est 2:56
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The sun is on the ridgeline and I'm twenty miles away
+lyrics: the pickup's got a sputter and the road is turning gray
+lyrics: I promised Mama supper and I promised her by six
+lyrics: I'm flying down the hollow with the throttle full and slick
+[section chorus]
+bars: 8
+lyrics: Gotta beat the dark home, before the porch light's on
+lyrics: gotta beat the dark home, before the day is gone
+lyrics: I know every bend and rut and every dip along the way
+lyrics: gotta beat the dark home, get me there today
+[section banjo]
+bars: 16
+[section verse2 < verse]
+lyrics: Past the Lutz farm and the creek bridge and the old church
+lyrics: the shadows lean across the road and make my heartbeat lurch
+lyrics: my little brother's waiting on the porch, he's got the lamp
+lyrics: and the kitchen window glowing like a hearth in the damp
+[section fiddle]
+bars: 16
+[section verse3 < verse]
+lyrics: There's the mailbox, there's the gate, there's the dog
+lyrics: there's Mama in the doorway and she's shaking her head again
+lyrics: I made it by the nick of time, the last light's on the hill
+lyrics: and I'm home, I'm home, I'm home, and I'm still
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# cord around my finger: est 2:58
+id: s1121_cord_around_my_finger
+title: Cord Around My Finger
+artist: a178_nikki_vale
+year: 1987
+genre: pop80s
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: any
+season: spring
+phase: any
+themes: love, humor
+vocal: f
+source: library
+bpm: 124
+style: upbeat synth-pop, gated drums, punchy synth bass, sparkling keys, bright female vocal, big hook, 1980s synth-pop, gated drums, punchy synth bass, sparkling keys, bright female vocal, big hook, shiny late 80s production
+seed: 35965
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:58
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Stretched the phone cord across the hall
+lyrics: Hiding in the closet from the wall
+lyrics: He's on the line and he's saying my name
+lyrics: My heart's going wild like a pinball game
+[section chorus]
+bars: 8
+lyrics: Cord around my finger, round and round
+lyrics: Cord around my finger, can't come down
+lyrics: Say it one more time, say it again
+lyrics: Cord around my finger, you're my friend
+[section verse2 < verse]
+lyrics: Mama's calling dinner but I'm in too deep
+lyrics: Little sister's listening, I hear her creep
+lyrics: He asks if I'm busy, I say not at all
+lyrics: Counting the loops along the wall
+[section bridge]
+bars: 8
+lyrics: Then the line goes quiet and I hold my breath
+lyrics: He says see you Friday, and I'm blessed
+lyrics: Hang up the receiver, spin on my toes
+lyrics: The cord is a ribbon and my heart knows
+[section solo]
+bars: 36
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# foreman's last day: batch B11
+id: s1547_foreman_s_last_day
+title: Foreman's Last Day
+artist: a098_ricky_dale_hanover
+year: 1989
+genre: heartland_rock
+mood: melancholy, hopeful
+energy: 3
+tod: day
+weather: any
+season: fall
+phase: any
+themes: work, memory, small_town
+vocal: m
+bpm: 108
+style: heartland rock, anthemic guitar, rolling piano, saxophone, hoarse sincere male vocal, late 1980s
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:58
+source: library
+seed: 72111
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Forty years of hard hat and gloves
+lyrics: Shook a thousand hands and a thousand loves
+lyrics: Punched the clock for the final time
+lyrics: Lunch bell ringing, a quiet chime
+[section chorus]
+bars: 8
+lyrics: Foreman's last day, the line is slow
+lyrics: Foreman's last day, nowhere to go
+lyrics: Everybody's got a story about him
+lyrics: Foreman's last day, the lights grow dim
+[section verse2 < verse]
+lyrics: Boys brought a cake with a crooked name
+lyrics: Sheet of paper and a gold-plated frame
+lyrics: He signed the cards with a steady hand
+lyrics: Said I'll see you around, no plans
+[section bridge]
+bars: 8
+lyrics: Drive past the plant, I slow to look
+lyrics: Smoke from the stack like an open book
+lyrics: They'll keep on building what we made
+lyrics: I'll keep the memory, I'm not afraid
+[section solo]
+bars: 24
+[section outro]
+bars: 4

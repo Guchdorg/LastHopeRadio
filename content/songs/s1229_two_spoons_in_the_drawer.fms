@@ -1,0 +1,44 @@
+# two spoons in the drawer: batch B04
+id: s1229_two_spoons_in_the_drawer
+title: Two Spoons in the Drawer
+artist: a157_dale_and_wynona_fisk
+year: 1974
+genre: country
+mood: tender, peaceful
+energy: 2
+tod: evening
+weather: clear
+season: any
+phase: any
+themes: love, home, family
+vocal: duet
+source: library
+bpm: 88
+style: 1970s country duet, close male and female harmony, acoustic guitar, dobro, light drums, warm waltz-leaning feel
+seed: 93897
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:05
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Forty years of dishes in the sink
+lyrics: You wash and I dry, that's all I think
+lyrics: We never had much money for a trip
+lyrics: But we've got a drawer where the old spoons sit
+[section chorus]
+bars: 8
+lyrics: Two spoons in the drawer, side by side
+lyrics: Nested like we are, no need to hide
+lyrics: Two spoons in the drawer, worn and bright
+lyrics: Stirring up the coffee every night
+[section verse2 < verse]
+lyrics: You hum while I look for my glasses
+lyrics: They're on my head, so the whole thing passes
+lyrics: Rain on the tin roof, a quilt on our knees
+lyrics: Some people need a ring, I just need these
+[section solo]
+bars: 16
+[section outro]
+bars: 8

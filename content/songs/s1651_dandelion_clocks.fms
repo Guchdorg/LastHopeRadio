@@ -1,0 +1,50 @@
+# dandelion clocks: batch B14
+id: s1651_dandelion_clocks
+title: Dandelion Clocks
+artist: a037_sundown_parade
+year: 1971
+genre: classic_rock
+mood: peaceful, hopeful
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: nature, memory, family
+vocal: group
+source: library
+bpm: 108
+style: early 1970s folk rock, jangling twelve-string guitar, warm organ, loose drums, mellow group harmonies, sunlit and easy
+seed: 71477
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Grandpa showed me how to blow
+lyrics: A dandelion clock
+lyrics: Count the puffs to tell the hour
+lyrics: He swore it never stopped
+[section chorus]
+bars: 8
+lyrics: Dandelion clocks in the morning grass
+lyrics: Every little seed goes drifting past
+lyrics: Dandelion clocks, tell me true
+lyrics: What the day will do
+[section verse2 < verse]
+lyrics: Barefoot in the pasture dew
+lyrics: Nothing on my mind
+lyrics: The creek was running loud and cold
+lyrics: And the sun was running kind
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: He's gone now, but each spring
+lyrics: The yard turns gold and gray
+lyrics: I kneel and blow and make a wish
+lyrics: And the seeds go his way
+[section outro]
+bars: 8

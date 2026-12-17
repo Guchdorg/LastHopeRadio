@@ -1,0 +1,49 @@
+# ride as far as glasgow: batch L
+# est 2:56 (176s, 72 bars)
+id: s0334_ride_as_far_as_glasgow
+title: Ride as Far as Glasgow
+artist: a054_hollis_greer
+year: 1968
+genre: folk
+mood: wry, hopeful
+energy: 2
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: road, freedom, friends
+vocal: m
+source: library
+bpm: 98
+style: appalachian folk, fingerpicked acoustic guitar, harmonica, no drums, weathered male vocal, easy walking tempo, talking-blues storytelling, 1960s
+seed: 5895
+form: intro verse chorus verse2 chorus verse3 chorus outro
+
+[section intro]
+bars: 12
+[section verse]
+bars: 8
+lyrics: Walked out to the gravel with my shoes tied round my neck
+lyrics: A hound dog on the step was my only company
+lyrics: A farmer in a pickup leaned across and said, get in
+lyrics: I'm only going Glasgow, but it's farther than you've been
+[section chorus]
+bars: 8
+lyrics: Ride as far as Glasgow, son, that's all that I can do
+lyrics: Ride as far as Glasgow, and I'll buy a cup for you
+lyrics: It's not the road you wanted, but it's moving, so it's good
+lyrics: Ride as far as Glasgow, and the rest is understood
+[section verse2]
+bars: 8
+lyrics: He had a box of tomato plants all strapped down with twine
+lyrics: A picture of his wife stuck in the visor with a pin
+lyrics: He talked about the rain, and he talked about the vine
+lyrics: And he sang a hymn off-key, and he always did begin
+[section verse3]
+bars: 8
+lyrics: He left me at the courthouse with the pigeons in the square
+lyrics: He said good luck, you'll need it, but you'll be fine
+lyrics: I stood there with my thumb, in the dust and the air
+lyrics: I'm still out here walking, and I'm glad that he was kind
+[section outro]
+bars: 12

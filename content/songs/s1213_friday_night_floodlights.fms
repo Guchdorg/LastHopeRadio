@@ -1,0 +1,50 @@
+# friday night floodlights: batch B03
+id: s1213_friday_night_floodlights
+title: Friday Night Floodlights
+artist: a192_blue_collar_sky
+year: 1990
+genre: heartland_rock
+mood: upbeat, hopeful
+energy: 4
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: small_town, friends
+vocal: group
+bpm: 126
+style: anthemic heartland rock, piano, jangly guitar, steady drums, big group singalong, crowd chant chorus
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:55
+source: library
+seed: 50432
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rust on the bleachers and the band in tune
+lyrics: Concession stand's smelling like popcorn and rain
+lyrics: Whole town's here in a jacket and a scarf
+lyrics: Everybody wearing the same old pain
+[section chorus]
+bars: 8
+lyrics: Friday night floodlights, bring it on
+lyrics: Friday night floodlights, stay till dawn
+lyrics: Rise up, rise up, sing along
+lyrics: Friday night floodlights, we belong
+[section verse2 < verse]
+lyrics: Quarterback's a boy from the hardware store
+lyrics: Linebacker works at the mill
+lyrics: Cheerleaders are cousins and the principal's the ref
+lyrics: And the field is on the hill
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Win or lose, we'll all go home
+lyrics: To the same old kitchen light
+lyrics: But for tonight, we're giants
+lyrics: Under the lights, under the night
+[section outro]
+bars: 4

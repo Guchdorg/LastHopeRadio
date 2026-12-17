@@ -1,0 +1,44 @@
+# windows down, dial up: batch Z
+id: s0915_windows_down_dial_up
+title: Windows Down, Dial Up
+artist: a035_the_ohio_fuse
+year: 1972
+genre: classic_rock
+mood: upbeat
+energy: 5
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: road, freedom, friends
+vocal: group
+bpm: 144
+style: late-sixties rock, jangly guitar, combo organ, driving drums, harmonized group vocals, fast bluesy hard rock, boogie guitar riff, pounding drums, shouting vocal, 1970s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:40
+source: library
+seed: 82339
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Friday and the sun's high
+lyrics: Car's got a loud muffler
+lyrics: Windows down, dial up
+lyrics: Song's coming in rougher
+[section chorus]
+bars: 8
+lyrics: Windows down, dial up
+lyrics: Turn it up loud
+lyrics: Windows down, dial up
+lyrics: We're the happy crowd
+[section verse2 < verse]
+lyrics: Mix tape's in the glove box
+lyrics: Worn out from the heat
+lyrics: Singing off the key now
+lyrics: And we can't be beat
+[section solo]
+bars: 48
+[section outro]
+bars: 4

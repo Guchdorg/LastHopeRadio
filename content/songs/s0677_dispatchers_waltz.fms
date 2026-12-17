@@ -1,0 +1,34 @@
+# dispatcher's waltz: batch T
+id: s0677_dispatchers_waltz
+title: Dispatcher's Waltz
+artist: a138_cal_sutherland
+year: 1971
+genre: instrumental
+mood: tender, wry
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, night, road
+vocal: none
+bpm: 96
+seed: 70023
+meter: 3
+source: library
+style: instrumental country guitar, clean twangy electric lead, steel guitar, light drums, 3/4 waltz time, early 1970s, no vocals
+form: intro theme theme2 solo theme bridge theme outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section theme]
+bars: 16
+[section theme2]
+bars: 16
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

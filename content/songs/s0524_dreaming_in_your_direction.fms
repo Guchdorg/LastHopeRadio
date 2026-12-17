@@ -1,0 +1,48 @@
+# dreaming in your direction: est 2:57 (177s)
+id: s0524_dreaming_in_your_direction
+title: Dreaming in Your Direction
+artist: a084_toni_rae_pickett
+year: 1991
+genre: soul_rnb
+mood: tender, hopeful
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, night, hope
+vocal: f
+source: library
+bpm: 92
+style: contemporary rhythm and blues, synth bass, programmed beat, lush keys, smooth female vocal, slow-jam late-night feel, early 90s
+seed: 49926
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I close my eyes and I'm heading your way
+lyrics: Past the corner store and the closing diner
+lyrics: Down the avenue where the streetcars used to run
+lyrics: And you're standing at the end of it, in the sun
+[section chorus]
+bars: 8
+lyrics: I'm dreaming in your direction
+lyrics: Every night I'm dreaming in your direction
+lyrics: Nothing in between us but the dark
+lyrics: Dreaming in your direction, I'll leave a mark
+[section verse2]
+bars: 8
+lyrics: Every morning I wake up with the miles
+lyrics: Counting up the hours and the roads and the smiles
+lyrics: But in the middle of the night, when the world is slow
+lyrics: Somebody's coming toward me, and I know
+[section solo]
+bars: 16
+[section bridge]
+bars: 4
+lyrics: We'll meet halfway
+lyrics: We'll meet halfway
+[section outro]
+bars: 4

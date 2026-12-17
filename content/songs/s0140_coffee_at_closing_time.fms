@@ -1,0 +1,47 @@
+# coffee at closing time: batch D song
+# est 3:12
+id: s0140_coffee_at_closing_time
+title: Coffee at Closing Time
+artist: a131_gloria_winslow
+year: 1975
+genre: jazz_lounge
+mood: tender, wry
+energy: 1
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, memory, humor
+vocal: f
+source: library
+bpm: 60
+style: smoky jazz vocal, piano trio, upright bass, brushed drums, rich female alto, very slow ballad, intimate mid 1970s
+seed: 4402
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 2
+[section verse]
+bars: 8
+lyrics: The waiter's stacking chairs and the band has gone to bed
+lyrics: there's a cup in front of me that's gone to lukewarm
+lyrics: the neon's buzzing softly and the street is wet with rain
+lyrics: and I'm the last one left to say goodnight
+[section chorus]
+bars: 8
+lyrics: Coffee at closing time, and nobody left to see
+lyrics: the saucer and the spoon and the ghost of what might be
+lyrics: coffee at closing time, one more before I go
+lyrics: to the street where the streetlamps glow
+[section verse2]
+bars: 8
+lyrics: I could tell the busboy all the things I never said
+lyrics: but he's got a mop and somewhere else to be
+lyrics: so I'll stir another sugar in the quiet of the room
+lyrics: and let the little silence keep me company
+[section bridge]
+bars: 4
+lyrics: Somewhere a piano's still ringing in the wall
+lyrics: and I hum along, and that is all
+[section outro]
+bars: 2

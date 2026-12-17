@@ -1,0 +1,50 @@
+# letter from the panhandle: batch B11
+id: s1522_letter_from_the_panhandle
+title: Letter from the Panhandle
+artist: a014_dub_garrison
+year: 1968
+genre: country
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: cold
+season: winter
+phase: any
+themes: loss, memory, home
+vocal: m
+bpm: 88
+style: slow Texas country shuffle, weeping steel guitar, late 1960s
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:55
+source: library
+seed: 71786
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Got a letter from the Panhandle
+lyrics: Folded small and smelling of dust
+lyrics: Daddy says the well's gone dry
+lyrics: And the wind just blows, like it must
+[section chorus]
+bars: 8
+lyrics: Letter from the Panhandle
+lyrics: Pencil smudged and thin
+lyrics: Says come home when you can
+lyrics: But he don't say when
+[section verse2 < verse]
+lyrics: I read it by the dashboard light
+lyrics: Cattle guard rattling in the night
+lyrics: Fifty miles of nothing flat
+lyrics: And a hundred things I should've said back
+[section bridge]
+bars: 8
+lyrics: I wrote him back on a gas pad
+lyrics: Said I'm doing all right, and I'm glad
+lyrics: Never mailed it, I just drove
+lyrics: Home is where the letters go
+[section solo]
+bars: 8
+[section outro]
+bars: 4

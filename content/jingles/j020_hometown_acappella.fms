@@ -1,0 +1,15 @@
+id: j020_hometown_acappella
+title: Hometown Harmony
+genre: soft_rock
+style: smooth mature adult vocal jazz group jingle, rich low baritone and alto voices in close harmony, sophisticated late-night radio station ID, warm and polished, a cappella, finger snaps, ending on a lush held chord
+bpm: 96
+seed: 228
+phase: any
+era: hometown
+subtitle: Hometown 100.4
+pick: j020_hometown_acappella.flac 4.40-11.60
+form: tag
+
+[section tag]
+bars: 3
+lyrics: Home-town one hundred point four

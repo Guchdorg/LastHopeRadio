@@ -1,0 +1,47 @@
+id: s0711_report_card_on_the_fridge
+title: Report Card on the Fridge
+artist: a148_mc_quickstep_and_dj_brass
+year: 1989
+genre: hiphop
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: any
+season: fall
+phase: any
+themes: family, humor
+vocal: duet
+bpm: 100
+style: old-school hip hop, scratched turntables, snappy drum machine, bouncy bass, playful dueling rhymes, late 80s production, clean and funny
+form: intro verse chorus verse2 chorus verse3 chorus outro
+# est 3:02
+source: library
+seed: 80419
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Got an A in gym and a C in math
+lyrics: Mama read it twice and she took a breath
+lyrics: she stuck it on the fridge with a magnet
+lyrics: said, I know there's more, now go get it
+[section chorus]
+bars: 12
+lyrics: Report card on the fridge, for all to see
+lyrics: report card on the fridge, that's family
+lyrics: it's not the grade, it's the pride by the door
+lyrics: report card on the fridge, I'll earn some more
+[section verse2 < verse]
+lyrics: Dad signs the bottom with the pen on the shelf
+lyrics: says, son, I got Fs myself
+lyrics: Grandpa on the porch with a nod and a wink
+lyrics: says, it's not what you know, it's how you think
+[section verse3 < verse]
+lyrics: Now the card's got a B on the fridge door
+lyrics: Mama moves the magnet, makes room for more
+lyrics: little sister says I got lucky, fine
+lyrics: paper on the door, but it's mine
+[section outro]
+bars: 8
+

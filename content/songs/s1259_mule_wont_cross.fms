@@ -1,0 +1,44 @@
+# mule won't cross: batch B04
+id: s1259_mule_wont_cross
+title: Mule Won't Cross
+artist: a202_slate_creek_boys
+year: 1962
+genre: bluegrass
+mood: upbeat, wry
+energy: 5
+tod: day
+weather: any
+season: spring
+phase: any
+themes: humor, nature
+vocal: group
+source: library
+bpm: 150
+style: traditional bluegrass, fast banjo, fiddle, flat-pick guitar, upright bass, high lonesome male harmony, 1960s mono, breakneck pace
+seed: 76285
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:06
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Mule won't cross the creek
+lyrics: Mule won't cross
+lyrics: Pushed him with a plank
+lyrics: Mule won't cross
+[section chorus]
+bars: 16
+lyrics: Mule won't cross, no, no, no
+lyrics: Mule won't cross, let him go
+lyrics: Mule won't cross, hear him bray
+lyrics: Mule won't cross today
+[section verse2 < verse]
+lyrics: Pulled him with a rope
+lyrics: Mule won't cross
+lyrics: Sang him a hymn
+lyrics: Mule won't cross
+[section solo]
+bars: 32
+[section outro]
+bars: 8

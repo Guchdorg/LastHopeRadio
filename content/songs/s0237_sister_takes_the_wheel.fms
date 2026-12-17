@@ -1,0 +1,51 @@
+# sister takes the wheel: est 2:59
+id: s0237_sister_takes_the_wheel
+title: Sister Takes the Wheel
+artist: a030_highway_sparrow
+year: 1981
+genre: classic_rock
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: any
+season: summer
+phase: any
+themes: family, road
+vocal: group
+bpm: 134
+seed: 31547
+source: library
+style: melodic rock, bright electric guitars, steady bass, crisp drums, clean ringing choruses, tight group harmonies, 1980s radio rock, sunny and driving
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:59
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Sixteen and nervous in the empty church lot
+lyrics: She said, "Foot on the gas now, give it all you've got"
+lyrics: Big sister in the passenger seat, gripping the dash
+lyrics: Teaching me to merge and signal and not to crash
+[section chorus]
+bars: 8
+lyrics: Sister takes the wheel, sister takes the wheel
+lyrics: Show me where the world is, tell me how it feels
+lyrics: Mirrors checked and signal on, I'm learning every mile
+lyrics: Sister takes the wheel, and I follow in her style
+[section verse2]
+bars: 8
+lyrics: She taught me to parallel park between two garbage cans
+lyrics: And how to talk my way out of a ticket with my hands
+lyrics: Said know your car like you know your feet
+lyrics: And never ride with a boy who can't park neat
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Now she's got a baby and a house across the state
+lyrics: And I'm the one who's driving home, two hours, never late
+lyrics: I call her from a gas stop when I'm halfway down the line
+lyrics: She says, "Check your mirrors, honey," and I laugh, I'm fine
+[section outro]
+bars: 12

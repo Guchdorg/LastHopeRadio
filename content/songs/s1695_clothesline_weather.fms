@@ -1,0 +1,50 @@
+# clothesline weather: batch B15
+id: s1695_clothesline_weather
+title: Clothesline Weather
+artist: a062_sally_rudd
+year: 1981
+genre: folk
+mood: peaceful, tender
+energy: 2
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: home, family
+vocal: f
+bpm: 88
+style: gentle fingerpicked folk, acoustic guitar, soft upright bass, warm female vocal, early 1980s
+seed: 51865
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:05
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Wet sheets snapping in the breeze
+lyrics: Clothespins in my apron hem
+lyrics: Robin on the maple trees
+lyrics: Singing the morning's hymn
+[section chorus]
+bars: 8
+lyrics: It's clothesline weather
+lyrics: Everything will dry
+lyrics: Clothesline weather
+lyrics: Under a wide blue sky
+[section verse2 < verse]
+lyrics: Little socks in a row of five
+lyrics: Grandpa's old blue shirt
+lyrics: Mama's quilt just barely alive
+lyrics: Shaking out the dirt
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Hang it up and let it fly
+lyrics: Wind will do the rest
+lyrics: Hang it up and let it fly
+lyrics: I've done my best
+[section outro]
+bars: 4

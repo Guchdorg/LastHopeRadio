@@ -1,0 +1,49 @@
+# fare machine: batch T
+id: s0693_fare_machine
+title: Fare Machine
+artist: a095_concrete_violets
+year: 1990
+genre: alt_rock
+mood: tense, melancholy
+energy: 3
+tod: night
+weather: rain
+season: any
+phase: any
+themes: night, road
+vocal: group
+bpm: 106
+seed: 70039
+source: library
+style: dark alternative rock, chorused guitar, driving bass, tight drums, deadpan female vocal, 1990 production, cold and hypnotic
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:52
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Dollar bill's creased and the slot won't take
+lyrics: Bus pulls away and my chance is a mistake
+lyrics: Coins in my pocket make a sound like rain
+lyrics: Fare machine blinking and it's blinking again
+[section chorus]
+bars: 8
+lyrics: Fare machine, fare machine, nothing in return
+lyrics: Fare machine, fare machine, let the money burn
+lyrics: You can't buy the middle of the night
+lyrics: Fare machine, shut the light
+[section verse2]
+bars: 8
+lyrics: Station clerk is sleeping with a paper on his chest
+lyrics: Pigeon on a rafter has the only nest
+lyrics: Tomorrow I'll be early with a quarter and a plan
+lyrics: Fare machine, I'll beat you if I can
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Drip, drip, a thousand tiles
+lyrics: Counting down the miles
+[section outro]
+bars: 4

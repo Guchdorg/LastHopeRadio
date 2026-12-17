@@ -1,0 +1,50 @@
+# static in my cereal: batch B10
+id: s1512_static_in_my_cereal
+title: Static in My Cereal
+artist: a201_plastic_meridian
+year: 1983
+genre: new_wave
+mood: upbeat, wry
+energy: 4
+tod: morning
+weather: any
+season: spring
+phase: any
+themes: humor, home
+vocal: group
+source: library
+bpm: 134
+style: new wave pop, angular guitar, buzzing synth, electronic drums, nasal male vocal, jittery energy, fast and quirky
+seed: 35980
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:06
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Radio's on, the toaster pops
+lyrics: Milk is sour, the dog is mad
+lyrics: Static in my cereal
+lyrics: Everything's electric, bad
+[section chorus]
+bars: 8
+lyrics: Static in my cereal
+lyrics: Snap, crackle, shock
+lyrics: Static in my cereal
+lyrics: Tick, tock, tick
+[section verse2 < verse]
+lyrics: Morning paper's upside down
+lyrics: Coffee's cold, I'm running late
+lyrics: Wires tangle in the wall
+lyrics: I can't shake this static fate
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Buzz, buzz, buzz goes the morning
+lyrics: Zap, zap, zap goes my spoon
+lyrics: Maybe it's just a Monday
+lyrics: Or the whole world's out of tune
+[section outro]
+bars: 8

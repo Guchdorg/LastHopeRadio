@@ -1,0 +1,44 @@
+# day one crew: batch X
+id: s0863_day_one_crew
+title: Day One Crew
+artist: a149_lady_ember
+year: 1991
+genre: hiphop
+mood: defiant, upbeat
+energy: 4
+tod: day
+weather: clear
+season: any
+phase: any
+themes: friends, small_town
+vocal: f
+bpm: 94
+style: smooth hip hop, mellow samples, deep bass, crisp drums, confident female rap, smooth hip hop, mellow samples, deep bass, crisp drums, confident female rap, early 1990s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:03
+source: library
+seed: 82287
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Same block, same stoop, same stairs
+lyrics: Fifth grade secrets and the dares
+lyrics: You held my back when the whole street ran
+lyrics: Day one friend, day one plan
+[section chorus]
+bars: 8
+lyrics: Day one crew, we stay true
+lyrics: Day one crew, me and you
+lyrics: Come what may, day by day
+lyrics: Day one crew, all the way
+[section verse2 < verse]
+lyrics: Hand-me-down shoes and a boombox's hum
+lyrics: Ten years later, we're still the ones
+lyrics: Nobody changed us, nobody knew
+lyrics: We were always the day one crew
+[section solo]
+bars: 24
+[section outro]
+bars: 4

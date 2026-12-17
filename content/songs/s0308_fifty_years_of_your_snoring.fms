@@ -1,0 +1,43 @@
+# fifty years of your snoring: est 2:51
+id: s0308_fifty_years_of_your_snoring
+title: Fifty Years of Your Snoring
+artist: a115_jubal_frye
+year: 1986
+genre: blues
+mood: wry, tender
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, humor, home
+vocal: m
+source: library
+bpm: 84
+style: late-night blues, clean electric guitar, bass, slow drums, weary male vocal, slow 1980s blues, warm clean electric guitar, soft organ, slow shuffle drums, upright bass, gruff tender male vocal, laid back
+seed: 11507
+form: intro verse verse2 chorus verse3 chorus outro
+
+[section verse]
+bars: 12
+lyrics: Fifty years of your snoring, I could pick it out in a crowd
+lyrics: Fifty years of your snoring, rolling in, long and loud
+lyrics: Sounds like a freight train coming down the line
+[section verse2 < verse]
+lyrics: I used to lie here plotting how to make it stop
+lyrics: Lie here plotting how to make it stop
+lyrics: Now I lie here smiling, it's the sound of the shop
+[section chorus]
+bars: 8
+lyrics: Fifty years of your snoring
+lyrics: And I'd not trade one night
+lyrics: Fifty years of your snoring
+lyrics: Means you're here, and you're all right
+[section verse3 < verse]
+lyrics: When you were in the hospital the room was far too still
+lyrics: Room was far too still
+lyrics: I lay awake all night, I'd have paid any bill
+[section intro]
+bars: 4
+[section outro]
+bars: 4

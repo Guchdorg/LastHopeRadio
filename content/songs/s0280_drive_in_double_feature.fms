@@ -1,0 +1,48 @@
+# drive-in double feature: est 2:58
+id: s0280_drive_in_double_feature
+title: Drive-In Double Feature
+artist: a025_copperhead_mile
+year: 1979
+genre: classic_rock
+mood: upbeat, tender
+energy: 4
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: love, memory, small_town
+vocal: m
+source: library
+bpm: 118
+style: swaggering southern rock, twin lead guitars, organ, pounding drums, raspy male vocal, 1970s classic rock, crunchy rhythm guitar, twin lead guitars, roomy drums, rolling bass, confident male vocal, big shouted chorus
+seed: 10471
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: I borrowed Dad's Chevy and ironed my best shirt
+lyrics: Wiped the dash with my sleeve to get rid of the dirt
+lyrics: While her mother watched me from the swing on the lawn
+lyrics: We were gone before the sunset, gone, gone, gone
+[section chorus]
+bars: 8
+lyrics: Double feature, speaker on the glass
+lyrics: Two bad movies and I didn't want it to pass
+lyrics: I never saw the ending of the first or the last
+lyrics: Double feature, and I was holding hands at last
+[section verse2 < verse]
+lyrics: Popcorn in her lap and the mosquitoes swarming thick
+lyrics: She laughed at the monster and I laughed at the trick
+lyrics: I got my arm up slowly like a man defusing a bomb
+lyrics: She leaned in like she'd planned it all along
+[section bridge]
+bars: 8
+lyrics: The screen went white at the end of the reel
+lyrics: And the whole lot honked, and I knew how I'd feel
+lyrics: For the rest of my life
+[section intro]
+bars: 8
+[section solo]
+bars: 24
+[section outro]
+bars: 8

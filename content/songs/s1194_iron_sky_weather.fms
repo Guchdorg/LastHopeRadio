@@ -1,0 +1,50 @@
+# iron sky weather: batch B03
+id: s1194_iron_sky_weather
+title: Iron Sky Weather
+artist: a161_granite_ridge
+year: 1977
+genre: classic_rock
+mood: tense, defiant
+energy: 5
+tod: evening
+weather: storm
+season: summer
+phase: any
+themes: nature, freedom
+vocal: group
+bpm: 112
+style: 1970s hard rock, crunchy riffs, wailing lead guitar, thumping bass, high male scream vocal, pounding stormy drums
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 3:00
+source: library
+seed: 62378
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sky turned the color of a bruise at five
+lyrics: Cattle on the hill all bunched in a line
+lyrics: Wind took the screen door right off its hinge
+lyrics: Better get the tractor in while there's time
+[section chorus]
+bars: 8
+lyrics: Iron sky weather, hammer on the hill
+lyrics: Iron sky weather, nobody sits still
+lyrics: Iron sky weather, let it come down
+lyrics: Iron sky weather over the town
+[section verse2 < verse]
+lyrics: Lightning walked across the corn rows
+lyrics: Thunder shook the jar on the shelf
+lyrics: Daddy stood out in the yard, grinning
+lyrics: I thought he'd lost it, thought I'd lost myself
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Then the rain came down in sheets of iron
+lyrics: Then the whole world went white
+lyrics: I stood there, soaked and shouting
+lyrics: I felt more alive than all night
+[section outro]
+bars: 4

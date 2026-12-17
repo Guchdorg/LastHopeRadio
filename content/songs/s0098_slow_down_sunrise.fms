@@ -1,0 +1,54 @@
+# slow down, sunrise: batch C song
+id: s0098_slow_down_sunrise
+title: Slow Down, Sunrise
+artist: a067_dana_mercer
+year: 1990
+genre: pop80s
+mood: hopeful, peaceful
+energy: 3
+tod: morning
+weather: clear
+season: any
+phase: any
+themes: hope, home, freedom
+vocal: f
+source: library
+bpm: 104
+style: mid-tempo dance pop, warm synth pads, steady drum machine, rolling bass, confident soulful female vocal, early 1990s production, rising morning feel
+seed: 9801
+form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
+# est 3:13
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: I woke before the alarm today
+lyrics: and the sky was turning pink
+lyrics: the house was quiet, the street was still
+lyrics: and I had time to think
+[section pre]
+bars: 4
+lyrics: Hold it, hold it, hold the light
+[section chorus]
+bars: 8
+lyrics: Slow down, sunrise, don't you run away
+lyrics: slow down, sunrise, give me one more day
+lyrics: every little moment is a gift I want to keep
+lyrics: slow down, sunrise, I'm not ready to sleep
+[section verse2]
+bars: 8
+lyrics: Steam is rising off the cup
+lyrics: the cardinals are loud
+lyrics: the paper boy rides by the gate
+lyrics: like he's got a little crowd
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Nothing's lost and nothing's late
+lyrics: nothing's out of reach
+lyrics: the sun can take its time today
+lyrics: I'll take mine on the beach
+[section outro]
+bars: 4

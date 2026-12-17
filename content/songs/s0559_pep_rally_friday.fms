@@ -1,0 +1,45 @@
+# pep rally friday: batch Q
+id: s0559_pep_rally_friday
+title: Pep Rally Friday
+artist: a086_deacon_rhodes
+year: 1962
+genre: soul_rnb
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: any
+season: fall
+phase: any
+themes: friends, small_town
+vocal: m
+bpm: 118
+seed: 43927
+source: library
+style: early soul, saxophone, doo-wop backing vocals, simple drums, pleading male vocal, handclaps, 1960s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:58
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Bells are ringing in the hallway, cheerleaders in a line
+lyrics: Everybody's wearing red and gold, I'm feeling mighty fine
+lyrics: Coach is on the platform with a speech about the game
+lyrics: Tonight we're going to win it, and we're gonna make a name
+[section chorus]
+bars: 16
+lyrics: Oh, Friday, pep rally Friday
+lyrics: The whole school's shouting loud
+lyrics: Oh, Friday, pep rally Friday
+lyrics: Let's go, let's make them proud
+[section verse2]
+bars: 8
+lyrics: Marching band is blowing, drums are shaking all the floor
+lyrics: Principal is clapping and he's never done before
+lyrics: I've got a girl in the bleachers with a ribbon in her hair
+lyrics: She'll wave at me tonight and I'll be walking on air
+[section solo]
+bars: 16
+[section outro]
+bars: 4

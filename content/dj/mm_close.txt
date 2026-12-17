@@ -1,0 +1,32 @@
+# Last Hope Radio: Milo Minute closes
+@mm_close_01
+#: category=mm_close lead=yes
+That was the Milo Minute. It was four minutes. Here's a song.
+
+@mm_close_02
+#: category=mm_close lead=yes
+That was the Milo Minute. It ran about the length of a long nap. Here's some music.
+
+@mm_close_03
+#: category=mm_close lead=yes
+And that was the Milo Minute, all one and a half hours of it, according to the cat. Here's a song.
+
+@mm_close_04
+#: category=mm_close lead=yes
+That was the Milo Minute. Technically a very large number of seconds. Let's have a record.
+
+@mm_close_05
+#: category=mm_close lead=yes
+That's the Milo Minute for tonight. It was a minute, if you count in dog years. Music now.
+
+@mm_close_06
+#: category=mm_close lead=yes
+The Milo Minute is over. It was two minutes and a snack's worth of rambling. Here comes a song.
+
+@mm_close_07
+#: category=mm_close phase=months lead=yes
+That was the Milo Minute. I'll stop calling it that when it's actually a minute. Here's a song.
+
+@mm_close_08
+#: category=mm_close phase=months lead=yes
+That was tonight's Milo Minute. Longer than advertised, as always. Thanks for staying. Here's a record.

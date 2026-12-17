@@ -1,0 +1,49 @@
+# my dog knows the way home: batch A
+id: s0022_my_dog_knows_the_way_home
+title: My Dog Knows the Way Home
+artist: a022_buck_tolliver
+year: 1981
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: humor, home
+vocal: m
+bpm: 100
+seed: 22987
+source: library
+style: bouncy novelty country, plucky banjo, honky-tonk piano, shuffle drums, cheerful male vocal, early 80s, comic and proud
+form: intro verse chorus verse2 chorus piano verse3 chorus chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I left the Tin Cup Tavern at a quarter after two
+lyrics: my truck was in the parking lot, but my sense had gone askew
+lyrics: I climbed up in the passenger seat and handed Rusty the keys
+lyrics: he put his paws upon the wheel and drove us home with ease
+[section chorus]
+bars: 8
+lyrics: My dog knows the way home, yes sir, he's a wonder
+lyrics: he stops at every stop sign, never lets me blunder
+lyrics: I don't know where I'm going, but I'm always going there
+lyrics: my dog knows the way home, and he's got a spare
+[section verse2 < verse]
+lyrics: He's never had a driver's license but he's never had a wreck
+lyrics: he signals with his tail and he never lets me check
+lyrics: he waits outside the church while I'm inside to pray
+lyrics: and he drives me to the diner every Sunday of the day
+[section piano]
+bars: 8
+[section verse3 < verse]
+lyrics: The sheriff pulled us over and he scratched his head
+lyrics: said son, that's against the law, I said sir, I'm impaired
+lyrics: Rusty gave him a lick and the sheriff gave a grin
+lyrics: and he waved us on our way, and we got home again
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# back to school in september: batch AC
+id: s1033_back_to_school_in_september
+title: Back to School in September
+artist: a214_rhonda_faye_whitlow
+year: 1992
+genre: country
+mood: hopeful, upbeat
+energy: 3
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: hope, work
+vocal: f
+bpm: 104
+style: early 1990s country pop power ballads, piano, swelling strings, glossy guitar, powerful female vocal, warm mid-tempo country pop, acoustic strum, piano, light drums, hopeful vocal, 1990s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+source: library
+seed: 68231
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I'm thirty-four with a brand new pen
+lyrics: And a notebook I will fill again
+lyrics: They said that dream got left behind
+lyrics: But I signed up for the class in time
+[section chorus]
+bars: 8
+lyrics: Back to school in September
+lyrics: Gonna learn everything I can remember
+lyrics: Never too late to start anew
+lyrics: Back to school and I'm coming through
+[section verse2 < verse]
+lyrics: The kids on the bus are sixteen and fresh
+lyrics: I'm the one with the coffee, no regrets
+lyrics: The teacher called on me by name
+lyrics: And I knew the answer, I felt no shame
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: I'm gonna get that diploma, you'll see
+lyrics: Frame it up on the wall for me
+lyrics: I'm no one's wife or someone's mistake
+lyrics: I'm a student, wide awake
+[section outro]
+bars: 4

@@ -1,0 +1,54 @@
+# rollerskate radio: batch C song
+id: s0086_rollerskate_radio
+title: Rollerskate Radio
+artist: a066_neon_carousel
+year: 1985
+genre: pop80s
+mood: upbeat, hopeful
+energy: 5
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: friends, freedom
+vocal: group
+source: library
+bpm: 122
+style: upbeat synth-pop, sparkling keyboards, gated drums, funky slap bass, bright group vocals with call-and-response, glossy 1985 production
+seed: 8601
+form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
+# est 2:45
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Laces tight and the rink is bright
+lyrics: a mirror ball spins overhead
+lyrics: the DJ's got a stack of tunes
+lyrics: and I'm skating off my dread
+[section pre]
+bars: 4
+lyrics: Round and round and round we go
+[section chorus]
+bars: 8
+lyrics: Rollerskate radio, turn it up and go
+lyrics: we're rolling to the beat of the afternoon
+lyrics: rollerskate radio, never getting slow
+lyrics: sing it to the rafters, sing it to the moon
+[section verse2]
+bars: 8
+lyrics: Janie's in a neon vest
+lyrics: Marcus does a backwards spin
+lyrics: the snack bar's selling cherry ice
+lyrics: and everybody's grinning
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Couple's skate, the lights go low
+lyrics: somebody holds my hand
+lyrics: we glide along the shiny floor
+lyrics: and we hardly understand
+[section outro]
+bars: 4

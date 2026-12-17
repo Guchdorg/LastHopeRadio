@@ -1,0 +1,51 @@
+# hot night fish fry: batch R
+id: s0613_hot_night_fish_fry
+title: Hot Night Fish Fry
+artist: a110_the_delta_salt_kings
+year: 1970
+genre: blues
+mood: upbeat, wry
+energy: 3
+tod: evening, night
+weather: hot
+season: summer
+phase: any
+themes: friends, small_town, humor
+vocal: group
+bpm: 104
+seed: 59594
+source: library
+style: juke joint blues, stomping rhythm, slide guitar, harmonica, gruff male group vocals, 1970, sweaty Saturday shuffle
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:05
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Grease in the skillet and the catfish's brown
+lyrics: Hush puppies are stacking up on the plate
+lyrics: Nobody's got a care in this part of town
+lyrics: Tables out in the yard and it's getting late
+[section chorus]
+bars: 8
+lyrics: Hot night fish fry, come on by
+lyrics: Hot night fish fry, don't be shy
+lyrics: Bring your bones and bring your cash
+lyrics: Hot night fish fry, let it flash
+[section verse2]
+bars: 8
+lyrics: Uncle on the harp and a cousin on the drum
+lyrics: Auntie has a dance she's saving up
+lyrics: Cold beer in a washtub, a long way to come
+lyrics: Pour another glass in a paper cup
+[section solo]
+bars: 16
+[section bridge]
+bars: 16
+lyrics: Slow down, slow down, the heat's so thick
+lyrics: Sweat drips down on my shirt
+lyrics: Play it low and play it quick
+lyrics: Fry another one, this one's a flirt
+[section outro]
+bars: 4

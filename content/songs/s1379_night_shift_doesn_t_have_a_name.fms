@@ -1,0 +1,43 @@
+# night shift doesn't have a name: est 2:45
+id: s1379_night_shift_doesn_t_have_a_name
+title: Night Shift Doesn't Have a Name
+artist: a194_last_call_mercantile
+year: 1990
+genre: heartland_rock
+mood: tender, defiant
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, night, friends
+vocal: group
+source: library
+bpm: 116
+style: bar-band heartland rock, jangly guitars, organ, rolling bass, worn male vocal, late-night feel, bar-band heartland rock, jangly guitars, organ, rolling bass, worn male vocal
+seed: 49723
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Punch the clock at ten till eleven
+lyrics: Coffee tastes like a rusty heaven
+lyrics: There's me and Ray and the gal named Jo
+lyrics: Sweeping up the floor where the sawdust goes
+[section chorus]
+bars: 8
+lyrics: The night shift doesn't have a name
+lyrics: But we all know the same old game
+lyrics: Half past two, we're still awake
+lyrics: For the paycheck and for old time's sake
+[section verse2 < verse]
+lyrics: Forklift whistles down the aisle
+lyrics: Ray tells a joke that makes us smile
+lyrics: Sun comes up and we drive back home
+lyrics: Everybody gets there on their own
+[section solo]
+bars: 32
+[section outro]
+bars: 4

@@ -1,0 +1,43 @@
+# catfish mornin': est 3:00
+id: s0396_catfish_mornin
+title: Catfish Mornin'
+artist: a107_big_eddie_moss
+year: 1963
+genre: blues
+mood: wry, peaceful
+energy: 3
+tod: morning
+weather: hot
+season: summer
+phase: any
+themes: nature, river, humor
+vocal: m
+source: library
+bpm: 80
+style: delta blues, slide guitar, stomping foot percussion, harmonica, deep gravelly male vocal, 1960s, lazy twelve-bar shuffle, raw and sunny
+seed: 39627
+form: intro verse verse2 solo verse3 verse4 outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Woke up this mornin', catfish on my mind
+lyrics: woke up this mornin', catfish on my mind
+lyrics: got a pole and a chicken liver, and a whole lot of time
+[section verse2 < verse]
+lyrics: Sat down on the river bank where the water's brown and slow
+lyrics: sat down on the river bank where the water's brown and slow
+lyrics: my cork went under quiet, and I felt that big boy go
+[section solo]
+bars: 4
+[section verse3 < verse]
+lyrics: Pulled up forty pounds of whiskers, mouth like a barn door
+lyrics: pulled up forty pounds of whiskers, mouth like a barn door
+lyrics: he looked me in the eye and said, son, I've been here before
+[section verse4 < verse]
+lyrics: Well, I fried him in cornmeal and I fed the whole darn town
+lyrics: yes, I fried him in cornmeal and I fed the whole darn town
+lyrics: no finer thing on Sunday than a catfish fried up brown
+[section outro]
+bars: 4

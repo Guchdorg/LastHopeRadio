@@ -1,0 +1,264 @@
+# Last Hope Radio: Kitchen (cooking and food tips)
+@kitchen_fridge_first_01
+#: category=kitchen power=on phase=early days=4-
+Welcome to the Last Hope Kitchen.
+Today's tip: eat the fridge food first.
+Milk, lunch meat, leftovers, anything that can spoil.
+The power will not stay on forever.
+When it goes, the fridge becomes a warm cupboard.
+I made a hot plate omelet to prove the point.
+Static looked at it and walked out.
+Eat the fresh stuff now, save the cans for later.
+
+@kitchen_freezer_01
+#: category=kitchen power=on phase=early
+Kitchen time.
+If you've got a freezer, use it while the power's on.
+Frozen meat keeps far longer than anything in the fridge.
+Wrap it well and stack it tight.
+Then eat the thawed things first.
+The church cookbook has a note in the margin.
+It says, "Never refreeze a hot dog, dear." Signed, Doris.
+I have no idea who Doris is, but I trust her.
+
+@kitchen_everything_stew_01
+#: category=kitchen days=4-
+This is the Last Hope Kitchen.
+Let's talk about my famous everything stew.
+A pot, some water, and whatever is about to go bad.
+Carrots, a potato, a sad onion, half a can of beans.
+A stew mixes many ingredients into one hearty meal.
+That's why it fills you up better than the pieces do.
+Static had one bite and left the room.
+That's a four-star review, from her.
+
+@kitchen_cook_meat_01
+#: category=kitchen
+Kitchen time, and this one is serious.
+Cook your meat and fish all the way through.
+Raw meat can make you sick, and I haven't seen a doctor in weeks.
+I know, I know, you're hungry.
+Wait the extra few minutes anyway.
+Doris wrote in the margin, "Brown is good, pink is not."
+I'd add that gray is also fine.
+Static supervises this part very closely.
+
+@kitchen_burnt_toast_01
+#: category=kitchen power=on days=4-
+Cold open: the smoke alarm is going off.
+Okay, I've got it. It's fine.
+Welcome to the Last Hope Kitchen.
+Tip of the day: don't walk away from the stove.
+Food burns fast, and a burning pan can start a fire.
+I got distracted by the shortwave for one minute.
+That was my toast, and it's now a charcoal tablet.
+Stay in the kitchen while it's cooking.
+
+@kitchen_boil_water_01
+#: category=kitchen power=off water=off phase=early,weeks days=4-
+The Last Hope Kitchen, with a tip that matters.
+Once the taps go dry, boil your water before drinking it.
+Put it in a pot and bring it to a rolling boil.
+Use the camp stove, or a small fire in a metal bucket.
+Let it cool before you drink it.
+Water from a rain barrel looks clean.
+It isn't, always.
+Doris says, "When in doubt, boil it out."
+
+@kitchen_fire_fuel_01
+#: category=kitchen power=off
+Kitchen time, rooftop edition.
+I'm cooking over a careful fire in a metal bucket.
+A fire needs fuel, and you've got more than you think.
+Logs and planks burn well.
+So do old paperbacks, though I feel bad about it.
+I'm only burning the ones with no ending.
+Keep the fire small and the bucket away from the edge.
+Smoke carries, so be sure of your neighbors.
+
+@kitchen_extinguisher_01
+#: category=kitchen days=4-
+Welcome to the Last Hope Kitchen.
+Keep a fire extinguisher near where you cook.
+No extinguisher? A sack of dirt works too.
+A stove left on starts a fire faster than you'd think.
+I learned that the hard way in week one.
+The smoke alarm was very loud, and Static was very smug.
+Check the knobs before you leave the room.
+Every single time.
+
+@kitchen_camp_stove_01
+#: category=kitchen power=off phase=weeks,months days=4-
+The Last Hope Kitchen.
+No power doesn't mean no hot meals.
+A propane barbecue or a camp stove works without the grid.
+Mine fits on the roof and heats a pot in minutes.
+Just keep it outside, because it makes fumes.
+Last night I made rice and canned peaches.
+The peaches were not a side dish, they were the sponsor.
+Today's meal was brought to you by canned peaches.
+
+@kitchen_canned_01
+#: category=kitchen
+Kitchen time.
+Canned food lasts nearly forever.
+That's why it's the backbone of any pantry.
+You do need a can opener, though.
+No opener? A knife or a screwdriver will do it.
+You'll make a mess, and maybe cut a finger.
+Doris wrote, "Pry slowly, and mind your thumbs."
+She's right, and I have the band-aid to prove it.
+
+@kitchen_dry_goods_01
+#: category=kitchen phase=weeks,months days=4-
+This is the Last Hope Kitchen.
+Dry goods are your friends.
+Rice, pasta, oats, flour, and beans all keep for a long time.
+They need water and a flame, but they're patient.
+A pot of oatmeal on a cold morning is a small miracle.
+I added a peach to mine.
+Static sniffed it and pushed the bowl away.
+Sorry, Static, it's still good.
+
+@kitchen_pickling_01
+#: category=kitchen season=fall phase=months days=4-
+Welcome to the Last Hope Kitchen.
+Fall is for putting things up.
+You'll need jars, lids, vinegar, and salt or sugar.
+Pickle the garden before the frost takes it.
+Cucumbers, peppers, even green tomatoes.
+Doris has a recipe in the margin that says, "Wait a week."
+Waiting a week is hard.
+But a jar of pickles is worth more than a gold watch now.
+
+@kitchen_dry_smoke_meat_01
+#: category=kitchen phase=weeks,months
+Kitchen time.
+If you've got extra meat, don't waste it.
+You can dry it or smoke it so it keeps.
+Slice it thin, salt it, and give it time and heat.
+It won't be fancy, but it'll last.
+My first batch of jerky turned into a very chewy shoe.
+Static tried it and gave me a long look.
+Lesson learned, thinner next time.
+
+@kitchen_foraging_01
+#: category=kitchen season=spring,summer,fall phase=weeks,months days=4-
+The Last Hope Kitchen.
+Berries, mushrooms, and herbs grow wild out there.
+Some of them can poison you.
+Learn them first, from a book or a magazine.
+Don't guess, and don't eat a mushroom because it looks friendly.
+The church cookbook has a drawing of a safe berry.
+Doris wrote, "Not this one, the other one."
+Which is no help at all, Doris.
+
+@kitchen_fishing_01
+#: category=kitchen phase=weeks,months days=4-
+Welcome to the Last Hope Kitchen.
+For steady protein, go fishing.
+A rod, some bait, and a lot of patience.
+Cook what you catch all the way through.
+I went to the creek this morning.
+I caught one fish, and it was smaller than the bait.
+Static was very interested until she saw it.
+Dinner was peaches again.
+
+@kitchen_garden_01
+#: category=kitchen season=spring phase=weeks,months
+Kitchen time, with the first tip of spring.
+It's planting season, so get your seeds in the ground.
+Water the plants, and watch the weather.
+A frost can undo a month of work overnight.
+I put in tomatoes and some beans on the roof.
+Doris wrote, "Don't crowd them."
+I did crowd them, a little.
+We'll see who's right in July.
+
+@kitchen_rotten_01
+#: category=kitchen days=4-
+The Last Hope Kitchen, a quick safety note.
+Rotten food will make you sick.
+Check it before you eat it.
+Look at it, smell it, and trust your nose.
+If it's slimy, fuzzy, or just wrong, toss it.
+I opened a jar of something at the back of the shelf.
+It had a personality.
+I said goodbye and carried it outside.
+
+@kitchen_comfort_food_01
+#: category=kitchen phase=weeks,months days=4-
+This is the Last Hope Kitchen.
+Don't just eat when you're hungry.
+Eat when you need a lift.
+Chocolate, chips, or a hot meal can help your spirits.
+Morale matters as much as calories.
+I had half a candy bar today, after a long day.
+I felt like a person again.
+Static had the other half, and I won't discuss it.
+
+@kitchen_ration_01
+#: category=kitchen phase=early,weeks days=4-
+Welcome to the Last Hope Kitchen.
+Here's a tip from the early days.
+When food is everywhere, don't eat like it always will be.
+Ration it, and stretch it.
+Stuffing yourself today leaves the shelf empty next month.
+I had three helpings of stew on day four.
+I regretted it by day nine.
+Doris says, "A full pantry is a promise, not a party."
+
+@kitchen_winter_meal_01
+#: category=kitchen season=winter power=off
+Kitchen time, and it's freezing out.
+A warm meal on a cold day does more than fill you.
+It warms you up from the inside.
+I made soup over the stove on the roof.
+My fingers were numb, but the broth was hot.
+Static sat nearby and judged the steam.
+Hot food, a blanket, and a dry pair of socks.
+That's my winter recipe.
+
+@kitchen_spices_01
+#: category=kitchen days=4-
+This is the Last Hope Kitchen.
+Salt and spices make food taste better.
+It sounds small, but plain food gets old quickly.
+A little pepper, some herbs, a pinch of anything.
+Better flavor makes you want to eat, and that matters.
+I found a jar of spices with no label.
+I added a pinch to the stew to see.
+The stew now has a secret, and so do I.
+
+@kitchen_hotplate_01
+#: category=kitchen power=on
+Kitchen time.
+While the power's still on, use the hot plate wisely.
+Cook the meat first and the sides after.
+Put the leftovers in the fridge before it warms up.
+Pans are for stir-fry, so don't use the pot.
+Sandwiches and salads need no cooking at all.
+Static judges the sandwiches the hardest.
+I'm still waiting on a good review.
+
+@kitchen_summer_garden_01
+#: category=kitchen season=summer phase=months days=4-
+The Last Hope Kitchen.
+Summer means the garden is giving back.
+Water your plants early, before the heat.
+Pick what's ripe and don't let it sit.
+I had more tomatoes than I could eat.
+So I put some up in jars, per the church cookbook.
+Doris says, "Waste not, want not."
+I'd say waste not, and share.
+
+@kitchen_stirfry_01
+#: category=kitchen power=off phase=weeks,months days=4-
+Welcome to the Last Hope Kitchen.
+Tonight's special is a stir-fry, and it needs a pan.
+A pot won't do it, so don't try.
+Hot pan, a little oil, and whatever vegetables you have.
+Keep it moving so nothing burns.
+I used the camp stove on the roof.
+The smoke alarm is inside, so for once it stayed quiet.
+Static ate the chicken and ignored the broccoli.

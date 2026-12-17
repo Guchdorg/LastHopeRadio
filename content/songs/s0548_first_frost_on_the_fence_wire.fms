@@ -1,0 +1,47 @@
+# first frost on the fence wire: batch Q
+id: s0548_first_frost_on_the_fence_wire
+title: First Frost on the Fence Wire
+artist: a023_painted_gate
+year: 1986
+genre: country
+mood: tender, hopeful
+energy: 3
+tod: morning
+weather: cold
+season: fall
+phase: any
+themes: nature, home, memory
+vocal: group
+bpm: 104
+seed: 43839
+source: library
+style: country rock, jangly guitars, pedal steel, solid drums, rough male lead with group harmony, crisp morning feel, 1980s
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:04
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Woke before the rooster to a world gone silver-white
+lyrics: Every blade of pasture wearing diamonds in the light
+lyrics: Breath hangs in the kitchen when I light the stove
+lyrics: Coffee on the burner and the dog is at the door
+[section chorus]
+bars: 16
+lyrics: First frost on the fence wire
+lyrics: Morning like a clean white page
+lyrics: First frost on the fence wire
+lyrics: Something old is turning, something new is on the way
+[section verse2]
+bars: 8
+lyrics: Daddy's truck is idling and the heater's going slow
+lyrics: Scrapes the windshield with a library card to see the road
+lyrics: The tobacco's in the barn and the corn is in the crib
+lyrics: We made it through another year, and that's a gift
+[section bridge]
+bars: 8
+lyrics: Every year it comes the same, a frozen quiet hand
+lyrics: Laid across the county like a blessing on the land
+[section outro]
+bars: 4

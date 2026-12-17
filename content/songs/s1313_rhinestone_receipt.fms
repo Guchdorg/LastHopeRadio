@@ -1,0 +1,48 @@
+# rhinestone receipt: batch B06
+id: s1313_rhinestone_receipt
+title: Rhinestone Receipt
+artist: a155_bobbi_sue_hargis
+year: 1986
+genre: country
+mood: defiant, wry
+energy: 4
+tod: evening
+weather: hot
+season: summer
+phase: any
+themes: love, humor, small_town
+vocal: f
+source: library
+bpm: 118
+style: 1980s country pop, polished electric guitars, gentle synth pad, big drums, sassy female vocal, sparkling and sharp
+seed: 43447
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:59
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: You bought me a bracelet, stone like glass
+lyrics: Left the little receipt in your jacket, alas
+lyrics: Found it in the wash, pockets turned out
+lyrics: Eleven dollars, honey, is what love's about
+[section chorus]
+bars: 8
+lyrics: Rhinestone receipt, rhinestone receipt
+lyrics: Tells me what my heart is worth to you
+lyrics: Rhinestone receipt, you're not so sweet
+lyrics: Keep the sparkle, I'm walking through
+[section verse2 < verse]
+lyrics: Wore it to the dance, watch you smile
+lyrics: It matched my eyes for a little while
+lyrics: Then a waltz with the Bardstown man
+lyrics: I turned on my heel, not turning round
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Shine on, shine on, you can't fool a girl
+lyrics: A counter gem, a spin of the world
+[section outro]
+bars: 4

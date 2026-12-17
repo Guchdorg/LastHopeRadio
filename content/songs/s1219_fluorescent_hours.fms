@@ -1,0 +1,50 @@
+# fluorescent hours: batch B03
+id: s1219_fluorescent_hours
+title: Fluorescent Hours
+artist: a199_cold_fountain
+year: 1983
+genre: new_wave
+mood: melancholy, tense
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, night, loss
+vocal: group
+bpm: 118
+style: early 80s moody new wave, chorus guitar, driving synth bass, tight drum machine, deadpan male vocal, cold and hypnotic
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:58
+source: library
+seed: 66746
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Buzzing tube light over the filing cabinet
+lyrics: Coffee going gray in a paper cup
+lyrics: Typewriter clicking like a metronome
+lyrics: Clock says three, I'm not giving up
+[section chorus]
+bars: 8
+lyrics: Fluorescent hours, fluorescent hours
+lyrics: Cold light on a quiet floor
+lyrics: Fluorescent hours, fluorescent hours
+lyrics: Who's still here, who's behind the door
+[section verse2 < verse]
+lyrics: Elevator hums to an empty hall
+lyrics: Window shows a city in rain
+lyrics: Stack of forms, I read them in my sleep
+lyrics: Signing my name again
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Maybe the morning will come at last
+lyrics: Maybe the light will go warm
+lyrics: Until then I'm sitting in the hum
+lyrics: Waiting for the storm
+[section outro]
+bars: 4

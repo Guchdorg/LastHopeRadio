@@ -1,0 +1,56 @@
+# Last Hope Radio: Milo Minute daytime promos
+@mm_promo_01
+#: category=mm_promo tod=morning
+Tonight at seven, the Milo Minute. Bring a chair. Bring a snack you don't have.
+
+@mm_promo_02
+#: category=mm_promo tod=morning days=7-
+This is Last Hope Radio, one hundred point four. Tonight at seven, the Milo Minute. Not actually a minute.
+
+@mm_promo_03
+#: category=mm_promo tod=morning
+Coming up tonight at seven, the Milo Minute. Stories, advice, and a cat who may or may not appear.
+
+@mm_promo_04
+#: category=mm_promo tod=morning
+Don't forget. Seven o'clock tonight is the Milo Minute. I'll talk. You'll sit. It's a great system.
+
+@mm_promo_05
+#: category=mm_promo tod=morning days=7-
+Make a plan for tonight. Seven o'clock, the Milo Minute, right here on Last Hope Radio.
+
+@mm_promo_06
+#: category=mm_promo tod=morning
+The Milo Minute is tonight at seven. Warm drink recommended. Warm drink optional. Warm anything welcome.
+
+@mm_promo_07
+#: category=mm_promo tod=morning
+Tonight at seven, one hundred point four. The Milo Minute. Bring your questions. I'll bring tangents.
+
+@mm_promo_08
+#: category=mm_promo tod=day
+Tonight at seven, the Milo Minute. Finish your chores, then come sit with me for a while.
+
+@mm_promo_09
+#: category=mm_promo tod=day days=7-
+Last Hope Radio reminds you, seven o'clock tonight is the Milo Minute. Length not guaranteed.
+
+@mm_promo_10
+#: category=mm_promo tod=day
+The Milo Minute, tonight at seven. A little news, a little life, a lot of rambling. All free.
+
+@mm_promo_11
+#: category=mm_promo tod=day
+Tonight, seven o'clock. The Milo Minute. If you only tune in once today, make it that one.
+
+@mm_promo_12
+#: category=mm_promo tod=day
+Hey, fellow indoor enthusiasts. Milo Minute at seven tonight. Static has promised to be there.
+
+@mm_promo_13
+#: category=mm_promo tod=day days=7-
+On Last Hope Radio, one hundred point four, tonight at seven, the Milo Minute. Pull up a chair.
+
+@mm_promo_14
+#: category=mm_promo tod=day
+Seven o'clock tonight, the Milo Minute. Warm, a little silly, and long. Come hear it.

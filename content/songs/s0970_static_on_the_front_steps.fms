@@ -1,0 +1,44 @@
+# static on the front steps: batch AA
+id: s0970_static_on_the_front_steps
+title: Static on the Front Steps
+artist: a190_bourbon_static
+year: 1990
+genre: alt_rock
+mood: melancholy, wry
+energy: 4
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: night, home, loss
+vocal: group
+bpm: 118
+style: college-radio alt rock, chiming guitars, driving bass, melancholy male vocal, reverb-drenched
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:58
+source: library
+seed: 82394
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Transistor on the stoop, antenna bent
+lyrics: Static breathes the way a ghost is meant
+lyrics: Rain in the gutter, a cigarette's glow
+lyrics: Somebody out there, I don't know
+[section chorus]
+bars: 8
+lyrics: Static on the front steps, static on the front steps
+lyrics: Turn it up, pray for the mix
+lyrics: The night is full of voices thin
+lyrics: Static on the front steps again
+[section verse2 < verse]
+lyrics: Neighbor leans his chair against the wall
+lyrics: Says it's just the wind, that's all
+lyrics: I tune it slow, a station comes in
+lyrics: Somebody humming, somewhere, thin
+[section solo]
+bars: 40
+[section outro]
+bars: 4

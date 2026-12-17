@@ -1,0 +1,50 @@
+# dish pit shuffle: est 2:57
+id: s1130_dish_pit_shuffle
+title: Dish Pit Shuffle
+artist: a197_juke_joint_marrow
+year: 1986
+genre: blues
+mood: wry, defiant
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, humor, night
+vocal: group
+source: library
+bpm: 92
+style: electric blues, stinging guitar, barrelhouse piano, loose rhythm section, growly male vocal, 1980s electric blues shuffle, stinging guitar, barrelhouse piano, loose rhythm section, growly male vocal, smoky and loud
+seed: 9169
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Eleven o'clock and the plates stack high
+lyrics: Grease on my apron and a tear in my eye
+lyrics: Boss says hurry and I say I'm fine
+lyrics: I've been scraping since a quarter to nine
+[section chorus]
+bars: 8
+lyrics: Dish pit shuffle, up to my elbows
+lyrics: Dish pit shuffle, where the water goes
+lyrics: Hot suds rising, cold coffee dry
+lyrics: Dish pit shuffle, sink so high
+[section verse2 < verse]
+lyrics: Cook's got a knife and a cigarette
+lyrics: Waitress yells for a clean spoon yet
+lyrics: I sing to the pots and they sing back
+lyrics: Tin pan rhythm and a ladle's clack
+[section bridge]
+bars: 8
+lyrics: When the last plate's clean and the lights go dim
+lyrics: I'll sit on a crate with a worn-out hymn
+lyrics: Then I'll go home with a pocket of tips
+lyrics: And a lullaby on my lips
+[section solo]
+bars: 12
+[section outro]
+bars: 4

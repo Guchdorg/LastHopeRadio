@@ -1,0 +1,44 @@
+# walk with me to the gate: batch X
+id: s0842_walk_with_me_to_the_gate
+title: Walk With Me to the Gate
+artist: a054_hollis_greer
+year: 1968
+genre: folk
+mood: peaceful, hopeful
+energy: 2
+tod: morning
+weather: fog
+season: fall
+phase: any
+themes: friends, nature
+vocal: m
+bpm: 86
+style: appalachian folk, fingerpicked acoustic guitar, harmonica, no drums, weathered male vocal, appalachian folk, fingerpicked acoustic guitar, harmonica, no drums, weathered male vocal, late 1960s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:58
+source: library
+seed: 82266
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Fog is lifting off the hill
+lyrics: The road is wet and the air is still
+lyrics: You've got a long way left to go
+lyrics: Let me walk you, nice and slow
+[section chorus]
+bars: 8
+lyrics: Walk with me to the gate
+lyrics: It's not so far, we'll make it great
+lyrics: I won't say goodbye, I'll say so long
+lyrics: Walk with me, and sing along
+[section verse2 < verse]
+lyrics: Past the barn and the old oak tree
+lyrics: Where we carved our names, you and me
+lyrics: Take my hand, we're nearly there
+lyrics: Friends don't leave you standing there
+[section solo]
+bars: 16
+[section outro]
+bars: 4

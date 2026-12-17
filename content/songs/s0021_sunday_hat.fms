@@ -1,0 +1,49 @@
+# sunday hat: batch A
+id: s0021_sunday_hat
+title: Sunday Hat
+artist: a021_the_calloway_sisters
+year: 1961
+genre: country
+mood: upbeat, wry
+energy: 3
+tod: morning, day
+weather: any
+season: any
+phase: any
+themes: small_town, humor, faith
+vocal: group
+bpm: 92
+seed: 21876
+source: library
+style: 1950s country harmony, strummed acoustic guitar, upright bass, soft snare, bright three-part female vocals, early 1960s mono, bouncy two-beat
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:46
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mrs. Whitaker wore feathers and a veil from Louisville
+lyrics: Miss Pauline wore cherries, plastic ones, and cherries still
+lyrics: my sister wore a pillbox, and she looked like a cake
+lyrics: but we all went in the pew and said a prayer for her sake
+[section chorus]
+bars: 8
+lyrics: Put on your Sunday hat, put on your Sunday shoes
+lyrics: there's gossip in the narthex and a little bitter news
+lyrics: we'll sing the hymns together and we'll all be on our best
+lyrics: put on your Sunday hat, and we'll forgive the rest
+[section verse2 < verse]
+lyrics: Reverend Hobbs is preaching on the sin of being proud
+lyrics: and every hat is bobbing in a very humble crowd
+lyrics: my aunt's is getting bigger as the sermon's getting long
+lyrics: and the man behind has given up and started humming along
+[section solo]
+bars: 8
+[section verse3 < verse]
+lyrics: After church we're out on the lawn with lemonade and pie
+lyrics: and every lady's hat is blowing down the road nearby
+lyrics: the children chase the straw boaters like a runaway flock
+lyrics: and the preacher laughs the loudest, and we forget the clock
+[section outro]
+bars: 4

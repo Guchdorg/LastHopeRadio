@@ -1,0 +1,48 @@
+# hold on till the morning star: est 3:02 (183s)
+id: s0542_hold_on_till_the_morning_star
+title: Hold On Till the Morning Star
+artist: a144_sister_odell_barnett
+year: 1968
+genre: gospel
+mood: hopeful, tender
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: faith, hope, night
+vocal: f
+source: library
+bpm: 84
+style: gospel, church organ, tambourine, piano, strong church-choir backing, powerful female vocal, slow-building and uplifting, 1960s
+seed: 49944
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The night is long and the road is steep
+lyrics: And I've been waiting while the whole world sleeps
+lyrics: But I heard a voice in the cool of the dark
+lyrics: Saying, Child, it won't be long, and I won't depart
+[section chorus]
+bars: 8
+lyrics: Hold on, hold on, till the morning star
+lyrics: It's coming, it's coming, it's not so far
+lyrics: Hold on, hold on, to the hand of the Lord
+lyrics: He's holding you tight, and He'll be your reward
+[section verse2]
+bars: 8
+lyrics: I've been in the valley and I've been in the flood
+lyrics: I've buried my sorrow and I've carried my load
+lyrics: But every time I counted up the night
+lyrics: There was a little spark, and then there was light
+[section solo]
+bars: 12
+[section bridge]
+bars: 4
+lyrics: Lift your voice, lift your voice
+lyrics: Make a joyful noise
+[section outro]
+bars: 4

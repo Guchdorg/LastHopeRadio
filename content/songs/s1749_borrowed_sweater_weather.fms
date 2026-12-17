@@ -1,0 +1,48 @@
+# borrowed sweater weather: batch B16
+id: s1749_borrowed_sweater_weather
+title: Borrowed Sweater Weather
+artist: a092_hollow_cassette
+year: 1988
+genre: alt_rock
+mood: upbeat, tender
+energy: 3
+tod: morning
+weather: cold
+season: fall
+phase: any
+themes: love, memory, friends
+vocal: group
+source: library
+bpm: 126
+style: college rock, late 1980s, jangly guitars, steady bass, clean drums, earnest male vocal
+seed: 93166
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:48
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Frost on the dorm room window
+lyrics: Your sweater's on my chair
+lyrics: Gray wool, a hole in the elbow
+lyrics: Smells like cold October air
+[section chorus]
+bars: 8
+lyrics: Borrowed sweater weather, cold and bright
+lyrics: Never giving it back
+lyrics: Borrowed sweater weather, cold and bright
+lyrics: Something in the fabric knows
+[section verse2 < verse]
+lyrics: Leaves are blowing down the quad
+lyrics: Coffee's cold in a paper cup
+lyrics: Wearing your name on my sleeve
+lyrics: Hoping you'll show up
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Gonna keep it till the thaw
+lyrics: Gonna keep it forever, that's all
+[section outro]
+bars: 4

@@ -1,0 +1,48 @@
+# rented rooster: batch B09
+id: s1439_rented_rooster
+title: Rented Rooster
+artist: a014_dub_garrison
+year: 1969
+genre: country
+mood: wry, upbeat
+energy: 4
+tod: morning
+weather: any
+season: summer
+phase: any
+themes: humor, home, small_town
+vocal: m
+source: library
+bpm: 126
+style: Texas country shuffle, 1960s, fiddle and steel guitar, playful delivery
+seed: 24400
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Neighbor lent me a rooster, said
+lyrics: He's got the loudest voice in town
+lyrics: Five o'clock he's on the fence post
+lyrics: Hollering the whole yard down
+[section chorus]
+bars: 8
+lyrics: Rented rooster, rented rooster
+lyrics: Crowing at the crack of five
+lyrics: Rented rooster, rented rooster
+lyrics: Make me feel half alive
+[section verse2 < verse]
+lyrics: Wife's been sleeping with a pillow
+lyrics: Plastered flat across her head
+lyrics: I've been counting up the dollars
+lyrics: I could spend on staying in bed
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: He's got no clock, no sense of mercy
+lyrics: But the sun still comes up right on time
+[section outro]
+bars: 8

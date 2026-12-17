@@ -1,0 +1,44 @@
+# borrowed quiet: batch B06
+id: s1325_borrowed_quiet
+title: Borrowed Quiet
+artist: a177_fern_hollis
+year: 1991
+genre: folk
+mood: tender, melancholy
+energy: 1
+tod: night
+weather: cold
+season: winter
+phase: any
+themes: night, home, memory
+vocal: f
+source: library
+bpm: 70
+style: intimate indie folk, soft fingerpicked acoustic guitar, cello, breathy female vocal, quiet bedroom production, early 1990s, hushed and close
+seed: 57887
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:58
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Wool socks, a window, the humming fridge
+lyrics: Moon like a thumbprint on a bridge
+lyrics: You slept; I stayed down on the floor
+lyrics: Listening to the quiet under the door
+[section chorus]
+bars: 8
+lyrics: It's borrowed quiet, I'll give it back
+lyrics: Before the morning, before the crack
+lyrics: Of light across the kitchen floor
+lyrics: It's borrowed quiet and I want more
+[section verse2 < verse]
+lyrics: Cat on the cushion, tea gone cold
+lyrics: Pages of the book I never could hold
+lyrics: A clock in the hallway keeping time
+lyrics: For a house that's holding its breath, and mine
+[section solo]
+bars: 4
+[section outro]
+bars: 4

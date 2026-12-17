@@ -1,0 +1,45 @@
+# bowling shoes in orbit: batch N song
+# est 3:01
+id: s0447_bowling_shoes_in_orbit
+title: Bowling Shoes in Orbit
+artist: a128_digital_zoo
+year: 1983
+genre: new_wave
+mood: upbeat, wry
+energy: 4
+tod: night, evening
+weather: any
+season: any
+phase: any
+themes: humor, friends, night
+vocal: group
+source: library
+bpm: 138
+style: quirky early 80s synth new wave, bouncing sequenced synths, thumping drum machine, bleepy keyboard hooks, playful male vocal with robotic backing chants
+seed: 44739
+form: intro verse chorus verse2 chorus solo chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 24
+lyrics: Lane number nine, there's a satellite spin
+lyrics: a rented pair of shoes, and my team's gonna win
+lyrics: the pins are all falling in slow motion light
+lyrics: and the disco ball's spinning on bowling night
+[section chorus]
+bars: 8
+lyrics: Bowling shoes in orbit, orbit, orbit
+lyrics: we're strike-strike-striking out of the gravity
+lyrics: bowling shoes in orbit, orbit, orbit
+lyrics: a gutter ball to Mars, and the stars agree
+[section verse2]
+bars: 24
+lyrics: The scoreboard says twenty and the pizza's gone cold
+lyrics: the guy in lane three is a hundred years old
+lyrics: but he rolls it like a rocket and the whole place cheers
+lyrics: and the shoes on his feet have been here for years
+[section solo]
+bars: 16
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# skate key summer: batch B03
+id: s1206_skate_key_summer
+title: Skate Key Summer
+artist: a179_chrome_parade
+year: 1986
+genre: pop80s
+mood: upbeat, hopeful
+energy: 5
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: friends, freedom
+vocal: group
+bpm: 120
+style: mid 80s dance pop, slap bass synth, electronic drums, shiny synth stabs, group chant chorus, bright rollerskate groove
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:56
+source: library
+seed: 55021
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Laces tight and the lights go low
+lyrics: Glitter ball is spinning slow
+lyrics: Shoot the curve and I'm on my way
+lyrics: Everybody's here to play
+[section chorus]
+bars: 8
+lyrics: Skate key summer, roll, roll, roll
+lyrics: Skate key summer, lose control
+lyrics: Skate key summer, hands up high
+lyrics: Skate key summer, touch the sky
+[section verse2 < verse]
+lyrics: Boy in the corner with a boom box tune
+lyrics: Girl in the middle in a satin jacket
+lyrics: Round we go in a wheel of light
+lyrics: Tonight we're gonna crack it
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Slow it down for the couples now
+lyrics: Hold my hand, don't let go
+lyrics: We'll skate around the whole wide floor
+lyrics: And never, never slow
+[section outro]
+bars: 4

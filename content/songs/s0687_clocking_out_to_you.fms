@@ -1,0 +1,49 @@
+# clocking out to you: batch T
+id: s0687_clocking_out_to_you
+title: Clocking Out to You
+artist: a082_sweet_harbor_revue
+year: 1977
+genre: soul_rnb
+mood: upbeat, hopeful
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, work
+vocal: group
+bpm: 112
+seed: 70033
+source: library
+style: disco-tinged soul, strings, congas, bouncy bass, group vocals with falsetto lead, 1977 production, shimmering and danceable
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:51
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Five o'clock whistle and my feet are already gone
+lyrics: Down the factory stairs with my coat thrown on
+lyrics: Every little worry got a Friday for a name
+lyrics: I'm clocking out, baby, for the flame
+[section chorus]
+bars: 8
+lyrics: Clocking out to you, clocking out to you
+lyrics: Take me through the neon and the city's blue
+lyrics: Clocking out to you, let it all go
+lyrics: Clocking out to you, take it slow
+[section verse2]
+bars: 8
+lyrics: Cab on the corner with a meter in the rain
+lyrics: Beat on the radio and a tune in my brain
+lyrics: Cuff my sleeve and I'll be on my way
+lyrics: To the dance hall waiting at the end of the day
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Hold me close, don't let me go
+lyrics: Let the music tell you what you need to know
+[section outro]
+bars: 8

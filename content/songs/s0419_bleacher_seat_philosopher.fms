@@ -1,0 +1,50 @@
+# bleacher seat philosopher: batch N song
+# est 2:58
+id: s0419_bleacher_seat_philosopher
+title: Bleacher Seat Philosopher
+artist: a029_dirk_maloney
+year: 1982
+genre: classic_rock
+mood: wry, hopeful
+energy: 3
+tod: day, evening
+weather: any
+season: summer
+phase: any
+themes: humor, small_town, memory
+vocal: m
+source: library
+bpm: 108
+style: mid-tempo 80s heartland rock, jangly guitar, organ, steady drums, warm husky male vocal, singalong chorus, baseball summer feel
+seed: 41911
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: Third row up, with a cup of ice
+lyrics: a scorecard and a pencil, that's my paradise
+lyrics: he's down by four, but the bases are loaded
+lyrics: and the old man next to me says, hold it
+[section chorus]
+bars: 8
+lyrics: I'm a bleacher seat philosopher
+lyrics: I solve the world from row twelve
+lyrics: the game is just like living
+lyrics: you swing, you miss, you swing again
+[section verse2]
+bars: 16
+lyrics: The pitcher's got a story and the catcher knows it too
+lyrics: the umpire's got a squint like a man with something to do
+lyrics: and the kid who sells the peanuts
+lyrics: has the best arm in the park
+lyrics: he'll toss a bag to row nine, and he never leaves a mark
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Seventh inning, everybody stands
+lyrics: a stretch, a song, a thousand hands
+[section outro]
+bars: 4

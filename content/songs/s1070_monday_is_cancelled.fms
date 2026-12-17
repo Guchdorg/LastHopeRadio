@@ -1,0 +1,50 @@
+# monday is cancelled: batch AE funk
+id: s1070_monday_is_cancelled
+title: Monday Is Cancelled
+artist: a218_jericho_satin
+year: 1991
+genre: soul_rnb
+mood: upbeat, wry
+energy: 4
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: humor, work
+vocal: m
+bpm: 112
+style: early 1990s funk band groove, tight live drums, slap bass, punchy horn section, chicken-scratch guitar, falsetto and rap-free male lead vocal, danceable, 1991
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:51
+source: library
+seed: 61016
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Alarm clock's down
+lyrics: Boss is out of town
+lyrics: Punch the clock
+lyrics: Wave goodbye
+[section chorus]
+bars: 8
+lyrics: Monday is cancelled
+lyrics: Cancelled, cancelled
+lyrics: Monday is cancelled
+lyrics: Dance till Friday
+[section verse2 < verse]
+lyrics: Lunch is long
+lyrics: Coffee's strong
+lyrics: Shoes come off
+lyrics: Sing along
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Sign the card
+lyrics: Make it plain
+lyrics: Monday's gone
+lyrics: Don't explain
+[section outro]
+bars: 4

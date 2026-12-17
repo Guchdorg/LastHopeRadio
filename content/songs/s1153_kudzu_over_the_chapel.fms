@@ -1,0 +1,50 @@
+# kudzu over the chapel: batch B02
+id: s1153_kudzu_over_the_chapel
+title: Kudzu Over the Chapel
+artist: a162_black_ash_highway
+year: 1981
+genre: classic_rock
+mood: peaceful, melancholy
+energy: 3
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: nature, faith, small_town
+vocal: group
+source: library
+bpm: 96
+style: southern-tinged rock, dual slide guitars, organ, steady mid-tempo drums, gritty male vocal, long jam feel, early 1980s
+seed: 96071
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:50
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Vines are climbing up the steeple
+lyrics: Green as a hymnal ribbon
+lyrics: Nobody's rung that bell in years
+lyrics: But the choir's still singing
+[section chorus]
+bars: 8
+lyrics: Kudzu over the chapel
+lyrics: Kudzu over the chapel
+lyrics: The roots go deeper than the pews
+lyrics: Kudzu over the chapel
+[section verse2 < verse]
+lyrics: Hornets in the pulpit now
+lyrics: A swallow on the sill
+lyrics: The cemetery's trimmed up nice
+lyrics: Somebody loves it still
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Preacher said the Lord grows things
+lyrics: In every place he's been
+lyrics: Even when it's overgrown
+lyrics: It's holy and it's green
+[section outro]
+bars: 4

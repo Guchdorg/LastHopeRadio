@@ -1,0 +1,44 @@
+# lantern fuel boogie: batch B02
+id: s1151_lantern_fuel_boogie
+title: Lantern Fuel Boogie
+artist: a167_kerosene_saints
+year: 1973
+genre: classic_rock
+mood: upbeat, defiant
+energy: 5
+tod: evening
+weather: any
+season: summer
+phase: any
+themes: friends, humor
+vocal: group
+source: library
+bpm: 132
+style: early 70s boogie rock, fat bass, bluesy guitar, honky piano, raspy male vocal, loose and loud
+seed: 96057
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:54
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pour a little on the fire
+lyrics: Shake the pickup bed
+lyrics: Everybody's in the barn tonight
+lyrics: Dancing on the hay instead
+[section chorus]
+bars: 8
+lyrics: Boogie, boogie, lantern fuel
+lyrics: Boogie till the stars get cool
+lyrics: Boogie, boogie, lantern fuel
+lyrics: Don't wait for the barn to cool
+[section verse2 < verse]
+lyrics: Banjo in the corner
+lyrics: Drummer on a bucket
+lyrics: Somebody's uncle's got a harp
+lyrics: Nobody's gonna stop it
+[section solo]
+bars: 48
+[section outro]
+bars: 4

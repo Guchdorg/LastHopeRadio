@@ -1,0 +1,105 @@
+# Last Hope Radio: the handoff (Hal's last day, then Milo's first words)
+
+@handoff_hal1_01
+#: category=handoff voice=hal arc=hal1 step=1 once=yes tod=morning
+It's nine o'clock, and this is Hal Whitaker on Hometown one hundred point four.
+Good morning, Knox County. We've got a full day of music ahead.
+Now, a couple of our staff didn't make it in this morning, so bear with me.
+
+@handoff_hal1_02
+#: category=handoff voice=hal arc=hal1 step=2 once=yes tod=morning
+If you've been trying to call the station, I know the phones are busy.
+I'm told the lines all over the county are the same.
+Be patient, and try again in a little while.
+
+@handoff_hal1_03
+#: category=handoff voice=hal arc=hal1 step=3 once=yes tod=morning
+Here is the first statement from the county, read exactly as it came to us.
+"Residents are asked to remain indoors. The situation is described as contained."
+That's all they've given us so far. I'll bring you the next one as soon as I have it.
+
+@handoff_hal1_04
+#: category=handoff voice=hal arc=hal1 step=4 once=yes tod=day
+Our afternoon host called in sick today, so you've got me for a while longer.
+I don't mind. It's good company out there.
+Let's keep the music rolling.
+
+@handoff_hal1_05
+#: category=handoff voice=hal arc=hal1 step=5 once=yes tod=day
+I've got another statement here, and I'll tell you, the wording's a little different from this morning.
+"Residents are asked to stay in their homes and avoid contact with others."
+That's the text. I won't add anything to it.
+
+@handoff_hal1_06
+#: category=handoff voice=hal arc=hal1 step=6 once=yes tod=day
+A listener just called in, and I'll pass along what she asked.
+She wants to know if it's safe to drive to her sister's in Rosewood.
+Ma'am, I can't answer that, and I wish I could. I'm only the fellow who reads the statements.
+
+@handoff_hal1_07
+#: category=handoff voice=hal arc=hal1 step=7 once=yes tod=evening
+It's been a long shift, friends, and I'll admit I'm feeling it.
+But I'm still here, and so are you.
+Let's take a breath together, and enjoy the music.
+
+@handoff_hal1_08
+#: category=handoff voice=hal arc=hal1 step=8 once=yes tod=evening
+The news feed has gone quiet this evening.
+I don't have anything new to read to you, and I won't make something up.
+When I hear more, you'll hear it from me.
+
+@handoff_hal1_09
+#: category=handoff voice=hal arc=hal1 step=9 once=yes tod=evening
+I keep thinking of June at home, with the porch light on.
+I suspect a lot of you are doing the same, thinking of somebody.
+Call them, if the line's free. And stay close to your radio. I'll be here.
+
+@handoff_hal1_10
+#: category=handoff voice=hal arc=hal1 step=10 once=yes tod=night lead=yes
+It's about a quarter to eleven, and that's all for me tonight.
+I'm handing the overnight board over to our overnight man, Milo. Good kid.
+Lock your doors, Knox County. I'll see you in the morning. Here's some music.
+
+@handoff_hal2_01
+#: category=handoff voice=hal arc=hal2 step=1 once=yes tod=morning
+Good morning. It's seven o'clock, and I'm back on Hometown one hundred point four.
+I got about two hours of sleep, and I'll admit I look it. June's fine, thank you for asking.
+And my thanks to Milo, for holding the fort overnight.
+
+@handoff_hal2_02
+#: category=handoff voice=hal arc=hal2 step=2 once=yes tod=morning
+I have a statement here.
+"Residents are asked to remain indoors and await further instruction."
+That's the entire text. I'm getting fewer of these, folks. I'll keep reading them as they come.
+
+@handoff_hal2_03
+#: category=handoff voice=hal arc=hal2 step=3 once=yes tod=morning lead=yes
+Mister Harlan on Ekron Road called to say he's still got his rooster crowing at four.
+He said, Hal, even the rooster's on your schedule.
+(laugh) I told him the rooster gets overtime. Well. That one didn't land. Here's some music.
+
+@handoff_hal2_04
+#: category=handoff voice=hal arc=hal2 step=4 once=yes tod=morning lead=yes
+Hang on.
+There's somebody out in the lot. Looks like they need help.
+Okay. Here's a long one for you, folks.
+I'll be right back.
+
+@handoff_milo0_01
+#: category=handoff arc=milo0 step=1 once=yes lead=yes
+Hi. Um.
+This is... Milo. I run the overnight board.
+Hal went out to... He's not... Okay.
+I'm going to keep the music going.
+
+@handoff_milo0_02
+#: category=handoff arc=milo0 step=2 once=yes
+Hometown one hundred point four. Still me.
+I found the binder. The emergency one, the thick one, in the bottom drawer.
+I don't know what I'm doing. So I'm going to read what's in it.
+
+@handoff_milo0_03
+#: category=handoff arc=milo0 step=3 once=yes lead=yes
+This is Hometown one hundred point four.
+I'm going to stay. I don't know what else to do.
+The signal stays on. Here's a song.

@@ -1,0 +1,186 @@
+# Last Hope Radio: days 3-6, Milo the rookie finding a rhythm.
+
+@event_day3_rename_01
+#: category=event event=day3 once=yes days=3-
+Okay. Can I tell you something? This station is called Hometown one hundred point four.
+Or it was. It doesn't feel like that anymore.
+Hometown sounds like a place where people come back.
+So I tried some names out loud, by myself, in the hallway.
+Indoor Radio. No. The Quiet Station. No.
+Then I said Last Hope Radio, and it sounded dramatic.
+It's very dramatic. I'm keeping it.
+And if this is anybody's last hope, I'm sorry.
+I'll try to be a good one.
+This is Last Hope Radio, one hundred point four.
+
+@station_id_rookie_01
+#: category=station_id days=3-6
+This is Last Hope Radio, one hundred point four.
+I still like saying that. I'm going to keep saying it.
+
+@station_id_rookie_02
+#: category=station_id days=3-6
+Last Hope Radio, one hundred point four.
+Still here. Still talking. Still a little nervous.
+
+@station_id_rookie_03
+#: category=station_id days=3-6
+You're tuned to Last Hope Radio, one hundred point four.
+Staff of one, plus a cat who's thinking about it.
+
+@station_id_rookie_04
+#: category=station_id days=3-6
+Last Hope Radio, broadcasting from Irvington.
+One hundred point four. I said it without the card.
+
+@station_id_rookie_05
+#: category=station_id days=3-6
+One hundred point four, Last Hope Radio.
+It's a big name. I'm growing into it.
+
+@banter_rookie_01
+#: category=banter days=3-6
+I think I'm getting better at this.
+That last song, I started the next one right on the post.
+You didn't hear a gap. I did. I mean I didn't. I'm proud.
+Let me have this.
+
+@banter_rookie_02
+#: category=banter days=3-6
+I just did a smooth segue. Did you hear it?
+I talked, then the music came in, and it all lined up.
+I've been practicing in my head all morning.
+Okay, I'm going to quit while I'm ahead.
+
+@banter_rookie_03
+#: category=banter days=3-6
+Sorry, I said the wrong station name just now.
+Old habits. Two days is not a long time to unlearn a name.
+It's Last Hope Radio. It's Last Hope Radio.
+I'll get it. I've got a card taped to the board.
+
+@banter_rookie_04
+#: category=banter days=3-6
+There's a log book here where you write down every song you play.
+I didn't know about that until yesterday.
+So I'm going back and writing everything in, from memory.
+Some entries just say "something slow."
+
+@banter_rookie_05
+#: category=banter days=3-6
+I was asked to say what I do all day.
+Honestly? I play a record, and then I check the window.
+Then I play another record, and check the window.
+It's a good routine. I'm starting to like it.
+
+@banter_rookie_06
+#: category=banter days=5-6
+Somebody left a note in the coffee can by the fire escape.
+It's the first one. It says, "We're listening. Thank you."
+I read it six times. I'm not going to say how I feel.
+I'm going to put it on the wall.
+
+@banter_rookie_07
+#: category=banter days=3-6 tod=night
+I'm starting to learn the sounds of this building.
+The hum of the fridge. The tick of the transmitter.
+They're like coworkers who don't talk back.
+I think we'll get along.
+
+@banter_rookie_08
+#: category=banter days=3-6
+I'm trying to sound more like a real DJ. I practiced a voice.
+It's low and smooth. It lasted about four seconds.
+Then I laughed and ruined it.
+So you get this one. This is the one that comes standard.
+
+@intro_rookie_01
+#: category=intro days=3-6
+Here's a good one. I picked it myself, and I think it works.
+
+@intro_rookie_02
+#: category=intro days=3-6
+This next record has a nice long start.
+I'm going to talk for exactly half of it. Watch me.
+
+@intro_rookie_03
+#: category=intro days=3-6
+Okay, here's a song I'm actually excited about.
+That's new. I'm excited about things now.
+
+@intro_rookie_04
+#: category=intro days=3-6
+I flipped through the crate and my fingers just stopped here.
+I take that as a sign. Here it is.
+
+@intro_rookie_05
+#: category=intro days=3-6
+Here's another one for the Last Hope Radio library.
+We're a small library, but we're a loyal one.
+
+@intro_rookie_06
+#: category=intro days=3-6
+Sit back. This one's a keeper.
+I found it in the crate under a very sticky note.
+
+@backsell_rookie_01
+#: category=backsell days=3-6
+That one was a pretty one. I hit the post, too.
+Two good things at once. Quite a day.
+
+@backsell_rookie_02
+#: category=backsell days=3-6
+I don't know much about music. I know what I like.
+I liked that. You can write that down.
+
+@backsell_rookie_03
+#: category=backsell days=3-6
+That's one I keep going back to.
+It's in the log now. I wrote it down this time.
+
+@backsell_rookie_04
+#: category=backsell days=3-6
+Okay, that one had me thinking about home.
+Don't mind me. I'm just looking at the window again.
+
+@greet_rookie_morning_01
+#: category=greeting days=3-6 tod=morning
+Good morning, and welcome to Last Hope Radio.
+I got up before the sun. I'm learning I like that part.
+There's coffee, and there's a record, and that's about it.
+It's a decent start. Let's go.
+
+@greet_rookie_day_01
+#: category=greeting days=3-6 tod=day lead=yes
+Afternoon. This is Milo, on Last Hope Radio.
+I made a lunch plan. It's crackers, and then more crackers.
+Variety is important, I'm told.
+Let's play something with a little energy.
+
+@greet_rookie_evening_01
+#: category=greeting days=3-6 tod=evening lead=yes
+Evening, folks. Last Hope Radio, one hundred point four.
+I closed the blinds, and I turned on the little lamp.
+It's a good time of day for a quiet record.
+Let's find one together.
+
+@greet_rookie_night_01
+#: category=greeting days=3-6 tod=night
+It's late, and it's just us. Hi. It's Milo.
+I used to hate the night shift. Now I'm sort of fond of it.
+It's the only time the building stops creaking.
+Let's keep it low.
+
+@tip_rookie_01
+#: category=tip days=3-6
+Here's a tip I learned the hard way. Keep your noise down.
+Don't bang pots. Don't slam doors. Don't shout in the house.
+Sound carries a lot farther than you'd think.
+I dropped a coffee mug yesterday, and I still feel bad.
+
+@tip_rookie_02
+#: category=tip days=3-6
+Eat the fresh food first, okay?
+The fridge is going to stop being a fridge at some point.
+Eat the stuff that spoils, and save the cans for later.
+I'm saying this to you and also to me.

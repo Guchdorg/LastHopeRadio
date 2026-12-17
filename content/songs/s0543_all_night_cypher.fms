@@ -1,0 +1,59 @@
+# all night cypher: est 2:54 (175s)
+id: s0543_all_night_cypher
+title: All Night Cypher
+artist: a148_mc_quickstep_and_dj_brass
+year: 1990
+genre: hiphop
+mood: upbeat, wry
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, friends, freedom
+vocal: duet
+source: library
+bpm: 88
+style: old-school hip hop, scratched turntables, snappy drum machine, funky bass, two rapped voices trading verses, party energy, clean lyrics, 1990
+seed: 49945
+form: intro verse hook verse2 hook outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 20
+lyrics: Yo, it's midnight on the block and the corner's getting loud
+lyrics: Got my crew in a circle and we're gathering a crowd
+lyrics: Brass on the turntables, he's cutting up the groove
+lyrics: I've got a rhyme in my pocket, and I'm ready to move
+lyrics: The streetlamp's flicker, the rhythm's getting quick
+lyrics: Every word I'm saying is a slick little trick
+lyrics: Pass me the mic and I'll give it right back
+lyrics: Cause the night is a canvas and the beat is the track
+lyrics: Mama said be home by the time the lights go down
+lyrics: I said, Mama, I'm just working on the sound
+lyrics: No trouble in my pocket, no trouble in my hand
+lyrics: Just a bunch of kids with a beat and a plan
+lyrics: Quarter after two and the sneakers hit the floor
+lyrics: Couple more verses, then we'll call it for sure
+[section hook]
+bars: 8
+lyrics: All night, all night, we're rocking all night
+lyrics: Pass the mic around, and we're doing it right
+lyrics: All night, all night, till the break of day
+lyrics: Everybody's here, and nobody's going away
+[section verse2 < verse]
+lyrics: Now it's DJ Brass with the funk on the wheels
+lyrics: Got a crate full of wax and a handful of deals
+lyrics: Every scratch is a story, every cut is a line
+lyrics: And we're sharpening our wit, and we're doing just fine
+lyrics: The moon is on the roof like a record on the shelf
+lyrics: We're out here in the dark and we're just being ourselves
+lyrics: Dawn on the horizon, but we don't pay it no mind
+lyrics: Cause the cypher's got a rhythm that's one of a kind
+lyrics: Pops looks out the window and he's shaking his head
+lyrics: Then he turns up the radio, and he's tapping instead
+lyrics: Sun's coming up now, so we'll wrap it, we'll say
+lyrics: Peace to the night, we'll be back to play
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# come back and try me again: batch AB
+id: s0994_come_back_and_try_me_again
+title: Come Back and Try Me Again
+artist: a165_sable_cross
+year: 1982
+genre: classic_rock
+mood: defiant, hopeful
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, freedom
+vocal: f
+bpm: 96
+style: bluesy hard rock, raw electric guitar, hammond organ, thick drums, powerful smoky female vocal, bluesy hard rock, raw electric guitar, hammond organ, thick drums, powerful smoky female vocal
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+source: library
+seed: 82418
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I know I let the good thing go
+lyrics: Slammed the door on a Tuesday night
+lyrics: But a woman gets to learn, you know
+lyrics: And I'm not too proud to try
+[section chorus]
+bars: 8
+lyrics: Come back and try me again
+lyrics: I've changed, you won't believe
+lyrics: Come back and try me again
+lyrics: One more chance is all I need
+[section verse2 < verse]
+lyrics: I fixed the screen and washed the sheets
+lyrics: Quit the drinking, stopped the lies
+lyrics: The porch light's on, the kettle's hot
+lyrics: Take one look in my eyes
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Don't say yes, don't say no
+lyrics: Just stand there in the rain
+lyrics: Let me prove it day by day
+lyrics: And I'll never leave again
+[section outro]
+bars: 4

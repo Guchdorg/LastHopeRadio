@@ -1,0 +1,49 @@
+# fair grounds friday: est 2:51 (171s)
+id: s0039_fair_grounds_friday
+title: Fair Grounds Friday
+artist: a001_rust_county_line
+year: 1984
+genre: classic_rock
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: small_town, friends
+vocal: m
+source: library
+bpm: 112
+style: gritty bar-band hard rock, twin distorted guitars, driving mid-tempo shuffle, shout-along chorus, raspy male vocal, handclaps, 1980s live-room sound
+seed: 4101
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Gravel lot is filling up by six o'clock
+lyrics: Cousin's got a pickup and a cooler on the dock
+lyrics: Funnel cake and diesel and a Ferris wheel that sighs
+lyrics: Every face I ever knew is under these lights
+[section verse2 < verse]
+lyrics: The pastor's in the dunk tank, laughing at the sky
+lyrics: Ruthie Mason's blue ribbon on her sweet potato pie
+lyrics: Old man on the bleachers keeps the score of every pull
+lyrics: Little kids in cowboy hats with pockets full of dimes
+[section chorus]
+bars: 8
+lyrics: Friday at the fairgrounds, lights across the hay
+lyrics: Everybody's here tonight, nobody's far away
+lyrics: Turn it up, turn it loud, let the cattle barn hear
+lyrics: Friday at the fairgrounds, the best night of the year
+[section bridge]
+bars: 8
+lyrics: When the music stops and the last bulb flickers out
+lyrics: We'll sit on tailgates talking what it's all about
+lyrics: Same old faces, same old song
+lyrics: And it's good to have you all along
+[section solo]
+bars: 24
+[section intro]
+bars: 4
+[section outro]
+bars: 4

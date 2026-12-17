@@ -1,0 +1,44 @@
+# old yearbook weather: batch X
+id: s0837_old_yearbook_weather
+title: Old Yearbook Weather
+artist: a053_neal_everett
+year: 1988
+genre: soft_rock
+mood: tender, wry
+energy: 2
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: memory, small_town
+vocal: m
+bpm: 96
+style: sunny soft rock, bright acoustic guitar, light synth, bouncy drums, breezy male vocal, sunny soft rock, bright acoustic guitar, light synth pads, gentle bounce, breezy male vocal, late 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82261
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Dusted off the class of eighty-one
+lyrics: Everyone's grinning in the sun
+lyrics: Dave's got hair that's out of sight
+lyrics: Sarah signed it: stay in touch
+[section chorus]
+bars: 8
+lyrics: Old yearbook weather, brings it all back
+lyrics: The lockers, the laughs, the track
+lyrics: Old yearbook weather, pages gone gold
+lyrics: We were so young, we were bold
+[section verse2 < verse]
+lyrics: Someone wrote, don't change a bit
+lyrics: I changed a lot, and I'm still it
+lyrics: Flip the page and see the dance
+lyrics: Everyone had a second chance
+[section solo]
+bars: 24
+[section outro]
+bars: 4

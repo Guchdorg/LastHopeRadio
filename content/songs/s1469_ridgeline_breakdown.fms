@@ -1,0 +1,48 @@
+# ridgeline breakdown: batch B09
+id: s1469_ridgeline_breakdown
+title: Ridgeline Breakdown
+artist: a117_roscoe_and_alma_teague
+year: 1966
+genre: bluegrass
+mood: upbeat, defiant
+energy: 5
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: nature, freedom, home
+vocal: duet
+source: library
+bpm: 152
+style: bluegrass duet, banjo, flat-top guitar, fiddle, tight male and female harmonies, 1960s, fast and bright
+seed: 78491
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:03
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Climb the ridgeline before the sun
+lyrics: Banjo rattling on my back
+lyrics: Mist is rolling off the creek
+lyrics: We're on the mountain track
+[section chorus]
+bars: 8
+lyrics: Ridgeline breakdown, run it fast
+lyrics: Ridgeline breakdown, made to last
+lyrics: Fiddle and banjo, side by side
+lyrics: Ridgeline breakdown, take the ride
+[section verse2 < verse]
+lyrics: Squirrels are scolding from the oaks
+lyrics: Leaves are burning orange and red
+lyrics: Alma sings the high part clear
+lyrics: Roscoe nods his head
+[section solo]
+bars: 52
+[section bridge]
+bars: 8
+lyrics: Top of the world and nothing's wrong
+lyrics: Top of the world, here's a song
+[section outro]
+bars: 8

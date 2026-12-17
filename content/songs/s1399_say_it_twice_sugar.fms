@@ -1,0 +1,50 @@
+# say it twice, sugar: batch B08
+id: s1399_say_it_twice_sugar
+title: Say It Twice, Sugar
+artist: a155_bobbi_sue_hargis
+year: 1984
+genre: country
+mood: defiant, upbeat
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, humor, small_town
+vocal: f
+source: library
+bpm: 112
+style: 1980s country pop, polished electric guitars, gentle synth pad, big drums, sassy female vocal, punchy and confident
+seed: 15956
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: You told the whole diner I'm too proud
+lyrics: Said it over pie and peas
+lyrics: Well I'm standing in my good boots now
+lyrics: Look me in the eyes and please
+[section chorus]
+bars: 8
+lyrics: Say it twice, sugar
+lyrics: Say it to my face
+lyrics: Say it twice, sugar
+lyrics: In front of the whole place
+[section verse2 < verse]
+lyrics: Your big talk shrinks in daylight
+lyrics: When the jukebox goes quiet
+lyrics: You go red up to your ears
+lyrics: I just smile and ask for the pie
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: I never wanted to win
+lyrics: Just to hear the truth out loud
+lyrics: So say it once more, slowly
+lyrics: Go ahead and say it proud
+[section outro]
+bars: 8

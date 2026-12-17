@@ -1,0 +1,50 @@
+# cold crock mornings: batch B15
+id: s1714_cold_crock_mornings
+title: Cold Crock Mornings
+artist: a118_laurel_fork_mountain_band
+year: 1975
+genre: bluegrass
+mood: upbeat, hopeful
+energy: 4
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: nature, home
+vocal: group
+bpm: 120
+style: fast bluegrass, driving banjo, flatpicked guitar, fiddle, mandolin chop, tight high-lonesome group harmonies, mid 1970s
+seed: 51998
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:04
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Cold as ice in the summer day
+lyrics: Milk and butter in the stone
+lyrics: Down the hill where the water plays
+lyrics: Cooler than a mountain throne
+[section chorus]
+bars: 12
+lyrics: Cold crock mornings, spring house cold
+lyrics: Better than a story told
+lyrics: Fill the crock and cool the pail
+lyrics: Cold crock mornings, down the trail
+[section verse2 < verse]
+lyrics: Granny sends the youngest boy
+lyrics: With a jug to fill
+lyrics: Barefoot and it's pure joy
+lyrics: At the bottom of the hill
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Drink it deep, drink it down
+lyrics: Cold as a mountain crown
+lyrics: Drink it deep, drink it down
+lyrics: Cooler than the town
+[section outro]
+bars: 4

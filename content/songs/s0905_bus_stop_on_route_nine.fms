@@ -1,0 +1,44 @@
+# bus stop on route nine: batch Z
+id: s0905_bus_stop_on_route_nine
+title: Bus Stop on Route Nine
+artist: a006_callie_marsh
+year: 1985
+genre: country
+mood: wry, hopeful
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: road, freedom, small_town
+vocal: f
+bpm: 108
+style: smooth country pop, acoustic guitar, pedal steel, gentle strings, sweet clear female vocal, easy shuffle beat, pedal steel, acoustic strum, warm clear vocal, mid 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:07
+source: library
+seed: 82329
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Packed my bag the night before
+lyrics: Hid the ticket in my shoe
+lyrics: Mama's humming at the stove
+lyrics: Like she's got a clue
+[section chorus]
+bars: 8
+lyrics: Bus stop on Route Nine
+lyrics: Coffee cold and the sky so fine
+lyrics: I'll send a card from somewhere new
+lyrics: Don't wait up, I love you
+[section verse2 < verse]
+lyrics: Mrs. Tate waves from her porch
+lyrics: The mailman honks his horn
+lyrics: I've watched this town my whole life
+lyrics: Now I'll watch it get small and gone
+[section solo]
+bars: 36
+[section outro]
+bars: 4

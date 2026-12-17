@@ -1,0 +1,47 @@
+# kitchen floor waltz: est 3:23
+id: s0147_kitchen_floor_waltz
+title: Kitchen Floor Waltz
+artist: a077_leon_whitfield
+year: 1974
+genre: soul_rnb
+mood: tender, peaceful
+energy: 2
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: family, home, memory
+vocal: m
+source: library
+bpm: 66
+style: 1970s slow soul ballad, warm electric piano, soft organ, gentle horns, brushed drums, tender male vocal, slow three-feel sway
+seed: 14702
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: She turned the radio low and she held out her hand
+lyrics: said the linoleum's the best dance floor in the land
+lyrics: I was in my socks and she was in her apron strings
+lyrics: and the whole world got quiet but the song she sings
+[section verse2 < verse]
+lyrics: Years went by and the house got a little small
+lyrics: but she never stopped reaching when she heard that call
+lyrics: now I stand in the kitchen and I close my eyes
+lyrics: and I'm twelve years old under yellow light
+[section chorus]
+bars: 8
+lyrics: One more turn on the kitchen floor
+lyrics: one more song and then no more
+lyrics: you keep the beat, I'll keep the door
+lyrics: one more turn on the kitchen floor
+[section bridge]
+bars: 8
+lyrics: Nothing fancy, nothing grand
+lyrics: just a worn-out shoe and a held-on hand
+lyrics: all the love I understand
+lyrics: is the way she'd lead me, step by step by step
+[section outro]
+bars: 4

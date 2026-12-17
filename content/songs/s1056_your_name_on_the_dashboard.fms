@@ -1,0 +1,50 @@
+# your name on the dashboard: batch AD love ballads
+id: s1056_your_name_on_the_dashboard
+title: Your Name on the Dashboard
+artist: a036_cobalt_mercy
+year: 1986
+genre: classic_rock
+mood: melancholy, hopeful
+energy: 2
+tod: night
+weather: any
+season: summer
+phase: any
+themes: love, road
+vocal: group
+bpm: 74
+style: 1980s arena rock power ballad, clean arpeggio guitar verses, big distorted chorus, soaring guitar solo after second chorus, lighters-up, slow tempo, mid 1980s, high soaring male vocal
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:28
+source: library
+seed: 43012
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I wrote your name in the dust
+lyrics: On the dash of my old car
+lyrics: A thousand miles of nothing
+lyrics: And you're every single star
+[section chorus]
+bars: 8
+lyrics: Your name on the dashboard
+lyrics: Your name in my head
+lyrics: Your name on the dashboard
+lyrics: Everything you ever said
+[section verse2 < verse]
+lyrics: The radio's playing something
+lyrics: That I once heard with you
+lyrics: The headlights cut the darkness
+lyrics: And I'm driving back to you
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: I don't need a fortune
+lyrics: I don't need the fame
+lyrics: Just one more night beside you
+lyrics: Saying that same sweet name
+[section outro]
+bars: 4

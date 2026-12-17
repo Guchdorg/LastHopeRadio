@@ -1,0 +1,33 @@
+# neon through venetian blinds: batch T
+id: s0674_neon_through_venetian_blinds
+title: Neon Through Venetian Blinds
+artist: a132_the_harlan_beaumont_trio
+year: 1961
+genre: jazz_lounge
+mood: melancholy, peaceful
+energy: 1
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, memory
+vocal: none
+bpm: 68
+seed: 70020
+source: library
+style: cool jazz trio, piano, upright bass, brushed drums, relaxed instrumental, 1960s, slow after-hours ballad, no vocals
+form: intro theme theme2 solo theme bridge outro
+# est 2:49
+
+[section intro]
+bars: 4
+[section theme]
+bars: 8
+[section theme2]
+bars: 8
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

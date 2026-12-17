@@ -1,0 +1,44 @@
+# ledger book love: batch B06
+id: s1312_ledger_book_love
+title: Ledger Book Love
+artist: a153_orville_cantrell
+year: 1974
+genre: country
+mood: upbeat, wry
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: love, home, work
+vocal: m
+source: library
+bpm: 98
+style: 1970s countrypolitan, smooth steel guitar, soft strings, brushed shuffle drums, warm baritone male vocal, easy-going and good humored
+seed: 43173
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:56
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Wrote it in the ledger by the register tape
+lyrics: Every favor logged, neat and in shape
+lyrics: Thermos in winter, a patch on my knee
+lyrics: No line of credit I can repay free
+[section chorus]
+bars: 8
+lyrics: Ledger book love, and I'm in the red
+lyrics: You keep on giving while I shake my head
+lyrics: Add it up, darlin', I'll never come out even
+lyrics: Ledger book love is the one I'm believing
+[section verse2 < verse]
+lyrics: You balanced out my checkbook with a smile
+lyrics: Counted all my blessings, took a while
+lyrics: The bottom line where the total should be
+lyrics: Has a pencil heart you drew for me
+[section solo]
+bars: 24
+[section outro]
+bars: 4

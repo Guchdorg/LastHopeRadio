@@ -1,0 +1,53 @@
+# big sister rules: est 2:56
+id: s0249_big_sister_rules
+title: Big Sister Rules
+artist: a070_kimi_laurent
+year: 1990
+genre: pop80s
+mood: upbeat, defiant
+energy: 5
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: family, freedom
+vocal: f
+bpm: 120
+seed: 33119
+source: library
+style: dance pop, bright synths, snappy drums, backing vocals, playful female lead, early 90s, bouncy and confident
+form: intro verse prechorus chorus verse2 prechorus chorus bridge chorus outro
+# est 2:56
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Rule number one: you don't touch my radio
+lyrics: Rule number two: you knock before you go
+lyrics: Rule number three: I'll braid your hair but only on Sundays
+lyrics: Rule number four: nobody messes with you, not on my watch
+[section prechorus]
+bars: 4
+lyrics: I know you think it's bossy
+lyrics: But I'm bossy for a reason
+[section chorus]
+bars: 8
+lyrics: Big sister rules, big sister rules
+lyrics: I'll stand at the school gate and I'll scare away the fools
+lyrics: I'll teach you how to dance and how to cheat at cards
+lyrics: Big sister rules, and I'll always be on guard
+[section verse2]
+bars: 8
+lyrics: Rule number five: you can borrow my best dress
+lyrics: Rule number six: don't tell Mom the mess
+lyrics: Rule number seven: I'll cover for you on the curfew
+lyrics: Rule number eight: I'll be there, and you know it's true
+[section bridge]
+bars: 16
+lyrics: When the world gets big and scary, you can hide behind me
+lyrics: I've got elbows and a temper and a loud voice, you see
+lyrics: So take my hand and come on, we've got the whole night
+lyrics: Big sister rules, and it's gonna be all right
+[section outro]
+bars: 16

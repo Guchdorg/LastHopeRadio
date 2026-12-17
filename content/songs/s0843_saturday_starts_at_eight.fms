@@ -1,0 +1,44 @@
+# saturday starts at eight: batch X
+id: s0843_saturday_starts_at_eight
+title: Saturday Starts at Eight
+artist: a073_jordan_and_vee
+year: 1989
+genre: pop80s
+mood: upbeat, hopeful
+energy: 5
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: love, freedom
+vocal: duet
+bpm: 124
+style: romantic pop duet, soft synths, drum machine, saxophone, smooth male and female vocals, romantic pop duet, bouncy drum machine, bright saxophone and synth, smooth male and female vocals, late 1980s, dance floor
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:58
+source: library
+seed: 82267
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hairspray, perfume, the car is warm
+lyrics: I'm in my heels, I'm out the door
+lyrics: Radio's up and the sky's on fire
+lyrics: We've got all night, and we won't tire
+[section chorus]
+bars: 8
+lyrics: Saturday starts at eight
+lyrics: We can't be late
+lyrics: Saturday starts at eight
+lyrics: Dance with me, mate
+[section verse2 < verse]
+lyrics: Roller rink lights in the neon blue
+lyrics: Everybody's looking at me and you
+lyrics: Spin the chorus, spin it round
+lyrics: Feet don't touch the ground
+[section solo]
+bars: 44
+[section outro]
+bars: 4

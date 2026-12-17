@@ -1,0 +1,50 @@
+# handclaps and gravel: batch AF tribute acts
+id: s1089_handclaps_and_gravel
+title: Handclaps and Gravel
+artist: a223_rory_whitlock
+year: 1988
+genre: soul_rnb
+mood: wry, upbeat
+energy: 3
+tod: day
+weather: clear
+season: fall
+phase: any
+themes: road, freedom
+vocal: m
+bpm: 102
+style: late 1980s stripped funky acoustic groove, handclaps, nylon guitar, round bass, gritty soulful male vocal, stubble and leather jacket, 1988
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:59
+source: library
+seed: 7934
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Dust on my boots
+lyrics: Road in my veins
+lyrics: Sun on my shoulders
+lyrics: No more chains
+[section chorus]
+bars: 8
+lyrics: Handclaps and gravel
+lyrics: Clap, clap, on down
+lyrics: Handclaps and gravel
+lyrics: Out of this town
+[section verse2 < verse]
+lyrics: Leaves go gold
+lyrics: Road goes wide
+lyrics: Tune in my head
+lyrics: Clap beside
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Gas stop pie
+lyrics: Waitress sings
+lyrics: I tip her twice
+lyrics: For little things
+[section outro]
+bars: 4

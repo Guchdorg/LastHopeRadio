@@ -1,0 +1,1731 @@
+# Last Hope Radio: second song intros, part 1
+
+@intro_s0001_02
+#: category=intro for_song=s0001_iron_road
+Nineteen eighty-seven. Big hair, bigger amps.
+Rust County Line had me checking my ears at twelve.
+Iron Road. Turn it up, but not too far.
+
+@intro_s0002_02
+#: category=intro for_song=s0002_satellite_summer
+Somebody in Louisville is humming a synth line right now, I'd bet.
+June Halloway made this in nineteen eighty-six.
+Satellite Summer, and it still sounds like July.
+
+@intro_s0003_02
+#: category=intro for_song=s0003_brick_by_brick
+There's a line in here about writing your future on a notebook.
+I keep a notebook now too. It's mostly about fuel.
+The Mason Street Crew, Brick by Brick.
+
+@intro_s0004_02
+#: category=intro for_song=s0004_kitchen_light_left_on
+The cup by the sink, the calendar that's stuck on a week.
+Darlene Tuckett writes small things that hurt big.
+Kitchen Light Left On, from nineteen eighty-one.
+
+@intro_s0005_02
+#: category=intro for_song=s0005_dry_fork_shuffle
+Quick warning from the record room. The Dry Fork Boys' singles all skip in the same spot.
+Wade Pruitt can't be stopped, though. Dry Fork Shuffle.
+
+@intro_s0006_02
+#: category=intro for_song=s0006_paducah_rain
+Callie Marsh could read me the phone book. She sings about a jacket on her lap and wipers keeping time.
+This is Paducah Rain.
+
+@intro_s0007_02
+#: category=intro for_song=s0007_sunday_dinner_at_granddad_s
+Fourteen cousins on one porch, and one more plate for whoever shows up.
+That's Lonnie Gaither, nineteen sixty-two.
+Sunday Dinner at Granddad's. Save me a roll.
+
+@intro_s0008_02
+#: category=intro for_song=s0008_two_rooms_and_a_porch
+A hundred dollars, a dented truck and a yellow kitchen. That's the whole plan in this one.
+Birdie and Roy Lyle, Two Rooms and a Porch.
+(laugh) I'm still not sure they were married.
+
+@intro_s0009_02
+#: category=intro for_song=s0009_last_light_on_main_street
+Cumberland Switchback put this out in ninety-one.
+It's got a clock stuck at ten past nine and a lady watering ferns.
+Last Light on Main Street. Somebody's still up, folks.
+
+@intro_s0010_02
+#: category=intro for_song=s0010_late_for_nothing
+Quick, what time is it? Ray Don Whitlow wouldn't know, and he wouldn't care.
+He never wore a watch. Neither do I, lately.
+Late for Nothing.
+
+@intro_s0011_02
+#: category=intro for_song=s0011_mailbox_full_of_nothing
+Sue Ellen Overby walks to the mailbox every day at half past three.
+Nineteen seventy-six, and it still lands.
+Mailbox Full of Nothing.
+
+@intro_s0012_02
+#: category=intro for_song=s0012_tobacco_barn_summer
+Okay, Prewitt Brothers quiz. Which one's singing? I give up.
+Nineteen sixty-six, up before the roosters, tobacco on the hill.
+Tobacco Barn Summer.
+
+@intro_s0013_02
+#: category=intro for_song=s0013_waitress_on_highway_nine
+Marlene Cobb, nineteen eighty-eight. A waitress, a coffee can and a plan to leave.
+That coffee can detail gets me, I have one by the back door.
+Waitress on Highway Nine.
+
+@intro_s0014_02
+#: category=intro for_song=s0014_a_hundred_miles_of_fence
+A hundred miles of wire, three generations, one tired mule.
+Dub Garrison, nineteen sixty-nine.
+This is A Hundred Miles of Fence. I can't even patch my screen door.
+
+@intro_s0015_02
+#: category=intro for_song=s0015_cold_spring_water
+This one's from nineteen fifty-eight, which makes it older than my mom's casserole dish.
+Gentle hands for The Lonesome Pike Ramblers.
+Cold Spring Water.
+
+@intro_s0016_02
+#: category=intro for_song=s0016_back_road_home
+Gentry Vance takes the back road, past a gas pump broken since he was ten.
+Nineteen eighty-nine, and a lovely bit of hair on that cover.
+Back Road Home.
+
+@intro_s0017_02
+#: category=intro for_song=s0017_we_ll_fight_it_out_at_supper
+Fight now, supper later. That's the Ledbetter and Oakes way.
+This is nineteen seventy-nine, a good year for dish-throwing, I'm told.
+We'll Fight It Out at Supper.
+
+@intro_s0018_02
+#: category=intro for_song=s0018_wind_out_of_wyoming
+Silver Spur Express, nineteen eighty-one. Matching boots, I'm almost sure.
+They sing about a cloud line in the west and a girl in Casper.
+Wind Out of Wyoming.
+
+@intro_s0019_02
+#: category=intro for_song=s0019_grandmother_s_quilt
+There's a patch in this quilt from a baby blanket. Another from an apron.
+Nell Bramlett only got a few records out before time ran short.
+Grandmother's Quilt, nineteen ninety-one.
+
+@intro_s0020_02
+#: category=intro for_song=s0020_ferryman_s_daughter
+Jimmy Ray Stallworth is a rainy Tuesday in a song, and there's a little gray out the window too.
+Ferryman's Daughter, nineteen seventy-six.
+
+@intro_s0021_02
+#: category=intro for_song=s0021_sunday_hat
+Plastic cherries on a hat, a pillbox that looks like a cake. The Calloway Sisters notice everything.
+Nineteen sixty-one, Sunday Hat.
+
+@intro_s0022_02
+#: category=intro for_song=s0022_my_dog_knows_the_way_home
+A dog with the keys. A man who's had a few. And somehow, they get home.
+Buck Tolliver, nineteen eighty-one, My Dog Knows the Way Home.
+
+@intro_s0023_02
+#: category=intro for_song=s0023_gravel_road_anthem power=off
+Painted Gate is on the next record, and Big Doug is, I swear, humming along from the back room.
+Nineteen eighty-seven. Gravel Road Anthem.
+
+@intro_s0024_02
+#: category=intro for_song=s0024_woodstove_morning tod=morning
+Ora Mae Kincaid, nineteen sixty-four. There's frost on the window in this one and a kettle just starting.
+Woodstove Morning. Lean in.
+
+@intro_s0025_02
+#: category=intro for_song=s0025_dust_on_the_dashboard
+Ray Don Whitlow, nineteen eighty-six. A heart drawn in a dusty windshield by somebody's hand.
+I'm not going to say who I thought of.
+Dust on the Dashboard.
+
+@intro_s0026_02
+#: category=intro for_song=s0026_strong_enough_to_wait
+A coat kept on its hook, a porch light left on. Marlene Cobb, nineteen ninety-two.
+Her last few records hit different now, I think.
+Strong Enough to Wait.
+
+@intro_s0027_02
+#: category=intro for_song=s0027_dance_hall_saturday
+The sawdust, the fiddler, the old man dancing since the war. Dub Garrison paints a room.
+Nineteen seventy-one. Dance Hall Saturday.
+
+@intro_s0028_02
+#: category=intro for_song=s0028_long_distance_collect
+Remember dropping dimes in a phone booth and begging the operator for one more minute?
+Callie Marsh, Long Distance Collect, nineteen eighty-two.
+
+@intro_s0029_02
+#: category=intro for_song=s0029_plant_it_anyway
+Nell Bramlett, nineteen ninety-two. The frost got her tomatoes and she planted anyway.
+My coffee-can bean has done nothing. Yet.
+Plant It Anyway.
+
+@intro_s0030_02
+#: category=intro for_song=s0030_leaving_bell_creek
+Nineteen sixty-three, the Bell Creek Boys, and a cardboard suitcase.
+Fast banjo, slow ache. This is Leaving Bell Creek.
+
+@intro_s0031_02
+#: category=intro for_song=s0031_feed_store_waltz
+Roscoe and Alma Teague ran an actual feed store. Their records smell like it, I'm not kidding.
+Feed Store Waltz, nineteen sixty-six.
+
+@intro_s0032_02
+#: category=intro for_song=s0032_mist_on_the_mountain
+This is the Laurel Fork Mountain Band, from nineteen seventy-six. Mom, dad, and my aunt all like them. Rare.
+Mist on the Mountain.
+
+@intro_s0033_02
+#: category=intro for_song=s0033_whippoorwill_at_my_window
+Dwight Ellard reaches a note only dogs and cats can hear.
+Static just left the room. Again. Whippoorwill at My Window, nineteen seventy-eight.
+
+@intro_s0034_02
+#: category=intro for_song=s0034_lantern_in_the_hollow
+Four voices, one lantern, and a hill with no moon. Clinch River Quartet, nineteen sixty-nine.
+This is Lantern in the Hollow. Set one on the sill.
+
+@intro_s0035_02
+#: category=intro for_song=s0035_hand_me_down_banjo
+Granddad's banjo had a mule-kick crack in the neck. Mine's a ukulele with two strings.
+Ivy Dean Mullins, nineteen eighty-three. Hand-Me-Down Banjo.
+
+@intro_s0036_02
+#: category=intro for_song=s0036_beat_the_dark_home
+Rocky Branch Express, nineteen eighty-nine. Twenty miles from home and the sun's on the ridge.
+Everybody knows that feeling now. Beat the Dark Home.
+
+@intro_s0037_02
+#: category=intro for_song=s0037_front_porch_stomp
+Bring a chair, a spoon, and a jar of pickled beets. That's the whole invitation.
+Hickory Bend String Band, Front Porch Stomp, nineteen eighty-eight.
+
+@intro_s0038_02
+#: category=intro for_song=s0038_stack_the_wood_high
+Wood cut once warms you twice, says the song, and I think it's three times if you count complaining.
+Ivy Dean Mullins, nineteen eighty-seven. Stack the Wood High.
+
+@intro_s0039_02
+#: category=intro for_song=s0039_fair_grounds_friday
+Nineteen eighty-four. A pie contest, a Ferris wheel and a sweet potato blue ribbon.
+Rust County Line, Fair Grounds Friday.
+
+@intro_s0040_02
+#: category=intro for_song=s0040_kudzu_crown
+Copperhead Mile, nineteen seventy-nine. Vines through the eaves and bees in the kitchen.
+I've seen that porch, I'm pretty sure. This is Kudzu Crown.
+
+@intro_s0041_02
+#: category=intro for_song=s0041_pawnshop_guitar
+Forty bucks of paper route money, one string short. That's the guitar in this song.
+Johnny Vandergriff, from seventy-four. Pawnshop Guitar.
+
+@intro_s0042_02
+#: category=intro for_song=s0042_lamplighters_hours
+A man with a ladder and a little flame, lighting lamps nobody asked him to.
+Here's Tin Cathedral, The Lamplighter's Hours. I'm glad somebody still does that.
+
+@intro_s0043_02
+#: category=intro for_song=s0043_clocktower_honey
+Moths wearing the lamplight like a crown. Velvet Hammer Union knows how to set a mood.
+This is Clocktower Honey, from seventy-two.
+
+@intro_s0044_02
+#: category=intro for_song=s0044_second_shift_heroes
+Steel dust in the collar, cold coffee, a foreman with a clipboard.
+Dirk Maloney dedicates this to everybody who clocked in at three. Second Shift Heroes.
+
+@intro_s0045_02
+#: category=intro for_song=s0045_porch_light
+Highway Sparrow played the Louisville bars my older cousin wasn't allowed into.
+He still brags about it. This is Porch Light.
+
+@intro_s0046_02
+#: category=intro for_song=s0046_mudflap_sunday
+Six-foot sandwich, lost since breakfast, a waitress who knows everybody's name.
+Red Mountain Boogie rolls in with Mudflap Sunday.
+
+@intro_s0047_02
+#: category=intro for_song=s0047_alibi_number_nine
+Alibi number seven was the dog. Number eight was the rain. Gideon Flatt keeps count.
+This is Alibi Number Nine, from nineteen eighty.
+
+@intro_s0048_02
+#: category=intro for_song=s0048_hand_me_down_thunder
+Dad's old Ford, a dent in the door, a ballgame stuck on the dial.
+Gideon Flatt, Hand Me Down Thunder. Mine was a Buick. Same feeling.
+
+@intro_s0049_02
+#: category=intro for_song=s0049_basement_door
+Three amps, one drum kit and a mother yelling from upstairs. That's the entire Mad Tuesday story.
+Basement Door, sixty-eight.
+
+@intro_s0050_02
+#: category=intro for_song=s0050_seven_chairs
+Seven chairs, and every one in use. Lena Strickland sets a generous table.
+This one's from eighty-four. Seven Chairs.
+
+@intro_s0051_02
+#: category=intro for_song=s0051_barefoot_on_the_gravel
+Tar on the heels, a driver who waves, and not one worry. Lena Strickland, seventy-six.
+Barefoot on the Gravel. Watch for glass, though. I mean it.
+
+@intro_s0052_02
+#: category=intro for_song=s0052_saturday_matinee_girl
+A quarter and a dime for the show, third row, popcorn on her sleeve.
+The Ohio Fuse was the first record I ever bought with my own money. Saturday Matinee Girl.
+
+@intro_s0053_02
+#: category=intro for_song=s0053_lightning_in_a_mason_jar
+Catching lightning in a jar sounds impossible. Cobalt Mercy says try anyway.
+Lightning in a Mason Jar, eighty-five.
+
+@intro_s0054_02
+#: category=intro for_song=s0054_where_the_creek_bends
+Sundown Parade lasted five years, and my mom remembers every one.
+A bend in a creek, a tin cup, a daisy in someone's hair. Where the Creek Bends.
+
+@intro_s0055_02
+#: category=intro for_song=s0055_walking_home_from_the_garage
+Mechanic says three hundred or worse, and he smiles when he says it. Rex Halvorsen has met that mechanic.
+Walking Home from the Garage, from eighty-four.
+
+@intro_s0056_02
+#: category=intro for_song=s0056_snow_on_the_interstate
+Snow on an empty overpass, one truck with its flashers on. Rex Halvorsen, eighty-seven.
+This is Snow on the Interstate. We'll get there. It's just a long walk.
+
+@intro_s0057_02
+#: category=intro for_song=s0057_lemonade_hours
+Burnt Orange Sky is made for afternoons. Hammock, hound dog, nothing in the schedule.
+Lemonade Hours, from seventy-three.
+
+@intro_s0058_02
+#: category=intro for_song=s0058_hammer_down_hollow
+Mill for a mother, a gate for a father, and a whole lot of stubborn. That's Wolf Hollow's origin story.
+Hammer Down Hollow, eighty-seven.
+
+@intro_s0059_02
+#: category=intro for_song=s0059_last_bus_to_paducah
+The coffee's gone cold, the ticket's in his pocket, and there's a porch light in Paducah.
+Marty Kovac Band, Last Bus to Paducah.
+
+@intro_s0060_02
+#: category=intro for_song=s0060_rain_on_the_tour_bus_roof
+Johnny Vandergriff's on a tour bus, the whole crew asleep, and nobody to call.
+Rain on the Tour Bus Roof, seventy-eight. It's a lullaby, sort of.
+
+@intro_s0061_02
+#: category=intro for_song=s0061_screen_door_summer
+A screen door that slaps, a jukebox in the air, fireflies at supper.
+Ricky Dale Hanover, eighty-five. This is Screen Door Summer.
+
+@intro_s0062_02
+#: category=intro for_song=s0062_whistle_at_six tod=morning
+Frost on the windshield, a lunch pail, a whistle at six. Steel Town Hearts knows a morning shift.
+Whistle at Six. Hum along while you work.
+
+@intro_s0063_02
+#: category=intro for_song=s0063_dust_and_dandelions
+Pencil marks on a hallway wall, where a dad measured his kid. Dakota Fenn found those marks again.
+Dust and Dandelions, eighty-nine.
+
+@intro_s0064_02
+#: category=intro for_song=s0064_yellow_window
+One kitchen light, left on, yellow on the linoleum. Maggie Delaney's picture of home.
+This is Yellow Window, from eighty-eight.
+
+@intro_s0065_02
+#: category=intro for_song=s0065_eighteen_and_out_the_door
+A diploma in the drawer, a mother in the doorway. Maggie Delaney, nineteen ninety.
+Eighteen and Out the Door. I took the bus as far as Elizabethtown. Then I came back.
+
+@intro_s0066_02
+#: category=intro for_song=s0066_big_sky_overpass
+Prairie Fire Highway, Big Sky Overpass. Trucks like rivers of steel, corn to the horizon.
+Crack a window if you can. Or just picture it.
+
+@intro_s0067_02
+#: category=intro for_song=s0067_friday_night_payroll
+Jack Loomis and the Night Shift. I work nights, so it feels like a family reunion.
+Friday Night Payroll, eighty-five.
+
+@intro_s0068_02
+#: category=intro for_song=s0068_combine_season
+Corn Belt Revival, Combine Season. Neighbors lend the big machine, mothers bring sandwiches to the row.
+That's a harvest. That's a town. Eighty-seven.
+
+@intro_s0069_02
+#: category=intro for_song=s0069_eleven_miles_of_quiet
+Tommy Rourke had three good years, and this is one of them. Eleven Miles of Quiet.
+Frost on the fence post, no headlights on the ridge. It's very nineteen eighty-eight.
+
+@intro_s0070_02
+#: category=intro for_song=s0070_ohio_river_fog
+Bluff City Drive is Kentucky for real, and I'll fight anyone who says otherwise. Quietly.
+Ohio River Fog, ninety-one.
+
+@intro_s0071_02
+#: category=intro for_song=s0071_last_dance_at_the_legion_hall
+Folding chairs stacked, crepe paper drooping, one slow song left.
+Ricky Dale Hanover, Last Dance at the Legion Hall, nineteen ninety.
+
+@intro_s0072_02
+#: category=intro for_song=s0072_last_ferry_over
+A thermos, a blanket, and a ferry that comes in late. Sheila Navarro, eighty-two.
+Last Ferry Over. Somebody's waiting at the landing.
+
+@intro_s0073_02
+#: category=intro for_song=s0073_second_cup_of_coffee
+Paul Delacroix sings so politely, he apologizes before the high note.
+Second Cup of Coffee, seventy-eight. Toast came out perfect.
+
+@intro_s0074_02
+#: category=intro for_song=s0074_orange_hour tod=evening
+Evening Harbor wrote this for the exact minute the wall turns peach.
+Orange Hour, from eighty. Somebody's setting the table for six.
+
+@intro_s0075_02
+#: category=intro for_song=s0075_pass_the_map
+He says the sign said left. She says the sign was talking to another car.
+The Aldridges had the same fight on record. Pass the Map, eighty-three.
+
+@intro_s0076_02
+#: category=intro for_song=s0076_paper_boats
+Gentle Weather has never raised its voice, and it's very restful.
+Paper Boats, from seventy-six. Fold a newspaper and let it go.
+
+@intro_s0077_02
+#: category=intro for_song=s0077_county_fair_parking_lot
+My uncle shook Tom Whitacre's hand at the Louisville fair, and he never washed it again.
+Tom Whitacre, County Fair Parking Lot.
+
+@intro_s0078_02
+#: category=intro for_song=s0078_until_the_sun_gets_here tod=night
+Annette Fairbanks, nineteen eighty-nine. Two people awake at three in the morning with nothing to say, and they say it anyway.
+Until the Sun Gets Here.
+
+@intro_s0079_02
+#: category=intro for_song=s0079_driveway_moon
+Sitting in a parked car in the driveway because the song isn't over. Everybody's done that.
+Silver Lake Drive, Driveway Moon.
+
+@intro_s0080_02
+#: category=intro for_song=s0080_old_biscuit
+Carter Lowell wrote this about his dog, and I had to stop the tape the first time.
+Old Biscuit, nineteen seventy-four. One ear up, one ear down.
+
+@intro_s0081_02
+#: category=intro for_song=s0081_church_picnic_weather
+Mrs. Cooper brought lemon pie, the deacon has the grill, and Uncle Ray's telling that joke again.
+Maple Street Social, Church Picnic Weather, ninety.
+
+@intro_s0082_02
+#: category=intro for_song=s0082_rain_on_the_four_fifteen
+A porter sweeping an empty bench. A whistle that calls twice.
+Claire Dunmore, Rain on the Four-Fifteen, seventy-nine.
+
+@intro_s0083_02
+#: category=intro for_song=s0083_windows_down_summer
+Four friends, one cooler, one map, and a peach split four ways.
+Neal Everett had one great summer, and this is it. Windows Down Summer.
+
+@intro_s0084_02
+#: category=intro for_song=s0084_letters_i_didn_t_send
+A shoebox on a closet shelf, every envelope stamped and sealed and never sent.
+Sheila Navarro, Letters I Didn't Send. Eighty-five.
+
+@intro_s0085_02
+#: category=intro for_song=s0085_two_chairs_on_the_lawn
+Forty years of spring and fall, and a dog who's gotten slow.
+Lindsey and Mark Aldridge wrote it kindly. Two Chairs on the Lawn.
+
+@intro_s0086_02
+#: category=intro for_song=s0086_rollerskate_radio
+Mirror ball, laced skates, a DJ with a stack of tunes. It's eighty-five at the rink.
+Neon Carousel, Rollerskate Radio. Backwards spin optional.
+
+@intro_s0087_02
+#: category=intro for_song=s0087_mall_fountain_wishes
+A dollar and a dream, a food court full of friends. Crystal Avenue knows the mall on a good Saturday.
+Mall Fountain Wishes, eighty-eight.
+
+@intro_s0088_02
+#: category=intro for_song=s0088_clock_out_dance
+Nine to five on a plastic chair, then the parking lot, windows down. Dana Mercer, nineteen eighty-seven.
+Clock-Out Dance. The clock's off. Move.
+
+@intro_s0089_02
+#: category=intro for_song=s0089_locker_number_seven
+Second period, books against your chest, and a speech you practiced at the bathroom mirror.
+Chip Valentine, Locker Number Seven.
+
+@intro_s0090_02
+#: category=intro for_song=s0090_midnight_platform tod=night
+A flickering departure board and a janitor mopping in lazy arcs. Glass Metro, eighty-five.
+Midnight Platform. Last train's leaving. I'm staying.
+
+@intro_s0091_02
+#: category=intro for_song=s0091_sticker_on_my_notebook
+Initials on the hand, washed off, drawn again. A purple pen that never came back.
+Kimi Laurent, Sticker on My Notebook, ninety.
+
+@intro_s0092_02
+#: category=intro for_song=s0092_sparklers
+Lawn chairs, paper hats and dogs barking at the sky. Rocket Summer Club wrote a song about sparklers.
+It's Sparklers, from eighty-five.
+
+@intro_s0093_02
+#: category=intro for_song=s0093_second_wind
+Blown tire at mile marker nine, a diner at the edge of town, and the sun coming up on a county road.
+Brent Ashworth, eighty-eight. Listen for the key change.
+
+@intro_s0094_02
+#: category=intro for_song=s0094_slow_dance_in_the_kitchen
+Leave the dishes. Seriously. Jordan and Vee, Slow Dance in the Kitchen, eighty-nine.
+Yes, it's sappy. Yes, I'm playing it anyway.
+
+@intro_s0095_02
+#: category=intro for_song=s0095_sun_through_the_screen_door
+A robin with a worm, a sprinkler spinning, a neighbor waving from the porch. Mandy Kessler, ninety-one.
+Sun Through the Screen Door.
+
+@intro_s0096_02
+#: category=intro for_song=s0096_gym_floor_confetti
+Crepe paper on the hoop, a punch bowl with a tiny leak, and Bobby in a rented suit. Pastel Riot, eighty-eight.
+Gym Floor Confetti.
+
+@intro_s0097_02
+#: category=intro for_song=s0097_quarter_in_the_payphone
+Rain on a corner booth, one quarter in her palm, and a number burned in her head. June Halloway, eighty-nine.
+Quarter in the Payphone.
+
+@intro_s0098_02
+#: category=intro for_song=s0098_slow_down_sunrise tod=morning
+Dana Mercer woke before the alarm and caught the sky turning pink. Slow Down, Sunrise, from ninety.
+Same trick tomorrow. Set no alarm. Let's see.
+
+@intro_s0099_02
+#: category=intro for_song=s0099_carousel_horses_at_closing_time
+The barker puts his sign away, the horses stop. Neon Carousel, eighty-six.
+Carousel Horses at Closing Time. Take one more lap.
+
+@intro_s0100_02
+#: category=intro for_song=s0100_static_in_the_stairwell
+Seventh floor, a flickering bulb on every third step. Cold Harbor Switch, nineteen eighty-two.
+Static in the Stairwell. Nothing to see here, I just don't love stairs.
+
+@intro_s0101_02
+#: category=intro for_song=s0101_elevator_weather
+Floor eleven, floor twelve, and nobody says a word. That's eighty-three in an elevator, courtesy of Mara Vesper.
+Elevator Weather.
+
+@intro_s0102_02
+#: category=intro for_song=s0102_nobody_mows_on_tuesday
+Mister Hale has a rule, and the grass is up to his knees. The Parallel Aunts, nineteen eighty-one.
+Nobody Mows on Tuesday. I'm adopting that policy.
+
+@intro_s0103_02
+#: category=intro for_song=s0103_room_four_twelve
+Key warm from someone's hand, a red carpet, a neon sign at the window. Mirror Hotel, eighty-four.
+Room Four-Twelve. Lock your door. It's a habit now.
+
+@intro_s0104_02
+#: category=intro for_song=s0104_tape_loop_heart
+Digital Zoo lasted two years. They made me want a modem, a real one, back when I had a use for it.
+Tape Loop Heart, eighty-three.
+
+@intro_s0105_02
+#: category=intro for_song=s0105_lamp_room_radio
+A radio, a thermos, a book, a lamp room on a hill. Lazlo Kerr, nineteen eighty-six.
+Lamp Room Radio. I recognize the setup.
+
+@intro_s0106_02
+#: category=intro for_song=s0106_bus_stop_on_bardstown_road
+Number seventeen is late, a boy sells flowers, the street smells like coffee. Angular Sunday, eighty-seven.
+Bus Stop on Bardstown Road. I snuck into their shows, you know.
+
+@intro_s0107_02
+#: category=intro for_song=s0107_paper_cut_summer
+Magazines curling on the sill, the fan on its last spin. Mara Vesper, eighty-five.
+Paper Cut Summer. Drink some water. It's hot out there.
+
+@intro_s0108_02
+#: category=intro for_song=s0108_the_long_way_to_sleep
+Count the cracks in the ceiling, flip the pillow, find the cool side. Lazlo Kerr knows the drill.
+The Long Way to Sleep, eighty-seven.
+
+@intro_s0109_02
+#: category=intro for_song=s0109_salt_and_cornbread
+Mama's skillet is older than the stove. Hollis Greer, nineteen sixty-eight.
+This is Salt and Cornbread. Pull up a chair.
+
+@intro_s0110_02
+#: category=intro for_song=s0110_wren_in_the_rafters
+A wren moved into the barn, weaving a house out of straw and string, no questions asked.
+Wren Ashby, nineteen seventy-four. Wren in the Rafters.
+
+@intro_s0111_02
+#: category=intro for_song=s0111_barn_door_hymn
+Bring a jar of peaches, a fiddle if you've got one, and your grandpa's hat.
+Sparrow Hill Singers, sixty-three. Barn Door Hymn.
+
+@intro_s0112_02
+#: category=intro for_song=s0112_mountain_mail
+Walt delivers the mail up the mountain on Tuesdays, if he's lucky. Eli Montrose, seventy-six.
+Mountain Mail. I'd walk a long way for a postcard.
+
+@intro_s0113_02
+#: category=intro for_song=s0113_dulcimer_rain
+Rain on the shingles, a cat in the best chair, a candle and a book you've read before. Margaret Quill, sixty-six.
+Dulcimer Rain.
+
+@intro_s0114_02
+#: category=intro for_song=s0114_hardware_store_waltz
+He sold her a hammer she didn't need, wrapped in paper and tied with twine. That's how it started.
+Dell and Josie Pardue, seventy-nine. Hardware Store Waltz.
+
+@intro_s0115_02
+#: category=intro for_song=s0115_barn_raising
+Nobody counts the nails, and somebody brings pie in a truck bed. Barley Moon, nineteen eighty-three.
+Barn Raising. Many hands.
+
+@intro_s0116_02
+#: category=intro for_song=s0116_counting_boxcars
+The crossing gate comes down, the truck engine's off, and a hand lifts to nobody.
+Amos Tenney, sixty-three. Counting Boxcars.
+
+@intro_s0117_02
+#: category=intro for_song=s0117_rain_crow_morning tod=morning
+Granny's knee never lies. Sally Rudd's rain crow is calling from the poplar.
+Rain Crow Morning, eighty-one. Bring the wash in.
+
+@intro_s0118_02
+#: category=intro for_song=s0118_letters_to_lexington
+Tobias Finch is a Louisville kid, and I'm proud of him. Napkins, bus stations, a blue ink answer every time.
+Letters to Lexington, ninety.
+
+@intro_s0119_02
+#: category=intro for_song=s0119_fireflies_on_the_fence_line
+Barefoot in clover, supper on the stove, and one lit bug after another along the fence. Lantern Creek, eighty-six.
+Fireflies on the Fence Line.
+
+@intro_s0120_02
+#: category=intro for_song=s0120_cold_snap_in_may
+The apple trees were blooming when the north wind came. Opal Farnsworth, nineteen sixty-four.
+Cold Snap in May. It's quiet and it's sad and it's pretty.
+
+@intro_s0121_02
+#: category=intro for_song=s0121_sally_had_a_mule
+The mule is named Judge, and he would not be told. Sally Rudd, nineteen eighty-seven.
+Sally Had a Mule. The sheriff's still limping.
+
+@intro_s0122_02
+#: category=intro for_song=s0122_leave_the_gate_open
+Hollis Greer, nineteen seventy-two. A son left at seventeen with a duffel and a grin, and the dad kept the gate open.
+Leave the Gate Open.
+
+@intro_s0123_02
+#: category=intro for_song=s0123_carry_me_to_the_landing
+A lantern on the landing, a door left ajar, and a river ahead. Shiloh Road Harmonizers, nineteen sixty-one.
+Carry Me to the Landing.
+
+@intro_s0124_02
+#: category=intro for_song=s0124_morning_is_coming_anyhow tod=morning
+Bills on the table, a thin cupboard, and a doctor who said wait and see. Then Sister Odell Barnett sings morning is coming anyhow.
+Nineteen sixty-eight.
+
+@intro_s0125_02
+#: category=intro for_song=s0125_walk_on_till_evening
+A mile of rows ahead, a mile behind, and a cool wind at the end. Reverend Amos Pettigrew, nineteen seventy-one.
+Walk On Till Evening.
+
+@intro_s0126_02
+#: category=intro for_song=s0126_home_before_dark
+The church bell's low, the children are counted, and the lamp's on the sill. Jordan Road Singers, eighty-two.
+Home Before Dark.
+
+@intro_s0127_02
+#: category=intro for_song=s0127_lift_up_your_head_neighbor
+Faith Ann Corley is one of the newest in the pile, and I've been saving her.
+Nineteen ninety. Lift Up Your Head, Neighbor.
+
+@intro_s0128_02
+#: category=intro for_song=s0128_dry_creek_blues
+No rain since June, and the cotton is brittle under the moon. Big Eddie Moss, sixty-two.
+Dry Creek Blues. I put a bucket out, just in case.
+
+@intro_s0129_02
+#: category=intro for_song=s0129_eat_something_first
+Mama Odessa Wray, nineteen sixty-five. Pie if you can wait, coffee on the stove, and nobody cries on an empty stomach.
+Eat Something First. Do it.
+
+@intro_s0130_02
+#: category=intro for_song=s0130_nothing_doing_tonight tod=night
+No pool hall, no diner, just the water tower light and a dog who's not impressed. Slim Harlan Poole, sixty-one.
+Nothing Doing Tonight.
+
+@intro_s0131_02
+#: category=intro for_song=s0131_floor_shaking_saturday
+Pine floorboards, a six-day work week, and the whole county sweating through its collars. The Delta Salt Kings, sixty-nine.
+Floor Shaking Saturday. Stand on the beams.
+
+@intro_s0132_02
+#: category=intro for_song=s0132_the_door_that_wont_close
+Plane the edge, oil the hinge, and it still drifts open. Willie Lee Brandt has a coat on a hook and nobody to wear it.
+The Door That Won't Close.
+
+@intro_s0133_02
+#: category=intro for_song=s0133_river_up_to_the_porch
+Gutbucket Jones moved the chairs to the attic and the chickens too. Nineteen sixty-seven, and the water's at the door.
+River Up to the Porch. Ask my mother. She'll swear he's real.
+
+@intro_s0134_02
+#: category=intro for_song=s0134_third_shift_woman
+Wrapping parts in paper while the whole town dreams. Roxanne Teal, eighty-eight.
+Third Shift Woman. The vending machine's still empty, I hear.
+
+@intro_s0135_02
+#: category=intro for_song=s0135_rain_on_the_tin
+A bowl in the corner for the drip, frogs in the ditch, and rain on the tin. Tin Roof Shuffle, nineteen eighty-one.
+Listen close.
+
+@intro_s0136_02
+#: category=intro for_song=s0136_three_am_radio tod=night
+Static between the stations, like the sea. Jubal Frye, eighty-six. I got a lot of that on the dial at night.
+Three A.M. Radio.
+
+@intro_s0137_02
+#: category=intro for_song=s0137_mamas_last_dime
+A dime hidden under the sugar sack, behind the flour tin. Mama Odessa Wray, seventy-two.
+Mama's Last Dime.
+
+@intro_s0138_02
+#: category=intro for_song=s0138_texas_line_at_midnight tod=night
+Left Houston with a full tank and an empty bank account. Willie Lee Brandt, nineteen eighty.
+Texas Line at Midnight. Hold on to the wheel.
+
+@intro_s0139_02
+#: category=intro for_song=s0139_late_train_home tod=night
+A newsboy folding papers under a lamp, a lunch pail on a knee. Gloria Winslow, nineteen sixty-four.
+Late Train Home. Slow and sweet.
+
+@intro_s0140_02
+#: category=intro for_song=s0140_coffee_at_closing_time
+Waiter stacking chairs, neon buzzing, cup gone lukewarm. Gloria Winslow, seventy-five.
+Coffee at Closing Time. Mop's coming. Finish your cup.
+
+@intro_s0141_02
+#: category=intro for_song=s0141_sunday_linen
+No words on this one, only a trio and a very clean room. Harlan Beaumont, nineteen sixty-two.
+Sunday Linen. Hang something out in the sun.
+
+@intro_s0142_02
+#: category=intro for_song=s0142_you_said_tuesday
+Dolores Quince set the table twice and lit the candles twice. Nineteen sixty-nine.
+You Said Tuesday. It's a tough one but she carries it with a wink.
+
+@intro_s0143_02
+#: category=intro for_song=s0143_dealers_choice
+Warm deck, low lights, a tailored suit and a waitress who winks. Lucky Ferrante, sixty-six.
+Dealer's Choice. Pick a card, any card, but don't bet the generator.
+
+@intro_s0144_02
+#: category=intro for_song=s0144_wise_enough_to_wait
+Seasons turn, and you learn the next one's coming. Ellis Marchand sings it like a favorite old sweater.
+Wise Enough to Wait, seventy-eight.
+
+@intro_s0145_02
+#: category=intro for_song=s0145_back_booth_bop
+Nineteen fifty-nine. I store this one flat and handle it by the edges. No lyrics, just six players in a small, smoky room.
+Back Booth Bop.
+
+@intro_s0146_02
+#: category=intro for_song=s0146_saturday_paycheck
+Envelope in the shirt pocket, grease under the nails, and a good hat for the walk. Leon Whitfield, sixty-nine.
+Saturday Paycheck.
+
+@intro_s0147_02
+#: category=intro for_song=s0147_kitchen_floor_waltz
+The linoleum's the best dance floor in the land. Leon Whitfield, nineteen seventy-four.
+Kitchen Floor Waltz. Socks only.
+
+@intro_s0148_02
+#: category=intro for_song=s0148_lamp_in_the_window
+Supper going cold on the stove, steps swept, panes wiped, sweater on. Verna Lee Banks, seventy-one.
+Lamp in the Window.
+
+@intro_s0149_02
+#: category=intro for_song=s0149_take_your_time_monday tod=morning
+An alarm that yells like it owes you money and a bus that runs late. Verna Lee Banks, sixty-seven.
+Take Your Time, Monday. Cup of tea, groove on.
+
+@intro_s0150_02
+#: category=intro for_song=s0150_slow_down_the_sunset tod=evening
+Orange on the water, pink on the hill, lemonade sweating on the rail. The Velvet Dials, nineteen seventy.
+Slow Down the Sunset.
+
+@intro_s0151_02
+#: category=intro for_song=s0151_funky_little_town
+One blinking stoplight, a barber who knows your business, and a pickle truck for a parade. Curtis Hightower, seventy-six.
+Funky Little Town. I know that town. I live there.
+
+@intro_s0152_02
+#: category=intro for_song=s0152_lift_the_window
+The curtains stayed drawn all winter, and now there's birdsong. Bonnie Jean Foxworth, seventy-seven.
+Lift the Window.
+
+@intro_s0153_02
+#: category=intro for_song=s0153_river_be_gentle
+Bonnie Jean Foxworth sang at my cousin's wedding and the roof nearly came off. Here she is in nineteen eighty.
+River Be Gentle.
+
+@intro_s0154_02
+#: category=intro for_song=s0154_streetlights_come_on
+Lemon ice in paper cups, an old man whistling on a folding chair. Sweet Harbor Revue, seventy-eight.
+Streetlights Come On. My ceiling fan is dancing.
+
+@intro_s0155_02
+#: category=intro for_song=s0155_two_cups_on_the_counter tod=morning
+One cup with a chip, one that's new, and coffee on at sunrise. Marcellus Odom, eighty-four.
+Two Cups on the Counter.
+
+@intro_s0156_02
+#: category=intro for_song=s0156_dial_tone_heart
+A pocketful of quarters, a cord wrapped around a nervous hand, and a number dialed twice. Toni Rae Pickett, ninety.
+Dial Tone Heart. One of the last records the station got in.
+
+@intro_s0157_02
+#: category=intro for_song=s0157_still_the_same_old_chair
+Forty winters, springs gone soft in the cushion, and a chair the grandkids sail like a boat. Lamar and Denise Pryor, eighty-four.
+Still the Same Old Chair.
+
+@intro_s0158_02
+#: category=intro for_song=s0158_walk_her_home
+Gym lights fading, fall leaves blowing past the sock hop, and a whole lot of nerve. Deacon Rhodes, sixty-one.
+Walk Her Home.
+
+@intro_s0159_02
+#: category=intro for_song=s0159_seventeen_miles_of_cornfield
+Root beer, a rattling pickup, and a sign for tomatoes and peace. Paper Lanterns Burn, eighty-nine.
+Seventeen Miles of Cornfield.
+
+@intro_s0160_02
+#: category=intro for_song=s0160_borrowed_sweater
+A gray wool sweater, a button nobody can place, and November. Paper Lanterns Burn, ninety-one.
+Borrowed Sweater. I still have mine.
+
+@intro_s0161_02
+#: category=intro for_song=s0161_loud_is_not_the_same_as_lost
+Three chords and a guess at the fourth. Static Orchard, ninety-one.
+Loud Is Not the Same as Lost. Friend of mine has a poster. Keep the volume at six, though.
+
+@intro_s0162_02
+#: category=intro for_song=s0162_third_floor_apartment
+Rain on a fire escape, a radiator knocking, a plant that won't die. Dim Hallway, eighty-eight.
+Third Floor Apartment.
+
+@intro_s0163_02
+#: category=intro for_song=s0163_basement_birthday
+A gas-station cake with seven candles lit by the birthday kid. Nora Pike, ninety-two.
+Basement Birthday. Happy birthday to whoever needs one.
+
+@intro_s0164_02
+#: category=intro for_song=s0164_moms_station_wagon
+Wood paneling, cracked vinyl, a cooler at your feet and a cassette in the dash. Fuzzbucket, nineteen ninety.
+Mom's Station Wagon.
+
+@intro_s0165_02
+#: category=intro for_song=s0165_mixtape_for_the_bus_ride tod=morning
+Side A for the morning, side B for the night. Hollow Cassette, eighty-eight. Press rewind.
+Mixtape for the Bus Ride.
+
+@intro_s0166_02
+#: category=intro for_song=s0166_last_day_of_the_summer_job
+Three months of mowing and a check in hand. Hollow Cassette, eighty-nine.
+Last Day of the Summer Job. Free as a bird, almost.
+
+@intro_s0167_02
+#: category=intro for_song=s0167_warehouse_sunrise tod=morning
+Eleven hours in and the forklift hums. The Third Shift, ninety-two.
+Warehouse Sunrise. Orange and white, and everything starts again.
+
+@intro_s0168_02
+#: category=intro for_song=s0168_honey_in_the_fog
+Fields wrapped in cotton, a crow, and a drop of dew on every bar of the gate. Pale Antenna, ninety.
+Honey in the Fog.
+
+@intro_s0169_02
+#: category=intro for_song=s0169_laundromat_philosophy
+Quarters in the slot, a sock without a partner, a kid doing homework between loads. Concrete Violets, ninety.
+Laundromat Philosophy.
+
+@intro_s0170_02
+#: category=intro for_song=s0170_say_it_to_my_face
+Jade Sorenson, ninety-two. Shoulders back, chin up, and everybody quiet.
+Say It to My Face. Yell it at the wall.
+
+@intro_s0171_02
+#: category=intro for_song=s0171_hometown_hangover
+Same diner, same shack, a football field that shrank. Gravel Saint, nineteen ninety-two. They're local, and I played them first.
+Hometown Hangover.
+
+@intro_s0172_02
+#: category=intro for_song=s0172_two_turntables_one_town
+A flatbed, a lemonade stand and a sound check. MC Quickstep and DJ Brass, eighty-eight.
+Two Turntables, One Town. Check one, two.
+
+@intro_s0173_02
+#: category=intro for_song=s0173_mamas_recipe
+An index card, a thumbprint, flour like snow on the corner. Lady Ember, ninety-one.
+Mama's Recipe. Nobody left the table till the plate was clean.
+
+@intro_s0174_02
+#: category=intro for_song=s0174_sunday_slow
+Sleeping in a sunbeam, cereal at noon, and a crossword half done. Easy Mike Rollins, ninety.
+Sunday Slow.
+
+@intro_s0175_02
+#: category=intro for_song=s0175_block_party_rules
+Rule two says if you're hungry, you eat. The Mason Street Crew, ninety-two. Block Party Rules.
+Bring a folding chair, and a smile.
+
+@intro_s0176_02
+#: category=intro for_song=s0176_both_hands
+Cold floor, dark window, light the stove. Lady Ember wrote this at the end of her short run, nineteen ninety-two.
+Both Hands.
+
+@intro_s0177_02
+#: category=intro for_song=s0177_evening_on_the_lake_road tod=evening
+Harmon Lake Orchestra is what elevators sounded like in a happier time. This one's a long road by a lake, no words.
+Evening on the Lake Road, nineteen seventy.
+
+@intro_s0178_02
+#: category=intro for_song=s0178_bottomland_sunrise tod=morning
+Cal Sutherland plays so clean you could eat off it. Nineteen sixty-eight, no words, just a guitar finding the sun over the bottomland.
+Bottomland Sunrise.
+
+@intro_s0179_02
+#: category=intro for_song=s0179_slow_lights_over_the_valley
+The quietest thing in the building is Starling Keys. They're from Louisville, and this is their lights-over-the-valley one.
+Slow Lights Over the Valley, eighty-nine.
+
+@intro_s0180_02
+#: category=intro for_song=s0180_brushed_rain
+Waiting rooms used to have this on the speaker. I'm a big fan.
+Glen Ames Ensemble, nineteen seventy-one. Brushed Rain.
+
+@intro_s0181_02
+#: category=intro for_song=s0181_letters_never_sent
+A Lexington pianist, a very quiet room. Sandra Whitlock, ninety-one.
+Letters Never Sent. I'll play it, and say nothing else.
+
+@intro_s0182_02
+#: category=intro for_song=s0182_midnight_wave_rider tod=night
+Surf guitar from sixty-four. The Reverb Rangers never saw an ocean, I'd bet, but they got close.
+Midnight Wave Rider. Grab a board. Or a broom.
+
+@intro_s0183_02
+#: category=intro for_song=s0183_quiet_machinery
+Starling Keys, ninety-two. Gears turning, nothing loud. It reminds me of the sound of the board warming up.
+Quiet Machinery.
+
+@intro_s0184_02
+#: category=intro for_song=s0184_sawdust_in_my_cuffs
+Forty years of pine and oak, then a cake with a sawmill drawn on it. Lonnie Gaither, nineteen sixty-three.
+Sawdust in My Cuffs.
+
+@intro_s0185_02
+#: category=intro for_song=s0185_half_the_crop_is_yours
+Hail in August, price too low, and the combine's held together with baling wire. Birdie and Roy Lyle, seventy-four.
+Half the Crop Is Yours.
+
+@intro_s0186_02
+#: category=intro for_song=s0186_perm_day_at_dot_s
+A dozen dryer hoods, one girl who just got dumped, and Dot talking faster than she cuts. Sue Ellen Overby, seventy-eight.
+Perm Day at Dot's.
+
+@intro_s0187_02
+#: category=intro for_song=s0187_tarp_and_chain
+Loaded in Paducah, nine hundred miles of promises. Cumberland Switchback, ninety-one.
+Tarp and Chain. He talks to the dashboard. I talk to a generator. We understand each other.
+
+@intro_s0188_02
+#: category=intro for_song=s0188_scrip_and_sundown
+Daddy dug the coal and got paid in paper. The Prewitt Brothers, nineteen sixty-six.
+Scrip and Sundown. They sing it plain, which makes it land.
+
+@intro_s0189_02
+#: category=intro for_song=s0189_sheet_cake_and_a_handshake
+A banner in the break room, punch in a plastic bowl, and a gold-plated pen. Gentry Vance, nineteen ninety-two.
+Sheet Cake and a Handshake.
+
+@intro_s0190_02
+#: category=intro for_song=s0190_pour_at_midnight tod=night
+Orange river through the gate, a glove with a hole in it, and a shift that starts at eight. Copperhead Mile, seventy-nine.
+Pour at Midnight. Keep the volume at six.
+
+@intro_s0191_02
+#: category=intro for_song=s0191_count_the_hands
+Folding chairs in a hall basement, a coffee urn older than everybody, and a vote. Tin Cathedral, seventy-five.
+Count the Hands.
+
+@intro_s0192_02
+#: category=intro for_song=s0192_diesel_gospel power=off
+A truck that sings in a Sunday voice, a waitress in Terre Haute who knows his name. Dirk Maloney, eighty-two.
+Diesel Gospel. Big Doug approves.
+
+@intro_s0193_02
+#: category=intro for_song=s0193_forty_five_seconds_per_door
+Belt comes round, door comes by, bolt goes in. The Ohio Fuse, nineteen seventy.
+Forty-Five Seconds Per Door. Try it. Eight hours of it.
+
+@intro_s0194_02
+#: category=intro for_song=s0194_cage_goes_down_at_six
+Lunch bucket swinging, a kiss on a sleeping kid's forehead, and nobody says a word. Wolf Hollow, eighty-eight.
+Cage Goes Down at Six.
+
+@intro_s0195_02
+#: category=intro for_song=s0195_heel_and_sole
+Mister Pell fixed shoes on Main for fifty years and sent every tired sole home a little new. Paul Delacroix, seventy-nine.
+Heel and Sole.
+
+@intro_s0196_02
+#: category=intro for_song=s0196_tuesday_after_the_gold_watch
+Alarm at six out of habit, no truck out front, and a whole fence to paint. Tom Whitacre, eighty-nine.
+Tuesday After the Gold Watch.
+
+@intro_s0197_02
+#: category=intro for_song=s0197_short_order_heart
+Two over easy, rye toast, and a spatula keeping time. Silver Lake Drive, eighty-six.
+Short Order Heart. Please leave a good tip.
+
+@intro_s0198_02
+#: category=intro for_song=s0198_skating_on_the_reservoir
+The ice was tested at noon, the skates were borrowed, and nobody was keeping score. Annette Fairbanks, eighty-nine.
+Skating on the Reservoir.
+
+@intro_s0199_02
+#: category=intro for_song=s0199_shuttle_and_thread tod=evening
+My mother worked the cotton mill from the age of twelve, says the song. Hollis Greer, nineteen sixty-eight.
+Shuttle and Thread. Look at your blanket tonight.
+
+@intro_s0200_02
+#: category=intro for_song=s0200_forty_quarts_of_beans
+Pull up a bucket and snap beans. Granny's canner hisses, Aunt Rose has a story, and there are forty quarts to go. Wren Ashby, seventy-five.
+Forty Quarts of Beans.
+
+@intro_s0201_02
+#: category=intro for_song=s0201_foreman_s_ledger
+A foreman with a ledger and a shaking hand writes down every name who went down to the seam. Eli Montrose, seventy-seven.
+Foreman's Ledger.
+
+@intro_s0202_02
+#: category=intro for_song=s0202_gate_eight tod=morning
+Three hundred people in a parking lot at dawn, leaving their badges in a box. Tobias Finch, ninety-two.
+Gate Eight. It's about an ending that turns into a beginning.
+
+@intro_s0203_02
+#: category=intro for_song=s0203_time_clock_romance
+I punch in at eight, you punch in at nine, and we pass each other by the coffee. Neon Carousel, nineteen eighty-six.
+Time Clock Romance.
+
+@intro_s0204_02
+#: category=intro for_song=s0204_name_tag_summer
+Four dollars an hour, a paper hat, sprinkles in my pockets. Chip Valentine, eighty-eight.
+Name Tag Summer. Hello, my name is Milo.
+
+@intro_s0205_02
+#: category=intro for_song=s0205_corner_office_someday
+Taking the stairs at seven forty-five, a briefcase full of nothing, and a plan. Kimi Laurent, ninety-one.
+Corner Office Someday.
+
+@intro_s0206_02
+#: category=intro for_song=s0206_double_shift_dreams
+Sixteen hours on my feet and a vending machine glowing like a flower. Brent Ashworth, ninety.
+Double Shift Dreams.
+
+@intro_s0207_02
+#: category=intro for_song=s0207_fade_and_fix
+Saturday chairs all full, a barber pole spinning, and Ray with a razor and a story. Curtis Hightower, seventy-seven.
+Fade and Fix.
+
+@intro_s0208_02
+#: category=intro for_song=s0208_overtime_don_t_love_you_back
+Marcellus Odom picks the floor or her door every Friday. Overtime Don't Love You Back, nineteen eighty-five.
+Pick the door.
+
+@intro_s0209_02
+#: category=intro for_song=s0209_cash_my_check_and_dance
+Rent in the envelope, bus fare in the shoe, and the rest for the floor. Toni Rae Pickett, ninety-one.
+Cash My Check and Dance.
+
+@intro_s0210_02
+#: category=intro for_song=s0210_temp_till_further_notice
+A plastic plant, a sticky note that says ask Dave, and a lanyard. Dim Hallway, eighty-nine.
+Temp Till Further Notice.
+
+@intro_s0211_02
+#: category=intro for_song=s0211_forklift_sunrise tod=morning
+A bird on the loading dock, a night over, the day crew coming in. The Third Shift, ninety-two.
+Forklift Sunrise.
+
+@intro_s0212_02
+#: category=intro for_song=s0212_vending_machine_philosophy
+A crumpled dollar, a machine that spits it back, a girl from accounting with a quarter. Pale Antenna, ninety-two.
+Vending Machine Philosophy.
+
+@intro_s0213_02
+#: category=intro for_song=s0213_banked_furnace
+They banked the furnace in May and said it was temporary. Steel Town Hearts, eighty-six.
+Banked Furnace. A banked fire is still a fire.
+
+@intro_s0214_02
+#: category=intro for_song=s0214_auction_day
+The auctioneer chants like a bird that won't quit. A tractor in the yard with a number on its door. Dakota Fenn, ninety-one.
+Auction Day.
+
+@intro_s0215_02
+#: category=intro for_song=s0215_silo_shadow
+Harvest trucks line up for a mile and the elevator man is in his glory. Corn Belt Revival, eighty-six.
+Silo Shadow.
+
+@intro_s0216_02
+#: category=intro for_song=s0216_boss_man_don_t_know_my_name
+Ten years he's worked here, and he gave me a watch engraved Jim. Big Eddie Moss, sixty-four.
+Boss Man Don't Know My Name.
+
+@intro_s0217_02
+#: category=intro for_song=s0217_feet_hurt_blues tod=night
+Forty plates of eggs and a hundred cups, and the arches are gone. Roxanne Teal, eighty-eight.
+Feet Hurt Blues. Put your feet up.
+
+@intro_s0218_02
+#: category=intro for_song=s0218_layoff_slip_blues
+Jubal Frye, nineteen eighty-six. A pink slip Friday, a handshake, a smile, and hat in hand on Monday.
+Layoff Slip Blues.
+
+@intro_s0219_02
+#: category=intro for_song=s0219_tipple_breakdown
+Banjo in the bunkhouse, fiddle in the shed. Laurel Fork Mountain Band, seventy-five.
+Tipple Breakdown. Hold on to something.
+
+@intro_s0220_02
+#: category=intro for_song=s0220_get_the_hay_in
+A black cloud in the west and the hay's still on the ground. Rocky Branch Express, eighty-nine.
+Get the Hay In. Everybody lift.
+
+@intro_s0221_02
+#: category=intro for_song=s0221_punch_card_sunday
+A hole in the card, a hole in the day, and a machine that reads you. Cold Harbor Switch, nineteen eighty-four.
+Punch Card Sunday. Enjoy the bleeps.
+
+@intro_s0222_02
+#: category=intro for_song=s0222_inventory_man
+Nine, ten, eleven, and I lose my place. Lazlo Kerr counts widgets in the back of the store.
+Inventory Man, eighty-seven. My own count is cans of peaches. Twenty-six.
+
+@intro_s0223_02
+#: category=intro for_song=s0223_coat_check_confessions
+Coat check girl, one ticket, a hat left behind. Gloria Winslow, sixty-five.
+Coat Check Confessions. Hand over what you came in with.
+
+@intro_s0224_02
+#: category=intro for_song=s0224_tuning_the_upright
+The tuner comes on Tuesdays with a leather case and a fork. Ellis Marchand, seventy-nine.
+Tuning the Upright. Two hundred strings, one patient ear.
+
+@intro_s0225_02
+#: category=intro for_song=s0225_freight_dock_swing
+Forklifts and horns and a happy bass line. No words, no foreman. Cal Sutherland, nineteen sixty-nine.
+Freight Dock Swing.
+
+@intro_s0226_02
+#: category=intro for_song=s0226_quitting_time
+No words, just a piano closing the day. Sandra Whitlock, ninety-one.
+Quitting Time. Take your boots off.
+
+@intro_s0227_02
+#: category=intro for_song=s0227_hands_that_worked_all_week
+A nurse in the third row, calluses in the pews. Faith Ann Corley, ninety-one.
+Hands That Worked All Week. Look at yours.
+
+@intro_s0228_02
+#: category=intro for_song=s0228_time_clock_hustle
+Bus pass in the pocket, vest and name tag, and thirty minutes for lunch. MC Quickstep and DJ Brass, nineteen ninety.
+Time Clock Hustle.
+
+@intro_s0229_02
+#: category=intro for_song=s0229_granddaddys_pocketknife
+A whistle whittled from a willow by the door, and a knife that still cuts clean. Lonnie Gaither, sixty-three.
+Granddaddy's Pocketknife.
+
+@intro_s0230_02
+#: category=intro for_song=s0230_raising_her_brothers_girl
+One small suitcase and a doll with one shoe. Darlene Tuckett, eighty-two.
+Raising Her Brother's Girl. Braiding is hard. She's learning.
+
+@intro_s0231_02
+#: category=intro for_song=s0231_reunion_plates
+Seventeen folding chairs, deviled eggs from Aunt Pearl, none from Uncle Roy. The Prewitt Brothers, sixty-six.
+Reunion Plates.
+
+@intro_s0232_02
+#: category=intro for_song=s0232_forty_acres_and_a_fence_post
+Daddy cut the land in three and wrote it down in pen. Gentry Vance, nineteen ninety.
+Forty Acres and a Fence Post.
+
+@intro_s0233_02
+#: category=intro for_song=s0233_mamaws_hands
+Beans snapped slow as falling rain, and every knuckle a bend in the road. Ora Mae Kincaid, sixty-five.
+Mamaw's Hands.
+
+@intro_s0234_02
+#: category=intro for_song=s0234_ours_anyhow
+A three-year-old, a bag of mismatched socks, and a freckle on the wrist. Faye Ledbetter and Tom Oakes, nineteen eighty.
+Ours Anyhow.
+
+@intro_s0235_02
+#: category=intro for_song=s0235_little_brother_plugs_in
+Big brother's guitar was locked in his room. Little brother crept in on a Saturday. Copperhead Mile, eighty.
+Little Brother Plugs In. Volume at six, please.
+
+@intro_s0236_02
+#: category=intro for_song=s0236_dads_old_coupe
+Eleven years of dust under a tarp, and Daddy only drove it Sundays. Dirk Maloney, eighty-two.
+Dad's Old Coupe.
+
+@intro_s0237_02
+#: category=intro for_song=s0237_sister_takes_the_wheel
+Sixteen, nervous, an empty church lot, and a big sister gripping the dash. Highway Sparrow, eighty-one.
+Sister Takes the Wheel. Foot on the gas.
+
+@intro_s0238_02
+#: category=intro for_song=s0238_crooked_family_tree
+A great-uncle with a still and a cousin in the circus. Sundown Parade, seventy-two.
+Crooked Family Tree. Branch by branch.
+
+@intro_s0239_02
+#: category=intro for_song=s0239_last_row_of_the_bleachers
+He never hugged, he just knew your name, and he came straight from a shift in his boots. Marty Kovac Band, eighty-five.
+Last Row of the Bleachers.
+
+@intro_s0240_02
+#: category=intro for_song=s0240_measure_me_against_the_doorframe
+Pencil marks climbing up a pine door frame, with dates and little names. Carter Lowell, seventy-five.
+Measure Me Against the Doorframe.
+
+@intro_s0241_02
+#: category=intro for_song=s0241_taller_than_me tod=morning
+Yesterday you were small enough to carry. Today you borrow my shoes. Annette Fairbanks, eighty-nine.
+Taller Than Me.
+
+@intro_s0242_02
+#: category=intro for_song=s0242_your_grandfathers_whistle
+One note, then two, and a tune that wandered but always found the way. Claire Dunmore, seventy-nine.
+Your Grandfather's Whistle.
+
+@intro_s0243_02
+#: category=intro for_song=s0243_two_boys_and_a_rowboat
+A leaky rowboat, one broken oar, a tin can for bailing. Paul Delacroix, nineteen eighty-one.
+Two Boys and a Rowboat. Send a card to your brother.
+
+@intro_s0244_02
+#: category=intro for_song=s0244_named_for_ruth
+Great-grandmother Ruth crossed the mountain on a mule with a trunk of linen. Wren Ashby, seventy-five.
+Named for Ruth.
+
+@intro_s0245_02
+#: category=intro for_song=s0245_the_fish_got_bigger
+Two pounds, then three, then four. The fish grows every Thanksgiving. Eli Montrose, seventy-six.
+The Fish Got Bigger. Stretch yours too.
+
+@intro_s0246_02
+#: category=intro for_song=s0246_sing_the_low_part
+The back of a wagon, two voices wound together like rope. Dell and Josie Pardue, nineteen eighty.
+Sing the Low Part. Try it. It's easier with someone.
+
+@intro_s0247_02
+#: category=intro for_song=s0247_the_ledger_in_the_barn
+A tin box in the barn, a column for seed, a column for favors, and a widow's name. Tobias Finch, ninety-one.
+The Ledger in the Barn.
+
+@intro_s0248_02
+#: category=intro for_song=s0248_grounded_till_graduation
+Home at half past one with a lecture waiting and Dad trying not to laugh. Chip Valentine, eighty-eight.
+Grounded Till Graduation.
+
+@intro_s0249_02
+#: category=intro for_song=s0249_big_sister_rules
+Rule one, don't touch the radio. Rule two, knock first. Kimi Laurent, nineteen ninety.
+Big Sister Rules. I'd follow them.
+
+@intro_s0250_02
+#: category=intro for_song=s0250_dad_dances_anyway
+Two left feet, a loose tie, and a month of garage rehearsal. Brent Ashworth, eighty-eight.
+Dad Dances Anyway. Go on, give him a spin.
+
+@intro_s0251_02
+#: category=intro for_song=s0251_before_mom_gets_home
+Macaroni on the stove, a dog out of control, and the brother's shoes on the wrong feet. Mandy Kessler, ninety-one.
+Before Mom Gets Home.
+
+@intro_s0252_02
+#: category=intro for_song=s0252_grandma_still_gets_down
+Sixty-eight years old, flowered dress, shoes kicked off. Curtis Hightower, seventy-nine.
+Grandma Still Gets Down. Let her.
+
+@intro_s0253_02
+#: category=intro for_song=s0253_eight_pounds_two_ounces tod=night
+Three in the morning, a quiet hospital, a very small hand. Marcellus Odom, eighty-six.
+Eight Pounds, Two Ounces.
+
+@intro_s0254_02
+#: category=intro for_song=s0254_we_took_him_in
+A paper sack of clothes, a boy of eight, and a woman kneeling to take his hand. Lamar and Denise Pryor, eighty-four.
+We Took Him In.
+
+@intro_s0255_02
+#: category=intro for_song=s0255_half_sister_at_the_funeral
+A coat that didn't fit, the same chin, the same stare. Nora Pike, ninety-two.
+Half-Sister at the Funeral. It's heavy.
+
+@intro_s0256_02
+#: category=intro for_song=s0256_grandmothers_eyebrows
+Pale Antenna, nineteen ninety-one. A bathroom mirror, and your grandmother looks back.
+Grandmother's Eyebrows. Mine are her husband's. Poor guy.
+
+@intro_s0257_02
+#: category=intro for_song=s0257_not_her_echo
+Called by someone else's name at the door. Jade Sorenson, ninety-two.
+Not Her Echo. Say your own name, loud.
+
+@intro_s0258_02
+#: category=intro for_song=s0258_three_hats_at_the_auction
+Plow, wagon, ladder, strap. Sold, sold, sold. Dakota Fenn, ninety.
+Three Hats at the Auction.
+
+@intro_s0259_02
+#: category=intro for_song=s0259_he_stayed_i_left
+One bed, one room, one street, and two brothers going opposite ways. Tommy Rourke, nineteen eighty-eight.
+He Stayed, I Left.
+
+@intro_s0260_02
+#: category=intro for_song=s0260_everybodys_somebodys_cousin
+The sheriff's your uncle and the mayor's your aunt's friend. Bluff City Drive, ninety.
+Everybody's Somebody's Cousin.
+
+@intro_s0261_02
+#: category=intro for_song=s0261_granny_had_a_hickory_switch
+A hickory switch hung by the door, and Granny never once had to use it. Big Eddie Moss, sixty-two.
+Granny Had a Hickory Switch.
+
+@intro_s0262_02
+#: category=intro for_song=s0262_bail_money_blues
+A quarter past three, a phone call from the baby brother, and a drive downtown. Roxanne Teal, eighty-eight.
+Bail Money Blues.
+
+@intro_s0263_02
+#: category=intro for_song=s0263_daddys_harmonica
+A silver harmonica wrapped in a handkerchief, in a sock drawer. Jubal Frye, eighty-six.
+Daddy's Harmonica.
+
+@intro_s0264_02
+#: category=intro for_song=s0264_great_granddads_fiddle_case
+The latches are rusted, but the leather's good. Laurel Fork Mountain Band, seventy-four.
+Great-Granddad's Fiddle Case.
+
+@intro_s0265_02
+#: category=intro for_song=s0265_little_sisters_wedding_day
+A mother's veil, a church door, and a brother who taught her to ride a horse. Dwight Ellard, nineteen seventy.
+Little Sister's Wedding Day.
+
+@intro_s0266_02
+#: category=intro for_song=s0266_mom_before_me
+A shoebox in the closet, a miniskirt photo, a postcard from a sailor. Mirror Hotel, eighty-five.
+Mom Before Me. We all want to peek in that box.
+
+@intro_s0267_02
+#: category=intro for_song=s0267_same_birthday_different_sky
+Born eleven minutes apart on a rainy April. Angular Sunday, eighty-seven.
+Same Birthday, Different Sky. Blow one out for somebody far away.
+
+@intro_s0268_02
+#: category=intro for_song=s0268_borrowed_lullaby tod=night
+Somebody else's baby asleep on a shoulder, and a night-shift mother out working. Dolores Quince, sixty-nine.
+Borrowed Lullaby.
+
+@intro_s0269_02
+#: category=intro for_song=s0269_uncle_teddy_at_the_piano
+Uncle Teddy can't read a note and never misses a beat. Ellis Marchand, seventy-eight.
+That's the whole holiday. Uncle Teddy at the Piano.
+
+@intro_s0270_02
+#: category=intro for_song=s0270_lullaby_for_someone_not_yet_born
+No words. Only a piano, and a lot of hope for somebody who isn't here yet. Sandra Whitlock, ninety-one.
+Lullaby for Someone Not Yet Born.
+
+@intro_s0271_02
+#: category=intro for_song=s0271_sunday_drive_with_grandpa
+Window down, radio low, grandpa humming at the wheel. No lyrics. Glen Ames Ensemble, seventy-one.
+Sunday Drive With Grandpa.
+
+@intro_s0272_02
+#: category=intro for_song=s0272_her_prayers_are_still_standing
+Her prayers are still standing like an oak after a storm. Jordan Road Singers, eighty-four.
+Mama knelt and called every name.
+
+@intro_s0273_02
+#: category=intro for_song=s0273_little_cousins_first_verse
+Little Jerome is ten, with a notebook and a rhyme about his shoes. Easy Mike Rollins, ninety-one.
+Little Cousin's First Verse.
+
+@intro_s0274_02
+#: category=intro for_song=s0274_third_time_asking
+Asked the dashboard the first time. Asked again at nineteen with a ring in the pocket. Gentry Vance, eighty-nine.
+Third Time Asking.
+
+@intro_s0275_02
+#: category=intro for_song=s0275_forty_years_of_fixing_it
+A cup with the handle glued on, a stack of tape, a lot of patience. Darlene Tuckett, eighty-three.
+Forty Years of Fixing It.
+
+@intro_s0276_02
+#: category=intro for_song=s0276_take_the_lead_roy
+Fifty years of stepping on toes at the grange hall. Birdie and Roy Lyle, seventy-five.
+Take the Lead, Roy. He still wears the wedding tie.
+
+@intro_s0277_02
+#: category=intro for_song=s0277_second_chance_saturday
+He threw the boots in the yard, she found them under the oak, and he's asking for another shot. Faye Ledbetter and Tom Oakes, eighty-two.
+Second Chance Saturday.
+
+@intro_s0278_02
+#: category=intro for_song=s0278_sorry_doesnt_dance
+Lonnie Gaither, nineteen sixty-two. He saw her at the lodge on a stranger's arm and practiced the whole drive over.
+Sorry Doesn't Dance.
+
+@intro_s0279_02
+#: category=intro for_song=s0279_bridesmaid_again
+Pink taffeta, shoes dyed to match, and a dozen trips down the aisle. The Calloway Sisters, sixty-one.
+Bridesmaid Again.
+
+@intro_s0280_02
+#: category=intro for_song=s0280_drive_in_double_feature
+Dad's Chevy, a freshly ironed shirt, and a movie neither of them watched. Copperhead Mile, seventy-nine.
+Drive-In Double Feature.
+
+@intro_s0281_02
+#: category=intro for_song=s0281_pack_light
+You said Monday, but it's Friday, and one toothbrush is gone. Dirk Maloney, eighty-three.
+Pack Light.
+
+@intro_s0282_02
+#: category=intro for_song=s0282_borrowed_tuxedo
+Sleeves two inches too long, a lost ring, a hiccuping cousin. Cobalt Mercy, eighty-five.
+Borrowed Tuxedo.
+
+@intro_s0283_02
+#: category=intro for_song=s0283_lay_your_head_down_slow tod=night
+Last song of the night, a couple by the speaker who won't leave. Sundown Parade, seventy-two.
+Lay Your Head Down Slow.
+
+@intro_s0284_02
+#: category=intro for_song=s0284_take_it_back_tuesday
+Monday he was loud and wrong. Tuesday he wants it all back. Marty Kovac Band, eighty-four.
+Take It Back Tuesday. Same here, buddy.
+
+@intro_s0285_02
+#: category=intro for_song=s0285_thirty_years_of_mornings tod=morning
+You wake up before me, stretch your toes toward the first pale light. Paul Delacroix, seventy-seven.
+Thirty Years of Mornings.
+
+@intro_s0286_02
+#: category=intro for_song=s0286_meet_me_by_the_fountain_clock
+He got there forty minutes early, rehearsing something nice. Gentle Weather, seventy-eight.
+Meet Me by the Fountain Clock. Pigeons were the only witnesses.
+
+@intro_s0287_02
+#: category=intro for_song=s0287_start_over_at_hello
+A turned-up collar at the bus stop, a fight that lasted too long. Annette Fairbanks, eighty-nine.
+Start Over at Hello.
+
+@intro_s0288_02
+#: category=intro for_song=s0288_say_it_again_slower
+A kneel in the grass by the water tower, a shaky voice. Claire Dunmore, nineteen eighty.
+Say It Again, Slower. Yes, a hundred times yes.
+
+@intro_s0289_02
+#: category=intro for_song=s0289_same_bench_same_blanket
+An old couple, ducks on the pond, and a blanket with a patch on the seam. Wren Ashby, seventy-four.
+Same Bench, Same Blanket.
+
+@intro_s0290_02
+#: category=intro for_song=s0290_whose_turn_to_drive
+I say the bypass, you say the old road. Dell and Josie Pardue, nineteen eighty.
+Whose Turn to Drive. Thirty years and still lost, cheerfully.
+
+@intro_s0291_02
+#: category=intro for_song=s0291_i_asked_her_daddy_first
+Sunday shoes, a pipe on the porch step, and a long look from hat to boots. Amos Tenney, sixty-four.
+I Asked Her Daddy First.
+
+@intro_s0292_02
+#: category=intro for_song=s0292_half_the_records
+Two people on a floor, a stack of vinyl, and one favorite song nobody wants. Tobias Finch, nineteen ninety.
+Half the Records.
+
+@intro_s0293_02
+#: category=intro for_song=s0293_skating_rink_slow_song
+Couples only, says the DJ, and I'm by the wall in rented skates. Chip Valentine, eighty-seven.
+Skating Rink Slow Song.
+
+@intro_s0294_02
+#: category=intro for_song=s0294_i_asked_first
+Everybody says wait by the wall. She walked up unrehearsed. Kimi Laurent, ninety.
+I Asked First.
+
+@intro_s0295_02
+#: category=intro for_song=s0295_who_blinks_first
+Counting looks across a crowded floor. Jordan and Vee, eighty-nine.
+Who Blinks First. Don't look away yet.
+
+@intro_s0296_02
+#: category=intro for_song=s0296_dress_rehearsal_heart
+We practiced every line for months, and the other actor left town. Mandy Kessler, ninety-one.
+Dress Rehearsal Heart.
+
+@intro_s0297_02
+#: category=intro for_song=s0297_take_your_time_with_me
+No hurry in the way you hold my hand, and the clock can stand still. The Velvet Dials, nineteen seventy.
+Take Your Time with Me.
+
+@intro_s0298_02
+#: category=intro for_song=s0298_down_on_one_knee_in_the_lot
+A burst pipe, a restaurant fire, and a cart in the way. The Marcellus Odom proposal is a parking lot, in eighty-six.
+Down on One Knee in the Lot.
+
+@intro_s0299_02
+#: category=intro for_song=s0299_fifteen_years_and_still_fussing
+Toothpaste from the middle, shoes in the wrong place, snoring like a train. Lamar and Denise Pryor, eighty-four.
+Fifteen Years and Still Fussing.
+
+@intro_s0300_02
+#: category=intro for_song=s0300_awkward_is_my_best_look
+A soda down his sleeve, a trip on the curb, and a laugh anyway. Nora Pike, ninety-one.
+Awkward Is My Best Look. Wear it proudly.
+
+@intro_s0301_02
+#: category=intro for_song=s0301_divide_the_furniture
+You take the sofa, I'll take the chair. Pale Antenna, nineteen ninety.
+Divide the Furniture. We argue over the bookcase, not over us.
+
+@intro_s0302_02
+#: category=intro for_song=s0302_nine_months_of_almost
+Nine months of Mondays, passing the salt like a secret. Jade Sorenson, ninety-two.
+Nine Months of Almost.
+
+@intro_s0303_02
+#: category=intro for_song=s0303_mill_town_wedding
+Folding tables from the union hall, a sheet cake, a father in his old suit. Dakota Fenn, eighty-eight.
+Mill Town Wedding.
+
+@intro_s0304_02
+#: category=intro for_song=s0304_still_holding_the_same_hand
+Eighty if they're a day. He cut her pie in quarters and slid her half. Tommy Rourke, eighty-eight.
+Still Holding the Same Hand.
+
+@intro_s0305_02
+#: category=intro for_song=s0305_back_to_second_street
+All night through Ohio rain with a speech in his head. Steel Town Hearts, eighty-six.
+Back to Second Street. The streetlight's still flickering.
+
+@intro_s0306_02
+#: category=intro for_song=s0306_keep_the_dog_keep_the_truck
+The quilt, the good dishes, and her luck. Roxanne Teal leaves him the dog and the truck, in nineteen eighty-nine.
+Keep the Dog, Keep the Truck.
+
+@intro_s0307_02
+#: category=intro for_song=s0307_ask_me_twice_i_might_say_yes
+She looked at the floor and said knock louder. Slim Harlan Poole, sixty-four.
+Ask Me Twice, I Might Say Yes. Patience, folks.
+
+@intro_s0308_02
+#: category=intro for_song=s0308_fifty_years_of_your_snoring
+Fifty years of freight-train snoring, and now he lies awake smiling. Jubal Frye, eighty-six.
+Fifty Years of Your Snoring.
+
+@intro_s0309_02
+#: category=intro for_song=s0309_courtin_under_the_quilt_frame
+Seven women stitching, one pie, and a boy with a gleam in his eye. Roscoe and Alma Teague, sixty-five.
+Courtin' Under the Quilt Frame.
+
+@intro_s0310_02
+#: category=intro for_song=s0310_gone_to_cincinnati_and_back
+Bag, bus, a note on the table. Ivy Dean Mullins, eighty-four.
+Gone to Cincinnati and Back. Home was fine the whole time.
+
+@intro_s0311_02
+#: category=intro for_song=s0311_eye_contact_at_the_coat_check
+Two coats handed over, one second of eye contact, and everything clever forgotten. Mirror Hotel, eighty-four.
+Eye Contact at the Coat Check.
+
+@intro_s0312_02
+#: category=intro for_song=s0312_reverse_the_polarity_of_us
+We used to be positive, then negative, and now there's no live wire. Angular Sunday, eighty-seven.
+Reverse the Polarity of Us. Soldering iron's in the drawer.
+
+@intro_s0313_02
+#: category=intro for_song=s0313_dont_close_the_piano_yet
+The chairs are up on the tables and the bartender's gone. One old couple, one tired pianist. Dolores Quince, sixty-nine.
+Don't Close the Piano Yet.
+
+@intro_s0314_02
+#: category=intro for_song=s0314_marry_me_on_a_tuesday
+Saturdays are crowded, Sundays are for prayer, and Tuesdays are empty. Ellis Marchand, nineteen eighty-two.
+Marry Me on a Tuesday.
+
+@intro_s0315_02
+#: category=intro for_song=s0315_wedding_dance_slightly_late tod=evening
+No words, just a piano in a wedding hall and an hour of lost time. Sandra Whitlock, ninety-one.
+Wedding Dance, Slightly Late.
+
+@intro_s0316_02
+#: category=intro for_song=s0316_fortieth_anniversary_bossa
+Forty years in, a gentle bossa beat. No lyrics. Glen Ames Ensemble, seventy-one.
+Fortieth Anniversary Bossa.
+
+@intro_s0317_02
+#: category=intro for_song=s0317_a_cord_of_three_strands
+Two are better than one when the road gets steep, and three is a cord that won't break. Jordan Road Singers, eighty-two.
+A Cord of Three Strands.
+
+@intro_s0318_02
+#: category=intro for_song=s0318_ask_her_out_already
+He sees her at the bus stop every day at eight and has planned what to say for a week. Easy Mike Rollins, ninety-one.
+Ask Her Out Already.
+
+@intro_s0319_02
+#: category=intro for_song=s0319_truck_stop_pie
+Chalkboard says cherry, but the cherry's gone. Lonnie Gaither, sixty-three.
+Truck Stop Pie. A dollar and a quarter and a wink from Lorraine.
+
+@intro_s0320_02
+#: category=intro for_song=s0320_state_line_two_step
+A sign where Kentucky says goodbye and a truck that likes to fly. Dub Garrison, seventy-four.
+State Line Two-Step.
+
+@intro_s0321_02
+#: category=intro for_song=s0321_green_river_waltz
+The Green River bends, the willows lean over and listen. Ora Mae Kincaid, sixty-five.
+Green River Waltz.
+
+@intro_s0322_02
+#: category=intro for_song=s0322_motel_ice_machine
+Room nineteen at the Starlite, a sailboat painting, and an ice machine that rattles like a ghost. Callie Marsh, eighty-five.
+Motel Ice Machine.
+
+@intro_s0323_02
+#: category=intro for_song=s0323_thumb_and_a_duffel_bag
+A cardboard sign that says Anywhere But Here, and seven cars that didn't stop. Gentry Vance, ninety-one.
+Thumb and a Duffel Bag.
+
+@intro_s0324_02
+#: category=intro for_song=s0324_population_nine_hundred
+The sign says nine hundred. She swears there's more. Nell Bramlett, nineteen ninety.
+Population Nine Hundred. Count yourself in.
+
+@intro_s0325_02
+#: category=intro for_song=s0325_sixty_five_south
+Pay stub in the pocket, a quarter tank, and the moon on the hood. Red Mountain Boogie, seventy-six.
+Sixty-Five South.
+
+@intro_s0326_02
+#: category=intro for_song=s0326_last_ten_miles
+Three years gone, and he can read the water tower again. Dirk Maloney, eighty-two.
+Last Ten Miles. Hay and wood smoke ahead.
+
+@intro_s0327_02
+#: category=intro for_song=s0327_paddlewheel_morning tod=morning
+Mist on the river, a deckhand coiling rope, a captain with a cough. Sundown Parade, seventy-two.
+Paddlewheel Morning.
+
+@intro_s0328_02
+#: category=intro for_song=s0328_saw_the_ocean_once
+Five of us asleep in a steamed-up wagon, and then the ocean. Highway Sparrow, nineteen eighty.
+Saw the Ocean Once. I'd love to see it too.
+
+@intro_s0329_02
+#: category=intro for_song=s0329_toll_bridge_night tod=night
+Two quarters, a toll man with a pipe, and a truck behind honking. Gideon Flatt, eighty-five.
+Toll Bridge Night.
+
+@intro_s0330_02
+#: category=intro for_song=s0330_switchbacks_at_dawn tod=morning
+Down the mountain in gray light, a thermos still warm. Paul Delacroix, seventy-nine.
+Switchbacks at Dawn.
+
+@intro_s0331_02
+#: category=intro for_song=s0331_departures_board
+Names flipping on a board, and everybody's leaving. Annette Fairbanks, eighty-nine.
+Departures Board. Nobody's boarding here.
+
+@intro_s0332_02
+#: category=intro for_song=s0332_bus_depot_lullaby
+Half past two, a humming radiator, a driver sipping tea. Carter Lowell, seventy-four.
+Bus Depot Lullaby. Sleep sitting up.
+
+@intro_s0333_02
+#: category=intro for_song=s0333_down_to_the_ohio tod=evening
+Claire Dunmore, eighty. The river where her mother washed her hands in the evening.
+Down to the Ohio.
+
+@intro_s0334_02
+#: category=intro for_song=s0334_ride_as_far_as_glasgow
+Shoes tied around his neck, a farmer leans across and says get in. Hollis Greer, sixty-eight.
+Ride as Far as Glasgow.
+
+@intro_s0335_02
+#: category=intro for_song=s0335_every_river_has_a_mouth
+Wren Ashby, nineteen seventy-five. A thread of water out of a stone becomes the sea.
+Every River Has a Mouth.
+
+@intro_s0336_02
+#: category=intro for_song=s0336_one_stoplight tod=evening
+A single stoplight blinking red all night, and the boys on the hardware steps. Margaret Quill, sixty-nine.
+One Stoplight.
+
+@intro_s0337_02
+#: category=intro for_song=s0337_highway_thirty_one
+Counting telephone poles from the school bus. Tobias Finch, ninety.
+Highway Thirty-One.
+
+@intro_s0338_02
+#: category=intro for_song=s0338_packed_the_car_at_midnight tod=night
+A cooler, a map, four pairs of sunglasses, and drumming on the dash. Neon Carousel, eighty-six.
+Packed the Car at Midnight.
+
+@intro_s0339_02
+#: category=intro for_song=s0339_terminal_nine
+Moving walkways, neon on the runway, and nobody's wave in the glass. Glass Metro, eighty-five.
+Terminal Nine.
+
+@intro_s0340_02
+#: category=intro for_song=s0340_top_down_to_taylorsville
+Daddy's convertible, peeling paint, a scarf in the wind. Brent Ashworth, eighty-eight.
+Top Down to Taylorsville.
+
+@intro_s0341_02
+#: category=intro for_song=s0341_bus_station_boy
+He's got a torn paperback and no idea where he's going. Mandy Kessler, ninety-one.
+Bus Station Boy.
+
+@intro_s0342_02
+#: category=intro for_song=s0342_cross_that_bridge_tonight tod=evening
+A cardigan and heels in a paper grocery sack. Verna Lee Banks, nineteen sixty-eight.
+Cross That Bridge Tonight.

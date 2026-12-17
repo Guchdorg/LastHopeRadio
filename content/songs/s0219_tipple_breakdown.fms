@@ -1,0 +1,50 @@
+# tipple breakdown: est 2:40
+id: s0219_tipple_breakdown
+title: Tipple Breakdown
+artist: a118_laurel_fork_mountain_band
+year: 1975
+genre: bluegrass
+mood: upbeat, defiant
+energy: 5
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, small_town, humor
+vocal: group
+bpm: 150
+style: 1970s bluegrass breakdown, blazing banjo rolls, driving flatpick guitar, fiddle, mandolin chop, upright bass, high tenor harmonies, fast
+seed: 18436
+form: intro verse chorus verse2 chorus solo verse3 chorus solo chorus outro
+source: library
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Down at the tipple the coal comes thundering down
+lyrics: a mile of rattling cars on the way to town
+lyrics: I loaded forty cars on a Tuesday morning
+lyrics: and I'd do it again without a warning
+[section chorus]
+bars: 8
+lyrics: Run it down the tipple, run it down the line
+lyrics: the mule is gone, the engine's doing fine
+lyrics: there's a banjo in the bunkhouse and a fiddle in the shed
+lyrics: and we'll pick it till the whistle blows again instead
+[section verse2]
+bars: 8
+lyrics: Old Pete can't read but he knows the weight
+lyrics: he'll name it to the pound before it hits the plate
+lyrics: and Ben's got a girl in the next town over
+lyrics: who thinks he's a gentleman, a rover
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: Whistle's blowing noon and the boys are all out
+lyrics: there's a pot of beans and a lot of shout
+lyrics: we're picking on the porch with a soot-black face
+lyrics: and there's no finer sound in the place
+[section outro]
+bars: 4

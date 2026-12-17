@@ -1,0 +1,51 @@
+# whistle at six: est 2:53 (173s)
+id: s0062_whistle_at_six
+title: Whistle at Six
+artist: a099_steel_town_hearts
+year: 1986
+genre: heartland_rock
+mood: defiant, hopeful
+energy: 5
+tod: morning, day
+weather: any
+season: any
+phase: any
+themes: work, friends
+vocal: group
+source: library
+bpm: 138
+style: working-class rock, ringing guitars, pounding drums, organ, group shout vocals, fast driving anthem, mid 1980s production
+seed: 4302
+form: intro verse prechorus chorus verse2 prechorus chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Alarm clock's going off in the dark
+lyrics: Frost on the windshield, lunch pail in the dark
+lyrics: Tired old kitchen with the radio on
+lyrics: Bacon in the skillet and the night nearly gone
+[section verse2 < verse]
+lyrics: Gates swing open and the line begins
+lyrics: Handshakes and grumbles and old-timer grins
+lyrics: Forty years of mornings on the same old floor
+lyrics: And every one of them was worth the work and more
+[section prechorus]
+bars: 4
+lyrics: Another day, another dime
+lyrics: Another hour, another time
+[section chorus]
+bars: 8
+lyrics: When the whistle blows at six, we're on our way
+lyrics: When the whistle blows at six, we've got the day
+lyrics: Shoulder to shoulder, hand in hand
+lyrics: Whistle at six, we're the best in the land
+[section bridge]
+bars: 4
+lyrics: Hear it carry down the street
+lyrics: Hear a thousand beating feet
+[section solo]
+bars: 40
+[section intro]
+bars: 4
+[section outro]
+bars: 4

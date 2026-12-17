@@ -1,0 +1,44 @@
+# mall fountain wish: batch B04
+id: s1247_mall_fountain_wish
+title: Mall Fountain Wish
+artist: a178_nikki_vale
+year: 1987
+genre: pop80s
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: love, hope
+vocal: f
+source: library
+bpm: 124
+style: upbeat synth-pop, gated drums, punchy synth bass, sparkling keys, bright female vocal, big hook, 1987 production
+seed: 6291
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:06
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Penny in my pocket and a pocket full of noise
+lyrics: Walking past the record store and all the boys
+lyrics: Fountain by the food court shimmering blue
+lyrics: I toss one in and I wish on you
+[section chorus]
+bars: 12
+lyrics: Mall fountain wish, make it come true
+lyrics: Mall fountain wish, I'm thinking of you
+lyrics: Spin me around, make the whole world glow
+lyrics: Mall fountain wish, don't let go
+[section verse2 < verse]
+lyrics: You're in the arcade with your friends
+lyrics: Pretending like the quarter never ends
+lyrics: I'm in my jacket with the shoulder pads
+lyrics: Wondering if you notice what I've got
+[section solo]
+bars: 32
+[section outro]
+bars: 8

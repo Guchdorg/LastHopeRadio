@@ -1,0 +1,44 @@
+# the long signal home: batch Y
+id: s0875_the_long_signal_home
+title: The Long Signal Home
+artist: a027_tin_cathedral
+year: 1975
+genre: classic_rock
+mood: hopeful, tense
+energy: 2
+tod: night
+weather: fog
+season: any
+phase: any
+themes: road, home, night
+vocal: group
+bpm: 88
+style: progressive rock, soaring electric guitar, choir keyboard, shifting drums, dramatic male vocal, 1970s progressive rock, soaring electric guitar, choir keyboard, shifting dynamics, layered group vocals
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:54
+source: library
+seed: 82299
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Lantern on the rail bed, swinging slow
+lyrics: Fog is on the switchyard, and the wind is low
+lyrics: Somewhere in the distance a single light
+lyrics: Blinking out a message through the night
+[section chorus]
+bars: 8
+lyrics: Send the long signal home
+lyrics: Over cinder, over stone
+lyrics: Through the dark and through the cold
+lyrics: Send the long signal home
+[section verse2 < verse]
+lyrics: Engineer is dreaming of a kitchen door
+lyrics: Coffee on the table, a floor
+lyrics: Rails will carry weary men
+lyrics: Back to where their hearts have been
+[section solo]
+bars: 16
+[section outro]
+bars: 4

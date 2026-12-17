@@ -1,0 +1,44 @@
+# quarry whistle: batch B04
+id: s1235_quarry_whistle
+title: Quarry Whistle
+artist: a161_granite_ridge
+year: 1976
+genre: classic_rock
+mood: defiant, upbeat
+energy: 5
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: work, freedom
+vocal: group
+source: library
+bpm: 144
+style: 1970s hard rock, crunchy riffs, wailing lead guitar, thumping bass, high male screams, big drum fills, heavy blues-metal
+seed: 99624
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:07
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Whistle blows at half past four
+lyrics: Gravel in my boots and more
+lyrics: Hands like stone and a back like wire
+lyrics: Shaking the dust off the day's old fire
+[section chorus]
+bars: 16
+lyrics: Hear that whistle, hear it scream
+lyrics: I'm a hammer in a dream
+lyrics: Hear that whistle, I'm coming home
+lyrics: Thunder in my bones
+[section verse2 < verse]
+lyrics: Dynamite's a Friday kind of friend
+lyrics: Lunchbox rattles at the bend
+lyrics: Crack that rock and crack that smile
+lyrics: We'll rock this quarry for a while
+[section solo]
+bars: 32
+[section outro]
+bars: 8

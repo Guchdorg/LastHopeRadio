@@ -1,0 +1,50 @@
+# long haul moon: est 3:00 (180s)
+id: s0503_long_haul_moon
+title: Long Haul Moon
+artist: a009_cumberland_switchback
+year: 1989
+genre: country
+mood: upbeat, hopeful
+energy: 4
+tod: night
+weather: clear
+season: any
+phase: any
+themes: road, night, work
+vocal: group
+source: library
+bpm: 128
+style: country rock, bright banjo, electric guitar, steady driving drums, group vocals with harmonies, open-road feel, late 80s production
+seed: 49905
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Left the yard at midnight with a trailer full of chairs
+lyrics: Parkway to myself and the radio's got my prayers
+lyrics: Yellow lines are humming and the mile signs slide on by
+lyrics: And the moon's riding shotgun in a big old Kentucky sky
+[section chorus]
+bars: 8
+lyrics: Long haul moon, ride along with me
+lyrics: Hundred miles to daylight and a hundred more to see
+lyrics: Long haul moon, keep me on the line
+lyrics: I'll buy you breakfast, honey, when the sun begins to shine
+[section verse2]
+bars: 8
+lyrics: Stopped at a truck stop outside of Elizabethtown
+lyrics: Waitress called me hon and she poured the sweet tea down
+lyrics: Said, You look like you're the only one awake
+lyrics: I said, Ma'am, me and the moon, we're keeping it straight
+[section solo]
+bars: 40
+[section verse3]
+bars: 8
+lyrics: Rolled into the dock at a quarter to five
+lyrics: Forklift boys waving, it's good to be alive
+lyrics: Unhooked in the gray with my eyes full of sand
+lyrics: Gonna sleep through the sunrise like a king in the land
+[section outro]
+bars: 4

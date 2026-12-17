@@ -1,0 +1,48 @@
+# ticket stub kingdom: batch B04
+id: s1233_ticket_stub_kingdom
+title: Ticket Stub Kingdom
+artist: a163_dennis_hollister
+year: 1980
+genre: classic_rock
+mood: hopeful, wry
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: memory, freedom, hope
+vocal: m
+source: library
+bpm: 108
+style: 1970s arena rock, layered guitars, soaring male tenor, rolling piano, big chorus, glossy late-70s production
+seed: 59151
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:07
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Shoebox full of ticket stubs and rain
+lyrics: Every one a Friday I'd do again
+lyrics: Folding chairs and floodlights, a million moths
+lyrics: Nobody leaves till the last chord's lost
+[section chorus]
+bars: 16
+lyrics: I'm the king of a ticket stub kingdom
+lyrics: Paper crown and a paper throne
+lyrics: Ticket stub kingdom, it's all I've got
+lyrics: But it's the only place that feels like home
+[section verse2 < verse]
+lyrics: Dad drove me three hours for the show
+lyrics: Sat in the truck while I went in alone
+lyrics: When I came out with ringing ears
+lyrics: He said, was it worth it? I said, you bet
+[section bridge]
+bars: 8
+lyrics: One day the lights come down
+lyrics: One day the crowd goes home
+lyrics: But I'll keep every ticket in my coat
+lyrics: And hum the whole thing on the road
+[section outro]
+bars: 8

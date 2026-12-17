@@ -1,0 +1,50 @@
+# pocket full of tokens: batch B03
+id: s1205_pocket_full_of_tokens
+title: Pocket Full of Tokens
+artist: a178_nikki_vale
+year: 1987
+genre: pop80s
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: friends, freedom, small_town
+vocal: f
+bpm: 124
+style: late 80s upbeat synth-pop, gated drums, punchy synth bass, sparkling keys, bright female vocal, big hook chorus
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:58
+source: library
+seed: 71743
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Saturday sun on the mall parking lot
+lyrics: Pocket full of tokens, nothing to do
+lyrics: Meet me at the arcade by the fountain
+lyrics: We'll play till the machines say we're through
+[section chorus]
+bars: 8
+lyrics: Pocket full of tokens, one more game
+lyrics: Pocket full of tokens, same old flame
+lyrics: Pocket full of tokens, take a chance
+lyrics: Pocket full of tokens, let's dance
+[section verse2 < verse]
+lyrics: Pizza on a paper plate, soda in a cup
+lyrics: Cousin's got a high score on the wall
+lyrics: Neon lights are blinking, I'm blinking too
+lyrics: Summer never felt so small
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Hey, when the sun goes down on this strip of shops
+lyrics: We'll sit on the curb and share the last fries
+lyrics: Nothing to prove, nowhere to be
+lyrics: Just us, and the sky
+[section outro]
+bars: 4

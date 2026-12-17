@@ -1,0 +1,51 @@
+# mom before me: est 2:56
+id: s0266_mom_before_me
+title: Mom Before Me
+artist: a127_mirror_hotel
+year: 1985
+genre: new_wave
+mood: wry, tender
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: family, memory
+vocal: group
+bpm: 120
+seed: 35346
+source: library
+style: sleek new wave, shimmering synths, driving bass, crisp drums, cool detached group vocals, mid-80s, glossy and curious
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:56
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Found a shoebox in the closet with a photograph or two
+lyrics: My mother in a miniskirt, with a boy I never knew
+lyrics: She's laughing at the camera with her hair a total mess
+lyrics: She looks about as old as I am now, I guess
+[section chorus]
+bars: 8
+lyrics: Mom before me, Mom before me
+lyrics: Who was she, who was she
+lyrics: Before the diapers and the dishes and the early alarm
+lyrics: Mom before me, with an unfamiliar charm
+[section verse2]
+bars: 8
+lyrics: There's a ticket from a concert and a dried-up corsage
+lyrics: A postcard from a sailor that she hid behind the page
+lyrics: She never talks about it, and I never think to ask
+lyrics: But she had a whole life before us, and I'm asking at last
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: I show her the photograph and she blushes, then she grins
+lyrics: She says, "That was the summer, and that's where it begins"
+lyrics: And for the first time ever I can see her as she was
+lyrics: A girl with all the world ahead, just because
+[section outro]
+bars: 8

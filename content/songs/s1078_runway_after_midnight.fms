@@ -1,0 +1,50 @@
+# runway after midnight: batch AF tribute acts
+id: s1078_runway_after_midnight
+title: Runway After Midnight
+artist: a220_tavia_sterling
+year: 1991
+genre: pop80s
+mood: wry, defiant
+energy: 4
+tod: night
+weather: any
+season: winter
+phase: any
+themes: night, freedom
+vocal: f
+bpm: 118
+style: early 1990s cool house-pop, deep four-on-the-floor beat, piano stabs, sleek synth bass, spoken-style breathy female vocal, 1991
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:59
+source: library
+seed: 7857
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Cold street
+lyrics: Warm door
+lyrics: Velvet rope
+lyrics: Dance floor
+[section chorus]
+bars: 8
+lyrics: Walk it, walk the runway
+lyrics: After midnight, my way
+lyrics: Walk it, walk the runway
+lyrics: I'm the show tonight
+[section verse2 < verse]
+lyrics: Snow outside
+lyrics: Fire in here
+lyrics: Heels click slow
+lyrics: Crowd draws near
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: No one tells me
+lyrics: Who to be
+lyrics: Strike a mood
+lyrics: Wear it free
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# double time saturday: batch W
+id: s0806_double_time_saturday
+title: Double Time Saturday
+artist: a083_marcellus_odom
+year: 1984
+genre: soul_rnb
+mood: upbeat, wry
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, love, freedom
+vocal: m
+bpm: 100
+style: smooth rhythm and blues, electric piano, silky bass, drum machine, velvet male vocal, easy groove, mid 1980s, warm and cool
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82230
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Boss says come in on the weekend
+lyrics: Double pay, don't pretend
+lyrics: But my baby's waiting at the door
+lyrics: Wanting me for something more
+[section chorus]
+bars: 8
+lyrics: Double time Saturday
+lyrics: Pay me what you pay
+lyrics: But I'd trade it for a night with you
+lyrics: Double time Saturday, we dance, too
+[section verse2 < verse]
+lyrics: Pull the lever, ring the bell
+lyrics: Count the hours, tell, tell, tell
+lyrics: When the whistle finally blows
+lyrics: I'll be there in my good clothes
+[section solo]
+bars: 28
+[section outro]
+bars: 4

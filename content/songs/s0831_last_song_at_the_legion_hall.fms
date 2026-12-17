@@ -1,0 +1,44 @@
+# last song at the legion hall: batch X
+id: s0831_last_song_at_the_legion_hall
+title: Last Song at the Legion Hall
+artist: a027_tin_cathedral
+year: 1974
+genre: classic_rock
+mood: wry, upbeat
+energy: 4
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: small_town, friends
+vocal: group
+bpm: 126
+style: progressive rock, soaring electric guitar, choir keyboard, shifting drums, dramatic male vocal, rock with choir keyboards and soaring guitar, early 1970s, big and anthemic, stomping beat
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82255
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Streamers sag and the punch bowl's low
+lyrics: The band's still playing, so we go
+lyrics: Mirror ball spins on a nail
+lyrics: Everybody dancing, nobody pale
+[section chorus]
+bars: 8
+lyrics: Last dance at the Legion hall
+lyrics: Hold me close, don't let it stall
+lyrics: One more song and the lights come on
+lyrics: Last dance, and then we're gone
+[section verse2 < verse]
+lyrics: Bartender's winking, the drummer's grinning
+lyrics: Old couples swaying, new ones spinning
+lyrics: Somebody's brother plays the bass
+lyrics: Smiles are bright on every face
+[section solo]
+bars: 48
+[section outro]
+bars: 4

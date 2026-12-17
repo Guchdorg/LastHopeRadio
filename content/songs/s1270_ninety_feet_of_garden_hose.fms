@@ -1,0 +1,50 @@
+# ninety feet of garden hose: batch B05
+id: s1270_ninety_feet_of_garden_hose
+title: Ninety Feet of Garden Hose
+artist: a153_orville_cantrell
+year: 1971
+genre: country
+mood: tender, peaceful
+energy: 2
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: home, family, memory
+vocal: m
+source: library
+bpm: 88
+style: 1970s smooth Nashville-sound country, lush strings, background choir, soft piano, warm baritone male vocal, slow and gentle, sunny morning feel
+seed: 70048
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:54
+
+[section verse]
+bars: 8
+lyrics: Daddy rose before the sun came up
+lyrics: Dew still silver on the beans
+lyrics: Thumbed the nozzle to a fine mist
+lyrics: Like a man who's blessing something green
+[section chorus]
+bars: 8
+lyrics: Ninety feet of garden hose
+lyrics: Coiled up like a sleeping snake
+lyrics: Everything he ever taught me
+lyrics: Came with water for the thing at stake
+[section verse2 < verse]
+lyrics: Now I stand here in my slippers
+lyrics: Watching tomatoes take their drink
+lyrics: He'd say don't drown them, son, just wet them
+lyrics: Some things grow when you slow and think
+[section bridge]
+bars: 8
+lyrics: I can hear the screen door clatter
+lyrics: I can hear my mother call
+lyrics: Breakfast's on, boy, put the hose down
+lyrics: Funny what you keep through it all
+[section intro]
+bars: 4
+[section solo]
+bars: 8
+[section outro]
+bars: 4

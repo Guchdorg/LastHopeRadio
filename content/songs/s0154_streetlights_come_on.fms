@@ -1,0 +1,49 @@
+# streetlights come on: est 3:12
+id: s0154_streetlights_come_on
+title: Streetlights Come On
+artist: a082_sweet_harbor_revue
+year: 1978
+genre: soul_rnb
+mood: upbeat, hopeful
+energy: 5
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: friends, small_town, freedom
+vocal: group
+source: library
+bpm: 110
+style: 1970s disco-tinged soul, swirling strings, congas, bouncy bass, shimmering hi-hats, group vocals with falsetto lead, danceable four-on-the-floor
+seed: 15409
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Supper's on the table, then it's out the door
+lyrics: shoes by the stairwell, just a little more
+lyrics: dusk on the sidewalk and the radio's loud
+lyrics: everybody's gathering, a friendly crowd
+[section verse2 < verse]
+lyrics: Hopscotch on the curb and a bike in the grass
+lyrics: lemon ice in paper cups for each passing lass
+lyrics: the old man's whistling on his folding chair
+lyrics: there's a little bit of magic in the evening air
+[section chorus]
+bars: 8
+lyrics: When the streetlights come on, we all come out
+lyrics: when the streetlights come on, hear the neighbors shout
+lyrics: grab a hand, grab a friend, keep the party going strong
+lyrics: when the streetlights come on, we belong
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Spin it round, spin it round
+lyrics: feet don't touch the ground
+lyrics: spin it round, spin it round
+lyrics: love is all we've found
+[section outro]
+bars: 8

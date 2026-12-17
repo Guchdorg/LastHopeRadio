@@ -1,0 +1,49 @@
+# last ten miles: batch L
+# est 3:02 (182s, 88 bars)
+id: s0326_last_ten_miles
+title: Last Ten Miles
+artist: a029_dirk_maloney
+year: 1982
+genre: classic_rock
+mood: hopeful, defiant
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: road, home, hope
+vocal: m
+source: library
+bpm: 116
+style: arena rock, crunchy guitars, synth pads, punchy drums, belting male vocal, soaring anthemic chorus, 1980s stadium production
+seed: 5471
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+
+[section intro]
+bars: 16
+[section verse]
+bars: 8
+lyrics: Three years gone and I can read the water tower now
+lyrics: Smell the hay and wood smoke from a hundred yards away
+lyrics: Gravel on the shoulder and the speedometer's slow
+lyrics: I'm rehearsing what to tell them, but the words won't stay
+[section chorus]
+bars: 8
+lyrics: The last ten miles are the longest miles of all
+lyrics: Every mile marker's a memory and every curve's a call
+lyrics: Last ten miles, I can almost see the door
+lyrics: I'd walk the last ten miles if the car would give me more
+[section verse2]
+bars: 8
+lyrics: There's the sycamore that Daddy swore would fall in a storm
+lyrics: The fence he mended twice and the gate that always sticks
+lyrics: The farmhouse is a rumor in the dark beyond the corn
+lyrics: And my heart is doing numbers that I just can't fix
+[section bridge]
+bars: 4
+lyrics: What if they've forgotten, what if they've moved on
+lyrics: What if I knock and nobody's home
+[section solo]
+bars: 16
+[section outro]
+bars: 12

@@ -1,0 +1,48 @@
+# welded shut: batch B16
+id: s1730_welded_shut
+title: Welded Shut
+artist: a001_rust_county_line
+year: 1986
+genre: classic_rock
+mood: defiant, upbeat
+energy: 5
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, freedom, friends
+vocal: m
+source: library
+bpm: 148
+style: hard driving rock, 1980s, twin distorted guitars, pounding drums, shout-along chorus
+seed: 99298
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:49
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Foreman says the gate is welded shut
+lyrics: Whistle blew an hour ago
+lyrics: Boys are standing in the parking lot
+lyrics: Nobody's got a place to go
+[section chorus]
+bars: 8
+lyrics: Welded shut, welded shut
+lyrics: Break the lock and bring the torch
+lyrics: Welded shut, welded shut
+lyrics: We'll walk right through the door
+[section verse2 < verse]
+lyrics: Lunch pails rattle in the pickup bed
+lyrics: Sparks are flying from the line
+lyrics: We built this place with our own hands
+lyrics: And we will build it one more time
+[section solo]
+bars: 48
+[section bridge]
+bars: 8
+lyrics: Steel remembers every blow
+lyrics: Heat will let the metal go
+[section outro]
+bars: 4

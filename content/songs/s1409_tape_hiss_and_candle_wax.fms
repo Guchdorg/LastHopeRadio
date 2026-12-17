@@ -1,0 +1,48 @@
+# tape hiss and candle wax: batch B08
+id: s1409_tape_hiss_and_candle_wax
+title: Tape Hiss and Candle Wax
+artist: a177_fern_hollis
+year: 1991
+genre: folk
+mood: tender, melancholy
+energy: 1
+tod: night
+weather: any
+season: winter
+phase: any
+themes: night, memory, home
+vocal: f
+source: library
+bpm: 72
+style: intimate indie folk, soft acoustic guitar, cello, breathy female vocal, quiet bedroom production, early 1990s lo-fi
+seed: 62140
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:07
+
+[section intro]
+bars: 4
+[section verse]
+bars: 6
+lyrics: Cassette is turning in the dark
+lyrics: Candle's burning down so low
+lyrics: I sing it soft, I sing it close
+lyrics: So no one else will know
+[section chorus]
+bars: 8
+lyrics: Tape hiss and candle wax
+lyrics: Little rooms of sound
+lyrics: Tape hiss and candle wax
+lyrics: Where my voice is found
+[section verse2 < verse]
+lyrics: Closet door a little open
+lyrics: Winter breath on glass
+lyrics: I'll keep this for the morning
+lyrics: Before the moment passes
+[section bridge]
+bars: 8
+lyrics: Someone might hear it someday
+lyrics: Or no one ever will
+lyrics: But the song was worth the singing
+lyrics: Quiet, warm and still
+[section outro]
+bars: 8

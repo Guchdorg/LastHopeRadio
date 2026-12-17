@@ -1,0 +1,37 @@
+{
+ "_doc": "Breeze TTS 2 Voice Direction instructions for Milo, by clip category. Override order: arc phase (days) > category > default. Edit freely; changing a line re-renders only the clips it applies to.",
+ "default": "Warm, plain-spoken and wry, like a small-town radio announcer talking to one listener. Natural pace, relaxed.",
+ "intern": "Nervous and a little fumbling, an intern on his first days on the air. Small hesitations, slightly too fast, sheepish but kind.",
+ "rookie": "Gaining confidence but still a bit unsure, earnest and eager, finding his rhythm.",
+ "category": {
+  "station_id": "Friendly and clear, a little proud of the station, upbeat but not salesy.",
+  "greeting": "Warm and welcoming, like greeting a friend who just walked in, matching the time of day.",
+  "signon": "Waking up, a bit groggy at first, then warm and glad to be back on the air.",
+  "signoff_sleep": "Tired, soft and affectionate, winding down for the night, almost a whisper at the end.",
+  "break_out": "Casual and quick, a little apologetic, stepping away for a moment.",
+  "break_back": "Slightly out of breath and cheerful, back at the microphone.",
+  "weather": "Conversational and observant, describing the weather outside the window.",
+  "tip": "Warm, caring and steady, like a friend giving honest advice. Unhurried.",
+  "intro": "Relaxed and appreciative, introducing a record he likes. Easy, natural pace.",
+  "backsell": "Easygoing and reflective, just finished listening to a song he enjoyed.",
+  "banter": "Chatty and wry, thinking out loud, with gentle humor.",
+  "humor": "Deadpan and dry, with a hint of amusement he's trying to hide.",
+  "roof_report": "Quiet and observant, describing what he sees through binoculars, a little hushed.",
+  "ham": "Thoughtful and a little wistful, recounting a conversation over shortwave radio.",
+  "lore": "Quiet and reflective, a little somber, speaking softly late at night.",
+  "story": "Engaged storytelling, warm and unhurried, letting the moments land.",
+  "event": "Serious and steady, a little shaken but trying to stay calm for his listeners.",
+  "dedication": "Gentle and heartfelt, speaking to one particular person out there.",
+  "trading_post": "Upbeat and practical, reading listener notes with friendly enthusiasm.",
+  "kitchen": "Cheerful and homey, a little self-deprecating about his cooking.",
+  "donation": "Earnest and grateful, a bit shy about asking, never pushy.",
+  "milo_minute": "Sincere and tender storytelling, warm and unhurried, gently amused, with real feeling.",
+  "mm_open": "Warm, a little ceremonial, settling in for his favorite part of the day.",
+  "mm_close": "Soft and content, gently wrapping up with a smile in his voice.",
+  "mm_promo": "Friendly and a little playful, teasing tonight's segment.",
+  "automation_id": "Calm and clear, a pre-recorded station announcement, slightly formal."
+ },
+ "arc": {
+  "milo0": "Shaken, quiet and unsteady, a young man speaking on the radio for the first time after something terrible, trying to hold it together. Long pauses."
+ }
+}

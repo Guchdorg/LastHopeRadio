@@ -1,0 +1,59 @@
+# sunday slow: est 3:02
+id: s0174_sunday_slow
+title: Sunday Slow
+artist: a150_easy_mike_rollins
+year: 1990
+genre: hiphop
+mood: peaceful, wry
+energy: 2
+tod: morning, day
+weather: any
+season: any
+phase: any
+themes: home, humor, small_town
+vocal: m
+source: library
+bpm: 84
+style: 1990 laid-back jazzy hip hop, mellow upright bass sample, soft drum break, warm keys, relaxed smooth male rap, easy conversational flow
+seed: 17430
+form: intro verse hook verse2 hook break hook outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Sunday, sunday, nothing on the plate
+lyrics: sleeping in the sunbeam, I am never late
+lyrics: cereal at noon in a bathrobe and socks
+lyrics: the paper's on the porch like a pile of old rocks
+lyrics: Neighbor's mowing slow like he's got all day
+lyrics: church bells ringing somewhere far away
+lyrics: no one calling, no one needing me to run
+lyrics: I'm riding on a rhythm and a hum
+lyrics: Coffee's getting cold, but I don't mind
+lyrics: crossword's half finished and I'm in no bind
+lyrics: dog's on the couch and he's guarding my feet
+lyrics: that's my whole religion, and it's pretty sweet
+[section verse2 < verse]
+lyrics: Pops is on the front step fixing a chair
+lyrics: telling the same joke with the same old flair
+lyrics: I laugh like it's new, 'cause the joke's not the thing
+lyrics: it's the way that he looks when he gets to sing
+lyrics: Grill's on the lawn, smoke is in the sky
+lyrics: kids on their bikes, wave as they go by
+lyrics: I got nowhere to go and nobody to be
+lyrics: just a man and a Sunday and a cup of sweet tea
+lyrics: Monday's coming, but it's not here yet
+lyrics: let me lean in the doorway with no regret
+lyrics: take a little time, take a little breath
+lyrics: Sunday slow, it's the best I've ever had
+[section hook]
+bars: 8
+lyrics: Sunday slow, take it easy
+lyrics: Sunday slow, let it breeze through
+lyrics: nothing to prove, nowhere to be
+lyrics: Sunday slow, that's the way for me
+[section break]
+bars: 8
+[section outro]
+bars: 4

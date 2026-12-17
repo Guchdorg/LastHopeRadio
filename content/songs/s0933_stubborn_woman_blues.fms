@@ -1,0 +1,44 @@
+# stubborn woman blues: batch Z
+id: s0933_stubborn_woman_blues
+title: Stubborn Woman Blues
+artist: a108_mama_odessa_wray
+year: 1967
+genre: blues
+mood: defiant, wry
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: home, family, humor
+vocal: f
+bpm: 80
+style: chicago blues, electric guitar, piano, shuffling drums, commanding female vocal, slow Chicago-style blues, piano, electric guitar, brushed drums, big powerful female vocal, 1960s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82357
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: They say I'm hard-headed
+lyrics: They say I won't give in
+lyrics: I'm sixty years of standing
+lyrics: And I plan to stand again
+[section chorus]
+bars: 8
+lyrics: Stubborn woman blues
+lyrics: I won't move an inch
+lyrics: Stubborn woman blues
+lyrics: Never learned to flinch
+[section verse2 < verse]
+lyrics: The landlord came to tell me
+lyrics: That my rent was going up
+lyrics: I said I'll pay what's honest
+lyrics: And I poured him a cup
+[section solo]
+bars: 12
+[section outro]
+bars: 4

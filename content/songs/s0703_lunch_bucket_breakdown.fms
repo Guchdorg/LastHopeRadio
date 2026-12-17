@@ -1,0 +1,45 @@
+# lunch bucket breakdown: batch T
+id: s0703_lunch_bucket_breakdown
+title: Lunch Bucket Breakdown
+artist: a116_the_bell_creek_boys
+year: 1962
+genre: bluegrass
+mood: upbeat, wry
+energy: 5
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, humor, friends
+vocal: group
+bpm: 132
+seed: 70049
+source: library
+style: traditional bluegrass, fast banjo, mandolin, fiddle, upright bass, high lonesome harmony vocals, early 1960s, lively breakdown
+form: intro verse chorus verse2 chorus solo chorus chorus chorus chorus outro
+# est 2:54
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Whistle blows at noon and we sit on a crate
+lyrics: Opening our buckets, got a ham on a plate
+lyrics: Coffee in the thermos, pickle in the jar
+lyrics: Fiddle in the corner, who needs a bar?
+[section chorus]
+bars: 8
+lyrics: Lunch bucket breakdown, lunch bucket breakdown
+lyrics: Banjo on the loading dock, fiddle in the town
+lyrics: Twenty minutes left, so we play it fast
+lyrics: Lunch bucket breakdown, and it won't last
+[section verse2]
+bars: 8
+lyrics: Old Pete on the mandolin, young Joe on the bass
+lyrics: Foreman taps his foot and a grin crosses his face
+lyrics: Sandwich in one hand and a bow in the other
+lyrics: Everybody's playing like they're all brothers
+[section solo]
+bars: 16
+[section outro]
+bars: 8

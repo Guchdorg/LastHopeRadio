@@ -1,0 +1,50 @@
+# boogie in a borrowed shirt: est 2:57
+id: s1109_boogie_in_a_borrowed_shirt
+title: Boogie in a Borrowed Shirt
+artist: a167_kerosene_saints
+year: 1973
+genre: classic_rock
+mood: upbeat, wry
+energy: 5
+tod: night
+weather: any
+season: summer
+phase: any
+themes: friends, humor, night
+vocal: group
+source: library
+bpm: 146
+style: early 70s boogie rock, fat bass, bluesy guitar, honky piano, raspy male vocal, early 1970s boogie rock, fat bass, bluesy guitar riff, honky piano, raspy shouted vocals, loose live feel
+seed: 74546
+form: intro verse chorus verse2 chorus bridge solo chorus chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Spilled my drink on my only good shirt
+lyrics: Buddy lent me his, and it hurt
+lyrics: Paisley collar and a button gone
+lyrics: But I'm dancing till the break of dawn
+[section chorus]
+bars: 8
+lyrics: Boogie in a borrowed shirt
+lyrics: Nothing to lose, nobody's hurt
+lyrics: Shake it loose, let the whole room work
+lyrics: Boogie in a borrowed shirt
+[section verse2 < verse]
+lyrics: Girl in the corner said it fit me fine
+lyrics: I said it's not mine, but I'll make it mine
+lyrics: Piano's pounding and the floor's alive
+lyrics: Somebody's grandpa did the jive
+[section bridge]
+bars: 8
+lyrics: Give it back on Monday, wash and fold
+lyrics: Say it's seen some stories, and it's not old
+lyrics: One more song and then we're done
+lyrics: Boogie till the morning, everybody run
+[section solo]
+bars: 44
+[section outro]
+bars: 4

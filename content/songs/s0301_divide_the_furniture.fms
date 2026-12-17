@@ -1,0 +1,47 @@
+# divide the furniture: est 3:03
+id: s0301_divide_the_furniture
+title: Divide the Furniture
+artist: a094_pale_antenna
+year: 1990
+genre: alt_rock
+mood: melancholy, defiant
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, loss
+vocal: group
+source: library
+bpm: 110
+style: dreamy alternative rock, shimmering guitars, soft drums, whispery female and male vocals, early 1990s alt rock, jangly clean guitar building to wall of distortion, driving bass, spare drums, flat tired male vocal, tension and release
+seed: 11248
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: You take the sofa, I'll take the chair
+lyrics: You take the lamp that I never could bear
+lyrics: We tape up the boxes and write names on the side
+lyrics: Nobody's crying, nobody tried
+[section chorus]
+bars: 8
+lyrics: Divide the furniture, divide the years
+lyrics: Divide the quiet, and divide the fears
+lyrics: Everything's even, and everything's fair
+lyrics: Except for the space where you used to be there
+[section verse2 < verse]
+lyrics: The table's got a ring from your favorite cup
+lyrics: Neither of us can wipe it up
+lyrics: We argue over the bookcase, not over the day
+lyrics: We both just want to be on our way
+[section bridge]
+bars: 8
+lyrics: I'll keep the dent in the wall
+lyrics: You keep the rest, that's all
+[section intro]
+bars: 8
+[section solo]
+bars: 20
+[section outro]
+bars: 8

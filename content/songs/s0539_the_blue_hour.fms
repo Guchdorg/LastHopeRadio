@@ -1,0 +1,50 @@
+# the blue hour: est 3:00 (180s)
+id: s0539_the_blue_hour
+title: The Blue Hour
+artist: a135_ellis_marchand
+year: 1980
+genre: jazz_lounge
+mood: peaceful, tender
+energy: 2
+tod: night, morning
+weather: any
+season: any
+phase: any
+themes: night, memory, hope
+vocal: m
+source: library
+bpm: 80
+style: modern jazz vocal, electric piano, soft saxophone, walking bass, light brushed drums, smoky male baritone, unhurried and romantic, late 70s production
+seed: 49941
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: There's an hour before the sunrise that has no name
+lyrics: Not night, not morning, it's neither and the same
+lyrics: The streets are rinsed in indigo, the birds hold breath
+lyrics: And the whole city rests like a house between two breaths
+[section chorus]
+bars: 8
+lyrics: The blue hour, the blue hour
+lyrics: When the sky is a secret and the dark has lost its power
+lyrics: The blue hour, the blue hour
+lyrics: I'd stay here forever, in this hush that's half a flower
+[section verse2]
+bars: 8
+lyrics: The paper truck is rolling, the milkman's on his way
+lyrics: The last bar's stacking stools at the end of the day
+lyrics: I walk with my hat in my hand, and my heart in my chest
+lyrics: And I think of the one who I loved best
+[section solo]
+bars: 4
+[section verse3]
+bars: 8
+lyrics: Soon the gold will pour in and the day will begin
+lyrics: And I'll be a man with a task, and a tie, and a grin
+lyrics: But for now I belong to the in-between hush
+lyrics: And I'll hold it till the sky begins to blush
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# dial tone apology: batch B02
+id: s1167_dial_tone_apology
+title: Dial Tone Apology
+artist: a189_nina_kowalczyk
+year: 1992
+genre: alt_rock
+mood: defiant, tense
+energy: 5
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, night
+vocal: f
+source: library
+bpm: 128
+style: angular alt rock, abrasive guitar, tight drums, snarling female vocal, raw dry recording, loud and jagged, early 1990s
+seed: 96169
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I called you up to say I'm sorry
+lyrics: Then I hung up when you said hi
+lyrics: Eleven times in a row
+lyrics: And a lot of lies
+[section chorus]
+bars: 8
+lyrics: It's a dial tone apology
+lyrics: Loud and long and flat
+lyrics: It's a dial tone apology
+lyrics: Take it, that's all I have
+[section verse2 < verse]
+lyrics: Redial goes nowhere tonight
+lyrics: The cord is tangled tight
+lyrics: I'm yelling at a hum
+lyrics: And it's all right tonight
+[section solo]
+bars: 44
+[section outro]
+bars: 4

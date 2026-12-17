@@ -1,0 +1,44 @@
+# four cups before noon: batch B02
+id: s1178_four_cups_before_noon
+title: Four Cups Before Noon
+artist: a201_plastic_meridian
+year: 1983
+genre: new_wave
+mood: upbeat, wry
+energy: 5
+tod: morning
+weather: any
+season: any
+phase: any
+themes: humor, work
+vocal: group
+source: library
+bpm: 140
+style: new wave pop, angular guitar, buzzing synth, electronic drums, nasal male vocal, jittery energy, fast and twitchy, early 1980s
+seed: 96246
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:51
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Alarm goes off, I jump
+lyrics: Coffee in a pot
+lyrics: Cup one, I'm awake
+lyrics: Cup two, I'm hot
+[section chorus]
+bars: 8
+lyrics: Four cups before noon
+lyrics: Shaking like a spoon
+lyrics: Four cups before noon
+lyrics: Out of tune
+[section verse2 < verse]
+lyrics: Cup three, I can see time
+lyrics: Cup four, I'm in a rhyme
+lyrics: Heart rate on a drum
+lyrics: Look out, here I come
+[section solo]
+bars: 52
+[section outro]
+bars: 4

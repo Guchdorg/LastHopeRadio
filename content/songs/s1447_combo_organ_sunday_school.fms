@@ -1,0 +1,48 @@
+# combo organ sunday school: batch B09
+id: s1447_combo_organ_sunday_school
+title: Combo Organ Sunday School
+artist: a035_the_ohio_fuse
+year: 1970
+genre: classic_rock
+mood: upbeat, hopeful
+energy: 4
+tod: morning
+weather: any
+season: spring
+phase: any
+themes: friends, memory, small_town
+vocal: group
+source: library
+bpm: 128
+style: late-sixties rock, jangly guitar, combo organ, driving drums, sunny group harmonies
+seed: 54042
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Learned my chords on a church pew
+lyrics: Hymnal propped against my knee
+lyrics: Organ pumping something holy
+lyrics: Sneaking in a rock and roll melody
+[section chorus]
+bars: 8
+lyrics: Combo organ, Sunday school
+lyrics: Hallelujah, break the rule
+lyrics: Pass the plate and pass the groove
+lyrics: Combo organ, make it move
+[section verse2 < verse]
+lyrics: Reverend tapped his shoe in time
+lyrics: Ladies fanned and rolled their eyes
+lyrics: The janitor was grinning wide
+lyrics: Nobody said it was a surprise
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Four of us in matching shirts
+lyrics: Singing loud for all we're worth
+[section outro]
+bars: 8

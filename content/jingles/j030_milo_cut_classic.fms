@@ -1,0 +1,17 @@
+id: j030_milo_cut_classic
+title: Milo Edit (Classic)
+genre: soft_rock
+style: polished 1980s adult contemporary radio station ID jingle, big stacked mixed vocal group in tight harmony, bright brass hits, shimmering electric piano, punchy drums, professional jingle package, station ID (Milo\'s tape edit: the old Hometown jingle cut down, then Milo\'s own voice)
+bpm: 112
+seed: 201
+phase: any
+subtitle: Last Hope Radio, 100.4
+pick: j030_milo_cut_classic.flac 0.00-3.36 raw
+form: intro tag
+
+[section intro]
+bars: 1
+[section tag]
+bars: 3
+lyrics: One hundred point four,
+lyrics: Last Hope Radio!

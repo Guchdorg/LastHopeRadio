@@ -1,0 +1,44 @@
+# let her go slow: batch Y
+id: s0886_let_her_go_slow
+title: Let Her Go Slow
+artist: a080_curtis_hightower
+year: 1978
+genre: soul_rnb
+mood: tender, hopeful
+energy: 1
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, loss
+vocal: m
+bpm: 66
+style: funky soul, wah guitar, clavinet, tight drums, falsetto and growl male vocals, 1970s smooth soul ballad, warm electric piano, mellow bass, soft strings, tender male vocal, slow and intimate
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:23
+source: library
+seed: 82310
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: If she has to leave, let her go slow
+lyrics: Let the screen door close real gentle
+lyrics: Let the morning give her some light
+lyrics: Let the road be kind and sentimental
+[section chorus]
+bars: 8
+lyrics: Let her go slow, let her go slow
+lyrics: Don't make it harder than it has to be
+lyrics: Let her go slow, let her go slow
+lyrics: Wave from the porch so she can see
+[section verse2 < verse]
+lyrics: I'll keep the kettle warm for years
+lyrics: Keep the lamplight in the hall
+lyrics: She was the whole of my small world
+lyrics: And it's all I have after all
+[section solo]
+bars: 8
+[section outro]
+bars: 4

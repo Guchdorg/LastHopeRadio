@@ -1,0 +1,55 @@
+# welder's moon: batch B11
+id: s1530_welder_s_moon
+title: Welder's Moon
+artist: a036_cobalt_mercy
+year: 1985
+genre: classic_rock
+mood: defiant, tense
+energy: 5
+tod: night
+weather: clear
+season: any
+phase: any
+themes: work, night, freedom
+vocal: group
+bpm: 144
+style: hard rock, twin guitar harmonies, pounding drums, high soaring male vocal, mid-1980s, galloping and loud
+form: intro verse chorus verse2 chorus bridge solo verse3 chorus outro
+# est 2:53
+source: library
+seed: 71890
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sparks fly up like a thousand stars
+lyrics: Steel and heat and a pair of scars
+lyrics: Midnight shift at the shipyard wall
+lyrics: Mask on tight and standing tall
+[section chorus]
+bars: 8
+lyrics: Welder's moon, shining down
+lyrics: Welder's moon, over the town
+lyrics: Burn it bright, burn it clean
+lyrics: Welder's moon, the wildest scene
+[section verse2 < verse]
+lyrics: Hands know best what the head forgets
+lyrics: Pay stub folded, no regrets
+lyrics: Lunch box rattles when the whistle blows
+lyrics: Every weld is a promise that holds
+[section bridge]
+bars: 8
+lyrics: Hold the line when the metal screams
+lyrics: Build the thing that holds the dreams
+lyrics: Welder's moon, don't let me fall
+lyrics: I'm the one who's holding it all
+[section verse3 < verse]
+lyrics: Dawn comes up on a rusted hull
+lyrics: Coffee steam and a seagull
+lyrics: The whistle sounds and I hang my hood
+lyrics: Welder's moon, you did me good
+[section solo]
+bars: 40
+[section outro]
+bars: 4

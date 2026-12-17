@@ -1,0 +1,50 @@
+# foreman's ledger: est 3:12
+id: s0201_foreman_s_ledger
+title: Foreman's Ledger
+artist: a057_eli_montrose
+year: 1977
+genre: folk
+mood: melancholy, defiant
+energy: 2
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, loss, small_town
+vocal: m
+bpm: 80
+style: 1970s Appalachian folk ballad, fingerpicked acoustic guitar, mournful fiddle, sparse upright bass, rough honest male vocal
+seed: 18418
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The foreman kept a ledger with a number for each man
+lyrics: who went down to the seam when the shift began
+lyrics: and at night he wrote it down with a shaking hand
+lyrics: who came back up, who didn't, in the land
+[section chorus]
+bars: 8
+lyrics: Count them in, count them out
+lyrics: that's the only prayer I've got, no doubt
+lyrics: every name's a line in a book of coal
+lyrics: and I'll read them aloud, every soul
+[section verse2]
+bars: 8
+lyrics: There was Eddie from the holler and a Murphy from the west
+lyrics: and a boy named Johnny Calloway who needed rest
+lyrics: the whistle blew at three and the whole town stood
+lyrics: and the foreman held his book the way a preacher would
+[section solo]
+bars: 8
+[section verse3]
+bars: 8
+lyrics: Now the mine is shuttered and the foreman's in the ground
+lyrics: but his ledger's in the courthouse, to be found
+lyrics: by a girl who traced her granddad down the page
+lyrics: and she says his name out loud, and then again
+[section outro]
+bars: 4

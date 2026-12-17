@@ -1,0 +1,26 @@
+{
+ "_doc": "Breeze TTS 2 Voice Direction for Hal Whitaker (voice=hal clips). Lookup: arc:step > arc > category > default.",
+ "default": "A seasoned, smooth radio announcer, warm and unhurried, with a smile in his voice. Polished and reassuring.",
+ "category": {
+  "station_id": "Polished and proud, a veteran announcer giving the station ID, warm and smooth.",
+  "greeting": "Warm and welcoming, a beloved local host greeting his listeners, relaxed and friendly.",
+  "weather": "Cheerful and conversational, a small-town radio host reading the weather.",
+  "bulletin": "Calm, steady and reassuring, a veteran announcer reading an official county statement on the air.",
+  "intro": "Warm, relaxed and smooth, a beloved morning host introducing a record with a smile.",
+  "backsell": "Easygoing and content, a veteran host coming out of a record he enjoyed.",
+  "banter": "Folksy and good-humored, chatting with his neighbors, gentle dad-joke charm.",
+  "tip": "Kind and steady, neighborly advice from a trusted voice, unhurried."
+ },
+ "arc": {
+  "hal1": "A veteran radio host on a long, strange day, staying smooth and reassuring for his listeners while things get worse.",
+  "hal2": "Worn out after almost no sleep, still warm and professional, steadier than he feels."
+ },
+ "arc_step": {
+  "hal1:1": "Bright and professional, a polished morning host signing on, with a small note of concern underneath.",
+  "hal1:7": "Tired after a very long shift, still kind and composed, a little quieter.",
+  "hal1:8": "Tired and reflective late in the evening, gentle and composed.",
+  "hal1:9": "Tired and a little hoarse, a professional keeping his composure late at night.",
+  "hal1:10": "Tired and a little hoarse, a professional keeping his composure late at night after a very long shift.",
+  "hal2:4": "Distracted and urgent but trying to stay calm on the air, glancing out the window, speaking a little quickly."
+ }
+}

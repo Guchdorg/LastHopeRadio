@@ -1,0 +1,48 @@
+# churning day: batch B12
+id: s1562_churning_day
+title: Churning Day
+artist: a024_ora_mae_kincaid
+year: 1964
+genre: country
+mood: peaceful, tender
+energy: 2
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: home, family, memory
+vocal: f
+source: library
+bpm: 96
+style: mountain country, acoustic guitar, fiddle, plain unadorned female voice, gentle waltz-like sway, 1960s, sparse
+seed: 69615
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:50
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mama tied her apron at the break of day
+lyrics: Set the crock beside the kitchen door
+lyrics: The dasher went up and the dasher went down
+lyrics: Till the cream forgot it was cream
+[section chorus]
+bars: 8
+lyrics: Churning day, churning day
+lyrics: Wrists get tired but the butter will come
+lyrics: Churning day, hush and wait
+lyrics: Sing it slow and it's soon done
+[section verse2 < verse]
+lyrics: We children took our turns on the stool
+lyrics: Counting every stroke out loud
+lyrics: Granddad said it never comes if you watch
+lyrics: So we looked at the hills instead
+[section bridge]
+bars: 8
+lyrics: Then a yellow lump turned over in the cream
+lyrics: And Mama laughed like it was Christmas
+[section solo]
+bars: 12
+[section outro]
+bars: 4

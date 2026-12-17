@@ -1,0 +1,43 @@
+# cider press song: batch Q
+id: s0557_cider_press_song
+title: Cider Press Song
+artist: a056_sparrow_hill_singers
+year: 1965
+genre: folk
+mood: upbeat, hopeful
+energy: 3
+tod: day
+weather: clear
+season: fall
+phase: any
+themes: work, friends, nature
+vocal: group
+bpm: 108
+seed: 43911
+source: library
+style: traditional folk harmony, acoustic guitar, banjo, upright bass, unison group vocals, easy walking tempo, 1960s
+form: intro verse chorus verse2 chorus chorus outro
+# est 2:57
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Bring the bushels to the barn, bring the apples red and gold
+lyrics: Crank the wheel, the juice runs sweet and cold
+lyrics: Neighbors lined along the fence with jugs of every kind
+lyrics: Sticky hands and laughing, leave the worries all behind
+[section chorus]
+bars: 16
+lyrics: Turn the press, turn the press
+lyrics: Sweet cider running down
+lyrics: Turn the press, turn the press
+lyrics: Best day in the town
+[section verse2]
+bars: 8
+lyrics: Yellow jackets in the pulp, a dog beneath the wheel
+lyrics: Granny with her tasting cup, she's sure it's a good deal
+lyrics: Children chase the cider flies and fill their pockets full
+lyrics: Evening sun is slanting low, a golden kind of pull
+[section outro]
+bars: 8

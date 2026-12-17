@@ -1,0 +1,48 @@
+# pawnshop guitar: est 2:52 (172s)
+id: s0041_pawnshop_guitar
+title: Pawnshop Guitar
+artist: a026_johnny_vandergriff
+year: 1974
+genre: classic_rock
+mood: wry, hopeful
+energy: 3
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: memory, work
+vocal: m
+source: library
+bpm: 100
+style: blues-based hard rock, fuzzy guitar riffs, thumping bass, big drums, wailing male vocal, mid-tempo groove, screaming blues solo, early 1970s production
+seed: 4103
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section verse]
+bars: 8
+lyrics: Saw it in the window next to a wedding ring
+lyrics: Cracked up the neck and one string missing, but it rang
+lyrics: Forty bucks of paper route and a Saturday of shame
+lyrics: Owner just looked at me and didn't ask my name
+[section verse2 < verse]
+lyrics: Took it home on the bus with my knees against the case
+lyrics: Played the same three chords till they showed up on my face
+lyrics: Daddy said it's noise, Mama said it's mine
+lyrics: Fourteen years of Sundays I'd been waiting for a sign
+[section verse3 < verse]
+lyrics: Now the hall is full of strangers and the amps stand tall
+lyrics: I got a whole road crew and I got no use at all
+lyrics: For the shiny one they gave me, so I play the one I got
+lyrics: The cracked-up one from the window that the world forgot
+[section chorus]
+bars: 8
+lyrics: Oh, pawnshop guitar, you were waiting for me
+lyrics: Out of tune and out of luck, now you set me free
+lyrics: Every scar on your face is a song I can play
+lyrics: Pawnshop guitar, I'm never giving you away
+[section solo]
+bars: 16
+[section intro]
+bars: 4
+[section outro]
+bars: 4

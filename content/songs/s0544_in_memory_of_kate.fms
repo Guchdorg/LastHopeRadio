@@ -1,0 +1,49 @@
+# in memory of kate: a tape left in the Trading Post coffee can. Tribute to Kate and Baldspot.
+# est 2:57
+id: s0544_in_memory_of_kate
+title: In Memory of Kate
+artist: a151_bs
+year: 1993
+genre: folk
+mood: melancholy, tender
+energy: 1
+tod: evening, night
+weather: any
+season: any
+phase: months
+themes: loss, love, memory
+vocal: m
+source: tape
+bpm: 76
+style: lo-fi home cassette recording, 1993, one fingerpicked acoustic guitar, tired gentle male vocal close to the microphone, soft room hiss, slow and grieving, no drums
+seed: 1993
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I set your leg with a broom handle and tape
+lyrics: you laughed at my hands, how they would not keep still
+lyrics: I counted the cans on the shelf every night
+lyrics: and told you we had more than we did
+[section chorus]
+bars: 8
+lyrics: Kate, I went out for you, every morning, every day
+lyrics: past the fences and the quiet and the dead along the way
+lyrics: I came home with what I carried, and I always came to stay
+lyrics: Kate, I went out for you
+[section verse2]
+bars: 8
+lyrics: You read me the labels on bottles I brought
+lyrics: like a teacher grading the work of a fool
+lyrics: the house in Muldraugh was creaking and cold
+lyrics: but you said it was warm when I was in the room
+[section bridge]
+bars: 8
+lyrics: They say a man is only what he carries
+lyrics: I carried water, I carried you up the stairs
+lyrics: now the stairs are all that's left to carry
+lyrics: and I climb them like you're still up there
+[section outro]
+bars: 4

@@ -1,0 +1,18 @@
+id: j018_hometown_weather
+title: Hometown Weather
+genre: pop80s
+style: bright radio station weather jingle, cheerful stacked vocal group, sparkling synth arpeggio, brass hits, professional jingle package, station ID
+bpm: 120
+seed: 206
+phase: any
+era: hometown
+subtitle: Hometown 100.4
+pick: j018_hometown_weather.flac 5.70-14.10
+form: intro tag
+
+[section intro]
+bars: 1
+[section tag]
+bars: 3
+lyrics: Hometown weather,
+lyrics: one hundred point four

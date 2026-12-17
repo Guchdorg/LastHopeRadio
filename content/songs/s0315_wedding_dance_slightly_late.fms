@@ -1,0 +1,30 @@
+# wedding dance, slightly late: est 2:45
+id: s0315_wedding_dance_slightly_late
+title: Wedding Dance, Slightly Late
+artist: a141_sandra_whitlock
+year: 1991
+genre: instrumental
+mood: tender, upbeat
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love
+vocal: none
+source: library
+bpm: 96
+meter: 3
+style: solo piano instrumental, gentle melodic piano, light reverb, no drums, peaceful and reflective, early 1990s instrumental waltz, lyrical piano melody, warm string pad, soft acoustic guitar, brushed drums, gentle and joyful, no vocals
+seed: 11766
+form: intro theme theme2 bridge theme outro
+
+[section intro]
+bars: 4
+[section theme]
+bars: 28
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# snow on the tobacco barn: batch B05
+id: s1272_snow_on_the_tobacco_barn
+title: Snow on the Tobacco Barn
+artist: a156_rufus_tackett
+year: 1990
+genre: country
+mood: melancholy, tender
+energy: 2
+tod: evening
+weather: snow
+season: winter
+phase: any
+themes: family, memory, home
+vocal: m
+source: library
+bpm: 76
+style: neo-traditional country ballad, fiddle, acoustic guitar, soft steel, slow shuffling drums, gravelly male vocal, winter dusk feel
+seed: 70122
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:09
+
+[section verse]
+bars: 8
+lyrics: Granddad hung the leaf in August
+lyrics: Tied it tight to the poplar beams
+lyrics: He'd stand there, sniffing the sweet air
+lyrics: Like a man who'd earned his dreams
+[section chorus]
+bars: 8
+lyrics: Snow on the tobacco barn
+lyrics: Quiet on the ridge tonight
+lyrics: Snow on the tobacco barn
+lyrics: And somebody left on a lantern light
+[section verse2 < verse]
+lyrics: Now the beams are gray and leaning
+lyrics: Swallows own the rafter tops
+lyrics: But I come up here when it's falling
+lyrics: And I hear the old man's boots stop
+[section bridge]
+bars: 8
+lyrics: All that sweat, all those summers
+lyrics: Gone to smoke and a worn-out hand
+lyrics: He never once said he was proud of me
+lyrics: But he left me all this land
+[section intro]
+bars: 4
+[section solo]
+bars: 4
+[section outro]
+bars: 4

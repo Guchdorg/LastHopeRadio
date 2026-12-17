@@ -1,0 +1,49 @@
+# night nurse walking home: batch T
+id: s0689_night_nurse_walking_home
+title: Night Nurse Walking Home
+artist: a084_toni_rae_pickett
+year: 1990
+genre: soul_rnb
+mood: tender, peaceful
+energy: 2
+tod: morning
+weather: any
+season: any
+phase: any
+themes: night, work, hope
+vocal: f
+bpm: 88
+seed: 70035
+source: library
+style: contemporary rhythm and blues, synth bass, programmed beat, lush keys, smooth female vocal, 1990 production, quiet dawn groove
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:54
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Seven a.m. and the streetlights fade
+lyrics: Paper cup of coffee and the shoes I've worn
+lyrics: Twelve hours on my feet and I'm walking through the dawn
+lyrics: Birds are in the gutter and the sky is turning gold
+[section chorus]
+bars: 8
+lyrics: Night nurse walking home, night nurse walking home
+lyrics: Everybody's sleeping and I'm walking all alone
+lyrics: I held a hand, I closed an eye
+lyrics: Night nurse walking home beneath the morning sky
+[section verse2]
+bars: 8
+lyrics: Bakery is open and the bread smells sweet
+lyrics: Newspaper man's setting up his street
+lyrics: Hospital behind me with the lights still on
+lyrics: I'll carry what I carried till the day is gone
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Hush now, let the quiet come
+lyrics: All the work is done
+[section outro]
+bars: 4

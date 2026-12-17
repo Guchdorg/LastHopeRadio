@@ -1,0 +1,50 @@
+# slide down to louisville: batch B10
+id: s1487_slide_down_to_louisville
+title: Slide Down to Louisville
+artist: a034_lena_strickland
+year: 1979
+genre: classic_rock
+mood: tense, tender
+energy: 3
+tod: evening
+weather: rain
+season: fall
+phase: any
+themes: love, road
+vocal: f
+source: library
+bpm: 100
+style: 1970s bluesy rock, slide guitar, organ, tight drums, powerful raspy female vocal, steady mid-tempo groove
+seed: 76439
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rain on the windshield, wipers slow
+lyrics: Radio fading in and out
+lyrics: Got your last words on my mind
+lyrics: And a hundred miles to figure out
+[section chorus]
+bars: 8
+lyrics: Slide down to Louisville
+lyrics: Where the river bends in two
+lyrics: Slide down to Louisville
+lyrics: I'm coming back to you
+[section verse2 < verse]
+lyrics: Passed a diner with a flickering sign
+lyrics: Bought a coffee, left a dime
+lyrics: The waitress said, honey, you look lost
+lyrics: I said, I've just lost the time
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Maybe you've moved on and gone
+lyrics: Maybe the porch light's dark
+lyrics: But I've got to see it myself
+lyrics: Before I lose my heart
+[section outro]
+bars: 8

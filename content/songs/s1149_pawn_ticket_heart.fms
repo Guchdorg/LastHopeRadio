@@ -1,0 +1,44 @@
+# pawn ticket heart: batch B02
+id: s1149_pawn_ticket_heart
+title: Pawn Ticket Heart
+artist: a160_shady_grove_gamblers
+year: 1986
+genre: country
+mood: wry, defiant
+energy: 5
+tod: night
+weather: any
+season: any
+phase: any
+themes: humor, loss, night
+vocal: group
+source: library
+bpm: 128
+style: 1980s honky-tonk country rock, boogie piano, twin guitars, driving shuffle, rough group vocals, barroom stomp
+seed: 96043
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hocked my watch for a bottle
+lyrics: Hocked my boots for a ride
+lyrics: Hocked my heart to a woman
+lyrics: Who never came inside
+[section chorus]
+bars: 8
+lyrics: I got a pawn ticket heart
+lyrics: Pawn ticket heart
+lyrics: Somebody's holding it behind the glass
+lyrics: Pawn ticket heart
+[section verse2 < verse]
+lyrics: Man at the counter says
+lyrics: Ten more days to claim
+lyrics: Fifteen dollars, plus the interest
+lyrics: And she knows my name
+[section solo]
+bars: 44
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# the four o'clock gate: est 3:00 (180s)
+id: s0506_the_four_o_clock_gate
+title: The Four O'Clock Gate
+artist: a027_tin_cathedral
+year: 1975
+genre: classic_rock
+mood: melancholy, tense
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, memory, hope
+vocal: m
+source: library
+bpm: 96
+style: progressive rock, soaring electric guitar, choir-like keyboards, shifting drums, dramatic male vocal, dreamlike and building, 1970s concept album feel
+seed: 49908
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: In the hour before the birds, there's a gate in the wall
+lyrics: Made of hinges and hush and no one's name at all
+lyrics: Everyone who sleeps has stood before that door
+lyrics: Every dream that ever ended came back once more
+[section chorus]
+bars: 8
+lyrics: Walk through the four o'clock gate
+lyrics: Where yesterday and tomorrow wait
+lyrics: Nobody's early, nobody's late
+lyrics: Walk through the four o'clock gate
+[section verse2]
+bars: 8
+lyrics: There's a man with a lantern who counts the ones who pass
+lyrics: He writes down the dreamers in a book made of glass
+lyrics: And I asked him what the price was to see the other side
+lyrics: He said, Just the sleep you're keeping, the sleep you hide
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: And the clocks all stop together
+lyrics: And the dark grows soft as feather
+lyrics: And you do not wonder whether
+lyrics: You have ever been awake
+[section outro]
+bars: 8

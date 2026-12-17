@@ -1,0 +1,54 @@
+# we been through worse: batch O
+# est 3:12
+id: s0478_we_been_through_worse
+title: We Been Through Worse
+artist: a085_lamar_and_denise_pryor
+year: 1986
+genre: soul_rnb
+mood: tender, defiant
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, family, hope
+vocal: duet
+source: library
+bpm: 70
+seed: 45425
+style: soul duet ballad, warm electric piano, soft strings, slow drums, intertwined male and female vocals, 1980s, intimate and steady
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: Remember the winter that the furnace quit
+lyrics: We wore our coats to bed and laughed about it
+lyrics: Remember the day that the check bounced twice
+lyrics: We ate cold cereal and said it was nice
+
+[section chorus]
+bars: 8
+lyrics: We been through worse than this
+lyrics: We been through worse than this
+lyrics: Hold my hand, I'll hold yours back
+lyrics: We been through worse than this
+
+[section verse2]
+bars: 8
+lyrics: There's a diagnosis on the table and a question in your eyes
+lyrics: I don't have the answers, but I'll never tell you lies
+lyrics: Whatever's in the morning, we will meet it side by side
+lyrics: We been through worse, my love, and we're still here
+
+[section bridge]
+bars: 8
+lyrics: I'm not going nowhere
+lyrics: You're not going nowhere
+lyrics: Hold on to me, I'll hold on to you
+lyrics: We been through worse than this
+
+[section outro]
+bars: 4

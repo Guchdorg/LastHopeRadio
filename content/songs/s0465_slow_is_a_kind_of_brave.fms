@@ -1,0 +1,57 @@
+# slow is a kind of brave: batch O
+# est 3:16
+id: s0465_slow_is_a_kind_of_brave
+title: Slow Is a Kind of Brave
+artist: a043_paul_delacroix
+year: 1980
+genre: soft_rock
+mood: tender, hopeful
+energy: 2
+tod: morning
+weather: any
+season: any
+phase: any
+themes: hope, family, memory
+vocal: m
+source: library
+bpm: 78
+seed: 45412
+style: mellow soft rock, electric piano, soft saxophone, brushed drums, smooth male vocal, late 1970s, slow warm ballad
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: The doctor said "Rest" and I laughed at the word
+lyrics: Like I know what it is, like it's something I've heard
+lyrics: Now I walk to the mailbox and I stop halfway
+lyrics: And I call it a victory, and I call it a day
+
+[section chorus]
+bars: 8
+lyrics: Slow is a kind of brave
+lyrics: Slow is the pace of the waves
+lyrics: You don't have to run to be moving ahead
+lyrics: Slow is a kind of brave
+
+[section verse2]
+bars: 8
+lyrics: My daughter holds my elbow like I held hers
+lyrics: When she learned to walk across the floor
+lyrics: Funny how the circle comes around again
+lyrics: And the one who taught you steps is leaning on your arm
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: Every little step is a mountain now
+lyrics: Every little breath is a prayer
+lyrics: But I'm here, and the morning is warm
+lyrics: And somebody's holding me there
+
+[section outro]
+bars: 4

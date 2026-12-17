@@ -1,0 +1,50 @@
+# lantern down the hollow: batch B05
+id: s1301_lantern_down_the_hollow
+title: Lantern Down the Hollow
+artist: a202_slate_creek_boys
+year: 1962
+genre: bluegrass
+mood: hopeful, tender
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: home, family, nature
+vocal: group
+source: library
+bpm: 132
+style: traditional bluegrass, fast banjo, fiddle, flat-pick guitar, upright bass, high lonesome male harmony, 1960s mono feel
+seed: 71195
+form: intro verse chorus verse2 chorus solo bridge chorus chorus chorus outro
+# est 2:54
+
+[section verse]
+bars: 8
+lyrics: Sun drops down behind the ridge
+lyrics: Fireflies take the air
+lyrics: Mama's got the supper on
+lyrics: I can smell it from here
+[section chorus]
+bars: 8
+lyrics: Lantern down the hollow
+lyrics: Swinging in my hand
+lyrics: Lantern down the hollow
+lyrics: Leading me to land
+[section verse2 < verse]
+lyrics: Whippoorwill is calling
+lyrics: Creek is running slow
+lyrics: Every step I take is home
+lyrics: Every step I know
+[section bridge]
+bars: 8
+lyrics: Lord, I'll be there
+lyrics: Before the light is gone
+lyrics: Lord, I'll be there
+lyrics: And the fiddle plays along
+[section intro]
+bars: 4
+[section solo]
+bars: 24
+[section outro]
+bars: 4

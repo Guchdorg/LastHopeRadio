@@ -1,0 +1,47 @@
+# iron road: pilot song (rendered in FourierMusic)
+id: s0001_iron_road
+title: Iron Road
+artist: a001_rust_county_line
+year: 1987
+genre: classic_rock
+mood: defiant, upbeat
+energy: 5
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: road, freedom
+vocal: m
+source: library
+bpm: 140
+style: hard rock, heavy distorted electric guitars, driving drums, powerful gritty male vocal, anthemic shout-along chorus, screaming guitar solo
+seed: 33
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Engine roaring on a midnight road
+lyrics: carrying a heart as heavy as a load
+lyrics: broken mirrors and a burning sky
+lyrics: I ain't looking back, I ain't asking why
+[section verse2 < verse]
+lyrics: Neon motels and a whiskey rain
+lyrics: every scar I carry got a story and a name
+lyrics: fists against the wind and the devil on my tail
+lyrics: gonna ride this storm till the engines fail
+[section chorus]
+bars: 8
+lyrics: Ride the iron road, let the thunder roll
+lyrics: every mile I take is a fire in my soul
+lyrics: can't slow me down, can't hold me back
+lyrics: I'm a runaway train on a one-way track
+[section solo]
+bars: 8
+[section bridge]
+bars: 4
+lyrics: When the night comes down and the lights go out
+lyrics: I'll be screaming at the sky, I'll be shouting loud
+[section outro]
+bars: 4

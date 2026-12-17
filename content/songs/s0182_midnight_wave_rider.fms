@@ -1,0 +1,29 @@
+# midnight wave rider: est 2:52
+id: s0182_midnight_wave_rider
+title: Midnight Wave Rider
+artist: a142_the_reverb_rangers
+year: 1964
+genre: instrumental
+mood: upbeat, tense
+energy: 5
+tod: night, evening
+weather: any
+season: summer
+phase: any
+themes: freedom, night
+vocal: none
+source: library
+bpm: 156
+style: 1960s surf guitar instrumental, twangy drenched reverb lead, driving fast drums, pounding bass, bright and fast, crashing wave energy, no vocals
+seed: 18238
+form: intro theme theme2 bridge theme outro
+
+[section intro]
+bars: 4
+[section theme]
+bars: 32
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

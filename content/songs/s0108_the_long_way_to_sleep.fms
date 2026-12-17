@@ -1,0 +1,51 @@
+# the long way to sleep: batch C song
+id: s0108_the_long_way_to_sleep
+title: The Long Way to Sleep
+artist: a129_lazlo_kerr
+year: 1987
+genre: new_wave
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, memory, hope
+vocal: m
+source: library
+bpm: 84
+style: dark atmospheric new wave, slow synth bass, soft tight drums, chorused guitar, intimate dramatic baritone vocal, 1987 production, insomniac and hushed
+seed: 10801
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:51
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I turn the pillow to the cool side
+lyrics: I count the cracks in the ceiling
+lyrics: the neighbor's light is on across the way
+lyrics: and somehow that's a feeling
+[section chorus]
+bars: 8
+lyrics: It's a long way to sleep
+lyrics: the road is dark and deep
+lyrics: but somebody's keeping the lamp lit
+lyrics: and I won't let it go
+[section verse2]
+bars: 8
+lyrics: The refrigerator hums its tune
+lyrics: a dog is barking, far
+lyrics: I've got a window and a chair
+lyrics: and a sky that has a star
+[section solo]
+bars: 4
+[section bridge]
+bars: 8
+lyrics: When the morning comes at last
+lyrics: I'll stand up in the gray
+lyrics: and say I've made it through the night
+lyrics: one more time today
+[section outro]
+bars: 4

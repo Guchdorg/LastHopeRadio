@@ -1,0 +1,47 @@
+# saturday matinee girl: est 2:54 (174s)
+id: s0052_saturday_matinee_girl
+title: Saturday Matinee Girl
+artist: a035_the_ohio_fuse
+year: 1969
+genre: classic_rock
+mood: upbeat, tender
+energy: 4
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: love, small_town
+vocal: group
+source: library
+bpm: 132
+style: late-sixties rock, jangly guitar, combo organ, driving drums, harmonized group vocals, bright catchy chorus, tambourine, 1960s stereo sound
+seed: 4206
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Quarter in my pocket and a dime for the show
+lyrics: Sat in the third row, saw you glow
+lyrics: Popcorn on your sleeve and a laugh like a bell
+lyrics: Never saw the picture, but I knew you well
+[section verse2 < verse]
+lyrics: Next week I got there an hour too soon
+lyrics: Watched you in the lobby by the old balloon
+lyrics: Handed you a ticket with a trembling hand
+lyrics: Never said a word, but you understand
+[section chorus]
+bars: 8
+lyrics: Saturday matinee girl, you light up the aisle
+lyrics: Saturday matinee girl, save me a seat for a while
+lyrics: Sitting in the dark with the stars on the screen
+lyrics: Saturday matinee girl, you're the best I've seen
+[section bridge]
+bars: 4
+lyrics: Oh, when the credits roll, don't go
+lyrics: There's a lot I want you to know
+[section solo]
+bars: 44
+[section intro]
+bars: 4
+[section outro]
+bars: 4

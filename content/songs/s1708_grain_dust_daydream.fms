@@ -1,0 +1,50 @@
+# grain dust daydream: batch B15
+id: s1708_grain_dust_daydream
+title: Grain Dust Daydream
+artist: a187_gristmill
+year: 1991
+genre: alt_rock
+mood: melancholy, peaceful
+energy: 3
+tod: morning
+weather: fog
+season: fall
+phase: any
+themes: small_town, work
+vocal: group
+bpm: 112
+style: moody early 90s alt-rock, chiming guitars, steady bass, mid-tempo drums, hazy group vocals, wistful
+seed: 51956
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:08
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Silo shadow on the road
+lyrics: Fog is lifting off the field
+lyrics: Truck is waiting, tank is low
+lyrics: Everyone I know has healed
+[section chorus]
+bars: 8
+lyrics: Grain dust daydream, drifting slow
+lyrics: Grain dust daydream, where I go
+lyrics: Gold on the windshield, gold on my hands
+lyrics: Grain dust daydream, over the land
+[section verse2 < verse]
+lyrics: Elevator hums at dawn
+lyrics: Scale house window glows
+lyrics: My dad was here before the sun
+lyrics: Counting what he owes
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Float away, float away
+lyrics: On the dusty air
+lyrics: Float away, float away
+lyrics: Nothing's waiting there
+[section outro]
+bars: 4

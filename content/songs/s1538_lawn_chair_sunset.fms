@@ -1,0 +1,49 @@
+# lawn chair sunset: batch B11
+id: s1538_lawn_chair_sunset
+title: Lawn Chair Sunset
+artist: a051_maple_street_social
+year: 1991
+genre: soft_rock
+mood: upbeat, peaceful
+energy: 3
+tod: evening
+weather: hot
+season: summer
+phase: any
+themes: friends, home, small_town
+vocal: group
+bpm: 100
+style: bright soft rock, acoustic guitar, piano, light percussion, warm group harmonies, early 1990s
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:02
+source: library
+seed: 71994
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Dragged the lawn chairs out to the curb
+lyrics: Neighbors came with iced tea and herbs
+lyrics: Hose still dripping on the dusty grass
+lyrics: Kids run by, laughing as they pass
+[section chorus]
+bars: 8
+lyrics: Lawn chair sunset, everybody's here
+lyrics: Lawn chair sunset, summer's near
+lyrics: Nowhere special, nothing planned
+lyrics: Just a street and a friendly band
+[section verse2 < verse]
+lyrics: Mister Dunlap brought his radio
+lyrics: Played the ball game soft and low
+lyrics: Someone's grill sent smoke up high
+lyrics: Orange clouds in a cotton sky
+[section verse3 < verse]
+lyrics: When the moths come and the light's dim
+lyrics: We fold up chairs, but we linger in
+lyrics: Said goodnight three times on the walk
+lyrics: Neighbors' voices, easy talk
+[section solo]
+bars: 20
+[section outro]
+bars: 4

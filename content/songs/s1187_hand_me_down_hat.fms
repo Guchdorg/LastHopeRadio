@@ -1,0 +1,50 @@
+# hand me down hat: batch B03
+id: s1187_hand_me_down_hat
+title: Hand-Me-Down Hat
+artist: a156_rufus_tackett
+year: 1991
+genre: country
+mood: tender, hopeful
+energy: 3
+tod: day
+weather: clear
+season: fall
+phase: any
+themes: family, memory, small_town
+vocal: m
+bpm: 96
+style: early 1990s neo-traditional country, fiddle, acoustic guitar, steel, shuffling drums, gravelly warm male vocal
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+source: library
+seed: 43681
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Granddad's feed cap with the sweat-stained brim
+lyrics: Hung on a nail by the cellar door
+lyrics: He never said I could wear it
+lyrics: He never said I couldn't anymore
+[section chorus]
+bars: 8
+lyrics: It's a hand-me-down hat, a size too wide
+lyrics: Rides low on my ears, it rides with pride
+lyrics: Hand-me-down hat, been round the farm
+lyrics: Fits just right when I'm lost
+[section verse2 < verse]
+lyrics: Wore it to the sale barn, wore it to the church
+lyrics: Wore it to the field when the corn came tall
+lyrics: Now my boy's reaching up for the same old nail
+lyrics: Granddad, would you look at that, look at him fall
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: A hat's just cloth and a bit of thread
+lyrics: But it holds a man's whole head
+lyrics: I hear him say, tip it back, son
+lyrics: Let the sun in, let the sun in
+[section outro]
+bars: 4

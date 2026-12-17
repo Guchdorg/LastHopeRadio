@@ -1,0 +1,48 @@
+# truck bed constellations: batch B06
+id: s1318_truck_bed_constellations
+title: Truck Bed Constellations
+artist: a039_burnt_orange_sky
+year: 1975
+genre: classic_rock
+mood: tender, hopeful
+energy: 3
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: night, friends, freedom
+vocal: group
+source: library
+bpm: 98
+style: southern rock, warm slide guitar, electric piano, steady drums, easy male group harmony, 1970s, open sky feel
+seed: 4792
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:56
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Dropped the tailgate on a gravel lot
+lyrics: Blankets in the bed and a thermos of hot
+lyrics: We named the stars after the boys from school
+lyrics: The Dipper's a ladle, moon's a stool
+[section chorus]
+bars: 8
+lyrics: Truck bed constellations, lying side by side
+lyrics: Counting every satellite sliding by
+lyrics: We draw our own sky with a pointing hand
+lyrics: Truck bed constellations, understand
+[section verse2 < verse]
+lyrics: Somebody starts to hum and everybody knows
+lyrics: How the night softens as the truck goes
+lyrics: Cold on the metal and warm on the sleeve
+lyrics: I never wanted any other place to be
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Under all that dark there's room to grow
+lyrics: Under all that light there's room to know
+[section outro]
+bars: 4

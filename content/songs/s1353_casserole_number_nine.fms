@@ -1,0 +1,43 @@
+# casserole number nine: est 3:30
+id: s1353_casserole_number_nine
+title: Casserole Number Nine
+artist: a022_buck_tolliver
+year: 1981
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: humor, family, home
+vocal: m
+source: library
+bpm: 132
+style: bouncy novelty country, banjo, honky-tonk piano, shuffle drums, cheerful male vocal, cheerful novelty tempo, 1980s, grinning delivery
+seed: 27675
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 16
+lyrics: Church potluck, and I brought a dish
+lyrics: Mama made it, so I can't wish
+lyrics: It's got noodles and it's got a crunch
+lyrics: And a layer nobody dares to munch
+[section chorus]
+bars: 16
+lyrics: Casserole number nine, number nine
+lyrics: Sits there bubbling on the line
+lyrics: Everybody takes a little bite
+lyrics: And says it's lovely, and it's alright
+[section verse2 < verse]
+lyrics: Preacher blessed it with his eyes closed tight
+lyrics: Deacon's wife said she'd pass tonight
+lyrics: But Daddy took two plates and smiled
+lyrics: He's been married forty years, that's a trial
+[section solo]
+bars: 20
+[section outro]
+bars: 8

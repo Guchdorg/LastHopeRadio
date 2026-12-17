@@ -1,0 +1,50 @@
+# go cry on your mama's porch: batch AC
+id: s1039_go_cry_on_your_mamas_porch
+title: Go Cry on Your Mama's Porch
+artist: a215_ginny_lou_hatcher
+year: 1993
+genre: country
+mood: defiant, wry
+energy: 4
+tod: day
+weather: any
+season: spring
+phase: any
+themes: humor, family
+vocal: f
+bpm: 130
+style: early 1990s neo-traditional country, fiddle, pedal steel, acoustic guitar, upright bass, clear twangy female vocal, upbeat country shuffle, fiddle, banjo roll, hand claps, tongue-in-cheek vocal, 1990s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:50
+source: library
+seed: 68273
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: He came home with a sad old face
+lyrics: Said baby, I made a mistake
+lyrics: I said you made a lot of them, dear
+lyrics: And you can pack them up, over there
+[section chorus]
+bars: 8
+lyrics: Go cry on your mama's porch
+lyrics: Take your pillow and your hat
+lyrics: She'll rock you, I'll let you be
+lyrics: Go cry on your mama's porch, not on me
+[section verse2 < verse]
+lyrics: She always said you were a good boy
+lyrics: I just said you were hers to enjoy
+lyrics: I made the biscuits, I did the wash
+lyrics: And you never counted the cost
+[section solo]
+bars: 36
+[section bridge]
+bars: 8
+lyrics: Your mama's number's on the pad
+lyrics: She'll tell you I was never bad
+lyrics: So kiss the dog and take the hat
+lyrics: And go cry on your mama's porch for that
+[section outro]
+bars: 4

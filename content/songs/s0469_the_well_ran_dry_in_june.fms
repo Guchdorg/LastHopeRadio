@@ -1,0 +1,57 @@
+# the well ran dry in june: batch O
+# est 2:54
+id: s0469_the_well_ran_dry_in_june
+title: The Well Ran Dry in June
+artist: a057_eli_montrose
+year: 1976
+genre: folk
+mood: melancholy, hopeful
+energy: 2
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: nature, friends, small_town
+vocal: m
+source: library
+bpm: 88
+seed: 45416
+style: singer-songwriter folk, steel-string guitar, harmonica, light fiddle, plainspoken male vocal, 1970s, easy fingerpicked pace
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: The well ran dry in June, when the corn was knee-high
+lyrics: Not a cloud for forty days in a hammered yellow sky
+lyrics: I lowered down the bucket and it came up with a stone
+lyrics: And I sat on the pump handle with the quiet and alone
+
+[section chorus]
+bars: 8
+lyrics: Then somebody brought a barrel, somebody brought a hose
+lyrics: Somebody drove the tank truck down from where the river goes
+lyrics: The well ran dry in June, but we never ran out of friends
+lyrics: Water finds the thirsty at the dry creek's bend
+
+[section verse2]
+bars: 8
+lyrics: Old Mrs. Hollis filled my jugs from her own spring
+lyrics: Said, "There's more in that hill than the town can drink"
+lyrics: The Johnson boys kept hauling every morning before dawn
+lyrics: Wouldn't take a nickel, wouldn't hear me say a thing
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: It rained in the first of July
+lyrics: Soft at first, then like a prayer
+lyrics: I stood out in the yard with my arms open wide
+lyrics: And the whole town was standing there
+
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# skillet sally's boogie: batch B14
+id: s1650_skillet_sally_s_boogie
+title: Skillet Sally's Boogie
+artist: a167_kerosene_saints
+year: 1973
+genre: classic_rock
+mood: upbeat, wry
+energy: 5
+tod: night
+weather: any
+season: summer
+phase: any
+themes: humor, friends, night
+vocal: group
+source: library
+bpm: 136
+style: early 70s boogie rock, fat bass, bluesy guitar, honky piano, raspy male vocal, loose and rowdy
+seed: 71424
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:42
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sally cooks on a cast iron pan
+lyrics: Cornbread hot as a stove
+lyrics: She stomps her boot to the rhythm
+lyrics: And the whole house starts to rove
+[section chorus]
+bars: 8
+lyrics: Boogie, Sally, boogie, Sally
+lyrics: Flip it in the pan
+lyrics: Boogie, Sally, boogie, Sally
+lyrics: Dance as fast as you can
+[section verse2 < verse]
+lyrics: Harmonica man from Paducah
+lyrics: Sleeps on the kitchen floor
+lyrics: Bass player eats the leftovers
+lyrics: And he asks for a little more
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Moon hangs low in the window
+lyrics: Grease pops, the guitar cries
+lyrics: Nobody's going home tonight
+lyrics: Till the cornbread's gone and the sun is high
+[section outro]
+bars: 8

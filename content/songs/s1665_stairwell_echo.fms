@@ -1,0 +1,50 @@
+# stairwell echo: batch B14
+id: s1665_stairwell_echo
+title: Stairwell Echo
+artist: a187_gristmill
+year: 1991
+genre: alt_rock
+mood: tense, defiant
+energy: 4
+tod: night
+weather: any
+season: fall
+phase: any
+themes: night, memory, home
+vocal: group
+source: library
+bpm: 126
+style: early 90s college alt rock, jangly distorted guitars, loud-quiet dynamics, shouted male vocal, raw and nervy
+seed: 72219
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Concrete stairwell in the dorm
+lyrics: Footsteps in the dark
+lyrics: Somebody sings in the third floor
+lyrics: Flat and out of spark
+[section chorus]
+bars: 8
+lyrics: Stairwell echo, stairwell echo
+lyrics: Louder than my head
+lyrics: Stairwell echo, stairwell echo
+lyrics: Say what I never said
+[section verse2 < verse]
+lyrics: Vending machine hums a note
+lyrics: Light bulb flickers bright
+lyrics: I climb up to the roof door
+lyrics: And I dare the quiet night
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Quiet now, then loud again
+lyrics: Shout it through the steel
+lyrics: Nobody wants to hear it
+lyrics: But it's the only thing real
+[section outro]
+bars: 8

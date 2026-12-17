@@ -1,0 +1,49 @@
+# co-op calendar: batch B11
+id: s1551_co_op_calendar
+title: Co-op Calendar
+artist: a117_roscoe_and_alma_teague
+year: 1966
+genre: bluegrass
+mood: hopeful, tender
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: home, love, small_town
+vocal: duet
+bpm: 118
+style: bluegrass duet, banjo, flat-top guitar, fiddle, tight male and female harmony vocals, 1960s, bright and rolling
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:59
+source: library
+seed: 72163
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Calendar on the feed store wall
+lyrics: Circled days for planting all
+lyrics: Seed corn price and a rainy sign
+lyrics: Her name written nine months in line
+[section chorus]
+bars: 8
+lyrics: Co-op calendar, tell me true
+lyrics: Is there a day for me and you
+lyrics: Pencil marks and a farmer's prayer
+lyrics: Co-op calendar, I'll meet you there
+[section verse2 < verse]
+lyrics: She comes in Thursdays with her eggs
+lyrics: I buy a sack, just to stay awhile
+lyrics: Hold the door and she says thanks
+lyrics: We both look at the cow-shaped banks
+[section verse3 < verse]
+lyrics: Year's last page and I'm on one knee
+lyrics: Alma smiles and says, so be
+lyrics: Fifty years of feed and grain
+lyrics: Every day we'd do again
+[section solo]
+bars: 32
+[section outro]
+bars: 4

@@ -1,0 +1,48 @@
+# marker sixty: batch B09
+id: s1453_marker_sixty
+title: Marker Sixty
+artist: a046_gentle_weather
+year: 1977
+genre: soft_rock
+mood: melancholy, peaceful
+energy: 2
+tod: night
+weather: any
+season: fall
+phase: any
+themes: road, memory, love
+vocal: group
+source: library
+bpm: 84
+style: breezy 1970s soft rock, acoustic guitars, flute, soft bass, sweet harmonies, dreamy and slow
+seed: 7147
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 4
+lyrics: Marker sixty, I pulled off
+lyrics: Engine ticking in the dark
+lyrics: You said you'd meet me at the diner
+lyrics: Now the sign has lost its spark
+[section chorus]
+bars: 4
+lyrics: Marker sixty, you're not here
+lyrics: Marker sixty, cold coffee near
+lyrics: I'll leave the dome light burning
+lyrics: Marker sixty, I'll wait a year
+[section verse2 < verse]
+lyrics: Truckers slowly rumble past me
+lyrics: Wipers wave a ghostly hand
+lyrics: A little paper map beside me
+lyrics: Folded to a different land
+[section solo]
+bars: 32
+[section bridge]
+bars: 4
+lyrics: Maybe you took the other turn
+lyrics: Maybe I'll learn
+[section outro]
+bars: 4

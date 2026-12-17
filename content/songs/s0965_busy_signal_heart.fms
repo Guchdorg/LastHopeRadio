@@ -1,0 +1,44 @@
+# busy signal heart: batch AA
+id: s0965_busy_signal_heart
+title: Busy Signal Heart
+artist: a182_pleasure_cruise
+year: 1988
+genre: pop80s
+mood: wry, tender
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: love, road, humor
+vocal: group
+bpm: 116
+style: latin-tinged synth pop, congas, shimmering synth, funky bass, breezy group vocals
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82389
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Seven digits on a spinning dial
+lyrics: Waiting on a ring for a while
+lyrics: Your mother says you're out tonight
+lyrics: I leave a message, I'll be all right
+[section chorus]
+bars: 8
+lyrics: Busy signal heart, busy signal heart
+lyrics: Ring me up, don't be apart
+lyrics: Seven numbers and I'm all yours
+lyrics: Busy signal heart, open doors
+[section verse2 < verse]
+lyrics: Telephone cord stretched down the hall
+lyrics: Twirling it round, I lean on the wall
+lyrics: Your voice is sunshine on the line
+lyrics: Say you'll be mine
+[section solo]
+bars: 40
+[section outro]
+bars: 4

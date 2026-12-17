@@ -1,0 +1,50 @@
+# lift me to the morning: batch AF tribute acts
+id: s1090_lift_me_to_the_morning
+title: Lift Me to the Morning
+artist: a223_rory_whitlock
+year: 1991
+genre: soul_rnb
+mood: hopeful, tender
+energy: 3
+tod: morning
+weather: clear
+season: winter
+phase: any
+themes: faith, hope
+vocal: m
+bpm: 90
+style: early 1990s sophisticated gospel-tinged pop-soul, warm organ, backing choir, smooth electric piano, soulful male vocal, 1991
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:51
+source: library
+seed: 7941
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Long night, lord
+lyrics: I held on tight
+lyrics: Cold as a stone
+lyrics: Waiting for light
+[section chorus]
+bars: 8
+lyrics: Lift me to the morning
+lyrics: Lift me up from here
+lyrics: Lift me to the morning
+lyrics: Light is drawing near
+[section verse2 < verse]
+lyrics: Choir comes in
+lyrics: Warm and slow
+lyrics: Light on the hill
+lyrics: Starts to glow
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Hands are open
+lyrics: Heart is too
+lyrics: Every night
+lyrics: Gives way to blue
+[section outro]
+bars: 4

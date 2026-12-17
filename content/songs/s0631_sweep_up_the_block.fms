@@ -1,0 +1,58 @@
+id: s0631_sweep_up_the_block
+title: Sweep Up the Block
+artist: a148_mc_quickstep_and_dj_brass
+year: 1989
+genre: hiphop
+mood: upbeat, hopeful
+energy: 4
+tod: morning, day
+weather: clear
+season: spring
+phase: any
+themes: rebuilding, small_town, friends
+vocal: duet
+source: library
+bpm: 100
+seed: 60007
+style: old-school hip hop, scratched turntables, snappy drum machine, two trading rappers, party energy, late 80s, clean and cheerful
+form: intro verse chorus verse2 chorus bridge verse3 chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Winter left the street
+lyrics: in a mess of grit and glass
+lyrics: Brooms and buckets coming out
+lyrics: the neighbors on the grass
+lyrics: Mrs. Perkins on the porch
+lyrics: is running the whole show
+lyrics: Says a clean block's a happy block
+lyrics: so go, go, go
+[section chorus]
+bars: 8
+lyrics: Sweep up the block, sweep up the block
+lyrics: Spring is here and we're running the clock
+lyrics: Sweep up the block, sweep up the block
+lyrics: Everybody out, we're taking back the walk
+[section verse2 < verse]
+lyrics: I got the hose, my brother's got the rake
+lyrics: Little kids painting stripes
+lyrics: for the games they make
+lyrics: Somebody's radio is playing on the stoop
+lyrics: Dust turns to music, we're a working troop
+[section bridge]
+bars: 8
+lyrics: Scratch it, scratch it, back and forth
+lyrics: Sweep from the south to the north
+[section verse3 < verse]
+lyrics: By the time it's evening
+lyrics: and the lamps come on
+lyrics: The sidewalk's shining like the dawn
+lyrics: We sit down on the steps
+lyrics: with a pitcher of tea
+lyrics: Nothing in this world is as sweet
+lyrics: as a street that's free
+[section outro]
+bars: 8

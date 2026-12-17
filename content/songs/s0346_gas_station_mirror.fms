@@ -1,0 +1,51 @@
+# gas station mirror: batch L
+# est 2:59 (179s, 88 bars)
+id: s0346_gas_station_mirror
+title: Gas Station Mirror
+artist: a090_nora_pike
+year: 1992
+genre: alt_rock
+mood: defiant, tense
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: road, freedom, night
+vocal: f
+source: library
+bpm: 118
+style: lo-fi alternative, distorted guitar, minimal drums, raw cracked female vocal, loose and bruised, early 90s four-track feel
+seed: 6531
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 12
+[section verse]
+bars: 8
+lyrics: Gas station mirror, scratched and cloudy gray
+lyrics: I look like someone I don't know
+lyrics: Eight dollars in my pocket and a hundred miles away
+lyrics: From the person who said I'd never go
+[section chorus]
+bars: 8
+lyrics: Well I'm not sorry, I'm not scared
+lyrics: I'm just leaving, and it's all I've got
+lyrics: Gas station mirror, tell me I'm brave
+lyrics: Tell me anything, I don't care
+[section verse2]
+bars: 8
+lyrics: The clerk is reading comics with a cigarette in her hand
+lyrics: The pump is clicking over like a clock
+lyrics: I wash my face with paper towels and a bar of cheap soap
+lyrics: And I look at all the cars in the lot
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: A bus goes out to Louisville, and a bus goes back
+lyrics: I'm standing at the ticket booth with a coin
+lyrics: I flip it twice, I flip it three times
+lyrics: And I get on the other one
+[section outro]
+bars: 12

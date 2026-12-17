@@ -1,0 +1,44 @@
+# rooster hour boogie: batch B04
+id: s1234_rooster_hour_boogie
+title: Rooster Hour Boogie
+artist: a167_kerosene_saints
+year: 1973
+genre: classic_rock
+mood: upbeat, wry
+energy: 4
+tod: night, morning
+weather: any
+season: any
+phase: any
+themes: humor, friends, night
+vocal: group
+source: library
+bpm: 132
+style: early 70s boogie rock, fat bass, bluesy guitar, honky piano, raspy male vocal, loose barroom shuffle
+seed: 99783
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Three a.m. and the band won't stop
+lyrics: Somebody's cousin on the drums, flop flop
+lyrics: The rooster next door is warming up
+lyrics: He thinks it's the dawn, the dawn, the dawn
+[section chorus]
+bars: 12
+lyrics: Rooster hour, rooster hour
+lyrics: Boogie till the cock crows two
+lyrics: Rooster hour, rooster hour
+lyrics: Nothing left to lose but shoes
+[section verse2 < verse]
+lyrics: Piano man's got a bottle of pop
+lyrics: Bass man's asleep but his hands won't stop
+lyrics: Sun's a pink line on the cattle gate
+lyrics: Hey, we sound better when we're late
+[section solo]
+bars: 32
+[section outro]
+bars: 8

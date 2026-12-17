@@ -1,0 +1,793 @@
+# Last Hope Radio: long-form Milo stories, set A (rookie days and the early weeks), three or four chained parts each
+
+@long_a_01_a
+#: category=longform days=3-6
+Let me tell you about my first day as an intern. I was early. Forty minutes early.
+I stood outside the front door in a clean shirt, holding a thermos, like a man waiting for a bus.
+The morning host pulled in, looked at me, and said, "You know the door's not locked, right?"
+It had never been locked. I'd stood out there forty minutes because I was too polite to try the handle.
+He laughed and showed me where the coffee lived.
+That was the best thing anybody did for me all week.
+
+@long_a_01_b
+#: category=longform after=long_a_01_a
+Then he gave me my first real job. Sorting the cart room. Carts are those little tape cassettes that hold a jingle or a promo.
+There were hundreds, and half of them had labels in handwriting I can only call hopeful.
+One said "Maybe Sale." Another just said "Ask Linda."
+I sorted for six hours and felt like a surgeon.
+At the end of the day he checked my work, nodded, and said, "Good. Now do it again, but alphabetical."
+I thought I'd been alphabetical. I had been, by a system only I understood.
+
+@long_a_01_c
+#: category=longform after=long_a_01_b lead=yes
+Anyway, the point is, I loved it. That's the thing. Alphabetizing tapes in a closet, and I was happy.
+Somebody trusted me with a closet.
+Now I've got the whole building, and I'm still not sure I deserve the closet.
+But I do the work the way he showed me. Check the dumb stuff first. Be early. Try the handle.
+Funny how a door you thought was locked turns out to be open the whole time.
+Okay. Here's a record.
+
+@long_a_02_a
+#: category=longform days=3-6
+I want to tell you about the worst shift I ever worked at the video store, because it's been on my mind.
+It was a Saturday in August. The air conditioner died at ten in the morning.
+By noon, the store was ninety-four degrees, and every tape on the shelf had gone a little soft.
+Customers kept coming, because it was a Saturday, and the new releases were out.
+They stood in line fanning themselves with the little cardboard sleeves.
+I stood behind the counter and sweated through a shirt, then through my second shirt, which was a spare I kept for emergencies.
+
+@long_a_02_b
+#: category=longform after=long_a_02_a
+Around two, a man came to the counter holding a tape and said, "This one's broken."
+I said, "What's wrong with it?"
+He said, "It's the wrong movie."
+I said, "How do you mean?"
+He said, "I wanted the one where the guy wins. This is the one where the guy loses."
+I looked at the box. It was the right movie. It was just a sad one.
+We stood there in the heat, two grown men, arguing about whether a story could be returned for a different ending.
+
+@long_a_02_c
+#: category=longform after=long_a_02_b
+(laugh) I'm sorry. I still laugh about it.
+I gave him a different tape. A cheerful one, with a dog in it. He left very happy.
+Then the air conditioner came back on at five, just as we closed, and everybody on staff cheered like we'd won something.
+I think that's the secret of a bad shift. Somebody always comes in at the end and turns the cold back on.
+It might be a repairman. It might just be five o'clock.
+Either way, it ends. Keep that in your pocket.
+
+@long_a_03_a
+#: category=longform days=3-6
+So, I'm a licensed ham operator, and I have to confess something. I failed the code test the first time.
+Back then, you had to copy Morse code at a set speed, and I'd practiced for weeks.
+I walked into a church basement in Louisville with two pencils and a lot of confidence.
+A very calm older man sat across from me with a little machine.
+He said, "Ready?" and I said, "Ready."
+And then the machine started chirping, and my brain just left the building.
+I wrote down a perfect, confident row of nonsense.
+
+@long_a_03_b
+#: category=longform after=long_a_03_a
+The older man looked at my paper for a long time. Then he said, very gently, "Son, this is a lovely grocery list."
+I don't know why he thought it was groceries. Apparently, I'd written the word "eggs" four times.
+Then he said, "Come back in a month."
+I drove home feeling like the dumbest person in the state of Kentucky.
+My mom made me a sandwich and said, "Nobody learns a language on the first day."
+She said that about everything. She was almost always right, which is a hard thing to live with.
+
+@long_a_03_c
+#: category=longform after=long_a_03_b lead=yes
+I went back in a month, and I passed.
+The same older man handed me the slip of paper and said, "No eggs this time."
+That license is the reason I'm sitting here, honestly. It's the reason I can hear voices from other states in the middle of the night.
+So if you're stuck on something that feels too hard, and you wrote down nothing but eggs, come back in a month.
+That's the whole lesson. Anyway. Let's hear a record.
+
+@long_a_04_a
+#: category=longform days=3-6
+Let me tell you what this place was like on a normal Tuesday, back when there were people in it.
+Tuesday was the slow day. Nothing happened on Tuesday. Everybody loved it.
+The morning host would arrive with a paper bag of biscuits, and the whole hallway smelled like butter.
+The station manager would walk the building muttering about the budget, with a pencil behind his ear.
+He had three pencils at any given time, and he never wrote anything down. I think the pencil was a comfort object.
+I'd come in around noon to do my homework in the break room.
+
+@long_a_04_b
+#: category=longform after=long_a_04_a
+By two in the afternoon, someone always came in to drop off a lost dog notice, or a church supper flyer, or a very long poem.
+We read all of it. Even the poems.
+The traffic reporter, who worked out of a car, would call in from the road to say the road was empty.
+Every Tuesday. "Road's empty, back to you."
+And the morning host would say, "Thank you, as always, for your service."
+I used to roll my eyes at that. It felt like the most pointless job in the world.
+
+@long_a_04_c
+#: category=longform after=long_a_04_b
+I miss the empty road report more than almost anything.
+Because it meant something. It meant, nothing's wrong. Go ahead and make your supper.
+Anyway, the roads are quiet right now, but it's not the same kind of quiet.
+So I'm going to do the report myself, from the roof, whenever I can.
+Road's empty, back to you.
+I know it's not a comfort the way it used to be. But I like saying it anyway.
+It's the first line I ever learned to love, and I'm not giving it up.
+
+@long_a_05_a
+#: category=longform power=off
+I need to tell you about the morning Big Doug wouldn't start, because I'm still a little shaken.
+For those new here, Big Doug is the backup diesel generator out back. He's about the size of a refrigerator and twice as moody.
+I went out to check on him, and he just sat there.
+I pulled the cord. Nothing. I checked the fuel. Plenty. I checked the switch, twice, because of what I said earlier about checking the dumb stuff.
+Nothing. Not a cough.
+And all I could think was, if he doesn't start, there's no signal. If there's no signal, you don't hear me.
+
+@long_a_05_b
+#: category=longform after=long_a_05_a
+So I did what any trained professional would do. I sat down on a bucket and talked to him.
+I said, "Doug, I know we just met. I know I'm not the guy who used to handle you."
+I said, "I need you to know it's not personal."
+Then I noticed a little rubber line, no thicker than a drinking straw, hanging loose. It had worked its way off the fitting.
+I pushed it back on. Cranked him over. And he roared, like a lion that had been waiting for a polite request.
+
+@long_a_05_c
+#: category=longform after=long_a_05_b lead=yes power=off
+I nearly cried. I did a little dance in the mud. Nobody saw. That's a promise I'm making to myself.
+Here's what I took from it. Machines have feelings, a little. Not really. But it helps to act like they do.
+Also, always check the little rubber line.
+Anyway, Big Doug is running as I speak. You can probably hear the room humming, if you listen closely.
+He's a good guy, once you get to know him. Here's a record.
+
+@long_a_06_a
+#: category=longform days=3-6
+Okay, I want to confess something about the overnight shift, from before all this.
+Most of the time, the station ran itself. Automation, we called it. A big gray machine played the tapes in order, and I sat nearby with a crossword and a thermos.
+My whole job was to notice if something went wrong.
+Nothing ever went wrong. That's the part nobody tells you about jobs like that.
+You're paid for the thing that doesn't happen.
+So I did the crossword. I did a lot of crosswords. I got very good at five-letter words for sorrow.
+
+@long_a_06_b
+#: category=longform after=long_a_06_a
+One night in June, around three in the morning, the machine played the wrong promo.
+It was an ad for a furniture sale, and it was supposed to play at noon. Instead, it played in the dead middle of the night, to maybe four people.
+A very sleepy voice said, "Come on down to the biggest mattress event of the summer!"
+And I jumped about two feet. I'd been asleep with my pencil in my hand.
+I thought, oh no, somebody's heard that. Somebody's awake.
+
+@long_a_06_c
+#: category=longform after=long_a_06_b
+The phone rang. I almost didn't pick it up.
+It was a trucker, somewhere out on the highway. He said, "Hey, I really needed to know about that mattress sale."
+I said, "I'm so sorry, sir, it's tomorrow, it's not tonight."
+He said, "That's all right. I just wanted somebody to say good night to."
+So I did. I said good night to a trucker I never met.
+That's the job, I think. The real job, under the other job. Anyway. Somebody's awake. I'm glad it's you.
+
+@long_a_07_a
+#: category=longform days=3-6
+I've decided to be honest about something. I cut my own hair.
+I started in college, when money was tight, and a barber cost eight dollars I didn't have.
+My first attempt was with kitchen scissors and a hand mirror, in a bathroom with bad light.
+I'll tell you right now, it did not go well. I had a bald patch above my left ear the size of a pancake.
+I wore a hat for two weeks. In July. People kept asking if I was sick.
+I told everybody I was going through a baseball phase.
+
+@long_a_07_b
+#: category=longform after=long_a_07_a
+Over time, I learned a few things. First, never cut wet hair and then let it dry, because it gets shorter. Nobody tells you that.
+Second, if you have a mirror in front and a mirror in back, you can see the back of your own head. Nobody tells you that, either.
+It makes you feel like a very strange magician.
+By the third year, I was almost decent. I'd do the sides with clippers, and the top with careful little snips.
+I got to where I could do it in twelve minutes flat, and call it a hobby.
+
+@long_a_07_c
+#: category=longform after=long_a_07_b lead=yes
+Now here's the thing. I haven't done it since the whole situation started. And it's grown out.
+I looked in the break room mirror this morning and the man looking back was a stranger with a lot of opinions in his hair.
+(laugh) I think it's time. I'm going to find the clippers.
+If I come back on the air with one eyebrow, you'll know what happened.
+Small tasks keep you steady. A haircut counts. Here's a record while I look for the scissors.
+
+@long_a_08_a
+#: category=longform days=3-6
+Before this week, I had been on the air exactly twice. Both times, I read a lost dog notice.
+The first time, I was so nervous my voice went up an octave. I said, "Lost, one beagle, answers to the name of Biscuit."
+Then I said it again, in case somebody missed it. Then I said it a third time, very slowly, like I was talking to the dog.
+The morning host was standing in the doorway with his coffee, and he was laughing so hard that he had to hold the frame.
+I thought I'd failed. I was sure I'd failed.
+
+@long_a_08_b
+#: category=longform after=long_a_08_a
+The second time was better. It was a gray cat this time, with one white paw.
+I read it slow and steady, like he'd shown me. Three sentences, no more.
+I even said the phone number without losing my place.
+And afterward, I sat in the booth with my heart hammering, and the phone lit up.
+A woman called to say she'd found the cat. She'd been feeding it for a week and didn't know whose it was.
+I'd put two people in the same sentence, just by reading a notice.
+
+@long_a_08_c
+#: category=longform after=long_a_08_b lead=yes
+That's when I understood what the job actually is. It isn't being famous. It's being the place where somebody's lost thing finds somebody's found thing.
+I think about that cat a lot. I hope he's wherever he's supposed to be.
+So here is my lost and found, in a way. If you are lost, I'm here. If you've found something good, tell me. I'm the one with the microphone.
+Anyway, let me go find a record.
+Here's hoping the next one is a good one, and nobody's lost a thing today.
+
+@long_a_09_a
+#: category=longform days=8- phase=weeks
+I want to tell you about the summer I built a model railroad in my mom's basement, and what happened to it.
+I was fifteen. I'd saved up for a starter set, and I got it into my head that I would build an entire town.
+Cardboard hills, little plastic trees, a bridge made of popsicle sticks. My mom donated a bedsheet for the mountain, and I painted it green with a sponge.
+It took me from June until the middle of August.
+I called the town Pleasant Valley, which was the least original name possible.
+I put every tiny person on a platform.
+
+@long_a_09_b
+#: category=longform after=long_a_09_a
+It rained for four days at the end of August. Our basement had a drain, but the drain had opinions.
+I came downstairs on the fourth morning and stopped on the bottom step.
+There was about two inches of water across the floor.
+Pleasant Valley was floating. The whole town. The bridge had come loose and sailed over to the water heater.
+A tiny man in a red coat was drifting past me with a very serene expression.
+I stood there with my mouth open, ankle deep, for what felt like an hour.
+
+@long_a_09_c
+#: category=longform after=long_a_09_b
+My mom came down behind me, looked at it, and did not say a word.
+She just rolled up her pajama legs, handed me a bucket, and started bailing.
+We bailed for two hours. We found most of the tiny people. I never found the red coat man.
+And when we were finished, she sat on the steps and said, "Well. We'll build it again, a little higher."
+I thought that was the best sentence I'd ever heard.
+It's still a pretty good sentence. Say it to yourself if you need it.
+
+@long_a_09_d
+#: category=longform after=long_a_09_c lead=yes
+We did rebuild it, by the way. Higher, on cinder blocks.
+It was never quite as good as the first one. The hills looked tired. But it stayed dry for the rest of my teenage years.
+I think about the red coat man sometimes. Floating off into the dark, perfectly calm.
+Maybe he found a nice place to land. That's what I tell myself.
+Anyway. A little higher. We'll build it again.
+That's what my mom would say, and she'd be right, and I'd be annoyed about it.
+Here's a record.
+
+@long_a_10_a
+#: category=longform days=8- phase=weeks
+I ran a tabletop game once, as the game master, and it went so wrong that people still bring it up.
+Usually I played a character. But that night, our regular game master was sick, and I volunteered.
+I'd prepared a whole adventure. A haunted lighthouse, three floors, a secret door, a clever riddle.
+I'd made notes. I'd drawn a map. I had a plan for every possible choice they could make.
+They made a choice I hadn't planned for within four minutes.
+They decided the lighthouse wasn't haunted. They decided it was a business opportunity.
+
+@long_a_10_b
+#: category=longform after=long_a_10_a
+Priya's character opened a gift shop in the lobby. Dale's character started charging admission.
+Somebody figured out the ghost was lonely, and hired it as a tour guide.
+I kept saying, "No, no, you're supposed to go upstairs."
+And they kept saying, "But the ghost has such a good voice."
+By ten o'clock, the lighthouse had a snack bar, a logo, and a customer loyalty program.
+My careful riddle, the one I'd been so proud of, never came up. Not once.
+
+@long_a_10_c
+#: category=longform after=long_a_10_b
+I put my head on the card table and groaned. Everybody cheered, like I'd done something wonderful.
+Later, Dale told me it was the best game we'd ever played. Which I didn't understand at all.
+It took me years to work it out. A plan isn't the thing. The thing is a room full of people who want to be in the room.
+I'd been so busy with my map, I missed that I'd already built something.
+Anyway. Somebody out there is probably running a lighthouse right now.
+I hope the ghost is still doing tours.
+
+@long_a_11_a
+#: category=longform days=8- phase=weeks
+I want to take a rumor apart on the air, slowly, because I think it's good practice.
+Here's the rumor. A ham in Ohio told me last night that the water is safe if you let it sit overnight.
+That's it. Just let it sit. By morning, whatever's in it settles to the bottom.
+It sounds comforting, doesn't it? That's the first thing that bothers me.
+A rumor that makes you feel better deserves a little extra suspicion. Not because comfort is bad. Just because it's easy to believe.
+So let's go through it.
+
+@long_a_11_b
+#: category=longform after=long_a_11_a
+First question. Where did the ham hear it? He said a friend told him.
+Where did the friend hear it? The friend didn't say. So this rumor has at least three mouths, and I've only met one.
+Second question. Does it make sense? Some things do settle in still water. Mud does. Dirt does. That part is true, I can tell you from experience.
+But whether the water is safe isn't about what you can see. Plenty of bad things are clear as glass.
+So the rumor mixes something true with something wishful, and that's how the best ones work.
+
+@long_a_11_c
+#: category=longform after=long_a_11_b lead=yes
+Here's my verdict. I don't know. I really don't.
+What I do know is that settling the water won't hurt. And boiling it afterward costs you a little fuel and a little patience.
+So take the helpful part, and skip the part where you stop being careful.
+That's all I can do with a rumor. Keep the useful bit, and leave the certainty on the table.
+If somebody ever tells you they're sure, I'd check where they're standing.
+Anyway. Boil your water. Here's a record.
+
+@long_a_12_a
+#: category=longform days=8- phase=weeks
+Tonight I'd like to take a walk around my old neighborhood. From memory, so bear with me.
+We start at my mom's front steps, on a street in Irvington with a very ordinary name.
+Turn left, and the first house belongs to a retired schoolteacher with a garden gnome collection. Eleven gnomes. One of them wears a tiny fishing vest.
+Next door is a green house with a porch swing that squeaked in a perfect minor key.
+I'd sit on it in the summer and pretend I was composing something.
+Keep going, and you pass a stop sign somebody bent in nineteen eighty-five and nobody ever fixed.
+
+@long_a_12_b
+#: category=longform after=long_a_12_a
+At the corner is the hardware store. It had a bell on the door, and the owner always said, "Help you?" in the same tone, even if you came in every day.
+Across the road is the barber shop, which I never went to, for reasons that I've explained elsewhere.
+Past that, a little park with one swing and a very smug squirrel.
+Then the library, which smells like paper and radiator. I spent half my childhood inside it.
+The librarian knew which books I'd already read, and she'd quietly leave new ones on the cart.
+
+@long_a_12_c
+#: category=longform after=long_a_12_b
+(sigh) And at the end of the block, there's a bench. Just a bench, painted green, under a maple.
+That's where I'd sit with a paper bag of something fried, waiting for no reason.
+I could do this walk with my eyes closed. I am doing it with my eyes closed.
+Every house is still there when I do it. Every light is on. Every gnome is wearing his vest.
+That's the nice thing about a memory. It doesn't need fuel.
+Take your own walk tonight, if you can. Start at your front steps. See who's still home.
+
+@long_a_13_a
+#: category=longform days=8- phase=weeks tod=evening
+Let me tell you what I'd cook if I had a real kitchen. Not a break room with a hot plate. A real one.
+First, it would have a window over the sink. You need a window. You need to see weather while your hands are in the water.
+Then a big, scarred wooden table, the kind where somebody's grandmother once did homework.
+And a stove with four burners, and a heavy iron pan that's been seasoned for forty years.
+I know exactly what I'd make. I've planned it. I've planned it more than I've planned most of my life.
+
+@long_a_13_b
+#: category=longform after=long_a_13_a
+Saturday morning, I'd start with biscuits. Cold butter, a little buttermilk, and absolutely no talking to the dough. You can't boss biscuits. They know.
+Then a pot of beans on the back burner, simmering since dawn, with an onion and a ham bone.
+By lunch, cornbread in the iron pan, with the edges crisp and brown.
+In the afternoon, a pie. Peach, because I'm loyal. A lattice top, which I've never mastered, so it'd be more of a loose suggestion of lattice.
+And the whole house would smell like a hug.
+
+@long_a_13_c
+#: category=longform after=long_a_13_b lead=yes
+Then I'd set the table for eight, and I'd fill every chair.
+My mom would be there, and the tabletop gang, and the librarian. Maybe even Doris, whoever she is, with her cookbook notes.
+I'd say grace very badly, and everybody would pretend it was fine.
+That's the real recipe, you know. The beans are just an excuse.
+Anyway, I'm eating canned peaches off a plastic fork. But the table's set in my head.
+There's room for you, too. Bring your own chair. Here's a record.
+
+@long_a_14_a
+#: category=longform days=8- phase=weeks
+Every summer, my uncle took me fishing at a pond about forty minutes outside of town. He had one rule, which was, you can't talk.
+You sit on an upside-down bucket and you watch the little red float on the water.
+For a nine-year-old, that was torture. I fidgeted so much I'm surprised the fish didn't file a complaint.
+He had a thermos of coffee and a sandwich in wax paper, and he'd just sit there, smiling at nothing.
+I kept asking, "Is it working? Are they biting?" And he'd say, "Fishing isn't about the fish."
+
+@long_a_14_b
+#: category=longform after=long_a_14_a
+I thought that was the dumbest thing I'd ever heard. If it's not about the fish, why bring a pole?
+Then one morning, around the fourth summer, something shifted. I stopped fidgeting.
+The mist was lifting off the pond, and a heron stood at the edge, perfectly still, like a person waiting for a bus.
+A dragonfly landed on my float. I held my breath.
+And I understood. The waiting was the thing. The quiet was the catch.
+I didn't say anything. I just looked over, and my uncle had his eyes closed, smiling.
+
+@long_a_14_c
+#: category=longform after=long_a_14_b
+We caught maybe six fish in total, over all those summers. I couldn't tell you what any of them looked like.
+But I can tell you exactly how the coffee smelled. And how the bucket felt. And that heron.
+I think about the heron now, because I do a lot of waiting.
+Waiting for a ham to answer. Waiting for the generator to settle. Waiting for the sky to say something.
+And I'm trying to do it the way my uncle did. Not fidgeting. Just watching the float.
+It isn't about the fish. It never was.
+
+@long_a_15_a
+#: category=longform days=8- phase=weeks
+I learned to drive a stick shift in the church parking lot, on a Sunday afternoon, in my aunt's old pickup truck.
+My cousin Wade was supposed to teach me. Wade was sixteen and treated this like a sacred duty.
+He sat in the passenger seat with his arms crossed and said, "Clutch in. Now ease it out. Gently. Like you're waking a baby."
+I eased it out like I was waking a baby that I strongly disliked.
+The truck lurched forward, coughed, and died.
+Wade said, "That's all right. Do it again."
+
+@long_a_15_b
+#: category=longform after=long_a_15_a
+I killed that truck eleven times in a row. I counted. Wade counted too, out loud, which didn't help.
+By the fifth time, a few members of the congregation had come out onto the steps to watch.
+They were holding paper plates of potluck. They were basically a studio audience.
+By the ninth, a very kind woman called out, "You're doing wonderful, honey!"
+By the eleventh, I was ready to walk home.
+But then, on the twelfth try, something clicked. The truck rolled forward, smooth as milk.
+
+@long_a_15_c
+#: category=longform after=long_a_15_b lead=yes
+The whole congregation cheered. Somebody dropped a deviled egg. It was the greatest moment of my teenage life.
+I drove one slow lap of the parking lot, grinning like a lunatic, and Wade just nodded.
+I didn't realize until later that I'd needed an audience for that. Not to be watched. To be rooted for.
+That's a rare thing, being rooted for. If you've got somebody who does that, tell them thanks.
+And if you haven't, I'm rooting for you right now. Eleven stalls. Twelfth try. Here's a record.
+
+@long_a_16_a
+#: category=longform days=8- phase=weeks
+I think about the big snow in March a lot. The one that came a few months before everything else.
+It started on a Friday night. By Saturday morning, there was a foot and a half on the ground, and it was still coming.
+The whole town shut down. No school, no work, no church. We were all stuck in our houses, in our socks.
+And something odd happened. Everybody got friendly.
+People who'd never spoken, because they'd lived across from each other for ten years, were standing in the road shoveling together.
+It was the most neighborly day of my life.
+
+@long_a_16_b
+#: category=longform after=long_a_16_a
+My mom made a huge pot of soup and sent me down the street with a ladle and a container.
+I ended up at a house where an old man named Mister Whitlow lived alone.
+He opened the door and looked at the soup like I'd handed him a medal.
+He insisted I come in. We sat in his kitchen for two hours. He told me about the winter of nineteen sixty, when he'd been stuck on a bus.
+He did all the voices. He did the bus driver, and the lady with the chicken, and the chicken.
+I laughed until my stomach hurt.
+
+@long_a_16_c
+#: category=longform after=long_a_16_b
+When the plows finally came on Monday, everyone went back to normal. We nodded at each other, and went inside.
+But for a weekend, the whole town had been one big kitchen.
+I think that's what I miss most. Not the snow. The permission.
+The snow gave us a reason to knock on a stranger's door.
+So here's a thought, for when you can manage it safely. In daylight, with care, if there's somebody close by who might be lonely, you can still leave a little soup at a door and walk away.
+Even a snowstorm doesn't have to do it for you.
+
+@long_a_17_a
+#: category=longform days=8- phase=weeks
+When I was ten, I entered the science fair with a volcano. I know. Everybody does the volcano.
+But I was convinced mine would be different. Mine would be the greatest volcano the elementary school had ever seen.
+I spent three weekends on it. Chicken wire, newspaper, flour paste, and a lot of brown and orange paint.
+I added a little paper village at the base, with tiny people running away, because I thought it needed a story.
+My dad helped me find red food coloring and baking soda, and a bottle of vinegar the size of my arm.
+
+@long_a_17_b
+#: category=longform after=long_a_17_a
+On the morning of the fair, I carried it into the gym on a cookie sheet. It was gorgeous. I was a genius.
+The judges walked down the row in clipboards and little name tags.
+When they reached my table, I took a deep breath and poured in the vinegar.
+Nothing happened. I stared at it. I poured in more.
+A very small, polite bubble rose up, and popped. That was it.
+I'd used baking powder instead of baking soda. Different ingredients. I did not know that. Nobody had told me.
+
+@long_a_17_c
+#: category=longform after=long_a_17_b
+One judge, a tall woman with reading glasses on a chain, leaned over and said, "Is it dormant?"
+And I said, in the voice of someone who's been practicing, "It's resting."
+She laughed so hard that she wrote me down for a ribbon. A participation ribbon, but a ribbon.
+I still say that sentence to myself, at bad moments. It's resting.
+When a plan doesn't erupt, when the thing you built just sits there and bubbles once.
+It's not dead. It's dormant. It's resting.
+That's allowed, for volcanoes, and for people.
+
+@long_a_18_a
+#: category=longform days=8- phase=weeks
+I want to tell you about the crossword puzzle I did with a neighbor for six years and never met him.
+He lived in the apartment next door to mine. We shared a wall, and the Sunday newspaper.
+Every Sunday, I'd open my door and find the crossword on the mat, half-filled out, in blue pen.
+He'd left me the hard half. The long answers across the middle, with the funny little clues.
+I'd fill in what I could and slide it back under his door by Monday.
+We never spoke. We never even said hello.
+
+@long_a_18_b
+#: category=longform after=long_a_18_a
+His handwriting was small and square, like a man who read instructions for fun.
+Sometimes he'd leave a note in the margin. "Seven across is a trick." Or, "You're better than last week."
+Once I wrote back, "Thank you." The next Sunday, he'd drawn a tiny smiley face in the corner of the puzzle, and then crossed it out, like he was embarrassed.
+I loved that more than I can explain.
+I think we were the closest of friends. Two men, one wall, and a lot of blue ink.
+
+@long_a_18_c
+#: category=longform after=long_a_18_b lead=yes
+I moved out last spring, for a place nearer the station. I never knocked on his door to say goodbye.
+That's my one regret. I figured there was time.
+So if he's listening, and I really hope he is, I want you to know that seven down was "serenity." I looked it up.
+And I never did get that three-letter word for a bird. I'm still stuck. Send help.
+Anyway. Leave somebody a note today, if you can. Even a tiny one. Here's a record.
+
+@long_a_19_a
+#: category=longform days=8- phase=weeks
+Let me tell you about my summer job at the hardware store, which taught me more than college did.
+I was seventeen. They hired me to stock shelves, and I assumed that meant I'd stock shelves.
+Instead, my first morning, the owner handed me an apron and said, "Today, you're the man who knows where the screws are."
+There were about nine hundred different kinds of screws. They lived in a wall of tiny drawers, each with a handwritten label.
+I stared at that wall like it was a foreign language.
+
+@long_a_19_b
+#: category=longform after=long_a_19_a
+A customer came in and said, "I need a screw for a thing."
+And I said, "What kind of thing?"
+He said, "A thing that holds another thing."
+I'd been trained for about forty minutes. I walked him to the wall, and I opened a drawer at random, and I said, "Try this one."
+He took it home. He came back the next day, and I braced myself.
+He said, "That's the right screw. How did you know?"
+I had absolutely no idea. It was luck. I said, "Experience."
+
+@long_a_19_c
+#: category=longform after=long_a_19_b
+The owner heard the whole thing from behind the register and winked at me.
+Later he told me, "Half this job is looking like you know. The other half is learning what you pretended."
+By the end of August, I really did know where the screws were. All nine hundred kinds.
+I think about that wall of drawers now, honestly. Everything labeled. Everything in its place.
+I could use a wall like that for my own thoughts. A little drawer for every worry, with a handwritten tag.
+"Generator." "Mom." "Whatever's outside." Pull out one at a time, and put it back.
+
+@long_a_20_a
+#: category=longform days=8- phase=weeks tod=night
+It's late, so let me talk about not sleeping. I've been a bad sleeper my whole life.
+When I was little, I'd lie in bed and listen to the house. The refrigerator hum, the clock in the hall, the furnace turning on.
+I'd build a whole story out of those sounds. The refrigerator was a bear. The clock was a very patient man with a hammer.
+My mom would peek in and whisper, "Are you awake?" And I'd whisper back, "No."
+Which, in hindsight, wasn't convincing.
+
+@long_a_20_b
+#: category=longform after=long_a_20_a
+Over the years, I developed a few tricks. One, count backward from a hundred by sevens. It's hard enough to occupy your brain, and boring enough to put you under.
+Two, plan an imaginary trip. Not a real one. Just a very detailed bus route to a place that doesn't exist.
+Three, think of something warm. Soup, or a blanket straight from the dryer, or a cat on your feet.
+Static takes care of number three most nights. He's very heavy. It's like being tucked in by a bag of sand.
+
+@long_a_20_c
+#: category=longform after=long_a_20_b lead=yes
+I want to tell you something I figured out around midnight, many years ago. Nobody sleeps perfectly. Not once in their life.
+Everybody is lying in the dark right now thinking about a hallway, or a mistake, or a Tuesday.
+You're not the only one awake. I promise. I'm awake too.
+If you can't sleep tonight, then we'll just be awake together. You on your side, me on mine.
+Lock the door, keep the lights low, and keep listening. Here's something quiet.
+
+@long_a_21_a
+#: category=longform days=8- phase=weeks
+Let me do a character study of Static the cat, because I've been watching him, and I have findings.
+First finding. He does not sleep where he's supposed to sleep. I made him a nice bed from a cardboard box and a towel. He ignores it completely.
+He sleeps on the soundboard. Directly on the volume sliders. Which explains a few odd moments on the air.
+Second finding. He has a schedule, and I'm not on it.
+At exactly four in the afternoon, he walks the length of the hallway, stops at the break room door, and stares at nothing.
+
+@long_a_21_b
+#: category=longform after=long_a_21_a
+Third finding. He judges my cooking from a distance. I can feel it.
+He'll sit on the counter, ears forward, and watch me stir like a tiny food critic.
+When I put the bowl down, he sniffs it, looks up at me, and walks away.
+Not eating. Just walking away. It's the quietest insult I've ever received.
+I've stopped asking what he thinks. I know what he thinks.
+I've been reviewed, and the review was a tail flick.
+I took it on the chin. I added more salt.
+
+@long_a_21_c
+#: category=longform after=long_a_21_b
+Final finding. And this one surprised me.
+When I sit up late with the headphones on, and I'm feeling low, he comes over and sits on my foot.
+Not on my lap. Just on my foot. Like a paperweight.
+He doesn't purr. He doesn't look at me. He just sits there, and he stays.
+I've decided that's what a good friend is. Somebody who sits on your foot, and doesn't say anything.
+Anyway. (laugh) He's on my foot right now. I can't feel my toes. I wouldn't move for the world.
+
+@long_a_22_a
+#: category=longform days=8- phase=weeks
+I used to go birdwatching with my grandfather, and it's why I'm so good with binoculars.
+He kept a little notebook in his shirt pocket, with a pencil on a string. Every bird he saw got a line.
+We'd get up before dawn and walk out to a field behind his barn, and sit on a log.
+He taught me you don't look at a bird. You look near it. Your eyes catch the movement, and you follow.
+If you stare right at it, it vanishes. A bird knows when it's being stared at.
+I think that's true of most things, actually.
+
+@long_a_22_b
+#: category=longform after=long_a_22_a
+He had a name for every sound. "That's a wren, scolding." "That's a cardinal, showing off."
+There was one little brown bird he called the Accountant, because it hopped along the fence and seemed to be counting.
+I never learned the real name of the Accountant. I never wanted to.
+I'd be sitting there with my eyes half-closed, and he'd murmur, "Don't move. Look left."
+And there it would be. A flash of red in the dead grass.
+I felt like the luckiest kid in Kentucky.
+
+@long_a_22_c
+#: category=longform after=long_a_22_b lead=yes
+That's why I love the roof. Same technique. I don't stare at the street. I look near it.
+I wait for movement at the edge of things. A curtain, a bird, a rustle in the trees.
+Today, a whole line of starlings went over, in no hurry at all.
+They didn't know anything was wrong. Or if they did, they weren't talking.
+My grandfather would have written them down. "Starlings, nine. Unbothered."
+Anyway. I wrote it in my own notebook. Here's a record.
+
+@long_a_23_a
+#: category=longform days=8- phase=weeks
+I found a paperback in the break room last week, and I've been reading it in little pieces. A science fiction story, with a spaceship on the cover and a very serious astronaut.
+I got hooked right away. A crew in deep space, a mysterious signal, a captain who doesn't trust the computer.
+I read it on my breaks. I read it in the bathroom. I read it holding a cold slice of toast.
+And last night, I reached page two hundred and eighteen. And the next page was torn out.
+Not just that page. The last forty-two pages. Just gone.
+
+@long_a_23_b
+#: category=longform after=long_a_23_a
+I want you to picture how I felt. I stared at the stub of paper for a very long time.
+Somebody had taken the ending. On purpose, or by accident, or because somebody needed kindling.
+I did a little investigation. I checked every drawer, the trash, the shelf. Nothing.
+Static was suspect number one. But he's too smug to be guilty.
+Then I thought, wait. Maybe whoever took it wanted to know how it ends. As badly as I do.
+I wasn't angry anymore. I felt a little sorry for them, and a little jealous.
+
+@long_a_23_c
+#: category=longform after=long_a_23_b
+So now I have a new hobby. I'm writing my own ending.
+In my version, the captain trusts the computer after all, and the signal turns out to be somebody humming.
+Which is a gentle ending. I like gentle endings. I'm allowed to pick.
+If you have a book with no last chapter, or a story you never got to finish, maybe write your own.
+The author wouldn't mind. And it's good to know you can.
+Anyway. The astronaut's fine. I decided. He's making soup.
+
+@long_a_24_a
+#: category=longform days=8- phase=weeks
+I once worked a wedding as a mobile DJ, and I have never fully recovered.
+It was my cousin's wedding, in a rented hall with a disco ball and a dance floor the size of a placemat.
+I'd borrowed a pair of speakers and a box of records. Nobody had told me that a wedding has rules.
+Rule one. The first dance is sacred. You must play the right slow one, at exactly the right moment.
+I found the record. I put it on. I dropped the needle in the wrong place.
+The song started in the middle of the second verse.
+
+@long_a_24_b
+#: category=longform after=long_a_24_a
+My cousin and her new husband looked at each other, confused, and just started dancing anyway.
+They danced to the middle of a song. They danced like people who'd decided it was fine.
+Everybody applauded. Somebody cried. My aunt filmed it on a camera the size of a suitcase.
+I stood behind the table, white as a sheet, and thought, I've ruined everything.
+Then an old man in a bow tie came over and said, "Nobody remembers how the song begins."
+I said, "I'm so sorry." He said, "Son, that's the best wedding I've been to in years."
+
+@long_a_24_c
+#: category=longform after=long_a_24_b lead=yes
+That night, I made a second mistake. I played the chicken dance. By request. Eleven times.
+(laugh) I'm still hearing it in my sleep.
+But I learned something. Nobody at a wedding is judging the music. They're looking at each other.
+The music's just there to give them an excuse to stand close.
+I think about that when I pick records now. I'm not here to impress anyone. I'm just giving you an excuse to stand a little closer to whoever's in the room.
+Here's a record.
+
+@long_a_25_a
+#: category=longform days=8- phase=weeks
+This building is full of little paper cards, from back when it was a different station, and I keep finding them in drawers.
+They're liner cards. Each one has a few lines the announcer was supposed to read. "You're listening to the sound of the hometown, on the air all day, all night."
+I found a stack of them behind the microwave, held together with a rubber band.
+I've been reading them out loud, in different voices, just to hear the room.
+The thing is, they're all in different handwriting. I started to wonder who wrote them.
+
+@long_a_25_b
+#: category=longform after=long_a_25_a
+I've narrowed it down to three authors. The first writes in tidy capital letters, and I think it was the station manager. Everything is a command. "Smile when you say it."
+The second writes in loopy cursive, and signs every card with a tiny star. I'm pretty sure that's the woman who did the weekend shift. She was always very kind.
+And the third, I have no idea. The writing is cramped and slanted and keeps crossing things out.
+My favorite card of all is in that third hand. It says, "Don't forget, someone is listening, even when it feels like nobody is."
+
+@long_a_25_c
+#: category=longform after=long_a_25_b
+I read that one out loud twice, last night, at about two in the morning.
+I don't know who wrote it. Maybe it was the morning host. Maybe it was somebody who left before my time.
+But they were right, and they were writing it for me, a long time before I needed it.
+I put that card on the wall above the board, with a piece of tape.
+So whoever you are, thank you. I'm doing my best.
+And to you, listening right now. Someone is listening. It's me. I'm here.
+
+@long_a_26_a
+#: category=longform days=8- phase=weeks
+I've been reading the margin notes in the church cookbook again, and I've got a theory about Doris.
+For those who don't know, Doris is the stranger who wrote all over my cookbook. I've never met her. I know her only by her handwriting.
+It's a neat, slanting hand, in pencil. And her notes are specific.
+Next to the cornbread, she wrote, "Too dry. Add an egg. Gerald likes it dry, ignore him."
+Next to the pot roast, "Do not trust the oven at the church. It lies."
+Who is Gerald? Why does Doris know the oven's character?
+
+@long_a_26_b
+#: category=longform after=long_a_26_a
+So here's my profile. Doris is somewhere between sixty and seventy-five. She has run the church supper for decades.
+She is deeply competent and quietly funny. She has never once raised her voice, but everyone does what she says.
+She loves her husband, Gerald, who has opinions about cornbread. She tolerates the pastor.
+She keeps a pencil in her apron pocket for improvements.
+I know all this from a few lines about gravy. That's how good she is.
+People have been profiled for less. I'd hire her tomorrow, as anything.
+
+@long_a_26_c
+#: category=longform after=long_a_26_b lead=yes
+Yesterday, I found a note beside the peach cobbler. It said, "Make this the night before. It's better when it waits."
+I stopped and read that a few times. It's a recipe, sure. But it sounded like advice.
+Some things are better when they wait. A cobbler. A good letter. A sorry you've been rehearsing.
+I don't know where Doris is. I hope she's got her pencil and a warm kitchen.
+And if you're out there, Doris, you'd be proud. I made the cobbler the night before. It was better.
+Anyway, here's a record.
+
+@long_a_27_a
+#: category=longform days=8- phase=weeks
+When I was in fourth grade, I had a pen pal. A girl named Marguerite, in a small town in Oregon.
+Our teacher matched us. She handed me a piece of paper with an address, and said, "Write a letter."
+I had no idea what to say. What do you tell a stranger in Oregon?
+I wrote, "Hello. My name is Milo. I have a dog. It's raining." Then I stopped. That's all I had.
+It took three weeks to get a reply. When it came, I tore it open in the front yard.
+
+@long_a_27_b
+#: category=longform after=long_a_27_a
+Marguerite wrote, "Hello, Milo. I don't have a dog. It's not raining. But I have a horse named Pickle."
+I read it about forty times. A horse named Pickle. It seemed like the most exotic news in human history.
+We wrote to each other for six years. Over time, the letters grew longer. I told her about school, and the dog, and my first real heartbreak.
+She told me about Pickle, and then about a boy named Tyler, and then, about a year later, about how Pickle had died.
+I wrote her the longest letter I'd ever written. It took me all night.
+
+@long_a_27_c
+#: category=longform after=long_a_27_b
+We lost touch, the way you do. College, moves, new addresses. I never saw her face. I'm not sure I'd know her voice.
+But I think about those letters. All that waiting between them. All that time to think of what to say.
+I have a new version of it now. I say my little piece into a microphone, and somewhere it lands.
+I don't wait three weeks to find out. Sometimes I never find out at all.
+But I like to think someone is tearing it open in a front yard.
+Hello. It's Milo. I have a cat. It's raining.
+
+@long_a_28_a
+#: category=longform days=8- phase=weeks
+When I was twelve, I had a paper route. Sixty-one houses, every morning, on a bicycle with a bent front wheel.
+I want to tell you what that taught me. First, it taught me about dogs. Every street has one dog who hates you personally.
+Mine was a very small, very angry terrier named Duchess. She guarded the third house on Elm Street like it was a bank.
+Every day, she'd launch herself at my bicycle, screaming. Every day, I'd pedal faster.
+I thought of her as my arch enemy. We had a relationship.
+
+@long_a_28_b
+#: category=longform after=long_a_28_a
+One morning in December, it was so cold that my fingers had gone stiff. I fumbled a paper, and it fell in the snow right in front of her gate.
+I stopped. Duchess stopped. We stared at each other.
+She sat down, and she looked at the paper. Then she looked at me.
+I carefully reached over the gate and picked it up. She let me. She didn't even growl.
+I think it was too cold for hatred. We had a truce.
+
+@long_a_28_c
+#: category=longform after=long_a_28_b lead=yes
+After that, she'd still bark. But it was a different bark. More of a greeting. A professional courtesy.
+And on the last day of my route, a few years later, I found a dog biscuit tucked under the mat of the third house on Elm Street.
+No note. Just the biscuit.
+I think about that. How sometimes an enemy is just someone you haven't shared a cold morning with.
+It's a small lesson. Maybe not a useful one. But I carry it around.
+Anyway. Here's a record.
+
+@long_a_29_a
+#: category=longform days=8- phase=weeks
+Let me talk about the records downstairs, because I've been spending time in the library, and it's a strange kind of company.
+There are thousands of them, in rows of gray metal shelves. They have a smell. Part cardboard, part dust, part old rain.
+I walk the aisles sometimes in the evening, just trailing my fingers along the spines.
+Each one was somebody's work. A few weeks in a studio, a lot of coffee, and a nervous group of people hoping it would be good.
+And now it sits in a sleeve, in the dark, patient as a stone.
+
+@long_a_29_b
+#: category=longform after=long_a_29_a
+I've noticed little things. Somebody wrote a name in pencil on the inside of a cover, a girl named Joanne, in the neat hand of a kid who borrowed it for good.
+Some sleeves have a coffee ring. Some have a ticket stub tucked inside, like a bookmark.
+There's one record, a gentle old folk album, with a handwritten note: "For Ray. Hope this helps. Love, Carol."
+I don't know who Ray was, or what he needed help with.
+But it stayed in the box all these years. Whatever Carol meant, I hope it helped.
+
+@long_a_29_c
+#: category=longform after=long_a_29_b
+I don't pick every record myself, you know. Sometimes I close my eyes and pull one out.
+A little game. I call it trusting the shelf.
+Some of my best nights came from a record I'd never have chosen.
+If the library has taught me anything, it's that nothing is wasted. Even a record nobody played in thirty years is somebody's Friday night, waiting.
+Anyway. It's quiet down there, in a good way. Like a church for stories.
+I think Carol would approve.
+
+@long_a_30_a
+#: category=longform days=8- phase=weeks
+Tonight I'd like to talk about the roof, and what it taught me about looking at things slowly.
+When I first started going up, I'd stand at the edge and scan. Left to right, quick, like a security guard. Anything wrong? Nope. Back inside.
+It took about a week for me to notice I was missing everything.
+So now, I sit. I put down a folded jacket, and I sit with the binoculars in my lap for ten minutes before I lift them.
+It's like a tiny ritual. I've decided it's a good one.
+
+@long_a_30_b
+#: category=longform after=long_a_30_a
+When you sit that long, the world comes closer. You notice a hawk riding the warm air above the water tower.
+You notice that the maple on the corner has started turning at the very top. One red branch, like a flag.
+You notice that a porch swing, three houses down, is moving a little in the wind.
+Just a little. Back and forth. Like someone just got up.
+That's the sort of thing you'd miss if you only scanned.
+I used to think noticing was a lazy kind of job. It's actually the hardest one.
+
+@long_a_30_c
+#: category=longform after=long_a_30_b lead=yes
+Here's what I'd tell anybody who's feeling jumpy. Sit down for ten minutes. Don't do anything.
+Let the room come to you. The creaks, the shadows, the little habits of your own house.
+Most of what scares us is just something we looked at too fast.
+Then, when you stand up, you'll know your place a little better.
+I'm not saying it fixes everything. But it's the best trick I've got.
+Anyway. The hawk is still up there, riding the air. Here's a record.

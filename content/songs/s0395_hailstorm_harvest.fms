@@ -1,0 +1,53 @@
+# hailstorm harvest: est 2:55
+id: s0395_hailstorm_harvest
+title: Hailstorm Harvest
+artist: a104_corn_belt_revival
+year: 1985
+genre: heartland_rock
+mood: tense, defiant
+energy: 5
+tod: day, evening
+weather: storm
+season: summer
+phase: any
+themes: work, nature, freedom
+vocal: group
+source: library
+bpm: 142
+style: roots rock, ringing guitars, organ, fiddle, rolling drums, shouted harmonies, mid 1980s, fast and fierce, stomping chorus
+seed: 39526
+form: intro verse chorus verse2 chorus solo bridge chorus chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Green wall to the west where the blue used to be
+lyrics: dog's under the truck and he's whimpering for me
+lyrics: Daddy looks up and says nothing at all
+lyrics: then the first stone hits the roof, and then they all fall
+lyrics: they come down like marbles, like a hundred thousand bells
+lyrics: The sound of it is the sound of a farmer's hell
+[section chorus]
+bars: 8
+lyrics: Hail, hail, hailstorm harvest
+lyrics: knock it all down and we'll plant it again
+lyrics: hail, hail, hailstorm harvest
+lyrics: we've buried more than this, my friend
+[section verse2 < verse]
+lyrics: Seven minutes later and it's quiet in the yard
+lyrics: Ice in drifts, the stalks all stripped, the field is scarred
+lyrics: Mama's in the doorway with her hand across her face
+lyrics: The neighbors all stand in their own ruined place
+lyrics: They start to walk toward us with shovels on their backs
+lyrics: Somebody says we'll make it, with the sun upon our tracks
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Every field has got a loser and a winner every year
+lyrics: It's never in the planting, it's the weather that you fear
+lyrics: But you're out again at sunrise, boots upon the ground
+lyrics: You scatter out the seed again and you don't make a sound
+[section outro]
+bars: 8

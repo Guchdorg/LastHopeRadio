@@ -1,0 +1,48 @@
+# pocket full of dimes: batch B06
+id: s1346_pocket_full_of_dimes
+title: Pocket Full of Dimes
+artist: a183_clarence_dupree
+year: 1967
+genre: soul_rnb
+mood: hopeful, upbeat
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: love, road, small_town
+vocal: m
+source: library
+bpm: 112
+style: 1960s Memphis soul, punchy horn section, tight bass, organ, passionate male tenor, live-in-the-room feel, driving and warm
+seed: 42925
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Standing at the booth on the corner of town
+lyrics: Pocket full of dimes, can't put them down
+lyrics: Dial your number and I hear you say
+lyrics: Hello, hello, are you okay
+[section chorus]
+bars: 8
+lyrics: I got a pocket full of dimes
+lyrics: Calling you one more time
+lyrics: A pocket of dimes, a heart of fire
+lyrics: Pocket full of dimes, my one desire
+[section verse2 < verse]
+lyrics: Operator says that'll be a dollar more
+lyrics: I feed the slot and I'm at your door
+lyrics: The line is crackling like a summer storm
+lyrics: Your voice is sweet and warm
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Hold on, hold on, I'm coming home
+lyrics: Hold on, hold on, you're not alone
+[section outro]
+bars: 4

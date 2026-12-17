@@ -1,0 +1,60 @@
+# bingo night at the fire hall: batch N song
+# est 3:08
+id: s0409_bingo_night_at_the_fire_hall
+title: Bingo Night at the Fire Hall
+artist: a005_wade_pruitt_and_the_dry_fork_boys
+year: 1974
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: humor, small_town, friends
+vocal: group
+source: library
+bpm: 138
+style: honky-tonk country, twangy telecaster, fiddle, shuffle drums, rough male lead with group harmonies, fast and playful, 1970s
+seed: 40901
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 20
+lyrics: Aunt Vera's got her lucky troll and seven different pens
+lyrics: she's playing twenty cards at once,
+lyrics: she's done it since back when
+lyrics: the caller is a deacon with a voice like a gravel truck
+lyrics: he says B-nine and Vera yells
+lyrics: and the whole hall's out of luck
+[section chorus]
+bars: 8
+lyrics: Bingo night at the fire hall, the whole town's in the chairs
+lyrics: there's a ham up for the winning and a feud on the stairs
+lyrics: nobody sleeps and nobody leaves
+lyrics: till the last number's called
+lyrics: bingo night at the fire hall, and Vera's got it all
+[section verse2]
+bars: 20
+lyrics: Old Hollis swears he had it but he marked a number wrong
+lyrics: the whole room hollered "bingo!"
+lyrics: and he's been waiting there so long
+lyrics: the ham went to the preacher's wife,
+lyrics: who prayed and never played
+lyrics: and Hollis says the Lord's got
+lyrics: jokes he hadn't thought He'd made
+[section solo]
+bars: 16
+[section verse3]
+bars: 20
+lyrics: So bring your daubers, bring your folding chairs,
+lyrics: bring a pocketful of change
+lyrics: the coffee's bad, the pie is great,
+lyrics: the evening's never strange
+lyrics: we'll holler out the numbers till the lights go out at ten
+lyrics: then we'll all come back on
+lyrics: Tuesday and we'll do it all again
+[section outro]
+bars: 4

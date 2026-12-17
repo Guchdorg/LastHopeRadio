@@ -1,0 +1,48 @@
+# blue envelope mornings: batch AA
+id: s0948_blue_envelope_mornings
+title: Blue Envelope Mornings
+artist: a158_cheyenne_mabry
+year: 1992
+genre: country
+mood: tender, hopeful
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: love, memory, home
+vocal: f
+bpm: 104
+style: early-90s new country, bright acoustic strum, fiddle fills, heartfelt
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:04
+source: library
+seed: 82372
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mailbox flag is up at six o'clock
+lyrics: I walk down slow past the chicken flock
+lyrics: Your handwriting leans like a fencepost
+lyrics: It's the thing I've missed the most
+[section chorus]
+bars: 8
+lyrics: Blue Envelope Mornings, a stamp and a prayer
+lyrics: Blue Envelope Mornings, I'll wait right here
+lyrics: Two hundred miles of paper and ink
+lyrics: Is closer than you think
+[section verse2 < verse]
+lyrics: You say the city's loud and the nights are long
+lyrics: You say you hum our old porch song
+lyrics: I fold your page in my back pocket
+lyrics: Read it again by the lamp, and lock it
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Seven more weeks, seven more weeks
+lyrics: Then I'll hear you on the creaky steps
+[section outro]
+bars: 4

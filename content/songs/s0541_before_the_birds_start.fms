@@ -1,0 +1,29 @@
+# before the birds start: est 2:56 (176s)
+id: s0541_before_the_birds_start
+title: Before the Birds Start
+artist: a141_sandra_whitlock
+year: 1990
+genre: instrumental
+mood: peaceful, tender
+energy: 1
+tod: night, morning
+weather: any
+season: any
+phase: any
+themes: night, hope, memory
+vocal: none
+source: library
+bpm: 60
+style: solo piano instrumental, gentle melodic piano, light reverb, no drums, slow and reflective, hushed pre-dawn mood, early 90s, no vocals
+seed: 49943
+form: intro theme theme2 bridge theme outro
+
+[section intro]
+bars: 4
+[section theme]
+bars: 10
+[section theme2 < theme]
+[section bridge]
+bars: 6
+[section outro]
+bars: 4

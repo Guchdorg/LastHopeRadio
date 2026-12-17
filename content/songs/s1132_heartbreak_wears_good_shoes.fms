@@ -1,0 +1,50 @@
+# heartbreak wears good shoes: est 2:54
+id: s1132_heartbreak_wears_good_shoes
+title: Heartbreak Wears Good Shoes
+artist: a196_pearl_ann_sutter
+year: 1965
+genre: blues
+mood: wry, defiant
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, loss, humor
+vocal: f
+source: library
+bpm: 88
+style: Chicago electric blues, harmonica, shuffling drums, walking bass, big female blues belter, 1960s Chicago electric blues, harmonica, shuffling drums, walking bass, big female blues belter, swaggering slow shuffle
+seed: 81764
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:54
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: You left me for a girl in a blue dress
+lyrics: Said you were sorry, and I said yes
+lyrics: I got my red pumps and I walked on out
+lyrics: Every head in the room turned about
+[section chorus]
+bars: 8
+lyrics: Heartbreak wears good shoes
+lyrics: Heartbreak's got the blues
+lyrics: Click, click, down the street
+lyrics: Heartbreak's got the beat
+[section verse2 < verse]
+lyrics: Held my head up high as a flagpole
+lyrics: Powdered my nose, and I paid my toll
+lyrics: Didn't cry till I got to the gate
+lyrics: Then I cried, and it was great
+[section bridge]
+bars: 8
+lyrics: Next week I'll buy a brand new hat
+lyrics: And I won't think about you or that
+lyrics: Heartbreak wears good shoes, I say
+lyrics: And I'm walking to a better day
+[section solo]
+bars: 8
+[section outro]
+bars: 4

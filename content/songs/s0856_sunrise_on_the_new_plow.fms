@@ -1,0 +1,44 @@
+# sunrise on the new plow: batch X
+id: s0856_sunrise_on_the_new_plow
+title: Sunrise on the New Plow
+artist: a104_corn_belt_revival
+year: 1985
+genre: heartland_rock
+mood: hopeful, upbeat
+energy: 4
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: rebuilding, hope
+vocal: group
+bpm: 124
+style: roots rock, ringing guitars, organ, fiddle, rolling drums, shouted harmonies, roots rock, ringing guitars, organ and fiddle, rolling drums, shouted harmonies, mid 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:58
+source: library
+seed: 82280
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Bank took the old and gave me new
+lyrics: A blade of steel and a morning dew
+lyrics: Plow's still shining, never been mud
+lyrics: Time to turn the soil, a brand new bud
+[section chorus]
+bars: 8
+lyrics: Sunrise on the new plow
+lyrics: Furrows deep and now
+lyrics: Sunrise on the new plow
+lyrics: Hope is all I need, somehow
+[section verse2 < verse]
+lyrics: Daddy's field will grow again
+lyrics: After years of drought and pain
+lyrics: Boots are laced and the sky is red
+lyrics: New day, new row ahead
+[section solo]
+bars: 44
+[section outro]
+bars: 4

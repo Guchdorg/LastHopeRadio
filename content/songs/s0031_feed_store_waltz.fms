@@ -1,0 +1,52 @@
+# feed store waltz: batch A
+id: s0031_feed_store_waltz
+title: Feed Store Waltz
+artist: a117_roscoe_and_alma_teague
+year: 1966
+genre: bluegrass
+mood: tender, upbeat
+energy: 2
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: love, work, small_town
+vocal: duet
+bpm: 84
+seed: 31212
+meter: 3
+source: library
+style: bluegrass waltz, flat-top guitar, light banjo rolls, soft fiddle, upright bass, tight male and female harmony vocals, 1960s, gentle three-quarter swing
+form: intro verse chorus fiddle verse2 chorus banjo verse3 chorus outro
+# est 2:51
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: You came in for the chicken wire and I was counting seed
+lyrics: you wore a pair of overalls and held a sack of feed
+lyrics: I said the mash was on the left, you took the right
+lyrics: and we've stood side by side from morning till night
+[section chorus]
+bars: 8
+lyrics: Dance with me in the feed store, between the bags of grain
+lyrics: the radio is playing and there's a little rain
+lyrics: we'll waltz around the barrels and the pitchfork on the wall
+lyrics: dance with me in the feed store, the sweetest dance of all
+[section fiddle]
+bars: 12
+[section verse2 < verse]
+lyrics: We've sold a million pounds of corn and half a million more
+lyrics: we've sold the neighbors horse tack and a rake and stove
+lyrics: the bell above the doorway rings a tune I know by heart
+lyrics: and I look at you across the room and I fall apart
+[section banjo]
+bars: 12
+[section verse3 < verse]
+lyrics: Now the hair is turning silver and the apron's getting thin
+lyrics: but you still count the kernels and you still make me grin
+lyrics: when we close up on a Saturday and turn the sign around
+lyrics: we waltz between the sacks without a sound
+[section outro]
+bars: 4

@@ -1,0 +1,247 @@
+# Last Hope Radio: song intros, batch B14
+
+@intro_s1642_01
+#: category=intro for_song=s1642_pressed_and_waiting
+Lyle Stamper, with Pressed and Waiting.
+A man holds a claim ticket for years.
+I still have a library card from nineteen eighty. I understand him.
+
+@intro_s1643_01
+#: category=intro for_song=s1643_bar_tab_angel
+The Shady Grove Gamblers, and Bar Tab Angel.
+Boogie piano, shuffle drums, a woman named Millie.
+I'm told she's very patient. I would not test it.
+
+@intro_s1644_01
+#: category=intro for_song=s1644_boots_back_in_the_box
+Dee Dee Calhoun is here with Boots Back in the Box.
+A tidy breakup song with a very clear shipping label.
+Somebody check my cardboard supply. Just in case.
+
+@intro_s1645_01
+#: category=intro for_song=s1645_eleven_mile_quiet
+Rhonda Faye Whitlow and Eleven Mile Quiet.
+A long drive, a short sentence, and a hand on the seat.
+Bring tissues. Mine are mostly for the dust.
+
+@intro_s1646_01
+#: category=intro for_song=s1646_mason_jar_sunrise
+Ginny Lou Hatcher, with Mason Jar Sunrise.
+It's about canning, which I respect and have never finished.
+Somebody ping a lid for me.
+
+@intro_s1647_01
+#: category=intro for_song=s1647_weather_radio_said_maybe
+Callie Marsh, with Weather Radio Said Maybe.
+I trust weather radio about as much as my knees.
+Still, it's a lovely tune about hanging out laundry.
+
+@intro_s1648_01
+#: category=intro for_song=s1648_pay_envelope
+Rex Halvorsen and Pay Envelope.
+A roots rock song about a thin check and a thick spirit.
+I get paid in canned peaches. Rex, I feel you.
+
+@intro_s1649_01
+#: category=intro for_song=s1649_borrowed_amplifiers
+Dennis Hollister, with Borrowed Amplifiers.
+Arena rock built in a garage with a leaky roof.
+I once borrowed a radio. Still got it. Hi, owner.
+
+@intro_s1650_01
+#: category=intro for_song=s1650_skillet_sally_s_boogie
+Kerosene Saints, with Skillet Sally's Boogie.
+Cast iron, cornbread, and a bass player who never stops eating.
+I relate to him more than I will say.
+
+@intro_s1651_01
+#: category=intro for_song=s1651_dandelion_clocks
+Sundown Parade, and Dandelion Clocks.
+Folk rock with a twelve-string and a grandfather's lesson.
+I blew one earlier. It said ten past nothing. Seems right.
+
+@intro_s1652_01
+#: category=intro for_song=s1652_slag_and_sparks
+Wolf Hollow, with Slag and Sparks.
+Double kick drums and a foundry floor.
+This is not a song for a quiet shelf. Please move your breakables.
+
+@intro_s1653_01
+#: category=intro for_song=s1653_dead_battery_moon
+Johnny Vandergriff, with Dead Battery Moon.
+Fuzzy guitar, bad luck, and a car that will not turn over.
+I've been there. I walked, and nobody gave me a ride.
+
+@intro_s1654_01
+#: category=intro for_song=s1654_ferry_at_low_water
+Two Rivers Ramblers, with Ferry at Low Water.
+Mandolin, fog, and a river that does not hurry.
+I have a lot of respect for things that do not hurry.
+
+@intro_s1655_01
+#: category=intro for_song=s1655_sorghum_season
+Hollis Greer, with Sorghum Season.
+A fall song with a mule, a press and a very sweet pan.
+I tried to make syrup once. It became a very sad candle.
+
+@intro_s1656_01
+#: category=intro for_song=s1656_name_in_the_family_bible
+Hattie Combs, with Name in the Family Bible.
+Just a banjo and a voice, and a book of names.
+Go find your family's book tonight. Mine is a library card.
+
+@intro_s1657_01
+#: category=intro for_song=s1657_bus_station_coffee
+Rowan Pell, and Bus Station Coffee.
+Fingerpicked guitar, a long delay, and a very bad cup.
+I do enjoy a bad cup of coffee. It builds character.
+
+@intro_s1658_01
+#: category=intro for_song=s1658_sailboat_money
+Moonlit Pines, with Sailboat Money.
+Smooth harmonies and a tiny sail made of quarters.
+I have a jar too. It holds a button and a feeling.
+
+@intro_s1659_01
+#: category=intro for_song=s1659_your_side_of_the_bed
+Aubrey Lane, with Your Side of the Bed.
+Soft rock, morning light, and a very tidy blanket.
+I make my bed now. It is the only thing I control.
+
+@intro_s1660_01
+#: category=intro for_song=s1660_kept_the_receipt
+Carolyn Westbrook, with Kept the Receipt.
+Soft rock about a blue scarf and a bit of fear.
+I also keep receipts. Mine are for a button.
+
+@intro_s1661_01
+#: category=intro for_song=s1661_sprinkler_season
+Neal Everett, with Sprinkler Season.
+A sunny, breezy tune about hoses and barefoot kids.
+If anyone has a working hose, I will pay in peaches.
+
+@intro_s1662_01
+#: category=intro for_song=s1662_quarters_in_the_dryer
+Cole Prentiss, with Quarters in the Dryer.
+Synth pads, a rainy window, and a lot of quarters.
+I miss laundromats. Washers do not judge anyone.
+
+@intro_s1663_01
+#: category=intro for_song=s1663_rink_lights_and_skate_keys
+Chrome Parade, with Rink Lights and Skate Keys.
+Slap bass, synth stabs, and a rink full of friends.
+I fell down at a rink in nineteen eighty-one. It was brave.
+
+@intro_s1664_01
+#: category=intro for_song=s1664_fountain_penny
+Crystal Avenue, and Fountain Penny.
+A bright pop tune about a coin and a very big wish.
+I tossed a bottle cap in a creek once. It worked out.
+
+@intro_s1665_01
+#: category=intro for_song=s1665_stairwell_echo
+Gristmill, with Stairwell Echo.
+Jangly guitars, quiet verses, and a very loud chorus.
+I've shouted in a stairwell before. The acoustics are excellent.
+
+@intro_s1666_01
+#: category=intro for_song=s1666_seven_dollar_haircut
+Gravel Saint, with Seven-Dollar Haircut.
+A snarly little ode to a barber and a bad mirror.
+I cut my own hair last week. Do not ask.
+
+@intro_s1667_01
+#: category=intro for_song=s1667_detention_slip
+Fuzzbucket, with Detention Slip.
+Fast and loud and about a principal with a very wide grin.
+I was a good student. I just talked a lot.
+
+@intro_s1668_01
+#: category=intro for_song=s1668_grain_elevator_choir
+Blue Collar Sky, with Grain Elevator Choir.
+Anthemic piano, a big singalong, and a steeple made of concrete.
+The elevator is the tallest thing for miles. I have notes.
+
+@intro_s1669_01
+#: category=intro for_song=s1669_sax_in_the_gravel_lot
+Jack Loomis and the Night Shift, with Sax in the Gravel Lot.
+A bar band, a sax man, and nowhere else to be.
+The best concerts happen after the lights go out.
+
+@intro_s1670_01
+#: category=intro for_song=s1670_cracked_mirror_shuffle
+Juke Joint Marrow, with Cracked Mirror Shuffle.
+Barrelhouse piano, bad luck, and a thrown shoe.
+I keep a mirror covered. Nothing personal. It knows what it did.
+
+@intro_s1671_01
+#: category=intro for_song=s1671_third_cup_of_midnight
+Jubal Frye, with Third Cup of Midnight.
+Clean guitar, slow drums, and a truck stop pie.
+I once had four cups. I saw sounds. Do not recommend.
+
+@intro_s1672_01
+#: category=intro for_song=s1672_guitar_in_the_pawn_window
+Willie Lee Brandt, with Guitar in the Pawn Window.
+Texas blues about a cherry red guitar behind glass.
+I looked in a pawn window once. Everything looked at me back.
+
+@intro_s1673_01
+#: category=intro for_song=s1673_whittling_stick
+Big Sandy Pickers, with Whittling Stick.
+A banjo tune about a man and a very patient piece of wood.
+I tried whittling. I made a smaller stick.
+
+@intro_s1674_01
+#: category=intro for_song=s1674_spring_house_cold
+Ivy Dean Mullins, with Spring House Cold.
+A bluegrass memory with a mossy stone house and very good water.
+Please hold your glass up to the springs of your childhood.
+
+@intro_s1675_01
+#: category=intro for_song=s1675_velvet_rope_weather
+Sapphire Embassy, with Velvet Rope Weather.
+Slap bass, shimmering synths, and a very rainy line outside.
+I once waited in line for a library book. Same energy.
+
+@intro_s1676_01
+#: category=intro for_song=s1676_lobby_guppy
+Cold Fountain, with Lobby Guppy.
+Deadpan vocals, cold synths, and a guppy in a lobby.
+I think about that guppy more than I should.
+
+@intro_s1677_01
+#: category=intro for_song=s1677_barefoot_on_the_linoleum
+Rory Whitlock, with Barefoot on the Linoleum.
+Acoustic funk, a yellow kitchen, and a very good morning.
+I wish I had a yellow kitchen. I have a gray one.
+
+@intro_s1678_01
+#: category=intro for_song=s1678_whose_turn_to_dry
+Walter and Ruthie Gaines, with Whose Turn to Dry.
+A soul duet about the great dish debate.
+I always dry. I like to know where the plates live.
+
+@intro_s1679_01
+#: category=intro for_song=s1679_intermission_reel
+The Starlight Drive-In Sound, with Intermission Reel.
+Reverb guitar and a lot of snack bar energy.
+No lyrics. I'm told the popcorn was very loud.
+
+@intro_s1680_01
+#: category=intro for_song=s1680_quarter_past_closing
+The Harlan Beaumont Trio, with Quarter Past Closing.
+Piano, upright bass, and the sound of chairs going up on tables.
+No lyrics. I assume the bartender approves.
+
+@intro_s1681_01
+#: category=intro for_song=s1681_open_window_hallelujah
+Sister Lorraine Tibbs, with Open Window Hallelujah.
+Hammond organ, a full choir, and a very open window.
+Go ahead and open yours. Let some light in.
+
+@intro_s1682_01
+#: category=intro for_song=s1682_paper_route_prophet
+Kid Cumberland, with Paper Route Prophet.
+Funky bass, scratched samples, and a bike at five a.m.
+I had a paper route once. The dog and I reached an understanding.

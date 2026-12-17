@@ -1,0 +1,44 @@
+# friday on the ferry: batch W
+id: s0786_friday_on_the_ferry
+title: Friday on the Ferry
+artist: a014_dub_garrison
+year: 1971
+genre: country
+mood: peaceful, upbeat
+energy: 2
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: river, small_town, work
+vocal: m
+bpm: 96
+style: texas country, shuffle rhythm, fiddle, steel guitar, warm drawling male vocal, easy swing, early 1970s, sunny and unhurried
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82210
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The ferry leaves at half past eight
+lyrics: Whether you're early or you're late
+lyrics: Old Captain Roy knows every name
+lyrics: And every truck that's ever came
+[section chorus]
+bars: 8
+lyrics: Friday on the ferry, slow and wide
+lyrics: Brown water rolling by my side
+lyrics: Nobody here is in a hurry
+lyrics: Friday on the ferry, never worry
+[section verse2 < verse]
+lyrics: A boy with a bucket and a bamboo pole
+lyrics: A lady with a hat and a cake in a bowl
+lyrics: We cross the river like we've done before
+lyrics: And wave at the folks on the other shore
+[section solo]
+bars: 24
+[section outro]
+bars: 4

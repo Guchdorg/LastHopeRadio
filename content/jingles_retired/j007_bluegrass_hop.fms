@@ -1,0 +1,13 @@
+id: j007_bluegrass_hop
+title: Bluegrass Hop
+genre: bluegrass
+style: fast bluegrass jingle, banjo rolls, fiddle, flatpicked guitar, upright bass, tight two-part harmony vocal, station ID
+bpm: 128
+seed: 107
+phase: any
+form: tag
+
+[section tag]
+bars: 4
+lyrics: Last Hope Radio, one hundred point four,
+lyrics: broadcasting from Irvington, and a little bit more

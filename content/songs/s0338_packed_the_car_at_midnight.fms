@@ -1,0 +1,47 @@
+# packed the car at midnight: batch L
+# est 2:54 (174s, 84 bars)
+id: s0338_packed_the_car_at_midnight
+title: Packed the Car at Midnight
+artist: a066_neon_carousel
+year: 1986
+genre: pop80s
+mood: upbeat, hopeful
+energy: 5
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: road, freedom, friends
+vocal: group
+source: library
+bpm: 116
+style: upbeat synth-pop, sparkling keyboards, gated drums, funky bass, bright group vocals, bouncy escape anthem, 1980s
+seed: 6107
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
+
+[section intro]
+bars: 16
+[section verse]
+bars: 8
+lyrics: Packed the car at midnight, with a cooler and a map
+lyrics: Four of us in sunglasses and nobody had a plan
+lyrics: Radio's on loud and we're drumming on the dash
+lyrics: We're going to the lake, or the next one, if we can
+[section chorus]
+bars: 8
+lyrics: Packed the car at midnight, nowhere left to be
+lyrics: Packed the car at midnight, and the road is wide and free
+lyrics: We'll drive until the morning, sing until we're hoarse
+lyrics: Packed the car at midnight, and the engine says of course
+[section verse2]
+bars: 8
+lyrics: Somebody's got a cassette with a song that's out of tune
+lyrics: Somebody's got a pillow, and somebody's got the snacks
+lyrics: We're passing every exit like it's glowing in the moon
+lyrics: And nobody is looking at the clock or looking back
+[section bridge]
+bars: 4
+lyrics: Hold on, hold on, we're nearly there
+lyrics: Hold on, hold on, to the summer air
+[section outro]
+bars: 16

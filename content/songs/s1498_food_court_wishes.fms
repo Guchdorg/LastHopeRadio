@@ -1,0 +1,50 @@
+# food court wishes: batch B10
+id: s1498_food_court_wishes
+title: Food Court Wishes
+artist: a002_june_halloway
+year: 1986
+genre: pop80s
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: love, friends
+vocal: f
+source: library
+bpm: 124
+style: 1980s bright synth-pop, shimmering keys, upbeat drum machine, clear female vocal, danceable and sparkling
+seed: 27423
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:06
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pennies in the fountain pool
+lyrics: Everybody's got a wish
+lyrics: Saturday and the food court is packed
+lyrics: Sneakers squeak on the tile
+[section chorus]
+bars: 8
+lyrics: Make a wish, make a wish
+lyrics: Throw it in the water
+lyrics: Make a wish, make a wish
+lyrics: Maybe he will call
+[section verse2 < verse]
+lyrics: Pretzel smell and neon signs
+lyrics: A boy in a jean jacket stares
+lyrics: I check the mirror in the window
+lyrics: Fix my bangs and hair
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Golden coins and silver dreams
+lyrics: Everybody's looking up
+lyrics: One more penny, one more try
+lyrics: Love's a game of luck
+[section outro]
+bars: 4

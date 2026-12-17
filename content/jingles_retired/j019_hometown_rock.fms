@@ -1,0 +1,17 @@
+id: j019_hometown_rock
+title: Hometown Drive
+genre: classic_rock
+style: polished rock radio station jingle, driving electric guitar riff, tight mixed vocal group harmony, big drums, professional jingle package, station ID
+bpm: 132
+seed: 207
+phase: any
+era: hometown
+subtitle: Hometown 100.4
+form: intro tag
+
+[section intro]
+bars: 1
+[section tag]
+bars: 4
+lyrics: The hits you love,
+lyrics: on Hometown one-oh-oh point four

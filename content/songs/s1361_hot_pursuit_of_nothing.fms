@@ -1,0 +1,43 @@
+# hot pursuit of nothing: est 3:22
+id: s1361_hot_pursuit_of_nothing
+title: Hot Pursuit of Nothing
+artist: a041_marcus_kane_band
+year: 1982
+genre: classic_rock
+mood: upbeat, wry
+energy: 5
+tod: night
+weather: any
+season: summer
+phase: any
+themes: road, freedom, friends
+vocal: m
+source: library
+bpm: 152
+style: gritty rock and roll, saxophone, driving guitars, bar-room piano, hoarse male vocal, gritty rock and roll, saxophone, driving guitars, bar-room piano, hoarse male shout
+seed: 10139
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 16
+lyrics: Seven guys in a rusted-out van
+lyrics: Gas gauge dropping, no master plan
+lyrics: Crossing the county with the windows down
+lyrics: Chasing the lights of the next small town
+[section chorus]
+bars: 16
+lyrics: We're in hot pursuit of nothing
+lyrics: Hot pursuit of nothing at all
+lyrics: Nowhere to be and we're running late
+lyrics: Hot pursuit, we're having a ball
+[section verse2 < verse]
+lyrics: Cops pull up with a flashing light
+lyrics: Ask where we're headed this late at night
+lyrics: Drummer says, "Officer, don't you know"
+lyrics: "We're nowhere, man, and we're gonna go"
+[section solo]
+bars: 32
+[section outro]
+bars: 8

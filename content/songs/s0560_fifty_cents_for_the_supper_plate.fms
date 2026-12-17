@@ -1,0 +1,43 @@
+# fifty cents for the supper plate: batch Q
+id: s0560_fifty_cents_for_the_supper_plate
+title: Fifty Cents for the Supper Plate
+artist: a077_leon_whitfield
+year: 1971
+genre: soul_rnb
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: any
+season: fall, winter
+phase: any
+themes: small_town, friends, family
+vocal: m
+bpm: 108
+seed: 43935
+source: library
+style: classic soul, punchy horns, tight rhythm section, organ, passionate male vocal, handclap groove, 1970s
+form: intro verse chorus verse2 chorus chorus outro
+# est 2:57
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Fifty cents buys the supper plate at the Lodge tonight
+lyrics: Fried chicken, greens and cornbread and a slice of pie
+lyrics: Everybody's coming, the whole town shows up right
+lyrics: You don't need a fancy coat, you just need to come on by
+[section chorus]
+bars: 16
+lyrics: Fifty cents for the supper plate
+lyrics: Come on down, don't be late
+lyrics: Fifty cents for the supper plate
+lyrics: It goes to the church, the Lord is great
+[section verse2]
+bars: 8
+lyrics: Sister Mabel's in the kitchen with the apron and the pan
+lyrics: Deacon's at the cash box counting dimes and dollar bills
+lyrics: Kids are running under tables, everybody has a plan
+lyrics: And the whole room is filled with the music and the thrills
+[section outro]
+bars: 8

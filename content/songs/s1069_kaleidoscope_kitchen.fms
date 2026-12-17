@@ -1,0 +1,50 @@
+# kaleidoscope kitchen: batch AE funk
+id: s1069_kaleidoscope_kitchen
+title: Kaleidoscope Kitchen
+artist: a218_jericho_satin
+year: 1987
+genre: pop80s
+mood: upbeat, hopeful
+energy: 3
+tod: morning, day
+weather: clear
+season: summer
+phase: any
+themes: humor, home
+vocal: m
+bpm: 104
+style: late 1980s psychedelic pop, swirling synths, backwards guitar, sparse funky rhythm guitar, drum machine, dreamy falsetto male vocal, 1987
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:46
+source: library
+seed: 61015
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Breakfast in a dream
+lyrics: Spoons are turning blue
+lyrics: The toaster sings in rhyme
+lyrics: And the sun does too
+[section chorus]
+bars: 8
+lyrics: Kaleidoscope kitchen
+lyrics: Colors in the cup
+lyrics: Kaleidoscope kitchen
+lyrics: Wake the whole world up
+[section verse2 < verse]
+lyrics: Orange juice is gold
+lyrics: Eggs are drifting by
+lyrics: The clock is playing slow
+lyrics: On a rainbow sky
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Turn it round
+lyrics: Turn it right
+lyrics: Every morning
+lyrics: Something bright
+[section outro]
+bars: 4

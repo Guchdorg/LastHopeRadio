@@ -1,0 +1,51 @@
+# mamaw's hands: est 3:22
+id: s0233_mamaws_hands
+title: Mamaw's Hands
+artist: a024_ora_mae_kincaid
+year: 1965
+genre: country
+mood: tender, peaceful
+energy: 2
+tod: morning, evening
+weather: any
+season: any
+phase: any
+themes: family, memory
+vocal: f
+bpm: 76
+seed: 31023
+source: library
+style: mountain country, acoustic guitar, fiddle, plain unadorned female vocal, 1960s Appalachian simplicity, slow and sweet
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:22
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: She snapped her beans on a Sunday, slow as falling rain
+lyrics: Her fingers knew the work by heart, they never missed a one
+lyrics: I sat there on the stoop beside her, learning how to wait
+lyrics: And she hummed a song that had no name and had no end
+[section chorus]
+bars: 8
+lyrics: Mamaw's hands, Mamaw's hands, they've got a map on them
+lyrics: Every line a road she walked, every knuckle a bend
+lyrics: They've buried a husband, they've raised up three boys
+lyrics: And they still reach for me when I come in from the cold
+[section verse2]
+bars: 8
+lyrics: She taught me how to knead the dough and not to be afraid
+lyrics: To lay it down and walk away and let it rise alone
+lyrics: She said the best of anything is made with time and care
+lyrics: She never once said love, but I knew it was there
+[section solo]
+bars: 8
+[section verse3]
+bars: 8
+lyrics: Now my hands are getting older and they look a lot like hers
+lyrics: The same long thumb, the same small scar
+lyrics: My daughter takes them in her own and holds them to her face
+lyrics: And I hear the humming, and I know where we are
+[section outro]
+bars: 4

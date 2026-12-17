@@ -1,0 +1,51 @@
+# cash my check and dance: est 3:12
+id: s0209_cash_my_check_and_dance
+title: Cash My Check and Dance
+artist: a084_toni_rae_pickett
+year: 1991
+genre: soul_rnb
+mood: upbeat, defiant
+energy: 5
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, freedom, friends
+vocal: f
+bpm: 112
+style: early 90s new jack swing soul, punchy drum machine, bouncing synth bass, bright keys, sassy female lead vocal, call-and-response backing
+seed: 18426
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+source: library
+
+[section intro]
+bars: 8
+[section verse]
+bars: 10
+lyrics: Friday at five and I'm out of the door
+lyrics: my feet say we're done, but my heart wants more
+lyrics: I'm crossing the bank before the line gets long
+lyrics: I'm putting on my shoes, and I'm putting on my song
+lyrics: the week was a weight and the weight is gone
+[section chorus]
+bars: 8
+lyrics: Cash my check and dance, cash my check and dance
+lyrics: give me one good hour and a chance
+lyrics: I earned it by the hour and I'll spend it by the song
+lyrics: cash my check and dance all night long
+[section verse2]
+bars: 8
+lyrics: Rent's in the envelope, bus fare in the shoe
+lyrics: the rest is for the floor and the girls and you
+lyrics: there's a band at the club and the floor is packed
+lyrics: and I'm not coming back, I'm not coming back
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Oh, Monday's coming but it can wait
+lyrics: I'm not too tired and it's not too late
+lyrics: clap your hands if you worked all week
+lyrics: you know exactly what I mean
+[section outro]
+bars: 8

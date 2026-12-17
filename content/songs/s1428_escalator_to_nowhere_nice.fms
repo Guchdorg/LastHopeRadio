@@ -1,0 +1,50 @@
+# escalator to nowhere nice: batch B08
+id: s1428_escalator_to_nowhere_nice
+title: Escalator to Nowhere Nice
+artist: a200_marta_lindqvist
+year: 1983
+genre: new_wave
+mood: wry, tense
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: small_town, humor, night
+vocal: f
+source: library
+bpm: 128
+style: quirky synth new wave, staccato keyboard, bouncy bass, brisk drums, cool female vocal, early 1980s, angular and jittery
+seed: 2148
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Mall at two in the afternoon
+lyrics: Mannequins in a row
+lyrics: Riding up and riding down
+lyrics: Nowhere left to go
+[section chorus]
+bars: 8
+lyrics: Escalator to nowhere nice
+lyrics: Up and down again
+lyrics: Escalator to nowhere nice
+lyrics: Never reach the end
+[section verse2 < verse]
+lyrics: Fountain full of pennies
+lyrics: Wishes in the drain
+lyrics: Muzak plays a sad tune
+lyrics: Over and over again
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: The elevator's broken again
+lyrics: Stairs are blocked with tape
+lyrics: I'll keep on riding upward
+lyrics: There's no other way to escape
+[section outro]
+bars: 8

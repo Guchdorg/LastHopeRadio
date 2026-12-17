@@ -1,0 +1,48 @@
+# wrench in the wishing well: batch B09
+id: s1461_wrench_in_the_wishing_well
+title: Wrench in the Wishing Well
+artist: a226_slugbark
+year: 1992
+genre: alt_rock
+mood: defiant, tense
+energy: 4
+tod: evening
+weather: any
+season: spring
+phase: any
+themes: work, small_town
+vocal: m
+source: library
+bpm: 130
+style: early 1990s grunge, quiet clean verses, explosive distorted choruses, raw male vocal, loud-quiet dynamic
+seed: 81186
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:04
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Dropped a wrench in the wishing well
+lyrics: Meant to fix the pump down there
+lyrics: Guess I got my wish in the end
+lyrics: Now there's nothing but a stare
+[section chorus]
+bars: 8
+lyrics: Wrench in the wishing well
+lyrics: Rust and wishes, can't you tell
+lyrics: Everybody wants something to tighten
+lyrics: Wrench in the wishing well
+[section verse2 < verse]
+lyrics: Mister Shelton shrugs and chuckles
+lyrics: Says it's worked for fifty years
+lyrics: Nothing ever gets repaired by hoping
+lyrics: Nothing gets fixed by tears
+[section solo]
+bars: 36
+[section bridge]
+bars: 8
+lyrics: Grab a rope, get in the bucket
+lyrics: Say a prayer and pull
+[section outro]
+bars: 8

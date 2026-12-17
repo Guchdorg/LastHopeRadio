@@ -1,0 +1,50 @@
+# whittling stick: batch B14
+id: s1673_whittling_stick
+title: Whittling Stick
+artist: a204_big_sandy_pickers
+year: 1990
+genre: bluegrass
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: humor, home, small_town
+vocal: group
+source: library
+bpm: 128
+style: progressive bluegrass, banjo, fiddle, mandolin, tight harmonies, bright modern production, lively mid-fast tempo
+seed: 72643
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Grandpa's on the pine bench
+lyrics: Whittling at a stick
+lyrics: Shavings pile around his boots
+lyrics: And he's whittling very quick
+[section chorus]
+bars: 8
+lyrics: Whittling stick, whittling stick
+lyrics: Shave it down to a point
+lyrics: Whittling stick, whittling stick
+lyrics: Let the old knife sing
+[section verse2 < verse]
+lyrics: Dogs lie down in the shade
+lyrics: Flies buzz in the air
+lyrics: Grandma brings the sweet tea out
+lyrics: And she pulls up a chair
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: What's he carving, nobody knows
+lyrics: A whistle or a spoon
+lyrics: He's whittled half the mountain down
+lyrics: And he'll finish it soon
+[section outro]
+bars: 8

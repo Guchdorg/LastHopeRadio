@@ -1,0 +1,50 @@
+# slow river afternoon: batch B08
+id: s1401_slow_river_afternoon
+title: Slow River Afternoon
+artist: a039_burnt_orange_sky
+year: 1973
+genre: classic_rock
+mood: peaceful, tender
+energy: 3
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: river, nature, friends
+vocal: group
+source: library
+bpm: 92
+style: laid-back southern rock, slide guitar, electric piano, loose drums, easy male group vocal, 1970s, lazy summer groove
+seed: 75742
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Lazy water pulls the afternoon
+lyrics: Dragonflies on a fishing line
+lyrics: Nobody's checking the clock
+lyrics: Nobody's got to be on time
+[section chorus]
+bars: 8
+lyrics: Slow river afternoon, drifting on
+lyrics: Let the current carry me
+lyrics: Slow river afternoon, drifting on
+lyrics: Easy as it ought to be
+[section verse2 < verse]
+lyrics: Cooler's full of tea and peaches
+lyrics: Radio down to a hum
+lyrics: Boots kicked off in the clover
+lyrics: Where the quiet people come
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Tomorrow has a hundred worries
+lyrics: Let it keep them for a while
+lyrics: This water's got no hurry
+lyrics: And I never learned to hurry
+[section outro]
+bars: 8

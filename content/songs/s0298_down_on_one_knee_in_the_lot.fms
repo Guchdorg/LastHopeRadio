@@ -1,0 +1,47 @@
+# down on one knee in the lot: est 3:02
+id: s0298_down_on_one_knee_in_the_lot
+title: Down on One Knee in the Lot
+artist: a083_marcellus_odom
+year: 1986
+genre: soul_rnb
+mood: upbeat, tender
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, humor
+vocal: m
+source: library
+bpm: 84
+style: smooth rhythm and blues, electric piano, silky bass, drum machine, velvet male vocal, 1980s soul, smooth electric piano, popping bass, light synth pad, crisp snare, warm male lead vocal with ad-libs, groovy and romantic
+seed: 11137
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: I had a plan, with candles and a table for two
+lyrics: But the restaurant had a fire, and a pipe burst, too
+lyrics: So I stood there with you in the grocery store lot
+lyrics: With a ring in my pocket and my heart running hot
+[section chorus]
+bars: 8
+lyrics: Down on one knee in the lot, baby
+lyrics: Under the lamps, with a cart in the way
+lyrics: Down on one knee, I've got nothing but love
+lyrics: And a shopping cart, and the stars above
+[section verse2 < verse]
+lyrics: You laughed so hard you had to hold your side
+lyrics: An old man clapped from the cab of his ride
+lyrics: You said you'd have said yes at the fancy place too
+lyrics: But I'm glad it's here, where the dream came true
+[section bridge]
+bars: 4
+lyrics: Say yes, say yes, say yes to me
+lyrics: I'll buy you dinner, I swear, you'll see
+[section intro]
+bars: 4
+[section solo]
+bars: 12
+[section outro]
+bars: 4

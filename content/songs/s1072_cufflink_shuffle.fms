@@ -1,0 +1,50 @@
+# cufflink shuffle: batch AE funk
+id: s1072_cufflink_shuffle
+title: Cufflink Shuffle
+artist: a219_the_cufflink_syndicate
+year: 1983
+genre: soul_rnb
+mood: upbeat, wry
+energy: 5
+tod: night, evening
+weather: any
+season: any
+phase: any
+themes: night, humor
+vocal: group
+bpm: 120
+style: early 1980s Minneapolis synth-funk band, Linn-style drum machine, bright synth stabs, chicken-scratch guitar, slap synth bass, swaggering male frontman with group shouts, 1983
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:48
+source: library
+seed: 61018
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sharp suits
+lyrics: Shiny shoes
+lyrics: Fresh shirt
+lyrics: Nothing to lose
+[section chorus]
+bars: 8
+lyrics: Do the cufflink shuffle
+lyrics: Shuffle, shuffle, hey
+lyrics: Do the cufflink shuffle
+lyrics: All night and all day
+[section verse2 < verse]
+lyrics: Tie's on tight
+lyrics: Hair's on straight
+lyrics: Step in line
+lyrics: Don't be late
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Break it down
+lyrics: Hold it there
+lyrics: One more beat
+lyrics: In the air
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# hold that last chord up: est 3:00
+id: s1108_hold_that_last_chord_up
+title: Hold That Last Chord Up
+artist: a163_dennis_hollister
+year: 1980
+genre: classic_rock
+mood: hopeful, defiant
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: hope, friends, freedom
+vocal: m
+source: library
+bpm: 112
+style: 1970s arena rock, layered guitars, soaring male tenor, rolling piano, big chorus, late 1970s arena rock, layered guitars, rolling piano, soaring tenor, big drum fills, anthemic stadium chorus
+seed: 83504
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Curtain's coming down on the third encore
+lyrics: Roadie's rolling cable across the floor
+lyrics: My ears are ringing and my voice is gone
+lyrics: But the crowd keeps singing the last verse on
+[section chorus]
+bars: 8
+lyrics: Hold that last chord up
+lyrics: Don't let it fall
+lyrics: Hold that last chord up
+lyrics: Higher than the wall
+[section verse2 < verse]
+lyrics: Seventeen towns and a rented van
+lyrics: A bass guitar with a broken hand
+lyrics: Nobody told us we'd make it this far
+lyrics: Just one more stage and a guitar
+[section bridge]
+bars: 8
+lyrics: When the lights go out and the seats are bare
+lyrics: There's still a note hanging in the air
+lyrics: Hold it up, hold it up, till the morning comes
+lyrics: And we're singing on, singing on, to the drums
+[section solo]
+bars: 28
+[section outro]
+bars: 4

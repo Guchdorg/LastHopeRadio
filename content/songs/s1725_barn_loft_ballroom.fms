@@ -1,0 +1,48 @@
+# barn loft ballroom: batch B16
+id: s1725_barn_loft_ballroom
+title: Barn Loft Ballroom
+artist: a009_cumberland_switchback
+year: 1989
+genre: country
+mood: upbeat, hopeful
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: friends, small_town, work
+vocal: group
+source: library
+bpm: 132
+style: fast two-step, late 1980s country rock, bright banjo, fiddle, handclaps, stomping drums
+seed: 50799
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:47
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Swept the loft and hung the lanterns
+lyrics: Cousins brought their fiddles down
+lyrics: Hay bales lined the plank floor walls
+lyrics: Half the county's come to town
+[section chorus]
+bars: 8
+lyrics: Swing your partner in the barn
+lyrics: Dust is rising off the boards
+lyrics: Stomp it out till the rafters shake
+lyrics: Tobacco Barn Dance, one more round
+[section verse2 < verse]
+lyrics: Preacher's boy is two-stepping now
+lyrics: Granny taps her cane in time
+lyrics: Somebody brought a jar of peaches
+lyrics: Everybody's dancing, feeling fine
+[section solo]
+bars: 36
+[section bridge]
+bars: 8
+lyrics: Stars come in through the slatted roof
+lyrics: Fiddle bow is smoking, that's the proof
+[section outro]
+bars: 4

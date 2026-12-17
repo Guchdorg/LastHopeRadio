@@ -1,0 +1,49 @@
+# grain elevator lights: batch B11
+id: s1520_grain_elevator_lights
+title: Grain Elevator Lights
+artist: a023_painted_gate
+year: 1989
+genre: country
+mood: defiant, upbeat
+energy: 4
+tod: night
+weather: clear
+season: fall
+phase: any
+themes: work, small_town, night
+vocal: group
+bpm: 128
+style: driving country rock, 1980s, chiming guitars and steady backbeat
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:00
+source: library
+seed: 71760
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Twelve hours in the dust and noise
+lyrics: Hauling beans for the farm boys
+lyrics: Clock says three and I'm still here
+lyrics: Chewing ice and drinking weak tea
+[section chorus]
+bars: 8
+lyrics: Grain elevator lights shining
+lyrics: Standing tall against the dark
+lyrics: Telling the whole county
+lyrics: Somebody's still at work
+[section verse2 < verse]
+lyrics: Truckers wave from the gravel lot
+lyrics: Coffee's black and the coffee's hot
+lyrics: Stars come out like scattered seed
+lyrics: Everybody's got a thing they need
+[section verse3 < verse]
+lyrics: Morning comes with a pink-gold sky
+lyrics: Foreman nods and I say goodbye
+lyrics: Drive home slow with the window down
+lyrics: Sleeping late in my own small town
+[section solo]
+bars: 40
+[section outro]
+bars: 4

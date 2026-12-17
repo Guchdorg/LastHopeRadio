@@ -1,0 +1,50 @@
+# lightning rod heart: batch B08
+id: s1406_lightning_rod_heart
+title: Lightning Rod Heart
+artist: a166_brass_knuckle_choir
+year: 1989
+genre: classic_rock
+mood: tense, defiant
+energy: 5
+tod: night
+weather: storm
+season: summer
+phase: any
+themes: night, freedom, love
+vocal: group
+source: library
+bpm: 144
+style: 1980s hard rock, screaming lead guitar, pounding double-kick drums, gang vocals, glossy production, stormy and intense
+seed: 38445
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:40
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Sky goes white behind the barn
+lyrics: Thunder rolls like freight
+lyrics: I climbed up on the tin roof
+lyrics: Dared the night to wait
+[section chorus]
+bars: 8
+lyrics: Lightning rod heart, strike me
+lyrics: Strike me if you dare
+lyrics: Lightning rod heart, strike me
+lyrics: I'm standing right there
+[section verse2 < verse]
+lyrics: Sheets of rain across my face
+lyrics: Power wires humming wild
+lyrics: Grandma said I was foolish
+lyrics: Born a stormy child
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Let the whole sky open
+lyrics: Let it burn me down
+lyrics: I'll be here when it's over
+lyrics: Standing on the ground
+[section outro]
+bars: 8

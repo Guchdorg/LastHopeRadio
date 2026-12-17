@@ -1,0 +1,49 @@
+# ours anyhow: est 2:58
+id: s0234_ours_anyhow
+title: Ours Anyhow
+artist: a017_faye_ledbetter_and_tom_oakes
+year: 1980
+genre: country
+mood: tender, hopeful
+energy: 2
+tod: any
+weather: any
+season: any
+phase: any
+themes: family, love
+vocal: duet
+bpm: 86
+seed: 31154
+source: library
+style: country duet ballad, acoustic guitar, piano, soft steel guitar, warm male and female harmony vocals, late 70s Nashville, slow build, heartfelt
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:58
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: The paper said adoption, but we never read the word
+lyrics: We just saw a three-year-old with a bag of mismatched socks
+lyrics: He looked up at the both of us and asked us what it costs
+lyrics: We said, nothing, son, come in, you're home
+[section chorus]
+bars: 8
+lyrics: He's not ours by blood, he's ours by choosing
+lyrics: Not ours by the book, but ours anyhow
+lyrics: Every scraped knee and every bedtime question
+lyrics: He's ours right here and ours right now
+[section verse2]
+bars: 8
+lyrics: He chews his lip the way his mother must have done
+lyrics: He's got a freckle on his wrist that neither of us shares
+lyrics: He's got his daddy's stubbornness, I don't know from where
+lyrics: But that's how it goes with everyone we're given
+[section bridge]
+bars: 8
+lyrics: Someday he'll ask about the woman who gave him life
+lyrics: And we will say she loved him enough to let him go
+lyrics: And that we love her for it, and we always will, and so
+lyrics: He's ours, and hers, and all of ours, together
+[section outro]
+bars: 8

@@ -1,0 +1,48 @@
+# trout water breakdown: est 2:53
+id: s0400_trout_water_breakdown
+title: Trout Water Breakdown
+artist: a123_hickory_bend_string_band
+year: 1988
+genre: bluegrass
+mood: upbeat, hopeful
+energy: 5
+tod: morning, day
+weather: clear
+season: spring
+phase: any
+themes: nature, river, freedom
+vocal: group
+source: library
+bpm: 144
+style: old-time string band, clawhammer banjo, fiddle, guitar, stomping feet, group vocals, late 1980s, galloping and bright, joyful breakdown
+seed: 40031
+form: intro verse chorus solo verse2 chorus solo verse3 chorus chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Cold clear water running off the mountain's shoulder
+lyrics: stones are slick with moss, and the current's getting bolder
+lyrics: tie a little feather to a hook as small as grain
+lyrics: and the morning mist is lifting like a hand upon the rain
+[section chorus]
+bars: 8
+lyrics: Trout water, trout water, run along
+lyrics: speckled in the shallows where the shadows throng
+lyrics: trout water, trout water, shining bright
+lyrics: I'll be wading in your arms until the night
+[section verse2 < verse]
+lyrics: Rainbow in the riffle, and a brown beneath the bank
+lyrics: Line's a silver whisper, and it's falling with a plank
+lyrics: Your pulse goes racing when the rod bends to the stream
+lyrics: and the whole world narrows down to what the water means
+[section solo]
+bars: 16
+[section verse3 < verse]
+lyrics: Let it go, let it go, back into the pool
+lyrics: wet your hand before you hold it, that's the golden rule
+lyrics: It flashes off in silver like a thought you couldn't keep
+lyrics: Mountain laurel's blooming, and the evening shadows creep
+[section outro]
+bars: 4

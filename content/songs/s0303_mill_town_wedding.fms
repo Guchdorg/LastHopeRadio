@@ -1,0 +1,47 @@
+# mill town wedding: est 3:02
+id: s0303_mill_town_wedding
+title: Mill Town Wedding
+artist: a100_dakota_fenn
+year: 1988
+genre: heartland_rock
+mood: upbeat, hopeful
+energy: 4
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: love, small_town, family
+vocal: m
+source: library
+bpm: 126
+style: plainspoken heartland rock, acoustic strumming, harmonica, steady drums, raspy male vocal, late 1980s heartland rock, ringing electric guitar, big piano, roaring saxophone, driving beat, gruff earnest male vocal, anthemic and warm
+seed: 11322
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: The whole town's in the church basement setting chairs
+lyrics: The union hall lent the folding tables and the stairs
+lyrics: Her father's in his old suit that doesn't fit like it did
+lyrics: And the preacher's brother's got an accordion, kid
+[section chorus]
+bars: 8
+lyrics: It's a mill town wedding, hear the whistle blow
+lyrics: Everybody's coming, everybody knows
+lyrics: We got nothing fancy, but we've got each other
+lyrics: It's a mill town wedding, and I'm marrying my lover
+[section verse2 < verse]
+lyrics: The shift just ended, and they're in their work clothes
+lyrics: Carrying a sheet cake and a bucket of roses
+lyrics: Her mother's crying already, and it's only half past two
+lyrics: The groom's got a rose and a pair of borrowed shoes
+[section bridge]
+bars: 8
+lyrics: And the band strikes up the song
+lyrics: And we dance all night long
+[section intro]
+bars: 8
+[section solo]
+bars: 32
+[section outro]
+bars: 8

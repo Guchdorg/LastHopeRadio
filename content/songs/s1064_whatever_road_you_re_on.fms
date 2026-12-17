@@ -1,0 +1,48 @@
+# whatever road you're on: batch AD love ballads
+id: s1064_whatever_road_you_re_on
+title: Whatever Road You're On
+artist: a171_dorian_and_june_wyatt
+year: 1981
+genre: soft_rock
+mood: hopeful, tender
+energy: 2
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: love, road
+vocal: duet
+bpm: 70
+style: early 1980s soft rock movie-soundtrack duet ballad, acoustic guitar, piano, tasteful strings, male and female vocals trading verses and joining in the chorus, sweet harmony
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:12
+source: library
+seed: 45013
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I'm on a bus to Tennessee
+lyrics: With a suitcase and a song
+lyrics: I'm thinking of you every mile
+lyrics: And the nights have been so long
+[section chorus]
+bars: 8
+lyrics: Whatever road you're on
+lyrics: I'll meet you at the end
+lyrics: Whatever road you're on
+lyrics: I'm your lover and your friend
+[section verse2 < verse]
+lyrics: I'm on a train to Louisville
+lyrics: With a ticket in my hand
+lyrics: I'm watching all the farmland pass
+lyrics: And I'm longing for your hand
+[section bridge]
+bars: 8
+lyrics: Lord, if you're listening
+lyrics: Bring us home
+lyrics: Bring us home
+lyrics: Together, not alone
+[section outro]
+bars: 4

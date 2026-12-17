@@ -1,0 +1,49 @@
+# lay your lunch pail down: batch T
+id: s0671_lay_your_lunch_pail_down
+title: Lay Your Lunch Pail Down
+artist: a143_zion_hill_harmonizers
+year: 1965
+genre: gospel
+mood: peaceful, hopeful
+energy: 2
+tod: evening
+weather: any
+season: any
+phase: any
+themes: faith, work, home
+vocal: group
+bpm: 82
+seed: 70017
+source: library
+style: traditional gospel quartet, tight male harmonies, clapping, light piano, soulful lead vocal, 1960s, warm and swinging
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:55
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Brother, you've been working since the dawn was gray
+lyrics: Brother, you've been carrying the weight of the day
+lyrics: There's a table spread where the weary are fed
+lyrics: And a light in the window and a soft white bed
+[section chorus]
+bars: 8
+lyrics: Lay your lunch pail down, lay it down
+lyrics: Rest your weary feet on the holy ground
+lyrics: Lay your lunch pail down, lay it down
+lyrics: There's a better day and a better town
+[section verse2]
+bars: 8
+lyrics: Sister, you've been standing at the counter all week
+lyrics: Sister, you've been smiling when it's hard to speak
+lyrics: But the Lord keeps count of the coffee you pour
+lyrics: And the kindness you give at the door
+[section bridge]
+bars: 8
+lyrics: Sing it low, sing it slow
+lyrics: Every mile that you had to go
+lyrics: He knows your name and He knows your load
+lyrics: And He'll meet you where the long road goes
+[section outro]
+bars: 4

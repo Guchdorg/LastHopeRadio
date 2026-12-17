@@ -1,0 +1,44 @@
+# ferry landing hello: batch B04
+id: s1242_ferry_landing_hello
+title: Ferry Landing Hello
+artist: a175_two_rivers_ramblers
+year: 1991
+genre: folk
+mood: upbeat, hopeful
+energy: 3
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: river, friends, small_town
+vocal: group
+source: library
+bpm: 110
+style: modern folk, acoustic guitars, mandolin, upright bass, tight group harmonies, bright natural recording, early 90s warmth
+seed: 77016
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:03
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Ferry's tied up at the muddy ramp
+lyrics: Deckhand's got a clipboard and a lamp
+lyrics: The whole town came down for the first spring ride
+lyrics: Pie on a plank and a rope on the side
+[section chorus]
+bars: 8
+lyrics: Ferry landing hello, wave and say hey
+lyrics: Ferry landing hello, it's a bright new day
+lyrics: Cross the river slow, with the wind in your hair
+lyrics: Ferry landing hello, we'll be there
+[section verse2 < verse]
+lyrics: Little girl counts the ducks off the rail
+lyrics: Old fellow tells a seventeen-bass tale
+lyrics: The engine coughs and the water spreads wide
+lyrics: Both banks are home from either side
+[section solo]
+bars: 32
+[section outro]
+bars: 8

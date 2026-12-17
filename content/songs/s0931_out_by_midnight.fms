@@ -1,0 +1,44 @@
+# out by midnight: batch Z
+id: s0931_out_by_midnight
+title: Out by Midnight
+artist: a095_concrete_violets
+year: 1990
+genre: alt_rock
+mood: defiant, upbeat
+energy: 5
+tod: night
+weather: any
+season: any
+phase: any
+themes: road, freedom, small_town
+vocal: group
+bpm: 148
+style: dark alternative rock, chorused guitar, driving bass, tight drums, deadpan female vocal, fast distorted college rock, driving guitars, pounding drums, shouted vocal, 1990
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:36
+source: library
+seed: 82355
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pack it up, pack it up
+lyrics: Leave the key in the door
+lyrics: Out by midnight
+lyrics: Don't need any more
+[section chorus]
+bars: 8
+lyrics: Out by midnight
+lyrics: Can't stay here
+lyrics: Out by midnight
+lyrics: Say goodbye, dear
+[section verse2 < verse]
+lyrics: Drive it, drive it
+lyrics: Gas gauge down
+lyrics: Out by midnight
+lyrics: Away from this town
+[section solo]
+bars: 48
+[section outro]
+bars: 4

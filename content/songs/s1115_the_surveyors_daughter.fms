@@ -1,0 +1,50 @@
+# the surveyor's daughter: est 2:57
+id: s1115_the_surveyors_daughter
+title: The Surveyor's Daughter
+artist: a174_rowan_pell
+year: 1971
+genre: folk
+mood: hopeful, wry
+energy: 2
+tod: morning
+weather: fog
+season: spring
+phase: any
+themes: home, family, nature
+vocal: m
+source: library
+bpm: 92
+style: 1960s folk revival, fingerpicked acoustic guitar, harmonica, earnest male vocal, coffeehouse warmth, 1960s folk revival, fingerpicked acoustic guitar, harmonica, earnest male vocal, coffeehouse warmth, gentle walking tempo
+seed: 20696
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Her father measured fields with a chain and a pole
+lyrics: Said every line you draw needs a hole
+lyrics: She walked behind him through the early fog
+lyrics: Carrying the stakes and an old gray dog
+[section chorus]
+bars: 8
+lyrics: Surveyor's daughter, where do you go
+lyrics: When the lines are drawn and the fences grow
+lyrics: I walk the land that nobody owns
+lyrics: Between the stones and the old fence bones
+[section verse2 < verse]
+lyrics: He died in March with his transit still set
+lyrics: She took it out on the hill, and not yet
+lyrics: She found the corner marker in the weeds
+lyrics: Wrote a letter to everyone it needs
+[section bridge]
+bars: 8
+lyrics: The county sent a man with a clipboard
+lyrics: He shook her hand, and he looked bored
+lyrics: She said you can have the deeds and the pen
+lyrics: But I keep the hill, and I'll plant again
+[section solo]
+bars: 12
+[section outro]
+bars: 4

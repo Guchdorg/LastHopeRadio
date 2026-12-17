@@ -1,0 +1,45 @@
+# take your time with me: est 2:58
+id: s0297_take_your_time_with_me
+title: Take Your Time with Me
+artist: a079_the_velvet_dials
+year: 1970
+genre: soul_rnb
+mood: tender, peaceful
+energy: 2
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: love
+vocal: group
+source: library
+bpm: 70
+style: smooth vocal soul, lush strings, mellow guitar, soft drums, silky male group harmony, 1970s slow soul ballad, warm Rhodes piano, sustained organ, soft bass, brushed drums, silky group harmonies with a smooth male lead, swaying and intimate
+seed: 11100
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: There's no hurry in the way you hold my hand
+lyrics: The room's gone quiet and the band understands
+lyrics: Put your arms around me, and just sway
+lyrics: We've got all night, and we've got all day
+[section chorus]
+bars: 8
+lyrics: Take your time with me, baby
+lyrics: Take your time with me
+lyrics: The clock can stand still
+lyrics: Take your time with me
+[section verse2 < verse]
+lyrics: I've been rushing all my life, running out of breath
+lyrics: Till I found your slowest dance, and I caught my breath
+lyrics: Your cheek against my shoulder and the world fades out
+lyrics: This is what love is, there's no doubt
+[section bridge]
+bars: 4
+lyrics: Slow, slow, slow it down
+lyrics: Slow is the sweetest sound
+[section intro]
+bars: 4
+[section outro]
+bars: 4

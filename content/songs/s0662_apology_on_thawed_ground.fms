@@ -1,0 +1,54 @@
+id: s0662_apology_on_thawed_ground
+title: Apology on Thawed Ground
+artist: a097_gravel_saint
+year: 1992
+genre: alt_rock
+mood: melancholy, defiant
+energy: 4
+tod: any
+weather: rain
+season: spring
+phase: any
+themes: loss, friends, rain
+vocal: group
+source: library
+bpm: 118
+seed: 60038
+style: gritty alternative rock, buzzy guitar, pounding bass, snarling raw group vocals, early 1990s, quiet verses and loud chorus, muddy and sincere
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:58
+
+[section intro]
+bars: 12
+[section verse]
+bars: 12
+lyrics: I came over to your house
+lyrics: with my boots all caked in clay
+lyrics: Stood out on the lawn where we used to play
+lyrics: You didn't open up the door
+lyrics: you looked out through the pane
+lyrics: I practiced what to say
+lyrics: a hundred times in the rain
+[section chorus]
+bars: 8
+lyrics: I'm sorry on the thawed ground
+lyrics: Sorry on the thawed ground
+lyrics: Your lawn's all mud and I'm all sound
+lyrics: Sorry on the thawed ground
+[section verse2 < verse]
+lyrics: Then you came out on the porch
+lyrics: in your socks and your old coat
+lyrics: You said it took you long enough
+lyrics: and there's a lump in my throat
+lyrics: We sat on the step and shared
+lyrics: a cigarette of silence
+lyrics: And the rain ran down the gutter
+lyrics: like a little bit of violence
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: I don't know how to fix it
+lyrics: But I'll stay here if you let me
+[section outro]
+bars: 8

@@ -1,0 +1,29 @@
+# bottomland sunrise: est 2:55
+id: s0178_bottomland_sunrise
+title: Bottomland Sunrise
+artist: a138_cal_sutherland
+year: 1968
+genre: instrumental
+mood: hopeful, peaceful
+energy: 3
+tod: morning
+weather: clear
+season: any
+phase: any
+themes: nature, home
+vocal: none
+source: library
+bpm: 104
+style: instrumental country guitar, clean twangy electric lead melody, steel guitar swells, light brushed drums, walking bass, bright and optimistic, 1960s, no vocals
+seed: 17834
+form: intro theme theme2 bridge theme outro
+
+[section intro]
+bars: 4
+[section theme]
+bars: 20
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

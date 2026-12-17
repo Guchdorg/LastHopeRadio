@@ -1,0 +1,60 @@
+# forty-five seconds per door: est 2:46
+id: s0193_forty_five_seconds_per_door
+title: Forty-Five Seconds Per Door
+artist: a035_the_ohio_fuse
+year: 1970
+genre: classic_rock
+mood: tense, wry
+energy: 5
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, humor
+vocal: group
+bpm: 150
+style: 1970s garage-psych hard rock, fuzz guitar riff, pounding drums, farfisa organ stabs, shouted group vocals, mechanical stomp
+seed: 18410
+form: intro verse chorus verse2 chorus solo verse3 chorus bridge chorus outro
+source: library
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Belt comes round and the door comes by
+lyrics: I put the bolt in, don't ask why
+lyrics: forty-five seconds, that's all I get
+lyrics: a hundred and forty to go, and I'm not done yet
+lyrics: there's a clock on the wall and a clock in my head
+lyrics: and the foreman's coffee is cold and the line is dead
+[section chorus]
+bars: 8
+lyrics: Forty-five seconds per door
+lyrics: that's what I'm here for, nothing more
+lyrics: I hang it, I turn it, I hang it again
+lyrics: forty-five seconds, then forty-five, then
+[section verse2]
+bars: 12
+lyrics: Charlie on the left has a wife who sings
+lyrics: Maria on the right has a boy who swings
+lyrics: the whistle blows twice and we all go slow
+lyrics: for a bite of baloney and a little hello
+lyrics: then the belt starts back and the doors come by
+lyrics: and the day is a river that's never dry
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: Someday I'll build one car of my own
+lyrics: no clock on the wall, no foreman's tone
+lyrics: I'll park it by the lake and I'll switch it off
+lyrics: and hear what a quiet morning sounds like, soft
+[section bridge]
+bars: 8
+lyrics: Hang it, turn it, bolt it, go
+lyrics: hang it, turn it, here we go
+lyrics: the hand knows what the head forgot
+lyrics: forty-five seconds, that's what we've got
+[section outro]
+bars: 8

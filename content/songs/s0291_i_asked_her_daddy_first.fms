@@ -1,0 +1,47 @@
+# i asked her daddy first: est 2:55
+id: s0291_i_asked_her_daddy_first
+title: I Asked Her Daddy First
+artist: a061_amos_tenney
+year: 1964
+genre: folk
+mood: upbeat, tender
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: love, family, humor
+vocal: m
+source: library
+bpm: 104
+style: early folk ballad, solo acoustic guitar, deep grainy male voice, sparse and quiet, early 1960s folk, plain acoustic guitar, bright banjo, harmonica, handclaps, earnest male vocal, easy walking tempo, storytelling feel
+seed: 10878
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: I walked up the gravel in my best Sunday shoes
+lyrics: Her daddy on the step with a pipe and the news
+lyrics: He looked me over slowly, from my hat to my feet
+lyrics: Said son, you look hungry, or maybe just beat
+[section chorus]
+bars: 8
+lyrics: I asked her daddy first, I asked her daddy first
+lyrics: With a trembling in my knees and a terrible thirst
+lyrics: He said take her, and be kind, and don't go far
+lyrics: I asked her daddy first, then I came for you
+[section verse2 < verse]
+lyrics: He cleared his throat and said she's got a mind of her own
+lyrics: And a head of hair like a field of wheat, full grown
+lyrics: She never took an order and she never will
+lyrics: So whatever you decide, she'll have the final say still
+[section bridge]
+bars: 4
+lyrics: Then she came to the door in her mother's blue shawl
+lyrics: And I forgot the speech and the question and all
+[section intro]
+bars: 4
+[section solo]
+bars: 24
+[section outro]
+bars: 4

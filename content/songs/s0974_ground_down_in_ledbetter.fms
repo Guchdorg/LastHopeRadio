@@ -1,0 +1,44 @@
+# ground down in ledbetter: batch AA
+id: s0974_ground_down_in_ledbetter
+title: Ground Down in Ledbetter
+artist: a196_pearl_ann_sutter
+year: 1966
+genre: blues
+mood: melancholy, defiant
+energy: 3
+tod: night
+weather: rain
+season: winter
+phase: any
+themes: loss, work, home
+vocal: f
+bpm: 82
+style: Chicago electric blues, harmonica, shuffling drums, walking bass, big female blues voice
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:55
+source: library
+seed: 82398
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mine whistle blew at half past three
+lyrics: Husband didn't come home to me
+lyrics: Rain on the tar paper, wind in the pines
+lyrics: Ground down in Ledbetter, losing time
+[section chorus]
+bars: 8
+lyrics: Oh, ground down in Ledbetter, ground down low
+lyrics: Ground down in Ledbetter, where the cold winds blow
+lyrics: Gonna sing it out till the morning light
+lyrics: Ground down in Ledbetter tonight
+[section verse2 < verse]
+lyrics: Neighbors bring a pot of beans
+lyrics: Sit with me by the dim blue gleams
+lyrics: They don't say much, they don't need to
+lyrics: Their hands say what they do
+[section solo]
+bars: 12
+[section outro]
+bars: 4

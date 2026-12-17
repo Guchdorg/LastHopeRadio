@@ -1,0 +1,52 @@
+# hubcap hannah: batch N song
+# est 2:55
+id: s0415_hubcap_hannah
+title: Hubcap Hannah
+artist: a030_highway_sparrow
+year: 1980
+genre: classic_rock
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: road, humor, freedom
+vocal: group
+source: library
+bpm: 132
+style: late 70s boogie rock, crunchy rhythm guitar, slide guitar licks, honky piano, driving drums, raspy group vocals with call-and-response
+seed: 41507
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: Hannah lives out past the county line
+lyrics: in a house with a wall made of shine
+lyrics: every hubcap that ever rolled off a rim
+lyrics: she hung on the siding and now it's a hymn
+[section chorus]
+bars: 8
+lyrics: Hubcap Hannah, Hubcap Hannah
+lyrics: she's got a thousand moons on the barn
+lyrics: Hubcap Hannah, Hubcap Hannah
+lyrics: if you've lost one, she'll know where you've been
+[section verse2]
+bars: 16
+lyrics: Every spring when the potholes thaw
+lyrics: she takes her wagon out to see what she saw
+lyrics: she's got a Chevy, a Ford and a Plymouth or two
+lyrics: and she'll tell you your whole
+lyrics: life from a dent that she knew
+[section solo]
+bars: 8
+[section verse3]
+bars: 16
+lyrics: A trucker once stopped and he cried at the wall
+lyrics: he said that's my mama's old wheel, after all
+lyrics: Hannah just smiled and she took it down
+lyrics: and he drove off with it, shining, out of town
+[section outro]
+bars: 4

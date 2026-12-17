@@ -1,0 +1,50 @@
+# pickup truck almanac: batch B15
+id: s1698_pickup_truck_almanac
+title: Pickup Truck Almanac
+artist: a175_two_rivers_ramblers
+year: 1992
+genre: folk
+mood: wry, upbeat
+energy: 3
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: humor, small_town
+vocal: group
+bpm: 104
+style: lively folk with banjo, mandolin and acoustic guitar, group harmonies, cheerful and loose, early 1990s
+seed: 51886
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:04
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Glove box full of weather facts
+lyrics: Frost on the thirteenth, so they say
+lyrics: Dad's got a tomato in the back
+lyrics: Planted too early, anyway
+[section chorus]
+bars: 8
+lyrics: Pickup truck almanac
+lyrics: Tells me when to plant and when to run
+lyrics: Pickup truck almanac
+lyrics: Never right but always fun
+[section verse2 < verse]
+lyrics: Moon in the quarter, hogs to kill
+lyrics: Beans before the rain
+lyrics: Grandpa swears by the whippoorwill
+lyrics: And checks the page again
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Turn the page, turn the page
+lyrics: Sunrise, sunset time
+lyrics: Turn the page, turn the page
+lyrics: Everything is fine
+[section outro]
+bars: 4

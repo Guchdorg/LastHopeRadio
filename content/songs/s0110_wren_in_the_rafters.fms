@@ -1,0 +1,49 @@
+# wren in the rafters: batch D song
+# est 3:05
+id: s0110_wren_in_the_rafters
+title: Wren in the Rafters
+artist: a055_wren_ashby
+year: 1974
+genre: folk
+mood: hopeful, tender
+energy: 2
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: nature, hope, home
+vocal: f
+source: library
+bpm: 88
+style: acoustic folk, nylon guitar, soft fiddle, delicate female vocal, light brushed percussion, gentle spring morning feel, 1970s
+seed: 4102
+form: intro verse chorus verse2 chorus bridge chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: A little brown wren has moved in the barn
+lyrics: she's weaving a house out of straw and string
+lyrics: she doesn't ask if the roof is sound
+lyrics: she just starts to sing
+[section chorus]
+bars: 8
+lyrics: Little wren in the rafters, build your nest in the beam
+lyrics: there's room for a morning and room for a dream
+lyrics: the days are getting longer, the snow is nearly gone
+lyrics: and you're singing like the whole world's going on
+[section verse2]
+bars: 8
+lyrics: The frost let go of the fence last night
+lyrics: the creek is talking in a brand new voice
+lyrics: I opened the window and let it in
+lyrics: and I didn't have to choose
+[section bridge]
+bars: 4
+lyrics: Not every winter ends the way you plan
+lyrics: but the light comes back through the slats of the barn
+[section solo]
+bars: 8
+[section outro]
+bars: 4

@@ -1,0 +1,53 @@
+# cicada year: est 2:53
+id: s0390_cicada_year
+title: Cicada Year
+artist: a088_static_orchard
+year: 1991
+genre: alt_rock
+mood: tense, wry
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: nature, memory, small_town
+vocal: m
+source: library
+bpm: 138
+style: noisy alternative rock, fuzzy guitar, melodic bass, crashing drums, raw male vocal, early 1990s, loud-quiet dynamics, buzzing feedback, sweaty and restless
+seed: 39021
+form: intro verse chorus verse2 chorus solo bridge chorus chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Seventeen years underground, and now they're climbing out
+lyrics: brown shells on the maple, a million little doubts
+lyrics: the whole yard hums like a transformer in the heat
+lyrics: nobody could sleep, and the sound is in my teeth
+lyrics: I was in the seventh grade the last time that they came
+lyrics: I had braces and a crush and a different name
+[section chorus]
+bars: 8
+lyrics: Seventeen years, seventeen years
+lyrics: one loud summer, then they disappear
+lyrics: seventeen years in the dark and the dirt
+lyrics: one loud summer, tell me what it's worth
+[section verse2 < verse]
+lyrics: Driveway's full of crunchy wings, the dog is eating shells
+lyrics: Neighbors shout across the fence that they can't hear
+lyrics: I'm twenty-four and working at the lumber yard downtown
+lyrics: wondering what I'll look like when the next ones come around
+lyrics: Will I still be here, will I have made it out
+lyrics: Will I be the one who's buzzing, or the one turning around
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: And then one day it's quiet, all at once, it's done
+lyrics: a million little voices, and the silence has begun
+lyrics: only empty shells are hanging on the bark like coats
+lyrics: and I miss the awful racket, I'm still waiting for the notes
+[section outro]
+bars: 8

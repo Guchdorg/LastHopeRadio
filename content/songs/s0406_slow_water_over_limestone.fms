@@ -1,0 +1,29 @@
+# slow water over limestone: est 2:54
+id: s0406_slow_water_over_limestone
+title: Slow Water Over Limestone
+artist: a138_cal_sutherland
+year: 1970
+genre: instrumental
+mood: peaceful, wry
+energy: 2
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: nature, river, freedom
+vocal: none
+source: library
+bpm: 88
+style: instrumental country guitar, clean twangy electric lead, steel guitar, brushed drums, walking bass, late 1960s, relaxed shuffle, sunny and meandering, no vocals
+seed: 40637
+form: intro theme theme2 bridge theme outro
+
+[section intro]
+bars: 4
+[section theme]
+bars: 16
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

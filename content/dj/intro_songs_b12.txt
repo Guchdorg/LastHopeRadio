@@ -1,0 +1,207 @@
+# Last Hope Radio: song intros, batch B12
+
+@intro_s1560_01
+#: category=intro for_song=s1560_barn_wall_calendar
+Barn wall calendar, three months behind. Relatable, honestly.
+This is Barn Wall Calendar, by Painted Gate.
+
+@intro_s1561_01
+#: category=intro for_song=s1561_rented_tuxedo_blues
+A rented tuxedo, a stained shirt, and a dance floor.
+Painted Gate has been there. This is Rented Tuxedo Blues.
+
+@intro_s1562_01
+#: category=intro for_song=s1562_churning_day
+Ora Mae Kincaid takes us to a kitchen and a wooden churn.
+This is Churning Day. I have never made butter, but I respect it.
+
+@intro_s1563_01
+#: category=intro for_song=s1563_nickel_short_of_goodbye
+Hazel Brightwell, a jukebox and a coin that does not drop.
+This is Nickel Short of Goodbye. Keep a few spare, folks.
+
+@intro_s1564_01
+#: category=intro for_song=s1564_cufflinks_in_the_kitchen_drawer
+A pair of cufflinks, an old kitchen drawer, and Lyle Stamper.
+Cufflinks in the Kitchen Drawer. I will not be okay for this one.
+
+@intro_s1565_01
+#: category=intro for_song=s1565_auction_barn_sweetheart
+Dub Garrison, a cattle barn, and a bidding war over the wrong thing.
+Auction Barn Sweetheart.
+
+@intro_s1566_01
+#: category=intro for_song=s1566_wrecking_yard_queen
+Red Mountain Boogie turn the volume way up.
+This is Wrecking Yard Queen. Check your fillings first.
+
+@intro_s1567_01
+#: category=intro for_song=s1567_ten_dollar_guitar
+Gideon Flatt knows that every big sound starts small.
+This is Ten Dollar Guitar. Mine was twelve, and it came with mice.
+
+@intro_s1568_01
+#: category=intro for_song=s1568_beat_the_bus_home
+Mad Tuesday, a fuzz pedal, and a bus nobody wants to ride.
+Beat the Bus Home. Short, loud, and mostly correct.
+
+@intro_s1569_01
+#: category=intro for_song=s1569_mercy_comes_slow
+Lena Strickland, a thunderstorm, and an organ that shakes the room.
+This is Mercy Comes Slow. It's okay to take your time.
+
+@intro_s1570_01
+#: category=intro for_song=s1570_telephone_pole_summer
+The Ohio Fuse remembers a summer you may have had too.
+Telephone Pole Summer. Please do not climb anything.
+
+@intro_s1571_01
+#: category=intro for_song=s1571_sparks_in_the_scrapyard
+Cobalt Mercy brings the hammer, and the sparks.
+This is Sparks in the Scrapyard. Protect your eyes and your ears.
+
+@intro_s1572_01
+#: category=intro for_song=s1572_fence_post_waltz
+Dell and Josie Pardue, two voices and a fence line.
+Fence Post Waltz. Somebody check my eyes, please.
+
+@intro_s1573_01
+#: category=intro for_song=s1573_hand_drum_harvest
+Barley Moon, an accordion, and a barrel of apples.
+This is Hand Drum Harvest. I would trade a lot for a cider right now.
+
+@intro_s1574_01
+#: category=intro for_song=s1574_rowboat_ledger
+A rowboat, a pencil, and Lantern Creek.
+Rowboat Ledger. I keep a ledger too, and mine is mostly cans.
+
+@intro_s1575_01
+#: category=intro for_song=s1575_creek_stone_almanac
+Two Rivers Ramblers read the weather off a rock.
+This is Creek Stone Almanac. Honestly, I trust it over my barometer.
+
+@intro_s1576_01
+#: category=intro for_song=s1576_kite_string_afternoon
+Gentle Weather has a kite and a sky to fill.
+Kite String Afternoon. It sounds like a nap with ambitions.
+
+@intro_s1577_01
+#: category=intro for_song=s1577_rearview_valentine
+Tom Whitacre has kept every valentine in the car.
+This is Rearview Valentine. I keep mine in a binder. Different system.
+
+@intro_s1578_01
+#: category=intro for_song=s1578_slow_dance_beside_the_paint_cans
+Silver Lake Drive, a radio in the paint department, and a quiet waltz.
+Slow Dance Beside the Paint Cans. I would go to this store.
+
+@intro_s1579_01
+#: category=intro for_song=s1579_postcards_from_the_laundromat
+Maple Street Social takes us to the one place everyone ends up.
+Postcards from the Laundromat. Please do not leave your wet things in the dryer.
+
+@intro_s1580_01
+#: category=intro for_song=s1580_roller_skate_telegram
+June Halloway on eight little wheels.
+Roller Skate Telegram. I fell down just listening to it.
+
+@intro_s1581_01
+#: category=intro for_song=s1581_arcade_token_heart
+Neon Carousel and seven tokens.
+This is Arcade Token Heart. I'll put in a quarter, but I'm not very good.
+
+@intro_s1582_01
+#: category=intro for_song=s1582_second_shift_disco
+Dana Mercer says Monday deserves a party.
+Second Shift Disco. I'm not so sure, but I'll allow it.
+
+@intro_s1583_01
+#: category=intro for_song=s1583_gray_bus_windows
+The Pale Umbrellas ride the bus in the fog.
+This is Gray Bus Windows. Bring a sweater and a hobby.
+
+@intro_s1584_01
+#: category=intro for_song=s1584_basement_amp_hum
+Slugbark lives in a basement. Hum turns into noise, eventually.
+Basement Amp Hum. Tell the neighbors I said sorry.
+
+@intro_s1585_01
+#: category=intro for_song=s1585_thrift_store_sweater
+Paper Lanterns Burn found a sweater with a secret in the pocket.
+Thrift Store Sweater. Mine had a coupon for a store that closed.
+
+@intro_s1586_01
+#: category=intro for_song=s1586_sawmill_whistle
+Rick Amundsen goes to the mill at dawn.
+This is Sawmill Whistle. Sawdust is the smell of an honest day.
+
+@intro_s1587_01
+#: category=intro for_song=s1587_friday_envelope_parade
+The Payroll Horns lead a Friday parade.
+Friday Envelope Parade. Spend carefully, as I am saying to myself.
+
+@intro_s1588_01
+#: category=intro for_song=s1588_dime_store_diamond
+Ricky Dale Hanover buys a ring at the five and dime.
+Dime Store Diamond. It's glass, but it still counts.
+
+@intro_s1589_01
+#: category=intro for_song=s1589_mule_don_t_know_my_name
+Blind Henry Tolbert has a long, quiet argument with a mule.
+Mule Don't Know My Name. I relate more than I'd like.
+
+@intro_s1590_01
+#: category=intro for_song=s1590_rent_man_at_the_screen_door
+Big Eddie Moss has a visitor at the door.
+Rent Man at the Screen Door. Hide the good chair.
+
+@intro_s1591_01
+#: category=intro for_song=s1591_whittlin_on_the_depot_bench
+Big Sandy Pickers sit down with a pocketknife and a lot of time.
+Whittlin' on the Depot Bench. Do bring a stick.
+
+@intro_s1592_01
+#: category=intro for_song=s1592_fiddle_case_full_of_letters
+Rocky Branch Express opens a fiddle case and finds a love story.
+Fiddle Case Full of Letters. I did not cry, you did.
+
+@intro_s1593_01
+#: category=intro for_song=s1593_champagne_satellite
+Sapphire Embassy goes into orbit in a dinner jacket.
+This is Champagne Satellite. Dress code is formal.
+
+@intro_s1594_01
+#: category=intro for_song=s1594_kitchen_appliance_love
+Plastic Meridian finds true love at the counter.
+Kitchen Appliance Love. Please unplug the blender first.
+
+@intro_s1595_01
+#: category=intro for_song=s1595_pressed_and_polished
+The Cufflink Syndicate is dressed to the nines.
+This is Pressed and Polished. Please admire from a respectful distance.
+
+@intro_s1596_01
+#: category=intro for_song=s1596_the_boy_next_door_don_t_know
+The Honeywell Sisters have a crush on the neighbor.
+This is The Boy Next Door Don't Know. I bet he does.
+
+@intro_s1597_01
+#: category=intro for_song=s1597_hollow_log_lullaby
+Reuben Ashcroft plays a lullaby on a guitar and a pedal steel.
+Hollow Log Lullaby. Fine for sleeping, fine for stargazing.
+
+@intro_s1598_01
+#: category=intro for_song=s1598_two_a_m_taxi_rank
+Mavis Dupont waits at a taxi stand with a long story.
+Two A.M. Taxi Rank. Please tip your driver.
+
+@intro_s1599_01
+#: category=intro for_song=s1599_vibraphone_snowfall
+The Corner Table Quartet plays something for snow.
+Vibraphone Snowfall. Take your time getting home.
+
+@intro_s1600_01
+#: category=intro for_song=s1600_paper_route_philosophy
+Kid Cumberland delivers newspapers and wisdom at five in the morning.
+This is Paper Route Philosophy. I had a route once. I lost a hat to a dog.
+

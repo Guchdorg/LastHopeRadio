@@ -1,0 +1,55 @@
+# hammer sky: batch B13
+id: s1612_hammer_sky
+title: Hammer Sky
+artist: a040_wolf_hollow
+year: 1987
+genre: classic_rock
+mood: defiant, tense
+energy: 5
+tod: night
+weather: storm
+season: winter
+phase: any
+themes: night, work, freedom
+vocal: group
+source: library
+bpm: 140
+style: late 1980s heavy rock, razor-sharp guitar riffs, bass-heavy rhythm, double-kick drums, powerful male vocal, aggressive and pounding, dark storm energy
+seed: 41612
+form: intro verse chorus verse2 chorus solo bridge verse3 chorus chorus outro
+# est 2:51
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Clouds are heavy iron
+lyrics: Hammers in the sky
+lyrics: Every window shaking
+lyrics: As the lightning rolls by
+[section chorus]
+bars: 8
+lyrics: It's hammer sky
+lyrics: Black and hard and loud
+lyrics: It's hammer sky
+lyrics: Raise a fist at the cloud
+[section verse2 < verse]
+lyrics: Steel on steel in the distance
+lyrics: Thunder turns the drum
+lyrics: The whole county's listening
+lyrics: For the storm to come
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Hold your ground and stand up tall
+lyrics: Let it crash and roar
+lyrics: We're not afraid of any night
+lyrics: We've heard it all before
+[section verse3 < verse]
+lyrics: When the last dark thunder fades
+lyrics: And the sky begins to part
+lyrics: We're still standing in the road
+lyrics: With a fire in our heart
+[section outro]
+bars: 4

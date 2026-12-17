@@ -1,0 +1,50 @@
+# staple gun love: batch B05
+id: s1293_staple_gun_love
+title: Staple Gun Love
+artist: a189_nina_kowalczyk
+year: 1992
+genre: alt_rock
+mood: defiant, tense
+energy: 5
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, humor, small_town
+vocal: f
+source: library
+bpm: 132
+style: angular alt rock, abrasive guitar, tight drums, snarling female vocal, raw dry recording, fast and punchy, early 90s
+seed: 70899
+form: intro verse chorus verse2 chorus solo bridge chorus chorus chorus outro
+# est 2:54
+
+[section verse]
+bars: 8
+lyrics: Hung your face on every pole
+lyrics: Stapled to the bark
+lyrics: Missing, found, I don't care
+lyrics: Dumb in the dark
+[section chorus]
+bars: 8
+lyrics: Staple gun, staple gun
+lyrics: Love is a crime
+lyrics: Staple gun, staple gun
+lyrics: Waste of time
+[section verse2 < verse]
+lyrics: Rain made the ink all run
+lyrics: Your name is a blur
+lyrics: I'll tack up another one
+lyrics: For the town to see her
+[section bridge]
+bars: 8
+lyrics: Click, click, click
+lyrics: Punch, punch, punch
+lyrics: Tape it to the telephone pole
+lyrics: I'm not done, not done
+[section intro]
+bars: 4
+[section solo]
+bars: 24
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# depot bench blues: batch Y
+id: s0893_depot_bench_blues
+title: Depot Bench Blues
+artist: a108_mama_odessa_wray
+year: 1965
+genre: blues
+mood: melancholy
+energy: 1
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, loss, small_town
+vocal: f
+bpm: 66
+style: chicago blues, electric guitar, piano, shuffling drums, commanding female vocal, 1960s slow blues, wailing female vocal, piano, upright bass, brushed drums, sparse guitar licks
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:23
+source: library
+seed: 82317
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sat on the depot bench till half past two
+lyrics: Train came and went, but you were not on it
+lyrics: Station agent turned his lantern low
+lyrics: Said, honey, go on home, you gave it
+[section chorus]
+bars: 8
+lyrics: Oh, that depot bench, that cold depot bench
+lyrics: Holds more tears than any hand can wrench
+lyrics: Oh, that depot bench, that cold depot bench
+lyrics: Holds my lonesome and my sorrow
+[section verse2 < verse]
+lyrics: Maybe you were never coming
+lyrics: Maybe I just wanted to wait
+lyrics: Some folks keep the lamp lit longer
+lyrics: Than the hour it's too late
+[section solo]
+bars: 8
+[section outro]
+bars: 4

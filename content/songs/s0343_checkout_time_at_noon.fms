@@ -1,0 +1,47 @@
+# checkout time at noon: batch L
+# est 3:05 (185s, 60 bars)
+id: s0343_checkout_time_at_noon
+title: Checkout Time at Noon
+artist: a083_marcellus_odom
+year: 1985
+genre: soul_rnb
+mood: tender, melancholy
+energy: 2
+tod: morning
+weather: any
+season: any
+phase: any
+themes: love, loss, road
+vocal: m
+source: library
+bpm: 78
+style: smooth rhythm and blues, electric piano, silky bass, soft drum machine, velvet male vocal, slow late-night groove, mid-80s
+seed: 6372
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Sunlight's on the curtain and the radio's turned low
+lyrics: Your perfume's in the pillow, and your coat is by the chair
+lyrics: The clock says ten past eleven, and I don't want to go
+lyrics: Fifty minutes left of you, and I'm counting every hair
+[section chorus]
+bars: 8
+lyrics: Checkout time at noon, baby, hold me till then
+lyrics: Checkout time at noon, we'll never be here again
+lyrics: Give me every minute that the desk will let us keep
+lyrics: Checkout time at noon, and I can't sleep
+[section verse2]
+bars: 8
+lyrics: There's a maid outside with a cart and a quiet knock
+lyrics: A bellhop in the hall with a smile that's wearing thin
+lyrics: We'll leave the key beside the bed and close the door
+lyrics: And walk into the daylight, and we'll never talk again
+[section bridge]
+bars: 4
+lyrics: One more song on the radio, one more trip around
+lyrics: One more kiss before we're lost to the sound
+[section outro]
+bars: 8

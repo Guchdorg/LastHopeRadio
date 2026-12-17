@@ -1,0 +1,48 @@
+# mom's station wagon: est 3:01
+id: s0164_moms_station_wagon
+title: Mom's Station Wagon
+artist: a091_fuzzbucket
+year: 1990
+genre: alt_rock
+mood: upbeat, wry
+energy: 5
+tod: day
+weather: any
+season: summer
+phase: any
+themes: family, humor, road
+vocal: group
+source: library
+bpm: 132
+style: 1990 punky alternative rock, buzzing guitars, very fast drums, shouted group vocals, gang chorus, scrappy upbeat energy
+seed: 16420
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Wood panel sides and a cracked vinyl seat
+lyrics: four kids in the back and a cooler at our feet
+lyrics: dad's reading maps and mom's got the wheel
+lyrics: we're fighting over comics and we're fighting for a meal
+[section verse2 < verse]
+lyrics: Rolled down the window with a hand-crank twist
+lyrics: waving at a trucker, give him a fist
+lyrics: seat belts are optional, singing's a must
+lyrics: the whole back seat is covered in dust
+[section chorus]
+bars: 8
+lyrics: Mom's station wagon, go, go, go
+lyrics: Mom's station wagon, nice and slow
+lyrics: we're not there yet, but we don't care
+lyrics: Mom's station wagon, take us there
+[section verse3 < verse]
+lyrics: Gas station lunch and a bag of stale chips
+lyrics: dad takes a wrong turn and mom grips
+lyrics: the radio's static, the tape's out of reach
+lyrics: we sing the same song till we reach the beach
+[section solo]
+bars: 16
+[section outro]
+bars: 12

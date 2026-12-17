@@ -1,0 +1,48 @@
+# eleven cents short of home: batch AB
+id: s0985_eleven_cents_short_of_home
+title: Eleven Cents Short of Home
+artist: a153_orville_cantrell
+year: 1967
+genre: country
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: any
+season: fall
+phase: any
+themes: road, home, night
+vocal: m
+bpm: 72
+style: smooth Nashville-sound country, lush strings, background choir, soft piano, warm baritone male vocal, slow waltz-time shuffle, weeping steel guitar, late 1960s Nashville sound
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:06
+source: library
+seed: 82409
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pay phone buzzing at the Route Nine truck stop
+lyrics: I counted out my change twice on the glass
+lyrics: Eleven cents short of the call that gets me home
+lyrics: And the night man says he's sorry, but that's cash
+[section chorus]
+bars: 8
+lyrics: Eleven cents short of home
+lyrics: Down a long and lonesome road
+lyrics: Mama's light is burning on the hill
+lyrics: I'm eleven cents short of home
+[section verse2 < verse]
+lyrics: A trucker slid a dime across the counter
+lyrics: Never said a word, just tipped his cap
+lyrics: Funny how a stranger's kindness travels farther
+lyrics: Than a hundred miles of blacktop on my map
+[section bridge]
+bars: 8
+lyrics: Somebody's always waiting up
+lyrics: Where the porch light meets the lane
+lyrics: And a dime can ring a kitchen phone
+lyrics: And carry me back again
+[section outro]
+bars: 4

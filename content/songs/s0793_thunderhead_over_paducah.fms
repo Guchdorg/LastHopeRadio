@@ -1,0 +1,44 @@
+# thunderhead over paducah: batch W
+id: s0793_thunderhead_over_paducah
+title: Thunderhead Over Paducah
+artist: a026_johnny_vandergriff
+year: 1974
+genre: classic_rock
+mood: tense, defiant
+energy: 4
+tod: evening
+weather: storm
+season: summer
+phase: any
+themes: nature, river, night
+vocal: m
+bpm: 100
+style: blues-based hard rock, fuzzy guitar riffs, thumping bass, big drums, wailing male vocal, heavy slow groove, mid 1970s, stormy and dramatic
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82217
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sky turns purple over the river
+lyrics: Wind comes up and the willows shiver
+lyrics: Dogs go quiet, doors go shut
+lyrics: Thunder rolls out of the cut
+[section chorus]
+bars: 8
+lyrics: Thunderhead over Paducah
+lyrics: Rolling in like a freight train
+lyrics: Thunderhead over Paducah
+lyrics: Pouring down its heavy rain
+[section verse2 < verse]
+lyrics: Lightning writes on the Ohio
+lyrics: Barges tie up, hold on slow
+lyrics: By morning there'll be mud and glass
+lyrics: And the sun will find us, at long last
+[section solo]
+bars: 28
+[section outro]
+bars: 4

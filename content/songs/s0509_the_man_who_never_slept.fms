@@ -1,0 +1,50 @@
+# the man who never slept: est 2:57 (178s)
+id: s0509_the_man_who_never_slept
+title: The Man Who Never Slept
+artist: a030_highway_sparrow
+year: 1981
+genre: classic_rock
+mood: wry, tense
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, small_town, memory
+vocal: m
+source: library
+bpm: 108
+style: melodic rock, bright electric guitars, steady bass, crisp drums, smooth male vocal with harmonies, mysterious storytelling, early 80s
+seed: 49911
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: They say old Amos Tate hasn't slept since fifty-four
+lyrics: Sits up in the barber's chair and watches the door
+lyrics: Says he's waiting on a friend with a debt to be paid
+lyrics: And the clock stopped working the day that the deal was made
+[section chorus]
+bars: 8
+lyrics: The man who never slept, he knows where the secrets lie
+lyrics: The man who never slept, he's got a story in his eye
+lyrics: Ask him for the time, he'll say, It's still tonight
+lyrics: The man who never slept is wide awake and right
+[section verse2]
+bars: 8
+lyrics: Kids dare each other to go knock on the glass
+lyrics: He'll lift one finger as you pass
+lyrics: Nobody's ever heard him yawn or even blink
+lyrics: And his quiet smile is the kind that makes you think
+[section solo]
+bars: 24
+[section verse3]
+bars: 8
+lyrics: I stood out there at midnight with my breath on the pane
+lyrics: He looked right at me like we'd met in the rain
+lyrics: He said, Son, go to bed, you have a whole life to dream
+lyrics: And I've never slept easy since, and I know what he means
+[section outro]
+bars: 4

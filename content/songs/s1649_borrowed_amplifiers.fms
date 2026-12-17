@@ -1,0 +1,50 @@
+# borrowed amplifiers: batch B14
+id: s1649_borrowed_amplifiers
+title: Borrowed Amplifiers
+artist: a163_dennis_hollister
+year: 1979
+genre: classic_rock
+mood: hopeful, upbeat
+energy: 4
+tod: evening
+weather: any
+season: summer
+phase: any
+themes: friends, memory, freedom
+vocal: m
+source: library
+bpm: 116
+style: 1970s arena rock, layered electric guitars, soaring male tenor, rolling piano, big drums, anthemic chorus
+seed: 71371
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Two guitars and a busted drum
+lyrics: A garage with a leaky roof
+lyrics: Borrowed amps from the church hall
+lyrics: We played till we blew a fuse
+[section chorus]
+bars: 8
+lyrics: Borrowed amplifiers, borrowed time
+lyrics: We were rich on a nickel and a rhyme
+lyrics: Borrowed amplifiers, turn them high
+lyrics: Sing it loud until you touch the sky
+[section verse2 < verse]
+lyrics: Nobody came but the neighbor's dog
+lyrics: And the girl who sold us gum
+lyrics: We played like it was Madison Square
+lyrics: And we were the chosen ones
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Years go by, the gear gets sold
+lyrics: The voices wear down thin
+lyrics: But I hear that fuse pop in my dreams
+lyrics: And I would plug it in again
+[section outro]
+bars: 8

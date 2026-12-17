@@ -1,0 +1,50 @@
+# dimmer switch evening: batch B10
+id: s1496_dimmer_switch_evening
+title: Dimmer Switch Evening
+artist: a049_silver_lake_drive
+year: 1984
+genre: soft_rock
+mood: tender, peaceful
+energy: 2
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: love, home
+vocal: group
+source: library
+bpm: 86
+style: 1980s easy rock, shimmering electric guitar, synthesizer pad, soft drums, smooth male lead, slow and warm
+seed: 60879
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:59
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Turn it down, let it glow
+lyrics: Supper dishes in the rack
+lyrics: The kitchen light goes amber low
+lyrics: And the day slips off your back
+[section chorus]
+bars: 8
+lyrics: Dimmer switch evening
+lyrics: Just you and me tonight
+lyrics: Dimmer switch evening
+lyrics: Turn it soft and warm
+[section verse2 < verse]
+lyrics: Radio hums a slow tune
+lyrics: Dog is sleeping on my feet
+lyrics: You are laughing at the paper
+lyrics: Everything feels complete
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: No need to rush the hours
+lyrics: No need to say a word
+lyrics: The best part of the day
+lyrics: Is the quiet that we've earned
+[section outro]
+bars: 4

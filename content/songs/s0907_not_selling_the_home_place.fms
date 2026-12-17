@@ -1,0 +1,44 @@
+# not selling the home place: batch Z
+id: s0907_not_selling_the_home_place
+title: Not Selling the Home Place
+artist: a015_the_lonesome_pike_ramblers
+year: 1959
+genre: country
+mood: defiant, tender
+energy: 3
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: home, family
+vocal: group
+bpm: 112
+style: early country string band, fiddle, upright bass, acoustic guitar, raw male group vocals, old-time country, twin fiddles, upright bass, plain guitar strum, earnest harmonies, late 1950s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:09
+source: library
+seed: 82331
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: A man came by in a shiny car
+lyrics: Said he'd make me rich today
+lyrics: I poured him a cup of coffee
+lyrics: And I sent him on his way
+[section chorus]
+bars: 8
+lyrics: I'm not selling the home place
+lyrics: Not for any price you name
+lyrics: My daddy's hands built this porch
+lyrics: And I'll stand here just the same
+[section verse2 < verse]
+lyrics: They say that times are changing
+lyrics: Let them change around my gate
+lyrics: There's a light in the kitchen window
+lyrics: And it never will be late
+[section solo]
+bars: 40
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# moss on the stereo: batch B11
+id: s1543_moss_on_the_stereo
+title: Moss on the Stereo
+artist: a226_slugbark
+year: 1992
+genre: alt_rock
+mood: defiant, tense
+energy: 5
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: small_town, night, freedom
+vocal: m
+bpm: 102
+style: early 1990s grunge, quiet clean verses, explosive distorted choruses, drop-tuned sludgy guitar, raspy screamed male vocal
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:59
+source: library
+seed: 72059
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Damp basement, the carpet is green
+lyrics: Soggy amp in a cold machine
+lyrics: Drummer's late and the van won't start
+lyrics: Tuning low like a broken heart
+[section chorus]
+bars: 8
+lyrics: Moss on the stereo
+lyrics: Moss on the stereo
+lyrics: Nothing here is going to grow
+lyrics: Moss on the stereo
+[section verse2 < verse]
+lyrics: Mill closed down in the spring of ninety
+lyrics: Brother left and said he'd write me
+lyrics: Cassette hiss and a feedback squeal
+lyrics: Is the only thing that sounds real
+[section bridge]
+bars: 8
+lyrics: Turn it up till the ceiling drips
+lyrics: Turn it up till the whole town slips
+lyrics: Turn it up, we're not alone
+lyrics: Moss on the stereo, we're home
+[section solo]
+bars: 20
+[section outro]
+bars: 4

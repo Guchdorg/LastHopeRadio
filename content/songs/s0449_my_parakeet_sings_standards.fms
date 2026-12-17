@@ -1,0 +1,51 @@
+# my parakeet sings standards: batch N song
+# est 2:59
+id: s0449_my_parakeet_sings_standards
+title: My Parakeet Sings Standards
+artist: a133_dolores_quince
+year: 1970
+genre: jazz_lounge
+mood: wry, hopeful
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: humor, home, memory
+vocal: f
+source: library
+bpm: 118
+style: swinging 60s jazz vocal, walking upright bass, brushed swing drums, light piano comping, muted horn fills, sassy warm female vocal
+seed: 44941
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: I've got a little bird in a gilded cage
+lyrics: he knows every tune from a bygone age
+lyrics: he whistles the blues on a Tuesday night
+lyrics: and a ballad on Sunday, just right
+[section chorus]
+bars: 8
+lyrics: My parakeet sings standards, from the cage on the wall
+lyrics: he's the toast of the evening, he's the best of them all
+lyrics: he's got no sheet music, and he doesn't need a band
+lyrics: my parakeet sings standards, and he's grand
+[section verse2]
+bars: 16
+lyrics: The neighbors come to listen, they bring a cup of tea
+lyrics: they sit and swing together by the window with me
+lyrics: and the bird gets so excited that he ruffles up his feathers
+lyrics: and he scats through all the weathers
+[section solo]
+bars: 8
+[section verse3]
+bars: 16
+lyrics: So if you're ever lonely, come on over, take a seat
+lyrics: there's a bird who'll sing you something sweet
+lyrics: and I'll bring out the cookies and I'll pour you a cup
+lyrics: and we'll swing till the sun comes up
+[section outro]
+bars: 4

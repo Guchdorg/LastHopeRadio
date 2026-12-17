@@ -1,0 +1,44 @@
+# candle in the back pew: batch X
+id: s0840_candle_in_the_back_pew
+title: Candle in the Back Pew
+artist: a065_opal_farnsworth
+year: 1963
+genre: folk
+mood: peaceful, tender
+energy: 1
+tod: night
+weather: clear
+season: winter
+phase: any
+themes: faith, night
+vocal: f
+bpm: 66
+style: traditional ballads, solo autoharp, plain high female voice, no other instruments, traditional ballad, solo autoharp, plain high female voice, 1960s, hushed and prayerful
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:09
+source: library
+seed: 82264
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I lit a candle in the back pew
+lyrics: When no one else was there
+lyrics: I did not know what words to say
+lyrics: So I just sat in prayer
+[section chorus]
+bars: 8
+lyrics: Candle in the back pew
+lyrics: Small and burning slow
+lyrics: Maybe someone's listening
+lyrics: I don't know
+[section verse2 < verse]
+lyrics: Wind outside, the old stove ticks
+lyrics: Snow is on the window sill
+lyrics: If faith is only holding on
+lyrics: Then I am holding still
+[section solo]
+bars: 4
+[section outro]
+bars: 4

@@ -1,0 +1,51 @@
+# paddlewheel morning: batch L
+# est 2:58 (178s, 80 bars)
+id: s0327_paddlewheel_morning
+title: Paddlewheel Morning
+artist: a037_sundown_parade
+year: 1972
+genre: classic_rock
+mood: peaceful, hopeful
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: river, freedom, nature
+vocal: group
+source: library
+bpm: 108
+style: folk rock, jangling twelve-string guitar, warm organ, loose drums, mellow harmonies, easy rolling river feel, early 1970s
+seed: 5524
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 12
+[section verse]
+bars: 8
+lyrics: Mist is on the river and the whistle's on the hill
+lyrics: The deckhand's coiling rope and humming something old
+lyrics: Captain's got a thermos and a cough that won't be still
+lyrics: The water's slow as honey and the morning's slow as gold
+[section chorus]
+bars: 8
+lyrics: Paddlewheel morning, turn me round the bend
+lyrics: Paddlewheel morning, every mile's a friend
+lyrics: Bring me to the landing where the willows touch the shore
+lyrics: I never meant to leave, but I can't help wanting more
+[section verse2]
+bars: 8
+lyrics: Boys are fishing off the pilings with a bucket and a line
+lyrics: A woman on the bank is waving with a dishrag in her hand
+lyrics: I wave back at nothing, and I watch the shadows shine
+lyrics: Where the river meets the sky, and the sky meets the land
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: Someday I'll tie her up beside a quiet little town
+lyrics: Put my boots on solid ground and sleep without a sound
+lyrics: But today the paddles turn, and the river's carrying me down
+lyrics: And I'm happy to be carried, to be lost and to be found
+[section outro]
+bars: 8

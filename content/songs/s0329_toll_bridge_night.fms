@@ -1,0 +1,51 @@
+# toll bridge night: batch L
+# est 3:03 (183s, 96 bars)
+id: s0329_toll_bridge_night
+title: Toll Bridge Night
+artist: a032_gideon_flatt
+year: 1985
+genre: classic_rock
+mood: tense, defiant
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: road, night, freedom
+vocal: m
+source: library
+bpm: 126
+style: guitar-driven rock, crunchy rhythm guitar, big drums, gritty male vocal, singalong chorus, mean mid-tempo stomp, mid-80s
+seed: 5630
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 16
+[section verse]
+bars: 8
+lyrics: Got two quarters and a prayer and a bridge to cross tonight
+lyrics: The toll man's in his booth with a paper and a pipe
+lyrics: Truck behind me honking like it's somebody else's fight
+lyrics: And the river's black as coal and the cables hum like wire
+[section chorus]
+bars: 8
+lyrics: It's toll bridge night, pay the man and fly
+lyrics: Toll bridge night, with the river rolling by
+lyrics: One side's what I know, one side's where I'm bound
+lyrics: And it costs me fifty cents to leave the ground
+[section verse2]
+bars: 8
+lyrics: There's a girl on the far side who said that she'd be there
+lyrics: There's a thunderhead that's coming up the valley fast
+lyrics: There's a wheel gone soft in my hands and a chill in the air
+lyrics: And the bridge goes on forever, and it's built to last
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: Toll man tips his hat, says have yourself a night
+lyrics: I say keep the change, mister, and I'm gone like a ghost
+lyrics: Past the rusted girders and the reflectors burning white
+lyrics: To the only thing I ever wanted, and I want it most
+[section outro]
+bars: 16

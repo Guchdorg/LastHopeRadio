@@ -1,0 +1,49 @@
+# foreman never smiles: batch T
+id: s0698_foreman_never_smiles
+title: Foreman Never Smiles
+artist: a033_mad_tuesday
+year: 1968
+genre: classic_rock
+mood: defiant, wry
+energy: 5
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, humor
+vocal: group
+bpm: 148
+seed: 70044
+source: library
+style: garage rock, fuzz guitar, rattling tambourine, raw drums, shouted male group vocals, 1968, snarling and fun
+form: intro verse chorus verse2 chorus solo bridge chorus chorus chorus chorus outro
+# est 2:48
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Whistle in the morning and the line starts to move
+lyrics: Hard hat on, got a lot to prove
+lyrics: Man in the office with a stopwatch in his hand
+lyrics: Never says a word, never gives a hand
+[section chorus]
+bars: 8
+lyrics: Foreman never smiles, foreman never smiles
+lyrics: Walking up and down the line for miles
+lyrics: Foreman never smiles, he's got a frown
+lyrics: Foreman never smiles in this town
+[section verse2]
+bars: 8
+lyrics: I told a joke and it went right past
+lyrics: Told another and it fell down fast
+lyrics: Maybe he's thinking of a better place
+lyrics: Where nobody works and he can find his face
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: One of these days, we'll bring him a pie
+lyrics: And we'll see if he can wave goodbye
+[section outro]
+bars: 8

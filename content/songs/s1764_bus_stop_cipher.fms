@@ -1,0 +1,48 @@
+# bus stop cipher: batch B16
+id: s1764_bus_stop_cipher
+title: Bus Stop Cipher
+artist: a210_tru_element
+year: 1992
+genre: hiphop
+mood: wry, upbeat
+energy: 3
+tod: morning
+weather: any
+season: fall
+phase: any
+themes: friends, small_town, humor
+vocal: group
+source: library
+bpm: 92
+style: early 1990s hip hop, jazzy samples, heavy drum break, deep bass, tag-team group raps
+seed: 36348
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:47
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Six forty-five, we're waiting on the bus
+lyrics: Bench is cold and the coffee's hot
+lyrics: Mike's got a rhyme about the driver
+lyrics: Dre's got three, he's not stopping
+[section chorus]
+bars: 8
+lyrics: Bus stop cipher, round the bench
+lyrics: Bus stop cipher, don't be tense
+lyrics: Pass the mic and pass the beat
+lyrics: Bus stop cipher on the street
+[section verse2 < verse]
+lyrics: Backpack heavy, bass is steady
+lyrics: Lady's got a ham biscuit to share
+lyrics: Rolling up and rolling out
+lyrics: Driver's honking, we don't care
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Ride or walk, we hold the line
+lyrics: Rhyme till the bus is on time
+[section outro]
+bars: 4

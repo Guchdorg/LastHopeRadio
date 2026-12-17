@@ -1,0 +1,50 @@
+# mud on my slide: batch B11
+id: s1528_mud_on_my_slide
+title: Mud on My Slide
+artist: a034_lena_strickland
+year: 1979
+genre: classic_rock
+mood: defiant, tense
+energy: 4
+tod: evening
+weather: rain
+season: fall
+phase: any
+themes: river, freedom, rain
+vocal: f
+bpm: 112
+style: bluesy rock, slide guitar, organ, tight drums, powerful raspy female vocal, 1970s, stormy groove
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 3:00
+source: library
+seed: 71864
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: River's rising past the old mill door
+lyrics: Mud on my boots and I want more
+lyrics: Slide on my finger, hat on tight
+lyrics: Tonight I'm playing by lightning light
+[section chorus]
+bars: 8
+lyrics: Mud on my slide, mud on my slide
+lyrics: Let it rain, let it ride
+lyrics: Mud on my slide, mud on my slide
+lyrics: I won't stop, I won't hide
+[section verse2 < verse]
+lyrics: Bar's got water to the knee
+lyrics: Band plays on, you can't stop me
+lyrics: Organ floating, drummer's wet
+lyrics: Best damn gig I've played yet
+[section bridge]
+bars: 8
+lyrics: When floods go down, the sun comes round
+lyrics: I'll still be here with my wild sound
+lyrics: Scrape the silt off every string
+lyrics: And let the whole wet county sing
+[section solo]
+bars: 28
+[section outro]
+bars: 4

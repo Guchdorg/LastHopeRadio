@@ -1,0 +1,57 @@
+# everything has a ticket number: batch O
+# est 2:40
+id: s0481_everything_has_a_ticket_number
+title: Everything Has a Ticket Number
+artist: a090_nora_pike
+year: 1992
+genre: alt_rock
+mood: wry, melancholy
+energy: 3
+tod: any
+weather: any
+season: any
+phase: any
+themes: work, humor, loss
+vocal: f
+source: library
+bpm: 96
+seed: 45428
+style: lo-fi alternative, distorted guitar, minimal drums, raw cracked female vocal, 1990s, loose and bitter-funny
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: Pawnshop on the corner has my guitar in a case
+lyrics: Seventy dollars and a yellow ticket with my name
+lyrics: The man behind the counter has a mustache and a cough
+lyrics: He said "Come back in thirty days, or I'll sell it off"
+
+[section chorus]
+bars: 8
+lyrics: Everything has a ticket number
+lyrics: My guitar, my watch, my mother's ring
+lyrics: Everything has a ticket number
+lyrics: Except what I'm still trying to sing
+
+[section verse2]
+bars: 8
+lyrics: I've been to see it twice, just to say hello
+lyrics: Through the glass it looks so lonesome in the neon glow
+lyrics: I'll be back on Friday with a hundred and a prayer
+lyrics: And if I get the money I won't leave it there
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: Thirty days, thirty days
+lyrics: Hold on to what I love
+lyrics: Thirty days and I'll be back
+lyrics: With every dollar I'm made of
+
+[section outro]
+bars: 4

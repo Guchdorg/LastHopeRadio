@@ -1,0 +1,50 @@
+# time clock sunrise: batch B03
+id: s1212_time_clock_sunrise
+title: Time Clock Sunrise
+artist: a191_rick_amundsen
+year: 1988
+genre: heartland_rock
+mood: hopeful, defiant
+energy: 4
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: work, hope, small_town
+vocal: m
+bpm: 116
+style: late 80s heartland rock, driving drums, ringing guitar, saxophone solo, gravelly working-man vocal, big sunrise chorus
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 3:02
+source: library
+seed: 77043
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Punch the card at a quarter to six
+lyrics: Sun's coming up behind the plant
+lyrics: Thermos steaming in a lunchbox hand
+lyrics: Say a prayer that the line won't slant
+[section chorus]
+bars: 8
+lyrics: Time clock sunrise, time clock sunrise
+lyrics: Every day I'm punching in the dawn
+lyrics: Time clock sunrise, time clock sunrise
+lyrics: I've still got a little left going on
+[section verse2 < verse]
+lyrics: Foreman's got a joke about the weather
+lyrics: Welder's got a picture of his girl
+lyrics: We work for the weekend and the paycheck
+lyrics: And a small piece of the world
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: When the whistle blows at the end of the day
+lyrics: I'll walk out under a sky of rose
+lyrics: Tired, but my own man, my own way
+lyrics: And everybody knows
+[section outro]
+bars: 4

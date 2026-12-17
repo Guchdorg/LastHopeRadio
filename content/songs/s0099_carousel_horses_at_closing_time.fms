@@ -1,0 +1,54 @@
+# carousel horses at closing time: batch C song
+id: s0099_carousel_horses_at_closing_time
+title: Carousel Horses at Closing Time
+artist: a066_neon_carousel
+year: 1986
+genre: pop80s
+mood: melancholy, upbeat
+energy: 4
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: memory, small_town, night
+vocal: group
+source: library
+bpm: 116
+style: shimmering synth-pop, bell-like keyboards, bouncy funky bass, electronic drums, bright yet bittersweet group vocals, 1986 amusement-park glow
+seed: 9901
+form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
+# est 2:53
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: The lights go out one by one
+lyrics: the barker puts away his sign
+lyrics: the cotton candy's all sold out
+lyrics: and the hour's closing time
+[section pre]
+bars: 4
+lyrics: Painted ponies, painted eyes
+[section chorus]
+bars: 8
+lyrics: Carousel horses at closing time
+lyrics: dreaming of the ride that's almost done
+lyrics: carousel horses, going round and round
+lyrics: and the last one's just begun
+[section verse2]
+bars: 8
+lyrics: The ticket girl is counting stubs
+lyrics: the Ferris wheel is slowing down
+lyrics: a kid is crying in his dad's arms
+lyrics: for the end of the little town
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: We'll come back when the summer comes
+lyrics: we'll ride until we're sore
+lyrics: but tonight we'll stand beside the gate
+lyrics: and watch the horses once more
+[section outro]
+bars: 4

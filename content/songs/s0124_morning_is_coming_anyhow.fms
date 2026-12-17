@@ -1,0 +1,50 @@
+# morning is coming anyhow: batch D song
+# est 2:57
+id: s0124_morning_is_coming_anyhow
+title: Morning Is Coming Anyhow
+artist: a144_sister_odell_barnett
+year: 1968
+genre: gospel
+mood: hopeful, upbeat
+energy: 4
+tod: morning
+weather: any
+season: any
+phase: any
+themes: hope, faith, home
+vocal: f
+source: library
+bpm: 108
+style: gospel, organ, tambourine, piano, strong church-choir backing, powerful female vocal, joyful handclap groove, 1960s
+seed: 4202
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: You can lie awake all night and stare up at the ceiling
+lyrics: you can count your every trouble
+lyrics: like a string of tarnished beads
+lyrics: the darkness may be thick as a blanket on the hillside
+lyrics: but the rooster knows something that you need
+[section chorus]
+bars: 8
+lyrics: Morning is coming anyhow, anyhow!
+lyrics: Wipe your eyes, 'cause the sky is turning gray
+lyrics: morning is coming anyhow, anyhow!
+lyrics: the Lord is bringing in a brand new day
+[section verse2]
+bars: 8
+lyrics: The bills are on the table and the cupboard's looking thin
+lyrics: the doctor shook his head and said we'd wait and see
+lyrics: but I've never seen a night go on forever
+lyrics: and the sun keeps every promise that it makes to me
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Hold on, hold on, the night is almost through
+lyrics: there's a light on the other side of you
+[section outro]
+bars: 4

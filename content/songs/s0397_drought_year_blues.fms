@@ -1,0 +1,43 @@
+# drought year blues: est 3:00
+id: s0397_drought_year_blues
+title: Drought Year Blues
+artist: a113_roxanne_teal
+year: 1987
+genre: blues
+mood: melancholy, defiant
+energy: 3
+tod: evening
+weather: hot
+season: summer
+phase: any
+themes: nature, work, loss
+vocal: f
+source: library
+bpm: 80
+style: modern blues rock, fiery electric guitar, organ, solid drums, smoky female vocal, 1980s, slow burning twelve-bar, sweltering and aching
+seed: 39728
+form: intro verse verse2 solo verse3 verse4 outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Ain't had a drop since the Fourth of June
+lyrics: ain't had a drop since the Fourth of June
+lyrics: corn leaves curl like paper and the creek has lost its tune
+[section verse2 < verse]
+lyrics: Sky is a blue enamel pan, not a cloud to be found
+lyrics: sky is a blue enamel pan, not a cloud to be found
+lyrics: cattle stand there bawling and the pond is cracked ground
+[section solo]
+bars: 4
+[section verse3 < verse]
+lyrics: Preacher prayed for rain on Sunday, the whole church sweat
+lyrics: preacher prayed for rain on Sunday, the whole church sweat
+lyrics: all I got was thunder, and it hasn't come down yet
+[section verse4 < verse]
+lyrics: But I'll plant again next April with a hope that's thin
+lyrics: yes, I'll plant again next April with a hope that's thin
+lyrics: 'cause the rain comes back to Kentucky, and I'll be there
+[section outro]
+bars: 4

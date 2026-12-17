@@ -1,0 +1,44 @@
+# strobe and shadow: batch X
+id: s0857_strobe_and_shadow
+title: Strobe and Shadow
+artist: a128_digital_zoo
+year: 1983
+genre: new_wave
+mood: upbeat, tense
+energy: 4
+tod: night
+weather: clear
+season: any
+phase: any
+themes: night, freedom
+vocal: group
+bpm: 130
+style: robotic synth new wave, sequenced synthesizers, drum machine, playful vocoder-like group vocals, robotic synth new wave, sequenced synthesizers, drum machine, playful vocoder-like group vocals, early 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:57
+source: library
+seed: 82281
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Strobe light flickers, shadows flip
+lyrics: Hands go up and hips go dip
+lyrics: Synth pulse in the floor
+lyrics: I can't take any more
+[section chorus]
+bars: 8
+lyrics: Strobe and shadow, flash and gone
+lyrics: Strobe and shadow, dance till dawn
+lyrics: Frozen in a cone of light
+lyrics: Strobe and shadow, midnight
+[section verse2 < verse]
+lyrics: Mirror ball on the ceiling spins
+lyrics: The night is young, the fun begins
+lyrics: Robot moves and laser lights
+lyrics: Dancing through the neon nights
+[section solo]
+bars: 48
+[section outro]
+bars: 4

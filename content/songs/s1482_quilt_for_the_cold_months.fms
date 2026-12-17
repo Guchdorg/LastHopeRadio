@@ -1,0 +1,48 @@
+# quilt for the cold months: batch B10
+id: s1482_quilt_for_the_cold_months
+title: Quilt for the Cold Months
+artist: a024_ora_mae_kincaid
+year: 1964
+genre: country
+mood: tender, peaceful
+energy: 1
+tod: night
+weather: snow
+season: winter
+phase: any
+themes: family, home, memory
+vocal: f
+source: library
+bpm: 72
+style: 1960s mountain country, soft acoustic guitar, lonesome fiddle, plain unadorned female vocal, very sparse percussion, slow
+seed: 38047
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:07
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Grandma cut her husband's shirts
+lyrics: Into squares of blue and grey
+lyrics: Stitched them on a frame by the stove
+lyrics: While the snow piled up outside
+[section chorus]
+bars: 8
+lyrics: Quilt for the cold months
+lyrics: Every patch a day gone by
+lyrics: Quilt for the cold months
+lyrics: Pull it up, and close your eyes
+[section verse2 < verse]
+lyrics: Here's the flannel from his work coat
+lyrics: Here's the Sunday gingham dress
+lyrics: Every stitch is small and even
+lyrics: Every knot is tied in prayer
+[section bridge]
+bars: 8
+lyrics: The wind can rattle all it wants
+lyrics: The windows frost and sing
+lyrics: Under all that patchwork love
+lyrics: Winter has no sting
+[section outro]
+bars: 4

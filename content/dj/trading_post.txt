@@ -1,0 +1,268 @@
+# Last Hope Radio: the Trading Post (listener swap notes)
+@trade_sledgehammer_01
+#: category=trading_post phase=weeks,months days=5- power=off
+It's time for the Last Hope Trading Post.
+Someone left a note under the back door last night.
+They're looking for a sledgehammer.
+They'll trade the generator magazine for it.
+That's the one with the pictures of Big Doug's cousins.
+A sledgehammer, which, respectfully, terrifies me.
+But a generator magazine is a very good thing.
+Swap at the church steps, in daylight.
+Bring a friend, leave your item, and walk away.
+
+@trade_sledgehammer_02
+#: category=trading_post phase=weeks,months days=5-
+Good news for the Last Hope Trading Post.
+The sledgehammer person found their sledgehammer.
+They left a note in the coffee can to say thank you.
+The generator magazine found a new home too.
+I'm told it has coffee stains already.
+That's how you know it's loved.
+If you're still looking for something, leave a note.
+I check the can by the fire-escape ladder every morning.
+
+@trade_early_tv_01
+#: category=trading_post phase=early days=5-
+This is the Last Hope Trading Post.
+A note came in from somebody on the east side.
+They want batteries for a little portable television.
+They say it only gets static, but they like the static.
+I understand that more than I'd like to admit.
+They'll trade a box of candles.
+Meet at the bench by the old feed store.
+Daytime only, please, and tell somebody where you're going.
+
+@trade_early_hairdryer_01
+#: category=trading_post phase=early
+Time for the Trading Post, fellow indoor enthusiasts.
+One listener wants a car battery for a hair dryer.
+Wait, no. It's the other way around.
+They're offering a hair dryer for a car battery.
+I'm not sure they've heard about the power.
+Another note asks for bleach and offers wool socks.
+That one makes sense.
+Trade in daylight, and don't linger.
+
+@trade_bowling_01
+#: category=trading_post days=5-
+The Last Hope Trading Post is now open.
+Somebody is offering a bowling ball.
+They did not say what they want for it.
+They said, "Make me an offer."
+I can only picture one use, and I don't love it.
+Another note wants canned food and offers a fishing rod.
+Swap at the mailbox at the end of Elm.
+Leave it and walk away.
+
+@trade_cat_01
+#: category=trading_post
+A note for the Trading Post came in on a torn envelope.
+It's from a cat.
+Well, it's written by a person, on the cat's behalf.
+The cat would like a better human.
+In exchange, the current human offers a bag of cat food.
+I'm told the cat is very picky.
+I would like to say this isn't a trade I can broker.
+I'm only the bulletin board.
+Please be kind to your cat.
+
+@trade_jigsaw_01
+#: category=trading_post days=5-
+The Last Hope Trading Post, a quick one.
+Someone has a whole jigsaw puzzle.
+Well, minus one piece.
+They are very honest about the missing piece.
+They'll trade it for a can opener.
+I think that's fair.
+Also, someone wants a tent and has sheets to swap.
+Swap at the church steps, in daylight.
+
+@trade_insulin_01
+#: category=trading_post days=5-
+This is the Last Hope Trading Post.
+This one is serious.
+A listener needs insulin, and they're running low.
+They'll trade anything they have.
+They have canned food, batteries and a sewing kit.
+If you can help, leave a note in the coffee can.
+Please check the date before you trade.
+I know this is hard to say on a radio.
+Be careful out there.
+Be kind to each other.
+
+@trade_formula_01
+#: category=trading_post days=5-
+The Last Hope Trading Post.
+A note came in this morning, in careful handwriting.
+A family is looking for baby formula.
+They can offer seeds, wool socks and a gas can.
+I read it twice before I could say it out loud.
+If you have some, please think about it.
+Swap at the bench by the old feed store.
+Daylight, and bring somebody with you.
+
+@trade_guitar_01
+#: category=trading_post phase=weeks,months days=5-
+It's time for the Last Hope Trading Post.
+A listener has a guitar, and they'd trade it for seeds.
+They say they can't play, and they'd rather eat.
+Another listener says the guitar is a good one.
+I don't know a lot about guitars.
+I know a lot about wanting music in the house.
+If you take it, I hope somebody learns it.
+Swap at the mailbox at the end of Elm.
+
+@trade_months_carpentry_01
+#: category=trading_post phase=months
+Trading Post time, fellow indoor enthusiasts.
+A listener will teach carpentry for a sack of flour.
+That's a real trade, and honestly, a good one.
+Somebody else has two laying hens and wants a shovel.
+A shovel for a chicken. I'd do that.
+Meet at the church steps, in daylight.
+Bring a friend, and let the chicken go first.
+I'm kidding. Mostly.
+
+@trade_months_seeds_01
+#: category=trading_post phase=months season=spring days=5-
+Spring has brought out the Last Hope Trading Post.
+Lots of seeds this week.
+Tomato, bean, and something labeled "mystery squash."
+People want gardening tools, and a few want a hoe.
+One note offers a goat kid for a fishing rod.
+I'm not sure what the goat thinks.
+Swap at the bench by the old feed store.
+Daylight only. Leave it and walk away.
+
+@trade_winter_coat_01
+#: category=trading_post season=winter weather=cold,snow days=5-
+The Last Hope Trading Post, cold weather edition.
+Someone needs a winter coat, size large.
+They'll trade a propane tank, and it's still half full.
+Another note wants wool socks and offers a can opener.
+If you have a spare coat, it's a good time to share.
+Stay warm, fellow indoor enthusiasts.
+Swap at the church steps, in daylight.
+Bring a friend, and don't linger in the cold.
+
+@trade_power_off_01
+#: category=trading_post power=off
+A ham operator relayed this one to the Trading Post.
+Somebody wants a car battery and a spark plug.
+They'll trade a bag of rice and a crowbar.
+Without the power, everyone is a mechanic now.
+Another note wants a propane torch.
+They offer a stack of paperback books.
+I'd like to see those books, honestly.
+Swap at the mailbox at the end of Elm.
+
+@trade_tools_01
+#: category=trading_post phase=weeks,months days=5-
+This is the Last Hope Trading Post.
+One note wants a saw and offers a can of coffee.
+Another wants a crowbar and offers a hammer.
+That feels like the same problem, so please talk.
+A third wants fishing line, and offers duct tape.
+Duct tape is the best currency we have.
+Swap in daylight, at the church steps.
+Leave it and walk away.
+
+@trade_books_01
+#: category=trading_post phase=weeks,months days=5-
+The Last Hope Trading Post, the book edition.
+Someone wants the Electronics Magazine.
+They'll trade a carpentry book for it.
+Another listener wants a cooking book, and offers nails.
+And there's a herbalist book that nobody has bid on.
+I'd bid on it, if I were allowed.
+I'm just the bulletin board.
+Swap at the bench by the old feed store.
+
+@trade_hunting_01
+#: category=trading_post phase=months days=5-
+The Last Hope Trading Post.
+A farmer wants help with fences.
+They'll trade a side of smoked meat for an axe.
+Another listener has a hunting rifle they don't need.
+They'd trade it for canned food and a sewing kit.
+That's all I'll say about that one.
+Meet at the church steps, in daylight.
+Bring a friend, and keep your hands where we can see them.
+
+@trade_medicine_01
+#: category=trading_post days=5-
+It's time for the Last Hope Trading Post.
+A note asks for antibiotics, and offers a tent.
+Another wants bleach, and offers a sewing kit.
+I'm not a doctor. I fix transmitters.
+Please read the label, and please be careful.
+If you're sick, ask a neighbor to do the swap.
+Leave it on the steps and walk away.
+Wash your hands. I mean it.
+
+@trade_cigs_01
+#: category=trading_post days=5-
+Here's the Last Hope Trading Post.
+Someone wants cigarettes, and they're offering sheets.
+I'd like to say I don't approve.
+But I'm in no position to lecture anyone.
+Somebody else wants a water dispenser bottle.
+They'll trade a bag of nails.
+Swap at the mailbox at the end of Elm.
+Daylight only, and keep your voice down.
+
+@trade_fishing_01
+#: category=trading_post phase=weeks,months season=summer days=5-
+Summer notes for the Last Hope Trading Post.
+Someone is looking for fishing line.
+They'll trade a jar of pickles.
+Someone else has a fishing rod, and wants a gas can.
+I can see a pattern, and it ends at the river.
+A reminder to fish in pairs.
+Swap at the bench by the old feed store.
+Daylight, and don't linger.
+
+@trade_gas_01
+#: category=trading_post phase=weeks,months
+Trading Post, from the coffee can by the fire-escape.
+A listener needs two gas cans and a spark plug.
+They'll trade a shovel and a bag of seeds.
+Somebody else would trade a gas can for batteries.
+I wish I could pair them up.
+I can only read the notes.
+If those two meet at the church steps, good luck.
+Daylight only.
+
+@trade_odd_01
+#: category=trading_post phase=early,weeks days=5-
+The Last Hope Trading Post, oddities department.
+Somebody is trading a canoe paddle for a can of peaches.
+Another has a whole box of birthday candles.
+They want a can opener, and I think that's fair.
+There's also a lamp shaped like a fish.
+No one has asked for the lamp.
+I'm told it's in good condition.
+Swap at the mailbox at the end of Elm.
+
+@trade_milo_01
+#: category=trading_post days=5-
+Someone asked me, in a note, to come to a swap.
+They said I could pick up my own trade.
+Thank you, but I don't leave the building.
+I'm a bulletin board with a microphone.
+Here's what I can do.
+I can read your note out loud.
+Slip it under the back door, or into the coffee can.
+Last Hope Radio will do the rest.
+
+@trade_closing_01
+#: category=trading_post days=5-
+Before the next song, a word about the Trading Post.
+Please trade in daylight.
+Bring a friend, and tell somebody where you're going.
+Leave your item, take theirs, and walk away.
+Don't linger, and don't be a stranger.
+Last Hope Radio will keep the can by the ladder dry.
+A sledgehammer, a seed packet, a puzzle missing one piece.
+It all goes to someone who needs it.

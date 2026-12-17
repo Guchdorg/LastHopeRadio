@@ -1,0 +1,253 @@
+# Last Hope Radio: song intros, batch B08
+
+@intro_s1395_01
+#: category=intro for_song=s1395_the_cat_ate_the_casserole
+Buck Tolliver, with The Cat Ate the Casserole.
+His one big hit, if you count the cat.
+I count the cat. She earned it.
+
+@intro_s1396_01
+#: category=intro for_song=s1396_borrowed_my_truck_kept_my_dog
+Buck Tolliver, and Borrowed My Truck, Kept My Dog.
+Everybody has a cousin like Virgil.
+I have two, and neither returns anything.
+
+@intro_s1397_01
+#: category=intro for_song=s1397_lamplight_on_the_ledger
+Orville Cantrell, with Lamplight on the Ledger.
+Velvet baritone, slow strings.
+Bring a pencil and a little patience.
+
+@intro_s1398_01
+#: category=intro for_song=s1398_clothesline_lullaby
+Orville Cantrell, with Clothesline Lullaby.
+Warm baritone, slow strings.
+Somebody put a baby to sleep with this one.
+
+@intro_s1399_01
+#: category=intro for_song=s1399_say_it_twice_sugar
+Bobbi Sue Hargis, with Say It Twice, Sugar.
+She sings like she's daring you to try.
+I'm not trying. I value my ears.
+
+@intro_s1400_01
+#: category=intro for_song=s1400_rhinestone_in_the_dishwater
+Bobbi Sue Hargis, with Rhinestone in the Dishwater.
+Good advice: check the sink before you grieve.
+I have checked. I found a spoon.
+
+@intro_s1401_01
+#: category=intro for_song=s1401_slow_river_afternoon
+Burnt Orange Sky, with Slow River Afternoon.
+Perfect for a glass of water and no hurry.
+Maybe a short nap. I won't tell.
+
+@intro_s1402_01
+#: category=intro for_song=s1402_two_pines_and_a_hammock
+Burnt Orange Sky, and Two Pines and a Hammock.
+That is a complete life plan.
+I'm adding it to my list.
+
+@intro_s1403_01
+#: category=intro for_song=s1403_coffee_at_the_weigh_station
+Marty Kovac Band, with Coffee at the Weigh Station.
+He sounds like a man on the road since Tuesday.
+This song fits. Pour a cup.
+
+@intro_s1404_01
+#: category=intro for_song=s1404_piano_in_a_pawn_shop_window
+Marty Kovac Band, with Piano in a Pawn Shop Window.
+Every pawn shop has one. They all look sad.
+Mine had an accordion. Different problem.
+
+@intro_s1405_01
+#: category=intro for_song=s1405_steel_toe_saturday
+Brass Knuckle Choir, with Steel Toe Saturday.
+Loudest thing in Lexington, and Lexington has horses.
+Turn it up. Mind the windows.
+
+@intro_s1406_01
+#: category=intro for_song=s1406_lightning_rod_heart
+Brass Knuckle Choir, with Lightning Rod Heart.
+Please do not climb on the roof in a storm.
+I've done it. I'm telling you as a friend.
+
+@intro_s1407_01
+#: category=intro for_song=s1407_apples_in_the_cellar_dark
+Ada and Silas Burkett, with Apples in the Cellar Dark.
+They harmonize like two people sharing coffee.
+I have forty jars of applesauce. Come visit.
+
+@intro_s1408_01
+#: category=intro for_song=s1408_two_cups_on_the_windowsill
+Ada and Silas Burkett, and Two Cups on the Windowsill.
+Mornings are better with someone to share a mug.
+Even a small cat counts. I checked.
+
+@intro_s1409_01
+#: category=intro for_song=s1409_tape_hiss_and_candle_wax
+Fern Hollis, with Tape Hiss and Candle Wax.
+She recorded in a closet. It's the nicest thing I own.
+Light a candle. Carefully.
+
+@intro_s1410_01
+#: category=intro for_song=s1410_the_cello_in_the_hall
+Fern Hollis, with The Cello in the Hall.
+Slow and hushed, with cello and a little fog.
+Keep a tissue near. Or a sock. I use socks.
+
+@intro_s1411_01
+#: category=intro for_song=s1411_saxophone_on_the_stairwell
+Teddy Larkin, with Saxophone on the Stairwell.
+He once cried on the radio, and so did I.
+It was a good cry. Highly recommended.
+
+@intro_s1412_01
+#: category=intro for_song=s1412_late_bus_to_your_street
+Teddy Larkin, with Late Bus to Your Street.
+Rain on the window, wipers keeping time.
+Good company for a long wait.
+
+@intro_s1413_01
+#: category=intro for_song=s1413_quilt_square_promises
+Dorian and June Wyatt, with Quilt Square Promises.
+They're who I'd call to talk a sad man down.
+Mostly because they'd bring a blanket.
+
+@intro_s1414_01
+#: category=intro for_song=s1414_walking_you_to_the_mailbox
+Dorian and June Wyatt, and Walking You to the Mailbox.
+Nothing in the mailbox. Everything in the walk.
+I check mine daily. It's mostly coupons.
+
+@intro_s1415_01
+#: category=intro for_song=s1415_neon_laundromat
+Moxie Rae, with Neon Laundromat.
+Leather jacket, drum machine, a lot of lint.
+I would absolutely dance at a laundromat.
+
+@intro_s1416_01
+#: category=intro for_song=s1416_skate_key_heart
+Moxie Rae, with Skate Key Heart.
+Roller rinks smelled like popcorn and bravery.
+I fell twice. It was worth it.
+
+@intro_s1417_01
+#: category=intro for_song=s1417_photobooth_strip
+Tavia Sterling, with Photobooth Strip.
+She reinvented herself four times in ten years.
+I reinvented my haircut once. It lasted an afternoon.
+
+@intro_s1418_01
+#: category=intro for_song=s1418_thrift_store_sweater_weather
+Paper Hymnal, with Thrift Store Sweater Weather.
+Nobody knows what it's about, and I love it.
+I own that exact sweater. It is orange.
+
+@intro_s1419_01
+#: category=intro for_song=s1419_humming_fridge_hymn
+Paper Hymnal, with Humming Fridge Hymn.
+A song for standing in the kitchen at night.
+I have done this. The fridge sings flat.
+
+@intro_s1420_01
+#: category=intro for_song=s1420_keys_in_the_gutter
+Jade Sorenson, with Keys in the Gutter.
+This is for when you need to yell at nobody.
+Fine. Yell. I'll hold the umbrella.
+
+@intro_s1421_01
+#: category=intro for_song=s1421_closing_time_math
+Last Call Mercantile, with Closing Time Math.
+A band to hear at closing time, and it's closing time.
+Funny how that works.
+
+@intro_s1422_01
+#: category=intro for_song=s1422_last_quarter_on_the_jukebox
+Last Call Mercantile, with Last Quarter on the Jukebox.
+Everybody's got one song that fits.
+Mine changes weekly. Tonight it's this one.
+
+@intro_s1423_01
+#: category=intro for_song=s1423_grain_elevator_gospel
+Tess McBride, with Grain Elevator Gospel.
+She writes little stories and sings them like prayers.
+The elevator is a prayer made of concrete.
+
+@intro_s1424_01
+#: category=intro for_song=s1424_landlord_knocks_twice
+Pearl Ann Sutter, with Landlord Knocks Twice.
+She proved a heartbreak can have swagger.
+So can a late rent. Barely.
+
+@intro_s1425_01
+#: category=intro for_song=s1425_swagger_in_my_sorrow
+Pearl Ann Sutter, with Swagger in My Sorrow.
+Heartbreak with a hip in it.
+Take notes. I certainly did.
+
+@intro_s1426_01
+#: category=intro for_song=s1426_crawdad_creek_courtin
+Opal and Wiley Strunk, with Crawdad Creek Courtin'.
+They put the whole county in two voices.
+Bring a bucket. They'll want crawdads.
+
+@intro_s1427_01
+#: category=intro for_song=s1427_cabin_smoke_and_kettle
+Opal and Wiley Strunk, with Cabin Smoke and Kettle.
+Mandolin, banjo, and a pot of coffee.
+Best way to start a winter morning.
+
+@intro_s1428_01
+#: category=intro for_song=s1428_escalator_to_nowhere_nice
+Marta Lindqvist, with Escalator to Nowhere Nice.
+The odd one in my collection, and I'm very proud of her.
+Staccato keyboards. Strict hair.
+
+@intro_s1429_01
+#: category=intro for_song=s1429_polaroid_weather
+Marta Lindqvist, with Polaroid Weather.
+Shake it, shake it, wait for the fog to clear.
+Works on photos. Works on Mondays, mostly.
+
+@intro_s1430_01
+#: category=intro for_song=s1430_payday_promise
+Clarence Dupree, with Payday Promise.
+He sang like he'd stake his soul on every line.
+He did. Mind the horns.
+
+@intro_s1431_01
+#: category=intro for_song=s1431_hand_jive_on_the_front_steps
+The Honeywell Sisters, with Hand Jive on the Front Steps.
+They could sweeten a bad Monday by clearing their throats.
+This is the whole summer in three minutes.
+
+@intro_s1432_01
+#: category=intro for_song=s1432_velvet_elevator
+Denny Z, with Velvet Elevator.
+Nobody holds one note longer, and I have timed it.
+I sat down afterward. No regrets.
+
+@intro_s1433_01
+#: category=intro for_song=s1433_one_more_olive_please
+Mavis Dupont, with One More Olive, Please.
+She turns the radio into a lamp-lit bar.
+I'll have what she's having. An olive.
+
+@intro_s1434_01
+#: category=intro for_song=s1434_the_piano_player_knows
+Mavis Dupont, with The Piano Player Knows.
+Somebody always knows. That's the job.
+Sit down, be still, let the piano talk.
+
+@intro_s1435_01
+#: category=intro for_song=s1435_wash_me_in_the_morning_light
+Sister Lorraine Tibbs, with Wash Me in the Morning Light.
+The best thing I can play on a bad morning.
+Clap along. Everyone's welcome. Even the cat.
+
+@intro_s1436_01
+#: category=intro for_song=s1436_cassette_crate_cipher
+Tru Element, with Cassette Crate Cipher.
+They'd trade bars until the sun came up, and sometimes did.
+Pass the mic. Gently. It's borrowed.

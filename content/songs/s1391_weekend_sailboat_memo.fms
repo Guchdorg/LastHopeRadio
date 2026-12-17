@@ -1,0 +1,29 @@
+# weekend sailboat memo: est 3:02
+id: s1391_weekend_sailboat_memo
+title: Weekend Sailboat Memo
+artist: a225_denny_z
+year: 1992
+genre: instrumental
+mood: upbeat, hopeful
+energy: 3
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: freedom, river, nature
+vocal: none
+source: library
+bpm: 104
+style: late 1980s smooth jazz, breathy soprano saxophone lead, soft drum machine, electric piano, fretless bass, early 1990s smooth jazz, breezy soprano saxophone lead, light drum machine, electric piano, slap bass, no vocals, sunny
+seed: 60020
+form: intro theme theme2 bridge theme outro
+
+[section intro]
+bars: 4
+[section theme]
+bars: 21
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

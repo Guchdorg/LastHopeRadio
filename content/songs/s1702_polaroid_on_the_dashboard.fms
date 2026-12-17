@@ -1,0 +1,50 @@
+# polaroid on the dashboard: batch B15
+id: s1702_polaroid_on_the_dashboard
+title: Polaroid on the Dashboard
+artist: a053_neal_everett
+year: 1988
+genre: soft_rock
+mood: melancholy, wry
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: memory, road
+vocal: m
+bpm: 98
+style: smooth late 1980s soft rock, glossy electric guitar, soft synth keys, steady drums, warm male vocal
+seed: 51914
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:06
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: A Polaroid stuck to the dash
+lyrics: Fading in the August sun
+lyrics: You on the pier, a sunburn rash
+lyrics: Squinting, always on the run
+[section chorus]
+bars: 8
+lyrics: Polaroid on the dashboard
+lyrics: Going pale in the light
+lyrics: Polaroid on the dashboard
+lyrics: Holding on tonight
+[section verse2 < verse]
+lyrics: Every mile it turns more blue
+lyrics: Your smile goes soft and thin
+lyrics: I wipe the glass and think of you
+lyrics: And where we might have been
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Shake it, shake it, watch it fade
+lyrics: Memories come slow
+lyrics: Shake it, shake it, watch it fade
+lyrics: Still I let you go
+[section outro]
+bars: 4

@@ -1,0 +1,51 @@
+# scenic route: batch L
+# est 3:05 (185s, 80 bars)
+id: s0359_scenic_route
+title: Scenic Route
+artist: a135_ellis_marchand
+year: 1978
+genre: jazz_lounge
+mood: peaceful, wry
+energy: 2
+tod: day
+weather: clear
+season: fall
+phase: any
+themes: road, freedom, nature
+vocal: m
+source: library
+bpm: 104
+style: modern jazz vocal, electric piano, soft saxophone, bass, light drums, smoky male baritone, loose and easygoing swing, late 1970s
+seed: 7220
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 12
+[section verse]
+bars: 8
+lyrics: They say the interstate is quicker, but I'm in no hurry
+lyrics: Take the scenic route, my friend, and see what you can see
+lyrics: A barn with a quilt painted on, and a creek, and a quarry
+lyrics: And a woman at a fruit stand who will sell a pear to me
+[section chorus]
+bars: 8
+lyrics: Take the scenic route, you'll be late, but so what
+lyrics: Take the scenic route, and tell me what you've got
+lyrics: A thousand little views, and a million little leaves
+lyrics: Take the scenic route, it's the way that I believe
+[section verse2]
+bars: 8
+lyrics: A covered bridge, leaning, with a sign that says be quiet
+lyrics: There's a dog who guards a gate with a grave and noble air
+lyrics: A white church with a yard that's in a riot
+lyrics: Of marigolds and zinnias and children everywhere
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: So I'll be late for supper and I'll be late for work
+lyrics: Late for everything I never wanted to be early for
+lyrics: The scenic route is slow, but I'll tell you, there's a perk
+lyrics: It brings you to a place you never knew you were looking for
+[section outro]
+bars: 8

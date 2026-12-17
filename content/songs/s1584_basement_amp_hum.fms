@@ -1,0 +1,44 @@
+# basement amp hum: batch B12
+id: s1584_basement_amp_hum
+title: Basement Amp Hum
+artist: a226_slugbark
+year: 1992
+genre: alt_rock
+mood: tense, defiant
+energy: 5
+tod: night
+weather: any
+season: winter
+phase: any
+themes: night, freedom, friends
+vocal: m
+source: library
+bpm: 132
+style: early 1990s grunge, quiet clean verses, explosive distorted choruses, rough male vocal, heavy drums, sludgy
+seed: 43835
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:54
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Cable's coiled on the concrete floor
+lyrics: Amp is humming in the dark
+lyrics: Nobody upstairs is awake
+lyrics: We practice in the quiet
+[section chorus]
+bars: 8
+lyrics: Hum, hum, turn it up
+lyrics: Hum, hum, break the cup
+lyrics: Every wall will feel it shake
+lyrics: Hum, hum, we're awake
+[section verse2 < verse]
+lyrics: Drummer's late, bass is flat
+lyrics: The singer lost his voice
+lyrics: But the amp is warm like an old dog
+lyrics: And we play till morning light
+[section solo]
+bars: 40
+[section outro]
+bars: 8

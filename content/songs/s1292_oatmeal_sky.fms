@@ -1,0 +1,52 @@
+# oatmeal sky: batch B05
+id: s1292_oatmeal_sky
+title: Oatmeal Sky
+artist: a188_paper_hymnal
+year: 1992
+genre: alt_rock
+mood: wry, melancholy
+energy: 3
+tod: morning
+weather: fog
+season: fall
+phase: any
+themes: small_town, memory, humor
+vocal: group
+source: library
+bpm: 100
+style: fuzzy indie rock, detuned guitars, wandering bass, loose drums, mumbled male vocal, lo-fi hazy early 90s
+seed: 70862
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section verse]
+bars: 8
+lyrics: Wake up in my jacket
+lyrics: Gray in the bedroom door
+lyrics: Radio's saying something
+lyrics: I turn it off and ignore
+[section chorus]
+bars: 8
+lyrics: Oatmeal sky, oatmeal sky
+lyrics: Sticking to the roof
+lyrics: Oatmeal sky, oatmeal sky
+lyrics: That's about the proof
+[section verse2 < verse]
+lyrics: Neighbor's dog is barking
+lyrics: At a thing that isn't there
+lyrics: I pour the milk in the bowl
+lyrics: And eat standing on the stair
+[section bridge]
+bars: 8
+lyrics: Not a good day
+lyrics: Not a bad day
+lyrics: Just a day
+lyrics: Just a day
+lyrics: Spoon clinks on the bowl
+lyrics: And the fog rolls in slow
+[section intro]
+bars: 4
+[section solo]
+bars: 20
+[section outro]
+bars: 4

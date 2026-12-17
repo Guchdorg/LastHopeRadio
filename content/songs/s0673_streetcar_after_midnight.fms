@@ -1,0 +1,45 @@
+# streetcar after midnight: batch T
+id: s0673_streetcar_after_midnight
+title: Streetcar After Midnight
+artist: a134_lucky_ferrante
+year: 1964
+genre: jazz_lounge
+mood: upbeat, wry
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, road, humor
+vocal: m
+bpm: 132
+seed: 70019
+source: library
+style: swinging lounge jazz, big band horns, walking bass, snappy drums, suave male vocal, 1960s, finger-snapping swing
+form: intro verse chorus verse2 chorus solo chorus solo chorus outro
+# est 2:54
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Last car's rolling down the avenue, bells are ringing low
+lyrics: Conductor tips his cap and says, "Honey, there you go"
+lyrics: Hat pulled down and the collar turned up
+lyrics: A little rain on the window like a champagne cup
+[section chorus]
+bars: 8
+lyrics: Streetcar after midnight, ride it with me
+lyrics: Streetcar after midnight, swing so free
+lyrics: Every stop's a story and every light's a star
+lyrics: Streetcar after midnight, going far
+[section verse2]
+bars: 8
+lyrics: Bartender with a towel and his shift's all done
+lyrics: Dancer with a dollar and a bit of fun
+lyrics: Newsboy on the bench with the early edition
+lyrics: Says the whole wide city is on a mission
+[section solo]
+bars: 16
+[section outro]
+bars: 8

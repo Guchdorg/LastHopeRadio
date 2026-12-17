@@ -1,0 +1,50 @@
+# slow dance in the laundromat: batch B03
+id: s1203_slow_dance_in_the_laundromat
+title: Slow Dance in the Laundromat
+artist: a170_moonlit_pines
+year: 1985
+genre: soft_rock
+mood: tender, wry
+energy: 2
+tod: night
+weather: any
+season: fall
+phase: any
+themes: love, small_town, humor
+vocal: group
+bpm: 90
+style: mid 80s mellow harmony pop-rock, acoustic guitars, soft saxophone, gentle bass, smooth group vocals, late-night laid-back feel
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:01
+source: library
+seed: 66768
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Dryer number nine was spinning your jeans
+lyrics: Midnight at the Wash-n-Go
+lyrics: You hummed a tune from the vending machine
+lyrics: I said, would you like to, don't you know
+[section chorus]
+bars: 8
+lyrics: Slow dance in the laundromat
+lyrics: Under the humming light
+lyrics: Slow dance in the laundromat
+lyrics: Fold me up for the night
+[section verse2 < verse]
+lyrics: Someone's got a quarter for the fabric soft
+lyrics: Someone's reading a magazine
+lyrics: We turned in a circle by the lost-sock bin
+lyrics: Best date I've ever seen
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: When the buzzer rang we kept on swaying
+lyrics: The clothes were warm in the bag
+lyrics: Some people get roses and candlelight
+lyrics: I got you, and a flag
+[section outro]
+bars: 4

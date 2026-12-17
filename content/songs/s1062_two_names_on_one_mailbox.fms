@@ -1,0 +1,48 @@
+# two names on one mailbox: batch AD love ballads
+id: s1062_two_names_on_one_mailbox
+title: Two Names on One Mailbox
+artist: a073_jordan_and_vee
+year: 1989
+genre: pop80s
+mood: tender, hopeful
+energy: 2
+tod: morning, day
+weather: clear
+season: spring
+phase: any
+themes: love, home
+vocal: duet
+bpm: 72
+style: late 1980s romantic movie-soundtrack duet ballad, soft synths, drum machine, warm saxophone, male and female vocals trading verses and joining in the chorus, 1980s
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:07
+source: library
+seed: 45011
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I painted both our names today
+lyrics: On the box beside the road
+lyrics: The letters aren't quite even
+lyrics: But it's ours, and it will hold
+[section chorus]
+bars: 8
+lyrics: Two names on one mailbox
+lyrics: Standing side by side
+lyrics: Two names on one mailbox
+lyrics: Home, and we're inside
+[section verse2 < verse]
+lyrics: I saw it when I drove up
+lyrics: And I started to cry
+lyrics: I never thought two painted names
+lyrics: Could make my heart so high
+[section bridge]
+bars: 8
+lyrics: Will you stay?
+lyrics: I will
+lyrics: Will you stay, my love?
+lyrics: Always, always, still
+[section outro]
+bars: 4

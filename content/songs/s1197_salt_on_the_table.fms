@@ -1,0 +1,50 @@
+# salt on the table: batch B03
+id: s1197_salt_on_the_table
+title: Salt on the Table
+artist: a165_sable_cross
+year: 1982
+genre: classic_rock
+mood: defiant, melancholy
+energy: 3
+tod: morning
+weather: cold
+season: winter
+phase: any
+themes: love, loss
+vocal: f
+bpm: 88
+style: early 1980s bluesy hard rock, raw electric guitar, hammond organ, thick drums, powerful smoky female vocal, slow burning groove
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:54
+source: library
+seed: 32159
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: There's salt on the table where your coffee used to sit
+lyrics: Frost on the windshield, and I scraped it with a card
+lyrics: I told myself I wouldn't, but I did
+lyrics: Wrote your name in it, wrote it hard
+[section chorus]
+bars: 8
+lyrics: Salt on the table, I won't wipe it clean
+lyrics: Salt on the table, from what we've been
+lyrics: Let it be, let it stay
+lyrics: Salt on the table till you're gone for good
+[section verse2 < verse]
+lyrics: Your coat's off the hook, your boots by the door
+lyrics: The stove's still warm from the fire you lit
+lyrics: I'll make the bed and I'll burn the toast
+lyrics: I'll learn to say that you quit
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Don't tell me it's easy, don't tell me it's fair
+lyrics: The morning's a mirror and I'm looking in there
+lyrics: I see a woman who's standing up straight
+lyrics: Salt on her hands, but she won't wait
+[section outro]
+bars: 4

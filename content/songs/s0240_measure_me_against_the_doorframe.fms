@@ -1,0 +1,49 @@
+# measure me against the doorframe: est 3:02
+id: s0240_measure_me_against_the_doorframe
+title: Measure Me Against the Doorframe
+artist: a050_carter_lowell
+year: 1975
+genre: soft_rock
+mood: tender, melancholy
+energy: 2
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: family, memory
+vocal: m
+bpm: 84
+seed: 31940
+source: library
+style: singer-songwriter soft rock, fingerpicked acoustic guitar, gentle piano, light strings, intimate warm male vocal, 1970s, unhurried
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Pencil marks go climbing up the pine along the frame
+lyrics: Each one has a date beside it and a little name
+lyrics: Here you reached the doorknob, here you reached my belt
+lyrics: Now I look up at you, son, and I feel what I felt
+[section chorus]
+bars: 8
+lyrics: Measure me against the doorframe one more time
+lyrics: Stand up straight and tell me where you are
+lyrics: You've outgrown the marks I made in pencil
+lyrics: You've outgrown the little boy you were
+[section verse2]
+bars: 8
+lyrics: We move out come August, and the paint will cover all
+lyrics: The inches and the birthdays, and the summers on the wall
+lyrics: I told the man who's buying that he'd best leave one or two
+lyrics: He laughed, but then he looked, and knew it all was true
+[section bridge]
+bars: 8
+lyrics: Growing doesn't stop when someone's done tying your shoes
+lyrics: It's a quiet kind of leaving you can only watch
+lyrics: So I'll hold this ruler flat and steady on your head
+lyrics: And I'll mark it, and I'll mark it, and I won't say a word
+[section outro]
+bars: 8

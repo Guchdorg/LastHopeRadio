@@ -1,0 +1,52 @@
+# named for ruth: est 3:00
+id: s0244_named_for_ruth
+title: Named for Ruth
+artist: a055_wren_ashby
+year: 1975
+genre: folk
+mood: tender, hopeful
+energy: 2
+tod: morning
+weather: any
+season: any
+phase: any
+themes: family, memory
+vocal: f
+bpm: 84
+seed: 32464
+meter: 3
+source: library
+style: acoustic folk waltz, nylon guitar, soft fiddle, delicate female vocal, 1970s, warm and unhurried, gentle harmonies
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Your great-grandmother Ruth crossed the mountain on a mule
+lyrics: With a trunk of linen and a Bible and a rule
+lyrics: Work till you're done, and rest when you're through
+lyrics: And you never say a word you wouldn't want said to you
+[section chorus]
+bars: 8
+lyrics: So we named you for Ruth, little one
+lyrics: For the woman who was strong when there was nothing done
+lyrics: May you carry her name like a lamp in the dark
+lyrics: And may you light up the road like a strike of a spark
+[section verse2]
+bars: 8
+lyrics: She buried two babies and she raised up four more
+lyrics: She sang in the choir every Sunday till she was ninety-four
+lyrics: She never learned to read but she knew all the names
+lyrics: Of the wildflowers and the stars and the river stones
+[section solo]
+bars: 20
+[section verse3]
+bars: 8
+lyrics: Now you're sleeping in my arms with your fingers curled
+lyrics: And I'm thinking of the woman who held me in the night
+lyrics: She's in your face, she's in your hands, she's in your cry
+lyrics: And she'll be in your laugh, and the way you say goodbye
+[section outro]
+bars: 8

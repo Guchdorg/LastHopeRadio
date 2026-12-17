@@ -1,0 +1,51 @@
+# eleven-fifteen to louisville: batch L
+# est 3:00 (180s, 72 bars)
+id: s0344_eleven_fifteen_to_louisville
+title: Eleven-Fifteen to Louisville
+artist: a079_the_velvet_dials
+year: 1971
+genre: soul_rnb
+mood: hopeful, tender
+energy: 3
+tod: morning
+weather: clear
+season: any
+phase: any
+themes: road, hope, home
+vocal: group
+source: library
+bpm: 96
+style: smooth vocal soul, lush strings, mellow guitar, soft drums, silky male group harmony, gentle train rhythm, early 1970s
+seed: 6425
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Station master's whistling and the platform's full of steam
+lyrics: A porter takes my suitcase with a nod and a smile
+lyrics: Mama's on the platform, trying not to cry
+lyrics: I'm only going away for a little while
+[section chorus]
+bars: 8
+lyrics: Eleven-fifteen to Louisville, bound for a better day
+lyrics: Eleven-fifteen to Louisville, and I'm on my way
+lyrics: Take me where the pay is good and the towers touch the air
+lyrics: Eleven-fifteen to Louisville, and I'll see you there
+[section verse2]
+bars: 8
+lyrics: Rolling past the tobacco barns and the cattle in the rain
+lyrics: Sitting by a stranger who is sleeping on my arm
+lyrics: I'll save up all my money, and I'll never be the same
+lyrics: And I won't forget the hands that raised me, or their name
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: When the conductor calls it, and the wheels begin to slow
+lyrics: I'll step into the daylight in a suit I bought on time
+lyrics: And I'll be a man of Louisville, with a man's own dough
+lyrics: And I'll send you what I can, and I'll be home someday
+[section outro]
+bars: 4

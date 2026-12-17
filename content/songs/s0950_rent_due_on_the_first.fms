@@ -1,0 +1,44 @@
+# rent due on the first: batch AA
+id: s0950_rent_due_on_the_first
+title: Rent Due on the First
+artist: a152_hazel_brightwell
+year: 1969
+genre: country
+mood: wry, defiant
+energy: 3
+tod: morning
+weather: cold
+season: winter
+phase: any
+themes: work, humor, home
+vocal: f
+bpm: 90
+style: 1960s honky-tonk shuffle, steel guitar, upright bass, sassy
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:01
+source: library
+seed: 82374
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Landlord knocks at the break of day
+lyrics: I hid the bread so he won't stay
+lyrics: Two dollars short and a dog to feed
+lyrics: We'll make it, honey, what we need
+[section chorus]
+bars: 8
+lyrics: Rent due on the first, rent due on the first
+lyrics: It's a hard-luck song, but I've known worse
+lyrics: Pawn the ring and sing the blues
+lyrics: Rent due on the first
+[section verse2 < verse]
+lyrics: Neighbor lent me a cup of flour
+lyrics: We made biscuits in the hour
+lyrics: The stove is cold but the heart is warm
+lyrics: Hard times never done us harm
+[section solo]
+bars: 20
+[section outro]
+bars: 4

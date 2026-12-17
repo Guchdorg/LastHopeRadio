@@ -1,0 +1,49 @@
+# before mom gets home: est 2:51
+id: s0251_before_mom_gets_home
+title: Before Mom Gets Home
+artist: a075_mandy_kessler
+year: 1991
+genre: pop80s
+mood: upbeat, wry
+energy: 4
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: family, home
+vocal: f
+bpm: 112
+seed: 33381
+source: library
+style: late-eighties pop, bright keyboards, programmed drums, bouncy female vocal, early 90s, playful and fast
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:51
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Five o'clock, I've got a mountain of dishes in the sink
+lyrics: My little brother's got his shoes on the wrong feet, I think
+lyrics: There's a pot of macaroni and a dog who's out of control
+lyrics: Thirty minutes left to make it look like I'm in control
+[section chorus]
+bars: 8
+lyrics: Before Mom gets home, before Mom gets home
+lyrics: Hide the mess, turn off the TV, and the phone
+lyrics: Before Mom gets home, I'm the grown-up in the room
+lyrics: Make it look like nothing happened, sweep it with a broom
+[section verse2]
+bars: 8
+lyrics: She's been on her feet since six, she's working two jobs
+lyrics: And I know she's coming home with aching, tired feet
+lyrics: So I'm doing what I can, and I'm teaching Tommy letters
+lyrics: Turning chaos into order, making everything better
+[section bridge]
+bars: 16
+lyrics: When she opens up the door, she'll see the tidy floor
+lyrics: And she'll pull us both in close and ask what we're all for
+lyrics: I'll say nothing, just a hug, and we'll sit down to eat
+lyrics: Before Mom gets home, I'm glad I'm on my feet
+[section outro]
+bars: 16

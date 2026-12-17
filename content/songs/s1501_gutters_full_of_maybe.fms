@@ -1,0 +1,50 @@
+# gutters full of maybe: batch B10
+id: s1501_gutters_full_of_maybe
+title: Gutters Full of Maybe
+artist: a224_the_pale_umbrellas
+year: 1988
+genre: alt_rock
+mood: melancholy, wry
+energy: 3
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: rain, memory, love
+vocal: m
+source: library
+bpm: 112
+style: 1980s gloomy-but-catchy post-punk, chorus-drenched guitars, prominent melodic bass, yearning slightly wailing male vocal, mid-tempo rainy
+seed: 17660
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Gutters full of maybe
+lyrics: Leaves clog up the drain
+lyrics: Phone's off the hook again
+lyrics: Sidewalk glistens with your name
+[section chorus]
+bars: 8
+lyrics: Maybe you will call
+lyrics: Maybe you won't
+lyrics: Gutters full of maybe
+lyrics: Overflowing, overflowing
+[section verse2 < verse]
+lyrics: Streetlamp flickers pink and blue
+lyrics: A cat shakes off the wet
+lyrics: I stand beneath my umbrella
+lyrics: And I haven't started yet
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Water running down the glass
+lyrics: Every drop a question mark
+lyrics: I keep waiting at the curb
+lyrics: Humming in the dark
+[section outro]
+bars: 8

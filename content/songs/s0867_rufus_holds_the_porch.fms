@@ -1,0 +1,44 @@
+# rufus holds the porch: batch Y
+id: s0867_rufus_holds_the_porch
+title: Rufus Holds the Porch
+artist: a015_the_lonesome_pike_ramblers
+year: 1958
+genre: country
+mood: upbeat, wry
+energy: 3
+tod: morning
+weather: clear
+season: any
+phase: any
+themes: home, humor, family
+vocal: group
+bpm: 120
+style: early country string band, fiddle, upright bass, acoustic guitar, raw male group vocals, 1950s string band country, fiddle, upright bass, brisk and cheerful, raw harmony
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:56
+source: library
+seed: 82291
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rufus is a redbone hound
+lyrics: Sleeps all day in the same warm spot
+lyrics: Mailman steps around him careful
+lyrics: Says he's never moved a lot
+[section chorus]
+bars: 8
+lyrics: Rufus holds the porch, Rufus holds the porch
+lyrics: Rain or shine or summer scorch
+lyrics: Nobody passes without a pat
+lyrics: On the head, and that is that
+[section verse2 < verse]
+lyrics: Ran off once to chase a deer
+lyrics: Gone three days and Mama cried
+lyrics: Came home muddy, proud and limping
+lyrics: Slept it off on the porch outside
+[section solo]
+bars: 40
+[section outro]
+bars: 4

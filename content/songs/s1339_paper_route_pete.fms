@@ -1,0 +1,49 @@
+# paper route pete: batch B06
+id: s1339_paper_route_pete
+title: Paper Route Pete
+artist: a193_tess_mcbride
+year: 1989
+genre: heartland_rock
+mood: wry, hopeful
+energy: 3
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: small_town, memory, work
+vocal: f
+source: library
+bpm: 104
+style: heartland rock, strummed guitars, harmonica, roots-rock drums, strong female vocal, 1980s, storytelling and bright
+seed: 75179
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pete had a bike, a bell, a bag
+lyrics: Newspapers rolled in a rubber-band wrap
+lyrics: He threw them to each front porch rail
+lyrics: Never missed a house, and never missed a scale
+[section chorus]
+bars: 8
+lyrics: Pete threw the news at the break of day
+lyrics: Pete threw the news his way
+lyrics: Every window knew his whir and whap
+lyrics: Paper Route Pete, with a cap on his cap
+[section verse2 < verse]
+lyrics: Mrs. Tolliver tipped him with a peach
+lyrics: Mr. Hale gave him a chocolate bar to reach
+lyrics: He saved for a lawnmower rig
+lyrics: Dreamed of a truck, a business big
+[section solo]
+bars: 20
+[section verse3 < verse]
+lyrics: Pete's truck, his name on the door
+lyrics: Landscaping, mowing, a lot of lawns more
+lyrics: But every morning he's up with the sun
+lyrics: Throwing the paper just for fun
+[section outro]
+bars: 4

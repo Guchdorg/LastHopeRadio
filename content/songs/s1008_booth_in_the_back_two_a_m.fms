@@ -1,0 +1,50 @@
+# booth in the back, two a.m.: batch AB
+id: s1008_booth_in_the_back_two_a_m
+title: Booth in the Back, Two A.M.
+artist: a185_tasha_monroe
+year: 1991
+genre: soul_rnb
+mood: tender, wry
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, love
+vocal: f
+bpm: 92
+style: new jack swing, bouncy drum machine, synth bass, smooth female vocal, slick early 90s polish, new jack swing slow jam, smooth synth bass, soft drum machine, silky female vocal, early 90s polish, late-night diner mood
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
+source: library
+seed: 82432
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Corner booth where the lamplight hums
+lyrics: Vinyl seat and a half-eaten pie
+lyrics: I can't sleep and neither can you
+lyrics: Say something soft to the night
+[section chorus]
+bars: 8
+lyrics: Booth in the back, two a.m.
+lyrics: Pour me something slow
+lyrics: Booth in the back, two a.m.
+lyrics: Stay a while, don't go
+[section verse2 < verse]
+lyrics: Waitress hums a little tune
+lyrics: Jukebox sighs and glows
+lyrics: Something about the hour
+lyrics: Makes the truth come out in rows
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: We don't need to talk it through
+lyrics: Just sit here, me and you
+lyrics: Let the coffee do the talking
+lyrics: Till the morning comes in view
+[section outro]
+bars: 4

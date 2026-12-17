@@ -1,0 +1,48 @@
+# sorghum boil-down: est 2:57
+id: s0369_sorghum_boil_down
+title: Sorghum Boil-Down
+artist: a004_darlene_tuckett
+year: 1984
+genre: country
+mood: tender, hopeful
+energy: 2
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: memory, family, small_town
+vocal: f
+source: library
+bpm: 92
+style: classic country ballad, steel guitar, fiddle, brushed drums, warm female vocal with a slight twang, 1980s, mid-slow tempo, nostalgic and golden
+seed: 36906
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: October meant the cane mill at the Hargrove place
+lyrics: A blind mule walking circles at a patient, steady pace
+lyrics: The juice ran green and foaming to the copper pan below
+lyrics: And the men took turns at skimming, nice and slow
+[section chorus]
+bars: 8
+lyrics: Oh, sorghum, sorghum, boil it down
+lyrics: Till it's dark as amber, sweet as any sound
+lyrics: All the neighbors came with jars to carry some back home
+lyrics: And nobody was lonely when the fire kept us warm
+[section verse2 < verse]
+lyrics: Us kids ran in the shadows with a sugar-sticky face
+lyrics: Stealing foam from the skimmings, a sweet and happy disgrace
+lyrics: Old folks told their stories as the steam rose to the stars
+lyrics: Then the fiddle came out later with a jug and two guitars
+[section solo]
+bars: 12
+[section verse3 < verse]
+lyrics: Found a jar of molasses in my cupboard just last week
+lyrics: From the last batch Hargrove made, and I couldn't speak
+lyrics: I poured it on a biscuit and I closed my eyes to see
+lyrics: The whole town round that fire, saving a place for me
+[section outro]
+bars: 4

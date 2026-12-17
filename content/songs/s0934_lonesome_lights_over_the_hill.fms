@@ -1,0 +1,44 @@
+# lonesome lights over the hill: batch Z
+id: s0934_lonesome_lights_over_the_hill
+title: Lonesome Lights Over the Hill
+artist: a112_gutbucket_jones
+year: 1970
+genre: blues
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: clear
+season: any
+phase: any
+themes: night, road, memory
+vocal: m
+bpm: 70
+style: rough barrelhouse blues, honky-tonk piano, bottleneck guitar, simple drums, rasping male vocal, slow lonesome blues, slide guitar, soft piano, brushed drums, weary male vocal, 1970s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:12
+source: library
+seed: 82358
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Standing on the highway
+lyrics: Looking at the glow
+lyrics: The city's twenty miles off
+lyrics: And I've nowhere to go
+[section chorus]
+bars: 8
+lyrics: Lonesome lights over the hill
+lyrics: Shining where I'm not
+lyrics: Lonesome lights over the hill
+lyrics: All I ever got
+[section verse2 < verse]
+lyrics: My cousin went and lives there
+lyrics: Says it never sleeps
+lyrics: I'd rather have the quiet
+lyrics: That my own porch keeps
+[section solo]
+bars: 8
+[section outro]
+bars: 4

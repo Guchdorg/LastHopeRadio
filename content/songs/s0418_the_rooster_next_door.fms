@@ -1,0 +1,51 @@
+# the rooster next door: batch N song
+# est 2:50
+id: s0418_the_rooster_next_door
+title: The Rooster Next Door
+artist: a039_burnt_orange_sky
+year: 1973
+genre: classic_rock
+mood: wry, upbeat
+energy: 4
+tod: morning
+weather: any
+season: any
+phase: any
+themes: humor, small_town, nature
+vocal: group
+source: library
+bpm: 124
+style: 1970s southern boogie rock, twin lead guitars, slide guitar, honky-tonk piano, steady backbeat, laid-back gritty male vocal with backing shouts
+seed: 41810
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: Four o'clock and the sky is black
+lyrics: that bird's already on the attack
+lyrics: I've thrown a shoe and I've thrown a boot
+lyrics: and he just crows like I'm cute
+[section chorus]
+bars: 8
+lyrics: The rooster next door, he don't care
+lyrics: he's got a voice that fills the air
+lyrics: I've got a pillow on my head
+lyrics: and the rooster next door wants me out of bed
+[section verse2]
+bars: 16
+lyrics: I wrote a note to the neighbor man
+lyrics: said can't you keep him in a can
+lyrics: he sent me back a basket of eggs
+lyrics: and a note that said, he's earned his legs
+[section solo]
+bars: 8
+[section verse3]
+bars: 16
+lyrics: Now it's five and I'm awake
+lyrics: I've made some coffee, for goodness' sake
+lyrics: and I stand out in my yard and bow
+lyrics: to the bird that rules the farm somehow
+[section outro]
+bars: 4

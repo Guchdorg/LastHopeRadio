@@ -1,0 +1,31 @@
+# mile markers: batch L
+# est 3:04 (184s, 52 bars)
+id: s0361_mile_markers
+title: Mile Markers
+artist: a141_sandra_whitlock
+year: 1990
+genre: instrumental
+mood: peaceful, tender
+energy: 1
+tod: any
+weather: any
+season: any
+phase: any
+themes: road, memory, hope
+vocal: none
+source: library
+bpm: 68
+style: solo piano instrumental, gentle melodic piano with slow rolling left hand, light reverb, no drums, peaceful and reflective, no vocals, 1990
+seed: 7326
+form: intro theme theme2 bridge theme theme2 outro
+
+[section intro]
+bars: 8
+[section theme]
+bars: 8
+[section theme2]
+bars: 8
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

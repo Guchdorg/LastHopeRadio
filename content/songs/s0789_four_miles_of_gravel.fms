@@ -1,0 +1,44 @@
+# four miles of gravel: batch W
+id: s0789_four_miles_of_gravel
+title: Four Miles of Gravel
+artist: a009_cumberland_switchback
+year: 1988
+genre: country
+mood: upbeat, hopeful
+energy: 4
+tod: morning
+weather: clear
+season: any
+phase: any
+themes: road, home, work
+vocal: group
+bpm: 120
+style: country rock, bright banjo, electric guitar, steady drums, group vocals with harmonies, driving feel, late 1980s, sunny and propulsive
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:04
+source: library
+seed: 82213
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Four miles of gravel to the paved road
+lyrics: Dust on the dash and a heavy load
+lyrics: Radio crackle and a morning sun
+lyrics: Day is just starting, work's begun
+[section chorus]
+bars: 8
+lyrics: Four miles of gravel, count them down
+lyrics: Four miles of gravel into town
+lyrics: Every rock knows my name
+lyrics: Four miles of gravel, same old game
+[section verse2 < verse]
+lyrics: Mailbox leaning, dog by the gate
+lyrics: Tractor's waiting, can't be late
+lyrics: When the pavement hums beneath my tires
+lyrics: I'm halfway to what the day requires
+[section solo]
+bars: 44
+[section outro]
+bars: 4

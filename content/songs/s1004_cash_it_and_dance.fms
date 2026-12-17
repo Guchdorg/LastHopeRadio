@@ -1,0 +1,50 @@
+# cash it and dance: batch AB
+id: s1004_cash_it_and_dance
+title: Cash It and Dance
+artist: a181_moxie_rae
+year: 1990
+genre: pop80s
+mood: upbeat, defiant
+energy: 5
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: work, freedom, friends
+vocal: f
+bpm: 122
+style: pop dance, hip drum machine, bright synth hooks, sassy female vocal, polished late-80s production, pop dance, hip drum machine, bright synth hooks, sassy female vocal, polished late-80s production, shouting hook
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:53
+source: library
+seed: 82428
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Clock out, shake it loose
+lyrics: Pay stub in my hand
+lyrics: Girls in the parking lot
+lyrics: Got a plan, got a plan
+[section chorus]
+bars: 8
+lyrics: Cash it and dance, dance, dance
+lyrics: Cash it and dance tonight
+lyrics: Cash it and dance, dance, dance
+lyrics: Friday's feeling right
+[section verse2 < verse]
+lyrics: Spent all week on the line
+lyrics: Smile for the boss, hold on
+lyrics: Now my shoes are shiny
+lyrics: And the night is long
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Nobody owns this evening
+lyrics: Nobody owns my feet
+lyrics: I worked hard for the weekend
+lyrics: And I'm taking it to the street
+[section outro]
+bars: 4

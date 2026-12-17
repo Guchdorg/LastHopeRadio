@@ -1,0 +1,49 @@
+# forty years of fixing it: est 3:00
+id: s0275_forty_years_of_fixing_it
+title: Forty Years of Fixing It
+artist: a004_darlene_tuckett
+year: 1983
+genre: country
+mood: tender, wry
+energy: 2
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: love, memory
+vocal: f
+source: library
+bpm: 84
+meter: 3
+style: classic country ballad, steel guitar, brushed drums, warm female vocal with a slight twang, classic country waltz, weeping pedal steel, brushed drums, upright bass, warm female vocal with a slight twang, 1980s Nashville warmth, slow and intimate
+seed: 10286
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section verse]
+bars: 8
+lyrics: You never could hang a picture straight
+lyrics: I never could remember what the date was
+lyrics: We've glued the handle on the same old cup
+lyrics: And we've patched up what the years tore up
+[section chorus]
+bars: 8
+lyrics: Forty years of fixing it, one thing at a time
+lyrics: A little bit of tape and a little bit of rhyme
+lyrics: Some things you throw out and some things you keep
+lyrics: Forty years of fixing it, and the thing still keeps
+[section verse2 < verse]
+lyrics: We had a winter once when I packed my bag
+lyrics: You set it on the stairs with a sandwich and a tag
+lyrics: It said you'll want to eat before you go
+lyrics: I sat down on that suitcase and I let it go
+[section verse3 < verse]
+lyrics: Now your hands are slow and my knees are too
+lyrics: But we still know just what the other one will do
+lyrics: You hand me the wrench before I ask
+lyrics: Some love is nothing but a lifetime's task
+[section solo]
+bars: 20
+[section intro]
+bars: 8
+[section outro]
+bars: 8

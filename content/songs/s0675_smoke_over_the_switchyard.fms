@@ -1,0 +1,35 @@
+# smoke over the switchyard: batch T
+id: s0675_smoke_over_the_switchyard
+title: Smoke Over the Switchyard
+artist: a136_sapphire_room_sextet
+year: 1959
+genre: jazz_lounge
+mood: tense, wry
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, night, river
+vocal: none
+bpm: 168
+seed: 70021
+source: library
+style: bebop-flavored jazz, saxophone, trumpet, piano, upright bass, drums, fast head, late 1950s, instrumental, no vocals
+form: intro theme theme2 solo solo2 theme bridge theme outro
+# est 2:51
+
+[section intro]
+bars: 8
+[section theme]
+bars: 16
+[section theme2]
+bars: 16
+[section solo]
+bars: 16
+[section solo2]
+bars: 16
+[section bridge]
+bars: 8
+[section outro]
+bars: 8

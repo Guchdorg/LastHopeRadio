@@ -1,0 +1,47 @@
+# meet me by the fountain clock: est 3:00
+id: s0286_meet_me_by_the_fountain_clock
+title: Meet Me by the Fountain Clock
+artist: a046_gentle_weather
+year: 1978
+genre: soft_rock
+mood: hopeful, tender
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: love, small_town
+vocal: group
+source: library
+bpm: 96
+style: breezy soft rock, acoustic guitars, flute, soft bass, sweet harmony vocals, late 1970s soft rock, sparkling acoustic guitar, bright piano, light percussion, smooth male-female group harmonies, sunny and nervous
+seed: 10693
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: I wore the shirt you said you liked, combed my hair twice
+lyrics: Got there forty minutes early, rehearsing something nice
+lyrics: The square clock keeps on ticking and the pigeons strut
+lyrics: Every girl in a yellow dress could be you, but she's not
+[section chorus]
+bars: 8
+lyrics: Meet me by the fountain clock at two
+lyrics: I'll be the one who's shaking, and I'll be waiting for you
+lyrics: Meet me by the fountain clock at two
+lyrics: Every long story starts with one small thing to do
+[section verse2 < verse]
+lyrics: Then you came across the courthouse lawn in a summer dress
+lyrics: Looked at me and laughed at me, and I couldn't guess
+lyrics: If I was funny or just scared, but you took my hand
+lyrics: And you said let's go, we've got the whole afternoon planned
+[section bridge]
+bars: 4
+lyrics: We'll get a soda, then a walk
+lyrics: And I'll forget what I meant to talk
+[section intro]
+bars: 4
+[section solo]
+bars: 20
+[section outro]
+bars: 4

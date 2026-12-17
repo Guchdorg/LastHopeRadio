@@ -1,0 +1,46 @@
+id: s0733_backpack_bigger_than_her
+title: Backpack Bigger Than Her
+artist: a045_lindsey_and_mark_aldridge
+year: 1983
+genre: soft_rock
+mood: tender, hopeful
+energy: 3
+tod: morning
+weather: any
+season: fall
+phase: any
+themes: family, memory
+vocal: duet
+bpm: 90
+style: soft rock duet, acoustic piano, light guitar, easy drums, warm male and female harmonies, early 80s, gentle and affectionate
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:01
+source: library
+seed: 81585
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: She stands at the bus stop, lunchbox in hand
+lyrics: a backpack bigger than her frame
+lyrics: I fix her ribbon twice, she understands
+lyrics: she won't look back, but I feel the same
+[section chorus]
+bars: 12
+lyrics: A backpack bigger than her, and a wave
+lyrics: a world to find, and her coat to hold
+lyrics: the first of many mornings she'll be brave
+lyrics: a backpack bigger than her, small and bold
+[section verse2 < verse]
+lyrics: I stand on the curb till the bus is gone
+lyrics: back to the kitchen and her cereal bowl
+lyrics: the house is hushed, the clock ticks on
+lyrics: she'll be home by three, to make it whole
+[section bridge]
+bars: 8
+lyrics: How did the years go by so fast
+lyrics: I'll watch the window till she's back at last
+[section outro]
+bars: 4
+

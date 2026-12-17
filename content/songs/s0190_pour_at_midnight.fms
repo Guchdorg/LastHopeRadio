@@ -1,0 +1,60 @@
+# pour at midnight: est 3:00
+id: s0190_pour_at_midnight
+title: Pour at Midnight
+artist: a025_copperhead_mile
+year: 1979
+genre: classic_rock
+mood: defiant, tense
+energy: 5
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, night
+vocal: group
+bpm: 138
+style: 1970s hard rock, thick overdriven guitars, pounding drums, growling bass, raw gang vocals, riff-driven anthem, steel-town grit
+seed: 18407
+form: intro verse chorus verse2 chorus solo verse3 chorus bridge chorus outro
+source: library
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Twelve-hour shift and the whistle blows at eight
+lyrics: orange river running through the gate
+lyrics: a thousand degrees on the back of my neck
+lyrics: the foreman checks the clock, then he checks the check
+lyrics: my daddy's hands are in these hands of mine
+lyrics: we pour the iron down the line
+[section chorus]
+bars: 8
+lyrics: Pour at midnight, pour it hot
+lyrics: give the man what the mill has got
+lyrics: we don't do it for the glory, we do it for the pay
+lyrics: and we'll be back tomorrow, the same old way
+[section verse2]
+bars: 12
+lyrics: Glove's got a hole and the boots are cracked
+lyrics: the furnace doesn't care, there's no turning back
+lyrics: but there's a brotherhood in the sparks and the sweat
+lyrics: and we're not done yet, we're not done yet
+lyrics: the crane rolls on in the smoky air
+lyrics: and every man is standing there
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: When the shift is over and the steam goes by
+lyrics: there's a hundred men with a fire in the eye
+lyrics: we drink a cold one on the loading dock
+lyrics: and we hear it blow, the five o'clock
+[section bridge]
+bars: 8
+lyrics: Oh, I've seen the sky turn red from the inside
+lyrics: I've watched a good man's pride run white-hot
+lyrics: it's not a job, it's a thing you carry
+lyrics: and the iron knows just what you've got
+[section outro]
+bars: 8

@@ -1,0 +1,44 @@
+# carry me over: batch V
+id: s0767_carry_me_over
+title: Carry Me Over
+artist: a081_bonnie_jean_foxworth
+year: 1977
+genre: soul_rnb
+mood: hopeful, tender
+energy: 3
+tod: morning
+weather: any
+season: any
+phase: any
+themes: faith, hope
+vocal: f
+bpm: 86
+style: gospel-tinged soul, organ, horns, steady drums, soaring female vocal, 1970s, warm and uplifting
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:59
+source: library
+seed: 82191
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The water's wide, and I don't have a boat
+lyrics: My heart is heavy and my song's stuck in my throat
+lyrics: But I hear a whisper on the morning breeze
+lyrics: Says, child, you're going to be at ease
+[section chorus]
+bars: 8
+lyrics: Carry me over, carry me home
+lyrics: Carry me over, I'm not alone
+lyrics: When the river rises, when the night is long
+lyrics: Carry me over, and I'll be strong
+[section verse2 < verse]
+lyrics: I've seen the valleys, and I've seen the hill
+lyrics: And I know there's a hand that's holding me still
+lyrics: Lift my head up, let the light shine through
+lyrics: Carry me over, I'm coming to you
+[section solo]
+bars: 16
+[section outro]
+bars: 4

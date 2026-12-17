@@ -1,0 +1,30 @@
+# table nine, no reservation: est 2:44
+id: s1140_table_nine_no_reservation
+title: Table Nine, No Reservation
+artist: a206_the_corner_table_quartet
+year: 1962
+genre: jazz_lounge
+mood: peaceful, wry
+energy: 1
+tod: night
+weather: rain
+season: winter
+phase: any
+themes: night, memory
+vocal: none
+source: library
+bpm: 76
+style: instrumental cool jazz, vibraphone, upright bass, brushed drums, soft piano, late-night club feel, instrumental cool jazz, vibraphone, upright bass, brushed drums, soft piano, late-night club feel, smoky and slow, no vocals, 1960s
+seed: 97140
+form: intro theme theme2 bridge theme outro
+# est 2:44
+
+[section intro]
+bars: 4
+[section theme]
+bars: 12
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

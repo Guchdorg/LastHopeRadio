@@ -1,0 +1,47 @@
+# bus station boy: batch L
+# est 2:52 (172s, 76 bars)
+id: s0341_bus_station_boy
+title: Bus Station Boy
+artist: a075_mandy_kessler
+year: 1991
+genre: pop80s
+mood: wry, upbeat
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: love, humor, road
+vocal: f
+source: library
+bpm: 106
+style: late-eighties pop, bright keyboards, programmed drums, bouncy bass, cheerful female vocal, cheeky and catchy, early 90s polish
+seed: 6266
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 16
+[section verse]
+bars: 8
+lyrics: Met him at the bus station, he was reading in a chair
+lyrics: A paperback with the cover torn and a dog-eared page
+lyrics: I asked him where he's going and he said, I don't know yet
+lyrics: I said that's a good answer, and he answered with a laugh
+[section chorus]
+bars: 8
+lyrics: Bus station boy, what's your hurry
+lyrics: Bus station boy, don't you worry
+lyrics: Where you going, where you've been
+lyrics: Bus station boy, let me in
+[section verse2]
+bars: 8
+lyrics: We shared a bag of peanuts and a pack of cheesy gum
+lyrics: He told me how he'd always liked to see a big old town
+lyrics: I told him that my sister had a couch in Louisville
+lyrics: And we got on the same bus, and we both sat down
+[section bridge]
+bars: 4
+lyrics: Ticket to anywhere, but I'm staying right here
+lyrics: Next to you
+[section outro]
+bars: 16

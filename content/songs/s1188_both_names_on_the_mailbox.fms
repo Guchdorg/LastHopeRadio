@@ -1,0 +1,50 @@
+# both names on the mailbox: batch B03
+id: s1188_both_names_on_the_mailbox
+title: Both Names on the Mailbox
+artist: a157_dale_and_wynona_fisk
+year: 1972
+genre: country
+mood: upbeat, tender
+energy: 3
+tod: evening
+weather: clear
+season: spring
+phase: any
+themes: love, home
+vocal: duet
+bpm: 104
+style: early 1970s country duet, close male and female harmony, acoustic guitar, dobro, light shuffle drums, warm and playful
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+source: library
+seed: 94773
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: He had a mailbox with his name in paint
+lyrics: She had a tin one with a rusty red flag
+lyrics: We drove them both to the courthouse square
+lyrics: Said we'd weld them into one big bag
+[section chorus]
+bars: 8
+lyrics: Both names on the mailbox, side by side
+lyrics: Both names on the mailbox, nothing to hide
+lyrics: Letters come for me, letters come for you
+lyrics: Both names on the mailbox, I do, I do
+[section verse2 < verse]
+lyrics: The postman scratched his head and he grinned
+lyrics: Said he'd never seen a thing like that
+lyrics: Seventeen years and a bundle of mail
+lyrics: And a bill or two that I wish I could hold back
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Wynona says it's the only thing we own
+lyrics: That a stranger can read at a glance
+lyrics: Dale says that's plenty to go on
+lyrics: For a couple that's worth the chance
+[section outro]
+bars: 4

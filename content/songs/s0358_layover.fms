@@ -1,0 +1,49 @@
+# layover: batch L
+# est 3:07 (187s, 56 bars)
+id: s0358_layover
+title: Layover
+artist: a133_dolores_quince
+year: 1968
+genre: jazz_lounge
+mood: melancholy, tender
+energy: 1
+tod: night
+weather: any
+season: any
+phase: any
+themes: road, night, love
+vocal: f
+source: library
+bpm: 72
+style: torchy jazz vocal, muted trumpet, piano, upright bass, soft brushed drums, warm female voice, smoky late-night ballad, 1960s
+seed: 7167
+form: intro verse chorus verse2 chorus verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Four hours in a city I don't know
+lyrics: A cup of tea and a magazine
+lyrics: The clock above the counter's moving slow
+lyrics: And I'm the saddest thing you've ever seen
+[section chorus]
+bars: 8
+lyrics: It's only a layover, darling
+lyrics: It's only a night in between
+lyrics: It's only a stop on the way to the one
+lyrics: Who might be waiting, or might not have been
+[section verse2]
+bars: 8
+lyrics: Man at the next table has a trumpet case
+lyrics: He plays it with his eyes, and nothing's on his plate
+lyrics: We share a look, a world of understanding
+lyrics: Two strangers with a train that's running late
+[section verse3]
+bars: 8
+lyrics: So I'll order one more, and I'll hum one more tune
+lyrics: And I'll watch the people leave one by one
+lyrics: The only light left is the clock and the moon
+lyrics: And I'm thinking of you, and the layover's done
+[section outro]
+bars: 4

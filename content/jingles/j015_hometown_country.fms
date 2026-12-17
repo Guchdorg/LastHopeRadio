@@ -1,0 +1,18 @@
+id: j015_hometown_country
+title: Hometown Fiddle
+genre: country
+style: polished country radio station jingle, smooth mixed vocal group harmony, fiddle lick, steel guitar swell, clean telecaster, professional jingle package, station ID
+bpm: 116
+seed: 203
+phase: any
+era: hometown
+subtitle: Hometown 100.4
+pick: j015_hometown_country.flac 0.00-8.00
+form: intro tag
+
+[section intro]
+bars: 1
+[section tag]
+bars: 3
+lyrics: Your hometown station,
+lyrics: one hundred point four

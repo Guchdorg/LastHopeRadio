@@ -1,0 +1,57 @@
+# count the debts together: batch O
+# est 2:46
+id: s0470_count_the_debts_together
+title: Count the Debts Together
+artist: a059_dell_and_josie_pardue
+year: 1980
+genre: folk
+mood: tender, wry
+energy: 2
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, home, work
+vocal: duet
+source: library
+bpm: 92
+seed: 45417
+style: folk duet, acoustic guitar, mandolin, upright bass, warm close male and female harmony, 1970s, easy conversational pace
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: Spread the bills across the table, got a pencil and a pad
+lyrics: Add up what we owe on the truck and the roof we had
+lyrics: Eleven hundred here, and nine-fifty there
+lyrics: A hospital statement with a number that's not fair
+
+[section chorus]
+bars: 8
+lyrics: Count the debts together, you and me
+lyrics: Count the debts together till we're free
+lyrics: Every little payment is a promise that we keep
+lyrics: Count the debts together, then we'll sleep
+
+[section verse2]
+bars: 8
+lyrics: Back and forth we trade the pencil, slow and kind
+lyrics: Never once do either of us mention who's behind
+lyrics: You say we'll be clear by nineteen eighty-eight
+lyrics: I say I'll be gray, but I'll be glad to wait
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: There's a number on the page
+lyrics: That can't add up to us
+lyrics: Add the laughing, add the years
+lyrics: And the total's more than enough
+
+[section outro]
+bars: 4

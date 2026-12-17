@@ -1,0 +1,50 @@
+# eight miles of gravel dust: batch B15
+id: s1686_eight_miles_of_gravel_dust
+title: Eight Miles of Gravel Dust
+artist: a215_ginny_lou_hatcher
+year: 1990
+genre: country
+mood: hopeful, upbeat
+energy: 3
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: road, home
+vocal: f
+bpm: 100
+style: mid-tempo country rock, bright acoustic strum, twangy electric lead, steady backbeat, warm clear female vocal, 1990
+seed: 51802
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Truck bed full of mason jars
+lyrics: Windows down and the radio on
+lyrics: Eight miles of gravel dust
+lyrics: And I won't be long
+[section chorus]
+bars: 8
+lyrics: Eight miles of gravel dust
+lyrics: Rolling out behind my wheels
+lyrics: Eight miles of gravel dust
+lyrics: Home is what the dust reveals
+[section verse2 < verse]
+lyrics: Cows lean on the cedar fence
+lyrics: Heat shimmers on the hill
+lyrics: Creek bridge rattles, I'm in sense
+lyrics: My mama's mailbox, standing still
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Mile one, mile two, mile three
+lyrics: The old church steeple shows
+lyrics: Mile four, mile five, mile six
+lyrics: The place that my heart knows
+[section outro]
+bars: 4

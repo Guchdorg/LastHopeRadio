@@ -1,0 +1,50 @@
+# bring the old wreck back: batch AB
+id: s0995_bring_the_old_wreck_back
+title: Bring the Old Wreck Back
+artist: a165_sable_cross
+year: 1984
+genre: classic_rock
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: memory, road, humor
+vocal: f
+bpm: 118
+style: bluesy hard rock, raw electric guitar, hammond organ, thick drums, powerful smoky female vocal, bluesy hard rock, crunchy guitar riffs, hammond organ, tight drums, smoky female vocal, mid-tempo stomp, 1980s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:58
+source: library
+seed: 82419
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rusty Chevy in the weeds
+lyrics: Four flat tires, a seat of seeds
+lyrics: Grandpa's truck, a holey roof
+lyrics: I'm gonna make it run, no proof
+[section chorus]
+bars: 8
+lyrics: Bring the old wreck back
+lyrics: Spark plug, grease and gas
+lyrics: Bring the old wreck back
+lyrics: She'll run like she did then
+[section verse2 < verse]
+lyrics: Cousin's got a tow chain
+lyrics: Buddy brings a wrench
+lyrics: Pour a can of oil in
+lyrics: Turn the key, pray, and grin
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: She coughs, she sputters, she smokes
+lyrics: Then she roars like she's alive
+lyrics: Every dent's a memory
+lyrics: Every rattle's a ride
+[section outro]
+bars: 4

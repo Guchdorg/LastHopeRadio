@@ -1,0 +1,49 @@
+# fluorescent hum: batch T
+id: s0691_fluorescent_hum
+title: Fluorescent Hum
+artist: a088_static_orchard
+year: 1991
+genre: alt_rock
+mood: tense, wry
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, night
+vocal: group
+bpm: 128
+seed: 70037
+source: library
+style: noisy alternative rock, fuzzy guitar, melodic bass, crashing drums, raw male vocal, 1991 production, buzzing and restless
+form: intro verse chorus verse2 chorus solo bridge chorus chorus chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Tube lights flicker in the supply room hall
+lyrics: Mop bucket rolling like a wheel for a ball
+lyrics: Every tile is a number, every number a day
+lyrics: Hum, hum, the fluorescent way
+[section chorus]
+bars: 8
+lyrics: It's the fluorescent hum, it's the fluorescent hum
+lyrics: Singing in my head till the morning comes
+lyrics: Can't turn it off and I can't turn it low
+lyrics: Fluorescent hum, take me home
+[section verse2]
+bars: 8
+lyrics: Break room clock is eight minutes slow
+lyrics: Vending machine's got a ghost I know
+lyrics: Somebody's radio is playing through the wall
+lyrics: A quiet little song for no one at all
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Buzz, buzz, flicker, flicker, gone
+lyrics: Then the dark and then the dawn
+[section outro]
+bars: 8

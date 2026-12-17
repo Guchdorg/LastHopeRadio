@@ -1,0 +1,48 @@
+# clothesline lullaby: batch B08
+id: s1398_clothesline_lullaby
+title: Clothesline Lullaby
+artist: a153_orville_cantrell
+year: 1975
+genre: country
+mood: tender, peaceful
+energy: 1
+tod: night
+weather: any
+season: summer
+phase: any
+themes: family, home, night
+vocal: m
+source: library
+bpm: 76
+style: smooth Nashville-sound country ballad, lush strings, soft piano, warm baritone male vocal, mid 1970s, lullaby tempo
+seed: 9587
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:09
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sheets are swaying on the line
+lyrics: Moon is stitching up the seams
+lyrics: Hush now, little darling mine
+lyrics: Crickets hum along your dreams
+[section chorus]
+bars: 8
+lyrics: Clothesline lullaby, sway so slow
+lyrics: Sway, sway, sway in the night
+lyrics: Clothesline lullaby, sway so slow
+lyrics: Tomorrow is a long way off
+[section verse2 < verse]
+lyrics: Mama's pins are cold and clean
+lyrics: Daddy's shirt is waving slow
+lyrics: Everything is safe and seen
+lyrics: In the breeze that lets you go
+[section bridge]
+bars: 8
+lyrics: When you're grown and far from here
+lyrics: Listen for the wind at night
+lyrics: It will bring you something near
+lyrics: Clean and dry and smelling right
+[section outro]
+bars: 8

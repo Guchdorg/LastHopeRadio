@@ -1,0 +1,49 @@
+# bus fare math: batch L
+# est 2:57 (177s, 68 bars)
+id: s0363_bus_fare_math
+title: Bus Fare Math
+artist: a150_easy_mike_rollins
+year: 1991
+genre: hiphop
+mood: wry, hopeful
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: road, work, humor
+vocal: m
+source: library
+bpm: 92
+style: laid-back hip hop, jazzy samples, soft drum break, deep bass, relaxed clean male rap, storytelling flow, early 90s
+seed: 7432
+form: intro verse chorus verse2 chorus verse3 chorus outro
+
+[section intro]
+bars: 12
+[section verse]
+bars: 8
+lyrics: Dollar twenty-five for the ride across town
+lyrics: Pocket full of pennies, so I'm counting them down
+lyrics: Two quarters, a dime, then a nickel makes a pair
+lyrics: Twenty-five more, and I'm halfway there
+[section chorus]
+bars: 8
+lyrics: It's bus fare math, add it up, add it up
+lyrics: Bus fare math, fill the cup, fill the cup
+lyrics: Get to work on time, get paid, get home
+lyrics: Bus fare math, I'm on my own
+[section verse2]
+bars: 8
+lyrics: Transfer in the pocket, sweating by the stop
+lyrics: The driver's got a mirror and his eye on the top
+lyrics: Old lady with her groceries, kid with his gear
+lyrics: We all share a window, and it's all the same here
+[section verse3]
+bars: 8
+lyrics: Add it up on Friday, what the check will bring
+lyrics: Take away the rent, and then the other thing
+lyrics: Left with a quarter and a little bit of hope
+lyrics: Bus fare math, and I know how to cope
+[section outro]
+bars: 8

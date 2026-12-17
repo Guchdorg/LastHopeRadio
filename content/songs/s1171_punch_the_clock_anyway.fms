@@ -1,0 +1,50 @@
+# punch the clock anyway: batch B02
+id: s1171_punch_the_clock_anyway
+title: Punch the Clock Anyway
+artist: a192_blue_collar_sky
+year: 1990
+genre: heartland_rock
+mood: defiant, hopeful
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, hope, friends
+vocal: group
+source: library
+bpm: 112
+style: anthemic heartland rock, piano, jangly guitar, steady drums, big group singalong, early 90s, determined and proud
+seed: 96197
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:51
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pink slip says it's over
+lyrics: But I wake before the alarm
+lyrics: My hand goes to the lunch box
+lyrics: And it feels like home
+[section chorus]
+bars: 8
+lyrics: Punch the clock anyway
+lyrics: Punch the clock anyway
+lyrics: There's a number on the card
+lyrics: And a light on down the way
+[section verse2 < verse]
+lyrics: Foreman waves from the gate
+lyrics: Says the line is going cold
+lyrics: We stand around and trade our stories
+lyrics: Neither young nor old
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: We'll start again tomorrow
+lyrics: With a handshake and a song
+lyrics: Nobody knows how long
+lyrics: But we all belong
+[section outro]
+bars: 4

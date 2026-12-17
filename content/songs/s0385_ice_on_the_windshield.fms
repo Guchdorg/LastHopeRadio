@@ -1,0 +1,53 @@
+# ice on the windshield: est 2:56
+id: s0385_ice_on_the_windshield
+title: Ice on the Windshield
+artist: a072_brent_ashworth
+year: 1986
+genre: pop80s
+mood: wry, defiant
+energy: 4
+tod: morning
+weather: cold
+season: fall
+phase: any
+themes: work, nature, humor
+vocal: m
+source: library
+bpm: 136
+style: upbeat pop rock, synth hooks, electric guitar, big snare, clean male vocal, mid 1980s, punchy and bright, gated drums, hooky chorus
+seed: 38516
+form: intro verse prechorus chorus verse2 prechorus chorus bridge solo chorus chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Alarm clock rings and the world is made of ice
+lyrics: The grass is crunchy white and the sky is looking nice
+lyrics: First hard frost of the season, and I'm late for the bus
+lyrics: Scraping with a library card and making quite a fuss
+[section prechorus]
+bars: 4
+lyrics: Heater's blowing cold and the clock says seven-ten
+lyrics: Gonna scrape a peephole and then try again
+[section chorus]
+bars: 8
+lyrics: Ice on the windshield, scrape, scrape, scrape
+lyrics: Breath in a cloud and my fingers turning blue
+lyrics: Ice on the windshield, scrape, scrape, scrape
+lyrics: Gonna clear a little window and I'm coming through
+[section verse2 < verse]
+lyrics: Neighbor swears a kettle works, and I believed him once
+lyrics: Now there's a crack across the glass, I feel like a dunce
+lyrics: Pumpkins by the fence are all wilted, soft and gray
+lyrics: Tomato vines have blackened, the garden's called it a day
+[section bridge]
+bars: 8
+lyrics: Then the sun comes up and the whole thing starts to sing
+lyrics: Melting down in rivers like a promise made in spring
+lyrics: I forgot to hate the winter for a minute, or a while
+lyrics: Sun on the dashboard, and I can't help but smile
+[section outro]
+bars: 8
+[section solo]
+bars: 12

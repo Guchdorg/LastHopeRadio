@@ -1,0 +1,60 @@
+# goat ate the papers: batch N song
+# est 3:09
+id: s0410_goat_ate_the_papers
+title: Goat Ate the Papers
+artist: a008_birdie_and_roy_lyle
+year: 1977
+genre: country
+mood: wry, upbeat
+energy: 3
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: humor, love, home
+vocal: duet
+source: library
+bpm: 112
+style: classic country duet, acoustic guitar, pedal steel, brushed shuffle drums, bouncy honky-tonk piano, male and female vocals trading lines, 1970s
+seed: 41002
+form: intro verse chorus verse2 chorus bridge verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: I had the papers signed and sealed and sitting on the gate
+lyrics: and I was packed and ready, Roy, but you were running late
+lyrics: I turned my back a second, hon, to hunt down my other shoe
+lyrics: and Nanny came out of the weeds and she knew just what to do
+[section chorus]
+bars: 8
+lyrics: The goat ate the papers, the goat ate the papers
+lyrics: so I guess we're still married, my dear
+lyrics: Lord bless that goat and her appetite
+lyrics: she's the best friend we've had in years
+[section verse2]
+bars: 16
+lyrics: The judge said we could do it all again come Monday week
+lyrics: I said I'd rather stay right here
+lyrics: and not hear the courthouse speak
+lyrics: you fixed the roof, you walked the dog,
+lyrics: you brought me roses, too
+lyrics: well, I was scared of what I'd lose
+lyrics: if the goat hadn't come through
+[section bridge]
+bars: 8
+lyrics: Nobody tells you love is sometimes chewed up in the yard
+lyrics: a little torn and soggy
+lyrics: but you can read it, if you try hard
+[section verse3]
+bars: 16
+lyrics: Now Nanny wears a ribbon and she's got the best of feed
+lyrics: she sleeps beside the fireplace
+lyrics: and she gets whatever she needs
+lyrics: we'll pay her in tin cans and hay
+lyrics: for as long as she shall live
+lyrics: and the next time we start fighting,
+lyrics: Roy, it's her turn to forgive
+[section outro]
+bars: 4

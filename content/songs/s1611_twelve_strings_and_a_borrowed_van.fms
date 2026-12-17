@@ -1,0 +1,49 @@
+# twelve strings and a borrowed van: batch B13
+id: s1611_twelve_strings_and_a_borrowed_van
+title: Twelve Strings and a Borrowed Van
+artist: a037_sundown_parade
+year: 1972
+genre: classic_rock
+mood: hopeful, upbeat
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: road, friends, freedom
+vocal: group
+source: library
+bpm: 108
+style: early 1970s folk rock, jangling twelve-string guitar, warm organ, loose drums, mellow group harmonies, bright morning road feel
+seed: 41611
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Loaded up the amps at dawn
+lyrics: Morning on the rear view glass
+lyrics: Six of us and one flat spare
+lyrics: Counting the miles that pass
+[section chorus]
+bars: 8
+lyrics: Twelve strings and a borrowed van
+lyrics: Going where the road is bright
+lyrics: Twelve strings and a borrowed van
+lyrics: We'll find some place tonight
+[section verse2 < verse]
+lyrics: Gas station coffee, burnt and black
+lyrics: A map with creases worn
+lyrics: Harmonies in the back seat
+lyrics: Singing till we're torn
+[section solo]
+bars: 16
+[section verse3 < verse]
+lyrics: Someday we'll pay the man back
+lyrics: When the money's rolling in
+lyrics: Till then we're rolling down the hill
+lyrics: With a sticker and a grin
+[section outro]
+bars: 4

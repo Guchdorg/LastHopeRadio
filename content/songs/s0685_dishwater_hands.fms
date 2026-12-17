@@ -1,0 +1,51 @@
+# dishwater hands: batch T
+id: s0685_dishwater_hands
+title: Dishwater Hands
+artist: a111_willie_lee_brandt
+year: 1974
+genre: blues
+mood: melancholy, wry
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, night, humor
+vocal: m
+bpm: 84
+seed: 70031
+source: library
+style: texas blues, stinging electric guitar, horn section, rolling drums, soulful male vocal, mid 1970s, slow burning groove
+form: intro verse verse2 solo verse3 verse4 outro
+# est 2:51
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: I got dishwater hands and a plate on my mind
+lyrics: Dishwater hands, and I'm running out of time
+lyrics: Fourteen hours in a kitchen full of steam
+lyrics: Dreaming of a place where the sun can gleam
+[section verse2]
+bars: 8
+lyrics: Cook says "Hurry up!", but the sink's too deep
+lyrics: Cook says "Hurry up!", but the sink's too deep
+lyrics: Mama said "Son, keep your fingers dry"
+lyrics: But there ain't no dry in my line of pie
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: There's a girl at the register with a smile like noon
+lyrics: She tips me a wink and a half a cartoon
+lyrics: Hands may be wrinkled and my back may bend
+lyrics: But a man who works hard will find a friend
+[section verse4]
+bars: 8
+lyrics: Take off the apron and I'll walk into the cold
+lyrics: Dishwater hands in a pocket made of gold
+lyrics: I'll play you a song with these hands so rough
+lyrics: Dishwater hands, and I've had enough
+[section outro]
+bars: 4

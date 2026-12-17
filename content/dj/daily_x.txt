@@ -1,0 +1,1335 @@
+# Last Hope Radio: everyday clips, batch X
+
+@greeting_x_01
+#: category=greeting tod=morning weather=clear phase=weeks days=8-
+Morning, fellow indoor enthusiasts.
+Sun's up, and the parking lot is quiet as a library.
+I've been on this schedule long enough that I woke up before the alarm.
+I don't know who I've become.
+Let's start slow.
+
+@greeting_x_02
+#: category=greeting tod=morning weather=fog phase=months days=8-
+Good morning from the middle of a cloud.
+I can't see the road, which honestly saves me a lot of looking.
+Fog makes every sound closer, so keep your voice down today.
+Last Hope Radio is awake, and it's one hundred point four.
+
+@greeting_x_03
+#: category=greeting tod=morning weather=cold power=off days=8-
+Morning. No power, and my breath is showing at the microphone.
+I put on every sweater I own. I look like a sofa.
+Big Doug is running, and the board is warm, at least.
+Let's get some coffee into everybody. Imaginary coffee, if you're out.
+
+@greeting_x_04
+#: category=greeting tod=morning weather=rain phase=months days=8-
+(sigh) Morning. It's raining, and I'm not even surprised anymore.
+The roof has found a few new places to drip.
+I've started thinking of the buckets as a choir.
+Dry socks first, then everything else. That's today's whole plan.
+
+@greeting_x_05
+#: category=greeting tod=morning weather=hot season=summer phase=weeks days=8-
+Good morning. It's already hot, and it's barely past seven.
+(sigh) The sun hit the building like it had a grudge.
+Drink a full glass of water before you do anything else.
+We'll take this day one slow record at a time.
+
+@greeting_x_06
+#: category=greeting tod=morning weather=snow season=winter phase=months days=8-
+Good morning. More snow overnight.
+The whole town looks like somebody turned the volume down.
+Footprints show on this, so stay inside and stay cozy.
+I'll keep the music soft. Hot drinks are encouraged.
+
+@greeting_x_07
+#: category=greeting tod=day weather=clear phase=months days=8- lead=yes
+Afternoon. It's a nice one, if you can stand to look at it.
+I've learned to let a pretty day be a pretty day.
+It doesn't mean anything is fixed. It just means the sun is out.
+That's enough for me. Here's some music.
+
+@greeting_x_08
+#: category=greeting tod=day weather=storm phase=weeks days=8- power=off
+Afternoon, and the sky just cleared its throat.
+That was thunder, if you missed it. You didn't miss it.
+Stay away from windows and keep the lamps off if you can.
+Big Doug and I are holding the fort.
+
+@greeting_x_09
+#: category=greeting tod=day weather=fog power=off days=8-
+Afternoon, everybody. The fog never left.
+It's just me, Big Doug and a very gray window.
+I'm running the board on diesel, so I'll keep my chatter short.
+(laugh) Short is not my strong suit. We'll see how it goes.
+
+@greeting_x_10
+#: category=greeting tod=day weather=rain season=fall days=8-
+Afternoon. It's a gray, drippy fall day.
+The leaves are all down, and they're plastered to the lot like wet stamps.
+It's good weather for soup, if you've got soup.
+If you don't, it's good weather for imagining soup.
+
+@greeting_x_11
+#: category=greeting tod=day weather=cold season=winter phase=months days=8-
+(sigh) Afternoon. The cold has settled in for good, I think.
+It's a clear, hard day, the kind that makes your teeth ache.
+Stay in your layers and keep your feet dry.
+This is Last Hope Radio, still talking, still here.
+
+@greeting_x_12
+#: category=greeting tod=day weather=hot power=off days=8-
+Afternoon. It is sweltering, and the fans are dead.
+I'm sitting in front of an open window with a wet towel on my head.
+It's not dignified, but it works.
+Rest in the shade, and sip your water. Slowly.
+
+@greeting_x_13
+#: category=greeting tod=evening weather=clear phase=weeks days=8-
+Good evening, Knox County. The sky is turning orange.
+I watched it from the roof just now. It's the best thing I've seen all week.
+Close the curtains before the lamps come on, though.
+Then settle in. We've got a whole night of records.
+
+@greeting_x_14
+#: category=greeting tod=evening weather=rain days=8-
+Evening, fellow indoor enthusiasts. It's raining again.
+The roof is doing a soft shoe on the shingles.
+I made a pot of something hot, and it's mostly water. Close enough.
+Stay warm, and stay in. I'll stay here.
+
+@greeting_x_15
+#: category=greeting tod=evening weather=snow season=winter days=8-
+Evening. The snow is coming down in big slow flakes.
+The streetlights are out, but the whole world seems to glow anyway.
+It's a good night for a blanket and a long record.
+I've got both. Let's get going.
+
+@greeting_x_16
+#: category=greeting tod=evening weather=storm power=off days=8-
+Evening, and the storm is back for the night shift.
+The lights are out, so it's me, a lantern and a lot of wind.
+Big Doug is running steady, bless him.
+Hang on. We'll get through this one together.
+
+@greeting_x_17
+#: category=greeting tod=evening weather=cold season=fall phase=months days=8-
+Good evening. The first real cold of the season just landed.
+I could see my breath on the way back from the generator shed.
+It's the kind of cold that tells you what's coming.
+Let's get ready for it, together.
+
+@greeting_x_18
+#: category=greeting tod=evening weather=hot season=summer days=8-
+Evening. The heat is finally letting go a little.
+The air is still thick, but there's a breeze, and I'll take it.
+Open a window on the quiet side of the house, if you can.
+Then sit still. It's too hot to do anything else.
+
+@greeting_x_19
+#: category=greeting tod=night weather=clear phase=months days=8-
+Good evening, or good night. I've lost the line between them.
+The sky is full of stars, more than I ever remember seeing.
+Without the town lights, it's like the sky got a new coat of paint.
+Keep your curtains drawn, but if you can, take one look.
+
+@greeting_x_20
+#: category=greeting tod=night weather=rain days=8- lead=yes
+Hello, night owls. It's raining on the mast, and I like it.
+Rain at night is the best company there is.
+(sigh) It doesn't ask questions, and it never needs anything.
+Pull up a blanket. The next record's a soft one.
+
+@greeting_x_21
+#: category=greeting tod=night weather=fog power=off phase=weeks days=8-
+Hello, anybody out there in the fog.
+It's late, the power's off, and the lantern is making shadows on the wall.
+I keep waving at one of them. It doesn't wave back, which is fair.
+Stay close, stay quiet, and stay tuned.
+
+@greeting_x_22
+#: category=greeting tod=night weather=cold season=winter power=off days=8-
+Late-night hello from a very cold control room.
+No power, so I'm sitting on a folded blanket with my feet on a crate.
+The generator hums. I've decided it's singing to me.
+Keep your own heat low and your wool close.
+
+@greeting_x_23
+#: category=greeting tod=night weather=storm days=8-
+Good night, everybody, if you can sleep through this.
+The thunder is rolling around like a bowling ball in a hallway.
+If you're awake with me, that's okay.
+Keep the curtains shut and let the sky do its thing.
+
+@greeting_x_24
+#: category=greeting tod=night weather=snow season=winter phase=months days=8-
+Good night. It's the deep part of winter, and it's snowing again.
+I stopped counting how many nights it's been. I count blankets now.
+Four on the cot, two on the cat.
+Stay warm out there. This is Last Hope Radio, one hundred point four.
+
+@weather_x_01
+#: category=weather weather=cold season=fall phase=weeks days=8-
+Weather report from the window. We had our first frost last night.
+The grass in the lot is gray and crunchy, and the windshield on that old truck looks like frosted glass.
+It means the cold is coming for real.
+Time to find your coats and your gloves.
+
+@weather_x_02
+#: category=weather weather=cold season=fall phase=months days=8-
+First frost report. The roof looks like it's been dusted with sugar.
+It melted off by ten, but it'll be back tomorrow, and it'll stay longer.
+Cover anything you planted that you want to keep.
+Then start looking for wool. I mean it.
+
+@weather_x_03
+#: category=weather weather=hot season=summer phase=weeks days=8-
+This is the heat wave report. It's day four of the heat wave.
+(cough) The thermometer by the back door says it's ninety-eight in the shade.
+I checked it twice. It said the same thing, but angrier.
+Drink water, stay out of the sun, and move slowly.
+
+@weather_x_04
+#: category=weather weather=hot season=summer phase=months days=8-
+Still hot. This is the long summer, and it's showing no mercy.
+The air feels like warm soup, and even the crickets sound tired.
+Stay low, stay shaded, and don't go outside between noon and four.
+Evening is your friend. Mornings are okay, too.
+
+@weather_x_05
+#: category=weather weather=rain phase=weeks days=8-
+It's day three of the long rain.
+The creek behind the lot has climbed up the bank, and the lot has a lake in it.
+I named the lake. It's Lake Gerald.
+Watch your step, keep your boots dry, and stay away from low spots.
+
+@weather_x_06
+#: category=weather weather=rain season=spring days=8-
+A steady spring rain today, soft and gray and in no hurry.
+The kind that makes the ground smell like a basement and a garden at once.
+It's good for seeds, and bad for roofs.
+Check the ceilings. Then check them again.
+
+@weather_x_07
+#: category=weather weather=storm season=summer days=8-
+A summer storm is rolling through this afternoon.
+The sky is a bruise-colored mess, and the wind just flipped a trash can across the lot.
+Stay inside, unplug anything that's plugged in, and keep away from the windows.
+It'll pass. They always pass.
+
+@weather_x_08
+#: category=weather weather=storm season=fall phase=months days=8-
+There's a fall storm blowing in, with a lot of wind and not much rain.
+It's tearing leaves off the trees by the handful.
+Fallen branches are going to be everywhere tomorrow.
+Move slowly out there, and watch for anything that fell on the road.
+
+@weather_x_09
+#: category=weather weather=fog season=fall days=8-
+Foggy this morning, thick enough to chew.
+It rolled up from the creek around dawn and hasn't left.
+Visibility is about as far as a long arm.
+If you've got to go out, listen first, and go slow.
+
+@weather_x_10
+#: category=weather weather=fog season=winter phase=months days=8-
+It's a cold fog today, white and heavy and still.
+It sticks to the windows and freezes in little feathers.
+The whole town is wrapped in cotton.
+Not a bad day to sit by a window and not go anywhere.
+
+@weather_x_11
+#: category=weather weather=snow season=winter phase=weeks days=8-
+First real snow report. About four inches by morning, and it's still falling.
+The mast is wearing a little white hat.
+Footprints will show on this, so think twice before you go out.
+(laugh) Also, snowballs. I can't help it. I made one.
+
+@weather_x_12
+#: category=weather weather=snow season=winter phase=months days=8-
+Deep winter report. Snow's piled up past the first step of the back door.
+Everything is blue and white and very, very quiet.
+Don't over-exert yourself shoveling. Sweating in the cold gets you chilled.
+Take it slow, and keep your hands warm.
+
+@weather_x_13
+#: category=weather weather=cold season=winter days=8-
+It's a hard, clear, cold day, about ten above and not warming up.
+The sun is out, but it's mostly for show.
+Frozen pipes are a real thing. Wrap them, or let the taps drip, if you've still got water.
+Wear a hat. Most heat leaves through your head.
+
+@weather_x_14
+#: category=weather weather=clear season=spring phase=weeks days=8-
+A clear spring day, mild and bright.
+Green is coming up through the cracks in the lot, which I find encouraging.
+A good day to air out the house and check your supplies.
+Keep it quiet, though. Sound carries on a nice day.
+
+@weather_x_15
+#: category=weather weather=clear season=summer days=8-
+Clear and warm, with a light breeze.
+It's the sort of day where a porch swing would make sense.
+Please keep to the shade, and leave the swinging for later.
+Summer evenings are going to be lovely. I'm planning on it.
+
+@weather_x_16
+#: category=weather weather=clear season=fall phase=weeks days=8-
+It's clear and crisp this morning, with a sky like blue glass.
+Leaves are turning along the road, red and gold and a little brown.
+I can see them from the roof.
+It's a bittersweet kind of pretty. I think that's what fall is for.
+
+@weather_x_17
+#: category=weather weather=rain season=winter days=8-
+A cold rain today, and it's right on the edge of turning to sleet.
+Roads and steps get slick. Watch your feet, and don't hurry.
+A fall is a bad way to get hurt out here.
+Wet wool is still warm. Wet cotton is not. Dress accordingly.
+
+@weather_x_18
+#: category=weather weather=rain season=summer phase=months days=8-
+Warm summer rain this morning, the kind you could almost stand in.
+The gutters are full, and my barrels are filling.
+It's a gift. Collect what you can while it lasts.
+And boil it. I know I keep saying it.
+
+@weather_x_19
+#: category=weather weather=rain phase=months days=8-
+This is the sixth straight day of rain.
+The ground can't hold any more, and the lot has a river across it.
+My socks have given up on being dry.
+Move to higher ground if water's creeping toward your door. Take your supplies up with you.
+
+@weather_x_20
+#: category=weather weather=cold season=winter phase=months days=8-
+Cold snap report. The thermometer by the door says it's below zero.
+It's the coldest morning I've seen here.
+Layer up, stay dry, and keep a blanket across your shoulders.
+If you're warm, check on your neighbors.
+
+@weather_x_21
+#: category=weather weather=hot season=summer days=8-
+Hot and sticky again today, with a heavy haze and not a breath of wind.
+By afternoon, there's a chance of a thunderstorm.
+That's the forecast. The window agrees with me.
+Keep your water close, and keep your head covered if you go outside.
+
+@weather_x_22
+#: category=weather weather=storm days=8-
+Storm warning from the weather department. That's me and a window.
+There's a dark wall of clouds to the west, and it's moving fast.
+It's going to be loud, so use it. Storms cover a lot of noise.
+Then stay inside, and wait it out.
+
+@weather_x_23
+#: category=weather weather=fog season=spring days=8-
+Spring fog this morning, soft and gentle, with dew on everything.
+It'll burn off by ten, but until then, it's a quiet little world.
+The birds are very loud in it. I think they like it.
+Watch your step on wet grass.
+
+@weather_x_24
+#: category=weather weather=snow season=winter power=off days=8-
+Snowing hard, and the power is off.
+That means the heat is up to you, and the light is up to a lantern.
+Close off one room and live in it.
+Small rooms stay warm. Big ones keep the cold.
+
+@tip_x_01
+#: category=tip phase=weeks days=8-
+Foraging tip. Search the woods slowly, on your hands and knees if you have to.
+Berries, nuts and greens are out there, but only pick what you know.
+A wrong mushroom can put you flat on your back for days.
+If you're not sure, leave it where it is.
+
+@tip_x_02
+#: category=tip season=summer,fall days=8-
+Foraging works best in daylight, and in decent weather.
+Rain and darkness make everything harder to spot.
+Go out in the morning, fill your pockets, and come home before dark.
+A good eye matters more than a long walk.
+
+@tip_x_03
+#: category=tip phase=months days=8-
+Wild food is a patient skill.
+The more you forage, the better you get at spotting things.
+Start in the woods near home, and learn what grows there in each season.
+Winter foraging is thin. Do your hunting before the snow.
+
+@tip_x_04
+#: category=tip phase=weeks days=8-
+Trapping tip. A trap needs bait, and a spot an animal actually uses.
+Look for tracks near water and along fence lines.
+Set it, walk away, and check it in the morning.
+Don't sit on it. Waiting scares everything off.
+
+@tip_x_05
+#: category=tip phase=months days=8-
+If you've set traps, check them every day.
+A rabbit left too long is a wasted rabbit.
+Reset the trap, change the bait, and move it if nothing comes.
+Meat is hard to find now. A snare is a quiet way to get it.
+
+@tip_x_06
+#: category=tip phase=weeks days=8-
+Sewing tip. A torn coat is a cold coat.
+If you've got a needle and thread, mend it before it gets worse.
+Small stitches hold better than big ones.
+(sigh) It's a boring job, and it saves a lot of shivering.
+
+@tip_x_07
+#: category=tip phase=months days=8-
+Repair your clothes before you replace them.
+A patch cut from an old sheet will cover a hole in a knee or elbow.
+You can find a needle in most sewing kits and some first-aid boxes.
+It's a skill worth learning, and your hands will thank you.
+
+@tip_x_08
+#: category=tip days=8-
+Keep a small sewing kit in your pack.
+A needle, some thread, a few buttons, a safety pin.
+It weighs nothing, and it'll save a jacket, a bag strap or a pair of boots.
+Even a rough stitch beats a flapping rip.
+
+@tip_x_09
+#: category=tip days=8-
+A vehicle tip. Keep the car in good shape, and it'll keep you.
+A weak battery and low oil are the usual culprits.
+If it won't start, don't crank it over and over.
+That just makes noise, and noise draws company.
+
+@tip_x_10
+#: category=tip phase=months days=8-
+Car trouble out here is serious, so learn the basics.
+Check the fluid, check the tires, and listen for odd sounds.
+An old car you know well is better than a new one you don't.
+And never run the engine in a closed garage.
+
+@tip_x_11
+#: category=tip days=8-
+If you're driving, keep the load light and the speed low.
+A heavy trunk wears down the car, and a fast car wakes the neighborhood.
+Park facing out, so you can leave in a hurry.
+Lock it, and take the keys. Always.
+
+@tip_x_12
+#: category=tip phase=weeks days=8-
+Panic is a real thing, and it makes your hands shake.
+(clears throat) When it starts, stop, and breathe slowly through your nose.
+Put your back to a wall, and count to ten.
+A calm body makes better choices than a scared one.
+
+@tip_x_13
+#: category=tip phase=months days=8-
+Stress builds up slowly, like water in a bucket.
+You don't always notice until it spills over.
+Take a quiet minute each day. Play a record, write a note, pet a cat.
+Little breaks keep you steady for the big moments.
+
+@tip_x_14
+#: category=tip days=8-
+If something startles you, don't freeze and don't run.
+Take one deep breath and look for the nearest exit.
+Panic makes you clumsy, and clumsy makes noise.
+The more you practice staying calm, the easier it gets.
+
+@tip_x_15
+#: category=tip season=winter phase=weeks days=8-
+Insulation tip. Cold gets in through the windows first.
+Hang blankets over them, and tuck the edges in.
+Close off rooms you don't use, and live in the smallest one.
+A little room with a lot of blankets is a warm room.
+
+@tip_x_16
+#: category=tip season=winter phase=months days=8-
+Layers beat one big coat.
+A shirt, a sweater, then a jacket, and a hat over it all.
+Air trapped between layers keeps you warm.
+And keep it dry, because wet clothes steal your heat.
+
+@tip_x_17
+#: category=tip season=winter power=off days=8-
+When the power's off, the cold moves in fast.
+Stuff gaps under doors with rolled-up towels.
+Sleep with your head covered and your feet raised off the cold floor.
+You don't need a big fire to stay warm. You need to stop losing heat.
+
+@tip_x_18
+#: category=tip power=off days=8-
+Food spoilage tip. Once the power goes, the fridge becomes a box.
+Eat the fresh stuff first, starting with milk, meat and leftovers.
+Frozen food will last a day or two if you keep the door shut.
+If it smells wrong, don't taste it.
+
+@tip_x_19
+#: category=tip power=off phase=weeks days=8-
+Cooked food spoils faster than raw.
+Don't leave a pot of stew sitting out overnight, even in the cold.
+Eat what you make, or pass it on to a neighbor.
+A stomach bug is no fun when water is already scarce.
+
+@tip_x_20
+#: category=tip phase=months days=8-
+Canned and dried food will outlast everything else.
+Beans, rice, crackers and peanut butter keep for a long time.
+Check cans for dents and bulging lids before you open them.
+When in doubt, throw it out. A bad can is a bad bet.
+
+@tip_x_21
+#: category=tip days=8-
+Carpentry tip. A hammer, a few nails and a stack of boards will save your life.
+Barricade windows from the inside, and use more than one plank.
+Put nails in at an angle so they hold.
+A little carpentry goes a long way, and the skill grows with practice.
+
+@tip_x_22
+#: category=tip phase=weeks days=8-
+Before you board up a window, think about how loud you'll be.
+Hammering carries for blocks.
+Do it in short bursts, or cover the noise with a storm.
+And keep one way out. A barricade is not a coffin.
+
+@tip_x_23
+#: category=tip phase=months days=8-
+Build your barricades strong, then check them every week.
+Wood dries, nails loosen, and boards crack.
+A fresh plank costs less than a broken door.
+Keep a stash of nails and a few spare planks, tucked away where you can find them.
+
+@tip_x_24
+#: category=tip days=8-
+Reading tip. Books and magazines can teach you real skills.
+A good how-to will help you cook, farm, fix things or patch yourself up.
+Read in good light, and don't read when you're worn out.
+Pages you can't see are pages you can't learn.
+
+@tip_x_25
+#: category=tip phase=months days=8-
+It takes a while to read a whole book, so start early.
+Pick the skill you'd like to be better at, and find a book about it.
+The more you read, the faster you learn the next thing.
+Reading is the one hobby that actually pays you back.
+
+@tip_x_26
+#: category=tip weather=hot season=summer days=8-
+Hydration in the heat. Sweat steals your water faster than you think.
+Drink small amounts often, not one big gulp.
+(cough) Wear light colors, and loose clothes, and rest in the shade.
+If you feel dizzy or stop sweating, sit down and cool off right away.
+
+@tip_x_27
+#: category=tip weather=hot days=8-
+Don't walk around in the hottest hours.
+A long walk in the sun with heavy gear will tire you out fast.
+Move in the early morning or the evening, and rest at noon.
+A dry mouth is a warning. Pay attention to it.
+
+@tip_x_28
+#: category=tip weather=hot water=off days=8-
+Water is scarce, and the heat makes it worse.
+Keep your drinking water in a cool place, and cover it.
+Don't waste a drop on anything that isn't thirst, cooking or cleaning a wound.
+Boil it first, and let it cool.
+
+@tip_x_29
+#: category=tip days=8-
+Quiet movement tip. Walk, don't run, and put your heel down first.
+Sneak when you're close to something you don't want to wake.
+Soft shoes make less sound than hard ones.
+The quietest step is the one you took slowly.
+
+@tip_x_30
+#: category=tip tod=night days=8-
+Moving in the dark, you rely on sound more than sight.
+Stop, stand still, and listen for ten seconds before you go on.
+If it's quiet, keep going. If you hear a shuffle, change direction.
+Moving slowly isn't scared. It's smart.
+
+@tip_x_31
+#: category=tip phase=weeks days=8-
+Water tip. A closed bottle, a clean pot and a stove make safe drinking water.
+Boil it for a few minutes, and let it cool before you pour it.
+It takes time, but you'll feel better than the person who skipped it.
+A little patience saves a lot of stomach.
+
+@tip_x_32
+#: category=tip phase=months days=8-
+Check yourself over every day.
+Look for cuts, scrapes and bites you didn't notice.
+Small wounds hide, and they grow when ignored.
+Take two minutes in the morning. It's worth it.
+
+@tip_x_33
+#: category=tip days=8-
+Gloves protect your hands from a lot of trouble.
+Broken glass, rusty nails and splintery boards are all out there.
+A pair of work gloves is one of the best things you can carry.
+It's hard to hold a hammer with a bleeding hand.
+
+@tip_x_34
+#: category=tip days=8-
+Boots matter. A good pair of boots will carry you through a lot.
+Keep them dry, and dry them out by a fire when you can.
+Wet feet blister, and blisters slow you down.
+Walk in them before you need them, so they're already broken in.
+
+@tip_x_35
+#: category=tip phase=months days=8-
+Keep a routine. It sounds boring, but it keeps you steady.
+Wake up, eat, check the doors, check the supplies, do one useful thing.
+A routine tells your brain that tomorrow is coming.
+That's a small kind of hope, and it works.
+
+@tip_x_36
+#: category=tip days=8-
+If you're sick, rest. Don't push through it.
+Drink small sips, eat something light, and keep warm.
+(cough) Staying put in a quiet room is a fine plan.
+Your body is doing its job. Let it.
+
+@tip_x_37
+#: category=tip phase=months days=8-
+Seeds are worth more than most things you can find.
+If you see a packet in a drawer, take it.
+Save the seeds from what you grow, and dry them in a paper bag.
+Next year's garden starts in this year's pocket.
+
+@tip_x_38
+#: category=tip season=fall days=8-
+Fall tip. Stock up now, while the weather is kind.
+Gather firewood, fix leaks, and collect rain while you still can.
+Winter will arrive early, and it won't ask permission.
+Take a day or two now to save a week of misery.
+
+@tip_x_39
+#: category=tip days=8-
+Look before you open a door. Listen before you enter a room.
+Check the windows from the outside first, if you can.
+Rushing into a building is how people get surprised.
+Slow is safe. Safe is boring. I love boring.
+
+@tip_x_40
+#: category=tip phase=weeks days=8-
+Don't throw out empty jars, cans and bottles.
+You can boil water in a can, store seeds in a jar, and catch rain in a bottle.
+A little junk is a lot of tools.
+Scavenging begins at home, in your own trash.
+
+@backsell_x_01
+#: category=backsell days=8-
+That one's got a nice, loose groove.
+I caught myself swaying in the chair.
+(laugh) The chair squeaked. The chair has opinions.
+
+@backsell_x_02
+#: category=backsell phase=months days=8-
+That was a good one.
+I've played it more times than I can count, and it still gets me.
+Some songs wear in, like a good pair of boots.
+
+@backsell_x_03
+#: category=backsell tod=morning days=8-
+That's a sunrise kind of song.
+It makes the day feel like it might be worth getting up for.
+Pour whatever you've got and let it ring.
+
+@backsell_x_04
+#: category=backsell tod=day days=8-
+That's a record for sweeping the floor.
+I swept the floor. The floor is not impressed.
+Back to the stack for something else.
+
+@backsell_x_05
+#: category=backsell tod=evening days=8-
+That sounded like a front porch at sundown.
+All it needed was a cricket and a tall glass of something.
+I'll supply the cricket. I think there's one under the board.
+
+@backsell_x_06
+#: category=backsell tod=night days=8-
+That one's meant for the small hours.
+Lamp low, volume lower, and no place to be.
+That's my kind of night. It's probably yours, too.
+
+@backsell_x_07
+#: category=backsell weather=rain days=8- match=vocal
+That was a fine one to hear under a tin roof.
+Rain on the shingles, and the singer in the speaker.
+I'd call that a duet.
+
+@backsell_x_08
+#: category=backsell weather=cold days=8-
+That song felt like a wool blanket.
+Which is what I'm wearing, so it's very on-theme.
+Stay wrapped up out there, fellow indoor enthusiasts.
+
+@backsell_x_09
+#: category=backsell weather=fog days=8- match=slow
+That was a soft one, and the fog just soaked it up.
+It's like the whole town is listening with its ears covered.
+That's all right. It heard enough.
+
+@backsell_x_10
+#: category=backsell weather=hot days=8-
+That song made me feel a little cooler.
+Or maybe that was the fan finally catching a breeze.
+Either way, I'll take it.
+
+@backsell_x_11
+#: category=backsell power=off days=8-
+That played on generator power, and I want you to know it was worth every drop.
+I did the math. A song costs about a teaspoon of diesel.
+A teaspoon is a bargain for a song like that.
+
+@backsell_x_12
+#: category=backsell power=on days=8-
+That played on the real grid, with the hum and everything.
+I know it won't last forever.
+So I'm enjoying every clean, steady volt while it lasts.
+
+@backsell_x_13
+#: category=backsell phase=weeks days=8-
+That's one of the good ones from the back shelf.
+I found it behind a stack of promo sheets, a little dusty.
+Dust off a record, and it plays like new.
+
+@backsell_x_14
+#: category=backsell days=8- match=vocal power=off
+That chorus is going to stick in my head all day.
+I'll be humming it by the generator shed.
+(laugh) Big Doug, I hope you like that one.
+
+@backsell_x_15
+#: category=backsell days=8-
+That was a fun one to cue up.
+Cueing a record is a little ritual, and I love it.
+Needle down, breath out, and let it spin.
+
+@backsell_x_16
+#: category=backsell phase=months days=8-
+That song was a long time ago for somebody, and a long way off for somebody else.
+Either way, it's here now, in your room.
+That's the magic trick of the radio.
+
+@backsell_x_17
+#: category=backsell days=8-
+That's the second time I've played that this week.
+I forgot, and I'm not sorry.
+Good songs don't mind repeating themselves.
+
+@backsell_x_18
+#: category=backsell days=8- match=fiddle
+That one had a lonesome fiddle in the back.
+It sounded like it was calling across a long field.
+Anyway, I hope it found somebody. Let's keep going.
+
+@backsell_x_19
+#: category=backsell days=8-
+That one made me think about school dances.
+Folding chairs, a punch bowl and me by the wall.
+I'm still by the wall. It's a good wall.
+
+@backsell_x_20
+#: category=backsell days=8-
+That was the kind of song you play for no reason at all.
+It doesn't have to mean anything.
+Sometimes a song is just a good time.
+
+@backsell_x_21
+#: category=backsell days=8- match=vocal,male
+That singer has a voice like warm gravel.
+I'd listen to that voice read a phone book.
+Do we still have phone books? I might check.
+
+@backsell_x_22
+#: category=backsell days=8- match=slow
+That was a slow one, and I needed it.
+Sometimes the best thing a record can do is give you three minutes of nothing.
+(sigh) Three minutes of nothing is underrated.
+
+@backsell_x_23
+#: category=backsell phase=weeks days=8-
+That one's off the stack I'm saving for a rainy day.
+It's raining somewhere, so I figured we'd start early.
+Last Hope Radio, one hundred point four.
+
+@backsell_x_24
+#: category=backsell days=8- match=guitar
+Good guitar on that one.
+I used to try to play like that, in my parents' garage.
+The neighbors were very patient. I owe them cookies.
+
+@backsell_x_25
+#: category=backsell tod=morning weather=clear days=8-
+That was a bright one for a bright morning.
+I could almost see the sunbeam on the board.
+It's the small things, I keep telling myself.
+
+@backsell_x_26
+#: category=backsell tod=night phase=months days=8- match=slow
+That one suited the dark.
+Late at night, a quiet song is like a hand on the shoulder.
+Thanks for staying up with me.
+
+@backsell_x_27
+#: category=backsell days=8- match=fast
+Somebody out there is probably tapping along to that.
+I hope you are. Go ahead. Nobody's watching.
+(laugh) The cat's not judging. Okay, he's judging a little.
+
+@backsell_x_28
+#: category=backsell days=8-
+That one had a great bridge.
+It's the part where the song takes a breath and then jumps.
+I like songs that take a breath.
+
+@backsell_x_29
+#: category=backsell days=8-
+That was a keeper.
+I put a little star next to it on the sleeve.
+I do that. I'm that guy.
+
+@backsell_x_30
+#: category=backsell days=8-
+That's the end of that side.
+I'll flip it, or I'll pick another.
+Either way, I'm not going anywhere.
+
+@banter_x_01
+#: category=banter phase=weeks days=8-
+I've started keeping a list of things I'm grateful for.
+The first thing on the list is a working can opener.
+The second is the can opener's friend, the fork.
+It's a short list, but it's a solid one.
+
+@banter_x_02
+#: category=banter phase=months days=8-
+I've gotten pretty good at telling the time by the light in the window.
+Morning is gold, noon is white, and evening is a sort of tired orange.
+My watch says something else, but my watch is a bit of a drama queen.
+
+@banter_x_03
+#: category=banter days=8-
+Here's something nobody tells you about a radio station.
+It's very, very quiet when you're not on the air.
+I can hear the refrigerator, the clock and my own heartbeat.
+So I mostly stay on the air.
+
+@banter_x_04
+#: category=banter days=8-
+I made a pillow fort in the supply closet today.
+It's not for hiding. It's for thinking.
+Okay, it's a little for hiding.
+(laugh) The cat approves. He's in it right now.
+
+@banter_x_05
+#: category=banter days=8-
+I'm trying to learn how to whistle with two fingers.
+So far I've produced a sound like a sad kettle.
+I'll keep practicing, and I'll let you know when I get it.
+Or you'll hear it. Probably through the wall.
+
+@banter_x_06
+#: category=banter tod=morning days=8-
+There's a spot on the floor where the sun hits at nine.
+I put my chair there, and I sit in it for ten minutes.
+It's my favorite part of the day.
+It doesn't cost a thing, and it never runs out.
+
+@banter_x_07
+#: category=banter tod=night days=8-
+I've started leaving a lamp on in the hallway.
+Not for me. For the idea of the hallway.
+It makes the whole building feel looked after.
+Silly, I know. But the hallway seems to like it.
+
+@banter_x_08
+#: category=banter phase=months days=8-
+I've been thinking about how much I used to complain about small things.
+A slow line, a late bus, a cold sandwich.
+I'd give a lot for a late bus right now.
+(sigh) I'm not saying I'd be good about it, but I'd stand there.
+
+@banter_x_09
+#: category=banter days=8-
+My handwriting has gotten much worse.
+I blame the cold, and the lack of practice, and the pencil.
+Mostly the pencil.
+I write notes to myself I can't read. It's a nice surprise every time.
+
+@banter_x_10
+#: category=banter weather=rain days=8-
+I tried to count the raindrops on the window today.
+I got to forty-one, and then a bigger one swallowed three.
+I gave up. Math is hard when the rain won't hold still.
+
+@banter_x_11
+#: category=banter phase=weeks days=8-
+I'm starting to recognize the sounds of the building.
+That click is the pipe, that creak is the roof, that thump is the cat.
+Mostly the cat.
+It's like living inside a very old, very grumpy clock.
+
+@banter_x_12
+#: category=banter days=8-
+I learned a ham radio rule today that I should have known.
+Listen before you transmit.
+It's a good rule for radio, and an even better rule for people.
+I'll try to remember it. Probably during a long pause.
+
+@banter_x_13
+#: category=banter phase=months days=8-
+I've started naming the stars from memory.
+I only know about six, and two of those might be planets.
+But it's something to do when the sky is clear.
+If you know any, please keep them. I'm full.
+
+@banter_x_14
+#: category=banter days=8-
+I opened a drawer today and found a whole bag of paper clips.
+I spent twenty minutes making a chain.
+It's three feet long now.
+I'm very proud, and I have no plans for it.
+
+@banter_x_15
+#: category=banter days=8-
+Remember the sound of a screen door slamming?
+Spring-loaded, a little rusty, and it always swung back twice.
+(sigh) I miss that sound a lot.
+Nobody goes in and out anymore, and the doors are quiet.
+
+@banter_x_16
+#: category=banter phase=weeks days=8-
+I tried making toast on the hot plate today.
+It's a flat thing and a sad thing, and I recommend neither.
+It came out black on one side and cold on the other.
+I ate all of it. That's what hunger does.
+
+@banter_x_17
+#: category=banter days=8-
+Sometimes I talk to the records while I file them.
+I say, sorry, I'll be right back.
+I say, you're next, I promise.
+It's silly, but they never argue.
+
+@banter_x_18
+#: category=banter tod=evening days=8- lead=yes
+Evening is when I get a little homesick, and I'm not sure why.
+I'm in the town I grew up in, and I'm still homesick.
+I think it's for a time, not a place.
+Anyway. Pass me a record.
+
+@banter_x_19
+#: category=banter days=8-
+I used to think silence was empty.
+Now I think it's more like a room with the lights off.
+Everything's still in there, you just can't see it.
+So I try to be gentle about it.
+
+@banter_x_20
+#: category=banter weather=cold days=8-
+I wrapped my hands around the mug today and just stood there.
+It's the best thing in the world, a warm mug in cold hands.
+The coffee was gone. It didn't matter.
+It's the mug, I think. It's always been the mug.
+
+@banter_x_21
+#: category=banter days=8-
+Here's a fun fact I found in a magazine.
+A snail can sleep for three years.
+I'm not saying I'd try it.
+I'm just saying that snail has it figured out.
+
+@banter_x_22
+#: category=banter phase=months days=8-
+There's a certain kind of calm that comes after a long while.
+It isn't good news or bad news. It's just calm.
+I think it means you've figured out how to carry it.
+Carry it gently. It's yours.
+
+@banter_x_23
+#: category=banter days=8-
+I've been building a tiny model of the town on the desk.
+Bottle caps for houses, a paper clip for the water tower.
+It's very inaccurate, but it's my town.
+(laugh) The cat keeps knocking over Main Street.
+
+@banter_x_24
+#: category=banter days=8-
+I get a little thrill every time the needle drops.
+A tiny crackle, a breath, and then the song begins.
+No matter how many times I do it, I love that moment.
+It's the best part of the job.
+
+@banter_x_25
+#: category=banter weather=storm days=8-
+Thunder makes the whole building hum.
+I put my hand on the console, and I could feel it through the board.
+It's like the sky is trying to say something in a very low voice.
+I wish I spoke that language.
+
+@banter_x_26
+#: category=banter phase=weeks days=8-
+My routine goes like this. Coffee, roof, records, rations, repeat.
+It's very simple, and it works better than it should.
+(sigh) A routine is a kind of handrail.
+Grab one if you can find one.
+
+@banter_x_27
+#: category=banter days=8-
+I counted my pencils today. Eleven, and a stub.
+It feels like a kind of wealth.
+I'll try not to spend them all in one place.
+Okay, that was a joke. I'm learning.
+
+@banter_x_28
+#: category=banter days=8-
+Do you remember the smell of a library?
+Paper, dust and a little bit of floor wax.
+I think about it more than I should.
+I'd love to smell it once more.
+
+@banter_x_29
+#: category=banter phase=months days=8- lead=yes
+I think about the people who used to call this station about the lost dogs.
+I hope those dogs found their people.
+(sigh) I hope everybody found somebody.
+That's all I want to say. Here's a record.
+
+@banter_x_30
+#: category=banter days=8-
+Today I learned the cat likes the sound of a pencil sharpener.
+He sat there and listened to the whole thing.
+It might be a review. It might be an audition.
+Either way, he's a loyal fan.
+
+@humor_x_01
+#: category=humor days=8-
+I tried to teach the cat to push the cart button.
+He pushed it, and then he sat on the cart.
+So now I have a very expensive paperweight.
+(laugh) The paperweight purrs. That's a feature.
+
+@humor_x_02
+#: category=humor days=8-
+I found a motivational poster in the break room.
+It says, "Teamwork makes the dream work."
+I'm the team. It's a very small dream.
+But it works, and I'll take it.
+
+@humor_x_03
+#: category=humor days=8-
+Today I got into an argument with the coffee maker.
+I said, please, and it said nothing.
+I said, pretty please, and it made a noise like a dying walrus.
+(clears throat) We've reached an understanding. I drink what it gives me.
+
+@humor_x_04
+#: category=humor days=8-
+I keep a jar of buttons on the desk.
+I have no use for them, and I don't know where they came from.
+But I feel rich when I shake it.
+Don't tell me what buttons are worth. Let me have this.
+
+@humor_x_05
+#: category=humor days=8-
+Pop quiz. If a radio host talks in an empty building, does he make a sound?
+Yes. He makes about fourteen sounds, and one of them is the cat.
+I'll grade your answers later.
+No, I won't. I never do.
+
+@humor_x_06
+#: category=humor days=8-
+I've been trying to read the instructions for the old fax machine.
+It says, "Insert page, press start."
+I did that. It did nothing.
+I'm starting to think the fax machine and I have the same problem.
+
+@humor_x_07
+#: category=humor days=8-
+I tried to balance a pencil on its tip today.
+After about an hour, I realized the pencil won.
+Then I realized I spent an hour.
+(laugh) Anyway, the pencil sends its regards.
+
+@humor_x_08
+#: category=humor days=8-
+My tie from the job interview is still hanging by the door.
+I looked at it today, and I said, you're doing great.
+It said nothing. It's a very supportive tie.
+I might wear it for the next big announcement.
+
+@humor_x_09
+#: category=humor days=8- power=off
+I've decided the generator needs a nickname other than Big Doug.
+I'm calling it Management, and Management is sulking.
+That's how you know it's a real boss.
+It won't answer my questions, and it keeps asking for more.
+
+@humor_x_10
+#: category=humor days=8-
+I rehearsed a speech for the cat today.
+It was about the importance of sharing the good chair.
+He yawned halfway through and took the good chair.
+I think we both learned something.
+
+@humor_x_11
+#: category=humor days=8-
+There's a spider in the corner of the booth.
+I've decided it's the engineer. It's very quiet, and it keeps building.
+I'm not going to ask what it's building.
+I just hope it's got a permit.
+
+@humor_x_12
+#: category=humor days=8-
+I tried to make a snowman out of canned goods today.
+It's a very short snowman, and he's not very good at standing.
+I named him Franklin. He's already fallen over twice.
+(laugh) Franklin has a lot of heart, though. And beans.
+
+@humor_x_13
+#: category=humor days=8-
+I've learned a lot about myself in this booth.
+For example, I talk to a microphone more than I talk to people.
+And I sing in the shower, which I don't have anymore.
+So I sing in the hallway, and the echo is very rude.
+
+@humor_x_14
+#: category=humor days=8-
+My new hobby is guessing what's in unlabeled cans.
+So far, my score is two correct, and one that was just broth.
+It's like a game show where the prize is dinner.
+I'm winning, I think. Dinner counts.
+
+@humor_x_15
+#: category=humor phase=months days=8-
+I've worn the same pair of socks so many times they've developed a personality.
+They're stubborn, a little faded and good in a crisis.
+I think they're my best friends.
+I'd introduce you, but they're on the radiator.
+
+@humor_x_16
+#: category=humor days=8-
+My dice-game character just got a new item.
+It's a bag of holding, which is really a duffel bag with a zipper.
+It holds a lot, and it still smells like a locker room.
+Level up, I guess.
+
+@humor_x_17
+#: category=humor days=8-
+I filed my taxes in my head today.
+My income is zero, my expenses are zero, and my deductions are a cat.
+I think I'm owed a refund.
+I'll wait for the mail.
+
+@humor_x_18
+#: category=humor days=8-
+I practiced a dramatic radio voice today.
+I said, "And now, the news," in a very low, serious tone.
+(laugh) The cat left the room.
+The cat has no appreciation for drama.
+
+@humor_x_19
+#: category=humor days=8-
+I found a deck of cards in the desk, and I've been playing solitaire.
+I've won three times, and lost forty.
+I've decided to count the wins as a good average.
+Math is flexible when you're alone.
+
+@humor_x_20
+#: category=humor days=8-
+I stood on a chair today to change a light bulb.
+The chair wobbled, the bulb wobbled, and I wobbled.
+We all made it, but only just.
+Tell my mother I'm being careful. I'm being very careful.
+
+@station_id_x_01
+#: category=station_id days=8-
+This is Last Hope Radio, one hundred point four.
+Still on the air, and glad you're here.
+
+@station_id_x_02
+#: category=station_id days=8-
+One hundred point four, Last Hope Radio.
+Broadcasting from Irvington, on diesel and stubbornness.
+
+@station_id_x_03
+#: category=station_id phase=months days=8-
+Last Hope Radio, one hundred point four.
+Still here. Still talking. Thanks for staying.
+
+@station_id_x_04
+#: category=station_id tod=morning days=8-
+Good morning, you're on Last Hope Radio.
+One hundred point four, with a fresh stack of records.
+
+@station_id_x_05
+#: category=station_id tod=day days=8-
+Last Hope Radio, one hundred point four.
+Keep it low, keep it locked, keep it here.
+
+@station_id_x_06
+#: category=station_id tod=evening days=8-
+It's evening on Last Hope Radio, one hundred point four.
+Lamps low, doors locked, music on.
+
+@station_id_x_07
+#: category=station_id tod=night days=8-
+You're listening to Last Hope Radio, one hundred point four.
+Late hours, soft songs, and one tired guy.
+
+@station_id_x_08
+#: category=station_id power=off days=8-
+Last Hope Radio, one hundred point four.
+Powered by Big Doug, and a lot of hope.
+
+@station_id_x_09
+#: category=station_id weather=rain days=8-
+This is one hundred point four, Last Hope Radio.
+It's raining, and we're still dry. Mostly.
+
+@station_id_x_10
+#: category=station_id weather=cold days=8-
+Last Hope Radio, one hundred point four.
+Cold outside, warm in the speaker.
+
+@station_id_x_11
+#: category=station_id phase=weeks days=8-
+This is Milo, on Last Hope Radio, one hundred point four.
+We're a little further along, and still holding.
+
+@station_id_x_12
+#: category=station_id days=8-
+Last Hope Radio, one hundred point four.
+The only station left that takes requests. Not that I can hear them.
+
+@break_out_x_01
+#: category=break_out days=8-
+I'm going to check the water barrels on the roof.
+It's a short climb and a long look at the clouds.
+Here's a song while I'm up there.
+
+@break_out_x_02
+#: category=break_out tod=morning days=8-
+I need to feed the cat, and he's already staring at me.
+He's very good at staring.
+(clears throat) Back in a couple of minutes. Enjoy the music.
+
+@break_out_x_03
+#: category=break_out tod=night days=8-
+I'm stepping out to stretch my back and check the locks.
+It'll be quiet for a moment, but not for long.
+Here's a slow one to keep you company.
+
+@break_out_x_04
+#: category=break_out power=off days=8-
+Time to top off Big Doug, and I don't like to do it on the air.
+Careful hands, daylight if I can, and no hurry.
+Stay right there. I'll be right back.
+
+@break_out_x_05
+#: category=break_out phase=months days=8-
+I'm taking a short break to eat something hot.
+It's mostly beans, but I'm learning to love beans.
+Back before the song ends. More or less.
+
+@break_out_x_06
+#: category=break_out weather=rain days=8-
+I'm going to empty the buckets before they overflow.
+There are four, and they're all very full.
+I'll be a minute. Here's some music for the rain.
+
+@break_back_x_01
+#: category=break_back days=8-
+I'm back. The barrels are fine, and the sky looks hopeful.
+I counted the clouds. There were a lot of them.
+Anyway, let's keep going.
+
+@break_back_x_02
+#: category=break_back tod=morning days=8-
+Back from feeding the cat.
+He ate fast, and then he gave me a very serious look.
+I think that's gratitude. I'll take it.
+
+@break_back_x_03
+#: category=break_back tod=night days=8- lead=yes
+All the doors are locked, and the building is quiet.
+I walked the hallway twice, just to be sure.
+Everything's in order. Here's the next record.
+
+@break_back_x_04
+#: category=break_back power=off days=8- lead=yes
+I'm back. Big Doug has a full tank and a good attitude.
+I spilled none of it, which is a personal best.
+Thanks for waiting. Let's play something.
+
+@break_back_x_05
+#: category=break_back phase=months days=8-
+(laugh) Back. The beans were fine. I won't talk about the beans.
+I feel better, and the cat feels the same way.
+Hello again, fellow indoor enthusiasts.
+
+@break_back_x_06
+#: category=break_back weather=rain days=8-
+Back from the buckets. Everything's emptied, and my sleeves are soaked.
+It's the kind of wet that goes all the way through.
+Anyway, I'm happy to be here. Stay dry out there.
+
+@signon_x_01
+#: category=signon tod=morning weather=clear phase=weeks days=8-
+Good morning. This is Milo, and Last Hope Radio is on the air.
+The sky is clear, and the world is still very quiet.
+I slept a little, and I ate a little.
+It's a good start. Let's go.
+
+@signon_x_02
+#: category=signon tod=morning weather=fog phase=months days=8-
+Good morning. This is Last Hope Radio, one hundred point four.
+There's a fog outside, and the mast is hiding in it.
+I'm here, and I hope you are too.
+We'll take it slowly, one record at a time.
+
+@signon_x_03
+#: category=signon tod=morning power=off weather=cold days=8-
+(cough) Good morning, and welcome to a very cold day.
+The power is out, so it's Big Doug and me, and a lot of sweaters.
+Last Hope Radio is open for business.
+Please stay warm, and stay in.
+
+@signon_x_04
+#: category=signon tod=morning weather=rain season=fall days=8-
+Morning, fellow indoor enthusiasts. It's a rainy fall morning.
+I woke up to the sound of the gutters, and I've decided that's my alarm clock.
+We're on the air, and the records are ready.
+Let's make it a good one.
+
+@signoff_sleep_x_01
+#: category=signoff_sleep tod=night days=8-
+I'm running on fumes, so I'm going to lie down for a few hours.
+The tape will play, and the doors are locked.
+Lock yours, keep the lights low, and keep listening.
+This is Milo, on one hundred point four. Good night.
+
+@signoff_sleep_x_02
+#: category=signoff_sleep tod=night phase=months days=8-
+That's it for me. I've talked as much as I can for one day.
+(sigh) Thank you for keeping me company.
+Keep your door locked and your lights low.
+Sleep well, if you can. I'll see you at dawn.
+
+@signoff_sleep_x_03
+#: category=signoff_sleep tod=night power=off days=8-
+Time for me to sleep, and Big Doug to rest.
+I'll leave a little fuel for the tape to play on.
+Stay warm, stay quiet, and stay safe.
+Last Hope Radio will be right here when you wake.
+
+@signoff_sleep_x_04
+#: category=signoff_sleep tod=night weather=rain days=8-
+It's raining, and I can barely keep my eyes open.
+The rain is going to sing me to sleep, I think.
+Lock the door, keep the lights low, and keep listening.
+Good night, fellow indoor enthusiasts.
+

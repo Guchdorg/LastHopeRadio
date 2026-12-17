@@ -1,0 +1,44 @@
+# glow across the river: batch Z
+id: s0917_glow_across_the_river
+title: Glow Across the River
+artist: a042_sheila_navarro
+year: 1982
+genre: soft_rock
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: night, river, memory
+vocal: f
+bpm: 82
+style: smooth soft rock, electric piano, gentle acoustic guitar, light drums, silky female vocal, smooth early 80s soft rock, electric piano, clean guitar, soft drums, silky female vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:07
+source: library
+seed: 82341
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I can see the city lights
+lyrics: From the old bridge rail
+lyrics: Gold and white across the river
+lyrics: Where the barges sail
+[section chorus]
+bars: 8
+lyrics: I never made it over
+lyrics: Though I always meant to go
+lyrics: That glow across the river
+lyrics: Is a place I'll never know
+[section verse2 < verse]
+lyrics: My brother said it's loud there
+lyrics: And the streets go on all night
+lyrics: I like it from this distance
+lyrics: Where it's far and warm and bright
+[section solo]
+bars: 16
+[section outro]
+bars: 4

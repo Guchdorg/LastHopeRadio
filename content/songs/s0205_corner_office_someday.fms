@@ -1,0 +1,50 @@
+# corner office someday: est 2:58
+id: s0205_corner_office_someday
+title: Corner Office Someday
+artist: a070_kimi_laurent
+year: 1991
+genre: pop80s
+mood: defiant, hopeful
+energy: 4
+tod: morning, day
+weather: any
+season: any
+phase: any
+themes: work, freedom, hope
+vocal: f
+bpm: 118
+style: early 90s dance pop, bright synth bass, crisp drum machine, shimmering keyboard hooks, confident female vocal, big hooky chorus
+seed: 18422
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+source: library
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Seven forty-five and I'm taking the stairs
+lyrics: a briefcase full of nothing and a couple of prayers
+lyrics: I type a hundred words a minute in the pool
+lyrics: and the boss is looking past me like a fool
+[section chorus]
+bars: 8
+lyrics: Corner office someday, you'll see my name
+lyrics: on a door of frosted glass and a polished frame
+lyrics: I'll be in a chair that spins, I'll have a view of the town
+lyrics: corner office someday, no one will look down
+[section verse2]
+bars: 8
+lyrics: I bring a pair of sneakers in my bag for the walk
+lyrics: I eat lunch at my desk, I never talk
+lyrics: but I write it down, every little thing I see
+lyrics: and one day, they'll all work for me
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: It might take ten years, it might take twenty
+lyrics: I've got a lot of patience, I've got plenty
+lyrics: and every time they say I'm not the type
+lyrics: I just smile and I get it right
+[section outro]
+bars: 8

@@ -1,0 +1,240 @@
+# Last Hope Radio: intros for song batch AA
+
+@intro_s0945_01
+#: category=intro for_song=s0945_porch_light_left_on
+Hazel Brightwell sings a porch light left on for somebody.
+I leave mine on too, mostly for the moths.
+This is Porch Light Left On.
+
+@intro_s0946_01
+#: category=intro for_song=s0946_supper_on_the_church_lawn
+The Tater Hill Drifters want you at a church lawn supper.
+Bring a covered dish, or at least a strong opinion about potato salad.
+This is Supper on the Church Lawn.
+
+@intro_s0947_01
+#: category=intro for_song=s0947_quarter_in_the_jukebox
+Rufus Tackett has exactly one quarter and a plan for it.
+Honestly, that is a better plan than most of mine.
+Quarter in the Jukebox.
+
+@intro_s0948_01
+#: category=intro for_song=s0948_blue_envelope_mornings
+Cheyenne Mabry writes to Lexington.
+Some of us know what it is to wait on the mailman.
+This is Blue Envelope Mornings.
+
+@intro_s0949_01
+#: category=intro for_song=s0949_lightning_bugs_on_the_fence
+Shady Grove Gamblers know where the fireflies hang out.
+Fence lines, apparently.
+This is Lightning Bugs on the Fence.
+
+@intro_s0950_01
+#: category=intro for_song=s0950_rent_due_on_the_first
+Hazel Brightwell has the rent due on the first.
+Her landlord has a better sense of timing than most.
+This is Rent Due on the First.
+
+@intro_s0951_01
+#: category=intro for_song=s0951_holler_road_home
+Black Ash Highway takes the holler road home.
+Seven curves, one mountain stream, and a very loud guitar.
+This is Holler Road Home.
+
+@intro_s0952_01
+#: category=intro for_song=s0952_broke_down_in_harlan
+Black Ash Highway broke down in Harlan.
+The radiator said no and the guitar said yes.
+This is Broke Down in Harlan.
+
+@intro_s0953_01
+#: category=intro for_song=s0953_summer_night_fuzz
+The Vinyl Wolves have a backyard party going.
+The neighbors are invited, whether or not they like fuzz guitar.
+This is Summer Night Fuzz.
+
+@intro_s0954_01
+#: category=intro for_song=s0954_shoebox_under_the_bed
+The Vinyl Wolves keep a shoebox under the bed full of unsent words.
+Mine is a drawer of unfinished sentences, which is less poetic.
+This is Shoebox Under the Bed.
+
+@intro_s0955_01
+#: category=intro for_song=s0955_hold_the_hill
+Brass Knuckle Choir has a few things to say about the mountain.
+They say them loudly, with a gang vocal.
+This is Hold the Hill.
+
+@intro_s0956_01
+#: category=intro for_song=s0956_fair_ground_fever
+Brass Knuckle Choir brings Fair Ground Fever.
+Symptoms include funnel cake and an urgent need to ride the Zipper.
+Fair Ground Fever.
+
+@intro_s0957_01
+#: category=intro for_song=s0957_kitchen_light_across_the_lane
+Aubrey Lane watches a kitchen light across the lane.
+I know that light.
+It's the best kind of neighbor, the quiet kind.
+This is Kitchen Light Across the Lane.
+
+@intro_s0958_01
+#: category=intro for_song=s0958_postmarked_tuesday
+Teddy Larkin reads a letter Postmarked Tuesday.
+Nothing beats a thick envelope on a slow morning.
+This is Postmarked Tuesday.
+
+@intro_s0959_01
+#: category=intro for_song=s0959_two_hundred_miles_of_wire
+Teddy Larkin sings two hundred miles of wire.
+Long-distance calls cost a fortune and still beat silence.
+Two Hundred Miles of Wire.
+
+@intro_s0960_01
+#: category=intro for_song=s0960_coal_camp_lullaby
+Rowan Pell sings a Coal Camp Lullaby.
+Soft and low, the way a lullaby should be.
+Close your eyes if you like.
+
+@intro_s0961_01
+#: category=intro for_song=s0961_letter_from_the_ridge
+Ada and Silas Burkett send a letter from the ridge.
+I appreciate anyone who writes by hand at sunrise.
+Letter from the Ridge.
+
+@intro_s0962_01
+#: category=intro for_song=s0962_mason_jar_moon
+Ada and Silas Burkett have a Mason Jar Moon.
+I like to think the fireflies get a vote on whether they're released.
+Mason Jar Moon.
+
+@intro_s0963_01
+#: category=intro for_song=s0963_neighbor_boy_in_nineteen_eighty_nine
+Nikki Vale has a thing for the neighbor boy.
+This is a very familiar situation from summer nineteen eighty-nine.
+Neighbor Boy.
+
+@intro_s0964_01
+#: category=intro for_song=s0964_boardwalk_fireworks
+Kyle Brandon is on the boardwalk with fireworks.
+Happy summer.
+Boardwalk Fireworks.
+
+@intro_s0965_01
+#: category=intro for_song=s0965_busy_signal_heart
+Pleasure Cruise has a Busy Signal Heart.
+I miss the days when a busy signal was a plot point.
+Busy Signal Heart.
+
+@intro_s0966_01
+#: category=intro for_song=s0966_hand_me_down_the_porch_swing
+The Honeywell Sisters want somebody to hand them down the porch swing.
+Three generations of rocking, and the chains still hold.
+This is Hand Me Down the Porch Swing.
+
+@intro_s0967_01
+#: category=intro for_song=s0967_good_neighbor_soul
+Walter and Ruthie Gaines sing about Good Neighbor Soul.
+They lend sugar and borrow ladders, and nobody keeps score.
+Good Neighbor Soul.
+
+@intro_s0968_01
+#: category=intro for_song=s0968_tuesday_pay_stub_blues
+The Honeywell Sisters have the Tuesday Pay Stub Blues.
+Hard luck, but with a very good horn section.
+Tuesday Pay Stub Blues.
+
+@intro_s0969_01
+#: category=intro for_song=s0969_cannonball_porch_roof
+Paper Hymnal jumped off a porch roof once.
+I will neither confirm nor deny anything about my own porch roof.
+Cannonball Porch Roof.
+
+@intro_s0970_01
+#: category=intro for_song=s0970_static_on_the_front_steps
+Bourbon Static sits on the front steps with the static.
+I know that feeling a little too well, honestly.
+Static on the Front Steps.
+
+@intro_s0971_01
+#: category=intro for_song=s0971_tin_roof_thunder
+Paper Hymnal on a tin roof in a thunderstorm.
+Tin Roof Thunder.
+Turn it up, or at least find a flashlight.
+
+@intro_s0972_01
+#: category=intro for_song=s0972_hay_barn_heartland
+Blue Collar Sky is putting up hay.
+Whole neighborhoods used to do this together.
+Hay Barn Heartland.
+
+@intro_s0973_01
+#: category=intro for_song=s0973_last_porch_on_maple_street
+Last Call Mercantile sits on the last porch on Maple Street.
+I would like to sit on that porch.
+Last Porch on Maple Street.
+
+@intro_s0974_01
+#: category=intro for_song=s0974_ground_down_in_ledbetter
+Pearl Ann Sutter sings blues from Ledbetter, where the mine whistle is not a good sound.
+This is Ground Down in Ledbetter.
+
+@intro_s0975_01
+#: category=intro for_song=s0975_cabin_fever_lonesome
+Lightnin' Cleve Harbison has Cabin Fever Lonesome.
+Seven days of snow and a cat with opinions.
+Cabin Fever Lonesome.
+
+@intro_s0976_01
+#: category=intro for_song=s0976_lost_the_farm_in_eighty_six
+Pearl Ann Sutter lost the farm.
+Hard luck, but there's a way back up in the verse if you listen.
+This is Lost the Farm.
+
+@intro_s0977_01
+#: category=intro for_song=s0977_lamplight_and_distance
+Marta Lindqvist writes about lamplight and distance.
+Synths, a cool voice, and a letter that takes a week.
+Lamplight and Distance.
+
+@intro_s0978_01
+#: category=intro for_song=s0978_wishing_well_waiting
+Marta Lindqvist stands by the wishing well and waits.
+I have made a wish or two at gas stations.
+Wishing Well Waiting.
+
+@intro_s0979_01
+#: category=intro for_song=s0979_banjo_on_the_back_forty
+Slate Creek Boys have a banjo on the back forty.
+It is a fast banjo and a slow hoe.
+Banjo on the Back Forty.
+
+@intro_s0980_01
+#: category=intro for_song=s0980_county_fair_breakdown
+Big Sandy Pickers play the county fair breakdown.
+Corn dogs, quilts, and a banjo player who will not stop.
+County Fair Breakdown.
+
+@intro_s0981_01
+#: category=intro for_song=s0981_midnight_mirror_ballroom
+Mavis Dupont dances through the Midnight Mirror Ballroom.
+Pour something warm and listen.
+Midnight Mirror Ballroom.
+
+@intro_s0982_01
+#: category=intro for_song=s0982_gravel_and_pine
+The Starlight Drive-In Sound drives down a road of Gravel and Pine.
+No words, just reverb and a long summer afternoon.
+
+@intro_s0983_01
+#: category=intro for_song=s0983_block_party_rhyme
+Tru Element throws a block party.
+Bring a lawn chair and a good appetite.
+Block Party Rhyme.
+
+@intro_s0984_01
+#: category=intro for_song=s0984_sunday_dinner_choir
+Sister Lorraine Tibbs leads the Sunday Dinner Choir.
+Greens, cornbread, and harmony, which is more or less what heaven is.
+Sunday Dinner Choir.

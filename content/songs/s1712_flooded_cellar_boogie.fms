@@ -1,0 +1,50 @@
+# flooded cellar boogie: batch B15
+id: s1712_flooded_cellar_boogie
+title: Flooded Cellar Boogie
+artist: a110_the_delta_salt_kings
+year: 1969
+genre: blues
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: rain
+season: spring
+phase: any
+themes: river, humor
+vocal: group
+bpm: 118
+style: boogie-woogie electric blues shuffle, rolling piano, harmonica, walking bass, rowdy group vocals, late 1960s
+seed: 51984
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:07
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: River crept up through the floor
+lyrics: Waders on and a mop in hand
+lyrics: Furniture floating by the door
+lyrics: Dancing like a rubber band
+[section chorus]
+bars: 12
+lyrics: Flooded cellar boogie, grab a boat
+lyrics: Flooded cellar boogie, keep afloat
+lyrics: Water to my knees but I won't frown
+lyrics: Flooded cellar boogie, shake it down
+[section verse2 < verse]
+lyrics: Mama's pickles in a bobbing jar
+lyrics: The cat is on the beam
+lyrics: Little brother's found a star
+lyrics: And paddles down the stream
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Splash, splash, let it ride
+lyrics: Splash, splash, side to side
+lyrics: Splash, splash, let it ride
+lyrics: Boogie with the tide
+[section outro]
+bars: 4

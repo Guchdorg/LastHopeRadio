@@ -1,0 +1,44 @@
+# same ground i stood on: batch Z
+id: s0927_same_ground_i_stood_on
+title: Same Ground I Stood On
+artist: a080_curtis_hightower
+year: 1978
+genre: soul_rnb
+mood: defiant, hopeful
+energy: 3
+tod: morning
+weather: any
+season: any
+phase: any
+themes: home, hope, freedom
+vocal: m
+bpm: 100
+style: funky soul, wah guitar, clavinet, tight drums, falsetto and growl male vocals, smooth 1970s soul, rhythm guitar, strings, funky bass, passionate male vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82351
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: They tore the old store down
+lyrics: Built a bigger one instead
+lyrics: But I still know the spot
+lyrics: Where my mama bought my bread
+[section chorus]
+bars: 8
+lyrics: Same ground I stood on
+lyrics: When I was just a kid
+lyrics: Same ground I stood on
+lyrics: And I'm still here, I did
+[section verse2 < verse]
+lyrics: They can paint the signs all new
+lyrics: Change the names upon the door
+lyrics: But I know every crack
+lyrics: In the sidewalk's floor
+[section solo]
+bars: 28
+[section outro]
+bars: 4

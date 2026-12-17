@@ -1,0 +1,57 @@
+# penny auction sunday: batch O
+# est 2:40
+id: s0484_penny_auction_sunday
+title: Penny Auction Sunday
+artist: a100_dakota_fenn
+year: 1990
+genre: heartland_rock
+mood: hopeful, tender
+energy: 3
+tod: day
+weather: clear
+season: fall
+phase: any
+themes: friends, home, small_town
+vocal: m
+source: library
+bpm: 96
+seed: 45431
+style: plainspoken heartland rock, acoustic strumming, harmonica, steady drums, warm male vocal, 1990, building to a full-band chorus
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: The sheriff read the notice, the auctioneer began
+lyrics: A hundred-forty acres, a house, a barn, a plan
+lyrics: Every farmer in the county came and stood in a ring
+lyrics: Hats low and quiet, nobody said a thing
+
+[section chorus]
+bars: 8
+lyrics: A penny for the tractor, a penny for the plow
+lyrics: A penny for the farmhouse and the old Guernsey cow
+lyrics: Nobody bid a dollar, nobody raised a hand
+lyrics: Penny auction Sunday, for the man who owns the land
+
+[section verse2]
+bars: 8
+lyrics: The bank man scanned the crowd and his face went red
+lyrics: Not a bid above a penny, not a word was said
+lyrics: Just a hundred men in overalls, shoulder to shoulder, still
+lyrics: Till he packed his papers up and drove back down the hill
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: I never saw a quieter crowd
+lyrics: Say anything so loud
+lyrics: Dan stood there in his own front yard
+lyrics: With his hat held over his heart
+
+[section outro]
+bars: 4

@@ -1,0 +1,53 @@
+# letter to the man i'll be: batch B13
+id: s1620_letter_to_the_man_i_ll_be
+title: Letter to the Man I'll Be
+artist: a050_carter_lowell
+year: 1975
+genre: soft_rock
+mood: hopeful, tender
+energy: 2
+tod: night
+weather: clear
+season: fall
+phase: any
+themes: hope, memory, night
+vocal: m
+source: library
+bpm: 74
+style: mid 1970s singer-songwriter soft rock, fingerpicked acoustic guitar, soft strings, brushed drums, gentle baritone, intimate and quiet
+seed: 41620
+form: intro verse chorus verse2 chorus bridge verse3 chorus outro
+# est 3:27
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I'm writing in the lamplight
+lyrics: With a pen that's nearly dry
+lyrics: To the man I'll be in thirty years
+lyrics: When the days have flown on by
+[section chorus]
+bars: 8
+lyrics: Dear old man, remember me
+lyrics: The boy who dreamed so wide
+lyrics: Dear old man, remember me
+lyrics: And keep the dream inside
+[section verse2 < verse]
+lyrics: Did you get out of this small town
+lyrics: Did you keep a friend or two
+lyrics: Did you ever learn to say I'm sorry
+lyrics: When the sorry was due
+[section bridge]
+bars: 8
+lyrics: I don't need you to be famous
+lyrics: Don't need you to be rich
+lyrics: Just be kind to the ones you love
+lyrics: And don't forget the ditch
+[section verse3 < verse]
+lyrics: I'll seal this in an envelope
+lyrics: And I'll tuck it in a drawer
+lyrics: For the man I'll be to open
+lyrics: When he's not so sure anymore
+[section outro]
+bars: 4

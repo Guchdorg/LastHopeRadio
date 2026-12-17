@@ -1,0 +1,55 @@
+id: s0659_corsage_pinned_crooked
+title: Corsage Pinned Crooked
+artist: a002_june_halloway
+year: 1987
+genre: pop80s
+mood: upbeat, tender
+energy: 4
+tod: evening
+weather: any
+season: spring
+phase: any
+themes: love, friends
+vocal: f
+source: library
+bpm: 120
+seed: 60035
+style: bright synth-pop, shimmering keys, upbeat drum machine, clear female vocal, 1980s, glittery and swooning, big singalong chorus
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:04
+
+[section intro]
+bars: 12
+[section verse]
+bars: 12
+lyrics: Limousine's a station wagon
+lyrics: and the radio is loud
+lyrics: My hair is up in pins
+lyrics: and I'm shaking in my shoes
+lyrics: He knocks, and he's holding
+lyrics: up a flower to the crowd
+lyrics: And his hands are shaking
+lyrics: too, with nothing to lose
+[section chorus]
+bars: 8
+lyrics: Corsage pinned crooked on my dress
+lyrics: It's not perfect, and I like it less
+lyrics: Corsage pinned crooked, take my hand
+lyrics: Here we go, the best-laid plan
+[section verse2 < verse]
+lyrics: Mother's got the camera
+lyrics: and she's crying in the hall
+lyrics: Dad is giving speeches
+lyrics: about curfews and the time
+lyrics: We're out there in the headlights
+lyrics: and it's all a happy sprawl
+lyrics: Just a couple of kids
+lyrics: at the start of the climb
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Dance, dance, under the lights
+lyrics: It's the greatest of nights
+[section outro]
+bars: 12

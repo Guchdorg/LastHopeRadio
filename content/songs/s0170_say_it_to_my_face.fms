@@ -1,0 +1,54 @@
+# say it to my face: est 2:58
+id: s0170_say_it_to_my_face
+title: Say It to My Face
+artist: a096_jade_sorenson
+year: 1992
+genre: alt_rock
+mood: defiant, tense
+energy: 5
+tod: night
+weather: any
+season: any
+phase: any
+themes: freedom, small_town
+vocal: f
+source: library
+bpm: 124
+style: 1992 raw alternative rock, scratchy distorted guitar, loud pounding drums, powerful angry female vocal, quiet-loud dynamics, explosive chorus
+seed: 17026
+form: intro verse chorus verse2 chorus solo verse3 bridge chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Whispers in the hallway, whispers at the gate
+lyrics: a story about me that you couldn't wait
+lyrics: I heard it from a cousin, I heard it from a friend
+lyrics: I'm not going to let this thing take me to the end
+[section verse2 < verse]
+lyrics: You smile in the church and you smile at the store
+lyrics: but you don't say a thing when I walk through the door
+lyrics: I've got my shoulders back and I've got my chin up high
+lyrics: and I'm looking you straight in the eye
+[section chorus]
+bars: 8
+lyrics: Say it to my face, say it to my face
+lyrics: if you've got something, put it in its place
+lyrics: I'm not afraid and I'm not going to hide
+lyrics: say it to my face, I'm standing right outside
+[section verse3 < verse]
+lyrics: Now the whisper's gone quiet and the room is bare
+lyrics: you say I'm sorry, but I'm not going to care
+lyrics: I'll take the morning and I'll take my name
+lyrics: and I'll walk right out the way I came
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: I've got nothing to prove
+lyrics: but I'm going to say my part
+lyrics: if you want to know the truth
+lyrics: it's written on my heart
+[section outro]
+bars: 4

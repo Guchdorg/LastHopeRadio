@@ -1,0 +1,44 @@
+# the quilt frame song: batch B04
+id: s1240_the_quilt_frame_song
+title: The Quilt Frame Song
+artist: a173_hattie_combs
+year: 1969
+genre: folk
+mood: peaceful, tender
+energy: 1
+tod: evening
+weather: snow
+season: winter
+phase: any
+themes: family, home, memory
+vocal: f
+source: library
+bpm: 72
+style: Appalachian folk, solo banjo, unaccompanied ballad feel, clear unadorned female voice, mountain tone, 1960s field-recording warmth
+seed: 46302
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:07
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Four old women round a wooden frame
+lyrics: Needles flashing, no one says a name
+lyrics: Scraps of feed sack and a wedding dress
+lyrics: Stitched together, nothing less
+[section chorus]
+bars: 8
+lyrics: Pull the thread, pull it slow
+lyrics: Every patch has a place to go
+lyrics: Pull the thread, let it fall
+lyrics: One warm blanket covers all
+[section verse2 < verse]
+lyrics: Snow's against the window pane
+lyrics: The fire's low and the kettle sings
+lyrics: Here's the scrap from Grandpa's shirt
+lyrics: Here's a button from the summer's end
+[section solo]
+bars: 8
+[section outro]
+bars: 4

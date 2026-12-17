@@ -1,0 +1,51 @@
+# salt and cornbread: batch D song
+# est 2:56
+id: s0109_salt_and_cornbread
+title: Salt and Cornbread
+artist: a054_hollis_greer
+year: 1968
+genre: folk
+mood: melancholy, tender
+energy: 2
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: home, memory, family
+vocal: m
+source: library
+bpm: 76
+style: appalachian folk, fingerpicked acoustic guitar, harmonica, no drums, weathered male vocal, slow and plain, 1960s coffeehouse recording
+seed: 4101
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mama kept a skillet older than the stove
+lyrics: salt and cornbread, and a window facing west
+lyrics: she would hum a hymn she half remembered
+lyrics: and the supper never failed us,
+lyrics: though the cupboard did its best
+[section chorus]
+bars: 8
+lyrics: Salt and cornbread, a lamp turned low
+lyrics: the table's set for everyone I know
+lyrics: if the road runs long and the night runs cold
+lyrics: there's a plate kept warm for the ones who go
+[section verse2]
+bars: 8
+lyrics: Daddy's boots stood waiting by the door at half past five
+lyrics: the clock above the table never ran on time
+lyrics: we'd gather round it, elbows touching, saying grace
+lyrics: and nobody was hungry for what we didn't have
+[section bridge]
+bars: 8
+lyrics: I've eaten in some fancy rooms,
+lyrics: I've sat at a stranger's feast
+lyrics: but nothing ever tasted like that kitchen to me
+lyrics: the chairs were mismatched, the cups all chipped
+lyrics: and every single one of us was there
+[section outro]
+bars: 4

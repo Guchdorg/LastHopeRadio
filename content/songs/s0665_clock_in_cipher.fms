@@ -1,0 +1,62 @@
+# clock-in cipher: batch T
+id: s0665_clock_in_cipher
+title: Clock-In Cipher
+artist: a003_the_mason_street_crew
+year: 1990
+genre: hiphop
+mood: defiant, upbeat
+energy: 4
+tod: day, morning
+weather: any
+season: any
+phase: any
+themes: work, small_town
+vocal: group
+bpm: 92
+seed: 70011
+source: library
+style: boom-bap hip hop, dusty drum breaks, warm bass, confident group raps trading verses, 1990 production, head-nod groove, clean
+form: intro verse hook verse2 hook verse3 hook outro
+# est 3:18
+
+[section intro]
+bars: 2
+[section verse]
+bars: 16
+lyrics: Alarm at five-ten and the kettle's on the stove
+lyrics: Union card in my pocket and my boots by the door
+lyrics: Bus stop on Mason with the steam off the grates
+lyrics: Six-fifteen sharp, 'cause the foreman hates late
+lyrics: Punch the clock, punch the clock, hear the metal sing
+lyrics: Every man on the line is a piece of the thing
+lyrics: We don't ask for much, just a fair day's pay
+lyrics: And a Friday night to turn the whole week away
+[section hook]
+bars: 8
+lyrics: Clock in, clock in, we get the work done
+lyrics: Clock out, clock out, we go find the fun
+lyrics: Clock in, clock in, the whole crew rolls
+lyrics: Every shift's a verse and the paycheck's the goal
+[section verse2]
+bars: 16
+lyrics: Lunch bell rings and the bench is where we meet
+lyrics: Baloney on white and a story to repeat
+lyrics: Old Mr. Ames got a rhyme for every part
+lyrics: He's been on the line since before I could start
+lyrics: Hands got calluses, minds stay quick
+lyrics: Every rack and every bin got a rhythm and a trick
+lyrics: Forty minutes later, back to the floor
+lyrics: Sparks on the ceiling, hear the big press roar
+[section verse3]
+bars: 16
+lyrics: Whistle at three-thirty and the doors swing wide
+lyrics: Tired and proud, we spill outside
+lyrics: Down to the corner for a soda and a song
+lyrics: Boom-bap rolling from the speaker all night long
+lyrics: Nobody famous, but we know our name
+lyrics: We built what you ride in, we're the reason it came
+lyrics: See you tomorrow, five-ten, same crew
+lyrics: Clock in, clock in, we'll get it through
+[section outro]
+bars: 2
+lyrics: Clock in, clock out, Mason Street

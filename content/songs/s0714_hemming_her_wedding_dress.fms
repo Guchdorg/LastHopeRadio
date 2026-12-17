@@ -1,0 +1,44 @@
+id: s0714_hemming_her_wedding_dress
+title: Hemming Her Wedding Dress
+artist: a131_gloria_winslow
+year: 1974
+genre: jazz_lounge
+mood: tender, melancholy
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: family, love
+vocal: f
+bpm: 64
+style: smoky jazz vocal, piano trio, upright bass, brushed drums, soft muted trumpet, intimate female vocal, 1970s late-night club, slow and warm
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:08
+source: library
+seed: 80578
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I'm sewing by the kitchen's one yellow lamp
+lyrics: a thimble and a needle and old white lace
+lyrics: my daughter sleeps down the hall in the dark
+lyrics: and the house hums low with what I can't replace
+[section chorus]
+bars: 8
+lyrics: Hemming her wedding dress, one stitch at a time
+lyrics: hemming her wedding dress, love in every thread
+lyrics: she has a long road ahead, I'll keep the light
+lyrics: hemming her wedding dress tonight
+[section verse2 < verse]
+lyrics: I wore this dress at nineteen, so afraid
+lyrics: my mother pinned the hem and softly prayed
+lyrics: now I'm the one who's kneeling on the floor
+lyrics: telling my girl she's never looked so sure
+[section solo]
+bars: 4
+[section outro]
+bars: 2
+

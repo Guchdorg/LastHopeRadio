@@ -1,0 +1,44 @@
+# brand new monday: batch X
+id: s0845_brand_new_monday
+title: Brand New Monday
+artist: a066_neon_carousel
+year: 1986
+genre: pop80s
+mood: upbeat, hopeful
+energy: 4
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: hope, work
+vocal: group
+bpm: 126
+style: upbeat synth-pop, sparkling keyboards, gated drums, funky bass, bright group vocals, upbeat synth-pop, sparkling keyboards, gated drums, funky bass, bright group vocals, mid 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82269
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Alarm goes off, I roll away
+lyrics: Shake the cobwebs from yesterday
+lyrics: Shower's cold, the toast is burned
+lyrics: But something in me has turned
+[section chorus]
+bars: 8
+lyrics: Brand new Monday, let's go
+lyrics: Brand new Monday, head and toe
+lyrics: Leave the old stuff on the shelf
+lyrics: Brand new Monday, be yourself
+[section verse2 < verse]
+lyrics: Tie's on crooked, but who cares
+lyrics: Sunshine's dancing down the stairs
+lyrics: Boss may frown, the clock may crawl
+lyrics: Still I'm walking proud and tall
+[section solo]
+bars: 48
+[section outro]
+bars: 4

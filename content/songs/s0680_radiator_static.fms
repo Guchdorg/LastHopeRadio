@@ -1,0 +1,51 @@
+# radiator static: batch T
+id: s0680_radiator_static
+title: Radiator Static
+artist: a125_vera_lux
+year: 1984
+genre: new_wave
+mood: wry, tender
+energy: 2
+tod: night
+weather: cold
+season: winter
+phase: any
+themes: night, home, memory
+vocal: f
+bpm: 112
+seed: 70026
+source: library
+style: stylish new wave, pulsing synthesizer, drum machine, staccato guitar, cool female vocal, 1984 production, icy but intimate
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:51
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Fourth floor walk-up, January wind
+lyrics: Pipes start knocking like a drum begins
+lyrics: Paint on the window is a thin gray lace
+lyrics: The radiator hisses to a stranger's face
+[section chorus]
+bars: 8
+lyrics: Radiator static, clanging in the night
+lyrics: Radiator static, keeping me upright
+lyrics: Can't turn it off and I can't turn it down
+lyrics: Radiator static in a sleepless town
+[section verse2]
+bars: 8
+lyrics: Steam on the glass makes a ghost of the street
+lyrics: The bus goes by and I count the seats
+lyrics: Every tenant's cough through the wall is a tune
+lyrics: The superintendent sleeps till noon
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Warm, then too warm, then a shiver
+lyrics: Cold, then too cold, then a quiver
+lyrics: Somebody's up there with a wrench in the dark
+lyrics: Giving us heat like a tiny spark
+[section outro]
+bars: 8

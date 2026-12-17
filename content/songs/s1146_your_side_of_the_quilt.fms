@@ -1,0 +1,44 @@
+# your side of the quilt: batch B02
+id: s1146_your_side_of_the_quilt
+title: Your Side of the Quilt
+artist: a157_dale_and_wynona_fisk
+year: 1974
+genre: country
+mood: tender, wry
+energy: 2
+tod: night
+weather: snow
+season: winter
+phase: any
+themes: love, home
+vocal: duet
+source: library
+bpm: 88
+style: 1970s country duet, close male and female harmony, acoustic guitar, dobro, brushed drums, warm and cozy, gentle waltz sway
+seed: 96022
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:54
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Furnace ticking in the hall
+lyrics: Frost is on the glass
+lyrics: You say the left side's warmer
+lyrics: I say that won't last
+[section chorus]
+bars: 8
+lyrics: Stay on your side of the quilt
+lyrics: Stay on your side of the quilt
+lyrics: Oh but come to my side if the wind gets rough
+lyrics: Your side of the quilt
+[section verse2 < verse]
+lyrics: Forty winters on this bed
+lyrics: Same old knitted square
+lyrics: Your feet are colder than a creek
+lyrics: I'd never tell you where
+[section solo]
+bars: 16
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# locker combination: batch B02
+id: s1165_locker_combination
+title: Locker Combination
+artist: a180_kyle_brandon
+year: 1989
+genre: pop80s
+mood: upbeat, tender
+energy: 4
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: love, small_town
+vocal: m
+source: library
+bpm: 116
+style: teen-idol pop, glossy synth pads, drum machine, sparkling guitar riff, smooth male vocal, bright and eager, late 1980s
+seed: 96155
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:53
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Left to twelve and right to nine
+lyrics: Back to thirty-four
+lyrics: Your picture's taped inside the door
+lyrics: I check it, then once more
+[section chorus]
+bars: 8
+lyrics: I know your locker combination
+lyrics: But I don't know what to say
+lyrics: I know your locker combination
+lyrics: Maybe I'll walk your way
+[section verse2 < verse]
+lyrics: Bell rings fast, the halls are loud
+lyrics: Sneakers squeak and fly
+lyrics: You smile at me across the crowd
+lyrics: And I forget to say hi
+[section solo]
+bars: 36
+[section outro]
+bars: 4

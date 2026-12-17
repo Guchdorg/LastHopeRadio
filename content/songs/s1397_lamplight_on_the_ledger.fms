@@ -1,0 +1,53 @@
+# lamplight on the ledger: batch B08
+id: s1397_lamplight_on_the_ledger
+title: Lamplight on the Ledger
+artist: a153_orville_cantrell
+year: 1968
+genre: country
+mood: melancholy, tender
+energy: 2
+tod: evening, night
+weather: any
+season: winter
+phase: any
+themes: work, home, memory
+vocal: m
+source: library
+bpm: 68
+style: smooth Nashville-sound country ballad, lush strings, background choir, soft piano, warm baritone male vocal, 1960s, slow and heartfelt
+seed: 68074
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:39
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Daddy kept the books by lamplight
+lyrics: Pencil worn down to a nub
+lyrics: Every figure in his pocket
+lyrics: Every dollar paid for love
+lyrics: Mama brought him coffee quiet
+lyrics: Set it by his elbow bone
+lyrics: Neither one said what they carried
+lyrics: Neither one was ever alone
+[section chorus]
+bars: 8
+lyrics: Lamplight on the ledger
+lyrics: Numbers in a row
+lyrics: Lamplight on the ledger
+lyrics: Love is what we owe
+[section verse2]
+bars: 6
+lyrics: Now I keep the books on Fridays
+lyrics: By a bulb that's hanging low
+lyrics: I can feel him at my shoulder
+lyrics: Telling me which way to go
+[section bridge]
+bars: 8
+lyrics: The sums don't always balance
+lyrics: Some years leave us in the red
+lyrics: But a house that's full of lamplight
+lyrics: Is a house that's well fed
+[section outro]
+bars: 8

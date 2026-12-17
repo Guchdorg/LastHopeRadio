@@ -1,0 +1,44 @@
+# bus pass poetry: batch B04
+id: s1268_bus_pass_poetry
+title: Bus Pass Poetry
+artist: a209_kid_cumberland
+year: 1992
+genre: hiphop
+mood: wry, hopeful
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: home, humor, freedom
+vocal: m
+source: library
+bpm: 92
+style: early-90s hip hop, funky bass loop, hard snare, scratched samples, young male rap, clean boom-bap
+seed: 72279
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:08
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Number nine bus at half past seven
+lyrics: Rolling down Broadway like it's heaven
+lyrics: Transfers in my pocket, notebook on my knee
+lyrics: Writing every rhyme that the city gave me
+[section chorus]
+bars: 8
+lyrics: Bus pass poetry, ride the line
+lyrics: Bus pass poetry, every sign
+lyrics: Bus pass poetry, stop to stop
+lyrics: Writing it down till I hit the top
+[section verse2 < verse]
+lyrics: Old lady's got her groceries stacked
+lyrics: Driver knows my name and he's got my back
+lyrics: Window fogged up with a Louisville sky
+lyrics: Every block's a verse as we roll by
+[section solo]
+bars: 20
+[section outro]
+bars: 8

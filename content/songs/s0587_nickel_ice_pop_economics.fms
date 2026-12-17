@@ -1,0 +1,49 @@
+# nickel ice pop economics: batch R
+id: s0587_nickel_ice_pop_economics
+title: Nickel Ice Pop Economics
+artist: a148_mc_quickstep_and_dj_brass
+year: 1989
+genre: hiphop
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: humor, small_town
+vocal: duet
+bpm: 98
+seed: 56469
+source: library
+style: old-school hip hop, scratched turntables, snappy drum machine, funky bass, two rapped voices trading lines, late 80s, playful
+form: intro verse chorus verse2 chorus verse3 chorus outro
+# est 3:06
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Corner store freezer got a frosty lid
+lyrics: Quarter in my pocket, I count it twice
+lyrics: Red one, blue one, which one did I
+lyrics: Pick last summer, was it worth the price
+[section chorus]
+bars: 12
+lyrics: Ice pop, ice pop, cold on my tongue
+lyrics: Ice pop, ice pop, the day is young
+lyrics: Ice pop, ice pop, melting on my wrist
+lyrics: Ice pop, ice pop, can't be missed
+[section verse2]
+bars: 8
+lyrics: Mister Ortiz at the register chair
+lyrics: Fan on the counter blowing paper around
+lyrics: Sells me a penny candy, says take a pair
+lyrics: Best deal going in this part of town
+[section verse3]
+bars: 8
+lyrics: Sticky fingers and a purple chin
+lyrics: Sit on the stoop till the stick goes soft
+lyrics: Brass on the cut, let the record spin
+lyrics: Summer's a song and the sun's aloft
+[section outro]
+bars: 8

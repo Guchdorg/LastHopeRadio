@@ -1,0 +1,51 @@
+# sawdust in my cuffs: est 2:50
+id: s0184_sawdust_in_my_cuffs
+title: Sawdust in My Cuffs
+artist: a007_lonnie_gaither
+year: 1963
+genre: country
+mood: tender, melancholy
+energy: 2
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, memory
+vocal: m
+bpm: 72
+meter: 3
+style: 1960s honky-tonk country waltz, weeping pedal steel, brushed drums, upright bass, warm baritone male vocal, slow three-quarter time
+seed: 18401
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Forty years of pine and oak and the whine of the blade
+lyrics: forty years of whistle blasts and the wages that I made
+lyrics: now they've handed me a cake with a sawmill drawn in green
+lyrics: and my hands don't know what Monday means
+[section chorus]
+bars: 8
+lyrics: There's sawdust in my cuffs, there's sawdust in my hair
+lyrics: and a ghost of a whistle in the morning air
+lyrics: I wake before the daylight with nowhere left to go
+lyrics: and I brush off what the sawmill left me, slow
+[section verse2]
+bars: 8
+lyrics: Old Harlan shook my hand: you'll fish and rest and sleep
+lyrics: but a man who's cut forty years don't trust a day that cheap
+lyrics: Mary packed my lunch pail out of habit, then she cried
+lyrics: and we ate it on the tailgate, side by side
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: The mill will cut tomorrow with a boy of twenty-two
+lyrics: he'll learn how a board sounds when the grain runs true
+lyrics: I left my gloves on the hook and my pencil on the shelf
+lyrics: now I've got to learn to be myself
+[section outro]
+bars: 4

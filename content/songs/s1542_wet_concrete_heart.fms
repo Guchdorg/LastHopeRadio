@@ -1,0 +1,50 @@
+# wet concrete heart: batch B11
+id: s1542_wet_concrete_heart
+title: Wet Concrete Heart
+artist: a224_the_pale_umbrellas
+year: 1988
+genre: alt_rock
+mood: melancholy, tender
+energy: 3
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: rain, loss, night
+vocal: m
+bpm: 118
+style: gloomy-but-catchy post-punk, chorus-drenched guitars, prominent melodic bass, yearning wailing male vocal, late 1980s, rainy and driving
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:59
+source: library
+seed: 72046
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rain at the bus stop, on the bench
+lyrics: Your coat's not on the hook
+lyrics: I walk past your window slowly
+lyrics: Your light's still on, I look
+[section chorus]
+bars: 8
+lyrics: Wet concrete heart, wet concrete heart
+lyrics: Cracked down the middle, falling apart
+lyrics: Every puddle shows a different face
+lyrics: Wet concrete heart, no trace
+[section verse2 < verse]
+lyrics: Streetlamps blur into yellow rings
+lyrics: Radio in a passing car sings
+lyrics: The song we danced to, now it's lost
+lyrics: I'd turn it off but what's the cost
+[section bridge]
+bars: 8
+lyrics: Maybe the rain will wash it out
+lyrics: Maybe I'll wake and be free of doubt
+lyrics: But I keep walking the same old street
+lyrics: Waiting for the sound of your feet
+[section solo]
+bars: 32
+[section outro]
+bars: 4

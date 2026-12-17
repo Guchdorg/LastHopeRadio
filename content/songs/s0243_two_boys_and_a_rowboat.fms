@@ -1,0 +1,51 @@
+# two boys and a rowboat: est 3:12
+id: s0243_two_boys_and_a_rowboat
+title: Two Boys and a Rowboat
+artist: a043_paul_delacroix
+year: 1981
+genre: soft_rock
+mood: melancholy, tender
+energy: 2
+tod: day, evening
+weather: any
+season: summer
+phase: any
+themes: family, river
+vocal: m
+bpm: 80
+seed: 32333
+source: library
+style: mellow soft rock, electric piano, soft saxophone, brushed drums, smooth male vocal, late 1970s California warmth, easy and wistful
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:12
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: We had a rowboat with a leak and a single broken oar
+lyrics: Two boys and a river and a summer that kept pouring
+lyrics: You bailed with a tin can and I did the rowing
+lyrics: And Mama called us home when the light was going
+[section chorus]
+bars: 8
+lyrics: Two boys and a rowboat, drifting on the gold
+lyrics: Nothing to prove and nobody to be told
+lyrics: I haven't seen you in years, but I could find you in a flash
+lyrics: Two boys and a rowboat, and the water going past
+[section verse2]
+bars: 8
+lyrics: Now you live in Louisville and I'm living down the line
+lyrics: We trade a card at Christmas and a call when we have time
+lyrics: You've got a wife who laughs like a creek over stones
+lyrics: And I've got a kid who's learning how to row alone
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Maybe we'll go fishing when the weather turns to May
+lyrics: Maybe we'll just sit there and say nothing for a day
+lyrics: Maybe I'll just call you up and say that I'm on my way
+lyrics: And you'll say come right on, I've got the boat
+[section outro]
+bars: 4

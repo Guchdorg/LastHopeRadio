@@ -1,0 +1,49 @@
+# skyglow: est 2:57 (177s)
+id: s0508_skyglow
+title: Skyglow
+artist: a029_dirk_maloney
+year: 1982
+genre: classic_rock
+mood: upbeat, hopeful
+energy: 5
+tod: night, evening
+weather: clear
+season: summer
+phase: any
+themes: night, road, freedom
+vocal: m
+source: library
+bpm: 138
+style: arena rock, crunchy guitars, synth pads, punchy drums, belting male vocal, big anthemic chorus, early 80s production
+seed: 49910
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Top of the ridge with the engine ticking down
+lyrics: Forty miles away there's an orange crown
+lyrics: It's the city, it's the city, it's breathing in the dark
+lyrics: Every little light is a person with a spark
+[section chorus]
+bars: 10
+lyrics: Skyglow, skyglow, calling me in
+lyrics: Skyglow, skyglow, let the night begin
+lyrics: I've been a long time in the black
+lyrics: Now there's a gold road running back
+lyrics: Skyglow, skyglow, I'm coming in
+[section verse2]
+bars: 8
+lyrics: Got a hundred bucks, a jacket and a plan
+lyrics: Got a name written down on the back of my hand
+lyrics: Got a friend who says there's work at the mill
+lyrics: Got a whole life waiting at the bottom of the hill
+[section solo]
+bars: 44
+[section bridge]
+bars: 4
+lyrics: Every window is a story
+lyrics: Every street is made of glory
+[section outro]
+bars: 4

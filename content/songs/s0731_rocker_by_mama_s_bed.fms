@@ -1,0 +1,46 @@
+id: s0731_rocker_by_mama_s_bed
+title: Rocker by Mama's Bed
+artist: a006_callie_marsh
+year: 1985
+genre: country
+mood: tender, hopeful
+energy: 1
+tod: night
+weather: any
+season: winter
+phase: any
+themes: family, love
+vocal: f
+bpm: 62
+style: smooth country pop ballad, acoustic guitar, soft pedal steel, gentle strings, sweet clear female vocal, 1980s, quiet and intimate
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:14
+source: library
+seed: 81479
+
+[section intro]
+bars: 2
+[section verse]
+bars: 8
+lyrics: I pulled the rocker to her bed
+lyrics: and laid a cool cloth on her brow
+lyrics: she sat with me through every childhood ache
+lyrics: and I'm giving it back to her now
+[section chorus]
+bars: 8
+lyrics: I'll be here in the rocker by your bed
+lyrics: I'll be here till the morning comes around
+lyrics: if the night runs long and the cold crawls in
+lyrics: I'll be here, I won't make a sound
+[section verse2 < verse]
+lyrics: She whispers something, and I lean in to hear
+lyrics: she says, did you lock the back door, dear
+lyrics: I tell her yes, and I turn the lamp down low
+lyrics: we'll make it through this winter, don't you know
+[section bridge]
+bars: 4
+lyrics: Rest now, Mama, rest, I've got the watch
+lyrics: I'll keep the kettle warm, I'll keep the room
+[section outro]
+bars: 4
+

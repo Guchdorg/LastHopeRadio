@@ -1,0 +1,44 @@
+# lighthouse keeper's daughter: batch V
+id: s0759_lighthouse_keeper_s_daughter
+title: Lighthouse Keeper's Daughter
+artist: a044_evening_harbor
+year: 1980
+genre: soft_rock
+mood: tender, melancholy
+energy: 2
+tod: night
+weather: fog
+season: any
+phase: any
+themes: night, love, memory
+vocal: group
+bpm: 78
+style: lush soft rock, layered harmonies, acoustic guitar, warm strings, gentle drums, early 1980s, hushed and dreamy
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:05
+source: library
+seed: 82183
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: She climbs the winding staircase with a lantern in her hand
+lyrics: Past the foghorn and the tide marks on the sand
+lyrics: Her father kept the beacon for thirty years of nights
+lyrics: Now she tends the flame with the same steady light
+[section chorus]
+bars: 8
+lyrics: Lighthouse keeper's daughter, guide them home
+lyrics: Lighthouse keeper's daughter, through the foam
+lyrics: Every ship that passes knows her name
+lyrics: Lighthouse keeper's daughter, keep the flame
+[section verse2 < verse]
+lyrics: The lake is wide and quiet, and the mist is rolling in
+lyrics: She hums the tune her mother sang when the lamps were dim
+lyrics: Somewhere out there sailors are looking for a sign
+lyrics: And she holds it up for them, a small and steady line
+[section solo]
+bars: 12
+[section outro]
+bars: 4

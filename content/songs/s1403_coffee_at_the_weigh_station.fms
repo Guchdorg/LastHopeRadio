@@ -1,0 +1,50 @@
+# coffee at the weigh station: batch B08
+id: s1403_coffee_at_the_weigh_station
+title: Coffee at the Weigh Station
+artist: a041_marcus_kane_band
+year: 1982
+genre: classic_rock
+mood: defiant, wry
+energy: 5
+tod: night
+weather: any
+season: fall
+phase: any
+themes: road, work, freedom
+vocal: m
+source: library
+bpm: 126
+style: gritty rock and roll, saxophone, driving guitars, bar-room piano, hoarse male vocal, early 1980s, hard-driving
+seed: 63896
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:03
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Two a.m. and the scale is closed
+lyrics: Coffee tastes like burnt tire
+lyrics: Trucker asleep on the bench outside
+lyrics: Dreaming of a bigger fire
+[section chorus]
+bars: 8
+lyrics: Coffee at the weigh station
+lyrics: Black as the road ahead
+lyrics: Coffee at the weigh station
+lyrics: Wake me when I'm dead
+[section verse2 < verse]
+lyrics: Sax man stranded in the lot
+lyrics: Playing to the diesel hum
+lyrics: Waitress knows my name by now
+lyrics: Pours it hot and says come
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Eight hundred miles to go
+lyrics: And my eyes are made of sand
+lyrics: But the engine's got a heartbeat
+lyrics: And the radio holds my hand
+[section outro]
+bars: 8

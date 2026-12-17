@@ -1,0 +1,50 @@
+# saturday night on main street: batch AF tribute acts
+id: s1081_saturday_night_on_main_street
+title: Saturday Night on Main Street
+artist: a221_the_payroll_horns
+year: 1987
+genre: heartland_rock
+mood: upbeat, tender
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: small_town, friends
+vocal: group
+bpm: 120
+style: late 1980s small-town pop-rock, bright saxophone, doo-wop harmonies, jangly guitar, harmonica, feel-good groove, warm male lead, 1987
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:56
+source: library
+seed: 7878
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Truck on Main
+lyrics: Radio on
+lyrics: Everybody's
+lyrics: Out till dawn
+[section chorus]
+bars: 8
+lyrics: Saturday night on Main Street
+lyrics: Lights hang low and bright
+lyrics: Saturday night on Main Street
+lyrics: Nobody's home tonight
+[section verse2 < verse]
+lyrics: Fountain's lit
+lyrics: Kids parade
+lyrics: Slow dance on
+lyrics: The old arcade
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Barber's got
+lyrics: A dance floor now
+lyrics: Cousin Roy
+lyrics: Takes a bow
+[section outro]
+bars: 4

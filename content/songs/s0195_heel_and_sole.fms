@@ -1,0 +1,51 @@
+# heel and sole: est 2:46
+id: s0195_heel_and_sole
+title: Heel and Sole
+artist: a043_paul_delacroix
+year: 1979
+genre: soft_rock
+mood: tender, wry
+energy: 2
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: work, small_town, memory
+vocal: m
+bpm: 78
+meter: 3
+style: 1970s soft rock waltz, gentle acoustic guitar, warm electric piano, soft strings, brushed drums, smooth male tenor vocal
+seed: 18412
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mister Pell fixed shoes on Main for fifty years
+lyrics: a bench, a lamp, a wall of leather and of tears
+lyrics: every sole that came in tired he sent home a little new
+lyrics: and he never asked a thing from you
+[section chorus]
+bars: 8
+lyrics: Heel and sole, heel and sole
+lyrics: he mends the miles that make us whole
+lyrics: there's a hammer on the bench and a last on the shelf
+lyrics: and a man who'd never mend himself
+[section verse2]
+bars: 8
+lyrics: He'd glue a prom shoe Friday, tack a work boot back by noon
+lyrics: sing along with the radio, a little out of tune
+lyrics: kids brought sneakers with the soles flapped loose
+lyrics: and he fixed them, and he waved off the excuse
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: When he closed the shop the sign said, gone to fish
+lyrics: his bench is still in the window like a wish
+lyrics: and I'm walking on the soles he stitched in seventy-one
+lyrics: and every step I take is a thing he's done
+[section outro]
+bars: 4

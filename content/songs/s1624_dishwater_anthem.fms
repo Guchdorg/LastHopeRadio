@@ -1,0 +1,55 @@
+# dishwater anthem: batch B13
+id: s1624_dishwater_anthem
+title: Dishwater Anthem
+artist: a091_fuzzbucket
+year: 1991
+genre: alt_rock
+mood: defiant, wry
+energy: 5
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, humor, friends
+vocal: group
+source: library
+bpm: 150
+style: early 1990s punky alternative rock, buzzing guitars, very fast drums, shouted group vocals, scrappy garage energy, short and loud
+seed: 41624
+form: intro verse chorus verse2 chorus solo bridge verse3 chorus chorus outro
+# est 2:46
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Plates stacked to the ceiling
+lyrics: Hands are pruned and pink
+lyrics: Ten more hours of this
+lyrics: Till I get a drink
+[section chorus]
+bars: 8
+lyrics: Dishwater anthem
+lyrics: Scrub it loud
+lyrics: Dishwater anthem
+lyrics: Shout it out
+[section verse2 < verse]
+lyrics: Boss says stack them faster
+lyrics: Cook is throwing pans
+lyrics: Rinse the grease and sing it
+lyrics: With my dripping hands
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Turn it up, turn it up
+lyrics: Drown the kitchen noise
+lyrics: Turn it up, turn it up
+lyrics: Dishes, dishes, dishes
+[section verse3 < verse]
+lyrics: Clock says almost midnight
+lyrics: Mop and out the door
+lyrics: Smelling like a casserole
+lyrics: Never wash no more
+[section outro]
+bars: 4

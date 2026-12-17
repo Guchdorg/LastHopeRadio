@@ -1,0 +1,44 @@
+# river rat rodeo: batch W
+id: s0795_river_rat_rodeo
+title: River Rat Rodeo
+artist: a040_wolf_hollow
+year: 1988
+genre: classic_rock
+mood: upbeat, defiant
+energy: 5
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: river, humor, friends
+vocal: group
+bpm: 136
+style: heavy rock, razor-sharp guitar riffs, bass-heavy rhythm, double-kick drums, powerful male vocal, fast and rowdy, late 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:04
+source: library
+seed: 82219
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Inner tubes and a rusty chain
+lyrics: Cooler floating in the rain
+lyrics: Hop in, boys, the river's high
+lyrics: Ride the current to the sky
+[section chorus]
+bars: 8
+lyrics: River rat rodeo
+lyrics: Hold on tight and let it go
+lyrics: River rat rodeo
+lyrics: Splash and holler, down we go
+[section verse2 < verse]
+lyrics: Dusty bank and a bonfire glow
+lyrics: Every one of us knows the flow
+lyrics: Bullfrog chorus, cricket drum
+lyrics: River rat rodeo, here we come
+[section solo]
+bars: 56
+[section outro]
+bars: 4

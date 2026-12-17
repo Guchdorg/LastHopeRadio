@@ -1,0 +1,54 @@
+# faith like a cracked cup: batch O
+# est 3:12
+id: s0472_faith_like_a_cracked_cup
+title: Faith Like a Cracked Cup
+artist: a055_wren_ashby
+year: 1974
+genre: folk
+mood: melancholy, peaceful
+energy: 1
+tod: night
+weather: any
+season: any
+phase: any
+themes: faith, hope, loss
+vocal: f
+source: library
+bpm: 70
+seed: 45419
+style: acoustic folk, nylon guitar, soft fiddle, delicate female vocal, minimal, 1970s, hushed and intimate
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: I kneel by the bed where I've knelt since I was small
+lyrics: And the words come out slow, or they don't come at all
+lyrics: I used to be sure like a stone in a stream
+lyrics: Now I'm a leaf that is hoping for a dream
+
+[section chorus]
+bars: 8
+lyrics: Faith like a cracked cup still holds the water
+lyrics: Holds a little less, but holds it still
+lyrics: Faith like a cracked cup, I'll carry it carefully
+lyrics: Up the long and winding hill
+
+[section verse2]
+bars: 8
+lyrics: My mother held the rosary through the hardest years
+lyrics: She never said she wasn't scared, she only said she'd stay
+lyrics: And somehow, through the whispering and the tears
+lyrics: She woke up every morning and she knew the way
+
+[section bridge]
+bars: 8
+lyrics: Maybe it's enough to ask
+lyrics: Maybe it's enough to stay
+lyrics: A little light is still a light
+lyrics: Even a long way away
+
+[section outro]
+bars: 4

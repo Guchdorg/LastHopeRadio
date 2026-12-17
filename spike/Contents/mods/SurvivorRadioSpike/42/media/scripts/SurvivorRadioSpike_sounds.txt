@@ -1,0 +1,1095 @@
+module Base
+{
+    sound SRS_song_satellite_summer_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_satellite_summer.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_satellite_summer_mp3
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_satellite_summer.lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_satellite_summer_opus
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_satellite_summer.opus.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_brick_by_brick_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_brick_by_brick.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_brick_by_brick_mp3
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_brick_by_brick.lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_brick_by_brick_opus
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_brick_by_brick.opus.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_dj_signon_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/dj_signon.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_dj_signon_mp3
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/dj_signon.lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_dj_signon_opus
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/dj_signon.opus.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_dj_intro_iron_road_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/dj_intro_iron_road.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_dj_intro_iron_road_mp3
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/dj_intro_iron_road.lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_dj_intro_iron_road_opus
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/dj_intro_iron_road.opus.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_dj_tip_helicopter_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/dj_tip_helicopter.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_dj_tip_helicopter_mp3
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/dj_tip_helicopter.lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_dj_tip_helicopter_opus
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/dj_tip_helicopter.opus.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_dj_signoff_night_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/dj_signoff_night.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_dj_signoff_night_mp3
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/dj_signoff_night.lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_dj_signoff_night_opus
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/dj_signoff_night.opus.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_satellite_summer_mp3lo
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_satellite_summer.mp3lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_satellite_summer_s16mp3
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_satellite_summer.s16mp3.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_satellite_summer_s16mp3lo
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_satellite_summer.s16mp3lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_satellite_summer_s16ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_satellite_summer.s16ogg.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_satellite_summer_s16oggq5
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_satellite_summer.s16oggq5.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_brick_by_brick_mp3lo
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_brick_by_brick.mp3lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_brick_by_brick_s16mp3
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_brick_by_brick.s16mp3.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_brick_by_brick_s16mp3lo
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_brick_by_brick.s16mp3lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_brick_by_brick_s16ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_brick_by_brick.s16ogg.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_brick_by_brick_s16oggq5
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_brick_by_brick.s16oggq5.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_bed_static_ogg
+    {
+        category = Object,
+        is3D = true,
+        loop = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/bed_static.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_bed_static_mp3
+    {
+        category = Object,
+        is3D = true,
+        loop = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/bed_static.lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_bed_static_opus
+    {
+        category = Object,
+        is3D = true,
+        loop = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/bed_static.opus.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s00_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s00.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s00_mp3
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s00.lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s00_opus
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s00.opus.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s00_mp3lo
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s00.mp3lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s00_s16mp3
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s00.s16mp3.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s00_s16mp3lo
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s00.s16mp3lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s00_s16ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s00.s16ogg.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s00_s16oggq5
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s00.s16oggq5.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s01_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s01.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s01_mp3
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s01.lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s01_opus
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s01.opus.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s01_mp3lo
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s01.mp3lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s01_s16mp3
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s01.s16mp3.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s01_s16mp3lo
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s01.s16mp3lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s01_s16ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s01.s16ogg.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s01_s16oggq5
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s01.s16oggq5.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s02_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s02.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s02_mp3
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s02.lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s02_opus
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s02.opus.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s02_mp3lo
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s02.mp3lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s02_s16mp3
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s02.s16mp3.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s02_s16mp3lo
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s02.s16mp3lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s02_s16ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s02.s16ogg.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s02_s16oggq5
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s02.s16oggq5.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s03_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s03.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s03_mp3
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s03.lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s03_opus
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s03.opus.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s03_mp3lo
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s03.mp3lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s03_s16mp3
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s03.s16mp3.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s03_s16mp3lo
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s03.s16mp3lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s03_s16ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s03.s16ogg.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s03_s16oggq5
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s03.s16oggq5.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s04_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s04.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s04_mp3
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s04.lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s04_opus
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s04.opus.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s04_mp3lo
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s04.mp3lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s04_s16mp3
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s04.s16mp3.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s04_s16mp3lo
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s04.s16mp3lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s04_s16ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s04.s16ogg.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s04_s16oggq5
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s04.s16oggq5.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s05_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s05.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s05_mp3
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s05.lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s05_opus
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s05.opus.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s05_mp3lo
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s05.mp3lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s05_s16mp3
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s05.s16mp3.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s05_s16mp3lo
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s05.s16mp3lo.mp3,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s05_s16ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s05.s16ogg.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_song_iron_road_s05_s16oggq5
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/song_iron_road_s05.s16oggq5.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_stress_00_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/stress_00.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_stress_01_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/stress_01.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_stress_02_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/stress_02.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_stress_03_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/stress_03.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_stress_04_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/stress_04.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_stress_05_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/stress_05.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_stress_06_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/stress_06.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_stress_07_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/stress_07.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_stress_08_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/stress_08.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_stress_09_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/stress_09.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_stress_10_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/stress_10.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_stress_11_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/stress_11.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_stress_12_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/stress_12.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_stress_13_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/stress_13.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_stress_14_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/stress_14.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_stress_15_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/stress_15.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_stress_16_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/stress_16.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_stress_17_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/stress_17.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_stress_18_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/stress_18.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+    sound SRS_stress_19_ogg
+    {
+        category = Object,
+        is3D = true,
+        clip
+        {
+            file = media/sound/SurvivorRadioSpike/stress_19.ogg,
+            distanceMax = 25,
+            volume = 0.35,
+        }
+    }
+}

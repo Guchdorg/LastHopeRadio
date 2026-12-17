@@ -1,0 +1,44 @@
+# water tower names: batch Z
+id: s0913_water_tower_names
+title: Water Tower Names
+artist: a028_velvet_hammer_union
+year: 1973
+genre: classic_rock
+mood: upbeat, wry
+energy: 4
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: friends, humor, small_town
+vocal: group
+bpm: 128
+style: psychedelic hard rock, wah guitar, swirling organ, heavy drums, group vocals, swaggering boogie rock, fuzz guitar, hammond organ, loose drums, shouted group vocals, early 1970s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82337
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Climbed the tower after dark
+lyrics: Paint can in my hand
+lyrics: Rusty ladder, shaky rungs
+lyrics: Big dumb plan
+[section chorus]
+bars: 8
+lyrics: Write our names up high
+lyrics: Where the whole town can see
+lyrics: Water tower names
+lyrics: Say we were here, free
+[section verse2 < verse]
+lyrics: Flashlight in the field below
+lyrics: Sheriff's truck rolls slow
+lyrics: We laughed so hard we nearly fell
+lyrics: Hold still, don't go
+[section solo]
+bars: 48
+[section outro]
+bars: 4

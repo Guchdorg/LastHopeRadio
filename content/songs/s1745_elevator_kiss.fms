@@ -1,0 +1,48 @@
+# elevator kiss: batch B16
+id: s1745_elevator_kiss
+title: Elevator Kiss
+artist: a073_jordan_and_vee
+year: 1989
+genre: pop80s
+mood: tender, upbeat
+energy: 3
+tod: evening
+weather: any
+season: spring
+phase: any
+themes: love, small_town, humor
+vocal: duet
+source: library
+bpm: 100
+style: romantic pop duet, late 1980s, soft synths, drum machine, saxophone, smooth male and female vocals
+seed: 49175
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:53
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Seventh floor and we're stuck again
+lyrics: The music's playing something soft
+lyrics: You say hello, I say hello
+lyrics: Your eyes are what I'm after
+[section chorus]
+bars: 8
+lyrics: Elevator kiss, elevator kiss
+lyrics: Between the floors, I found my bliss
+lyrics: Elevator kiss, elevator kiss
+lyrics: Never knew that I could miss
+[section verse2 < verse]
+lyrics: Doors come open, lights come on
+lyrics: We walk out into the hall
+lyrics: Phone numbers on a matchbook cover
+lyrics: Best thing that happened to us all
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Go up, go down
+lyrics: I'm at the right level now
+[section outro]
+bars: 4

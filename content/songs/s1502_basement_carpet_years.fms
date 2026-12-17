@@ -1,0 +1,50 @@
+# basement carpet years: batch B10
+id: s1502_basement_carpet_years
+title: Basement Carpet Years
+artist: a226_slugbark
+year: 1992
+genre: alt_rock
+mood: defiant, tense
+energy: 5
+tod: night
+weather: any
+season: winter
+phase: any
+themes: memory, friends
+vocal: m
+source: library
+bpm: 120
+style: early 1990s grunge, quiet clean verses, explosive distorted choruses, drop-tuned sludgy guitar, raspy screamed male vocal, heavy
+seed: 45317
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:04
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Orange shag and a broken couch
+lyrics: Smell of mildew and old pop
+lyrics: Four of us on a cracked guitar
+lyrics: Dreaming that we'd never stop
+[section chorus]
+bars: 8
+lyrics: Basement carpet years
+lyrics: We didn't know we were young
+lyrics: Basement carpet years
+lyrics: We didn't know what we'd lost
+[section verse2 < verse]
+lyrics: Dad would bang on the floor above
+lyrics: Mom would bring down grilled cheese
+lyrics: We played the same three chords
+lyrics: And we thought we were the best
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Now the house is quiet
+lyrics: Somebody sold the rug
+lyrics: But I can still smell the dust
+lyrics: And feel the drums in my bones
+[section outro]
+bars: 8

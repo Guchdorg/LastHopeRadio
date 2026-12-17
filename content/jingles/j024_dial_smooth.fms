@@ -1,0 +1,15 @@
+id: j024_dial_smooth
+title: Dial Evenings
+genre: jazz_lounge
+style: smooth late-evening adult contemporary radio jingle, mellow vocal group harmony, soft saxophone line, warm electric piano, brushed drums, professional jingle package, station ID
+bpm: 84
+seed: 304
+phase: any
+subtitle: 100.4
+pick: j024_dial_smooth.flac 3.00-12.30
+form: tag
+
+[section tag]
+bars: 3
+lyrics: One hundred point four,
+lyrics: easy all evening long

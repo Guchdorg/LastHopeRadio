@@ -1,0 +1,53 @@
+# migration grid: est 2:57
+id: s0401_migration_grid
+title: Migration Grid
+artist: a127_mirror_hotel
+year: 1984
+genre: new_wave
+mood: tense, hopeful
+energy: 4
+tod: night
+weather: clear
+season: fall
+phase: any
+themes: nature, night, freedom
+vocal: m
+source: library
+bpm: 130
+style: sleek new wave, shimmering synths, driving bass, crisp drums, detached male vocal, 1984, cold sequencer pulse, precise and nocturnal, danceable
+seed: 40132
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Radar shows a haze across the county line
+lyrics: ten thousand wings in formation, in the dark
+lyrics: warblers, thrushes, tanagers, a river in the sky
+lyrics: they're flying by the magnet in the earth and by the stars
+lyrics: On the roof with headphones and a map of where they've been
+lyrics: counting little voices in the static in between
+[section chorus]
+bars: 8
+lyrics: Migration grid, migration grid
+lyrics: they know where they're going, they know what they did
+lyrics: signal in the sky, signal in the blood
+lyrics: migration grid, all the way home
+[section verse2 < verse]
+lyrics: Tonight the sky is crowded with a quiet kind of noise
+lyrics: little chirps in the darkness, a hundred thousand voices
+lyrics: they don't need a passport or a license or a plan
+lyrics: they just need a southward breeze and a coordinated stand
+lyrics: I put a thermos on the rail and I watch the screen go green
+lyrics: it's the loveliest machine that I have ever seen
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: By morning they'll be gone, past the river and the pines
+lyrics: and the sky will be empty, and my heart will be fine
+lyrics: but tonight they're passing through me like a thread
+lyrics: I'm stitched into the pattern, and I'm glad that I'm here
+[section outro]
+bars: 8

@@ -1,0 +1,50 @@
+# open the windows, lord: batch B05
+id: s1309_open_the_windows_lord
+title: Open the Windows, Lord
+artist: a212_sister_lorraine_tibbs
+year: 1984
+genre: gospel
+mood: hopeful, upbeat
+energy: 4
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: faith, hope, home
+vocal: f
+source: library
+bpm: 108
+style: gospel soul, hammond organ, tambourine, choir backing, soaring female vocal, joyful and uplifting, call and response, 1980s
+seed: 72491
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:57
+
+[section verse]
+bars: 8
+lyrics: Dust is on the Bible
+lyrics: Curtains smell like winter
+lyrics: But the sun is knocking, knocking
+lyrics: Open up the pane
+[section chorus]
+bars: 8
+lyrics: Open the windows, Lord
+lyrics: Let the morning in
+lyrics: Open the windows, Lord
+lyrics: Let the light begin
+[section verse2 < verse]
+lyrics: Sweep the old out of the corner
+lyrics: Shake the rugs on the line
+lyrics: Everything that's stale is leaving
+lyrics: Everything that's new is mine
+[section bridge]
+bars: 8
+lyrics: Hallelujah, hallelujah
+lyrics: Let it in, let it in
+lyrics: Hallelujah, hallelujah
+lyrics: Let the day begin
+[section intro]
+bars: 4
+[section solo]
+bars: 16
+[section outro]
+bars: 4

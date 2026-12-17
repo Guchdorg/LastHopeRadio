@@ -1,0 +1,48 @@
+# forty dollars of strings: batch B16
+id: s1733_forty_dollars_of_strings
+title: Forty Dollars of Strings
+artist: a038_rex_halvorsen
+year: 1984
+genre: classic_rock
+mood: wry, melancholy
+energy: 3
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: memory, freedom, small_town
+vocal: m
+source: library
+bpm: 118
+style: mid-tempo roots rock, early 1980s, rhythmic guitar, barroom piano, solid drums, raspy male vocal
+seed: 26021
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:51
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Saw it in the window on Main Street
+lyrics: Strings gone dull and a crack in the neck
+lyrics: Ticket says forty, tagged in blue ink
+lyrics: Somebody's rent came due
+[section chorus]
+bars: 8
+lyrics: Pawnshop guitar, you know the score
+lyrics: Played a thousand songs for a thousand more
+lyrics: Somebody loved you once, I'll bet
+lyrics: Pawnshop guitar, you ain't done yet
+[section verse2 < verse]
+lyrics: Brought it home and tuned it up slow
+lyrics: Smelled like cigarettes and rain
+lyrics: Played a chord that rang out true
+lyrics: Like it remembered its name
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Every scratch is a story told
+lyrics: Every string is bought and sold
+[section outro]
+bars: 4

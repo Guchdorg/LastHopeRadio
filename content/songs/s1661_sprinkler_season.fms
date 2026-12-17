@@ -1,0 +1,50 @@
+# sprinkler season: batch B14
+id: s1661_sprinkler_season
+title: Sprinkler Season
+artist: a053_neal_everett
+year: 1988
+genre: soft_rock
+mood: upbeat, hopeful
+energy: 3
+tod: morning
+weather: hot
+season: summer
+phase: any
+themes: home, family, freedom
+vocal: m
+source: library
+bpm: 112
+style: late 1980s sunny soft rock, bright acoustic guitar, light synth, bouncy drums, breezy male vocal, summery
+seed: 72007
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Garden hose across the lawn
+lyrics: Kids run through the spray
+lyrics: Gutters drip and rainbows climb
+lyrics: It's a barefoot kind of day
+[section chorus]
+bars: 8
+lyrics: Sprinkler season, take me back
+lyrics: Cut grass on the track
+lyrics: Sprinkler season, cool and bright
+lyrics: Chase the sun until the night
+[section verse2 < verse]
+lyrics: Dad is flipping burgers
+lyrics: Mom is reading shade
+lyrics: Popsicle sticks on the step
+lyrics: Colored by the lemonade
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Summer doesn't last so long
+lyrics: But it lingers on the skin
+lyrics: Wet footprints on the concrete
+lyrics: Dry up where the days begin
+[section outro]
+bars: 8

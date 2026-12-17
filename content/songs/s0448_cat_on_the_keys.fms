@@ -1,0 +1,51 @@
+# cat on the keys: batch N song
+# est 3:00
+id: s0448_cat_on_the_keys
+title: Cat on the Keys
+artist: a135_ellis_marchand
+year: 1978
+genre: jazz_lounge
+mood: wry, tender
+energy: 2
+tod: night, evening
+weather: any
+season: any
+phase: any
+themes: humor, night, home
+vocal: m
+source: library
+bpm: 96
+style: smoky late-night jazz lounge, grand piano, upright bass, soft brush drums, muted trumpet, warm relaxed male vocal, 1970s club feel
+seed: 44840
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Past midnight, the piano's got a visitor
+lyrics: a gray cat stepping on the ivory floor
+lyrics: she walks a bluesy line from low to high
+lyrics: and I take a drink and I let her try
+[section chorus]
+bars: 8
+lyrics: She's got a cat on the keys, and she's got the swing
+lyrics: she's got a cat on the keys, and she's my everything
+lyrics: four paws on the ivory, and she's the best I've known
+lyrics: a cat on the keys, and she owns the room
+[section verse2]
+bars: 8
+lyrics: The crowd leans in, they've never heard such a sound
+lyrics: a little dissonance, but it's solid ground
+lyrics: she sits down on the middle C and holds
+lyrics: and it's the loveliest note the night unfolds
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: So I'll play the left hand, she'll play the right
+lyrics: we'll keep the lounge alive till the morning light
+lyrics: and if you hear a purr in the middle of my song
+lyrics: well, that's just my partner, who's playing along
+[section outro]
+bars: 4

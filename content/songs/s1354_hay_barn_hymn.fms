@@ -1,0 +1,43 @@
+# hay barn hymn: est 3:34
+id: s1354_hay_barn_hymn
+title: Hay Barn Hymn
+artist: a153_orville_cantrell
+year: 1969
+genre: country
+mood: peaceful, tender
+energy: 2
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: faith, nature, home
+vocal: m
+source: library
+bpm: 76
+style: smooth Nashville-sound country, lush strings, background choir, soft piano, warm baritone male vocal, lush strings and choir, 1960s Nashville sound, slow and warm
+seed: 80300
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Dew on the rafters, the cows are fed
+lyrics: Light through the slats like a golden thread
+lyrics: I climb the loft where hay smells sweet
+lyrics: And hum a hymn with the swallows' beat
+[section chorus]
+bars: 8
+lyrics: Sing it low in the hay barn
+lyrics: Sing it soft as the morning air
+lyrics: Every board here knows the tune
+lyrics: And the swallows hum it there
+[section verse2 < verse]
+lyrics: Granddad stacked every bale by hand
+lyrics: Sixty summers on this land
+lyrics: He never said a prayer out loud
+lyrics: But he whistled one, and the barn was proud
+[section solo]
+bars: 20
+[section outro]
+bars: 4

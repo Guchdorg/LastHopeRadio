@@ -1,0 +1,44 @@
+# long haul lullaby: batch V
+id: s0749_long_haul_lullaby
+title: Long Haul Lullaby
+artist: a016_gentry_vance
+year: 1990
+genre: country
+mood: tender, peaceful
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: road, night, work
+vocal: m
+bpm: 72
+style: new country ballad, clean electric guitar, pedal steel, soft crisp drums, smooth male vocal, early 1990s, lonesome and gentle
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:07
+source: library
+seed: 82173
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mile one-forty, and the moon's on my side
+lyrics: Coffee going cold and the white lines glide
+lyrics: There's a thermos on the dash and a photograph clipped
+lyrics: Of a girl on a swing with her hair half-whipped
+[section chorus]
+bars: 8
+lyrics: Sleep tight, little darlin', I'll be home by the dawn
+lyrics: Sleep tight, little darlin', while the highway rolls on
+lyrics: I'm singing you a lullaby to the hum of the wheels
+lyrics: Sleep tight, little darlin', and the road won't be real
+[section verse2 < verse]
+lyrics: Radio's low, and the stations fade out
+lyrics: Truck stop lights are the only things about
+lyrics: I tell the dark of every bedtime tale I know
+lyrics: To the dashboard and the stars and the long road below
+[section solo]
+bars: 8
+[section outro]
+bars: 4

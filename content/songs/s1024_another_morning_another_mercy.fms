@@ -1,0 +1,50 @@
+# another morning, another mercy: batch AB
+id: s1024_another_morning_another_mercy
+title: Another Morning, Another Mercy
+artist: a211_the_mount_zion_gleaners
+year: 1963
+genre: gospel
+mood: hopeful, upbeat
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: faith, hope
+vocal: group
+bpm: 100
+style: traditional gospel quartet, tight four-part male harmony, upright piano, handclaps, mono church recording, traditional gospel quartet, tight four-part male harmony, upright piano, handclaps, mono church recording, 1960s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:52
+source: library
+seed: 82448
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I woke up this morning, it's a brand new day
+lyrics: The Lord took my burdens and he washed them away
+lyrics: I did wrong yesterday, but he didn't stay
+lyrics: Another morning, another mercy
+[section chorus]
+bars: 8
+lyrics: Another morning, another mercy
+lyrics: Hallelujah, I'm forgiven
+lyrics: Another morning, another mercy
+lyrics: Walking on to heaven
+[section verse2 < verse]
+lyrics: Brother, if you stumble, there's a hand to hold
+lyrics: Sister, if you're weary, there's a heart that's gold
+lyrics: Mercy's like the sunshine, new every day
+lyrics: Come on and take it, come along the way
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Clap your hands and shout it
+lyrics: The night is almost done
+lyrics: Forgiveness is a river
+lyrics: Rolling toward the sun
+[section outro]
+bars: 4

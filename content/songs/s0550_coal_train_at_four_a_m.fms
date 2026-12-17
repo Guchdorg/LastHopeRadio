@@ -1,0 +1,47 @@
+# coal train at four a.m.: batch Q
+id: s0550_coal_train_at_four_a_m
+title: Coal Train at Four A.M.
+artist: a103_jack_loomis_and_the_night_shift
+year: 1984
+genre: heartland_rock
+mood: tense, wry
+energy: 4
+tod: night
+weather: any
+season: winter
+phase: any
+themes: work, road, small_town
+vocal: group
+bpm: 126
+seed: 43855
+source: library
+style: bar-band heartland rock, saxophone, bright guitar, driving drums, gruff male lead, chugging train-like rhythm, 1980s
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: Four a.m. and the windows start to hum
+lyrics: A hundred cars of black coal, and a mile of rolling drum
+lyrics: I'm lying wide awake with the quilt up to my chin
+lyrics: Every night it's the same and it's not hard to begin
+[section chorus]
+bars: 16
+lyrics: Coal train, coal train, rolling through the dark
+lyrics: Coal train, coal train, shaking up the yard
+lyrics: Takes the whole town's work down the line
+lyrics: Coal train, coal train, one more time
+[section verse2]
+bars: 16
+lyrics: Daddy loaded cars for thirty years in the hills
+lyrics: Came home with black hands and a lunch pail still
+lyrics: Now I count the cars like some kids count the sheep
+lyrics: And somewhere past the last one, I fall asleep
+[section bridge]
+bars: 8
+lyrics: Taillight red and fading down the track
+lyrics: Everything it carries, it never brings back
+[section outro]
+bars: 4

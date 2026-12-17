@@ -1,0 +1,44 @@
+id: s0735_one_more_night_in_the_old_house
+title: One More Night in the Old House
+artist: a049_silver_lake_drive
+year: 1985
+genre: soft_rock
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: home, memory
+vocal: group
+bpm: 78
+style: easy rock, shimmering electric guitar, synthesizer pad, soft drums, smooth group vocal harmonies, mid 80s production, wistful and slow
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:52
+source: library
+seed: 81691
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The boxes are taped, the walls are bare
+lyrics: echoes in the hallway where we played
+lyrics: sleeping bags laid out in a square
+lyrics: the house holds its breath, half afraid
+[section chorus]
+bars: 8
+lyrics: One more night in the old house, lamp on low
+lyrics: we'll leave the porch light burning till dawn
+lyrics: one more night in the old house, before we go
+lyrics: one more night, and then we're gone
+[section verse2 < verse]
+lyrics: Every creak on the staircase is a voice
+lyrics: every stain on the ceiling has a name
+lyrics: tomorrow there's a new key by a new door
+lyrics: but tonight I hold this one, all the same
+[section solo]
+bars: 8
+[section outro]
+bars: 4
+

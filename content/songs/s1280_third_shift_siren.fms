@@ -1,0 +1,48 @@
+# third shift siren: batch B05
+id: s1280_third_shift_siren
+title: Third Shift Siren
+artist: a165_sable_cross
+year: 1982
+genre: classic_rock
+mood: tense, defiant
+energy: 4
+tod: night
+weather: clear
+season: winter
+phase: any
+themes: work, night, freedom
+vocal: f
+source: library
+bpm: 112
+style: bluesy hard rock, raw electric guitar, hammond organ, thick drums, powerful smoky female vocal, gritty and driving, early 80s
+seed: 70418
+form: intro verse prechorus chorus verse2 prechorus chorus solo chorus outro
+# est 3:00
+
+[section verse]
+bars: 8
+lyrics: Plant lights hum at midnight
+lyrics: Coffee thick as tar
+lyrics: I sing to the conveyor belt
+lyrics: Under a single star
+[section prechorus]
+bars: 4
+lyrics: Clock, clock, clock
+lyrics: Crawls on by
+[section chorus]
+bars: 8
+lyrics: Third shift siren, call me out
+lyrics: Third shift siren, hear me shout
+lyrics: While the town is sound asleep
+lyrics: I'm the one the night will keep
+[section verse2 < verse]
+lyrics: Gloves worn through at the thumb
+lyrics: Radio fuzzed at three
+lyrics: Everybody's dreaming
+lyrics: But the dream belongs to me
+[section intro]
+bars: 4
+[section solo]
+bars: 28
+[section outro]
+bars: 4

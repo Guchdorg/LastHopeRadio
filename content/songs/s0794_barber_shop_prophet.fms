@@ -1,0 +1,44 @@
+# barber shop prophet: batch W
+id: s0794_barber_shop_prophet
+title: Barber Shop Prophet
+artist: a032_gideon_flatt
+year: 1984
+genre: classic_rock
+mood: wry, upbeat
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: humor, small_town, friends
+vocal: m
+bpm: 116
+style: guitar-driven rock, crunchy rhythm guitar, big drums, gritty male vocal, singalong chorus, mid 1980s, cheeky and loud
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82218
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Down at Hank's with a stripe on the pole
+lyrics: Free advice for the price of a roll
+lyrics: He says the Reds will win next year
+lyrics: And it's gonna rain, so have no fear
+[section chorus]
+bars: 8
+lyrics: He's a barber shop prophet
+lyrics: Everybody's heard it
+lyrics: Haircut and a forecast
+lyrics: Wrong again, but who cares
+[section verse2 < verse]
+lyrics: Says the corn will come up tall
+lyrics: Says the creek will rise in the fall
+lyrics: The whole town laughs, then pays the bill
+lyrics: And he's right just often enough, still
+[section solo]
+bars: 40
+[section outro]
+bars: 4

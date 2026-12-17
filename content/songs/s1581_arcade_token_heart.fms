@@ -1,0 +1,44 @@
+# arcade token heart: batch B12
+id: s1581_arcade_token_heart
+title: Arcade Token Heart
+artist: a066_neon_carousel
+year: 1986
+genre: pop80s
+mood: upbeat, tender
+energy: 4
+tod: evening
+weather: any
+season: summer
+phase: any
+themes: love, friends, night
+vocal: group
+source: library
+bpm: 128
+style: upbeat synth-pop, sparkling keyboards, gated drums, funky bass, bright group vocals, mid-1980s, flashing and fun
+seed: 20078
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:52
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Seven tokens in my sweaty hand
+lyrics: Pinball lights are flashing red
+lyrics: She's got the high score for the week
+lyrics: And she's looking over at me
+[section chorus]
+bars: 8
+lyrics: Arcade token heart, insert and play
+lyrics: Arcade token heart, don't walk away
+lyrics: One more life and one more chance
+lyrics: Arcade token heart, let's dance
+[section verse2 < verse]
+lyrics: The joystick's sticky, the music beeps
+lyrics: She taps my shoulder, says your turn
+lyrics: I press the button and I miss
+lyrics: But she doesn't mind at all
+[section solo]
+bars: 36
+[section outro]
+bars: 8

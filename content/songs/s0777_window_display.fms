@@ -1,0 +1,44 @@
+# window display: batch V
+id: s0777_window_display
+title: Window Display
+artist: a125_vera_lux
+year: 1984
+genre: new_wave
+mood: tense, wry
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, memory
+vocal: f
+bpm: 118
+style: stylish new wave, pulsing synthesizer, drum machine, staccato guitar, cool female vocal, mid 1980s, sleek and cold
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:59
+source: library
+seed: 82201
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mannequins frozen in a department store light
+lyrics: Dressed for a party that won't happen tonight
+lyrics: I press my face against the cold, cold glass
+lyrics: Watching all the shoppers as they pass
+[section chorus]
+bars: 8
+lyrics: Window display, look at me
+lyrics: Window display, pose and be
+lyrics: Everything's perfect, but nothing's real
+lyrics: Window display, what I feel
+[section verse2 < verse]
+lyrics: Someone turns the lights off, and I'm in the dark
+lyrics: Just a shadow standing by the dim park
+lyrics: The mannequins keep smiling, with their painted eyes
+lyrics: Window display, in disguise
+[section solo]
+bars: 40
+[section outro]
+bars: 4

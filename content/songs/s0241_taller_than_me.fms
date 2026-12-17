@@ -1,0 +1,49 @@
+# taller than me: est 2:57
+id: s0241_taller_than_me
+title: Taller Than Me
+artist: a048_annette_fairbanks
+year: 1989
+genre: soft_rock
+mood: tender, hopeful
+energy: 3
+tod: morning, day
+weather: any
+season: any
+phase: any
+themes: family, memory
+vocal: f
+bpm: 92
+seed: 32071
+source: library
+style: polished soft rock, glossy keyboards, soft guitar, gentle drums, warm female vocal, late 80s adult contemporary, bright and affectionate
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:57
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Yesterday you were small enough to carry up the stairs
+lyrics: Today you borrow my shoes and you do not ask
+lyrics: You've got your own opinions and your own set of friends
+lyrics: And a way of rolling your eyes that never quite ends
+[section chorus]
+bars: 8
+lyrics: You're taller than me, you're taller than me
+lyrics: Looking down from where you stand, so much is yours to see
+lyrics: Don't forget the girl I held when you were two years old
+lyrics: You're taller than me now, but I'm still here to hold
+[section verse2]
+bars: 8
+lyrics: I used to know your secrets, now I knock before I go
+lyrics: You've got a diary with a lock and a world I'll never know
+lyrics: I hear you laughing through the wall, so I know you're fine
+lyrics: And I fold your clean laundry at the end of the night
+[section bridge]
+bars: 8
+lyrics: Go on and meet the morning, go on and take your place
+lyrics: I'll be the one at the window with a smile on my face
+lyrics: You don't have to need me, you don't have to be near
+lyrics: Just know there's always somebody who is glad you are here
+[section outro]
+bars: 12

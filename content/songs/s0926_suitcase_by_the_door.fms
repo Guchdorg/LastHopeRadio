@@ -1,0 +1,44 @@
+# suitcase by the door: batch Z
+id: s0926_suitcase_by_the_door
+title: Suitcase by the Door
+artist: a086_deacon_rhodes
+year: 1961
+genre: soul_rnb
+mood: hopeful, wry
+energy: 3
+tod: morning
+weather: clear
+season: any
+phase: any
+themes: road, freedom, love
+vocal: m
+bpm: 96
+style: early soul, saxophone, doo-wop backing vocals, simple drums, pleading male vocal, early 1960s soul, bright horn section, walking bass, tambourine, warm gospel-tinged male vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82350
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Got a suitcase by the door
+lyrics: Got a map across my knee
+lyrics: Got a feeling in my feet
+lyrics: That says it's time for me
+[section chorus]
+bars: 8
+lyrics: Gonna go, gonna go
+lyrics: Before the sun is high
+lyrics: Gonna go, gonna go
+lyrics: Wave my town goodbye
+[section verse2 < verse]
+lyrics: Don't you cry now, baby
+lyrics: I'll write when I land
+lyrics: Got a song inside my chest
+lyrics: And a ticket in my hand
+[section solo]
+bars: 24
+[section outro]
+bars: 4

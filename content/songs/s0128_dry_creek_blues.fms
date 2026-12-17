@@ -1,0 +1,49 @@
+# dry creek blues: batch D song
+# est 2:51
+id: s0128_dry_creek_blues
+title: Dry Creek Blues
+artist: a107_big_eddie_moss
+year: 1962
+genre: blues
+mood: melancholy, wry
+energy: 3
+tod: day, evening
+weather: hot
+season: summer
+phase: any
+themes: nature, home, work
+vocal: m
+source: library
+bpm: 84
+style: delta blues, slide guitar, stomping foot percussion, harmonica, deep gravelly male vocal, slow shuffle, early 1960s field recording feel
+seed: 4301
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Creek's gone dry, ain't had rain since June
+lyrics: cotton's turning brittle underneath the moon
+lyrics: preacher's praying, but the sky don't care
+lyrics: dust on my table and dust in my hair
+[section chorus]
+bars: 8
+lyrics: Oh, dry creek, dry creek, how long you gonna stay
+lyrics: dry creek, dry creek, take your thirst away
+lyrics: I got the blues for the water, got the blues for the shade
+lyrics: dry creek, dry creek, how long must I pray
+[section verse2]
+bars: 8
+lyrics: Mule's got a limp and the well's gone low
+lyrics: I walk a mile for a bucket, and I won't walk slow
+lyrics: my woman's baking bread out of what we saved
+lyrics: Lord, I'd trade my guitar for a good, hard rain
+[section solo]
+bars: 8
+[section bridge]
+bars: 4
+lyrics: Then one afternoon, a cloud came rolling in
+lyrics: I stood out in the yard with a grin
+[section outro]
+bars: 4

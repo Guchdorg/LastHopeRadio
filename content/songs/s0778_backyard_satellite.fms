@@ -1,0 +1,44 @@
+# backyard satellite: batch V
+id: s0778_backyard_satellite
+title: Backyard Satellite
+artist: a130_angular_sunday
+year: 1986
+genre: new_wave
+mood: wry, upbeat
+energy: 3
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: humor, small_town
+vocal: group
+bpm: 122
+style: jangly new wave, bright guitar, bubbling synth, danceable drums, earnest male vocal, mid 1980s, quirky and bouncy
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:53
+source: library
+seed: 82202
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Dad bought a dish the size of a pool
+lyrics: It sits in the yard like a giant tool
+lyrics: Picks up a hundred channels from across the sky
+lyrics: Even the neighbors come by to pry
+[section chorus]
+bars: 8
+lyrics: Backyard satellite, catch the news
+lyrics: Backyard satellite, sing the blues
+lyrics: Beam it down from outer space
+lyrics: Backyard satellite, find the place
+[section verse2 < verse]
+lyrics: Grandma watches soap operas from a faraway shore
+lyrics: Dad adjusts the dish, and then he adjusts some more
+lyrics: The whole street gathers for the Sunday game
+lyrics: Backyard satellite, never the same
+[section solo]
+bars: 40
+[section outro]
+bars: 4

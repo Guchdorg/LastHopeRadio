@@ -1,0 +1,50 @@
+# third shift stories: batch AB
+id: s1023_third_shift_stories
+title: Third Shift Stories
+artist: a209_kid_cumberland
+year: 1992
+genre: hiphop
+mood: tense, defiant
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, night, small_town
+vocal: m
+bpm: 94
+style: early-90s hip hop, funky bass loop, hard snare, scratched samples, young male rap, early-90s hip hop, funky bass loop, hard snare, scratched samples, young male rap, gritty late night feel
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:53
+source: library
+seed: 82447
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Eleven p.m., I'm clocking in
+lyrics: Fluorescent hum and a vending machine
+lyrics: Mop in the bucket, boots on the floor
+lyrics: Everybody asleep but me
+[section chorus]
+bars: 8
+lyrics: Third shift stories, third shift flow
+lyrics: Third shift stories, nowhere to go
+lyrics: Third shift stories, third shift flow
+lyrics: Dawn brings a paycheck, slow
+[section verse2 < verse]
+lyrics: Mama says, "Sleep, boy, rest"
+lyrics: I say, "Mama, I'll rest when I'm dead"
+lyrics: Twelve hours, a little bread
+lyrics: And a dream inside my head
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: The city's a mystery
+lyrics: When the lights go low
+lyrics: I see the whole thing
+lyrics: Where the nightwatch go
+[section outro]
+bars: 4

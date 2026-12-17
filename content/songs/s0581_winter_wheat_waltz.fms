@@ -1,0 +1,32 @@
+# winter wheat waltz: batch Q
+id: s0581_winter_wheat_waltz
+title: Winter Wheat Waltz
+artist: a137_harmon_lake_orchestra
+year: 1970
+genre: instrumental
+mood: peaceful, hopeful
+energy: 2
+tod: day
+weather: cold
+season: winter
+phase: any
+themes: nature, home
+vocal: none
+bpm: 84
+seed: 44103
+meter: 3
+source: library
+style: easy listening orchestra, lush strings, soft brass, harp, gentle waltz rhythm, instrumental, 1970s, no vocals
+form: intro theme theme2 theme bridge theme2 theme outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section theme]
+bars: 16
+[section theme2]
+bars: 8
+[section bridge]
+bars: 8
+[section outro]
+bars: 8

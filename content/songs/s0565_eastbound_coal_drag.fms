@@ -1,0 +1,45 @@
+# eastbound coal drag: batch Q
+id: s0565_eastbound_coal_drag
+title: Eastbound Coal Drag
+artist: a116_the_bell_creek_boys
+year: 1962
+genre: bluegrass
+mood: upbeat, defiant
+energy: 5
+tod: day
+weather: any
+season: fall, winter
+phase: any
+themes: work, road, small_town
+vocal: group
+bpm: 124
+seed: 43975
+source: library
+style: traditional bluegrass, fast banjo, mandolin, fiddle, upright bass, high lonesome harmony vocals, train-rhythm drive, 1960s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:05
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Eastbound drag with a hundred cars of coal
+lyrics: Rolling through the hollow where the whistle's at its call
+lyrics: Daddy at the throttle with his hand upon the bell
+lyrics: He's been running it for years and he'll run it well
+[section chorus]
+bars: 16
+lyrics: Roll on, coal drag, roll on down the line
+lyrics: Roll on, coal drag, you'll be home on time
+lyrics: Roll on, coal drag, till the lanterns glow
+lyrics: Roll on, coal drag, home we go
+[section verse2]
+bars: 8
+lyrics: Brakeman on the caboose with a lantern in his hand
+lyrics: Fireman's with the shovel for the engine's only meal
+lyrics: Snow is on the mountain and the tracks are frozen land
+lyrics: But the wheels keep turning on the cold hard steel
+[section solo]
+bars: 16
+[section outro]
+bars: 8

@@ -1,0 +1,44 @@
+# bus stop automaton: batch B02
+id: s1177_bus_stop_automaton
+title: Bus Stop Automaton
+artist: a199_cold_fountain
+year: 1983
+genre: new_wave
+mood: melancholy, wry
+energy: 3
+tod: morning
+weather: fog
+season: winter
+phase: any
+themes: work, road, humor
+vocal: group
+source: library
+bpm: 118
+style: moody new wave, chorus guitar, driving synth bass, tight drum machine, deadpan male vocal, early 1980s, cold and mechanical
+seed: 96239
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:50
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Standing in the same grey spot
+lyrics: Heater in my coat
+lyrics: Brain is on a timer now
+lyrics: Coffee's in my throat
+[section chorus]
+bars: 8
+lyrics: I'm a bus stop automaton
+lyrics: Waiting for a bus
+lyrics: I'm a bus stop automaton
+lyrics: It's a pity that it's us
+[section verse2 < verse]
+lyrics: Wheels hiss and doors blink open
+lyrics: Nobody looks at me
+lyrics: Same face on the window glass
+lyrics: Just an echo of me
+[section solo]
+bars: 36
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# paper flag in the rain: batch B15
+id: s1694_paper_flag_in_the_rain
+title: Paper Flag in the Rain
+artist: a037_sundown_parade
+year: 1970
+genre: classic_rock
+mood: hopeful, defiant
+energy: 3
+tod: day
+weather: rain
+season: spring
+phase: any
+themes: freedom, friends
+vocal: group
+bpm: 112
+style: late 1960s style rock, jangling guitars, tambourine, steady drums, earnest group vocals with harmony
+seed: 51858
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:08
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Marching down the courthouse street
+lyrics: Umbrellas in the crowd
+lyrics: Hand-cut paper stars and stripes
+lyrics: Singing way too loud
+[section chorus]
+bars: 8
+lyrics: Paper flag in the rain
+lyrics: Soaking but we're standing tall
+lyrics: Paper flag in the rain
+lyrics: Hope's not leaving at all
+[section verse2 < verse]
+lyrics: Shopkeeper hands out bread to all
+lyrics: A dog trots up the aisle
+lyrics: Drums are muddy, voices small
+lyrics: But everybody smiles
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Wave it high, wave it wide
+lyrics: Let the water run
+lyrics: Wave it high, wave it wide
+lyrics: We'll stand till it's done
+[section outro]
+bars: 4

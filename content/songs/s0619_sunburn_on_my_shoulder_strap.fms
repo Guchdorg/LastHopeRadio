@@ -1,0 +1,49 @@
+# sunburn on my shoulder strap: batch R
+id: s0619_sunburn_on_my_shoulder_strap
+title: Sunburn on My Shoulder Strap
+artist: a002_june_halloway
+year: 1987
+genre: pop80s
+mood: upbeat, tender
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: love, friends, freedom
+vocal: f
+bpm: 122
+seed: 52182
+source: library
+style: bright synth-pop, shimmering keys, upbeat drum machine, clear female vocal, late 1980s, breezy summer day
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:01
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Bus to the lake with a towel and a tape
+lyrics: Strap marks on my shoulder, pink as a rose
+lyrics: Your sunglasses cracked and your shorts a mistake
+lyrics: Radio's playing and I'm toes to toes
+[section chorus]
+bars: 16
+lyrics: I got a sunburn on my shoulder strap
+lyrics: A kiss on the dock and a map to the gap
+lyrics: Sunburn on my shoulder strap
+lyrics: Summer, summer, don't take a nap
+[section verse2]
+bars: 8
+lyrics: Ice cream truck with a tinkling tune
+lyrics: Splashing the shallows at half past two
+lyrics: Skin gets hot as the afternoon
+lyrics: I only want to be here with you
+[section bridge]
+bars: 16
+lyrics: Sand in my pockets and the sun is slow
+lyrics: Never wanna wash it away
+lyrics: The evening comes with a rosy glow
+lyrics: And I hold on to the day
+[section outro]
+bars: 8

@@ -1,0 +1,54 @@
+# half a paycheck love: batch O
+# est 3:06
+id: s0467_half_a_paycheck_love
+title: Half a Paycheck Love
+artist: a052_claire_dunmore
+year: 1979
+genre: soft_rock
+mood: tender, wry
+energy: 2
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, work, home
+vocal: f
+source: library
+bpm: 72
+seed: 45414
+style: tender soft rock ballad, piano, gentle strings, light drums, expressive female vocal, late 1970s, intimate and warm
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: They cut your hours back to twenty-five a week
+lyrics: We count the quarters, and we're careful when we speak
+lyrics: There's a roof, a stove, a loaf, and a candle for the night
+lyrics: And we're richer than we've ever been tonight
+
+[section chorus]
+bars: 8
+lyrics: Half a paycheck love is still a whole love
+lyrics: Half a paycheck, and I wouldn't trade it
+lyrics: We'll stretch it out like a rubber band
+lyrics: Half a paycheck love, holding hands
+
+[section verse2]
+bars: 8
+lyrics: You brought home a bouquet from the dollar bin
+lyrics: One carnation and a sprig of baby's breath
+lyrics: I set it in a jelly glass beside the bed
+lyrics: You've never said a thing as sweet as that
+
+[section bridge]
+bars: 8
+lyrics: There'll be better years, and there'll be worse
+lyrics: But I'd take the worst with you
+lyrics: Counting out the dimes on the bed
+lyrics: Whispering, "We'll make it through"
+
+[section outro]
+bars: 4

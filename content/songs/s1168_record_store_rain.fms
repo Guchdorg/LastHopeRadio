@@ -1,0 +1,44 @@
+# record store rain: batch B02
+id: s1168_record_store_rain
+title: Record Store Rain
+artist: a190_bourbon_static
+year: 1991
+genre: alt_rock
+mood: melancholy, wry
+energy: 3
+tod: evening
+weather: rain
+season: fall
+phase: any
+themes: rain, memory, friends
+vocal: group
+source: library
+bpm: 100
+style: college-radio alt rock, chiming guitars, driving bass, melancholy male vocal, reverb-drenched, early 1990s, rainy and wistful
+seed: 96176
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Bin of used records, wet umbrellas
+lyrics: Clerk with a cigarette
+lyrics: I flip through names I used to know
+lyrics: And ones I haven't met
+[section chorus]
+bars: 8
+lyrics: It's raining in the record store
+lyrics: It's raining in my head
+lyrics: Everything I wanted
+lyrics: Is under a different letter
+[section verse2 < verse]
+lyrics: You borrowed my one good tape
+lyrics: And never brought it back
+lyrics: Now I find it in the dollar bin
+lyrics: With a crease across the track
+[section solo]
+bars: 24
+[section outro]
+bars: 4

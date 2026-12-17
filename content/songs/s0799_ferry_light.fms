@@ -1,0 +1,44 @@
+# ferry light: batch W
+id: s0799_ferry_light
+title: Ferry Light
+artist: a044_evening_harbor
+year: 1981
+genre: soft_rock
+mood: melancholy, peaceful
+energy: 1
+tod: night
+weather: fog
+season: fall
+phase: any
+themes: river, night, memory
+vocal: group
+bpm: 76
+style: lush soft rock, layered harmonies, acoustic guitar, warm strings, gentle drums, slow and hazy, early 1980s, misty and soft
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:09
+source: library
+seed: 82223
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Fog on the water, a single lamp
+lyrics: Cold on the dock and the boards are damp
+lyrics: Somewhere out there a motor hums
+lyrics: Someone's coming, someone comes
+[section chorus]
+bars: 8
+lyrics: Ferry light, ferry light
+lyrics: Guide them home through the night
+lyrics: Soft and golden on the foam
+lyrics: Ferry light, bring them home
+[section verse2 < verse]
+lyrics: I waved at a boat I couldn't see
+lyrics: Keep that lantern bright for me
+lyrics: When the fog lifts and the morning's clear
+lyrics: We'll all be here, we'll all be here
+[section solo]
+bars: 12
+[section outro]
+bars: 4

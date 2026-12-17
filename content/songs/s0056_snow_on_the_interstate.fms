@@ -1,0 +1,45 @@
+# snow on the interstate: est 3:09 (189s)
+id: s0056_snow_on_the_interstate
+title: Snow on the Interstate
+artist: a038_rex_halvorsen
+year: 1987
+genre: classic_rock
+mood: melancholy, peaceful
+energy: 2
+tod: night
+weather: snow
+season: winter
+phase: any
+themes: road, night, loss
+vocal: m
+source: library
+bpm: 66
+style: slow roots rock ballad, sparse piano, rhythmic clean guitar, soft drums, raspy male vocal, weary and hushed, harmonica, 1980s production
+seed: 4210
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Quiet on the overpass, nothing coming through
+lyrics: Snow is on the shoulder and the sky's an old blue
+lyrics: One truck stopped at the exit with its flashers on
+lyrics: Somebody's making coffee till the morning's dawn
+[section verse2 < verse]
+lyrics: There's a bench by the guardrail, covered in white
+lyrics: I sat down on the edge of it, waiting for the light
+lyrics: All the signs are blank now, every lane is gone
+lyrics: And I swear the whole world is holding on
+[section chorus]
+bars: 8
+lyrics: Snow on the interstate, nobody's going anywhere
+lyrics: Snow on the interstate, just the quiet and the air
+lyrics: All the miles we hurried, all the places we had to be
+lyrics: Snow on the interstate, saying wait with me
+[section bridge]
+bars: 4
+lyrics: I think of you in your kitchen, with the little lamp lit
+lyrics: Hoping that the plow comes through and you aren't lost in it
+[section intro]
+bars: 4
+[section outro]
+bars: 4

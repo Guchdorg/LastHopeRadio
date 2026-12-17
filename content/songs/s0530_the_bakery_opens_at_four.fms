@@ -1,0 +1,50 @@
+# the bakery opens at four: est 2:59 (179s)
+id: s0530_the_bakery_opens_at_four
+title: The Bakery Opens at Four
+artist: a103_jack_loomis_and_the_night_shift
+year: 1985
+genre: heartland_rock
+mood: upbeat, tender
+energy: 4
+tod: night, morning
+weather: any
+season: any
+phase: any
+themes: work, small_town, night
+vocal: group
+source: library
+bpm: 134
+style: bar-band heartland rock, saxophone, bright guitar, driving drums, gruff male lead, joyful and rolling, mid 80s
+seed: 49932
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mister Kowalski's lights go on at a quarter to four
+lyrics: Flour on his forearms, a smile at the door
+lyrics: The ovens roar to life and the whole street starts to smell
+lyrics: Of yeast and sugar rising, and I'm hungry as hell
+[section chorus]
+bars: 8
+lyrics: The bakery opens at four, four, four
+lyrics: While the rest of the town is still snoring
+lyrics: Hot bread on the rack and the world rolls over once more
+lyrics: The bakery opens at four
+[section verse2]
+bars: 8
+lyrics: The paper boy waits by the heat of the back door
+lyrics: Kowalski hands him a loaf and says, Go on, take more
+lyrics: The truck driver stops and the nurse comes by
+lyrics: The sky's not turned to blue, but it's lost its midnight dye
+[section solo]
+bars: 44
+[section verse3]
+bars: 8
+lyrics: By six there's a line out the door and down the block
+lyrics: By seven the bread's all gone, and he's hanging up the clock
+lyrics: He sleeps through the afternoon like a baby in the sun
+lyrics: And at three-thirty tomorrow he'll be back for the run
+[section outro]
+bars: 4

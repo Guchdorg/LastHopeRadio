@@ -1,0 +1,48 @@
+# purple mailbox: batch B16
+id: s1732_purple_mailbox
+title: Purple Mailbox
+artist: a028_velvet_hammer_union
+year: 1971
+genre: classic_rock
+mood: wry, upbeat
+energy: 4
+tod: day
+weather: any
+season: summer
+phase: any
+themes: humor, small_town, freedom
+vocal: group
+source: library
+bpm: 122
+style: psychedelic hard rock, 1970s, wah guitar, swirling organ, heavy drums, group vocals, fuzzy bass
+seed: 90705
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:45
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Painted up the mailbox purple
+lyrics: Neighbors say it's not the way
+lyrics: Lady next door keeps on staring
+lyrics: Hasn't got a word to say
+[section chorus]
+bars: 8
+lyrics: Purple mailbox, purple mailbox
+lyrics: Standing proud beside the lane
+lyrics: Purple mailbox, purple mailbox
+lyrics: Bring the colors back again
+[section verse2 < verse]
+lyrics: Mailman honked and gave a wave
+lyrics: Said it's the only one he likes
+lyrics: Now the whole block's got a rainbow
+lyrics: Down the road in all the lights
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Gray is what they want to see
+lyrics: Purple's good enough for me
+[section outro]
+bars: 4

@@ -1,0 +1,326 @@
+# Last Hope Radio: banter (pilot / style reference)
+@banter_dice_01
+#: category=banter
+I found my old dice bag in my backpack today.
+Twenty-sided die, the green one. My lucky one.
+I rolled it to decide between beans or soup for lunch.
+It said beans. The die has never been wrong.
+Okay, it's been wrong a lot. But it's never been boring.
+
+@banter_quiet_01
+#: category=banter tod=evening,night
+Can I tell you what I miss? Background noise.
+The fridge humming. A neighbor's TV through the wall.
+Now it's just me, the generator, and the wind.
+So that's why I talk so much. Sorry. Not sorry.
+
+@banter_manuals_01
+#: category=banter
+People think reading manuals is boring.
+Those people are not keeping a transmitter alive.
+I've read this one so many times it's falling apart.
+Page forty-two has a coffee stain shaped like Ohio.
+
+@backsell_generic_01
+#: category=backsell
+That one always makes me want to drive with the windows down.
+Someday, right? Someday.
+
+@banter_paperback_01
+#: category=banter
+I'm on my fourth reread of the same paperback.
+It's the one with the spaceship on the cover,
+and a robot butler.
+The butler is the only character who plans ahead.
+I relate to him more than I'd like to admit.
+Next time you're stuck inside,
+pick one book and love it hard.
+
+@banter_486_01
+#: category=banter
+My computer here is a beige four eighty-six with a very
+proud modem.
+The modem has nobody to call now.
+So I use it as a footrest, and sometimes a clock.
+It still boots, though.
+That little hard drive chirp.
+Honestly, it's the friendliest thing in the building.
+
+@banter_trains_01
+#: category=banter tod=evening,night
+I used to have a model train layout in my parents' garage.
+Little town, little station, a tiny water tower.
+Every night I'd run one slow loop around the whole thing.
+Nobody got off.
+Nobody got on.
+It just went around.
+I think that's why I like radio.
+Same kind of loop.
+
+@banter_crossword_01
+#: category=banter tod=morning,day days=3-
+Seven letters, "to endure without complaint."
+I stared at that crossword clue for ten minutes.
+The answer was not "Last Hope Radio," which was my first
+guess.
+Too many letters, and also, not a word.
+I'll get it by lunch.
+I have a lot of free time.
+
+@banter_vhs_01
+#: category=banter power=on
+Power's still on, so tonight I might watch a movie.
+I have one tape.
+It's the one with the giant lizard.
+The special effects are a man in a rubber suit.
+He knocks over a model train set, and I cheer every time.
+Rubber-suit movies are the best kind of comfort food.
+
+@banter_vhs_02
+#: category=banter power=off
+No power means no movie night.
+I miss my one tape.
+The giant lizard and I were close.
+So instead I'm retelling it out loud, in my head,
+scene by scene.
+The lizard gets a lot more dialogue that way.
+Fellow indoor enthusiasts, use your imagination.
+It still works.
+
+@banter_character_01
+#: category=banter
+My dice-game character would have handled this better.
+He has a sword, a pet hawk, and eighteen charisma.
+I have a ladder, some binoculars, and a cold cup of coffee.
+My character would have talked the whole thing out.
+Okay, I'm talking right now.
+So maybe we're alike.
+
+@banter_coffee_01
+#: category=banter tod=morning
+I've been rationing coffee for a while now.
+One scoop in the morning, and I make it last.
+It tastes like a burnt pencil, and I love it.
+If I ever run out, I will tell you honestly.
+Don't call it a breakdown.
+Call it a very quiet radio show.
+
+@banter_beans_01
+#: category=banter days=3-
+Last Hope Radio's kitchen has reached a new low.
+Beans, but with canned peaches mixed in.
+Our sponsor insisted.
+It is somehow not as bad as it sounds.
+It is also not good.
+I'm just saying, it's food.
+Tomorrow we try crackers with peaches. Wish me luck.
+
+@banter_echo_01
+#: category=banter tod=night days=3-
+Sometimes at night I say hello into the microphone.
+Just to hear the room answer back with a little echo.
+Then I feel silly, and say goodnight.
+So if you hear a quiet hello at two in the morning,
+that's Last Hope Radio saying it to the empty hallway.
+
+@banter_ham_call_01
+#: category=banter
+My ham call sign has a lot of letters in it.
+When I first got licensed I said it so much it stopped
+sounding like words.
+Now it's just a little song I hum while I fix things.
+I won't say it on the air.
+A boy's got to have a few secrets.
+But it does hum nicely.
+
+@banter_rain_sound_01
+#: category=banter weather=rain
+There's a special rain sound on a tin roof.
+It's like a hundred tiny drummers who all just learned the
+same song.
+I could listen to it all night.
+Somebody out there is probably doing just that, too.
+Stay dry, fellow indoor enthusiasts.
+Let the drummers play.
+
+@banter_microphone_01
+#: category=banter
+This microphone is older than I am.
+It has a little dent where somebody dropped it years ago.
+I've decided the dent is where all the good jokes live.
+Whenever I talk too close, I can feel them rattling around.
+That's my engineering opinion, anyway.
+
+@banter_snack_01
+#: category=banter tod=day
+Lunch update.
+Crackers and a very serious can of soup.
+I'm eating it from the can, standing up, like a raccoon.
+I used to be a person who used a bowl.
+I'd like to believe I'll be that person again.
+For now, the can and I have an understanding.
+
+@banter_paper_map_01
+#: category=banter
+I spread a paper map of Kentucky across the floor today.
+I traced the roads with my finger, all the way to the river.
+It's weird how small the whole state looks.
+Then you remember each line is a long drive with the radio
+on.
+Anyway.
+Maps are good.
+Keep one in your bag.
+
+@banter_wind_01
+#: category=banter weather=storm
+That wind is shaking the whole antenna mast.
+I can hear it singing, a low humming note, out the back.
+It's weirdly beautiful, and also a little scary.
+I'm not going up there to check on it tonight.
+The mast is on its own.
+It knows what it's doing.
+Probably.
+
+@banter_fog_01
+#: category=banter weather=fog days=3-
+The fog is so thick I can't see the mast from the back door.
+The whole world is one soft gray blanket.
+It's very peaceful, and very good for sneaking around,
+I guess.
+I'll stay here and keep the lights low.
+Last Hope Radio, one hundred point four,
+now with a fog machine.
+
+@banter_snow_01
+#: category=banter weather=snow
+It's snowing in Irvington.
+Real snow, the slow kind, drifting straight down.
+The street looks like a picture on a puzzle box.
+I'd love to say it's cozy, and a little of it is.
+Mostly I'm thinking about the firewood pile.
+Stay warm, everybody.
+
+@banter_hot_01
+#: category=banter weather=hot
+It's hot in here.
+Really hot.
+The whole building feels like the inside of a toaster.
+I've been sitting by the floor vent,
+just to feel any air at all.
+Drink some water, even if you're not thirsty.
+That's advice from a guy who forgot his own advice an hour
+ago.
+
+@banter_cold_01
+#: category=banter weather=cold
+It's cold enough that my breath is showing in the booth.
+I'm wearing two jackets, three socks,
+and a very serious hat.
+The microphone feels like a popsicle.
+If I sound a little muffled, that's the hat.
+Layers, fellow indoor enthusiasts.
+Layers are friends.
+
+@banter_goodnight_01
+#: category=banter tod=night
+You know what's weird about the night shift?
+You get used to the quiet.
+Back when I ran the overnight tape, I loved it.
+I'd sit with the weather script, talking to nobody, and feel like a lighthouse.
+Now I'm a lighthouse for real, and somehow it's harder.
+Anyway.
+Light's on.
+You're not alone out there.
+
+@banter_dice_02
+#: category=banter tod=evening
+Tonight I'm playing a one-man dice game.
+I'm the hero, the villain,
+and the slightly confused innkeeper.
+The villain keeps rolling better than me.
+That doesn't seem fair, and I wrote the rules.
+Maybe I need a new villain.
+Or a better innkeeper.
+
+@banter_handwriting_01
+#: category=banter
+I found a stack of old schedule sheets in the drawer.
+They're covered in the handwriting of people I used to work
+with.
+One of them draws little stars next to the songs she likes.
+I put a star next to the next record.
+For her.
+It doesn't feel silly.
+It feels right.
+
+@banter_whistle_01
+#: category=banter tod=day lead=yes
+I caught myself whistling on the air just now.
+I don't whistle well.
+It sounds like a kettle with a cold.
+But it was a good feeling, so I'm keeping it.
+Little joys count.
+Count them like coins, and keep them in a jar.
+Okay, that's enough of that.
+Back to the music.
+
+@banter_jar_01
+#: category=banter days=10-
+I keep a jar of small wins on the console.
+Today's slip of paper says,
+"Found a working flashlight battery."
+Yesterday's says, "Cat didn't hiss at me."
+It's a very quiet list, but the jar is filling up.
+Write yours down, fellow indoor enthusiasts.
+It helps.
+
+@banter_signal_01
+#: category=banter tod=night
+There's a thing I love about radio at night.
+The signal goes farther when the sun's gone.
+It bounces off the sky and lands a long way from home.
+So when I talk to you now,
+I'm reaching further than I did at noon.
+I hope that thought keeps you company.
+It does me.
+
+@banter_old_song_01
+#: category=banter phase=months
+I keep humming a song from before.
+I can't remember the name, only a little piece of the tune.
+It's like a splinter in my brain, but a nice one.
+Maybe it'll come back when I'm not trying.
+Things usually do.
+Except socks.
+Socks never come back.
+
+@banter_neighbors_01
+#: category=banter phase=weeks,months
+I used to know all my neighbors by their cars.
+The blue truck.
+The little white sedan with the dented door.
+The cars are still there.
+Most of them haven't moved.
+I say good morning to them anyway, from the roof.
+It's rude to ignore a neighbor, even a parked one.
+
+@banter_pencil_01
+#: category=banter days=3-
+I've gone through four pencils this week.
+I chew on them while I think of what to say on the air.
+They're the real engine of this whole show.
+Last Hope Radio is powered by diesel, stubbornness,
+and pencil erasers.
+That last one is a lie.
+I just wanted to say it.
+
+@banter_alphabet_01
+#: category=banter tod=day lead=yes
+I've been spelling things out in the phonetic alphabet,
+just for fun.
+Tango, Alpha, Charlie, Oscar for a taco.
+It's a very good way to pass the time.
+Hotel, Echo, Lima, Papa.
+That one's a cry for help.
+Okay, I'm done.
+Back to the records.

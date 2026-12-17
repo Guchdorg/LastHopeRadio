@@ -1,0 +1,50 @@
+# boots back in the box: batch B14
+id: s1644_boots_back_in_the_box
+title: Boots Back in the Box
+artist: a213_dee_dee_calhoun
+year: 1992
+genre: country
+mood: defiant, wry
+energy: 4
+tod: day
+weather: any
+season: spring
+phase: any
+themes: love, humor, home
+vocal: f
+source: library
+bpm: 138
+style: early 1990s honky-tonk country, sassy female vocal, twangy telecaster, honky-tonk piano, fiddle, shuffle drums, uptempo
+seed: 71106
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:40
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: You left your shirt on my chair
+lyrics: Your toothbrush in my cup
+lyrics: I packed it neat in a cardboard box
+lyrics: And I taped the lid right up
+[section chorus]
+bars: 8
+lyrics: Boots back in the box, mister
+lyrics: Hit the road and go
+lyrics: Boots back in the box, mister
+lyrics: I've got a tune to know
+[section verse2 < verse]
+lyrics: Your dog still comes by on Fridays
+lyrics: He likes my kitchen floor
+lyrics: He's got better manners than you
+lyrics: And he never slams the door
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: I don't hold a grudge, I hold a broom
+lyrics: I swept you out last night
+lyrics: Now the floor shines like a promise
+lyrics: And the stars are looking right
+[section outro]
+bars: 8

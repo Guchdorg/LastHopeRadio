@@ -1,0 +1,50 @@
+# weatherman's wrong again: batch B10
+id: s1492_weathermans_wrong_again
+title: Weatherman's Wrong Again
+artist: a064_lantern_creek
+year: 1986
+genre: folk
+mood: wry, upbeat
+energy: 3
+tod: day
+weather: fog
+season: spring
+phase: any
+themes: humor, small_town
+vocal: group
+source: library
+bpm: 108
+style: 1980s folk rock, acoustic guitars, mandolin, light snare, bright group harmony vocals, bouncy and cheerful
+seed: 91335
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:07
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Said it'd be sunny, wore my hat
+lyrics: Soaked right through before the bus
+lyrics: Said a light breeze, blew my roof
+lyrics: Half way down to Mary's fuss
+[section chorus]
+bars: 8
+lyrics: Weatherman's wrong again
+lyrics: Weatherman's wrong again
+lyrics: Bring your boots and bring your grin
+lyrics: Weatherman's wrong again
+[section verse2 < verse]
+lyrics: Dog won't go out, cat won't care
+lyrics: Grandpa's knee knows better
+lyrics: Corn's on the radio, rain's on the tin
+lyrics: Grandpa's right, that's the matter
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Why not go outside and dance
+lyrics: If it's pouring anyway
+lyrics: We can't change the forecast
+lyrics: But we can change our day
+[section outro]
+bars: 8

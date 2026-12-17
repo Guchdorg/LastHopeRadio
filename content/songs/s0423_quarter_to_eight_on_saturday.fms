@@ -1,0 +1,50 @@
+# quarter to eight on saturday: batch N song
+# est 2:51
+id: s0423_quarter_to_eight_on_saturday
+title: Quarter to Eight on Saturday
+artist: a049_silver_lake_drive
+year: 1986
+genre: soft_rock
+mood: upbeat, tender
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, humor, friends
+vocal: group
+source: library
+bpm: 112
+style: polished late 80s soft rock, shimmering electric piano, clean chorus guitar, light synth pads, smooth drums, warm male lead with harmonies, upbeat and playful
+seed: 42315
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: Three shirts on the bed, and none of them right
+lyrics: the mirror's got opinions, I'm losing the fight
+lyrics: my brother's in the doorway saying, you look all right
+lyrics: he's got the car keys, and he's grinning with delight
+[section chorus]
+bars: 8
+lyrics: It's a quarter to eight on Saturday
+lyrics: I'm already late and I don't mind
+lyrics: the whole week's been a straight line
+lyrics: now it's all the colors, and I'm running behind
+[section verse2]
+bars: 16
+lyrics: There's a girl at the diner by the river road
+lyrics: she's got a laugh that carries clear across the road
+lyrics: I said I'd see her at eight, and I said I'd be on time
+lyrics: and my heart's been running faster
+lyrics: than the clock's little chime
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Be the person you were when you were ten
+lyrics: fall down laughing and get up again
+[section outro]
+bars: 4

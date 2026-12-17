@@ -1,0 +1,51 @@
+# whippoorwill at my window: batch A
+id: s0033_whippoorwill_at_my_window
+title: Whippoorwill at My Window
+artist: a119_dwight_ellard
+year: 1978
+genre: bluegrass
+mood: melancholy, tender
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, loss, nature
+vocal: m
+bpm: 96
+seed: 33434
+source: library
+style: bluegrass, driving banjo, mandolin, fiddle, upright bass, piercing high lonesome male vocal, 1970s, sorrowful mid-tempo
+form: intro verse chorus banjo verse2 chorus fiddle verse3 chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The moon is on the hollow and the lamp is burning low
+lyrics: the old cot's cold and empty where my darling used to lie
+lyrics: a whippoorwill is calling from the poplar by the shed
+lyrics: and he's been singing for her since the evening sky
+[section chorus]
+bars: 8
+lyrics: Whippoorwill at my window, won't you sing a little low
+lyrics: whippoorwill at my window, there's a place that I can't go
+lyrics: tell her that I'm waiting where the evening shadows fall
+lyrics: whippoorwill at my window, sing it all
+[section banjo]
+bars: 8
+[section verse2 < verse]
+lyrics: I've heard that when a body goes the bird will bear the news
+lyrics: and carry every letter that a lonely man can write
+lyrics: so sing it from the poplar and sing it from the pine
+lyrics: and tell her that the porch light's burning bright
+[section fiddle]
+bars: 8
+[section verse3 < verse]
+lyrics: The night is long in winter and it's longer in the spring
+lyrics: the whippoorwill is leaving for a place I've never been
+lyrics: but he'll be back in April with a song for me to hear
+lyrics: and I'll be at the window, waiting here
+[section outro]
+bars: 4

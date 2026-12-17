@@ -1,0 +1,48 @@
+# fourth floor landing: batch B16
+id: s1748_fourth_floor_landing
+title: Fourth Floor Landing
+artist: a089_dim_hallway
+year: 1989
+genre: alt_rock
+mood: melancholy, tense
+energy: 2
+tod: night
+weather: fog
+season: fall
+phase: any
+themes: night, memory, loss
+vocal: group
+source: library
+bpm: 98
+style: moody indie rock, late 1980s, reverb guitar, steady drums, hushed male vocal, brooding bass
+seed: 75177
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:47
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sat down on the fourth floor landing
+lyrics: Concrete cold against my back
+lyrics: Footsteps going up above me
+lyrics: Nothing's coming back to me
+[section chorus]
+bars: 8
+lyrics: Echo, echo, down the stair
+lyrics: Echo, echo, no one there
+lyrics: Say your name and hear it fade
+lyrics: Echo, echo, echo, echo, gone
+[section verse2 < verse]
+lyrics: Smoke is hanging in the lamplight
+lyrics: Door below is closed and locked
+lyrics: I count the steps from top to bottom
+lyrics: Time is slowly ticking off the clock
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Every floor leads somewhere new
+lyrics: But I'm still waiting here for you
+[section outro]
+bars: 4

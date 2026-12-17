@@ -1,0 +1,14 @@
+id: j028_dial_acappella
+title: Dial Harmony
+genre: soft_rock
+style: lush a cappella radio station jingle, rich stacked mixed vocal group harmony, warm and polished, ending on a bright held chord, professional jingle package, station ID
+bpm: 96
+seed: 308
+phase: any
+subtitle: 100.4
+pick: j028_dial_acappella.flac 3.40-11.20
+form: tag
+
+[section tag]
+bars: 3
+lyrics: One hundred point four

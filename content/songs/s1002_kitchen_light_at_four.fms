@@ -1,0 +1,48 @@
+# kitchen light at four: batch AB
+id: s1002_kitchen_light_at_four
+title: Kitchen Light at Four
+artist: a177_fern_hollis
+year: 1992
+genre: folk
+mood: tender, melancholy
+energy: 1
+tod: night
+weather: any
+season: winter
+phase: any
+themes: night, home
+vocal: f
+bpm: 66
+style: intimate indie folk, soft acoustic guitar, cello, breathy female vocal, quiet bedroom production, intimate indie folk, soft acoustic guitar, cello, breathy female vocal, quiet bedroom production, early 1990s
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:23
+source: library
+seed: 82426
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Four a.m., the kettle's low
+lyrics: I can't sleep, I don't know why
+lyrics: The refrigerator hums its tune
+lyrics: A cat is watching from the chair
+[section chorus]
+bars: 8
+lyrics: Kitchen light at four
+lyrics: Everyone else is dreaming
+lyrics: Kitchen light at four
+lyrics: I'm awake and I'm okay
+[section verse2 < verse]
+lyrics: I write a letter I won't send
+lyrics: I fold it up and tuck it in
+lyrics: A paper boat for my regrets
+lyrics: To sail until the dawn
+[section bridge]
+bars: 8
+lyrics: Somewhere a milk truck starts its run
+lyrics: Somewhere a baker lights the oven
+lyrics: The world is quiet, and I'm not
+lyrics: I'm just a light in a window
+[section outro]
+bars: 4

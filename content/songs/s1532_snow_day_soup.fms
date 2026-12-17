@@ -1,0 +1,50 @@
+# snow day soup: batch B11
+id: s1532_snow_day_soup
+title: Snow Day Soup
+artist: a060_barley_moon
+year: 1984
+genre: folk
+mood: peaceful, hopeful
+energy: 1
+tod: day
+weather: snow
+season: winter
+phase: any
+themes: home, family, memory
+vocal: group
+bpm: 80
+style: quiet contemporary folk, acoustic guitars, soft hand drum, wheezing accordion, gentle group harmonies, 1980s
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 3:00
+source: library
+seed: 71916
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: School's called off and the roads are white
+lyrics: Dad's in the kitchen with a ladle tonight
+lyrics: Carrots and barley, a bone in the pot
+lyrics: Windows all steamy and the fire is hot
+[section chorus]
+bars: 8
+lyrics: Snow day soup on the back burner
+lyrics: Nobody's going anywhere, no hurry
+lyrics: Bowls and blankets and a radio low
+lyrics: Snow day soup while the north winds blow
+[section verse2 < verse]
+lyrics: Little sister's drawing on the fogged-up glass
+lyrics: Brother's out sledding on a tray of brass
+lyrics: Neighbors knock with a loaf of bread
+lyrics: Everybody's welcome, everybody's fed
+[section bridge]
+bars: 8
+lyrics: Tomorrow the plows will clear the street
+lyrics: The world will come back to our feet
+lyrics: But tonight we stir and we softly sing
+lyrics: Of snow and soup and everything
+[section solo]
+bars: 4
+[section outro]
+bars: 4

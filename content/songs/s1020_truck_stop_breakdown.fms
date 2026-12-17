@@ -1,0 +1,50 @@
+# truck stop breakdown: batch AB
+id: s1020_truck_stop_breakdown
+title: Truck Stop Breakdown
+artist: a203_opal_and_wiley_strunk
+year: 1974
+genre: bluegrass
+mood: upbeat, wry
+energy: 5
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: road, humor, friends
+vocal: duet
+bpm: 140
+style: bluegrass duet, mandolin, banjo, guitar, dobro, close high harmony between male and female, fast bluegrass duet, banjo roll, mandolin chop, fiddle, upright bass, close harmony, 1970s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:44
+source: library
+seed: 82444
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Diesel, grease and gravel
+lyrics: Coffee, pie and grits
+lyrics: Cook is on the radio
+lyrics: Truckers pass the hits
+[section chorus]
+bars: 8
+lyrics: Truck stop breakdown, hey
+lyrics: Truck stop breakdown, hey
+lyrics: Shake your boots and go
+lyrics: Truck stop breakdown, hey
+[section verse2 < verse]
+lyrics: Waitress on the roller skates
+lyrics: Drivers in a row
+lyrics: Fiddle on the jukebox now
+lyrics: Everybody go
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Ring that bell, hit that horn
+lyrics: Pass the pie on down
+lyrics: We'll dance till dawn
+lyrics: And roll back out of town
+[section outro]
+bars: 4

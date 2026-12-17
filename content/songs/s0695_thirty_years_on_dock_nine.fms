@@ -1,0 +1,49 @@
+# thirty years on dock nine: batch T
+id: s0695_thirty_years_on_dock_nine
+title: Thirty Years on Dock Nine
+artist: a105_tommy_rourke
+year: 1988
+genre: heartland_rock
+mood: melancholy, defiant
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, memory, river
+vocal: m
+bpm: 110
+seed: 70041
+source: library
+style: earnest heartland rock, acoustic and electric guitars, piano, steady drums, urgent male vocal, 1988 production, mid-tempo and heartfelt
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:54
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Hands like leather and a back like a plank
+lyrics: Stamped on a ledger in a company bank
+lyrics: Dock Nine's creaking and the river's the same
+lyrics: Only his shirt has a different name
+[section chorus]
+bars: 8
+lyrics: Thirty years on Dock Nine, and he never missed a day
+lyrics: Thirty years on Dock Nine, with his heart in the sway
+lyrics: They'll hand him a watch and a handshake and a plate
+lyrics: Thirty years on Dock Nine, and it's getting late
+[section verse2]
+bars: 8
+lyrics: Seen a hundred boats and a thousand crates
+lyrics: Heard the bell at dawn and the whistle at eight
+lyrics: Saw the young ones come in with their caps on tight
+lyrics: And he taught them how to tie the rope right
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Now the sun's setting low on the water
+lyrics: Nobody's going to ask for his quarter
+[section outro]
+bars: 8

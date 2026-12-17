@@ -1,0 +1,50 @@
+# quilting frame song: batch B15
+id: s1697_quilting_frame_song
+title: Quilting Frame Song
+artist: a056_sparrow_hill_singers
+year: 1963
+genre: folk
+mood: peaceful, upbeat
+energy: 2
+tod: day
+weather: cold
+season: winter
+phase: any
+themes: family, home
+vocal: group
+bpm: 96
+style: early 1960s folk harmony, acoustic guitar, tambourine, close group vocals, warm and simple
+seed: 51879
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:10
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Aunt Lou threads a darning needle
+lyrics: The frame is stretched across the room
+lyrics: Seven women, one big table
+lyrics: Stitching quiet through the gloom
+[section chorus]
+bars: 8
+lyrics: Stitch by stitch and square by square
+lyrics: The frame is full of love
+lyrics: Stitch by stitch and square by square
+lyrics: A blessing from above
+[section verse2 < verse]
+lyrics: Every scrap a story told
+lyrics: A dress, a shirt, a sack
+lyrics: Grandma's apron, blue and old
+lyrics: We'll sew a memory back
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Round and round the needle goes
+lyrics: Warm from every seam
+lyrics: Round and round the needle goes
+lyrics: Winter's but a dream
+[section outro]
+bars: 4

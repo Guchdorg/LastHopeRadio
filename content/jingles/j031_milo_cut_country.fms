@@ -1,0 +1,17 @@
+id: j031_milo_cut_country
+title: Milo Edit (Country)
+genre: country
+style: polished country radio station jingle, smooth mixed vocal group harmony, fiddle lick, steel guitar swell, clean telecaster, professional jingle package, station ID (Milo\'s tape edit: the old Hometown jingle cut down, then Milo\'s own voice)
+bpm: 116
+seed: 203
+phase: any
+subtitle: Last Hope Radio, 100.4
+pick: j031_milo_cut_country.flac 0.00-4.48 raw
+form: intro tag
+
+[section intro]
+bars: 1
+[section tag]
+bars: 3
+lyrics: One hundred point four,
+lyrics: Last Hope Radio.

@@ -1,0 +1,50 @@
+# elevator man's daughter: batch B05
+id: s1295_elevator_mans_daughter
+title: Elevator Man's Daughter
+artist: a193_tess_mcbride
+year: 1990
+genre: heartland_rock
+mood: tender, hopeful
+energy: 3
+tod: day
+weather: clear
+season: fall
+phase: any
+themes: work, family, small_town
+vocal: f
+source: library
+bpm: 112
+style: heartland rock, strummed guitars, harmonica, roots-rock drums, strong female vocal, small-town storytelling, warm and driving
+seed: 70973
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section verse]
+bars: 8
+lyrics: Daddy ran the grain elevator
+lyrics: Dust in every seam
+lyrics: Truckers lined up through September
+lyrics: Like a long gold stream
+[section chorus]
+bars: 8
+lyrics: I'm the elevator man's daughter
+lyrics: Raised on corn and sky
+lyrics: I'm the elevator man's daughter
+lyrics: I know what it is to rise
+[section verse2 < verse]
+lyrics: I'd bring his lunch in a paper sack
+lyrics: Sit on the scale and swing
+lyrics: He'd tip his cap, say you're doing fine
+lyrics: You're my best kind of thing
+[section bridge]
+bars: 8
+lyrics: Now the silo's standing empty
+lyrics: But I walk the dusty floor
+lyrics: And I hear the rattling tin
+lyrics: And the old man at the door
+[section intro]
+bars: 4
+[section solo]
+bars: 28
+[section outro]
+bars: 4

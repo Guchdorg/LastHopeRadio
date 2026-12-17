@@ -1,0 +1,50 @@
+# lobby guppy: batch B14
+id: s1676_lobby_guppy
+title: Lobby Guppy
+artist: a199_cold_fountain
+year: 1983
+genre: new_wave
+mood: melancholy, tense
+energy: 3
+tod: evening
+weather: fog
+season: winter
+phase: any
+themes: night, memory, loss
+vocal: group
+source: library
+bpm: 112
+style: moody new wave, chorus guitar, driving synth bass, tight drum machine, deadpan male vocal, cool and cold
+seed: 72802
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Fish tank in the lobby
+lyrics: Blue light on the floor
+lyrics: A lone guppy circling
+lyrics: By the elevator door
+[section chorus]
+bars: 8
+lyrics: Lobby guppy, lobby guppy
+lyrics: Everyone swims alone
+lyrics: Lobby guppy, lobby guppy
+lyrics: Glass walls and a phone
+[section verse2 < verse]
+lyrics: Commuters in their raincoats
+lyrics: Drift through the revolving door
+lyrics: Every face a silver fish
+lyrics: Looking for the shore
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Fog erases all the signs
+lyrics: We follow the faint glow
+lyrics: Somewhere past the city lights
+lyrics: The river starts to flow
+[section outro]
+bars: 8

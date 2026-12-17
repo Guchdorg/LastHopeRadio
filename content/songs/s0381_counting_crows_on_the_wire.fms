@@ -1,0 +1,48 @@
+# counting crows on the wire: est 2:53
+id: s0381_counting_crows_on_the_wire
+title: Counting Crows on the Wire
+artist: a060_barley_moon
+year: 1983
+genre: folk
+mood: wry, upbeat
+energy: 3
+tod: morning, day
+weather: any
+season: fall
+phase: any
+themes: humor, nature, small_town
+vocal: group
+source: library
+bpm: 116
+style: contemporary folk, acoustic guitars, hand drum, accordion, gentle group harmonies, 1980s, jaunty and rhythmic, handclap and stomp feel
+seed: 38112
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: One for sorrow, two for joy, three's a girl and four's a boy
+lyrics: The crows are on the power line, they're sitting in a row
+lyrics: Aunt Louise says silver's five, six is gold, seven's a tale
+lyrics: She counts them every morning to see how the day will go
+[section chorus]
+bars: 8
+lyrics: Count them crows, count them crows
+lyrics: sitting on the wire like a row of notes
+lyrics: count them crows, and you'll know
+lyrics: how the day is going to go
+[section verse2 < verse]
+lyrics: Uncle Rufus says they're gossips and they carry all the news
+lyrics: The Millers got a tractor, and the preacher lost his shoes
+lyrics: But a crow can't keep a secret, and a crow loves to brag
+lyrics: They've laughed at the scarecrow since we raised his flag
+[section solo]
+bars: 12
+[section verse3 < verse]
+lyrics: Twelve crows on the line today, I don't know what that means
+lyrics: Aunt Louise just shakes her head and says it's in-between
+lyrics: The crows all lift together like a handful of black thread
+lyrics: And the sky is full of stitches and the morning's up ahead
+[section outro]
+bars: 4

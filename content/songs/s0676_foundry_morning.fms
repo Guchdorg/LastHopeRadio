@@ -1,0 +1,31 @@
+# foundry morning: batch T
+id: s0676_foundry_morning
+title: Foundry Morning
+artist: a137_harmon_lake_orchestra
+year: 1969
+genre: instrumental
+mood: hopeful, peaceful
+energy: 2
+tod: morning
+weather: any
+season: any
+phase: any
+themes: work, hope
+vocal: none
+bpm: 84
+seed: 70022
+source: library
+style: easy listening orchestra, lush strings, soft brass, harp, gentle rhythm, 1960s, sunrise feel, instrumental, no vocals
+form: intro theme theme2 bridge theme outro
+# est 2:51
+
+[section intro]
+bars: 4
+[section theme]
+bars: 16
+[section theme2]
+bars: 12
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

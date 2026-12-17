@@ -1,0 +1,55 @@
+# sally had a mule: batch D song
+# est 2:54
+id: s0121_sally_had_a_mule
+title: Sally Had a Mule
+artist: a062_sally_rudd
+year: 1987
+genre: folk
+mood: upbeat, wry
+energy: 5
+tod: day
+weather: any
+season: any
+phase: any
+themes: humor, small_town, work
+vocal: f
+source: library
+bpm: 132
+style: mountain folk, fast banjo, acoustic guitar, fiddle, strong clear female vocal, playful stomping tempo, late 80s
+seed: 4113
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: Sally had a mule named Judge and he would not be told
+lyrics: he'd stand in the middle of the
+lyrics: road and stare at the whole world
+lyrics: the sheriff said, move that mule,
+lyrics: ma'am, she said, you try it first
+lyrics: the sheriff tried, and now he's got a limp and a thirst
+[section chorus]
+bars: 8
+lyrics: Hee-haw, hee-haw, Sally had a mule
+lyrics: stubborn as a church pew, wise as a school
+lyrics: he won't be pushed and he won't be led
+lyrics: but he'll get you home when it's dark instead
+[section verse2]
+bars: 16
+lyrics: She took him to the county fair to win the biggest prize
+lyrics: he ate the blue ribbon and the judge's lunch and hat
+lyrics: they gave him a rosette for the most original crime
+lyrics: and he wore it to the barn, and that was that
+[section solo]
+bars: 8
+[section verse3]
+bars: 16
+lyrics: He'll haul your wood, he'll plow your
+lyrics: field, but only when he's good and ready
+lyrics: he carries grudges longer than he'll carry any load
+lyrics: but when the creek came up last
+lyrics: spring and the bridge was swept away
+lyrics: he was the only one who knew the road
+[section outro]
+bars: 4

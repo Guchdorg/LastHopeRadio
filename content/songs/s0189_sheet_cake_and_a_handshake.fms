@@ -1,0 +1,56 @@
+# sheet cake and a handshake: est 2:52
+id: s0189_sheet_cake_and_a_handshake
+title: Sheet Cake and a Handshake
+artist: a016_gentry_vance
+year: 1992
+genre: country
+mood: wry, tender
+energy: 3
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: work, memory, humor
+vocal: m
+bpm: 100
+style: 1990s neotraditional country, clean telecaster, pedal steel, warm acoustic guitar, easy mid-tempo drums, relaxed male baritone vocal
+seed: 18406
+form: intro verse chorus verse2 chorus solo bridge verse3 chorus outro
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: A banner in the break room says we'll miss you, Jim
+lyrics: the boss made a speech that was about a quarter true
+lyrics: punch in a plastic bowl and a card that all of them signed
+lyrics: thirty-one years of Mondays on a paper plate
+[section chorus]
+bars: 8
+lyrics: Sheet cake and a handshake and a clock that don't run
+lyrics: a gold-plated pen for a job that I've done
+lyrics: they say, enjoy your freedom, Jim, you've earned it, go
+lyrics: and I eat the corner piece and go
+[section verse2]
+bars: 8
+lyrics: There's a kid they hired Tuesday standing in my spot
+lyrics: he asked me where the good wrench was, and I said I forgot
+lyrics: but I wrote it on a card in my own sloppy hand
+lyrics: the shelf, the hook, the trick, the way I planned
+[section solo]
+bars: 8
+[section verse3]
+bars: 8
+lyrics: Out in the lot my old truck started on the first turn
+lyrics: the engine knew the way home, so I let it take the lead
+lyrics: I sat in my own driveway and I listened to it tick
+lyrics: and I wondered who I am without the clock
+[section bridge]
+bars: 8
+lyrics: Thirty-one years and a card with sixty names
+lyrics: half of them signed it for the cake
+lyrics: but Dolores wrote, you taught me how to stay
+lyrics: and that's the line I'll carry out the gate
+[section outro]
+bars: 4

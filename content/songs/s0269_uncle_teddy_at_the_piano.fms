@@ -1,0 +1,51 @@
+# uncle teddy at the piano: est 2:55
+id: s0269_uncle_teddy_at_the_piano
+title: Uncle Teddy at the Piano
+artist: a135_ellis_marchand
+year: 1978
+genre: jazz_lounge
+mood: upbeat, wry
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: family, humor
+vocal: m
+bpm: 104
+seed: 35739
+source: library
+style: modern jazz vocal, electric piano, soft saxophone, upright bass, light brushed drums, smooth male vocal, late 1970s, relaxed swing
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Every holiday at six o'clock, the family comes to eat
+lyrics: Uncle Teddy takes the bench, and the cousins find seats
+lyrics: He plays the old standards in a style that's all his own
+lyrics: Half right, half wrong, but he's never alone
+[section chorus]
+bars: 8
+lyrics: Uncle Teddy at the piano, he plays what he feels
+lyrics: Uncle Teddy at the piano, and the whole room reels
+lyrics: He can't read a note, but he never misses a beat
+lyrics: Uncle Teddy at the piano, and it's sweet
+[section verse2]
+bars: 8
+lyrics: Aunt Bernice starts singing, and the kids all jump in
+lyrics: The dog starts to howl, and the whole house starts to spin
+lyrics: He grins at the keyboard and he rolls a little run
+lyrics: And the room is full of laughter, and the evening has begun
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: When he's gone, they'll hang a plaque upon the wall
+lyrics: But I'd rather have the sound of him, wrong notes and all
+lyrics: I'll hum the way he hummed, and I'll twirl my little girl
+lyrics: And Uncle Teddy's playing in a corner of the world
+[section outro]
+bars: 8

@@ -1,0 +1,44 @@
+# hold the hill: batch AA
+id: s0955_hold_the_hill
+title: Hold the Hill
+artist: a166_brass_knuckle_choir
+year: 1987
+genre: classic_rock
+mood: defiant, tense
+energy: 5
+tod: day
+weather: clear
+season: fall
+phase: any
+themes: work, home, loss
+vocal: group
+bpm: 128
+style: 1980s hard rock, screaming lead guitar, pounding double-kick drums, gang vocals, glossy
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82379
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Dynamite thunder at the break of day
+lyrics: Another green ridgeline blown away
+lyrics: Granddad's grave is a mile from here
+lyrics: Whose mountain, mister, is this year
+[section chorus]
+bars: 8
+lyrics: Hold the line, hold the hill
+lyrics: Hold the line, we're standing still
+lyrics: Gang of neighbors, side by side
+lyrics: Hold the line, hold the pride
+[section verse2 < verse]
+lyrics: Coal truck rumble on the narrow road
+lyrics: The creek runs black with a heavy load
+lyrics: My family's name is in the stone
+lyrics: Some things you can't leave alone
+[section solo]
+bars: 48
+[section outro]
+bars: 4

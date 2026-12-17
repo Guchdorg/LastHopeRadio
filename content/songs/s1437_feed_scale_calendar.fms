@@ -1,0 +1,48 @@
+# feed scale calendar: batch B09
+id: s1437_feed_scale_calendar
+title: Feed Scale Calendar
+artist: a023_painted_gate
+year: 1986
+genre: country
+mood: wry, hopeful
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: home, work, small_town
+vocal: group
+source: library
+bpm: 108
+style: mid-tempo country rock, 1980s, easy two-step feel
+seed: 41096
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Hardware smell and a sawdust floor
+lyrics: Calendar nailed by the feed scale
+lyrics: Red circles round the rainy days
+lyrics: Dad's block capitals down the margin
+[section chorus]
+bars: 8
+lyrics: Feed scale calendar, one more month
+lyrics: A cow on the page and a bill due
+lyrics: Every square holds a name or a debt
+lyrics: Feed scale calendar, I'm coming through
+[section verse2 < verse]
+lyrics: Mister Haney marks the birthdays
+lyrics: Twelve pound chicks come in on Tuesday
+lyrics: Somebody's baby, a heifer sold
+lyrics: He writes it small and he writes it true
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Turn the page, the cow's still smiling
+lyrics: Same green pasture, different year
+[section outro]
+bars: 8

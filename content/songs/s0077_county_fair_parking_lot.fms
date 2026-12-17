@@ -1,0 +1,49 @@
+# county fair parking lot: batch C song
+id: s0077_county_fair_parking_lot
+title: County Fair Parking Lot
+artist: a047_tom_whitacre
+year: 1986
+genre: soft_rock
+mood: tender, wry
+energy: 3
+tod: evening, night
+weather: clear
+season: summer
+phase: any
+themes: memory, small_town, love
+vocal: m
+source: library
+bpm: 100
+style: adult contemporary rock, clean chiming electric guitar, piano, warm bass, smooth male vocal, steady mid-tempo drums, mid-1980s polish
+seed: 7701
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Funnel cake and a cheap guitar
+lyrics: the Ferris wheel was turning slow
+lyrics: you wore my jacket on the August air
+lyrics: and I didn't want you to go
+[section chorus]
+bars: 8
+lyrics: We danced in the county fair parking lot
+lyrics: to a radio playing low
+lyrics: the tailgate down and the engine off
+lyrics: and the whole wide world a glow
+[section verse2]
+bars: 8
+lyrics: Twenty years of Augusts since
+lyrics: the fairgrounds look the same
+lyrics: the same old gravel under my shoes
+lyrics: but I still remember your name
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: And if the car radio still works
+lyrics: play it for me one more time
+[section outro]
+bars: 8

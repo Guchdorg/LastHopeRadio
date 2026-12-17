@@ -1,0 +1,50 @@
+# fuzzbox summer: est 2:54
+id: s1112_fuzzbox_summer
+title: Fuzzbox Summer
+artist: a164_the_vinyl_wolves
+year: 1968
+genre: classic_rock
+mood: upbeat, defiant
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: friends, freedom, memory
+vocal: group
+source: library
+bpm: 132
+style: 1960s garage psych rock, fuzz guitar, farfisa organ, tambourine, snarling male vocal, lo-fi reverb, 1960s garage psych rock, fuzz guitar, farfisa organ, tambourine, snarling shouted vocals, lo-fi reverb
+seed: 79379
+form: intro verse chorus verse2 chorus bridge solo chorus chorus outro
+# est 2:54
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Garage door up and the amps are on
+lyrics: Neighbor's dog is howling along
+lyrics: We know three chords and a half
+lyrics: Mama says we're a catastrophe, we laugh
+[section chorus]
+bars: 8
+lyrics: Fuzzbox summer, turn it up
+lyrics: Fuzzbox summer, fill the cup
+lyrics: Nobody's listening, we don't care
+lyrics: Fuzzbox summer in the air
+[section verse2 < verse]
+lyrics: Drummer's got a trash can lid
+lyrics: Bassist is a very brave kid
+lyrics: Organ's borrowed from the church
+lyrics: Don't tell the preacher, don't search
+[section bridge]
+bars: 8
+lyrics: Someday we'll be on a record shelf
+lyrics: But today we're just ourselves
+lyrics: Loud as a tractor, loose as a goose
+lyrics: Summer's long and we're on the loose
+[section solo]
+bars: 32
+[section outro]
+bars: 4

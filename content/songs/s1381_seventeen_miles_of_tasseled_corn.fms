@@ -1,0 +1,43 @@
+# seventeen miles of tasseled corn: est 2:40
+id: s1381_seventeen_miles_of_tasseled_corn
+title: Seventeen Miles of Tasseled Corn
+artist: a193_tess_mcbride
+year: 1988
+genre: heartland_rock
+mood: hopeful, wry
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: road, freedom, home
+vocal: f
+source: library
+bpm: 120
+style: heartland rock, strummed guitars, harmonica, roots-rock drums, strong female vocal, small-town storytelling, heartland rock, strummed guitars, harmonica, roots-rock drums, strong female vocal
+seed: 47175
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Dust on the dash and a quarter tank
+lyrics: Seventeen miles till I hit the bank
+lyrics: Corn on the left and corn on the right
+lyrics: And a long blue sky and not a sight
+[section chorus]
+bars: 8
+lyrics: Seventeen miles of tassels, clear
+lyrics: Seventeen miles till I disappear
+lyrics: I'm not lost, I'm just driving slow
+lyrics: Seventeen miles and the wind will blow
+[section verse2 < verse]
+lyrics: Combine rolling in the dust ahead
+lyrics: I wave my hand like I'm someone's friend
+lyrics: Everyone waves in these parts, it's true
+lyrics: Even strangers like me and you
+[section solo]
+bars: 32
+[section outro]
+bars: 4

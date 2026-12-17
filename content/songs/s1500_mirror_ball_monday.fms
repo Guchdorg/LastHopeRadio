@@ -1,0 +1,50 @@
+# mirror ball monday: batch B10
+id: s1500_mirror_ball_monday
+title: Mirror Ball Monday
+artist: a067_dana_mercer
+year: 1989
+genre: pop80s
+mood: upbeat, defiant
+energy: 5
+tod: night
+weather: any
+season: winter
+phase: any
+themes: friends, freedom
+vocal: f
+source: library
+bpm: 118
+style: late 1980s dance pop, glossy synthesizers, punchy drum machine, slap bass, confident female vocal, big hook
+seed: 89394
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:59
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Nobody goes out on a Monday
+lyrics: Except for the ones who dare
+lyrics: Work boots by the door till midnight
+lyrics: Glitter, lipstick, and hair
+[section chorus]
+bars: 8
+lyrics: Mirror ball Monday
+lyrics: Spin it all around
+lyrics: Mirror ball Monday
+lyrics: Let's tear the roof down
+[section verse2 < verse]
+lyrics: Foreman can't tell me what to do
+lyrics: Rent is paid for one more week
+lyrics: Dancing in my silver shoes
+lyrics: I feel like I could speak
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Light goes round the rolling floor
+lyrics: Everybody's a star tonight
+lyrics: Tomorrow's just a Tuesday
+lyrics: Let me keep this light
+[section outro]
+bars: 4

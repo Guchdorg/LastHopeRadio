@@ -1,0 +1,52 @@
+# down by six at homecoming: batch N song
+# est 3:03
+id: s0411_down_by_six_at_homecoming
+title: Down by Six at Homecoming
+artist: a016_gentry_vance
+year: 1991
+genre: country
+mood: hopeful, upbeat
+energy: 4
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: small_town, friends, hope
+vocal: m
+source: library
+bpm: 126
+style: modern-sounding early 90s country, crisp acoustic and electric guitars, steel guitar, big snare, warm male vocal, stadium singalong chorus
+seed: 41103
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: Friday night in October, the band's got the fight song on
+lyrics: the cheerleaders are hoarse and the third-string kid is gone
+lyrics: the scoreboard says we're losing
+lyrics: but the whole town's on its feet
+lyrics: coach is pacing the sideline in his hat and his heat
+[section chorus]
+bars: 8
+lyrics: Down by six at homecoming, two minutes left to play
+lyrics: the whole town's hollering like
+lyrics: we might win this thing today
+lyrics: we've got nothing left to lose but a hillside full of pride
+lyrics: down by six at homecoming, and nobody's left their side
+[section verse2]
+bars: 16
+lyrics: My daddy threw a pass here in the autumn of sixty-two
+lyrics: and my little brother's catching now in the same old blue
+lyrics: there's a grandma on the fifty with a thermos and a flag
+lyrics: and a man who's missed a hundred
+lyrics: games but never cursed his lag
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: It's not about the final score, it's who is in the stands
+lyrics: a hundred years of cold hot dogs and folded-up hands
+[section outro]
+bars: 4

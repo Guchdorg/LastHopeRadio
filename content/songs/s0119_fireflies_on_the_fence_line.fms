@@ -1,0 +1,52 @@
+# fireflies on the fence line: batch D song
+# est 2:42
+id: s0119_fireflies_on_the_fence_line
+title: Fireflies on the Fence Line
+artist: a064_lantern_creek
+year: 1986
+genre: folk
+mood: upbeat, tender
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: nature, friends, memory
+vocal: group
+source: library
+bpm: 124
+style: folk rock, acoustic guitars, mandolin, light snare, bright group harmony vocals, warm summer evening feel, 1980s
+seed: 5111
+form: intro verse chorus verse2 chorus solo bridge chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The screen door slaps behind us
+lyrics: and the supper's on the stove
+lyrics: we're barefoot in the clover and the sun is almost down
+lyrics: somebody's got a jar and somebody's got a fever
+lyrics: for the first one that goes blinking through the town
+[section chorus]
+bars: 8
+lyrics: Fireflies on the fence line, one by one
+lyrics: the whole field's lighting up for everyone
+lyrics: hold your breath, hold your hand,
+lyrics: hold the summer where it stands
+lyrics: fireflies on the fence line, one by one
+[section verse2]
+bars: 8
+lyrics: We're chasing little lanterns down along the fence line
+lyrics: the kind that only come out when the heat is breaking up
+lyrics: we count them, then we lose count,
+lyrics: then we lay down in the grass
+lyrics: and let the dark pour over like a cup
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: All too soon the lights go out
+lyrics: but we remember what they're about
+[section outro]
+bars: 8

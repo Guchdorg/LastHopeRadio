@@ -1,0 +1,44 @@
+id: s0729_cookie_tin_full_of_buttons
+title: Cookie Tin Full of Buttons
+artist: a021_the_calloway_sisters
+year: 1960
+genre: country
+mood: tender, upbeat
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: family, memory
+vocal: group
+bpm: 100
+style: 1950s country harmony, acoustic guitar, upright bass, soft shuffle snare, sweet sisters harmony, light and bright
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 81373
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: A cookie tin sat by her sewing stand
+lyrics: no cookies, only buttons by the score
+lyrics: we'd pour them out and sort them by hand
+lyrics: and she'd say where each one came from before
+[section chorus]
+bars: 12
+lyrics: A cookie tin of buttons, every one a tale
+lyrics: a christening gown, a Sunday dress, a veil
+lyrics: a cookie tin of buttons, hold them all
+lyrics: each one a stitch in the story, big and small
+[section verse2 < verse]
+lyrics: This one's from your granddad's shirt
+lyrics: the day he came home from the war
+lyrics: she'd hold each up to the light
+lyrics: and set it with the others, gently, once more
+[section solo]
+bars: 8
+[section outro]
+bars: 8
+

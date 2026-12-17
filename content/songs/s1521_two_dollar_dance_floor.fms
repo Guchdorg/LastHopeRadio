@@ -1,0 +1,49 @@
+# two-dollar dance floor: batch B11
+id: s1521_two_dollar_dance_floor
+title: Two-Dollar Dance Floor
+artist: a005_wade_pruitt_and_the_dry_fork_boys
+year: 1971
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: humor, love, small_town
+vocal: group
+bpm: 132
+style: honky-tonk shuffle, fast twangy guitar and fiddle, 1970s barroom feel
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:55
+source: library
+seed: 71773
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Cover charge is two dollars flat
+lyrics: Pay the man and tip your hat
+lyrics: Sawdust floor and a jukebox glow
+lyrics: Saturday night and the band's in tow
+[section chorus]
+bars: 8
+lyrics: Two-dollar dance floor, spin me round
+lyrics: Two-dollar dance floor, feet off the ground
+lyrics: Two-dollar dance floor, hold me near
+lyrics: Best money I ever spent here
+[section verse2 < verse]
+lyrics: I stepped on her foot, said I'm sorry
+lyrics: She said keep on, I'm in no hurry
+lyrics: The fiddle player winked at me
+lyrics: He's seen this plenty, can't you see
+[section verse3 < verse]
+lyrics: Lights come up and the bartender yells
+lyrics: Last song plays and the whole room swells
+lyrics: I walked her out to her daddy's car
+lyrics: Two dollars bought me a shooting star
+[section solo]
+bars: 40
+[section outro]
+bars: 4

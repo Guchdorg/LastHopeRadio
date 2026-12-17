@@ -1,0 +1,47 @@
+# you drive, i'll navigate: batch N song
+# est 2:53
+id: s0434_you_drive_ill_navigate
+title: You Drive, I'll Navigate
+artist: a085_lamar_and_denise_pryor
+year: 1984
+genre: soul_rnb
+mood: wry, upbeat
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: road, love, humor
+vocal: duet
+source: library
+bpm: 100
+style: smooth 80s soul duet, warm electric piano, tight slap bass, light drum machine, clean guitar, male and female vocals trading playful lines
+seed: 43426
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: Baby, turn left at the barn
+lyrics: that's not what the map says, darn
+lyrics: I know a shortcut through the corn
+lyrics: I've known you since the day I was born
+[section chorus]
+bars: 8
+lyrics: You drive, I'll navigate
+lyrics: but you've got to listen, babe
+lyrics: if you tell me where we're going
+lyrics: we'll get there before it's late
+[section verse2]
+bars: 16
+lyrics: We've been past that gas station twice
+lyrics: it's a different one, it's twice as nice
+lyrics: you can't read maps, you never could
+lyrics: I read your face, and that's good
+[section bridge]
+bars: 8
+lyrics: And somewhere on a county road
+lyrics: we pulled over, and we both just glowed
+[section outro]
+bars: 4

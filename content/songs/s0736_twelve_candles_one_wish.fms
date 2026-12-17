@@ -1,0 +1,50 @@
+id: s0736_twelve_candles_one_wish
+title: Twelve Candles, One Wish
+artist: a051_maple_street_social
+year: 1991
+genre: soft_rock
+mood: upbeat, tender
+energy: 3
+tod: evening
+weather: any
+season: summer
+phase: any
+themes: family, memory
+vocal: group
+bpm: 112
+style: bright soft rock, acoustic guitar, piano, light percussion, cheerful group vocal, early 90s production, warm and singalong
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:00
+source: library
+seed: 81744
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: The cake is from the grocery, frosting green
+lyrics: a ring of neighbors in the yard
+lyrics: she's twelve years old, and she smiles like a queen
+lyrics: and a crayon birthday card
+lyrics: paper hats sit crooked on every head
+lyrics: and the lemonade's pink, and the sky's turned red
+[section chorus]
+bars: 12
+lyrics: Twelve candles, one wish, make it a good one
+lyrics: twelve candles, one wish, close your eyes
+lyrics: everyone's gathered round, the day's begun
+lyrics: twelve candles, one wish, you're the prize
+[section verse2 < verse]
+lyrics: Her brother waves a sparkler round and round
+lyrics: Grandpa's thumb is in the photograph
+lyrics: her mother dabs a tear and hides it well
+lyrics: it's the happiest night, I can tell
+lyrics: the porch light blinks, the sky goes gold
+lyrics: nobody's ready to be growing old
+[section bridge]
+bars: 8
+lyrics: Blow them out, blow them out
+lyrics: there are more years than you can count
+[section outro]
+bars: 8
+

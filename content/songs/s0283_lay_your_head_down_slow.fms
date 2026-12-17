@@ -1,0 +1,49 @@
+# lay your head down slow: est 2:54
+id: s0283_lay_your_head_down_slow
+title: Lay Your Head Down Slow
+artist: a037_sundown_parade
+year: 1972
+genre: classic_rock
+mood: tender, peaceful
+energy: 2
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: love
+vocal: group
+source: library
+bpm: 66
+meter: 3
+style: folk rock, jangling twelve-string guitar, warm organ, loose drums, mellow harmonies, early 1970s slow rock ballad in three, warm electric piano, soft slide guitar, brushed drums, gentle group harmonies, hazy and swaying
+seed: 10582
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section verse]
+bars: 8
+lyrics: The band's down to the last song and the lights are low
+lyrics: There's a couple by the speaker who don't want to go
+lyrics: His hand's on the small of her back like it grew there
+lyrics: And she's got her cheek on his shirt, without a care
+[section chorus]
+bars: 8
+lyrics: Lay your head down slow, lay your head down slow
+lyrics: The world can wait outside, there's nowhere else to go
+lyrics: Lay your head down slow, I'll keep the time
+lyrics: One, two, three, and you're mine
+[section verse2 < verse]
+lyrics: The drummer's brushing softly on the snare to keep it low
+lyrics: The singer's almost whispering the words we all know
+lyrics: You don't have to say a thing, just let me hold you near
+lyrics: I've been waiting all night just to have you here
+[section verse3 < verse]
+lyrics: Somebody's turning chairs up on the tables in the back
+lyrics: Somebody's calling closing time, but we're still on track
+lyrics: We don't care, we're slow dancing to the last of the sound
+lyrics: Slow as a river going down
+[section solo]
+bars: 8
+[section intro]
+bars: 4
+[section outro]
+bars: 4

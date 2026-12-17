@@ -1,0 +1,50 @@
+# shoulder pad revolution: batch B11
+id: s1541_shoulder_pad_revolution
+title: Shoulder Pad Revolution
+artist: a067_dana_mercer
+year: 1989
+genre: pop80s
+mood: defiant, upbeat
+energy: 5
+tod: day
+weather: clear
+season: any
+phase: any
+themes: work, freedom, humor
+vocal: f
+bpm: 126
+style: dance pop, glossy synthesizers, punchy drum machine, slap bass, confident female vocal, late 1980s, strutting groove
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 3:03
+source: library
+seed: 72033
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Alarm at six and the coffee's strong
+lyrics: Blazer on and the day's not long
+lyrics: Elevator mirror, give me a wink
+lyrics: I've got a meeting, no time to think
+[section chorus]
+bars: 8
+lyrics: Shoulder pad revolution, take the floor
+lyrics: Shoulder pad revolution, hear me roar
+lyrics: Big ideas and a bigger stride
+lyrics: Shoulder pad revolution, I won't hide
+[section verse2 < verse]
+lyrics: Boss says no and I say try again
+lyrics: Spreadsheet queen with a pencil pen
+lyrics: Corner office is a dream I own
+lyrics: Heels on tile and I'm not alone
+[section bridge]
+bars: 8
+lyrics: Everybody's got a ladder to climb
+lyrics: Mine's got glitter and perfect timing
+lyrics: Watch me rise in my favorite jacket
+lyrics: Shoulder pad revolution, no racket
+[section solo]
+bars: 40
+[section outro]
+bars: 4

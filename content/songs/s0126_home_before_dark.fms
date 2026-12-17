@@ -1,0 +1,54 @@
+# home before dark: batch D song
+# est 3:00
+id: s0126_home_before_dark
+title: Home Before Dark
+artist: a146_jordan_road_singers
+year: 1982
+genre: gospel
+mood: hopeful, tender
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: home, faith, family
+vocal: group
+source: library
+bpm: 80
+style: southern gospel choir, piano, organ, bass, warm mixed choir harmonies, tender and swelling, early 1980s
+seed: 4204
+form: intro verse chorus verse2 chorus bridge chorus solo outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The shadows fall on the cotton field,
+lyrics: the church bell's ringing low
+lyrics: the children are all counted, and the lamp is on the sill
+lyrics: there's a place at my mother's
+lyrics: table, and she saves it every day
+lyrics: oh, the road is long, but I'll get there still
+[section chorus]
+bars: 8
+lyrics: I'm going home before dark, home before dark
+lyrics: I can see the chimney smoking, and I hear the old dog bark
+lyrics: I've been gone a good long while,
+lyrics: but I know the way by heart
+lyrics: I'm going home before dark
+[section verse2]
+bars: 8
+lyrics: I have wandered in the wilderness,
+lyrics: I have wandered in the town
+lyrics: I've been a stranger on the
+lyrics: street and slept in someone's barn
+lyrics: but I've never forgotten the feel of that front step
+lyrics: or the way a familiar song can do some harm
+[section bridge]
+bars: 8
+lyrics: Lord, hold the light a little longer
+lyrics: I'm coming, I'm coming, I'm coming
+[section solo]
+bars: 4
+[section outro]
+bars: 4

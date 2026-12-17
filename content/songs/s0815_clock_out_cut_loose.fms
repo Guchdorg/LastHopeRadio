@@ -1,0 +1,44 @@
+# clock out, cut loose: batch W
+id: s0815_clock_out_cut_loose
+title: Clock Out, Cut Loose
+artist: a099_steel_town_hearts
+year: 1987
+genre: heartland_rock
+mood: upbeat, defiant
+energy: 5
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: work, freedom, friends
+vocal: group
+bpm: 126
+style: working-class rock, ringing guitars, pounding drums, organ, earnest male group vocals, anthemic, late 1980s, bright and driving
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:03
+source: library
+seed: 82239
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Whistle blows and the gate swings wide
+lyrics: Paycheck folded in my side
+lyrics: Shirt's all dirty, hands are sore
+lyrics: But Friday night is at the door
+[section chorus]
+bars: 8
+lyrics: Clock out, cut loose
+lyrics: Nothing left to lose
+lyrics: Clock out, cut loose
+lyrics: Friday night's the news
+[section verse2 < verse]
+lyrics: Down to the diner, down to the bar
+lyrics: Pile in the pickup, drive real far
+lyrics: Weeks of working, hours of rest
+lyrics: We'll sing till we're all out of breath
+[section solo]
+bars: 48
+[section outro]
+bars: 4

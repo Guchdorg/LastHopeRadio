@@ -1,0 +1,52 @@
+# windows down summer: batch C song
+id: s0083_windows_down_summer
+title: Windows Down Summer
+artist: a053_neal_everett
+year: 1988
+genre: soft_rock
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: clear, hot
+season: summer
+phase: any
+themes: road, freedom, friends
+vocal: m
+source: library
+bpm: 112
+style: sunny late-80s soft rock, bright acoustic guitar, light synth, bouncy drums, breezy carefree male vocal, handclaps, beach-road feel
+seed: 8301
+form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: School's out and the road is wide
+lyrics: there's a cooler in the back
+lyrics: Danny's got the tapes, and Kim has got the map
+lyrics: and the gas gauge is on the track
+[section pre]
+bars: 4
+lyrics: Just a dollar, just a song, and the afternoon
+[section chorus]
+bars: 8
+lyrics: Windows down, summer in my hair
+lyrics: nowhere to be and we're almost there
+lyrics: the radio's loud and the sky is wide
+lyrics: windows down, let it ride
+[section verse2]
+bars: 8
+lyrics: Pull off at a roadside stand
+lyrics: buy a peach and split it four
+lyrics: the juice runs down my elbow
+lyrics: and we want a little more
+[section solo]
+bars: 8
+[section bridge]
+bars: 4
+lyrics: Let the sun go down on the edge of the lake
+lyrics: we'll drive right back in the morning
+[section outro]
+bars: 8

@@ -1,0 +1,44 @@
+# ohio river letters: batch W
+id: s0801_ohio_river_letters
+title: Ohio River Letters
+artist: a063_tobias_finch
+year: 1991
+genre: folk
+mood: melancholy, hopeful
+energy: 2
+tod: day
+weather: any
+season: spring
+phase: any
+themes: river, memory, home
+vocal: m
+bpm: 90
+style: modern folk, acoustic guitar, cello, light percussion, earnest male vocal, flowing and wistful, early 1990s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:01
+source: library
+seed: 82225
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Wrote you a letter on the riverboat
+lyrics: Folded it small in my coat
+lyrics: Water was brown and the sky was gray
+lyrics: I wasn't sure what I would say
+[section chorus]
+bars: 8
+lyrics: Ohio river, take my letters
+lyrics: Carry them down, make them better
+lyrics: Say I'm sorry, say I care
+lyrics: Ohio river, take them there
+[section verse2 < verse]
+lyrics: Mailed it from a lock and dam
+lyrics: Wondered if you knew who I am
+lyrics: Now the current wears the stamp away
+lyrics: But I hope the words found you today
+[section solo]
+bars: 20
+[section outro]
+bars: 4

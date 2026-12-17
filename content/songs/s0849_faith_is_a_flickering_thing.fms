@@ -1,0 +1,44 @@
+# faith is a flickering thing: batch X
+id: s0849_faith_is_a_flickering_thing
+title: Faith Is a Flickering Thing
+artist: a096_jade_sorenson
+year: 1992
+genre: alt_rock
+mood: tense, defiant
+energy: 3
+tod: night
+weather: fog
+season: winter
+phase: any
+themes: faith, night
+vocal: f
+bpm: 112
+style: raw alternative rock, scratchy guitar, loud drums, powerful angry female vocal, raw alternative rock, scratchy guitar, loud drums, powerful female vocal, early 1990s, restless
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82273
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I sat on the steps outside the church
+lyrics: Couldn't make it through the door
+lyrics: Told God I was sorry and furious
+lyrics: Asked for something more
+[section chorus]
+bars: 8
+lyrics: Faith is a flickering thing
+lyrics: Like a bulb on a bad wire
+lyrics: Faith is a flickering thing
+lyrics: Still it holds the fire
+[section verse2 < verse]
+lyrics: Doubt is loud and the hymn is slow
+lyrics: The preacher's voice rolls down below
+lyrics: I'm still sitting, I'm still here
+lyrics: Maybe that's a prayer, my dear
+[section solo]
+bars: 36
+[section outro]
+bars: 4

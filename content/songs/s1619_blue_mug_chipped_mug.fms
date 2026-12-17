@@ -1,0 +1,48 @@
+# blue mug, chipped mug: batch B13
+id: s1619_blue_mug_chipped_mug
+title: Blue Mug, Chipped Mug
+artist: a045_lindsey_and_mark_aldridge
+year: 1983
+genre: soft_rock
+mood: tender, hopeful
+energy: 2
+tod: morning
+weather: any
+season: winter
+phase: any
+themes: love, home
+vocal: duet
+source: library
+bpm: 80
+style: early 1980s soft rock duet, acoustic piano, light guitar, easy drums, intertwined male and female vocals, warm cozy morning feel
+seed: 41619
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:48
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Dawn is gray on the window glass
+lyrics: The kettle starts to sing
+lyrics: You take the blue one, I'll take the chipped
+lyrics: It's a little thing
+[section chorus]
+bars: 8
+lyrics: Blue mug, chipped mug
+lyrics: Steam rising slow and warm
+lyrics: Blue mug, chipped mug
+lyrics: That's how I know I'm home
+[section verse2 < verse]
+lyrics: You stir yours twice, I stir mine once
+lyrics: We never say a word
+lyrics: The quiet's full of everything
+lyrics: That's ever yet been heard
+[section bridge]
+bars: 8
+lyrics: Years from now we'll be gray
+lyrics: And still the kettle's on
+lyrics: Blue mug, chipped mug
+lyrics: When the winter light is gone
+[section outro]
+bars: 4

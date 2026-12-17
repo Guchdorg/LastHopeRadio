@@ -1,0 +1,49 @@
+# sorghum time in the hollow: batch B13
+id: s1632_sorghum_time_in_the_hollow
+title: Sorghum Time in the Hollow
+artist: a118_laurel_fork_mountain_band
+year: 1975
+genre: bluegrass
+mood: upbeat, peaceful
+energy: 4
+tod: day
+weather: clear
+season: fall
+phase: any
+themes: family, home, nature
+vocal: group
+source: library
+bpm: 118
+style: 1970s progressive bluegrass, banjo, mandolin, dobro, upright bass, smooth group harmonies, lively but unhurried harvest-day feel
+seed: 41632
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+# est 2:50
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Cane mill turning in the yard
+lyrics: Mule walks round and round
+lyrics: Juice runs gold in the copper pan
+lyrics: Sweet on the autumn ground
+[section chorus]
+bars: 8
+lyrics: It's sorghum time in the hollow
+lyrics: Come and take a taste
+lyrics: It's sorghum time in the hollow
+lyrics: Nothing goes to waste
+[section verse2 < verse]
+lyrics: Granny skims the foam off clean
+lyrics: Kids with sticks in line
+lyrics: Neighbors come with biscuits
+lyrics: And the sorghum tastes divine
+[section solo]
+bars: 20
+[section verse3 < verse]
+lyrics: Fill the jars and seal them tight
+lyrics: For the winter's long cold
+lyrics: Sorghum in the cupboard
+lyrics: Is as good as gold
+[section outro]
+bars: 4

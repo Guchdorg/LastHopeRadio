@@ -1,0 +1,30 @@
+# concession stand stomp: est 2:59
+id: s1139_concession_stand_stomp
+title: Concession Stand Stomp
+artist: a208_the_starlight_drive_in_sound
+year: 1963
+genre: instrumental
+mood: upbeat, defiant
+energy: 5
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: friends, freedom
+vocal: none
+source: library
+bpm: 150
+style: instrumental surf and twang, reverb-drenched electric guitar, driving drums, tremolo, 1960s feel, fast instrumental surf and twang, reverb-drenched electric guitar, driving drums, tremolo picking, 1960s feel, no vocals
+seed: 27640
+form: intro theme theme2 bridge theme outro
+# est 2:59
+
+[section intro]
+bars: 4
+[section theme]
+bars: 32
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

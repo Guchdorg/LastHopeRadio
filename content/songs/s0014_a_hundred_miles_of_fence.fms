@@ -1,0 +1,49 @@
+# a hundred miles of fence: batch A
+id: s0014_a_hundred_miles_of_fence
+title: A Hundred Miles of Fence
+artist: a014_dub_garrison
+year: 1969
+genre: country
+mood: wry, tender
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, nature, humor
+vocal: m
+bpm: 86
+seed: 14199
+source: library
+style: Texas country, easy shuffle rhythm, fiddle, steel guitar, warm drawling male vocal, 1960s honky-tonk warmth
+form: intro verse chorus verse2 chorus fiddle verse3 chorus outro
+# est 2:58
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Granddad strung the first mile with a digger and his pride
+lyrics: my daddy strung the second with a grudge
+lyrics: I've strung another seventy and I'm getting mighty tired
+lyrics: the cows have never known a fence to budge
+[section chorus]
+bars: 8
+lyrics: It's a hundred miles of fence between me and the sky
+lyrics: a hundred miles of wire and a mule that wants to die
+lyrics: if you ever want to know what a man is truly worth
+lyrics: count the posts he's set into the earth
+[section verse2 < verse]
+lyrics: A rattler in the corner, and a storm on the north side
+lyrics: a gate that never closes and a hat that always flies
+lyrics: I've mended every break in it from sundown into dawn
+lyrics: and next week it'll all be broken, and I'll go right back on
+[section fiddle]
+bars: 8
+[section verse3 < verse]
+lyrics: Now my boy don't want the ranch, he wants a desk and a tie
+lyrics: and I can't say I blame him for the way the hours go
+lyrics: but when I'm in the ground, boy, string one more by the road
+lyrics: and tell the wind that Granddad's down below
+[section outro]
+bars: 4

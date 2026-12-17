@@ -1,0 +1,47 @@
+# boiler pressure: batch Q
+id: s0562_boiler_pressure
+title: Boiler Pressure
+artist: a126_the_parallel_aunts
+year: 1982
+genre: new_wave
+mood: wry, tense
+energy: 4
+tod: day
+weather: cold
+season: winter
+phase: any
+themes: work, humor, small_town
+vocal: group
+bpm: 138
+seed: 43951
+source: library
+style: quirky new wave, jerky guitar, wobbly keyboards, tight drums, nasal male group vocals, nervous energy, early 80s production
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 16
+lyrics: Needle on the gauge is creeping past the red
+lyrics: Janitor is whistling and the radiators knock
+lyrics: Teacher's got her coat on in the back of class
+lyrics: Third-grade science project, it's a ticking clock
+[section chorus]
+bars: 16
+lyrics: Boiler pressure, boiler pressure
+lyrics: Hear it hiss, it's rising fast
+lyrics: Boiler pressure, boiler pressure
+lyrics: Everybody's looking past
+[section verse2]
+bars: 16
+lyrics: Basement full of pipes and a man with a wrench
+lyrics: Down there since dawn, he's talking to the steam
+lyrics: School is going cold and then it's burning like a trench
+lyrics: All the kids are cheering, it's a kind of a dream
+[section bridge]
+bars: 8
+lyrics: Tick, tick, tick, the dial is up
+lyrics: Tick, tick, tick, give it a cup
+[section outro]
+bars: 8

@@ -1,0 +1,58 @@
+# tractor pull queen: batch N song
+# est 3:00
+id: s0412_tractor_pull_queen
+title: Tractor Pull Queen
+artist: a011_sue_ellen_overby
+year: 1979
+genre: country
+mood: upbeat, defiant
+energy: 4
+tod: day
+weather: any
+season: summer
+phase: any
+themes: humor, small_town, work
+vocal: f
+source: library
+bpm: 144
+style: country-rock twang, driving telecaster, fiddle, pedal steel, bouncing bass, spunky female vocal, 1970s
+seed: 41204
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 20
+lyrics: They said no girl could drive a pull,
+lyrics: they said it to my face
+lyrics: Daddy's old red Farmall, boys,
+lyrics: it just won't leave this place
+lyrics: I hitched the sled and I let the clutch out slow as a prayer
+lyrics: and the crowd went quiet as the sled went through the air
+[section chorus]
+bars: 8
+lyrics: Hey, hey, tractor pull queen, the dust is flying high
+lyrics: hey, hey, tractor pull queen, got a hundred feet to fly
+lyrics: there's a trophy and a ribbon and a crown made out of tin
+lyrics: hey, hey, tractor pull queen, and I came here to win
+[section verse2]
+bars: 20
+lyrics: Hank Dobbins pulled a hundred twenty feet and he was proud
+lyrics: I pulled a hundred thirty,
+lyrics: and the grandstand roared out loud
+lyrics: he took his cap off, shook my hand,
+lyrics: and said I'd earned my place
+lyrics: then he went off and bought me lemonade
+lyrics: with the grin still on his face
+[section solo]
+bars: 16
+[section verse3]
+bars: 20
+lyrics: Now I got a shelf of ribbons and a dent in the old fender
+lyrics: and the boys who laughed at me
+lyrics: are the ones who still remember
+lyrics: if you see me at the county fair come out and say hello
+lyrics: I'll be the one on the red Farmall
+lyrics: with the engine running slow
+[section outro]
+bars: 4

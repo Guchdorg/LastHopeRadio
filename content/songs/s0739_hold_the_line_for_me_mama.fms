@@ -1,0 +1,50 @@
+id: s0739_hold_the_line_for_me_mama
+title: Hold the Line for Me, Mama
+artist: a084_toni_rae_pickett
+year: 1990
+genre: soul_rnb
+mood: tender, hopeful
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: family, love
+vocal: f
+bpm: 84
+style: contemporary rhythm and blues, synth bass, programmed beat, smooth emotional female vocal, early 90s production, slow jam, warm and sincere
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:03
+source: library
+seed: 81903
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Sunday night, a quarter and a pay phone
+lyrics: three hundred miles from the house I call home
+lyrics: I hear her say hello, the kettle low
+lyrics: and I'm a little girl again, years ago
+lyrics: coins drop in, and the minutes tick
+lyrics: she says, you sound tired, are you sick
+[section chorus]
+bars: 8
+lyrics: Hold the line for me, Mama, don't hang up yet
+lyrics: hold the line for me, Mama, I'm almost there
+lyrics: a thousand things to say, I won't forget
+lyrics: hold the line for me, Mama, I'm right here
+[section verse2 < verse]
+lyrics: She asks if I'm eating, I say I am
+lyrics: asks if I'm warm enough, I say yes, ma'am
+lyrics: she keeps every letter in a tin
+lyrics: and the static starts to win
+lyrics: I press the receiver close to my ear
+lyrics: just to hear her breathing, still right here
+[section bridge]
+bars: 8
+lyrics: Miles can't make a mother's voice go quiet
+lyrics: love is a long cord, and it's strong
+[section outro]
+bars: 4
+

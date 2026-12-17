@@ -1,0 +1,50 @@
+# slow dancing in the feed store: est 3:20
+id: s1105_slow_dancing_in_the_feed_store
+title: Slow Dancing in the Feed Store
+artist: a159_lyle_stamper
+year: 1976
+genre: country
+mood: tender, wry
+energy: 2
+tod: night
+weather: clear
+season: winter
+phase: any
+themes: love, small_town
+vocal: m
+source: library
+bpm: 72
+style: countrypolitan, string section, piano, finger-snap rhythm, smooth crooning male vocal, smooth 1970s countrypolitan ballad, lush strings, soft piano, finger snaps, velvet crooning vocal
+seed: 24020
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 3:20
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: They pushed the sacks of corn against the wall
+lyrics: Hung a paper moon where the feed prices fall
+lyrics: The jukebox was a radio and a prayer
+lyrics: And I found you there, by the salt lick chair
+[section chorus]
+bars: 8
+lyrics: Slow dancing in the feed store tonight
+lyrics: Chaff in your hair and a candle for light
+lyrics: Boots on the sawdust, nothing to prove
+lyrics: Slow dancing in the feed store with you
+[section verse2 < verse]
+lyrics: The banker came in and he left his hat
+lyrics: The preacher took notice and said nothing to that
+lyrics: We turned like a wagon wheel under the beams
+lyrics: Folks said it was the finest of small-town dreams
+[section bridge]
+bars: 8
+lyrics: When the sacks come down and the dance is done
+lyrics: I'll still remember the way you spun
+lyrics: Under a bulb on a wire, by the door
+lyrics: Feed store floor, and I wanted more
+[section solo]
+bars: 4
+[section outro]
+bars: 4

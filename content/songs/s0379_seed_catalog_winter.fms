@@ -1,0 +1,48 @@
+# seed catalog winter: est 2:52
+id: s0379_seed_catalog_winter
+title: Seed Catalog Winter
+artist: a055_wren_ashby
+year: 1974
+genre: folk
+mood: hopeful, tender
+energy: 2
+tod: evening, night
+weather: snow
+season: winter
+phase: any
+themes: home, hope, nature
+vocal: f
+source: library
+bpm: 100
+style: acoustic folk, nylon guitar, soft fiddle, delicate female vocal, minimal percussion, early 1970s, fingerpicked and intimate, gently rolling
+seed: 37910
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Snow is up to the sill and the wood is stacked in rows
+lyrics: and I'm marking up the pages with a pencil nub and a doze
+lyrics: Brandywine tomatoes, Kentucky Wonder beans
+lyrics: sweet corn I'll plant in May and a row of black-eyed queens
+[section chorus]
+bars: 8
+lyrics: The catalog's a promise on the coldest night of the year
+lyrics: Green and growing pictures where the white is everywhere
+lyrics: I fold the corner down on every page of hope
+lyrics: The snow can pile up higher, I've got my pencil and a prayer
+[section verse2 < verse]
+lyrics: Daddy used to read it out like scripture to the fire
+lyrics: Mama said we'd have a garden big enough to feed the choir
+lyrics: now I'm the one who tallies up the packets in a tin
+lyrics: and I save the best for later, for the day the thaw sets in
+[section solo]
+bars: 16
+[section verse3 < verse]
+lyrics: There's a squash the size of a baby, a cucumber so long
+lyrics: no photograph is honest but I love it all the same
+lyrics: and I fall asleep with sunflowers growing up inside my song
+lyrics: waiting for the robins to call the springtime by name
+[section outro]
+bars: 4

@@ -1,0 +1,49 @@
+# lantern in the hollow: batch A
+id: s0034_lantern_in_the_hollow
+title: Lantern in the Hollow
+artist: a120_clinch_river_quartet
+year: 1969
+genre: bluegrass
+mood: hopeful, peaceful
+energy: 3
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: faith, hope, night
+vocal: group
+bpm: 88
+seed: 34545
+source: library
+style: bluegrass gospel, tight four-part a cappella style harmonies, light banjo, acoustic guitar, upright bass, 1960s, reverent and warm
+form: intro verse chorus verse2 chorus banjo verse3 chorus outro
+# est 2:54
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: When the road ahead is covered by the darkness of the hill
+lyrics: and the wind is in the pines and I'm not sure of the way
+lyrics: there's a lantern in the hollow, and it's shining on the way
+lyrics: and I'm following the little light
+[section chorus]
+bars: 8
+lyrics: Lantern in the hollow, burning bright and slow
+lyrics: lantern in the hollow, show me where to go
+lyrics: every soul that's weary, every heart that's long
+lyrics: lantern in the hollow, sing a song
+[section verse2 < verse]
+lyrics: My mother lit it every night when I was just a boy
+lyrics: and set it on the sill for any traveler who came
+lyrics: she said somebody's out there who is looking for a home
+lyrics: and a light is just a kindness with no name
+[section banjo]
+bars: 8
+[section verse3 < verse]
+lyrics: Now I'm walking down that path with a lantern in my hand
+lyrics: I've lit it for the stranger and I've lit it for the friend
+lyrics: a hundred little windows on the hillsides tonight
+lyrics: and the darkness can't prevail, and it won't end
+[section outro]
+bars: 4

@@ -1,0 +1,47 @@
+# still holding the same hand: est 3:00
+id: s0304_still_holding_the_same_hand
+title: Still Holding the Same Hand
+artist: a105_tommy_rourke
+year: 1988
+genre: heartland_rock
+mood: tender, hopeful
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, memory
+vocal: m
+source: library
+bpm: 112
+style: earnest heartland rock, acoustic and electric guitars, piano, steady drums, urgent male vocal, late 1980s heartland rock, rolling piano, ringing guitar, steady backbeat, warm bass, weathered male vocal, big sing-along chorus, warm and earnest
+seed: 11359
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: I saw them at the diner, eighty if they're a day
+lyrics: He cut her pie in quarters, slid her half away
+lyrics: She took his hand across the table, the way you do
+lyrics: And I thought that's all I want, just that, and you
+[section chorus]
+bars: 8
+lyrics: Still holding the same hand
+lyrics: After all the miles and all the land
+lyrics: Still holding the same hand
+lyrics: That's the thing I understand
+[section verse2 < verse]
+lyrics: I think about the lean years, and the bad years too
+lyrics: And the funeral that she held him through
+lyrics: The babies and the grandbabies and the swing in the sun
+lyrics: Fifty years of holding, and they're not done
+[section bridge]
+bars: 8
+lyrics: If I get that far, I'll be a lucky man
+lyrics: Still holding the same hand
+[section intro]
+bars: 8
+[section solo]
+bars: 20
+[section outro]
+bars: 8

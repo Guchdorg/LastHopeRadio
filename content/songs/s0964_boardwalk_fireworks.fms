@@ -1,0 +1,44 @@
+# boardwalk fireworks: batch AA
+id: s0964_boardwalk_fireworks
+title: Boardwalk Fireworks
+artist: a180_kyle_brandon
+year: 1991
+genre: pop80s
+mood: upbeat, hopeful
+energy: 4
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: night, love, freedom
+vocal: m
+bpm: 120
+style: teen-idol pop, glossy synth pads, drum machine, sparkling guitar riff, smooth male vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:56
+source: library
+seed: 82388
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Salt air and a cotton candy hand
+lyrics: Fireworks over the water stand
+lyrics: You lean close for the finale glow
+lyrics: I whisper something low
+[section chorus]
+bars: 8
+lyrics: Boardwalk fireworks, light up the sky
+lyrics: Boardwalk fireworks, you and I
+lyrics: Every spark is a promise to keep
+lyrics: Boardwalk fireworks, don't sleep
+[section verse2 < verse]
+lyrics: The crowd goes oh and the kids go wow
+lyrics: Your hair catches the colors now
+lyrics: A hundred bangs and a final boom
+lyrics: Summer fills the room
+[section solo]
+bars: 40
+[section outro]
+bars: 4

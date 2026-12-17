@@ -1,0 +1,44 @@
+# closet recording: batch B02
+id: s1159_closet_recording
+title: Closet Recording
+artist: a177_fern_hollis
+year: 1991
+genre: folk
+mood: tender, peaceful
+energy: 1
+tod: night
+weather: any
+season: winter
+phase: any
+themes: night, home, love
+vocal: f
+source: library
+bpm: 70
+style: intimate indie folk, soft acoustic guitar, cello, breathy female vocal, quiet bedroom production, hushed and close, early 90s
+seed: 96113
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:58
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Coats around me like a choir
+lyrics: Door pulled shut with a string
+lyrics: I sing so no one hears me
+lyrics: And that's the softest thing
+[section chorus]
+bars: 8
+lyrics: Record me in the closet
+lyrics: Where the quiet's thick as wool
+lyrics: Every word I whisper
+lyrics: Is the only true one, full
+[section verse2 < verse]
+lyrics: Cassette is turning slowly
+lyrics: Red light on the deck
+lyrics: I leave in all the breathing
+lyrics: And the small mistakes I'll keep
+[section solo]
+bars: 4
+[section outro]
+bars: 4

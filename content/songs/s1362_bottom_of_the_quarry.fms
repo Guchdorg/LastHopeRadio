@@ -1,0 +1,43 @@
+# bottom of the quarry: est 2:51
+id: s1362_bottom_of_the_quarry
+title: Bottom of the Quarry
+artist: a026_johnny_vandergriff
+year: 1974
+genre: classic_rock
+mood: tense, defiant
+energy: 4
+tod: night
+weather: any
+season: summer
+phase: any
+themes: night, nature, friends
+vocal: m
+source: library
+bpm: 112
+style: blues-based hard rock, fuzzy guitar riffs, thumping bass, big drums, wailing male vocal, blues-based hard rock, fuzzy riffs, thumping bass, big drums, wild male vocal, 1970s
+seed: 40836
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: We climbed the fence when the moon was thin
+lyrics: Cold green water and a rope to swing
+lyrics: Somebody dared and somebody fell
+lyrics: Laughing so loud that they heard in hell
+[section chorus]
+bars: 8
+lyrics: Bottom of the quarry, bottom of the night
+lyrics: Black water under the pale moonlight
+lyrics: Jump and don't think, just fall
+lyrics: Bottom of the quarry, we've got it all
+[section verse2 < verse]
+lyrics: Years go by and the gate is chained
+lyrics: But I can feel it in my veins
+lyrics: That first cold shock and the stars above
+lyrics: Is the closest I've come to love
+[section solo]
+bars: 32
+[section outro]
+bars: 4

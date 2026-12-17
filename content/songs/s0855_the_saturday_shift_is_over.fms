@@ -1,0 +1,44 @@
+# the saturday shift is over: batch X
+id: s0855_the_saturday_shift_is_over
+title: The Saturday Shift Is Over
+artist: a103_jack_loomis_and_the_night_shift
+year: 1986
+genre: heartland_rock
+mood: upbeat, defiant
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: work, friends
+vocal: group
+bpm: 130
+style: bar-band heartland rock, saxophone, bright guitar, driving drums, gruff male lead, bar-band heartland rock, saxophone, bright guitar, driving drums, gruff male lead, mid 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:57
+source: library
+seed: 82279
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Punch the clock and the whistle blows
+lyrics: Grease on my hands, a fresh clean shirt
+lyrics: Pay in my pocket, the night is mine
+lyrics: Neon down on Main Street shines
+[section chorus]
+bars: 8
+lyrics: The Saturday shift is over
+lyrics: Let the weekend begin
+lyrics: The Saturday shift is over
+lyrics: Come on, let me in
+[section verse2 < verse]
+lyrics: Buddies in the parking lot
+lyrics: Radio's on and the beer is hot
+lyrics: Sweetheart's waiting at the diner light
+lyrics: We're gonna dance all night
+[section solo]
+bars: 48
+[section outro]
+bars: 4

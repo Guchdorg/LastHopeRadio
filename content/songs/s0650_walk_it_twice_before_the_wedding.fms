@@ -1,0 +1,57 @@
+id: s0650_walk_it_twice_before_the_wedding
+title: Walk It Twice Before the Wedding
+artist: a051_maple_street_social
+year: 1991
+genre: soft_rock
+mood: upbeat, tender
+energy: 3
+tod: day
+weather: any
+season: spring
+phase: any
+themes: love, family, friends
+vocal: group
+source: library
+bpm: 112
+seed: 60026
+style: bright soft rock, acoustic guitar, piano, light percussion, warm group harmonies, early 1990s, sunny and sing-along
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Your cousin's got the camera
+lyrics: and your mother's got the veil
+lyrics: The church is full of tulips
+lyrics: and the organ's warming up
+lyrics: Your brother's lost the ring box
+lyrics: and the best man's looking pale
+lyrics: But you're laughing at the chaos
+lyrics: like it's brimming over a cup
+[section chorus]
+bars: 12
+lyrics: It is just a practice
+lyrics: a walk-through, a start
+lyrics: Practice makes us better
+lyrics: so we'll do it all together
+lyrics: Walk it slow and walk it twice
+lyrics: Walk it twice before the wedding
+lyrics: and it feels just right
+[section verse2 < verse]
+lyrics: We stand up at the front
+lyrics: and we say it with a grin
+lyrics: The preacher reads the line
+lyrics: and we get it a little wrong
+lyrics: Nobody's getting nervous
+lyrics: we have lots of time to begin
+lyrics: And a lifetime to learn to sing the song
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Tomorrow's the real thing
+lyrics: But today we'll sing
+[section outro]
+bars: 4

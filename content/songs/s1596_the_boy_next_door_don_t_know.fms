@@ -1,0 +1,44 @@
+# the boy next door don't know: batch B12
+id: s1596_the_boy_next_door_don_t_know
+title: The Boy Next Door Don't Know
+artist: a184_the_honeywell_sisters
+year: 1967
+genre: soul_rnb
+mood: tender, wry
+energy: 3
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: love, humor, small_town
+vocal: group
+source: library
+bpm: 118
+style: 1960s girl-group soul, tambourine, handclaps, bright horns, sweet female harmonies, bouncy and sweet
+seed: 38864
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:42
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: He mows the lawn at half past four
+lyrics: Shirt off, whistling a tune
+lyrics: I water roses by the fence
+lyrics: And he never looks my way
+[section chorus]
+bars: 8
+lyrics: The boy next door don't know
+lyrics: He don't know, oh no
+lyrics: I wave and I wave
+lyrics: But he never knows
+[section verse2 < verse]
+lyrics: My sister said just tell him
+lyrics: I said I'd rather faint
+lyrics: So I trip over the garden hose
+lyrics: And now he's running over
+[section solo]
+bars: 32
+[section outro]
+bars: 4

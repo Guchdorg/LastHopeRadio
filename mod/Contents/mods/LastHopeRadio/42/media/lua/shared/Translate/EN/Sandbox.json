@@ -1,0 +1,23 @@
+{
+    "Sandbox_LastHopeRadio": "Last Hope Radio",
+    "Sandbox_LastHopeRadio_Frequency": "Frequency (MHz)",
+    "Sandbox_LastHopeRadio_Frequency_tooltip": "The FM frequency the station broadcasts on, in MHz (88.0 to 108.0). Takes effect for new games; an existing save keeps the frequency it was created with.",
+    "Sandbox_LastHopeRadio_TalkAmount": "Talk amount",
+    "Sandbox_LastHopeRadio_TalkAmount_tooltip": "How often the DJ talks between songs.",
+    "Sandbox_LastHopeRadio_TalkAmount_option1": "Less",
+    "Sandbox_LastHopeRadio_TalkAmount_option2": "Normal",
+    "Sandbox_LastHopeRadio_TalkAmount_option3": "More",
+    "Sandbox_LastHopeRadio_OvernightMode": "Overnight mode",
+    "Sandbox_LastHopeRadio_OvernightMode_tooltip": "What the station does while the DJ sleeps: automated music, dead air (static), or a mix of both.",
+    "Sandbox_LastHopeRadio_OvernightMode_option1": "Automation",
+    "Sandbox_LastHopeRadio_OvernightMode_option2": "Dead air",
+    "Sandbox_LastHopeRadio_OvernightMode_option3": "Mix",
+    "Sandbox_LastHopeRadio_SubtitleColor": "Subtitle color",
+    "Sandbox_LastHopeRadio_SubtitleColor_tooltip": "Color of the on-screen text for DJ speech and lyrics.",
+    "Sandbox_LastHopeRadio_SubtitleColor_option1": "White",
+    "Sandbox_LastHopeRadio_SubtitleColor_option2": "Amber",
+    "Sandbox_LastHopeRadio_DuckGameMusic": "Duck game music",
+    "Sandbox_LastHopeRadio_DuckGameMusic_tooltip": "Fades the game's own soundtrack down while you can hear the station, and back up afterwards. Client-side; does not change your saved music volume.",
+    "Sandbox_LastHopeRadio_Debug": "Debug logging and hotkeys",
+    "Sandbox_LastHopeRadio_Debug_tooltip": "Writes [LHR] lines to the console log and enables Shift+F7 (status) and Shift+F9 (skip)."
+}

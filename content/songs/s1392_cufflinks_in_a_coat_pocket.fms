@@ -1,0 +1,43 @@
+# cufflinks in a coat pocket: est 3:25
+id: s1392_cufflinks_in_a_coat_pocket
+title: Cufflinks in a Coat Pocket
+artist: a205_mavis_dupont
+year: 1962
+genre: jazz_lounge
+mood: tender, wry
+energy: 2
+tod: night
+weather: any
+season: winter
+phase: any
+themes: love, memory, night
+vocal: f
+source: library
+bpm: 70
+style: smoky lounge jazz, upright bass, brushed drums, muted trumpet, piano, smoky female torch vocal, smoky lounge jazz, upright bass, brushed drums, muted trumpet, piano, warm female vocal, 1960s
+seed: 51434
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Found your cufflinks in my coat
+lyrics: Tiny silver, a little note
+lyrics: They've been there since last December
+lyrics: A small piece of what I remember
+[section chorus]
+bars: 8
+lyrics: Cufflinks in a coat pocket
+lyrics: Hold them up to the light
+lyrics: Cufflinks in a coat pocket
+lyrics: That's all I have tonight
+[section verse2 < verse]
+lyrics: Piano plays a slow, soft song
+lyrics: The bartender hums along
+lyrics: I close my hand and make a wish
+lyrics: For a quiet moment, and a dish
+[section solo]
+bars: 12
+[section outro]
+bars: 4

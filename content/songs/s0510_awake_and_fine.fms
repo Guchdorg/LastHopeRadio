@@ -1,0 +1,50 @@
+# awake and fine: est 3:02 (183s)
+id: s0510_awake_and_fine
+title: Awake and Fine
+artist: a043_paul_delacroix
+year: 1978
+genre: soft_rock
+mood: peaceful, wry
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, home, humor
+vocal: m
+source: library
+bpm: 84
+style: mellow soft rock, warm electric piano, soft saxophone, brushed drums, smooth male tenor vocal, easy late-night groove, 1970s
+seed: 49912
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: It's half past three and the house is making sounds
+lyrics: The pipes say hello, and the old floor creaks around
+lyrics: I used to call it trouble, now I call it company
+lyrics: Just me and the refrigerator humming harmony
+[section chorus]
+bars: 8
+lyrics: I'm awake and I'm fine
+lyrics: Got the whole slow night to call mine
+lyrics: Nothing to chase, nothing to fear
+lyrics: Just the moon on the lawn and the quiet near
+[section verse2]
+bars: 8
+lyrics: I walked out to the yard in my bare feet in the grass
+lyrics: Watched a late jet crossing, a tiny spark of glass
+lyrics: Somebody up there's going somewhere in a hurry
+lyrics: And I'm standing here wondering why I ever worry
+[section solo]
+bars: 8
+[section verse3]
+bars: 8
+lyrics: Morning's coming soon with its list and its demands
+lyrics: But the night's got a softness I can hold in my hands
+lyrics: So I'll sit here a while with the stars on the lawn
+lyrics: Awake and fine, and I'll sleep when it's gone
+[section outro]
+bars: 4

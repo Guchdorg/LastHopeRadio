@@ -1,0 +1,50 @@
+# closet full of coats: est 3:38
+id: s1117_closet_full_of_coats
+title: Closet Full of Coats
+artist: a177_fern_hollis
+year: 1991
+genre: folk
+mood: melancholy, tender
+energy: 1
+tod: night
+weather: snow
+season: winter
+phase: any
+themes: loss, memory, home
+vocal: f
+source: library
+bpm: 66
+style: intimate indie folk, soft acoustic guitar, cello, breathy female vocal, quiet bedroom production, intimate indie folk, soft fingerpicked guitar, cello, breathy female vocal, quiet closet-recorded bedroom production, very sparse
+seed: 39799
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 3:38
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: There's a closet full of coats in the hall
+lyrics: Smells like pipe smoke and the fall
+lyrics: Three sizes too big and one just right
+lyrics: Hanging on hooks in the pale half-light
+[section chorus]
+bars: 8
+lyrics: I keep your coat on the second hook
+lyrics: Where you'd hang it when you came in, took
+lyrics: Your boots off slow and said hello
+lyrics: Closet full of coats, don't go
+[section verse2 < verse]
+lyrics: Snow on the porch and the kettle is low
+lyrics: I put on the grey one and let it go
+lyrics: Pockets with a ticket and a mint
+lyrics: Little things that you meant
+[section bridge]
+bars: 8
+lyrics: Somebody's going to ring the bell
+lyrics: And I'll hang up another, and tell
+lyrics: Them it's been a quiet, patient year
+lyrics: And the second hook is always here
+[section solo]
+bars: 4
+[section outro]
+bars: 4

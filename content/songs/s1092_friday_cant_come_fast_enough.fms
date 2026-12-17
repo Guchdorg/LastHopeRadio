@@ -1,0 +1,50 @@
+# friday cant come fast enough: batch AF tribute acts
+id: s1092_friday_cant_come_fast_enough
+title: Friday Can't Come Fast Enough
+artist: a224_the_pale_umbrellas
+year: 1985
+genre: alt_rock
+mood: upbeat, tender
+energy: 4
+tod: evening
+weather: clear
+season: spring
+phase: any
+themes: love, humor
+vocal: m
+bpm: 140
+style: mid-1980s jangly bouncy indie pop, chorus-drenched guitar, bright melodic bass, brisk drums, lovesick yearning male vocal, 1985
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:58
+source: library
+seed: 7955
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Wrote your name
+lyrics: On my hand
+lyrics: Smudged by noon
+lyrics: Hope it stands
+[section chorus]
+bars: 8
+lyrics: Friday can't come fast enough
+lyrics: Friday, bring her near
+lyrics: Friday can't come fast enough
+lyrics: Friday, come on, hear
+[section verse2 < verse]
+lyrics: Count the hours
+lyrics: Count the days
+lyrics: I'm lost in
+lyrics: Her sweet gaze
+[section solo]
+bars: 48
+[section bridge]
+bars: 8
+lyrics: Bus is late
+lyrics: Shoes are wet
+lyrics: Still I'm fine
+lyrics: Don't forget
+[section outro]
+bars: 4

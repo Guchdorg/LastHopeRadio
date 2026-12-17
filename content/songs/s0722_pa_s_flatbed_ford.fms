@@ -1,0 +1,48 @@
+id: s0722_pa_s_flatbed_ford
+title: Pa's Flatbed Ford
+artist: a116_the_bell_creek_boys
+year: 1962
+genre: bluegrass
+mood: wry, upbeat
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: family, humor
+vocal: group
+bpm: 132
+style: traditional bluegrass, fast banjo, mandolin, fiddle, upright bass, high lonesome tenor lead with harmony, 1960s, driving and joyful
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:55
+source: library
+seed: 81002
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Pa's flatbed Ford has a sag in the seat
+lyrics: and a horn that sounds like a squawking goose
+lyrics: it's hauled the hay and the hogs and the wheat
+lyrics: and a few of us kids, turned loose
+lyrics: the tailgate rattles on every bend
+lyrics: but it's never let us down in the end
+[section chorus]
+bars: 12
+lyrics: Oh, Pa's flatbed Ford, it ain't much to see
+lyrics: rusty and loud, but it's good enough for me
+lyrics: it'll start every morning, come rain or shine
+lyrics: Pa's flatbed Ford, it's yours and mine
+[section verse2 < verse]
+lyrics: He drove me to town the day I wed
+lyrics: ribbons on the mirror, kin in the bed
+lyrics: he said, son, don't you worry none
+lyrics: it's not the truck, it's who you carry home
+lyrics: he wiped his eyes with a greasy sleeve
+lyrics: said it was dust, and I believed
+[section solo]
+bars: 20
+[section outro]
+bars: 8
+

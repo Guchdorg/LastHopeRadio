@@ -1,0 +1,50 @@
+# eleven years of dinner: batch AC
+id: s1034_eleven_years_of_dinner
+title: Eleven Years of Dinner
+artist: a214_rhonda_faye_whitlow
+year: 1990
+genre: country
+mood: wry, defiant
+energy: 3
+tod: evening
+weather: any
+season: winter
+phase: any
+themes: home, work
+vocal: f
+bpm: 96
+style: early 1990s country pop power ballads, piano, swelling strings, glossy guitar, powerful female vocal, steady country-pop groove, piano, steel guitar, building chorus, wounded but strong vocal, 1990s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:50
+source: library
+seed: 68238
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Eleven years of dinner at six
+lyrics: Eleven years of fixing what he breaks
+lyrics: He never once said thank you, not once
+lyrics: Just asked me where I'd put his keys
+[section chorus]
+bars: 8
+lyrics: Eleven years of dinner, and nothing to show
+lyrics: Cold on the table, and I'm ready to go
+lyrics: Heat up your own, wash your own plate
+lyrics: Eleven years too long to wait
+[section verse2 < verse]
+lyrics: I ironed his shirts and I cut the grass
+lyrics: I smiled at his friends and I let it pass
+lyrics: But a woman wears thin like an old winter coat
+lyrics: And tonight I'm buttoning up for a different road
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: There's no slammed door, there's no shout
+lyrics: Just a woman quietly walking out
+lyrics: I fed the dog and left the light
+lyrics: And I walked out into the night
+[section outro]
+bars: 4

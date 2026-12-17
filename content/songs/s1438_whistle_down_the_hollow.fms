@@ -1,0 +1,48 @@
+# whistle down the hollow: batch B09
+id: s1438_whistle_down_the_hollow
+title: Whistle Down the Hollow
+artist: a005_wade_pruitt_and_the_dry_fork_boys
+year: 1971
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: road, work, small_town
+vocal: group
+source: library
+bpm: 132
+style: fast honky-tonk shuffle, 1970s, twangy lead guitar and fiddle breaks
+seed: 79127
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:01
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Whistle down the hollow, here she comes
+lyrics: Coal cars rattling like a box of spoons
+lyrics: My brother waves his hat from the cab
+lyrics: I'll see him Friday, if the pay is soon
+[section chorus]
+bars: 8
+lyrics: Whistle down the hollow, blow it long
+lyrics: Whistle down the hollow, bring him on
+lyrics: Every dog in the county knows the tune
+lyrics: Whistle down the hollow, he's coming home
+[section verse2 < verse]
+lyrics: Mama sets a plate beside the stove
+lyrics: Dishpan steaming and the beans gone soft
+lyrics: Dust on his collar, grin on his face
+lyrics: He'll wash up slow and he'll sing it off
+[section solo]
+bars: 36
+[section bridge]
+bars: 8
+lyrics: Down in the dark he thinks of daylight
+lyrics: Up in the light he thinks of her
+[section outro]
+bars: 8

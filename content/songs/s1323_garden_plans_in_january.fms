@@ -1,0 +1,49 @@
+# garden plans in january: batch B06
+id: s1323_garden_plans_in_january
+title: Garden Plans in January
+artist: a176_ada_and_silas_burkett
+year: 1982
+genre: folk
+mood: hopeful, tender
+energy: 1
+tod: evening
+weather: snow
+season: winter
+phase: any
+themes: home, hope, family
+vocal: duet
+source: library
+bpm: 76
+style: gentle folk duet, fingerpicked guitar, soft fiddle, light percussion, intertwined male and female voices, early 1980s, hushed and warm
+seed: 90128
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:09
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Snow on the fence, ground's gone to stone
+lyrics: We spread seed packets, just us alone
+lyrics: Tomatoes in the window, beans by the door
+lyrics: Drawing little rows on the kitchen floor
+[section chorus]
+bars: 8
+lyrics: January's long but the garden's in my mind
+lyrics: Every seed we saved is a promise left behind
+lyrics: Hold the pencil, honey, draw the row real straight
+lyrics: We'll be digging by the first spring date
+[section verse2 < verse]
+lyrics: The woodstove ticks and the kettle starts to sing
+lyrics: You say we'll plant the sunflowers by the swing
+lyrics: I say the deer will eat the beans again
+lyrics: You say that's fine, we'll plant for them
+[section solo]
+bars: 4
+[section verse3 < verse]
+lyrics: Frost on the glass, the world holds its breath
+lyrics: But every little seed is a bet against death
+lyrics: We fold the paper map into the drawer
+lyrics: Come April, we'll know what ground is for
+[section outro]
+bars: 4

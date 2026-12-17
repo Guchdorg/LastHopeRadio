@@ -1,0 +1,48 @@
+# quilt frame hands: batch B16
+id: s1737_quilt_frame_hands
+title: Quilt Frame Hands
+artist: a062_sally_rudd
+year: 1990
+genre: folk
+mood: tender, hopeful
+energy: 2
+tod: day
+weather: snow
+season: winter
+phase: any
+themes: family, home, friends
+vocal: f
+source: library
+bpm: 92
+style: mountain folk, early 1990s, clawhammer banjo, acoustic guitar, fiddle, strong clear female vocal
+seed: 71448
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:47
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Snow is piling on the kitchen sill
+lyrics: Aunt Ruth threads a needle by the light
+lyrics: Mother sets the frame beside the stove
+lyrics: Neighbors come to piece it by night
+[section chorus]
+bars: 8
+lyrics: Quilt frame hands, quilt frame hands
+lyrics: Stitching up the winter, sewing up the land
+lyrics: Every square is a story told
+lyrics: Every thread is hard to hold
+[section verse2 < verse]
+lyrics: Grandma's apron, worn and gray
+lyrics: Blue from Daddy's Sunday shirt
+lyrics: Gossip passes with the needle
+lyrics: Laughter takes away the hurt
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: When the cold wind starts to blow
+lyrics: Quilts will keep the family warm
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# screen door slam goodbye: batch Z
+id: s0932_screen_door_slam_goodbye
+title: Screen Door Slam Goodbye
+artist: a114_tin_roof_shuffle
+year: 1983
+genre: blues
+mood: wry, defiant
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: love, home, humor
+vocal: group
+bpm: 96
+style: swampy blues, boogie piano, slide guitar, shuffling drums, gruff male lead vocal, slow electric blues shuffle, crying guitar, harmonica, upright bass, gritty male vocal, 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82356
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: She left the way she always did
+lyrics: With a screen door slam goodbye
+lyrics: I know it's coming every time
+lyrics: And I still don't know why
+[section chorus]
+bars: 8
+lyrics: Screen door slam goodbye
+lyrics: The spring just rings again
+lyrics: Screen door slam goodbye
+lyrics: She'll be back by ten
+[section verse2 < verse]
+lyrics: She says she's leaving for good
+lyrics: Packs her bag to the hall
+lyrics: Then she sits on the porch swing
+lyrics: And she waits for my call
+[section solo]
+bars: 24
+[section outro]
+bars: 4

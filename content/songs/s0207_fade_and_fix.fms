@@ -1,0 +1,50 @@
+# fade and fix: est 2:52
+id: s0207_fade_and_fix
+title: Fade and Fix
+artist: a080_curtis_hightower
+year: 1977
+genre: soul_rnb
+mood: upbeat, tender
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, friends, small_town
+vocal: m
+bpm: 100
+style: 1970s Philly-style soul, tight funky rhythm guitar, warm bass groove, horn stabs, light strings, smooth male tenor vocal, finger snaps
+seed: 18424
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Saturday morning, the chairs are all full
+lyrics: Mister Ray with a razor and a story to pull
+lyrics: the radio's playing and the barber pole spins
+lyrics: and a town gets its news with its fades and its grins
+[section chorus]
+bars: 8
+lyrics: Fade and fix, fade and fix
+lyrics: a little off the top and a little off the tricks
+lyrics: you walk in with the weight of the week on your head
+lyrics: you walk out like a king, that's what's said
+[section verse2]
+bars: 8
+lyrics: Little man in the booster seat, scared of the sound
+lyrics: Ray says, hold still, son, I've got you, don't frown
+lyrics: and his father in the corner folds the paper down to watch
+lyrics: the boy in the mirror turn into a man, or almost
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Ain't no church like a barbershop on a Saturday
+lyrics: everybody's confessing and nobody's got to pay
+lyrics: the truth comes out between the buzz and the snip
+lyrics: and the whole street's in on every slip
+[section outro]
+bars: 4

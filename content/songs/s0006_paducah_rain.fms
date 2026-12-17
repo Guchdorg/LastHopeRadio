@@ -1,0 +1,50 @@
+# paducah rain: batch A
+id: s0006_paducah_rain
+title: Paducah Rain
+artist: a006_callie_marsh
+year: 1984
+genre: country
+mood: tender, peaceful
+energy: 2
+tod: evening, night
+weather: rain
+season: any
+phase: any
+themes: love, rain
+vocal: f
+bpm: 72
+seed: 6312
+source: library
+style: smooth country pop ballad, fingerpicked acoustic guitar, pedal steel, gentle strings, sweet clear female vocal, 1980s polished production, soft brushed drums
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:06
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The river road is shining and the wipers keep the time
+lyrics: the radio is humming something slow
+lyrics: I'm driving back to Paducah with your jacket on my lap
+lyrics: and a hundred reasons not to go
+[section chorus]
+bars: 8
+lyrics: It rains in Paducah, rain upon the roof tonight
+lyrics: it rains in Paducah, the porch is getting wet
+lyrics: you kept me from the thunder, you kept me warm and dry
+lyrics: and I'm not done holding onto you yet
+[section verse2 < verse]
+lyrics: We danced inside the garage while the gutters overflowed
+lyrics: you hummed me every song you ever knew
+lyrics: the neighbors watched us laughing from the store
+lyrics: the whole town knew before we both did too
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Some people run from weather, some people stay inside
+lyrics: I'd stand out in the front yard till I'm soaked
+lyrics: if you were standing with me and your hand held out to mine
+lyrics: that's the only kind of weather that I know
+[section outro]
+bars: 4

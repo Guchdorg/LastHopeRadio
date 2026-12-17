@@ -1,0 +1,50 @@
+# grandmother's quilt: batch A
+id: s0019_grandmother_s_quilt
+title: Grandmother's Quilt
+artist: a019_nell_bramlett
+year: 1991
+genre: country
+mood: tender, hopeful
+energy: 2
+tod: evening, night
+weather: cold
+season: winter
+phase: any
+themes: family, memory, home
+vocal: f
+bpm: 62
+seed: 19654
+meter: 3
+source: library
+style: neo-traditional country waltz, acoustic guitar, fiddle, steel guitar, bright earnest female vocal, early 1990s, gentle three-quarter time
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:05
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: A patch from Daddy's work shirt and a square of faded blue
+lyrics: that was Mama's Sunday apron when she married in the spring
+lyrics: a scrap of baby's blanket and a piece of wedding lace
+lyrics: Grandmother stitched our story in the thread
+[section chorus]
+bars: 8
+lyrics: Pull the quilt up to your chin, a hundred years of love
+lyrics: every stitch a little prayer, every square a little hug
+lyrics: when the winter wind is howling and the fire's burning low
+lyrics: there's a quilt to keep you warm, wherever you may go
+[section verse2 < verse]
+lyrics: Grandmother sat by lamplight, and she never missed a stitch
+lyrics: her fingers knew the pattern like a hymn by heart
+lyrics: she said the cold can't reach you when you're loved
+lyrics: and she wrapped us up so tight we couldn't part
+[section solo]
+bars: 8
+[section verse3 < verse]
+lyrics: Now the quilt is on my bed, and my daughter's looking on
+lyrics: she finds a piece of someone she has never even met
+lyrics: I tell her all the stories, every patch has got a name
+lyrics: and I stitch a little corner that is hers
+[section outro]
+bars: 4

@@ -1,0 +1,49 @@
+# parking lot shuffle: batch B11
+id: s1549_parking_lot_shuffle
+title: Parking Lot Shuffle
+artist: a198_lightnin_cleve_harbison
+year: 1983
+genre: blues
+mood: upbeat, wry
+energy: 4
+tod: night
+weather: clear
+season: any
+phase: any
+themes: night, humor, friends
+vocal: m
+bpm: 126
+style: fiery electric blues shuffle, fast guitar, slapping bass, crisp drums, raspy male vocal, 1980s
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:03
+source: library
+seed: 72137
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Band packed up at a quarter to two
+lyrics: Amp in the trunk, ears still ringing
+lyrics: Parking lot lights buzzing blue
+lyrics: Everybody's talking, nobody's gone to bed
+[section chorus]
+bars: 8
+lyrics: Doing the parking lot shuffle
+lyrics: Under the lights, doing the shuffle
+lyrics: Blow the horn, check the tire
+lyrics: Doing the parking lot shuffle
+[section verse2 < verse]
+lyrics: Bartender's wife is giving a ride
+lyrics: Drummer lost his keys inside
+lyrics: Guitar case open, a dollar or two
+lyrics: Somebody's singing something new
+[section verse3 < verse]
+lyrics: Dawn's coming up on the empty street
+lyrics: Sleeping dog sprawled at my feet
+lyrics: One more verse and we call it done
+lyrics: Parking lot shuffle, that was fun
+[section solo]
+bars: 40
+[section outro]
+bars: 4

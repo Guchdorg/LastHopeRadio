@@ -1,0 +1,48 @@
+# hairspray alibi: batch B05
+id: s1290_hairspray_alibi
+title: Hairspray Alibi
+artist: a181_moxie_rae
+year: 1991
+genre: pop80s
+mood: upbeat, wry
+energy: 5
+tod: night
+weather: any
+season: summer
+phase: any
+themes: humor, friends, night
+vocal: f
+source: library
+bpm: 118
+style: pop dance, hip drum machine, bright synth hooks, sassy female vocal, polished late-80s production, four-on-the-floor beat, cheeky and glossy
+seed: 70788
+form: intro verse prechorus chorus verse2 prechorus chorus solo chorus chorus outro
+# est 2:58
+
+[section verse]
+bars: 8
+lyrics: Mirror's got a crowd of cans
+lyrics: Teasing it up high
+lyrics: Mama's yelling from the hall
+lyrics: I'm out the door by nine
+[section prechorus]
+bars: 4
+lyrics: Tell them I'm on my way
+lyrics: Tell them anything
+[section chorus]
+bars: 8
+lyrics: Hairspray alibi
+lyrics: Blame it on the volume
+lyrics: Hairspray alibi
+lyrics: Big hair, big excuse
+[section verse2 < verse]
+lyrics: Boys are at the corner
+lyrics: Leaning on the car
+lyrics: I walk right by, chin up
+lyrics: Like I don't know who they are
+[section intro]
+bars: 4
+[section solo]
+bars: 24
+[section outro]
+bars: 4

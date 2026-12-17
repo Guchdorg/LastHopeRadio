@@ -1,0 +1,57 @@
+# somebody's hiring tomorrow: batch O
+# est 2:52
+id: s0479_somebodys_hiring_tomorrow
+title: Somebody's Hiring Tomorrow
+artist: a079_the_velvet_dials
+year: 1970
+genre: soul_rnb
+mood: hopeful, upbeat
+energy: 3
+tod: morning
+weather: any
+season: any
+phase: any
+themes: work, hope, freedom
+vocal: group
+source: library
+bpm: 100
+seed: 45426
+style: smooth vocal soul, lush strings, mellow guitar, soft drums, silky male group vocals, 1970s, bright and optimistic
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: Walked down the street with a hole in my shoe
+lyrics: Looked in the window at a sign that I knew
+lyrics: Was saying "Help wanted," but not for me
+lyrics: Not for the likes of what I used to be
+
+[section chorus]
+bars: 8
+lyrics: Somebody's hiring tomorrow
+lyrics: Don't you give up, don't you borrow
+lyrics: Trouble from the road ahead
+lyrics: Somebody's hiring tomorrow
+
+[section verse2]
+bars: 8
+lyrics: My daddy told me, son, there's a door
+lyrics: And it opens when you knock a little more
+lyrics: So I'll shine my shoes with a bit of spit
+lyrics: And I'll knock on every door in the city
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: The sun is gonna rise
+lyrics: Over the factory floor
+lyrics: And I'll be standing right there
+lyrics: When they open up the door
+
+[section outro]
+bars: 4

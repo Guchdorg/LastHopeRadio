@@ -1,0 +1,44 @@
+# frost on the quilting frame: batch B06
+id: s1315_frost_on_the_quilting_frame
+title: Frost on the Quilting Frame
+artist: a021_the_calloway_sisters
+year: 1959
+genre: country
+mood: peaceful, tender
+energy: 2
+tod: morning
+weather: cold
+season: winter
+phase: any
+themes: family, home, memory
+vocal: group
+source: library
+bpm: 88
+style: 1950s country harmony trio, acoustic guitar, upright bass, soft brushed snare, three-part female vocals, warm and homespun
+seed: 62114
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Frost on the window and the stove's burning low
+lyrics: Mama set the quilting frame in a row
+lyrics: Needles and thimbles and a pot of hot tea
+lyrics: Three sisters sewing, one for you and me
+[section chorus]
+bars: 8
+lyrics: Stitch by stitch, we're stitching it right
+lyrics: Pieces of old dresses in the morning light
+lyrics: Stitch by stitch, one more row to go
+lyrics: Keeping out the cold and the winter snow
+[section verse2 < verse]
+lyrics: A church-pew blue square, Grandma's lace
+lyrics: Daddy's shirt scrap to fill its place
+lyrics: Every little patch has a story to keep
+lyrics: Warm under the covers when you're sound asleep
+[section solo]
+bars: 16
+[section outro]
+bars: 4

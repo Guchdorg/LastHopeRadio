@@ -1,0 +1,45 @@
+# hot toddy swing: batch Q
+id: s0578_hot_toddy_swing
+title: Hot Toddy Swing
+artist: a134_lucky_ferrante
+year: 1966
+genre: jazz_lounge
+mood: upbeat, wry
+energy: 3
+tod: evening
+weather: cold
+season: winter
+phase: any
+themes: humor, night, friends
+vocal: m
+bpm: 126
+seed: 44079
+source: library
+style: swinging lounge jazz, big band horns, walking bass, snappy drums, suave male vocal, playful and smooth, 1960s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Come in from the cold, take a seat by the bar
+lyrics: Barkeep's got a kettle and a lemon by the jar
+lyrics: Honey and a clove and a little something strong
+lyrics: Warm you to your toes and sing you a song
+[section chorus]
+bars: 16
+lyrics: Hot toddy, hot toddy, swing a little low
+lyrics: Hot toddy, hot toddy, let the cold winds blow
+lyrics: Hot toddy, hot toddy, steam is in my hat
+lyrics: Hot toddy, hot toddy, how about that
+[section verse2]
+bars: 8
+lyrics: Snow is on the sidewalk and the sax is on the stand
+lyrics: The pianist is grinning with a cigar in his hand
+lyrics: Dancers in their overcoats are tapping on the floor
+lyrics: And nobody's thinking about the cold anymore
+[section solo]
+bars: 16
+[section outro]
+bars: 8

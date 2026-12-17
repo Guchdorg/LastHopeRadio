@@ -1,0 +1,55 @@
+# photocopy love letter: batch B11
+id: s1553_photocopy_love_letter
+title: Photocopy Love Letter
+artist: a201_plastic_meridian
+year: 1983
+genre: new_wave
+mood: upbeat, wry
+energy: 5
+tod: day
+weather: any
+season: any
+phase: any
+themes: love, humor, work
+vocal: group
+bpm: 148
+style: jittery new wave pop, angular guitar, buzzing synth, electronic drums, nasal male vocal, early 1980s, nervous and fast
+form: intro verse chorus verse2 chorus bridge solo verse3 chorus outro
+# est 2:49
+source: library
+seed: 72189
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Typed it up on the office machine
+lyrics: Copy, copy, nobody's seen
+lyrics: Folded in thirds and slid on her desk
+lyrics: Hope she doesn't think it's grotesque
+[section chorus]
+bars: 8
+lyrics: Photocopy love letter, copy, copy
+lyrics: Photocopy love letter, nervous and sloppy
+lyrics: Print me twice and print me true
+lyrics: Photocopy love letter, I love you
+[section verse2 < verse]
+lyrics: Boss walks in and I hide the page
+lyrics: Paper jam and a tiny rage
+lyrics: Toner on my sleeve and my nose
+lyrics: Everyone knows, everyone knows
+[section bridge]
+bars: 8
+lyrics: She reads it twice and raises a brow
+lyrics: Says I like your style, meet me now
+lyrics: Copy machine hums a happy tune
+lyrics: Dinner at seven and a moon
+[section verse3 < verse]
+lyrics: Now the whole floor reads my mail
+lyrics: Boss just smiles and sings the tale
+lyrics: She keeps a copy in her purse
+lyrics: That's the lucky kind of curse
+[section solo]
+bars: 40
+[section outro]
+bars: 4

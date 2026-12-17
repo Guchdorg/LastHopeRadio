@@ -1,0 +1,44 @@
+# last light at the grain elevator: batch Y
+id: s0896_last_light_at_the_grain_elevator
+title: Last Light at the Grain Elevator
+artist: a106_bluff_city_drive
+year: 1991
+genre: heartland_rock
+mood: hopeful
+energy: 4
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: small_town, home, hope
+vocal: group
+bpm: 120
+style: melodic heartland rock, jangling guitars, driving bass, big drums, warm group vocals, early 1990s heartland rock, ringing guitars, piano, big drums, warm anthemic group vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:56
+source: library
+seed: 82320
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Tall white tower by the railroad bridge
+lyrics: Last light turning it gold
+lyrics: Whole town gathers for the harvest supper
+lyrics: Even the stray cats are told
+[section chorus]
+bars: 8
+lyrics: Last light on the grain elevator
+lyrics: Glowing over everything we know
+lyrics: Last light on the grain elevator
+lyrics: Shining down on the road home
+[section verse2 < verse]
+lyrics: Trucks are lined up down the street
+lyrics: Dust is dancing in the glow
+lyrics: We've got enough to last the winter
+lyrics: That is all we need to know
+[section solo]
+bars: 40
+[section outro]
+bars: 4

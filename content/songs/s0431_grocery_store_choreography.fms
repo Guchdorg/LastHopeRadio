@@ -1,0 +1,45 @@
+# grocery store choreography: batch N song
+# est 3:00
+id: s0431_grocery_store_choreography
+title: Grocery Store Choreography
+artist: a076_pastel_riot
+year: 1989
+genre: pop80s
+mood: upbeat, wry
+energy: 5
+tod: day
+weather: any
+season: any
+phase: any
+themes: humor, friends, small_town
+vocal: group
+source: library
+bpm: 128
+style: neon late-80s dance-pop, slap bass, punchy synth brass, tight drum machine, shouty playful group vocals, funky guitar scratches
+seed: 43123
+form: intro verse chorus verse2 chorus solo chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 20
+lyrics: Aisle number four, the speaker plays a groove
+lyrics: my cart has got a wheel that wants to move
+lyrics: the stock boy's nodding, the manager can't see
+lyrics: I'm sliding past the cereal, shopping list and me
+[section chorus]
+bars: 8
+lyrics: Grocery store choreography, do the cart, do the freeze
+lyrics: if you see the frozen peas, give it a spin, and a squeeze
+lyrics: grocery store choreography, everybody's in the aisle
+lyrics: we're buying bread and milk with a style
+[section verse2]
+bars: 20
+lyrics: The cashier taps her foot, she's keeping the beat
+lyrics: there's a grandma doing moves that nobody can beat
+lyrics: the bagger starts to clap and the line starts to sway
+lyrics: and the whole store's rocking on a Saturday
+[section solo]
+bars: 16
+[section outro]
+bars: 4

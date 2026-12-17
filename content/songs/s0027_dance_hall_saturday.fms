@@ -1,0 +1,49 @@
+# dance hall saturday: batch A
+id: s0027_dance_hall_saturday
+title: Dance Hall Saturday
+artist: a014_dub_garrison
+year: 1971
+genre: country
+mood: upbeat, tender
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, friends, small_town
+vocal: m
+bpm: 108
+seed: 27432
+source: library
+style: Texas country, driving shuffle rhythm, fiddle, steel guitar, warm drawling male vocal, 1970s dance hall, swing feel
+form: intro verse chorus verse2 chorus fiddle verse3 chorus fiddle chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The sawdust's on the floor and the beer's a dime a glass
+lyrics: the fiddler's got a hundred songs and every one a gas
+lyrics: the old man by the door has been dancing since the war
+lyrics: and he never missed a Saturday or hit the floor
+[section chorus]
+bars: 8
+lyrics: It's dance hall Saturday, grab a partner and spin
+lyrics: it's dance hall Saturday, let the good times in
+lyrics: we've worked all week, and now we're gonna have our say
+lyrics: it's dance hall Saturday, and we're going to dance till day
+[section verse2 < verse]
+lyrics: Sue Ann's got her red dress on and Bobby's looking fine
+lyrics: he's practiced in the barn all week, and counted every line
+lyrics: they take the floor together and the whole place falls away
+lyrics: they twirl on through the midnight like it's yesterday
+[section fiddle]
+bars: 8
+[section verse3 < verse]
+lyrics: The lights are getting dimmer and the band is wearing down
+lyrics: the last song is a waltz that's played for everyone in town
+lyrics: I take my sweetheart's hand and I hold her really close
+lyrics: and I tell her it's the best of all the Saturdays I know
+[section outro]
+bars: 4

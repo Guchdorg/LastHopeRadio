@@ -1,0 +1,64 @@
+# pass the hat down main street: batch O
+# est 2:40
+id: s0490_pass_the_hat_down_main_street
+title: Pass the Hat Down Main Street
+artist: a122_rocky_branch_express
+year: 1989
+genre: bluegrass
+mood: upbeat, hopeful
+energy: 5
+tod: day
+weather: any
+season: any
+phase: any
+themes: friends, small_town, hope
+vocal: group
+source: library
+bpm: 132
+seed: 45437
+style: fast newgrass, banjo, mandolin, fiddle, upright bass, energetic group vocals, 1980s, driving and joyful
+form: intro verse chorus verse2 chorus banjo verse3 chorus bridge chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: Ray's been out of work since the first of the year
+lyrics: His wife's in the hospital, and the bills are here
+lyrics: So the whole town gathered at the courthouse square
+lyrics: With a fiddle and a banjo and a hat to share
+
+[section chorus]
+bars: 8
+lyrics: Pass the hat down Main Street
+lyrics: Pass it, fill it to the brim
+lyrics: Pass the hat down Main Street
+lyrics: Everybody chips in
+
+[section verse2]
+bars: 8
+lyrics: Mr. Henry from the hardware gave a twenty-dollar bill
+lyrics: The widow Jones dropped a quarter in, and gave it with will
+lyrics: Kids came with their pennies from the bottom of a jar
+lyrics: Pass it down the line, now, it's gonna carry far
+
+[section banjo]
+bars: 16
+
+[section bridge]
+bars: 8
+lyrics: It isn't how much that you give
+lyrics: It's the giving that you do
+lyrics: There's no small hat in a town that cares
+lyrics: When the whole town's pulling through
+
+[section outro]
+bars: 4
+
+[section verse3]
+bars: 8
+lyrics: By the time the sun went down the hat was running over
+lyrics: Nine hundred dollars, and a pie, and a four-leaf clover
+lyrics: Ray took off his cap and he could hardly speak
+lyrics: Said "I've never been so rich in the middle of the week"

@@ -1,0 +1,50 @@
+# rain on the tin: batch D song
+# est 2:50
+id: s0135_rain_on_the_tin
+title: Rain on the Tin
+artist: a114_tin_roof_shuffle
+year: 1981
+genre: blues
+mood: peaceful, wry
+energy: 3
+tod: evening, night
+weather: rain
+season: any
+phase: any
+themes: rain, home, night
+vocal: group
+source: library
+bpm: 96
+style: swampy blues, boogie piano, slide guitar, shuffling drums, gruff male lead vocal, laid-back rolling shuffle, early 1980s
+seed: 4308
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rain on the tin, you can hear it start
+lyrics: first a ticking, then a roar that fills the house
+lyrics: I've got a bowl for the drip in the corner
+lyrics: and a bottle and a chair to keep me company
+[section chorus]
+bars: 8
+lyrics: Rain on the tin, rain on the tin
+lyrics: it's a drum I never have to tune
+lyrics: rain on the tin, let it come on in
+lyrics: I'll be dry, and I'll be fine,
+lyrics: and I'll be singing to the moon
+[section verse2]
+bars: 8
+lyrics: Frogs are in the ditch with a hundred-voice choir
+lyrics: the bayou's got a mind to come on in
+lyrics: I'll light the stove, pour some coffee
+lyrics: and let the water do the thinking for a while
+[section solo]
+bars: 16
+[section bridge]
+bars: 4
+lyrics: Nobody's calling, nobody's knocking
+lyrics: the whole world's quiet but the sky
+[section outro]
+bars: 4

@@ -1,0 +1,47 @@
+# terminal nine: batch L
+# est 2:52 (172s, 76 bars)
+id: s0339_terminal_nine
+title: Terminal Nine
+artist: a069_glass_metro
+year: 1985
+genre: pop80s
+mood: melancholy, tense
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: road, night, loss
+vocal: m
+source: library
+bpm: 106
+style: new-romantic synth-pop, cold synthesizers, cascading arpeggios, electronic drums, smooth male vocal, glossy and distant, mid-80s
+seed: 6160
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 16
+[section verse]
+bars: 8
+lyrics: Terminal Nine at the end of the line
+lyrics: Moving walkways carrying the strangers by
+lyrics: Your face in the glass and my face behind
+lyrics: We say it's only a week, but we both know why
+[section chorus]
+bars: 8
+lyrics: Terminal Nine, I'm leaving
+lyrics: Terminal Nine, I'm gone
+lyrics: Neon on the runway and the engines starting up
+lyrics: Terminal Nine, and I'm holding on
+[section verse2]
+bars: 8
+lyrics: Boarding pass in hand and a coat I can't fold
+lyrics: Every announcement says another city's name
+lyrics: I keep looking back for a wave, for a sign
+lyrics: But the crowd is a river, and the river's the same
+[section bridge]
+bars: 4
+lyrics: Turn, turn, the carousel is turning
+lyrics: Turn, turn, and nothing's coming home
+[section outro]
+bars: 16

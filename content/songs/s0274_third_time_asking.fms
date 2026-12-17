@@ -1,0 +1,47 @@
+# third time asking: est 2:57
+id: s0274_third_time_asking
+title: Third Time Asking
+artist: a016_gentry_vance
+year: 1989
+genre: country
+mood: upbeat, tender
+energy: 3
+tod: any
+weather: any
+season: any
+phase: any
+themes: love, humor
+vocal: m
+source: library
+bpm: 108
+style: new country, clean electric guitar, pedal steel, crisp drums, smooth male vocal, 1980s country two-step, bright twangy telecaster, fiddle, steady shuffle drums, warm easygoing male vocal, sing-along chorus
+seed: 10249
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: First time I asked, I was nineteen and scared
+lyrics: Said it to the dashboard, and she knew I cared
+lyrics: She said ask me again when you've got a plan
+lyrics: So I went home and practiced like a fool of a man
+[section chorus]
+bars: 8
+lyrics: Third time asking, and she said yes
+lyrics: Barefoot in the gravel in her Sunday dress
+lyrics: Two times wrong and the third time right
+lyrics: Third time asking, and she held on tight
+[section verse2 < verse]
+lyrics: Second time I asked her at the county fair
+lyrics: Ring in my pocket, Ferris wheel stuck in the air
+lyrics: Got down on one knee on a swinging little seat
+lyrics: She said sit down, you fool, you'll knock us off our feet
+[section bridge]
+bars: 8
+lyrics: Some men get it right on the very first go
+lyrics: I'm not that man, but I'm the one she chose
+[section intro]
+bars: 8
+[section solo]
+bars: 16
+[section outro]
+bars: 8

@@ -1,0 +1,50 @@
+# red blink on the tower: est 2:58 (179s)
+id: s0505_red_blink_on_the_tower
+title: Red Blink on the Tower
+artist: a025_copperhead_mile
+year: 1980
+genre: classic_rock
+mood: tense, defiant
+energy: 4
+tod: night
+weather: clear, fog
+season: any
+phase: any
+themes: night, small_town, road
+vocal: group
+source: library
+bpm: 118
+style: swaggering southern rock, twin lead guitars, organ, pounding drums, raspy male vocal, slow-burning groove, 1970s production
+seed: 49907
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Seven hundred feet of steel on the edge of the county line
+lyrics: One red eye blinking like it's keeping time
+lyrics: Every kid in town knows a story or two
+lyrics: About the man who climbed it on a dare, and what he knew
+[section chorus]
+bars: 8
+lyrics: Red blink on the tower, three seconds on, three off
+lyrics: Red blink on the tower, you can see it from the creek
+lyrics: Whatever's up there talking, it's talking to the stars
+lyrics: Red blink on the tower, and it knows who we are
+[section verse2]
+bars: 8
+lyrics: My brother worked the crew that strung the cable in
+lyrics: Said the wind up top will sing you a hymn
+lyrics: He swore he heard a voice on a bolt in the dark
+lyrics: Reading out the names of folks from Muldraugh to the park
+[section solo]
+bars: 32
+[section verse3]
+bars: 8
+lyrics: I drive home from the bar with the window cracked wide
+lyrics: Watch the blink on the ridge like a pulse in the night
+lyrics: Tell me what's up there, tell me who's on the line
+lyrics: 'Cause the whole dark county's got its eyes on that sign
+[section outro]
+bars: 4

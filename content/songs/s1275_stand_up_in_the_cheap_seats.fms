@@ -1,0 +1,48 @@
+# stand up in the cheap seats: batch B05
+id: s1275_stand_up_in_the_cheap_seats
+title: Stand Up in the Cheap Seats
+artist: a163_dennis_hollister
+year: 1980
+genre: classic_rock
+mood: hopeful, defiant
+energy: 5
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: friends, freedom, night
+vocal: m
+source: library
+bpm: 132
+style: 1970s arena rock, layered electric guitars, soaring male tenor, rolling piano, huge anthemic chorus, stomping drums, late 70s production
+seed: 70233
+form: intro verse prechorus chorus verse2 prechorus chorus solo chorus chorus chorus outro
+# est 2:54
+
+[section verse]
+bars: 8
+lyrics: Ticket stub, a crumpled one
+lyrics: Row at the very top
+lyrics: Can't see the stage from here
+lyrics: But I don't want it to stop
+[section prechorus]
+bars: 4
+lyrics: Hands up
+lyrics: Lights down
+[section chorus]
+bars: 8
+lyrics: Stand up in the cheap seats
+lyrics: Sing it to the sky
+lyrics: Stand up in the cheap seats
+lyrics: Nobody's going home tonight
+[section verse2 < verse]
+lyrics: Strangers sharing lighters
+lyrics: Brothers I never met
+lyrics: We all know every chorus
+lyrics: We haven't learned the words yet
+[section intro]
+bars: 4
+[section solo]
+bars: 24
+[section outro]
+bars: 4

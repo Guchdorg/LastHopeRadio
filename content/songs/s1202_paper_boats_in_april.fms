@@ -1,0 +1,50 @@
+# paper boats in april: batch B03
+id: s1202_paper_boats_in_april
+title: Paper Boats in April
+artist: a168_aubrey_lane
+year: 1980
+genre: soft_rock
+mood: hopeful, tender
+energy: 2
+tod: day
+weather: rain
+season: spring
+phase: any
+themes: hope, memory, rain
+vocal: m
+bpm: 86
+style: 1970s soft rock, fingerpicked guitar, warm electric piano, gentle strings, smooth male vocal, easy rolling beat
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:58
+source: library
+seed: 82406
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Newspaper folded in a gutter stream
+lyrics: Racing past the mailbox and the tree
+lyrics: We ran beside them all the way to the drain
+lyrics: Shouting go on, boats, go be free
+[section chorus]
+bars: 8
+lyrics: Paper boats in April, sailing down the street
+lyrics: Paper boats in April, nothing but wet feet
+lyrics: Let the little rivers carry what they can
+lyrics: Paper boats in April, I'm ten again
+[section verse2 < verse]
+lyrics: Mother called us in for a towel and soup
+lyrics: We pretended not to hear
+lyrics: The water was cold but the sky was wide
+lyrics: And every puddle was an ocean near
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: I'm grown now with a roof of my own
+lyrics: And the rain still sings the same
+lyrics: If you're ever feeling small and lost
+lyrics: Fold a boat, and say my name
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# time and a half: batch B05
+id: s1276_time_and_a_half
+title: Time and a Half
+artist: a167_kerosene_saints
+year: 1973
+genre: classic_rock
+mood: upbeat, wry
+energy: 5
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, humor, friends
+vocal: group
+source: library
+bpm: 138
+style: early 70s boogie rock, fat bass, bluesy guitar, honky-tonk piano, raspy male vocal, shuffling driving drums, rowdy and loose
+seed: 70270
+form: intro verse chorus verse2 chorus solo bridge chorus chorus chorus chorus outro
+# est 3:00
+
+[section verse]
+bars: 8
+lyrics: Punch the clock at five-oh-one
+lyrics: Boots are heavy, work is done
+lyrics: Foreman says see you at six
+lyrics: I got other fish to fix
+[section chorus]
+bars: 8
+lyrics: Time and a half, time and a half
+lyrics: Make the piano laugh
+lyrics: Time and a half, give me a pour
+lyrics: I earned it, and then some more
+[section verse2 < verse]
+lyrics: Wrench in my back pocket
+lyrics: Grease up to my chin
+lyrics: Sally's got a table
+lyrics: Let the good times in
+[section bridge]
+bars: 8
+lyrics: Eight hours for the boss
+lyrics: Four hours for me
+lyrics: The whistle is the starting gun
+lyrics: And the night is free
+[section intro]
+bars: 4
+[section solo]
+bars: 24
+[section outro]
+bars: 4

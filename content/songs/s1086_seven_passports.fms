@@ -1,0 +1,50 @@
+# seven passports: batch AF tribute acts
+id: s1086_seven_passports
+title: Seven Passports
+artist: a222_sapphire_embassy
+year: 1989
+genre: new_wave
+mood: wry, defiant
+energy: 5
+tod: day
+weather: any
+season: spring
+phase: any
+themes: road, freedom
+vocal: m
+bpm: 136
+style: late 1980s British new wave, punchy slap bass, bright synths, angular funky guitar, dramatic male vocal, jet-set energy, 1989
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:56
+source: library
+seed: 7913
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Airport gate
+lyrics: Bags in tow
+lyrics: Names on cards
+lyrics: Where to go
+[section chorus]
+bars: 8
+lyrics: Seven passports, one heart
+lyrics: Seven stamps, I can't stay
+lyrics: Seven passports, one heart
+lyrics: Wheels up, away
+[section verse2 < verse]
+lyrics: Jet lag grin
+lyrics: Cufflinks gleam
+lyrics: Life's a very
+lyrics: Fast moving dream
+[section solo]
+bars: 44
+[section bridge]
+bars: 8
+lyrics: Paris, noon
+lyrics: Rome by tea
+lyrics: Anywhere
+lyrics: Is home for me
+[section outro]
+bars: 4

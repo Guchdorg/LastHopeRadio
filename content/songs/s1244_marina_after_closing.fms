@@ -1,0 +1,44 @@
+# marina after closing: batch B04
+id: s1244_marina_after_closing
+title: Marina After Closing
+artist: a170_moonlit_pines
+year: 1985
+genre: soft_rock
+mood: peaceful, tender
+energy: 2
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: love, night, river
+vocal: group
+source: library
+bpm: 92
+style: mellow harmony pop-rock, acoustic guitars, soft sax, gentle bass, smooth group vocals, yacht-rock polish, warm 80s evening
+seed: 58120
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:08
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Shutters down at the bait and fuel dock
+lyrics: Halyards tapping like a slow clock
+lyrics: We sit on the pier with our shoes in our hands
+lyrics: Lake lights shimmer on the sand
+[section chorus]
+bars: 8
+lyrics: Marina after closing, hold me near
+lyrics: Boats are sleeping, nothing to fear
+lyrics: Marina after closing, stars come out
+lyrics: The quiet water knows what it's about
+[section verse2 < verse]
+lyrics: Radio's low on an old cabin cruiser
+lyrics: Somebody's laundry still on the line
+lyrics: You say you'd stay if the world allowed
+lyrics: I say let's stay, and nobody's around
+[section solo]
+bars: 20
+[section outro]
+bars: 8

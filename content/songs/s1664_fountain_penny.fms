@@ -1,0 +1,50 @@
+# fountain penny: batch B14
+id: s1664_fountain_penny
+title: Fountain Penny
+artist: a074_crystal_avenue
+year: 1989
+genre: pop80s
+mood: hopeful, tender
+energy: 3
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: love, hope, small_town
+vocal: group
+source: library
+bpm: 108
+style: late 1980s polished pop, layered synthesizers, clean guitar, electronic drums, female group vocals, glossy and bright
+seed: 72166
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mall fountain, sparkling blue
+lyrics: Pennies on the floor
+lyrics: I tossed one in for you
+lyrics: And wished for something more
+[section chorus]
+bars: 8
+lyrics: Fountain penny, fountain penny
+lyrics: Make my wish come true
+lyrics: Fountain penny, fountain penny
+lyrics: Bring me back to you
+[section verse2 < verse]
+lyrics: Skylight spills a golden hour
+lyrics: Music floats from a shop
+lyrics: I count my change, I count my chance
+lyrics: And hope the wishes won't stop
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Maybe it's just a coin
+lyrics: Maybe it's just a game
+lyrics: But I believe in little things
+lyrics: And I'll toss it just the same
+[section outro]
+bars: 8

@@ -1,0 +1,51 @@
+# stack the wood high: batch A
+id: s0038_stack_the_wood_high
+title: Stack the Wood High
+artist: a121_ivy_dean_mullins
+year: 1987
+genre: bluegrass
+mood: defiant, hopeful
+energy: 3
+tod: day
+weather: cold
+season: fall, winter
+phase: any
+themes: work, home, nature
+vocal: f
+bpm: 124
+seed: 38989
+source: library
+style: bluegrass, bright banjo, fiddle, mandolin, upright bass, clear high female vocal, late 80s, steady working-song drive
+form: intro verse chorus banjo verse2 chorus fiddle verse3 chorus banjo chorus outro
+# est 3:13
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The leaves are turning loose and the geese are heading south
+lyrics: there's frost upon the pumpkins and a bite upon the breeze
+lyrics: I've got the maul and the wedge and gloves worn thin
+lyrics: and an axe that I can swing with ease
+[section chorus]
+bars: 8
+lyrics: Stack the wood high, stack it to the sky
+lyrics: winter's coming down the mountain, and it won't pass by
+lyrics: stack the wood high, row on tidy row
+lyrics: I'll be warm and I'll be fine when the snow comes down
+[section banjo]
+bars: 12
+[section verse2 < verse]
+lyrics: Granddad said that wood you split will warm you twice
+lyrics: once when you cut it and once when it burns
+lyrics: I've done the cutting and the stacking by the shed
+lyrics: and I'm waiting now for each of winter's turns
+[section fiddle]
+bars: 12
+[section verse3 < verse]
+lyrics: There's a cord for every month and then another for the rain
+lyrics: a pile by the kitchen door in case I'm snowed inside
+lyrics: the neighbors bring a hundred more, that's how we are
+lyrics: there's nothing like a woodpile for your pride
+[section outro]
+bars: 4

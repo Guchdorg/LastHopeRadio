@@ -1,0 +1,58 @@
+id: s0652_postmarked_april
+title: Postmarked April
+artist: a042_sheila_navarro
+year: 1982
+genre: soft_rock
+mood: tender, melancholy
+energy: 2
+tod: evening, night
+weather: any
+season: spring
+phase: any
+themes: love, memory
+vocal: f
+source: library
+bpm: 72
+seed: 60028
+style: smooth soft rock ballad, electric piano, gentle acoustic guitar, light brushed drums, soft female vocal, early 1980s, wistful and intimate
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:33
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: I found it in the drawer
+lyrics: under the stationery pad
+lyrics: A letter from you, never opened, never read
+lyrics: The paper's gone to yellow
+lyrics: and the ink is turning sad
+lyrics: I held it to the lamplight
+lyrics: and I thought of what you said
+[section chorus]
+bars: 8
+lyrics: Postmarked April, postmarked spring
+lyrics: Words that never got to ring
+lyrics: Postmarked April, one more time
+lyrics: You could still say you're mine
+[section verse2 < verse]
+lyrics: I always meant to answer
+lyrics: but my pride was in the way
+lyrics: So I set it down and let the seasons roll
+lyrics: Now I wonder who I was and what
+lyrics: I could have had to say
+lyrics: And I wonder where you are
+lyrics: and how you've grown
+[section solo]
+bars: 4
+[section bridge]
+bars: 8
+lyrics: I'll write you back tonight
+lyrics: on my best paper, blue
+lyrics: I'll tell you it's still
+lyrics: April somewhere in my heart
+lyrics: I'll walk it to the mailbox
+lyrics: when the morning's wet with dew
+lyrics: And whatever comes of it, it is a start
+[section outro]
+bars: 4

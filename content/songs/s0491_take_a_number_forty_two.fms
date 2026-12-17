@@ -1,0 +1,57 @@
+# take a number, forty-two: batch O
+# est 2:40
+id: s0491_take_a_number_forty_two
+title: Take a Number, Forty-Two
+artist: a130_angular_sunday
+year: 1986
+genre: new_wave
+mood: wry, tense
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, humor, small_town
+vocal: group
+source: library
+bpm: 108
+seed: 45438
+style: jangly new wave, bright guitar, bubbling synth, danceable drums, earnest deadpan group vocals, 1980s, quick and nervous, handclap hook
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: Plastic chairs in rows and a clock that doesn't move
+lyrics: A woman at the window who's got nothing left to prove
+lyrics: Take a number, take a number, hold it in your hand
+lyrics: Wait until it's called, and then you'll understand
+
+[section chorus]
+bars: 8
+lyrics: Take a number, forty-two
+lyrics: They're only on thirty-six, it's true
+lyrics: Take a number, forty-two
+lyrics: Hold on tight, it's not for you
+
+[section verse2]
+bars: 8
+lyrics: Fluorescent buzz and a pen on a chain
+lyrics: Forms in triplicate, and I'm filling them in vain
+lyrics: I've got a skill, I've got a past, I've got a hat
+lyrics: They said "We'll call you," and that was that
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: Thirty-seven, thirty-eight
+lyrics: Is it ever gonna be late
+lyrics: Thirty-nine and then the break
+lyrics: Oh, how long can we wait
+
+[section outro]
+bars: 4

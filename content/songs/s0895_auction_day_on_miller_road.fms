@@ -1,0 +1,44 @@
+# auction day on miller road: batch Y
+id: s0895_auction_day_on_miller_road
+title: Auction Day on Miller Road
+artist: a104_corn_belt_revival
+year: 1986
+genre: heartland_rock
+mood: defiant, melancholy
+energy: 4
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: work, family, small_town
+vocal: group
+bpm: 122
+style: roots rock, ringing guitars, organ, fiddle, rolling drums, shouted harmonies, mid-1980s heartland rock, crunchy guitar, organ, steady drums, earnest group vocal, anthemic
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82319
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Trucks along the fence line
+lyrics: Man with a clipboard in the yard
+lyrics: Grandpa's plow is up for bidding
+lyrics: And nobody's holding a card
+[section chorus]
+bars: 8
+lyrics: Auction day on Miller Road
+lyrics: Holding on to what we owe
+lyrics: Auction day on Miller Road
+lyrics: We'll plant again, you know
+[section verse2 < verse]
+lyrics: Neighbors came to stand beside us
+lyrics: Bid us up a little more
+lyrics: Nobody took what wasn't his
+lyrics: Left it for the family door
+[section solo]
+bars: 44
+[section outro]
+bars: 4

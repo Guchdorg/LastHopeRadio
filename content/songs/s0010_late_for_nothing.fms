@@ -1,0 +1,49 @@
+# late for nothing: batch A
+id: s0010_late_for_nothing
+title: Late for Nothing
+artist: a010_ray_don_whitlow
+year: 1982
+genre: country
+mood: wry, peaceful
+energy: 2
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: freedom, road
+vocal: m
+bpm: 82
+seed: 10755
+source: library
+style: outlaw country, gravelly baritone male vocal, twin acoustic guitars, harmonica, laid-back mid-tempo drums, early 1980s dusty feel, unhurried
+form: intro verse chorus verse2 chorus harmonica verse3 chorus outro
+# est 3:07
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I never owned a wristwatch and I never missed a train
+lyrics: I've been on this fence post since Tuesday and it's rained
+lyrics: the foreman wants a reason and the banker wants his due
+lyrics: I told them both I'll get there when the sun comes through
+[section chorus]
+bars: 8
+lyrics: I'm late for nothing, I got nowhere to be
+lyrics: I'm late for nothing, the road is long and free
+lyrics: the clock can tick as loud as it likes
+lyrics: I'm late for nothing, and the day is just fine
+[section verse2 < verse]
+lyrics: My father ran a hardware store and never took a nap
+lyrics: he died at sixty-two with his accounts all tidy and neat
+lyrics: I loved him like a river loves a bridge it never crossed
+lyrics: but I won't spend my life running toward a finish line
+[section harmonica]
+bars: 8
+[section verse3 < verse]
+lyrics: So I'll sit here by the mailbox and watch the cattle graze
+lyrics: and wave to every pickup that goes slowly down the lane
+lyrics: and if you need me, darling, I'll be here, I'll be around
+lyrics: there's nothing in this world that can't stand to wait a day
+[section outro]
+bars: 4

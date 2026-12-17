@@ -1,0 +1,50 @@
+# co-op wall calendar: batch B10
+id: s1478_co_op_wall_calendar
+title: Co-op Wall Calendar
+artist: a023_painted_gate
+year: 1987
+genre: country
+mood: wry, hopeful
+energy: 3
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: work, small_town
+vocal: group
+source: library
+bpm: 118
+style: 1980s country rock, jangly guitars, pedal steel, solid drums, rough male lead with group harmony, easygoing mid-tempo shuffle
+seed: 60966
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:59
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Feed store calendar on the wall
+lyrics: Same red circle since last July
+lyrics: Sale on seed corn, half off salt
+lyrics: Old men arguing about the sky
+[section chorus]
+bars: 8
+lyrics: Turn the page, turn the page
+lyrics: Another month of dust and gold
+lyrics: Turn the page, turn the page
+lyrics: We still got hay to get in
+[section verse2 < verse]
+lyrics: Somebody's cousin sells the fence wire
+lyrics: Somebody's daughter works the till
+lyrics: Coffee's burnt and the talk is free
+lyrics: Nobody leaves till the rain says so
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Pictures of tractors every month
+lyrics: Never once a picture of rain
+lyrics: But we keep on hanging it up
+lyrics: Like the weather might read the page
+[section outro]
+bars: 4

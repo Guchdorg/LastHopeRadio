@@ -1,0 +1,54 @@
+# wish on a blinking plane: est 2:48 (168s)
+id: s0520_wish_on_a_blinking_plane
+title: Wish on a Blinking Plane
+artist: a070_kimi_laurent
+year: 1989
+genre: pop80s
+mood: upbeat, hopeful
+energy: 4
+tod: night, evening
+weather: clear
+season: summer
+phase: any
+themes: night, freedom, love
+vocal: f
+source: library
+bpm: 120
+style: dance pop, bright synths, snappy drums, backing vocals, playful female vocal, breezy and sparkling, late 80s
+seed: 49922
+form: intro verse chorus verse2 chorus solo verse3 chorus bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sitting on the roof of the garage with my best friend Jo
+lyrics: Looking for a star but it's a plane, you know
+lyrics: It's blinking red and white and it's heading somewhere far
+lyrics: Maybe it's a wish, maybe it's a falling star
+[section chorus]
+bars: 8
+lyrics: Make a wish on a blinking plane
+lyrics: Send it up and watch it go
+lyrics: Somebody's heading off to Spain
+lyrics: And they'll never, ever know
+[section verse2]
+bars: 8
+lyrics: Jo wants a boyfriend with a car and a band
+lyrics: I want a ticket and a map in my hand
+lyrics: We don't say what's real, we just say it out loud
+lyrics: And the plane keeps on going over the town
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: Somewhere in seat nine there's a man looking down
+lyrics: Wishing on the lights of our little town
+lyrics: I'm waving with all of my might, and then
+lyrics: The plane tips a wing, or I think it might, again
+[section bridge]
+bars: 4
+lyrics: Passengers are sleeping
+lyrics: Dreaming of arriving
+[section outro]
+bars: 4

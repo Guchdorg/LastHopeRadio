@@ -1,0 +1,44 @@
+# meet me at the landing: batch W
+id: s0824_meet_me_at_the_landing
+title: Meet Me at the Landing
+artist: a147_faith_ann_corley
+year: 1990
+genre: gospel
+mood: hopeful, peaceful
+energy: 3
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: faith, river, hope
+vocal: f
+bpm: 92
+style: contemporary gospel, piano, light synth, soft drums, uplifting female vocal and choir, warm and rising, early 1990s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:08
+source: library
+seed: 82248
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Early morning by the water's edge
+lyrics: Boats are tied to the old wood ledge
+lyrics: Singing softly as the sun comes up
+lyrics: Pour me out a hallelujah cup
+[section chorus]
+bars: 8
+lyrics: Meet me at the landing
+lyrics: Meet me at the shore
+lyrics: Meet me at the landing
+lyrics: Where we sing once more
+[section verse2 < verse]
+lyrics: Hands lifted high to the morning sky
+lyrics: River running gently, floating by
+lyrics: Carry us across, we are not afraid
+lyrics: Meet me at the landing, bright and glad
+[section solo]
+bars: 24
+[section outro]
+bars: 4

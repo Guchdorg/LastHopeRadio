@@ -1,0 +1,44 @@
+# second shift sue: batch W
+id: s0785_second_shift_sue
+title: Second Shift Sue
+artist: a013_marlene_cobb
+year: 1986
+genre: country
+mood: upbeat, wry
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, humor, small_town
+vocal: f
+bpm: 112
+style: polished country pop, glossy electric guitars, piano, big drums, powerful female vocal, bouncy mid-tempo, late 1980s, sassy and bright
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:09
+source: library
+seed: 82209
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sue clocks in at the cannery door
+lyrics: Hairnet on and her boots on the floor
+lyrics: Counts the beans as they roll on by
+lyrics: Hums a tune to the evening sky
+[section chorus]
+bars: 8
+lyrics: Second shift Sue, she runs the line
+lyrics: Second shift Sue, she's doing fine
+lyrics: When the whistle blows and the moon is high
+lyrics: She's home by one with a slice of pie
+[section verse2 < verse]
+lyrics: The foreman says she's a wonder to see
+lyrics: She says it's the coffee and company
+lyrics: Forty cans a minute and a song for each
+lyrics: Peaches in the syrup just out of reach
+[section solo]
+bars: 40
+[section outro]
+bars: 4

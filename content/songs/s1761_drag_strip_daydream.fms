@@ -1,0 +1,30 @@
+# drag strip daydream: batch B16
+id: s1761_drag_strip_daydream
+title: Drag Strip Daydream
+artist: a142_the_reverb_rangers
+year: 1963
+genre: instrumental
+mood: upbeat, defiant
+energy: 5
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: road, freedom, friends
+vocal: none
+source: library
+bpm: 152
+style: 1960s instrumental surf guitar, twangy reverb lead, driving drums, bass, bright and fast, no vocals
+seed: 79739
+form: intro theme theme2 bridge theme outro
+# est 3:16
+
+[section intro]
+bars: 4
+[section theme]
+bars: 36
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

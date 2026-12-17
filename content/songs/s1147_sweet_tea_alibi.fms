@@ -1,0 +1,44 @@
+# sweet tea alibi: batch B02
+id: s1147_sweet_tea_alibi
+title: Sweet Tea Alibi
+artist: a158_cheyenne_mabry
+year: 1992
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: love, humor, small_town
+vocal: f
+source: library
+bpm: 112
+style: early 90s new country, bright acoustic strum, crisp electric lead, fiddle fills, powerful female vocal, sunny and sassy
+seed: 96029
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:51
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Told my mama I was at the church
+lyrics: Told the church I was at the store
+lyrics: Really I was down at the old boat dock
+lyrics: With a jar and a boy next door
+[section chorus]
+bars: 8
+lyrics: Sweet tea alibi, sweet tea alibi
+lyrics: Sugar in the glass and a little white lie
+lyrics: Everybody saw me smiling by the lake
+lyrics: Sweet tea alibi, for goodness sake
+[section verse2 < verse]
+lyrics: Mrs. Alvey saw the truck
+lyrics: She winked and waved goodbye
+lyrics: Said she did the same in sixty-two
+lyrics: With a milkshake alibi
+[section solo]
+bars: 32
+[section outro]
+bars: 4

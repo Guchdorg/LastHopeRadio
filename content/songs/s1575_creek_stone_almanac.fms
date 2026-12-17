@@ -1,0 +1,44 @@
+# creek stone almanac: batch B12
+id: s1575_creek_stone_almanac
+title: Creek Stone Almanac
+artist: a175_two_rivers_ramblers
+year: 1992
+genre: folk
+mood: peaceful, hopeful
+energy: 2
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: nature, home, hope
+vocal: group
+source: library
+bpm: 100
+style: folk, acoustic guitars, mandolin, upright bass, tight group harmonies, early 1990s, unhurried and bright
+seed: 72563
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pick a stone from the shallow bend
+lyrics: Read the ripples and the weather
+lyrics: Old folks say the moss tells time
+lyrics: The creek says what it knows
+[section chorus]
+bars: 8
+lyrics: Creek stone almanac, tell me when
+lyrics: Will the frost let go again
+lyrics: Planting beans and planting hope
+lyrics: Creek stone almanac, I'll cope
+[section verse2 < verse]
+lyrics: Water's low, so the rains are late
+lyrics: Water's high, the corn will drown
+lyrics: I wrote my guesses on the wall
+lyrics: And the creek wrote back in mud
+[section solo]
+bars: 24
+[section outro]
+bars: 4

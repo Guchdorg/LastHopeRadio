@@ -1,0 +1,44 @@
+# auction barn sweetheart: batch B12
+id: s1565_auction_barn_sweetheart
+title: Auction Barn Sweetheart
+artist: a014_dub_garrison
+year: 1970
+genre: country
+mood: upbeat, wry
+energy: 3
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: love, humor, small_town
+vocal: m
+source: library
+bpm: 112
+style: Texas country, shuffle rhythm, fiddle, steel guitar, warm drawling male vocal, 1970s, bouncy two-step
+seed: 93372
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:51
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: She raised her hand on a bay mare
+lyrics: And I raised mine by accident
+lyrics: Now I own a horse I can't ride
+lyrics: And a sweetheart I can't forget
+[section chorus]
+bars: 8
+lyrics: Auction barn sweetheart, going once, going twice
+lyrics: You bid on my heart, never asked the price
+lyrics: Sold to the girl in the big straw hat
+lyrics: Auction barn sweetheart, I'm yours, and that's that
+[section verse2 < verse]
+lyrics: The auctioneer rattled like a cheap tin roof
+lyrics: We bumped the bid up a dollar a bite
+lyrics: She bought the mare, I bought the dance
+lyrics: And we loaded up both before night
+[section solo]
+bars: 32
+[section outro]
+bars: 4

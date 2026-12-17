@@ -1,0 +1,57 @@
+# sandbag summer: batch O
+# est 2:46
+id: s0482_sandbag_summer
+title: Sandbag Summer
+artist: a093_the_third_shift
+year: 1992
+genre: alt_rock
+mood: defiant, tense
+energy: 5
+tod: any
+weather: storm
+season: summer
+phase: any
+themes: river, friends, rebuilding
+vocal: group
+source: library
+bpm: 104
+seed: 45429
+style: grunge-leaning alternative, heavy distorted guitar, thudding drums, gruff group vocals, 1992, loud-quiet dynamics, driving
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: River's got a rumor and it's climbing up the bank
+lyrics: All the guys from high school are in line along the plank
+lyrics: Filling bags with sand, passing hand to hand
+lyrics: Bucket brigade in the dark across the land
+
+[section chorus]
+bars: 8
+lyrics: Sandbag summer, lift it up
+lyrics: Sandbag summer, don't give up
+lyrics: Fifty pounds of everything we've got
+lyrics: Sandbag summer, hold the spot
+
+[section verse2]
+bars: 8
+lyrics: Mrs. Dalton's making sandwiches, the preacher's got a truck
+lyrics: The whole damn town is out here, standing in the muck
+lyrics: Nobody's sleeping, everybody's wet
+lyrics: We're gonna hold this levee, and we're not done yet
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: Quiet before the crest
+lyrics: The river holds its breath
+lyrics: We lean against the levee
+lyrics: And we dare it to come in
+
+[section outro]
+bars: 4

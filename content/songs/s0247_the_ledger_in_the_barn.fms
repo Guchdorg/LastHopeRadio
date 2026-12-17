@@ -1,0 +1,49 @@
+# the ledger in the barn: est 3:06
+id: s0247_the_ledger_in_the_barn
+title: The Ledger in the Barn
+artist: a063_tobias_finch
+year: 1991
+genre: folk
+mood: melancholy, hopeful
+energy: 2
+tod: evening
+weather: any
+season: any
+phase: any
+themes: family, work
+vocal: m
+bpm: 72
+seed: 32857
+source: library
+style: modern folk, acoustic guitar, cello, light percussion, earnest male vocal, early 90s, spare and thoughtful
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:06
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Daddy kept a ledger in a tin box in the barn
+lyrics: Every dollar, every favor, every kind of harm
+lyrics: A column for the fertilizer, a column for the seed
+lyrics: And a column marked in pencil for "a neighbor in need"
+[section chorus]
+bars: 8
+lyrics: The ledger in the barn is not a book of debts
+lyrics: It's a list of every hand that helped, and none forgot
+lyrics: Page by page the years go by, and I read what he wrote
+lyrics: Every line a kindness, every line a note
+[section verse2]
+bars: 8
+lyrics: There's a page for Mister Hollis, who lent a mule one May
+lyrics: And one for Widow Whitmore, whose roof he fixed one day
+lyrics: The debts he never collected, and the ones he never paid
+lyrics: They're all written in his hand, in a careful pencil shade
+[section bridge]
+bars: 8
+lyrics: I thought he kept the books to count what he was owed
+lyrics: But he kept them for his children, so we'd know the road
+lyrics: And now it's mine to carry, and it's heavy and it's light
+lyrics: I'll write the next page down tonight
+[section outro]
+bars: 4

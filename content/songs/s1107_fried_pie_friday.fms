@@ -1,0 +1,50 @@
+# fried pie friday: est 2:55
+id: s1107_fried_pie_friday
+title: Fried Pie Friday
+artist: a154_the_tater_hill_drifters
+year: 1979
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: humor, road, friends
+vocal: group
+source: library
+bpm: 126
+style: country rock, twangy telecaster, pedal steel, rolling drums, rowdy group harmonies, rowdy 1970s country rock, twangy telecaster, pedal steel, rolling drums, shout-along group harmonies
+seed: 19911
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Every Friday at the truck stop on Route Nine
+lyrics: There's a lady in a hairnet with a pie line
+lyrics: Apple, peach, and a coconut cream
+lyrics: Fried in a pan, it's a trucker's dream
+[section chorus]
+bars: 8
+lyrics: Fried pie Friday, hey hey hey
+lyrics: Take a bite and go on your way
+lyrics: Powdered sugar on the dashboard seat
+lyrics: Fried pie Friday can't be beat
+[section verse2 < verse]
+lyrics: Big Earl ordered six and he ate every crumb
+lyrics: Said honey, I'm happy and I'm kinda numb
+lyrics: We sang along with the radio there
+lyrics: With grease on our fingers and sugar in our hair
+[section bridge]
+bars: 8
+lyrics: Now somebody's gonna say it's bad for you
+lyrics: Well, so is the weather and so is the blue
+lyrics: But if I'm gonna go, I'll go with a smile
+lyrics: And one more pie for the road, a mile
+[section solo]
+bars: 36
+[section outro]
+bars: 4

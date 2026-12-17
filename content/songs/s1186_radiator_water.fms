@@ -1,0 +1,50 @@
+# radiator water: batch B03
+id: s1186_radiator_water
+title: Radiator Water
+artist: a154_the_tater_hill_drifters
+year: 1979
+genre: country
+mood: upbeat, defiant
+energy: 4
+tod: night
+weather: hot
+season: summer
+phase: any
+themes: road, humor, friends
+vocal: group
+bpm: 128
+style: 1970s country rock, twangy telecaster, pedal steel, rolling drums, rowdy group harmonies, shout-along chorus
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 3:00
+source: library
+seed: 37937
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Needle hit the red by the feed store sign
+lyrics: Steam come off the hood like a kettle on the stove
+lyrics: Four of us, a cooler and a bad idea
+lyrics: Fifty miles of nothing and a heat that won't go
+[section chorus]
+bars: 8
+lyrics: Radiator water, pour it slow
+lyrics: Hot as a skillet, off we go
+lyrics: Radiator water, steam and all
+lyrics: We ain't stopping till the cows come home
+[section verse2 < verse]
+lyrics: Bobby found a bucket in the ditch by the mill
+lyrics: Cleo filled it up at the creek by the bridge
+lyrics: Truck wheezed back to life with a cough and a clank
+lyrics: We cheered like we'd just won the county fair
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Moon came up over the tobacco barn
+lyrics: Cooler's down to one warm root beer
+lyrics: Splitting it four ways, laughing in the dark
+lyrics: Best flat tire of the year
+[section outro]
+bars: 4

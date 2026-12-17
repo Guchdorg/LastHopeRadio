@@ -1,0 +1,48 @@
+# sparrow in the stovepipe: batch B10
+id: s1493_sparrow_in_the_stovepipe
+title: Sparrow in the Stovepipe
+artist: a065_opal_farnsworth
+year: 1963
+genre: folk
+mood: tender, peaceful
+energy: 1
+tod: morning
+weather: snow
+season: winter
+phase: any
+themes: nature, home, memory
+vocal: f
+source: library
+bpm: 66
+style: 1960s traditional ballad, solo autoharp only, plain high female voice, no other instruments, very slow and quiet
+seed: 15895
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:24
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: A sparrow found the stovepipe warm
+lyrics: When the snow came down in drifts
+lyrics: Fluffed her feathers, closed her eyes
+lyrics: Where the coals still hold their gifts
+[section chorus]
+bars: 8
+lyrics: Sleep, little sparrow, sleep
+lyrics: The winter's long and white
+lyrics: Sleep, little sparrow, sleep
+lyrics: I'll keep the fire tonight
+[section verse2 < verse]
+lyrics: Grandpa tapped the pipe at dawn
+lyrics: Out she flew in a flurry
+lyrics: Settled on the picket fence
+lyrics: Not a bit in a hurry
+[section bridge]
+bars: 8
+lyrics: Some are wanderers by nature
+lyrics: Some are happy by the hearth
+lyrics: But in a hard and bitter cold
+lyrics: Every heart needs warmth
+[section outro]
+bars: 4

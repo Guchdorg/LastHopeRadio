@@ -1,0 +1,57 @@
+# forty trucks in the yard: batch O
+# est 2:52
+id: s0456_forty_trucks_in_the_yard
+title: Forty Trucks in the Yard
+artist: a009_cumberland_switchback
+year: 1989
+genre: country
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: clear
+season: fall
+phase: any
+themes: friends, rebuilding, small_town
+vocal: group
+source: library
+bpm: 100
+seed: 45403
+style: modern country rock, bright banjo, electric guitar, steady stomping drums, strong group harmony vocals, 1980s radio polish, anthemic singalong
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: The barn went up one July night in a column of black smoke
+lyrics: Hay and hope and tractor parts, gone before it broke
+lyrics: Frank stood in the pasture with his hat down in his hand
+lyrics: Said, "I don't know where to start," and no one had a plan
+
+[section chorus]
+bars: 8
+lyrics: Then forty trucks came rolling up the drive
+lyrics: With lumber in the beds and wives and kids alive
+lyrics: Nobody asked for nothing, nobody had to say
+lyrics: Forty trucks in the yard on a Saturday
+
+[section verse2]
+bars: 8
+lyrics: Old Hank brought the table saw, the Millers brought nails
+lyrics: Little Joey hauled a bucket, and the preacher hauled rails
+lyrics: By supper there were rafters and a roof against the blue
+lyrics: Pies stacked high as the neighbors who came through
+
+[section bridge]
+bars: 8
+lyrics: It's not what you get, it's what you're given
+lyrics: It's not what you lose, it's who's still there
+lyrics: When your whole life goes up in the ashes
+lyrics: You find out who comes up the drive, and who cares
+
+[section solo]
+bars: 8
+
+[section outro]
+bars: 4

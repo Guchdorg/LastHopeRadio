@@ -1,0 +1,48 @@
+# shoebox under the bed: batch AA
+id: s0954_shoebox_under_the_bed
+title: Shoebox Under the Bed
+artist: a164_the_vinyl_wolves
+year: 1971
+genre: classic_rock
+mood: melancholy, tender
+energy: 3
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: love, memory, loss
+vocal: group
+bpm: 100
+style: late 60s psych rock, organ swirl, reverb guitar, wistful male vocal
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+source: library
+seed: 82378
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Shoebox under the iron bed
+lyrics: Every page I never said
+lyrics: Dear Susan, dear Susan
+lyrics: Rain has come to town
+[section chorus]
+bars: 8
+lyrics: Shoebox under the bed, shoebox under the bed
+lyrics: Ink gone soft in the dampness
+lyrics: Stamps on the table in a row
+lyrics: Shoebox under the bed, shoebox under the bed
+[section verse2 < verse]
+lyrics: I wrote you from the army camp
+lyrics: Wrote you under the streetlamp
+lyrics: Maybe you'd have written back
+lyrics: Maybe it was just as well
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: I'll mail them all one day
+lyrics: Maybe tomorrow, maybe not
+[section outro]
+bars: 4

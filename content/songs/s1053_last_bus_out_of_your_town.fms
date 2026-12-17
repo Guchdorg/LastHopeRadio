@@ -1,0 +1,48 @@
+# last bus out of your town: batch AD love ballads
+id: s1053_last_bus_out_of_your_town
+title: Last Bus Out of Your Town
+artist: a217_cole_prentiss
+year: 1988
+genre: pop80s
+mood: melancholy, hopeful
+energy: 2
+tod: night
+weather: cold
+season: fall
+phase: any
+themes: love, road
+vocal: m
+bpm: 74
+style: mid-1980s moody synth ballad, atmospheric synth pads, drum machine, huge gated reverb drums enter late, emotional male vocal, late 1980s
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:02
+source: library
+seed: 42014
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The station's empty, the lights are low
+lyrics: There's one more bus to go
+lyrics: I've got a ticket in my hand
+lyrics: And a heart that's moving slow
+[section chorus]
+bars: 8
+lyrics: It's the last bus out of your town
+lyrics: And I don't want to go
+lyrics: It's the last bus out of your town
+lyrics: Say the word and I will stay
+[section verse2 < verse]
+lyrics: The driver's checking on his watch
+lyrics: The engine's running slow
+lyrics: You're standing at the other end
+lyrics: With one hand raised, soft and low
+[section bridge]
+bars: 8
+lyrics: I watch you through the window glass
+lyrics: Is that a tear I see
+lyrics: If I step off, it's for good
+lyrics: Tell me, is it you and me
+[section outro]
+bars: 4

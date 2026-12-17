@@ -1,0 +1,49 @@
+# laundromat philosophy: est 2:57
+id: s0169_laundromat_philosophy
+title: Laundromat Philosophy
+artist: a095_concrete_violets
+year: 1990
+genre: alt_rock
+mood: wry, melancholy
+energy: 3
+tod: night, evening
+weather: any
+season: any
+phase: any
+themes: night, humor, small_town
+vocal: group
+source: library
+bpm: 108
+style: 1990 dark alternative rock, chorused guitar, driving melodic bass, tight drums, deadpan female vocal, cool and detached, hypnotic groove
+seed: 16925
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Quarters in the slot and the dryer starts to spin
+lyrics: fluorescent hum is the only thing within
+lyrics: a sock without a partner on the folding table lies
+lyrics: there's a metaphor in there, but I don't want the prize
+[section verse2 < verse]
+lyrics: A man in a bathrobe reads a book of old maps
+lyrics: a kid does his homework between loads and naps
+lyrics: everybody's waiting on a thing that's not here
+lyrics: and the soap smells like hope and a little like beer
+[section chorus]
+bars: 8
+lyrics: Round and round, it's all the same
+lyrics: round and round, we're all to blame
+lyrics: wash it clean and fold it right
+lyrics: laundromat philosophy at midnight
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Warm clothes are the best thing
+lyrics: take them out and hold them tight
+lyrics: that's the whole of what I know
+lyrics: the rest is soap and light
+[section outro]
+bars: 8

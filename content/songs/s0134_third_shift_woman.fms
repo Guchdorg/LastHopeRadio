@@ -1,0 +1,51 @@
+# third shift woman: batch D song
+# est 3:03
+id: s0134_third_shift_woman
+title: Third Shift Woman
+artist: a113_roxanne_teal
+year: 1988
+genre: blues
+mood: defiant, tender
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, night, freedom
+vocal: f
+source: library
+bpm: 110
+style: modern blues rock, fiery electric guitar, organ, solid drums, smoky female vocal, mid-tempo driving groove, late 1980s production
+seed: 5307
+form: intro verse chorus verse2 chorus solo bridge chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Punch the clock at eleven, I'm the last one in the door
+lyrics: the factory hums like a hive in the dark
+lyrics: I wrap the parts in paper while the whole town's dreaming
+lyrics: and I'm the only one awake for miles
+[section chorus]
+bars: 8
+lyrics: I'm a third shift woman, I work while the world's asleep
+lyrics: I'm a third shift woman, I got promises to keep
+lyrics: when the sun comes up and I'm driving home
+lyrics: I'm a third shift woman, and I'm not alone
+[section verse2]
+bars: 8
+lyrics: Coffee tastes like metal and the
+lyrics: vending machine's out of luck
+lyrics: the foreman's got a crossword and a thermos and a cough
+lyrics: we don't say much to each other,
+lyrics: but we know what keeps us going
+lyrics: the hour before the whistle blows at dawn
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Somebody's got to keep the lights on, baby
+lyrics: somebody's got to keep the engines turning
+[section outro]
+bars: 8

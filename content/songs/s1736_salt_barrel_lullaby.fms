@@ -1,0 +1,48 @@
+# salt barrel lullaby: batch B16
+id: s1736_salt_barrel_lullaby
+title: Salt Barrel Lullaby
+artist: a061_amos_tenney
+year: 1962
+genre: folk
+mood: tender, peaceful
+energy: 1
+tod: night
+weather: any
+season: winter
+phase: any
+themes: family, home, memory
+vocal: m
+source: library
+bpm: 72
+style: sparse solo acoustic guitar, early 1960s folk, deep grainy male voice, quiet and slow
+seed: 35331
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:33
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sleep now, little one, the fire's low
+lyrics: Salt is in the barrel by the door
+lyrics: Winter's walking round the cabin
+lyrics: But you've got food and so much more
+[section chorus]
+bars: 8
+lyrics: Hush now, hush now, close your eyes
+lyrics: Salt barrel's full and the stars are high
+lyrics: Hush now, hush now, never fear
+lyrics: Daddy's here, and the fire's near
+[section verse2 < verse]
+lyrics: Hog is smoked and the beans are boiled
+lyrics: Quilt is warm upon your knee
+lyrics: Snow can pile against the shutters
+lyrics: It won't get in to bother thee
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Morning comes with golden light
+lyrics: Sleep, my child, and sleep tonight
+[section outro]
+bars: 4

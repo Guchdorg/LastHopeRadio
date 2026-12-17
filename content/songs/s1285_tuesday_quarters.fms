@@ -1,0 +1,50 @@
+# tuesday quarters: batch B05
+id: s1285_tuesday_quarters
+title: Tuesday Quarters
+artist: a168_aubrey_lane
+year: 1979
+genre: soft_rock
+mood: tender, wry
+energy: 2
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: love, small_town, memory
+vocal: m
+source: library
+bpm: 82
+style: 1970s soft rock, fingerpicked guitar, warm electric piano, gentle strings, smooth male vocal, relaxed and intimate, late 70s polish
+seed: 70603
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+
+[section verse]
+bars: 8
+lyrics: Two machines beside the window
+lyrics: Mine's on cold, yours is on warm
+lyrics: Folding towels, I steal a look
+lyrics: At the coat that kept her warm
+[section chorus]
+bars: 8
+lyrics: Tuesday quarters, Tuesday light
+lyrics: Soap and steam and something right
+lyrics: Tuesday quarters, spinning slow
+lyrics: Wash the week and let it go
+[section verse2 < verse]
+lyrics: She said, do you come here often
+lyrics: I said, only when I'm low
+lyrics: She laughed and handed me a dryer sheet
+lyrics: That's how a good thing grows
+[section bridge]
+bars: 8
+lyrics: Now we've got a washer of our own
+lyrics: But we still go on Tuesday night
+lyrics: Sit among the humming drums
+lyrics: In that yellow fluorescent light
+[section intro]
+bars: 4
+[section solo]
+bars: 4
+[section outro]
+bars: 4

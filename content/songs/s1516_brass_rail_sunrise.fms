@@ -1,0 +1,30 @@
+# brass rail sunrise: batch B10
+id: s1516_brass_rail_sunrise
+title: Brass Rail Sunrise
+artist: a136_sapphire_room_sextet
+year: 1958
+genre: jazz_lounge
+mood: upbeat, wry
+energy: 4
+tod: morning
+weather: any
+season: any
+phase: any
+themes: friends, night
+vocal: none
+source: library
+bpm: 140
+style: bebop-flavored jazz, saxophone, trumpet, piano, upright bass, drums, fast instrumental, hard swinging, late 1950s, no vocals
+seed: 32355
+form: intro theme theme2 bridge theme outro
+# est 2:58
+
+[section intro]
+bars: 8
+[section theme]
+bars: 24
+[section theme2 < theme]
+[section bridge]
+bars: 16
+[section outro]
+bars: 8

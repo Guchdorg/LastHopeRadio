@@ -1,0 +1,43 @@
+# ledger book lullaby: est 3:30
+id: s1367_ledger_book_lullaby
+title: Ledger Book Lullaby
+artist: a177_fern_hollis
+year: 1991
+genre: folk
+mood: tender, melancholy
+energy: 1
+tod: night
+weather: any
+season: fall
+phase: any
+themes: family, memory, home
+vocal: f
+source: library
+bpm: 64
+style: intimate indie folk, soft acoustic guitar, cello, breathy female vocal, quiet bedroom production, intimate indie folk, soft acoustic guitar, cello, breathy female vocal, close-mic, hushed
+seed: 93336
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Grandma kept her figures in a ledger book
+lyrics: Pennies for thread and a pie to cook
+lyrics: I found it in a cedar chest
+lyrics: With a lock of hair and a pressed vest
+[section chorus]
+bars: 8
+lyrics: Hush now, ledger, hush now, ink
+lyrics: Everything's counted, don't you think
+lyrics: Sleep, little pages, in the hush
+lyrics: Of the quiet house and the lamp's soft blush
+[section verse2 < verse]
+lyrics: Flour and sugar in a careful hand
+lyrics: Every cent written, every plan
+lyrics: Love was a column in a ledger line
+lyrics: Paid in full, and she was fine
+[section solo]
+bars: 8
+[section outro]
+bars: 4

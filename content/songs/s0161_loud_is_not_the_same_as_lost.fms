@@ -1,0 +1,54 @@
+# loud is not the same as lost: est 2:56
+id: s0161_loud_is_not_the_same_as_lost
+title: Loud Is Not the Same as Lost
+artist: a088_static_orchard
+year: 1991
+genre: alt_rock
+mood: defiant, upbeat
+energy: 5
+tod: night, evening
+weather: any
+season: any
+phase: any
+themes: freedom, friends
+vocal: group
+source: library
+bpm: 120
+style: early 90s noisy alternative rock, fuzzy distorted guitar, melodic bass, crashing drums, raw male vocal, loud-quiet dynamics, anthemic shout chorus
+seed: 16117
+form: intro verse chorus verse2 chorus solo verse3 bridge chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Garage door rattles and the amps are on ten
+lyrics: neighbors bang the fence and then they bang again
+lyrics: we only know three chords and the fourth is a guess
+lyrics: but the whole street's humming and I couldn't want less
+[section verse2 < verse]
+lyrics: Someone's dad is grinning in the driveway with a beer
+lyrics: kids are on the lawn and they're all pressed near
+lyrics: the drummer's got a splinter, singer lost his voice
+lyrics: and nobody has a plan, but everybody's got a choice
+[section chorus]
+bars: 8
+lyrics: Loud is not the same as lost
+lyrics: I know exactly what it cost
+lyrics: we're making noise to find each other
+lyrics: loud is not the same as lost
+[section verse3 < verse]
+lyrics: Cops roll by and they wave with a sigh
+lyrics: the drummer's mom brings out her famous pie
+lyrics: the cat's on the amp and the cord is a mess
+lyrics: we're a very small band, and we couldn't care less
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Turn it up, turn it up
+lyrics: if we're quiet, who'll hear us
+lyrics: turn it up, turn it up
+lyrics: till the whole block is near us
+[section outro]
+bars: 4

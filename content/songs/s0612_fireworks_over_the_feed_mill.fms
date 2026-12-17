@@ -1,0 +1,51 @@
+# fireworks over the feed mill: batch R
+id: s0612_fireworks_over_the_feed_mill
+title: Fireworks Over the Feed Mill
+artist: a103_jack_loomis_and_the_night_shift
+year: 1986
+genre: heartland_rock
+mood: upbeat, tender
+energy: 5
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: small_town, friends, family
+vocal: group
+bpm: 132
+seed: 59456
+source: library
+style: bar-band heartland rock, saxophone, bright guitar, driving drums, gruff male lead, mid 1980s, Fourth of July town show
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Whole town sits on the tailgates and the lawn chairs
+lyrics: Volunteer fire truck blocks the street
+lyrics: Kids on shoulders with their sparkler flares
+lyrics: Old man's tapping with his boots on his seat
+[section chorus]
+bars: 12
+lyrics: Fireworks over the feed mill
+lyrics: Red and gold in the night so still
+lyrics: Fireworks over the feed mill
+lyrics: We'll be here, we always will
+[section verse2]
+bars: 8
+lyrics: Band plays a march at the end of the show
+lyrics: Mayor makes a speech that's too long by half
+lyrics: Somebody's baby won't stop saying wow
+lyrics: Flags in the smoke and a ripple of laugh
+[section solo]
+bars: 16
+[section bridge]
+bars: 16
+lyrics: Boom, and a pause, and the echo comes
+lyrics: Down on the creek and out on the lane
+lyrics: We hold on tight to our little town's drums
+lyrics: And we start the whole walk home again
+[section outro]
+bars: 8

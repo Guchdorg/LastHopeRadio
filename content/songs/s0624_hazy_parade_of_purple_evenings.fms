@@ -1,0 +1,51 @@
+# hazy parade of purple evenings: batch R
+id: s0624_hazy_parade_of_purple_evenings
+title: Hazy Parade of Purple Evenings
+artist: a028_velvet_hammer_union
+year: 1972
+genre: classic_rock
+mood: peaceful, wry
+energy: 4
+tod: evening
+weather: hot
+season: summer
+phase: any
+themes: nature, freedom, night
+vocal: group
+bpm: 108
+seed: 51930
+source: library
+style: psychedelic hard rock, wah guitar, swirling organ, heavy drums, group vocals, early 1970s, hazy dusk jam
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:58
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Crickets are tuning and the sky is plum
+lyrics: Smoke from the grill drifts over the grass
+lyrics: Girls with wildflowers in their hair
+lyrics: Barefoot, barefoot, without a care
+[section chorus]
+bars: 8
+lyrics: Purple evenings, dusk comes down
+lyrics: Sing it slow through the summer town
+lyrics: Purple evenings, let it be
+lyrics: Warm and wild and wide and free
+[section verse2]
+bars: 8
+lyrics: Lawn chairs circle a flickering lamp
+lyrics: Old truck radio with a wobbling beat
+lyrics: Fireflies drifting in the evening damp
+lyrics: Time is slow on the dusty street
+[section solo]
+bars: 16
+[section bridge]
+bars: 16
+lyrics: Round and round the colors spin
+lyrics: Out of the dusk, the stars begin
+lyrics: Close your eyes and let it in
+lyrics: Everything's right, and it's about to win
+[section outro]
+bars: 4

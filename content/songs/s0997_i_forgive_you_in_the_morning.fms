@@ -1,0 +1,48 @@
+# i forgive you in the morning: batch AB
+id: s0997_i_forgive_you_in_the_morning
+title: I Forgive You in the Morning
+artist: a169_carolyn_westbrook
+year: 1985
+genre: soft_rock
+mood: tender, hopeful
+energy: 2
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: love, home
+vocal: f
+bpm: 72
+style: adult contemporary soft rock, soaring piano, light drums, sweeping strings, clear female vocal, adult contemporary soft rock ballad, soaring piano, light drums, sweeping strings, clear female vocal, mid 1980s
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:06
+source: library
+seed: 82421
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: We said too much at the kitchen light
+lyrics: Nobody won the fight
+lyrics: I lay awake and watched the ceiling
+lyrics: Wishing for the dawn's first light
+[section chorus]
+bars: 8
+lyrics: I forgive you in the morning
+lyrics: When the sun spills on the floor
+lyrics: I forgive you in the morning
+lyrics: Let's not argue anymore
+[section verse2 < verse]
+lyrics: You were sleeping on the couch
+lyrics: Boots beside the door
+lyrics: I made you coffee, left a note
+lyrics: And I won't ask you for more
+[section bridge]
+bars: 8
+lyrics: Love is not a perfect thing
+lyrics: It's a house with creaking stairs
+lyrics: We'll patch the roof and sweep the floor
+lyrics: And lean on what's still there
+[section outro]
+bars: 4

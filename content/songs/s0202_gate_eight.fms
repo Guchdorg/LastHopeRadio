@@ -1,0 +1,50 @@
+# gate eight: est 2:54
+id: s0202_gate_eight
+title: Gate Eight
+artist: a063_tobias_finch
+year: 1992
+genre: folk
+mood: melancholy, hopeful
+energy: 2
+tod: morning
+weather: any
+season: any
+phase: any
+themes: work, loss, rebuilding
+vocal: m
+bpm: 88
+style: early 90s indie folk, fingerpicked acoustic guitar, soft banjo, subtle cello, quiet rhythmic shaker, hushed reflective male vocal
+seed: 18419
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: They're taking down the sign at Gate Eight
+lyrics: the plant is closing, and it's getting late
+lyrics: three hundred men in a parking lot at dawn
+lyrics: with their lunch pails, and the parking spots are gone
+[section chorus]
+bars: 8
+lyrics: Walk out slow through Gate Eight
+lyrics: the shift is done, there's no more weight
+lyrics: we leave the badges in a box by the door
+lyrics: and we wonder what we're working for
+[section verse2]
+bars: 8
+lyrics: My father punched this clock for thirty-four years
+lyrics: my uncle did, and my brother's standing here
+lyrics: we all came through this gate in the morning mist
+lyrics: and nobody knows what to do with a morning like this
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: I'll find a job, I'll find a way
+lyrics: there's always something at the end of the day
+lyrics: but I'll remember the sound of the whistle at three
+lyrics: and the men who stood here, next to me
+[section outro]
+bars: 4

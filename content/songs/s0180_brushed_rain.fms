@@ -1,0 +1,29 @@
+# brushed rain: est 3:18
+id: s0180_brushed_rain
+title: Brushed Rain
+artist: a140_glen_ames_ensemble
+year: 1971
+genre: instrumental
+mood: melancholy, tender
+energy: 2
+tod: evening, night
+weather: rain
+season: any
+phase: any
+themes: rain, night
+vocal: none
+source: library
+bpm: 92
+style: easy-listening instrumental, shimmering vibraphone melody, soft nylon guitar, upright bass, brushed drums, rainy lounge mood, 1970s, no vocals
+seed: 18036
+form: intro theme theme2 bridge theme outro
+
+[section intro]
+bars: 4
+[section theme]
+bars: 20
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

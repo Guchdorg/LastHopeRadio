@@ -1,0 +1,57 @@
+id: s0629_ribbon_in_her_hair_beat_in_my_chest
+title: Ribbon in Her Hair, Beat in My Chest
+artist: a149_lady_ember
+year: 1991
+genre: hiphop
+mood: tender, upbeat
+energy: 3
+tod: evening
+weather: any
+season: spring
+phase: any
+themes: love, friends
+vocal: f
+source: library
+bpm: 92
+seed: 60005
+style: smooth hip hop, mellow jazzy samples, deep bass, crisp drums, confident female rap with sung hook, early 90s, clean and romantic
+form: intro verse chorus verse2 chorus bridge verse3 chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Prom night, gym lights
+lyrics: crepe paper in the air
+lyrics: Borrowed shoes pinching but I'm
+lyrics: walking like I don't care
+lyrics: He's by the punch bowl, tie a little crooked
+lyrics: Looking at me like the DJ booked it
+[section chorus]
+bars: 8
+lyrics: Ribbon in her hair, beat in my chest
+lyrics: Slow song coming up, let me do my best
+lyrics: Ribbon in her hair, beat in my chest
+lyrics: Spring night, last dance
+lyrics: nothing else to guess
+[section verse2 < verse]
+lyrics: Corsage on my wrist from his mama's garden
+lyrics: Said he picked it himself
+lyrics: I said I beg your pardon
+lyrics: Hand on my back like he's carrying glass
+lyrics: Two steps left and we're
+lyrics: letting the song pass
+[section bridge]
+bars: 8
+lyrics: Spin me slow, spin me slow
+lyrics: Where we go, we don't know
+[section verse3 < verse]
+lyrics: Parking lot after, cars are warm with talk
+lyrics: Crickets in the ditch
+lyrics: and the whole town on a walk
+lyrics: Tomorrow it's Monday, but tonight it's ours
+lyrics: Pinned a little ribbon
+lyrics: and the night has flowers
+[section outro]
+bars: 4

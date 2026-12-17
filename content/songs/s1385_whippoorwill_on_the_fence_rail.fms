@@ -1,0 +1,43 @@
+# whippoorwill on the fence rail: est 3:27
+id: s1385_whippoorwill_on_the_fence_rail
+title: Whippoorwill on the Fence Rail
+artist: a203_opal_and_wiley_strunk
+year: 1963
+genre: bluegrass
+mood: tender, peaceful
+energy: 2
+tod: evening
+weather: clear
+season: spring
+phase: any
+themes: nature, love, home
+vocal: duet
+source: library
+bpm: 88
+style: bluegrass duet, mandolin, banjo, guitar, dobro, close high harmony between male and female, bluegrass duet, mandolin, guitar, dobro, close high harmony, slow and sweet, 1960s
+seed: 79701
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Light goes soft on the pasture gate
+lyrics: Whippoorwill calls and the hour gets late
+lyrics: You come out with a quilt on your arm
+lyrics: We sit down close where it's safe and warm
+[section chorus]
+bars: 8
+lyrics: Whippoorwill on the fence rail sings
+lyrics: Whippoorwill, tell me what the evening brings
+lyrics: Hold me close till the stars come out
+lyrics: Whippoorwill, that's what it's all about
+[section verse2 < verse]
+lyrics: Hear him call from the cedar tree
+lyrics: Same old song that he sang for me
+lyrics: Every spring when the redbud's showing
+lyrics: I hear him calling and I keep on knowing
+[section solo]
+bars: 28
+[section outro]
+bars: 4

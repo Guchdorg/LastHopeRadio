@@ -1,0 +1,49 @@
+# dime store thunder: batch B13
+id: s1608_dime_store_thunder
+title: Dime Store Thunder
+artist: a026_johnny_vandergriff
+year: 1974
+genre: classic_rock
+mood: defiant, tense
+energy: 5
+tod: night
+weather: storm
+season: any
+phase: any
+themes: freedom, night, work
+vocal: m
+source: library
+bpm: 126
+style: 1970s blues-based hard rock, fuzzy guitar riffs, thumping bass, big drums, wailing raw male vocal, heavy driving groove
+seed: 41608
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Punched out at the quarter whistle
+lyrics: Left the mill behind
+lyrics: Got a cheap guitar from the pawn
+lyrics: And a mean thing on my mind
+[section chorus]
+bars: 8
+lyrics: Dime store thunder
+lyrics: Rattling the windowpane
+lyrics: Dime store thunder
+lyrics: Call down the whole dang rain
+[section verse2 < verse]
+lyrics: Boss man said you'll never make it
+lyrics: Said I'd best keep down
+lyrics: Plugged into a tiny amp
+lyrics: And I shook the whole town
+[section solo]
+bars: 28
+[section verse3 < verse]
+lyrics: Well the lightning's in my fingers
+lyrics: And the bass is in my chest
+lyrics: I may only have a dollar
+lyrics: But I'm giving it my best
+[section outro]
+bars: 4

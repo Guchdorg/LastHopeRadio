@@ -1,0 +1,30 @@
+id: s0637_thaw_light
+title: Thaw Light
+artist: a139_starling_keys
+year: 1990
+genre: instrumental
+mood: hopeful, peaceful
+energy: 2
+tod: morning, day
+weather: clear
+season: spring
+phase: any
+themes: nature, hope
+vocal: none
+source: library
+bpm: 84
+seed: 60013
+style: ambient synth instrumental, slow warm pads, soft arpeggios, gentle bell tones, late 80s digital shimmer, slowly brightening
+form: intro theme theme2 bridge theme outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section theme]
+bars: 16
+[section theme2]
+bars: 16
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

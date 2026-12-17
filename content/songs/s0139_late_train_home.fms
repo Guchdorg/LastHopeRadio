@@ -1,0 +1,50 @@
+# late train home: batch D song
+# est 3:09
+id: s0139_late_train_home
+title: Late Train Home
+artist: a131_gloria_winslow
+year: 1964
+genre: jazz_lounge
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: road, night, love
+vocal: f
+source: library
+bpm: 76
+style: smoky jazz vocal, piano trio, upright bass, brushed drums, rich female alto, slow late-night swing, early 1960s club recording
+seed: 4401
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The platform's nearly empty and the clock is running slow
+lyrics: there's a newsboy folding papers by a lamp
+lyrics: the last train's late again, and I don't mind the waiting
+lyrics: I've got my coat, my hat, and half a smile
+[section chorus]
+bars: 8
+lyrics: Late train home, late train home
+lyrics: carry me through the dark and the rain
+lyrics: late train home, late train home
+lyrics: I'll be warm by the time I'm there again
+[section verse2]
+bars: 8
+lyrics: There's a man across the tracks
+lyrics: with his lunch pail on his knee
+lyrics: and a woman with a sleeping child in her arms
+lyrics: we're all of us just waiting for the same old whistle
+lyrics: and a window with the lights still on
+[section solo]
+bars: 8
+[section bridge]
+bars: 4
+lyrics: Every station's got a story that it keeps
+lyrics: every ticket is a promise to come back
+[section outro]
+bars: 4

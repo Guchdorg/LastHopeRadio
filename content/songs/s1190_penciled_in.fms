@@ -1,0 +1,48 @@
+# penciled in: batch B03
+id: s1190_penciled_in
+title: Penciled In
+artist: a159_lyle_stamper
+year: 1976
+genre: country
+mood: melancholy, tender
+energy: 1
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: love, loss, night
+vocal: m
+bpm: 70
+style: 1970s countrypolitan, string section, piano, finger-snap rhythm, smooth crooning baritone male vocal, slow torch ballad
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:12
+source: library
+seed: 54534
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: You penciled me in for a quarter to nine
+lyrics: The diner's half empty, the coffee's gone cold
+lyrics: The waitress knows my name by now
+lyrics: And the rain keeps pacing the glass
+[section chorus]
+bars: 8
+lyrics: Penciled in, penciled in
+lyrics: Smudged by the rain on the pane
+lyrics: Penciled in, penciled in
+lyrics: I'd write it in ink if you came
+[section verse2 < verse]
+lyrics: Eleven o'clock and the neon flickers
+lyrics: Seat across from me still polished and bare
+lyrics: I'll order the pie that you used to like
+lyrics: And pretend that you're coming, somewhere
+[section bridge]
+bars: 8
+lyrics: Maybe your car won't start
+lyrics: Maybe the bus is late
+lyrics: Maybe I wrote the wrong day
+lyrics: Maybe I'm early, I'll wait
+[section outro]
+bars: 4

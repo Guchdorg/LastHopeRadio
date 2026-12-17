@@ -1,0 +1,30 @@
+# understudy moon: batch B09
+id: s1476_understudy_moon
+title: Understudy Moon
+artist: a136_sapphire_room_sextet
+year: 1958
+genre: jazz_lounge
+mood: wry, peaceful
+energy: 3
+tod: night
+weather: clear
+season: spring
+phase: any
+themes: night, memory
+vocal: none
+source: library
+bpm: 112
+style: bebop-flavored jazz, saxophone, trumpet, piano, upright bass, brushed drums, 1950s, swinging and conversational
+seed: 21885
+form: intro theme theme2 bridge theme outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section theme]
+bars: 18
+[section theme2 < theme]
+[section bridge]
+bars: 16
+[section outro]
+bars: 8

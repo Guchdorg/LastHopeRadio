@@ -1,0 +1,48 @@
+# cufflinks and rain: batch B16
+id: s1762_cufflinks_and_rain
+title: Cufflinks and Rain
+artist: a134_lucky_ferrante
+year: 1965
+genre: jazz_lounge
+mood: tender, wry
+energy: 2
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: night, love, memory
+vocal: m
+source: library
+bpm: 92
+style: 1960s lounge jazz, swinging brushed drums, walking bass, muted horns, piano, suave male crooner
+seed: 72794
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:47
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Streetlamp shining on the cufflinks
+lyrics: Rain on my collar, dripping slow
+lyrics: Waited for you at the stage door
+lyrics: Hoped you might come out and say hello
+[section chorus]
+bars: 8
+lyrics: Cufflinks and rain, cufflinks and rain
+lyrics: I'm all dressed up with nobody's name
+lyrics: Cufflinks and rain, cufflinks and rain
+lyrics: Maybe tomorrow you'll feel the same
+[section verse2 < verse]
+lyrics: Bartender poured me another one
+lyrics: Piano man hummed a tune
+lyrics: I looked into my empty glass
+lyrics: Under the pale and fading moon
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: There's a girl somewhere in the crowd
+lyrics: Who'll hear the song and smile out loud
+[section outro]
+bars: 4

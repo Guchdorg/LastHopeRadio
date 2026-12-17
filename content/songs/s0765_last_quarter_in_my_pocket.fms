@@ -1,0 +1,44 @@
+# last quarter in my pocket: batch V
+id: s0765_last_quarter_in_my_pocket
+title: Last Quarter in My Pocket
+artist: a075_mandy_kessler
+year: 1991
+genre: pop80s
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: any
+season: summer
+phase: any
+themes: friends, humor
+vocal: f
+bpm: 120
+style: late-eighties pop, bright keyboards, programmed drums, bouncy bass, cheerful female vocal, early 1990s, sparkling and bouncy
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:56
+source: library
+seed: 82189
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mall's about to close and I've got one coin left
+lyrics: Candy by the register, or the arcade, a theft
+lyrics: My best friend's waiting by the fountain's edge
+lyrics: We're debating over lunch like a pledge
+[section chorus]
+bars: 8
+lyrics: Last quarter in my pocket, what'll it be
+lyrics: Last quarter in my pocket, you and me
+lyrics: We'll spend it on a game or a song
+lyrics: Last quarter in my pocket, all day long
+[section verse2 < verse]
+lyrics: Shiny silver circle in the palm of my hand
+lyrics: Spin it in the air, and it's perfectly grand
+lyrics: Heads, we split a soda, tails, we ride the bus
+lyrics: Last quarter in my pocket, no fuss
+[section solo]
+bars: 40
+[section outro]
+bars: 4

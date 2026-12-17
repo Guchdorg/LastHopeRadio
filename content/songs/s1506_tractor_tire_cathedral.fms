@@ -1,0 +1,50 @@
+# tractor tire cathedral: batch B10
+id: s1506_tractor_tire_cathedral
+title: Tractor Tire Cathedral
+artist: a098_ricky_dale_hanover
+year: 1989
+genre: heartland_rock
+mood: hopeful, tender
+energy: 3
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: faith, home, nature
+vocal: m
+source: library
+bpm: 108
+style: late 1980s heartland rock, anthemic guitar, rolling piano, saxophone, hoarse sincere male vocal, wide-open and sincere
+seed: 20549
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:07
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sunrise on the cornfield
+lyrics: Frost on the old green hood
+lyrics: Daddy's boots by the back door
+lyrics: Hands that never stood
+[section chorus]
+bars: 8
+lyrics: Tractor tire cathedral
+lyrics: The sky is the roof
+lyrics: Tractor tire cathedral
+lyrics: We sing in the field
+[section verse2 < verse]
+lyrics: Mama bakes the Saturday bread
+lyrics: Radio hums a hymn
+lyrics: Neighbors pull in with their trucks
+lyrics: To bring the harvest in
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: You don't need a stained glass window
+lyrics: When the morning hits the grain
+lyrics: Every row is a prayer
+lyrics: And the combine's holy refrain
+[section outro]
+bars: 8

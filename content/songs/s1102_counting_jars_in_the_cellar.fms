@@ -1,0 +1,50 @@
+# counting jars in the cellar: est 3:04
+id: s1102_counting_jars_in_the_cellar
+title: Counting Jars in the Cellar
+artist: a157_dale_and_wynona_fisk
+year: 1974
+genre: country
+mood: tender, peaceful
+energy: 2
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: home, family, memory
+vocal: duet
+source: library
+bpm: 78
+style: country duet, close male and female harmony, acoustic guitar, dobro, light drums, 1970s warmth, slow 1970s country duet, soft dobro, brushed drums, close harmony, kitchen-table warmth
+seed: 54287
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 3:04
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Beans on the left and the peaches on the right
+lyrics: You wrote the date on each lid in the lamplight
+lyrics: Forty quarts of summer on a plank shelf
+lyrics: You said we'd be fine if we cared for ourselves
+[section chorus]
+bars: 8
+lyrics: Counting jars in the cellar, one by one
+lyrics: Every one a morning, every one a sun
+lyrics: Cold and dark outside, but down here we hold
+lyrics: All the green and gold
+[section verse2 < verse]
+lyrics: You wore my old coat with the sleeves rolled back
+lyrics: I carried the flat down the cellar-step track
+lyrics: Your hands knew the number before I could say
+lyrics: I just kept the ladder steady all day
+[section bridge]
+bars: 8
+lyrics: When the snow comes down on the garden bed
+lyrics: We'll have the whole year stacked overhead
+lyrics: And if I'm ever gone, you'll know
+lyrics: Look to the shelf where the good things grow
+[section solo]
+bars: 4
+[section outro]
+bars: 4

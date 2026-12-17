@@ -1,0 +1,44 @@
+# photograph in the hymnal: batch X
+id: s0828_photograph_in_the_hymnal
+title: Photograph in the Hymnal
+artist: a021_the_calloway_sisters
+year: 1960
+genre: country
+mood: tender, melancholy
+energy: 2
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: memory, family
+vocal: group
+bpm: 84
+style: 1950s country harmony, acoustic guitar, upright bass, soft snare, three-part female vocals, gentle 1950s country harmony, soft waltz feel, acoustic guitar and brushed snare
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82252
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Found a picture in the hymnal
+lyrics: Folded small between the pages
+lyrics: Mother in her Sunday best
+lyrics: Standing there for ages
+[section chorus]
+bars: 8
+lyrics: Photograph in the hymnal
+lyrics: Faded, soft and gray
+lyrics: Mama's smile is still a morning
+lyrics: That never goes away
+[section verse2 < verse]
+lyrics: Daddy's hand upon her shoulder
+lyrics: Me, a baby in the lace
+lyrics: Someone saved this little moment
+lyrics: In a quiet place
+[section solo]
+bars: 16
+[section outro]
+bars: 4

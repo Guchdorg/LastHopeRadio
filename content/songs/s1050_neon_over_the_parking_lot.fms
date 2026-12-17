@@ -1,0 +1,48 @@
+# neon over the parking lot: batch AD love ballads
+id: s1050_neon_over_the_parking_lot
+title: Neon Over the Parking Lot
+artist: a217_cole_prentiss
+year: 1985
+genre: pop80s
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: rain
+season: any
+phase: any
+themes: love, night
+vocal: m
+bpm: 72
+style: mid-1980s moody synth ballad, atmospheric synth pads, drum machine, huge gated reverb drums enter late, emotional male vocal, 1985
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:07
+source: library
+seed: 42011
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The diner sign is flickering
+lyrics: I'm sitting in my car
+lyrics: The rain is running down the glass
+lyrics: I'm thinking where you are
+[section chorus]
+bars: 8
+lyrics: Under the neon, under the rain
+lyrics: I'm calling out your name
+lyrics: Under the neon, I'm here again
+lyrics: And I'm waiting just the same
+[section verse2 < verse]
+lyrics: You said you'd meet me after work
+lyrics: I've counted every car
+lyrics: The jukebox plays our favorite song
+lyrics: Through the open door ajar
+[section bridge]
+bars: 8
+lyrics: If you come, I'll hold you tight
+lyrics: If you don't, I'll understand
+lyrics: But I'll be here till the light turns white
+lyrics: With your picture in my hand
+[section outro]
+bars: 4

@@ -1,0 +1,48 @@
+# rainy night in a rail town: batch AB
+id: s1012_rainy_night_in_a_rail_town
+title: Rainy Night in a Rail Town
+artist: a195_blind_henry_tolbert
+year: 1962
+genre: blues
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: rain, night, loss
+vocal: m
+bpm: 68
+style: acoustic delta blues, slide guitar, stomping foot, gravelly male vocal, crackling field recording, acoustic delta blues, slide guitar, stomping foot, gravelly male vocal, crackling field recording, 1960s, slow and lonesome
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:17
+source: library
+seed: 82436
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rain on the depot roof tonight
+lyrics: Freight train calling, far and slow
+lyrics: I got no ticket, got no money
+lyrics: Got nowhere I can go
+[section chorus]
+bars: 8
+lyrics: Oh, rainy night in a rail town
+lyrics: Hear that whistle moan
+lyrics: Rainy night in a rail town
+lyrics: I'm a long way from home
+[section verse2 < verse]
+lyrics: Lantern swinging in the yard
+lyrics: Brakeman waves goodnight
+lyrics: I tipped my hat, he tipped his
+lyrics: We understand each other right
+[section bridge]
+bars: 8
+lyrics: Rain, keep falling, wash me clean
+lyrics: Wash the dust from my shoes
+lyrics: I'll sleep beneath the water tower
+lyrics: And sing myself the blues
+[section outro]
+bars: 4

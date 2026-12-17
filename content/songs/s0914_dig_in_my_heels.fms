@@ -1,0 +1,44 @@
+# dig in my heels: batch Z
+id: s0914_dig_in_my_heels
+title: Dig In My Heels
+artist: a033_mad_tuesday
+year: 1969
+genre: classic_rock
+mood: defiant
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: freedom, work
+vocal: group
+bpm: 120
+style: garage rock, fuzz guitar, rattling tambourine, raw drums, shouted male group vocals, gritty late 1960s garage rock, fuzzy guitar riff, tambourine, raw group vocal, tough and stubborn
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:04
+source: library
+seed: 82338
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: They told me to fall in line
+lyrics: Told me to cut my hair
+lyrics: Told me I'd never make it
+lyrics: If I didn't play fair
+[section chorus]
+bars: 8
+lyrics: I dig in my heels
+lyrics: Stand right where I stand
+lyrics: I dig in my heels
+lyrics: Got the world in my hand
+[section verse2 < verse]
+lyrics: Foreman shook his head at me
+lyrics: Said you're a hard case
+lyrics: I said watch me do it my way
+lyrics: And I showed him my face
+[section solo]
+bars: 44
+[section outro]
+bars: 4

@@ -1,0 +1,48 @@
+# lullaby for grown-ups: est 3:06 (187s)
+id: s0512_lullaby_for_grown_ups
+title: Lullaby for Grown-Ups
+artist: a046_gentle_weather
+year: 1977
+genre: soft_rock
+mood: peaceful, tender
+energy: 1
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, home, hope
+vocal: group
+source: library
+bpm: 72
+style: breezy soft rock lullaby, acoustic guitars, soft flute, warm bass, sweet harmony vocals, very gentle and slow, 1970s
+seed: 49914
+form: intro verse chorus verse2 chorus verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hush now, the day has had its say
+lyrics: The dishes and the deadlines are all put away
+lyrics: Nobody's counting what you got done
+lyrics: You were enough from the moon to the sun
+[section chorus]
+bars: 8
+lyrics: Sleep, sleep, the world will wait
+lyrics: No one is late, no one is late
+lyrics: Close your eyes, let the shoulders fall
+lyrics: There's nothing to carry, nothing at all
+[section verse2]
+bars: 8
+lyrics: Hush now, the bills can stay in the drawer
+lyrics: The hard things you said, you don't have to say more
+lyrics: The clock on the wall is a friendly old thing
+lyrics: It will wake you in time for whatever the morning will bring
+[section verse3]
+bars: 8
+lyrics: Hush now, I'll sit with you here
+lyrics: Until the last of the worry has drifted clear
+lyrics: Breathe in the dark, let the quiet come through
+lyrics: The same way we sang it when you were two
+[section outro]
+bars: 4

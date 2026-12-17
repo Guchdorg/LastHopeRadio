@@ -1,0 +1,50 @@
+# sax in the gravel lot: batch B14
+id: s1669_sax_in_the_gravel_lot
+title: Sax in the Gravel Lot
+artist: a103_jack_loomis_and_the_night_shift
+year: 1985
+genre: heartland_rock
+mood: upbeat, wry
+energy: 4
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: friends, night, humor
+vocal: group
+source: library
+bpm: 124
+style: 1980s bar-band heartland rock, saxophone, bright guitar, driving drums, gruff male vocal, rowdy and warm
+seed: 72431
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:58
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Band load-out at two a.m.
+lyrics: Drummer drops a stick
+lyrics: The sax man plays a slow one
+lyrics: In the gravel, for the lick
+[section chorus]
+bars: 8
+lyrics: Sax in the gravel lot
+lyrics: The night is still in tune
+lyrics: Sax in the gravel lot
+lyrics: Beneath the summer moon
+[section verse2 < verse]
+lyrics: Bartender locks the double doors
+lyrics: Waitress fans her feet
+lyrics: Cigarette glows in the dark
+lyrics: Fireflies keep the beat
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Someone says let's play one more
+lyrics: Nobody says we shouldn't
+lyrics: We squeeze back into the van
+lyrics: And play it as we couldn't
+[section outro]
+bars: 8

@@ -1,0 +1,48 @@
+# postmarked tuesday: batch AA
+id: s0958_postmarked_tuesday
+title: Postmarked Tuesday
+artist: a172_teddy_larkin
+year: 1990
+genre: soft_rock
+mood: tender, hopeful
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: love, memory, road
+vocal: m
+bpm: 102
+style: late-80s soft rock, glossy keyboards, saxophone fills, earnest tenor, bright
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:58
+source: library
+seed: 82382
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: A blue envelope on the kitchen floor
+lyrics: Postmarked Tuesday, your name once more
+lyrics: Three pages thick with a coffee stain
+lyrics: Smells like the Ohio rain
+[section chorus]
+bars: 8
+lyrics: Postmarked Tuesday, I read it twice
+lyrics: Postmarked Tuesday, it's so nice
+lyrics: Miles of road between your hand and mine
+lyrics: Postmarked Tuesday, I'll be fine
+[section verse2 < verse]
+lyrics: You tell me about the coffee shop
+lyrics: The boss you love who won't stop
+lyrics: I tell you that the maples bloom
+lyrics: And I keep your picture in my room
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Write me back, write me soon
+lyrics: I'll be counting the days like the moon
+[section outro]
+bars: 4

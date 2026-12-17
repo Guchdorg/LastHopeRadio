@@ -1,0 +1,48 @@
+# thirty feet of garden hose: batch B09
+id: s1465_thirty_feet_of_garden_hose
+title: Thirty Feet of Garden Hose
+artist: a098_ricky_dale_hanover
+year: 1989
+genre: heartland_rock
+mood: hopeful, tender
+energy: 3
+tod: evening
+weather: hot
+season: summer
+phase: any
+themes: home, family, memory
+vocal: m
+source: library
+bpm: 112
+style: heartland rock, anthemic guitar, rolling piano, saxophone, hoarse male vocal, 1980s, warm and wistful
+seed: 19643
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Thirty feet of garden hose
+lyrics: Reaches to the very end
+lyrics: Of the little yard I'm in
+lyrics: Where the roses start to bend
+[section chorus]
+bars: 8
+lyrics: Thirty feet of garden hose
+lyrics: Water for the tomatoes
+lyrics: Thirty feet of what I know
+lyrics: Water for the heart that grows
+[section verse2 < verse]
+lyrics: Kids are running through the spray
+lyrics: Laughing like they own the sun
+lyrics: Dog is biting at the stream
+lyrics: Everybody's having fun
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Roll it up and hang it on the wall
+lyrics: Tomorrow we'll do it all
+[section outro]
+bars: 8

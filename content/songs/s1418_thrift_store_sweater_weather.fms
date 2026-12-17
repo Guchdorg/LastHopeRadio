@@ -1,0 +1,50 @@
+# thrift store sweater weather: batch B08
+id: s1418_thrift_store_sweater_weather
+title: Thrift Store Sweater Weather
+artist: a188_paper_hymnal
+year: 1991
+genre: alt_rock
+mood: wry, melancholy
+energy: 3
+tod: day
+weather: cold
+season: fall
+phase: any
+themes: memory, humor, small_town
+vocal: group
+source: library
+bpm: 104
+style: fuzzy indie rock, detuned guitars, wandering bass, loose drums, mumbled male vocal, early 1990s, shambling and hazy
+seed: 30704
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:05
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Smells like someone's grandfather
+lyrics: Orange as a stop sign
+lyrics: Three dollars at the Salvation shop
+lyrics: Elbow patches, and they're mine
+[section chorus]
+bars: 8
+lyrics: Thrift store sweater weather
+lyrics: Itchy wool and old regrets
+lyrics: Thrift store sweater weather
+lyrics: Nobody's worn it yet
+[section verse2 < verse]
+lyrics: Found a button in the pocket
+lyrics: Found a phone number too
+lyrics: It was written in the pencil
+lyrics: Nobody picked up, nobody knew
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Whoever wore it before me
+lyrics: Had a long and lonely year
+lyrics: But the wool still holds the heat
+lyrics: Of the one that wore it here
+[section outro]
+bars: 8

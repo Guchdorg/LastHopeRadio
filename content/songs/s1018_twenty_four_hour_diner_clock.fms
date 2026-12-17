@@ -1,0 +1,50 @@
+# twenty-four hour diner clock: batch AB
+id: s1018_twenty_four_hour_diner_clock
+title: Twenty-Four Hour Diner Clock
+artist: a201_plastic_meridian
+year: 1983
+genre: new_wave
+mood: wry, tense
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, humor
+vocal: group
+bpm: 138
+style: new wave pop, angular guitar, buzzing synth, electronic drums, nasal male vocal, jittery energy, new wave pop, angular guitar, buzzing synth, electronic drums, nasal male vocal, jittery energy, 1980s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:46
+source: library
+seed: 82442
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Tick, tick, the clock won't stop
+lyrics: Order up, we never close
+lyrics: Coffee, coffee, one more cup
+lyrics: Eyes are open, nobody knows
+[section chorus]
+bars: 8
+lyrics: Twenty-four hour diner clock
+lyrics: Tick-tock, tick-tock
+lyrics: Twenty-four hour diner clock
+lyrics: Keeps on talking
+[section verse2 < verse]
+lyrics: Booth by the window, hold the sugar
+lyrics: Everyone is wide awake
+lyrics: The cook is humming something new
+lyrics: There's no time to take
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Eggs and eggs and eggs again
+lyrics: Eyes are wide, we're very wide
+lyrics: Sunrise on the parking lot
+lyrics: Nobody's tired inside
+[section outro]
+bars: 4

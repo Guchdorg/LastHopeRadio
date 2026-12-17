@@ -1,0 +1,48 @@
+# sprinkler summer: batch B06
+id: s1330_sprinkler_summer
+title: Sprinkler Summer
+artist: a053_neal_everett
+year: 1988
+genre: soft_rock
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: friends, love, small_town
+vocal: m
+source: library
+bpm: 112
+style: sunny soft rock, bright acoustic guitar, light synth, bouncy drums, breezy male vocal, late 1980s, carefree and bright
+seed: 70906
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hose on the lawn and the sun's gone high
+lyrics: Kids in their cutoffs running by
+lyrics: I'm sixteen again for a minute or two
+lyrics: Barefoot on the grass, in a drop of dew
+[section chorus]
+bars: 8
+lyrics: Sprinkler summer, spin it around
+lyrics: Run through the water, make a sound
+lyrics: Sprinkler summer, don't go in
+lyrics: Let the day get started again
+[section verse2 < verse]
+lyrics: Neighbor girl waves from her kitchen screen
+lyrics: Tallest ice cream truck I've ever seen
+lyrics: Rainbow in the spray from the garden hose
+lyrics: Everywhere the cool water goes
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Years from now, I'll remember how
+lyrics: The grass felt warm and the sky stayed wide
+[section outro]
+bars: 4

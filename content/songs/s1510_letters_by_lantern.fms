@@ -1,0 +1,50 @@
+# letters by lantern: batch B10
+id: s1510_letters_by_lantern
+title: Letters by Lantern
+artist: a117_roscoe_and_alma_teague
+year: 1966
+genre: bluegrass
+mood: tender, hopeful
+energy: 3
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: love, memory, home
+vocal: duet
+source: library
+bpm: 112
+style: 1960s bluegrass duet, banjo, flat-top guitar, fiddle, tight male and female harmony vocals, mid-tempo and sweet
+seed: 90663
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Dear Alma, the war is long
+lyrics: Dear Roscoe, the fields are bare
+lyrics: Every night by lantern light
+lyrics: I write you one more prayer
+[section chorus]
+bars: 8
+lyrics: Letters by lantern
+lyrics: Send them home to me
+lyrics: Letters by lantern
+lyrics: Tied in a ribbon, three
+[section verse2 < verse]
+lyrics: Mail comes once a month or less
+lyrics: Postmark smudged in rain
+lyrics: I read them until the corners tear
+lyrics: Then I read them again
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: When you come home I'll hold you tight
+lyrics: We'll burn the pile in the stove
+lyrics: But I'll keep the very last one
+lyrics: Folded in my coat
+[section outro]
+bars: 8

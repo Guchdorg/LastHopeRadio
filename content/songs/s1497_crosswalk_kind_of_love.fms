@@ -1,0 +1,50 @@
+# crosswalk kind of love: batch B10
+id: s1497_crosswalk_kind_of_love
+title: Crosswalk Kind of Love
+artist: a051_maple_street_social
+year: 1991
+genre: soft_rock
+mood: upbeat, hopeful
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: love, small_town
+vocal: group
+source: library
+bpm: 100
+style: early 1990s bright soft rock, acoustic guitar, piano, light percussion, warm group harmonies, cheerful mid-tempo
+seed: 5709
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Every morning at the corner
+lyrics: You wait for the little man to glow
+lyrics: I'm on the other side with coffee
+lyrics: Pretending I've got somewhere to go
+[section chorus]
+bars: 8
+lyrics: Crosswalk kind of love
+lyrics: Meet me in the middle
+lyrics: Crosswalk kind of love
+lyrics: Before the light turns red
+[section verse2 < verse]
+lyrics: You wave with your hand in your pocket
+lyrics: I smile like I didn't plan it
+lyrics: The crossing guard rolls his eyes
+lyrics: He's seen this show before
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: One of these mornings I'll say hello
+lyrics: Or maybe you will first
+lyrics: Either way, the light is green
+lyrics: And the day has just begun
+[section outro]
+bars: 8

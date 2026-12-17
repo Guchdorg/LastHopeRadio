@@ -1,0 +1,50 @@
+# muffler hanging by a wire: batch AB
+id: s1010_muffler_hanging_by_a_wire
+title: Muffler Hanging by a Wire
+artist: a187_gristmill
+year: 1992
+genre: alt_rock
+mood: wry, upbeat
+energy: 4
+tod: day
+weather: any
+season: summer
+phase: any
+themes: humor, road
+vocal: group
+bpm: 128
+style: college alt rock, jangly distorted guitars, loud-quiet dynamics, shouted male vocal, rough lo-fi production, college alt rock, jangly distorted guitars, loud-quiet dynamics, shouted male vocal, rough lo-fi production, 1990s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:52
+source: library
+seed: 82434
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Parked outside the record store
+lyrics: Smoke out the tail pipe
+lyrics: Rattle rattle on the road
+lyrics: Hold it with a coat hanger
+[section chorus]
+bars: 8
+lyrics: Muffler hanging by a wire
+lyrics: Sparks fly up on the road
+lyrics: Muffler hanging by a wire
+lyrics: Still got a lot of miles to go
+[section verse2 < verse]
+lyrics: Mechanic says, "It's done"
+lyrics: I say, "One more year"
+lyrics: Gonna drive it till it falls
+lyrics: Right here
+[section solo]
+bars: 36
+[section bridge]
+bars: 8
+lyrics: Everyone hears me coming
+lyrics: Everyone hears me go
+lyrics: That's a kind of freedom
+lyrics: Loud and cheap and slow
+[section outro]
+bars: 4

@@ -1,0 +1,48 @@
+# the cello in the hall: batch B08
+id: s1410_the_cello_in_the_hall
+title: The Cello in the Hall
+artist: a177_fern_hollis
+year: 1993
+genre: folk
+mood: melancholy, peaceful
+energy: 1
+tod: night, evening
+weather: fog
+season: winter
+phase: any
+themes: memory, loss, home
+vocal: f
+source: library
+bpm: 66
+style: intimate indie folk, soft acoustic guitar, cello, breathy female vocal, quiet bedroom production, 1990s, slow and hushed
+seed: 19050
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:24
+
+[section intro]
+bars: 4
+[section verse]
+bars: 6
+lyrics: Grandmother's cello leans in the hall
+lyrics: Dust across the strings
+lyrics: Nobody's played it since the funeral
+lyrics: Nobody remembers what she played
+[section chorus]
+bars: 8
+lyrics: The cello in the hall
+lyrics: Waiting for a hand
+lyrics: The cello in the hall
+lyrics: Humming where we stand
+[section verse2 < verse]
+lyrics: I drew the bow across it once
+lyrics: It groaned like an old door
+lyrics: Then something warm and golden
+lyrics: Rolled across the floor
+[section bridge]
+bars: 8
+lyrics: Some things keep the music
+lyrics: Long after we're gone
+lyrics: Wood remembers every pair of fingers
+lyrics: And plays the song along
+[section outro]
+bars: 8

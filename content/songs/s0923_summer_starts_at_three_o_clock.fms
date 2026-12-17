@@ -1,0 +1,44 @@
+# summer starts at three o'clock: batch Z
+id: s0923_summer_starts_at_three_o_clock
+title: Summer Starts at Three O'Clock
+artist: a071_rocket_summer_club
+year: 1985
+genre: pop80s
+mood: upbeat
+energy: 5
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: friends, freedom, humor
+vocal: group
+bpm: 132
+style: bouncy one-hit synth-pop, sparkly keys, handclaps, drum machine, group chant chorus, bright 1980s synth pop, sparkling keyboards, drum machine, handclaps, peppy group vocals
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:55
+source: library
+seed: 82347
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Last bell rings at three
+lyrics: Backpacks in the air
+lyrics: Summer starts right now
+lyrics: Without a single care
+[section chorus]
+bars: 8
+lyrics: Summer starts at three o'clock
+lyrics: Everybody run
+lyrics: Summer starts at three o'clock
+lyrics: Just look at the sun
+[section verse2 < verse]
+lyrics: Sneakers on the bus ride
+lyrics: Pool is opening wide
+lyrics: Nothing to do till September
+lyrics: But have fun outside
+[section solo]
+bars: 48
+[section outro]
+bars: 4

@@ -1,0 +1,45 @@
+# furnace kicked on sunday: batch Q
+id: s0572_furnace_kicked_on_sunday
+title: Furnace Kicked On Sunday
+artist: a146_jordan_road_singers
+year: 1982
+genre: gospel
+mood: upbeat, hopeful
+energy: 4
+tod: morning
+weather: cold
+season: winter
+phase: any
+themes: faith, humor, small_town
+vocal: group
+bpm: 112
+seed: 44031
+source: library
+style: southern gospel choir, piano, organ, bass, warm mixed choir harmonies, joyful clapping groove, early 80s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Twenty degrees and the sanctuary shivers, hats on
+lyrics: Pastor in his overcoat is preaching through the news
+lyrics: Then there came a rumble from the cellar down below
+lyrics: And a cheer went up like thunder, and the heat began to flow
+[section chorus]
+bars: 16
+lyrics: The furnace kicked on Sunday, praise the Lord!
+lyrics: The furnace kicked on Sunday, praise the Lord!
+lyrics: Warm air in the sanctuary, it's a mighty good sign
+lyrics: The furnace kicked on Sunday, and it's fine
+[section verse2]
+bars: 8
+lyrics: Hallelujah, say the deacons, and we'll sing a little louder
+lyrics: Coats come off the shoulders, hands are stretching out
+lyrics: Thank the Lord for small mercies, and a little bit of powder
+lyrics: For the boiler, and the people, and the lands
+[section solo]
+bars: 8
+[section outro]
+bars: 8

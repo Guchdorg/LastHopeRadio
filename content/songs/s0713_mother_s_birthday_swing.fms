@@ -1,0 +1,48 @@
+id: s0713_mother_s_birthday_swing
+title: Mother's Birthday Swing
+artist: a134_lucky_ferrante
+year: 1966
+genre: jazz_lounge
+mood: upbeat, tender
+energy: 4
+tod: evening
+weather: any
+season: spring
+phase: any
+themes: family, memory
+vocal: m
+bpm: 128
+style: swinging lounge jazz, big band horns, walking bass, snappy drums, warm crooning male vocal, 1960s supper club, bright and affectionate
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:52
+source: library
+seed: 80525
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Every April twelfth we crowd her yard
+lyrics: cousins coming in from near and far
+lyrics: Dad's in his good necktie, grinning wide
+lyrics: holding a present he can't hide
+lyrics: the cake leans left, the radio's on
+lyrics: somebody's picking an old swing song
+[section chorus]
+bars: 12
+lyrics: Swing, Mother, swing, you've got another year
+lyrics: swing, Mother, swing, and we'll all go round
+lyrics: you taught us to dance on the kitchen floor
+lyrics: swing, Mother, swing, you're the best in town
+[section verse2 < verse]
+lyrics: The candles burn crooked, the kids count the rows
+lyrics: she blows them all out, and nobody knows
+lyrics: Grandpa calls her sweetheart, like in forty-two
+lyrics: and she turns pink and says, oh, you
+lyrics: she wished for all of us, and here we are
+lyrics: swinging in the yard 'neath the evening star
+[section solo]
+bars: 16
+[section outro]
+bars: 8
+

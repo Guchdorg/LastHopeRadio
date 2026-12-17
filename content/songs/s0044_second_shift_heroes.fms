@@ -1,0 +1,51 @@
+# second shift heroes: est 2:54 (174s)
+id: s0044_second_shift_heroes
+title: Second Shift Heroes
+artist: a029_dirk_maloney
+year: 1982
+genre: classic_rock
+mood: defiant, upbeat
+energy: 5
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: work, friends
+vocal: m
+source: library
+bpm: 132
+style: arena rock, crunchy guitars, synth pads, punchy drums, belting male vocal, anthemic stomping chorus, big gang vocals, early 1980s polished production
+seed: 4106
+form: intro verse prechorus chorus verse2 prechorus chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Punch the clock at three with a thermos and a prayer
+lyrics: Steel dust in my collar and my coffee's going cold in there
+lyrics: Nobody's gonna write about the work that we do
+lyrics: But the lights come on in a thousand homes because of you
+[section verse2 < verse]
+lyrics: Sparks along the ceiling like the Fourth of July
+lyrics: Foreman's got a clipboard and a tired old eye
+lyrics: We carry every ounce of what the day left behind
+lyrics: And we sing above the engines just to keep a steady mind
+[section prechorus]
+bars: 4
+lyrics: Hands like iron, backs like stone
+lyrics: Nobody gets through this alone
+[section chorus]
+bars: 8
+lyrics: Second shift heroes, we don't need a crown
+lyrics: Second shift heroes keep the whole world turning round
+lyrics: Hear the whistle blowing, hear the thousand boots
+lyrics: Second shift heroes, standing up for you
+[section bridge]
+bars: 8
+lyrics: Midnight on the line, we've got each other's backs
+lyrics: Sparks up in the rafters, rain on the roof like tacks
+[section solo]
+bars: 32
+[section intro]
+bars: 4
+[section outro]
+bars: 4

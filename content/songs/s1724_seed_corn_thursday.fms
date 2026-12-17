@@ -1,0 +1,48 @@
+# seed corn thursday: batch B16
+id: s1724_seed_corn_thursday
+title: Seed Corn Thursday
+artist: a010_ray_don_whitlow
+year: 1983
+genre: country
+mood: wry, tender
+energy: 2
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: work, small_town, memory
+vocal: m
+source: library
+bpm: 96
+style: slow shuffle, 1980s country, dry drawl, steady brushed snare
+seed: 13774
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:50
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Calendar by the register, April's got a mule
+lyrics: Somebody circled Thursday, said it's seed corn day
+lyrics: Old Mr. Haskins counts his change in nickels
+lyrics: Coffee in a paper cup by day
+[section chorus]
+bars: 8
+lyrics: Circle the day, circle the day
+lyrics: Mark it in pencil, it might rain away
+lyrics: Feed store calendar, seed and straw
+lyrics: Hanging on a nail by the screen door
+[section verse2 < verse]
+lyrics: Pickup trucks are lined up like a church
+lyrics: Everybody knows whose dog is in the bed
+lyrics: Soon enough the fields will all be furrowed
+lyrics: Everything I need was written down in red
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Pages turn but the town stays put
+lyrics: Every month has a mud-stained boot
+[section outro]
+bars: 4

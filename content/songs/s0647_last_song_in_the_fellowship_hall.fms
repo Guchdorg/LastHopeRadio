@@ -1,0 +1,53 @@
+id: s0647_last_song_in_the_fellowship_hall
+title: Last Song in the Fellowship Hall
+artist: a078_verna_lee_banks
+year: 1972
+genre: soul_rnb
+mood: tender, hopeful
+energy: 2
+tod: evening
+weather: any
+season: spring
+phase: any
+themes: love, small_town, faith
+vocal: f
+source: library
+bpm: 70
+seed: 60023
+meter: 3
+style: sixties soul ballad, strings, mellow guitar, tambourine, powerful warm female vocal, slow sway, 6/8 feel, early 1970s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:05
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Folding chairs against the wall
+lyrics: and a tablecloth of white
+lyrics: Casserole dishes steaming by the coffee urn
+lyrics: The youth group's got a record
+lyrics: player and a string of party lights
+lyrics: And the preacher's boy is looking at me
+lyrics: and I want to turn
+[section chorus]
+bars: 8
+lyrics: Last song in the fellowship hall
+lyrics: Under the fluorescent hum
+lyrics: Last song in the fellowship hall
+lyrics: Hold me till the last song's done
+[section verse2 < verse]
+lyrics: Mama's watching from the kitchen
+lyrics: with a ladle in her hand
+lyrics: Daddy's pretending he's
+lyrics: not looking at the floor
+lyrics: We are two left feet in a very holy land
+lyrics: But I'm happy as I've ever been before
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Sway, just sway
+lyrics: Let the whole world fade away
+[section outro]
+bars: 4

@@ -1,0 +1,49 @@
+# second cup of coffee: batch C song
+id: s0073_second_cup_of_coffee
+title: Second Cup of Coffee
+artist: a043_paul_delacroix
+year: 1978
+genre: soft_rock
+mood: upbeat, peaceful
+energy: 2
+tod: morning
+weather: any
+season: any
+phase: any
+themes: home, work
+vocal: m
+source: library
+bpm: 88
+style: mellow 1970s soft rock, warm electric piano, soft saxophone fills, brushed drums, smooth male tenor vocal, easy morning groove
+seed: 7301
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:54
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Alarm clock's got a lot to say
+lyrics: I tell it, friend, not yet
+lyrics: the neighbor's radio is playing something sweet
+lyrics: and the sunlight's on the sink
+[section chorus]
+bars: 8
+lyrics: It's only the second cup of coffee
+lyrics: and the world's already all right
+lyrics: the paper's on the step, the birds are loud
+lyrics: and nobody's picked a fight
+[section verse2]
+bars: 8
+lyrics: There's a bus I'm gonna miss by now
+lyrics: a shirt I never ironed
+lyrics: but the toast came out the perfect shade
+lyrics: and I'm feeling mighty blessed
+[section solo]
+bars: 8
+[section bridge]
+bars: 4
+lyrics: Tomorrow has a lot of things
+lyrics: but it can wait outside
+[section outro]
+bars: 8

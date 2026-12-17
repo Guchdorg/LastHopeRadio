@@ -1,0 +1,50 @@
+# mirror ball sermon: batch AE funk
+id: s1068_mirror_ball_sermon
+title: Mirror Ball Sermon
+artist: a218_jericho_satin
+year: 1985
+genre: soul_rnb
+mood: upbeat, defiant
+energy: 5
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, faith
+vocal: m
+bpm: 122
+style: mid-1980s Minneapolis funk-rock, crunchy rock guitar riffs, chicken-scratch rhythm guitar, drum machine and live fills, synth horn stabs, falsetto vocal with screams, wailing guitar solo, 1985
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:37
+source: library
+seed: 61014
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pastor of the beat
+lyrics: Preacher of the groove
+lyrics: Congregation's on its feet
+lyrics: Nobody wants to move
+[section chorus]
+bars: 8
+lyrics: Hallelujah, spin
+lyrics: Spin that mirror ball
+lyrics: Hallelujah, spin
+lyrics: Saved by it all
+[section verse2 < verse]
+lyrics: Collection plate's a hat
+lyrics: Hymnal is a drum
+lyrics: Amen to all of that
+lyrics: Sunday's gonna come
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Clap your hands
+lyrics: Raise it up
+lyrics: Fill the room
+lyrics: Fill the cup
+[section outro]
+bars: 4

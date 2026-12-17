@@ -1,0 +1,44 @@
+# gray bus windows: batch B12
+id: s1583_gray_bus_windows
+title: Gray Bus Windows
+artist: a224_the_pale_umbrellas
+year: 1986
+genre: alt_rock
+mood: melancholy, wry
+energy: 3
+tod: morning
+weather: fog
+season: fall
+phase: any
+themes: road, memory, night
+vocal: m
+source: library
+bpm: 118
+style: gloomy-but-catchy post-punk, chorus-drenched guitars, prominent melodic bass, tight drums, deadpan male vocal, mid-1980s
+seed: 35916
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:42
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Fog on the windows of the number nine
+lyrics: Nobody looks at anybody
+lyrics: A man with a briefcase reads the dark
+lyrics: I trace a name in the steam
+[section chorus]
+bars: 8
+lyrics: Gray bus windows, rolling by
+lyrics: Gray bus windows, don't ask why
+lyrics: Every stop is just a story
+lyrics: Gray bus windows, gray sky
+[section verse2 < verse]
+lyrics: The driver hums a song he doesn't know
+lyrics: The heater clanks like old regrets
+lyrics: We pass the factory, we pass the church
+lyrics: We pass the place I used to be
+[section solo]
+bars: 32
+[section outro]
+bars: 4

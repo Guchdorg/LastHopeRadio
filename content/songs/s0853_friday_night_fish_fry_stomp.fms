@@ -1,0 +1,44 @@
+# friday night fish fry stomp: batch X
+id: s0853_friday_night_fish_fry_stomp
+title: Friday Night Fish Fry Stomp
+artist: a110_the_delta_salt_kings
+year: 1968
+genre: blues
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: friends, small_town
+vocal: group
+bpm: 112
+style: juke joint blues, stomping rhythm, slide guitar, harmonica, gruff male group vocals, juke joint blues, stomping rhythm, slide guitar, harmonica, gruff male group vocals, late 1960s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82277
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Grease in the pan and the skillets sing
+lyrics: Fish is frying, the whole yard rings
+lyrics: Ladies in the kitchen, men by the shed
+lyrics: Everybody's dancing, and fed
+[section chorus]
+bars: 8
+lyrics: Do the fish fry stomp
+lyrics: Everybody stomp
+lyrics: Hush your puppies, shake your feet
+lyrics: Friday night, you can't be beat
+[section verse2 < verse]
+lyrics: Mama's got the music on the porch
+lyrics: Daddy's got a rusty torch
+lyrics: Even the preacher taps his shoe
+lyrics: Fish fry stomp, it's all for you
+[section solo]
+bars: 36
+[section outro]
+bars: 4

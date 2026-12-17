@@ -1,0 +1,50 @@
+# last quarter on the jukebox: batch B08
+id: s1422_last_quarter_on_the_jukebox
+title: Last Quarter on the Jukebox
+artist: a194_last_call_mercantile
+year: 1992
+genre: heartland_rock
+mood: tender, wry
+energy: 3
+tod: night
+weather: any
+season: winter
+phase: any
+themes: memory, small_town, friends
+vocal: group
+source: library
+bpm: 100
+style: bar-band heartland rock, jangly guitars, organ, rolling bass, worn male vocal, early 1990s, slow-rolling and warm
+seed: 5106
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Quarter in my pocket
+lyrics: Warm from my hand
+lyrics: Five hundred songs to pick from
+lyrics: One that makes me stand
+[section chorus]
+bars: 8
+lyrics: Last quarter on the jukebox
+lyrics: One more for the road
+lyrics: Last quarter on the jukebox
+lyrics: Tell them how it goes
+[section verse2 < verse]
+lyrics: Waitress leans against the bar
+lyrics: Heard it twice before
+lyrics: Still she hums the chorus
+lyrics: And pours me one more
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Everybody's got a song
+lyrics: That fits their quiet years
+lyrics: Mine costs twenty-five cents
+lyrics: And disappears into the night
+[section outro]
+bars: 8

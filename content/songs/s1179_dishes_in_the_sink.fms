@@ -1,0 +1,44 @@
+# dishes in the sink: batch B02
+id: s1179_dishes_in_the_sink
+title: Dishes in the Sink
+artist: a186_walter_and_ruthie_gaines
+year: 1977
+genre: soul_rnb
+mood: wry, tender
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, home, humor
+vocal: duet
+source: library
+bpm: 92
+style: 1970s soul duet, funky bass, wah guitar, string swells, conversational male and female vocals, warm and teasing groove
+seed: 96253
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: You said you'd wash them yesterday
+lyrics: I said I'd do it today
+lyrics: Plates are stacked up to the sky
+lyrics: And neither one will say
+[section chorus]
+bars: 8
+lyrics: Dishes in the sink
+lyrics: Tell me what you think
+lyrics: Dishes in the sink
+lyrics: We're gonna lose a link
+[section verse2 < verse]
+lyrics: Fine, I'll take the soapy side
+lyrics: You can dry with me
+lyrics: Hands are touching under the foam
+lyrics: And that's where we agree
+[section solo]
+bars: 20
+[section outro]
+bars: 4

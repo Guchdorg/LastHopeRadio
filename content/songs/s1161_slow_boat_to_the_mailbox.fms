@@ -1,0 +1,44 @@
+# slow boat to the mailbox: batch B02
+id: s1161_slow_boat_to_the_mailbox
+title: Slow Boat to the Mailbox
+artist: a170_moonlit_pines
+year: 1984
+genre: soft_rock
+mood: upbeat, peaceful
+energy: 2
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: home, small_town, humor
+vocal: group
+source: library
+bpm: 100
+style: mellow harmony pop-rock, acoustic guitars, soft sax, gentle bass, smooth group vocals, yacht-rock polish, easy and breezy
+seed: 96127
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Gravel road is long today
+lyrics: Ninety steps or so
+lyrics: Past the dog and past the fence
+lyrics: With nowhere else to go
+[section chorus]
+bars: 8
+lyrics: Slow boat to the mailbox
+lyrics: Sail on in your slippers
+lyrics: Slow boat to the mailbox
+lyrics: Maybe there's a letter
+[section verse2 < verse]
+lyrics: Bills and seed catalogs
+lyrics: A postcard from my aunt
+lyrics: Mostly it's a lovely walk
+lyrics: And that's the thing I want
+[section solo]
+bars: 24
+[section outro]
+bars: 4

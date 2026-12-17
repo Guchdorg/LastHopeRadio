@@ -1,0 +1,43 @@
+# warm church basement: batch Q
+id: s0561_warm_church_basement
+title: Warm Church Basement
+artist: a081_bonnie_jean_foxworth
+year: 1979
+genre: soul_rnb
+mood: peaceful, hopeful
+energy: 2
+tod: evening
+weather: cold
+season: winter
+phase: any
+themes: faith, home, friends
+vocal: f
+bpm: 76
+seed: 43943
+source: library
+style: gospel-tinged soul, organ, horns, steady drums, soaring female vocal, slow burning groove, 1970s
+form: intro verse chorus verse2 chorus chorus outro
+# est 2:56
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Down the stairs to the basement where the radiators sing
+lyrics: Folding chairs in circles and the coffee on the stand
+lyrics: Snow is on the steps and the whole world's turning grey
+lyrics: But somebody left the lights on, and holds your hand
+[section chorus]
+bars: 8
+lyrics: There's a warm church basement waiting
+lyrics: Come on in out of the cold
+lyrics: There's a warm church basement waiting
+lyrics: Nobody's ever too old
+[section verse2]
+bars: 8
+lyrics: Pastor's wife is pouring from a big percolating urn
+lyrics: Little ones are coloring with crayons in the corner
+lyrics: Lonely folks are laughing and the stranger finds a turn
+lyrics: At the table, and he feels like a part of the order
+[section outro]
+bars: 8

@@ -1,0 +1,44 @@
+# whistle at the crossroads store: batch Y
+id: s0866_whistle_at_the_crossroads_store
+title: Whistle at the Crossroads Store
+artist: a012_the_prewitt_brothers
+year: 1966
+genre: country
+mood: wry, peaceful
+energy: 3
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: small_town, road, memory
+vocal: group
+bpm: 116
+style: vintage country harmony, acoustic guitars, upright bass, light snare, tight brother harmonies, 1960s country harmony, relaxed train-beat shuffle, twangy guitar
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82290
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Number nine comes through at noon
+lyrics: Rattles every jar on the shelf
+lyrics: Old man Tate sets down his checkers
+lyrics: Says he'll count the cars himself
+[section chorus]
+bars: 8
+lyrics: Whistle at the crossroads store
+lyrics: Ninety boxcars, maybe more
+lyrics: Kids are counting on the porch
+lyrics: Waving till the last car's gone
+[section verse2 < verse]
+lyrics: Where it's headed I can't say
+lyrics: Memphis maybe, or Mobile Bay
+lyrics: A man could ride it out of here
+lyrics: If he ever found the nerve someday
+[section solo]
+bars: 40
+[section outro]
+bars: 4

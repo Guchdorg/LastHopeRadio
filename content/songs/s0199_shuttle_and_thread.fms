@@ -1,0 +1,51 @@
+# shuttle and thread: est 2:45
+id: s0199_shuttle_and_thread
+title: Shuttle and Thread
+artist: a054_hollis_greer
+year: 1968
+genre: folk
+mood: melancholy, tender
+energy: 2
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, family, memory
+vocal: m
+bpm: 74
+meter: 3
+style: 1960s folk waltz, fingerpicked acoustic guitar, upright bass, soft harmonica, plain warm male vocal, quiet and sincere
+seed: 18416
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: My mother worked the cotton mill from the age of twelve
+lyrics: the lint was in her hair and the loom was in her bones
+lyrics: she said the noise goes quiet after a year or two
+lyrics: and the quiet is the loudest thing you'll know
+[section chorus]
+bars: 8
+lyrics: Shuttle and thread, shuttle and thread
+lyrics: the whole town was woven by the hands that bled
+lyrics: cloth for a hundred thousand beds
+lyrics: and none of it for her own bed
+[section verse2]
+bars: 8
+lyrics: The whistle called the shift and the girls came in
+lyrics: with their ribbons in the dark before the day
+lyrics: they ran the looms till the cotton filled the air
+lyrics: and they sang to keep the rhythm, anyway
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: Now the mill is bricks and the creek runs green
+lyrics: there's a loom in a museum, so they say
+lyrics: but I can hear it hum when the wind is low
+lyrics: and my mother's in the rhythm, all the day
+[section outro]
+bars: 4

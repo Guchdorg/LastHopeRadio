@@ -1,0 +1,49 @@
+# ninety-eight in the shade: batch R
+id: s0615_ninety_eight_in_the_shade
+title: Ninety-Eight in the Shade
+artist: a112_gutbucket_jones
+year: 1965
+genre: blues
+mood: wry, defiant
+energy: 3
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: humor, work, small_town
+vocal: m
+bpm: 96
+seed: 50813
+source: library
+style: rough barrelhouse blues, honky-tonk piano, bottleneck guitar, simple drums, rasping male vocal, mid 1960s, slow sweaty swagger
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Ninety-eight in the shade and there ain't no shade
+lyrics: Dog's flat out on the kitchen floor
+lyrics: Mule won't move and the creek has stayed
+lyrics: Down to a trickle and a little more
+[section chorus]
+bars: 8
+lyrics: Ninety-eight in the shade, lord
+lyrics: Ninety-eight in the shade
+lyrics: Sweat on the keys and my money's frayed
+lyrics: Ninety-eight in the shade
+[section verse2]
+bars: 8
+lyrics: Boss says work but the field says wait
+lyrics: Water jug's empty and the well is low
+lyrics: I'd trade my hat for a cold front's gate
+lyrics: And a good long rain, I know
+[section bridge]
+bars: 16
+lyrics: Feed store fan is turning in slow
+lyrics: Man in the doorway fans his face
+lyrics: Everybody's talking about the heat, you know
+lyrics: And hoping for a cool place
+[section outro]
+bars: 8

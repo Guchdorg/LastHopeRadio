@@ -1,0 +1,44 @@
+# faithful as the creek is long: batch X
+id: s0859_faithful_as_the_creek_is_long
+title: Faithful as the Creek Is Long
+artist: a120_clinch_river_quartet
+year: 1969
+genre: bluegrass
+mood: upbeat, tender
+energy: 4
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: friends, river
+vocal: group
+bpm: 136
+style: bluegrass gospel, tight a cappella harmonies, banjo, acoustic guitar, upright bass, bluegrass gospel, tight harmonies, fast banjo and acoustic guitar, upright bass, late 1960s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:56
+source: library
+seed: 82283
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Creek runs on through the hollow wide
+lyrics: Brother, I'm here by your side
+lyrics: Through the drought and through the flood
+lyrics: Friends are better than the blood
+[section chorus]
+bars: 8
+lyrics: Faithful as the creek is long
+lyrics: I will sing you home a song
+lyrics: Faithful as the creek is long
+lyrics: Never wrong, never wrong
+[section verse2 < verse]
+lyrics: Mountains rise and mountains fall
+lyrics: You're the one I'd always call
+lyrics: When the storm comes down the glen
+lyrics: I'll be faithful once again
+[section solo]
+bars: 52
+[section outro]
+bars: 4

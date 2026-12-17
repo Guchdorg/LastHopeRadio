@@ -1,0 +1,50 @@
+# lanterns on the overpass: batch B03
+id: s1192_lanterns_on_the_overpass
+title: Lanterns on the Overpass
+artist: a163_dennis_hollister
+year: 1979
+genre: classic_rock
+mood: hopeful, upbeat
+energy: 4
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: freedom, night, friends
+vocal: m
+bpm: 120
+style: 1970s arena rock, layered guitars, soaring male tenor, rolling piano, big chorus, anthemic with pounding toms
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:56
+source: library
+seed: 43678
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: We climbed up on the overpass at midnight
+lyrics: Held a lantern up to the stars
+lyrics: Trucks went by like thunder underneath us
+lyrics: Every one of us wanted to know who we are
+[section chorus]
+bars: 8
+lyrics: Light them up, lanterns on the overpass
+lyrics: Light them up, don't let the dark win fast
+lyrics: We're just kids with a flame in a glass
+lyrics: Lanterns on the overpass
+[section verse2 < verse]
+lyrics: Someone passed a thermos round the circle
+lyrics: Someone's brother played a rusty guitar
+lyrics: Nobody said a word about tomorrow
+lyrics: Tomorrow can wait, it's not far
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: And the wind came down from the water tower
+lyrics: Carried our names off to the sea
+lyrics: Hold the light a little higher
+lyrics: Hold the light for me
+[section outro]
+bars: 4

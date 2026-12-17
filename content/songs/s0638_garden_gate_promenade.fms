@@ -1,0 +1,30 @@
+id: s0638_garden_gate_promenade
+title: Garden Gate Promenade
+artist: a140_glen_ames_ensemble
+year: 1969
+genre: instrumental
+mood: upbeat, tender
+energy: 3
+tod: day
+weather: any
+season: spring
+phase: any
+themes: nature, love
+vocal: none
+source: library
+bpm: 108
+seed: 60014
+style: 1960s easy-listening instrumental, vibraphone, soft guitar, upright bass, light brushed drums, strolling bossa-tinged spring feel
+form: intro theme theme2 bridge theme outro
+# est 2:57
+
+[section intro]
+bars: 8
+[section theme]
+bars: 20
+[section theme2]
+bars: 20
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

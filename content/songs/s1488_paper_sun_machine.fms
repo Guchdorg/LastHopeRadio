@@ -1,0 +1,50 @@
+# paper sun machine: batch B10
+id: s1488_paper_sun_machine
+title: Paper Sun Machine
+artist: a035_the_ohio_fuse
+year: 1970
+genre: classic_rock
+mood: hopeful, upbeat
+energy: 4
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: hope, freedom
+vocal: group
+source: library
+bpm: 128
+style: late-sixties rock, jangly guitar, combo organ, driving drums, harmonized group vocals, bright morning feel
+seed: 72912
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Cut a sun from yellow paper
+lyrics: Taped it to my bedroom glass
+lyrics: Now it's morning all day long
+lyrics: And I don't want it to pass
+[section chorus]
+bars: 8
+lyrics: Paper sun machine
+lyrics: Shine on me, shine on me
+lyrics: Paper sun machine
+lyrics: Make the whole world gold
+[section verse2 < verse]
+lyrics: Teacher says to face the facts
+lyrics: Dad says get a steady job
+lyrics: I say there's a better light
+lyrics: Than the one the clock has got
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Fold it up and keep it near
+lyrics: Open it when skies are grey
+lyrics: Every kid can make a sun
+lyrics: If he's got a pair of scissors
+[section outro]
+bars: 4

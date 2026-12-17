@@ -1,0 +1,50 @@
+# cellophane window: batch B05
+id: s1279_cellophane_window
+title: Cellophane Window
+artist: a164_the_vinyl_wolves
+year: 1969
+genre: classic_rock
+mood: tense, wry
+energy: 4
+tod: day
+weather: fog
+season: fall
+phase: any
+themes: memory, night
+vocal: group
+source: library
+bpm: 124
+style: 1960s garage psych rock, fuzz guitar, farfisa organ, tambourine, snarling male vocal, lo-fi reverb, swirling and trippy, 1969
+seed: 70381
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:58
+
+[section verse]
+bars: 8
+lyrics: Yellow in the window glass
+lyrics: Faces drifting by
+lyrics: Bus is rolling through the fog
+lyrics: Orange in the sky
+[section chorus]
+bars: 8
+lyrics: Cellophane window, look at me
+lyrics: Cellophane window, what do I see
+lyrics: Colors melt, the road goes round
+lyrics: Cellophane window, up and down
+[section verse2 < verse]
+lyrics: Girl with a paper crown
+lyrics: Sits across from me
+lyrics: Says the driver's got no map
+lyrics: But we're all going free
+[section bridge]
+bars: 8
+lyrics: Spinning, spinning, spinning round
+lyrics: Where the world is not on the ground
+lyrics: Paper crown and paper sun
+lyrics: Everybody's on the run
+[section intro]
+bars: 4
+[section solo]
+bars: 28
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# photocopy valentine: batch B04
+id: s1262_photocopy_valentine
+title: Photocopy Valentine
+artist: a201_plastic_meridian
+year: 1983
+genre: new_wave
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: any
+season: winter
+phase: any
+themes: love, humor, work
+vocal: group
+source: library
+bpm: 140
+style: new wave pop, angular guitar, buzzing synth, electronic drums, nasal male vocal, jittery energy, 1983 office-pop
+seed: 62587
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:05
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Slipped it in the copier at the office
+lyrics: Made a hundred copies of my heart
+lyrics: Taped one to the water cooler
+lyrics: Taped one to the filing cart
+[section chorus]
+bars: 16
+lyrics: Photocopy valentine, one for you
+lyrics: Photocopy valentine, one for two
+lyrics: Photocopy valentine, can't you see
+lyrics: Every copy says it's you for me
+[section verse2 < verse]
+lyrics: Toner on my fingers and the hum
+lyrics: Boss walks in and I play dumb
+lyrics: Secretary Susan smiles and nods
+lyrics: Maybe she knows, and I'll thank the gods
+[section solo]
+bars: 32
+[section outro]
+bars: 8

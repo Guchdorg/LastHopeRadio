@@ -1,0 +1,48 @@
+# pennies in the food court: batch B16
+id: s1746_pennies_in_the_food_court
+title: Pennies in the Food Court
+artist: a076_pastel_riot
+year: 1988
+genre: pop80s
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: any
+season: summer
+phase: any
+themes: friends, humor, small_town
+vocal: group
+source: library
+bpm: 128
+style: quirky synth-pop, late 1980s, chirpy keyboards, drum machine, jangly guitar, mixed group vocals
+seed: 22923
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:45
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pennies in my pocket, sneakers on the tile
+lyrics: Pretzel stand is smoking, that's the smell
+lyrics: Girls are by the fountain tossing coins
+lyrics: Wishing on a day that's going well
+[section chorus]
+bars: 8
+lyrics: Mall fountain wishes, shiny and bright
+lyrics: Mall fountain wishes, make it come right
+lyrics: Toss in a penny and close your eyes
+lyrics: Mall fountain wishes in the sky
+[section verse2 < verse]
+lyrics: Boys are by the music store
+lyrics: Trying not to look this way
+lyrics: Fountain sprays a silver curtain
+lyrics: Everybody wants to play
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: What do you wish for, what do you pray
+lyrics: Make it quick before we go away
+[section outro]
+bars: 4

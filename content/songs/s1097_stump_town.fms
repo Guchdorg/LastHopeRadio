@@ -1,0 +1,50 @@
+# stump town: batch AG grunge trio
+id: s1097_stump_town
+title: Stump Town
+artist: a226_slugbark
+year: 1989
+genre: alt_rock
+mood: tense, defiant
+energy: 4
+tod: night, evening
+weather: rain
+season: fall
+phase: any
+themes: small_town, work
+vocal: m
+bpm: 88
+style: 1989 raw grunge single, drop-tuned sludgy heavy guitar, thudding drums, fuzzy bass, raspy shouted male vocal, lo-fi
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:54
+source: library
+seed: 41907
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rain on the mill
+lyrics: Rain on the hill
+lyrics: Same shift again
+lyrics: Same dull chill
+[section chorus]
+bars: 8
+lyrics: Stump town, stump town
+lyrics: Nothing left to cut
+lyrics: Stump town, stump town
+lyrics: Nobody leaves, so what
+[section verse2 < verse]
+lyrics: Truck won't start
+lyrics: Radio's dead
+lyrics: Grey in the sky
+lyrics: Grey in my head
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Hold it down
+lyrics: Hold it down
+lyrics: Sink it slow
+lyrics: Into the ground
+[section outro]
+bars: 4

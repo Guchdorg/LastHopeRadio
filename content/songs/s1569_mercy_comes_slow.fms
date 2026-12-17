@@ -1,0 +1,48 @@
+# mercy comes slow: batch B12
+id: s1569_mercy_comes_slow
+title: Mercy Comes Slow
+artist: a034_lena_strickland
+year: 1979
+genre: classic_rock
+mood: tense, hopeful
+energy: 3
+tod: night
+weather: storm
+season: fall
+phase: any
+themes: loss, hope, night
+vocal: f
+source: library
+bpm: 98
+style: bluesy rock, slide guitar, organ, tight drums, powerful raspy female vocal, 1970s, smoldering groove
+seed: 25049
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:56
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I've been knocking on a bolted door
+lyrics: Counting every year it's cost
+lyrics: You said forgiveness was a river
+lyrics: I'm still standing at the bank
+[section chorus]
+bars: 8
+lyrics: Mercy comes slow, mercy comes slow
+lyrics: Like a freight train in the snow
+lyrics: Don't you rush me, don't you pray
+lyrics: Mercy comes slow, it comes my way
+[section verse2 < verse]
+lyrics: The storm broke the sky in half
+lyrics: And the radio went to hiss
+lyrics: I sat in the dark with my own name
+lyrics: And finally said it out loud
+[section bridge]
+bars: 8
+lyrics: There's a candle in the window now
+lyrics: Somebody's coming on home tonight
+[section solo]
+bars: 16
+[section outro]
+bars: 4

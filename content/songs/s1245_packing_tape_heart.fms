@@ -1,0 +1,48 @@
+# packing tape heart: batch B04
+id: s1245_packing_tape_heart
+title: Packing Tape Heart
+artist: a169_carolyn_westbrook
+year: 1984
+genre: soft_rock
+mood: melancholy, hopeful
+energy: 1
+tod: morning
+weather: fog
+season: fall
+phase: any
+themes: loss, rebuilding, home
+vocal: f
+source: library
+bpm: 70
+style: adult contemporary soft rock, soaring piano, light drums, sweeping strings, clear female vocal, slow reflective ballad
+seed: 22094
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:12
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Boxes by the door in the pale gray light
+lyrics: Marker on the cardboard, kitchen, books, goodbye
+lyrics: The truck's idling out on Poplar Street
+lyrics: I peel the last strip off the roll
+[section chorus]
+bars: 8
+lyrics: Packing tape heart, hold it together
+lyrics: Packing tape heart, it'll mend in better weather
+lyrics: Packing tape heart, I'm coming through
+lyrics: Everything I own is coming too
+[section verse2 < verse]
+lyrics: I leave the key beneath the plant pot
+lyrics: Wave to the house that I thought I'd got
+lyrics: Fog on the windshield, wipers clear
+lyrics: New town's just a day from here
+[section bridge]
+bars: 8
+lyrics: There's a window waiting somewhere
+lyrics: A kettle and a lamp
+lyrics: A place where the mornings don't know my name
+lyrics: And I can start the whole thing again
+[section outro]
+bars: 4

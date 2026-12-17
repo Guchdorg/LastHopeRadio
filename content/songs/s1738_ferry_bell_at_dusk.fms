@@ -1,0 +1,48 @@
+# ferry bell at dusk: batch B16
+id: s1738_ferry_bell_at_dusk
+title: Ferry Bell at Dusk
+artist: a056_sparrow_hill_singers
+year: 1964
+genre: folk
+mood: peaceful, tender
+energy: 2
+tod: evening
+weather: any
+season: summer
+phase: any
+themes: river, home, small_town
+vocal: group
+source: library
+bpm: 88
+style: traditional folk harmony, early 1960s, acoustic guitar, banjo, upright bass, unison group vocals
+seed: 92488
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Down at the landing the ferryman waits
+lyrics: Lantern swinging in the evening air
+lyrics: Horses stomp upon the planking
+lyrics: Children tumble down the stair
+[section chorus]
+bars: 8
+lyrics: Ring the bell, ring the bell
+lyrics: Ferry's crossing in the dusk
+lyrics: Ring the bell, ring the bell
+lyrics: Carry us across the river tonight
+[section verse2 < verse]
+lyrics: Ohio's wide and the current's slow
+lyrics: Bank on the other side is blue
+lyrics: Women wave their handkerchiefs
+lyrics: Men tip their hats like they do
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: River takes us, river brings us home
+lyrics: Wherever it is we're bound to roam
+[section outro]
+bars: 4

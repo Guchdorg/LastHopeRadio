@@ -1,0 +1,51 @@
+# long way from the river: batch L
+# est 3:12 (192s, 64 bars)
+id: s0353_long_way_from_the_river
+title: Long Way from the River
+artist: a115_jubal_frye
+year: 1986
+genre: blues
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: river, home, memory
+vocal: m
+source: library
+bpm: 80
+style: late-night blues, clean electric guitar, bass, slow drums, weary male vocal, spare and aching, mid-80s
+seed: 6902
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I was born on the Ohio, in a house up on a hill
+lyrics: I heard the barges moaning, and I heard the whistle shrill
+lyrics: Now I'm in a city room with a fan that doesn't turn
+lyrics: And the river's in my head, and I've still got more to learn
+[section chorus]
+bars: 8
+lyrics: I'm a long way from the river, a long way from home
+lyrics: A long way from the water where I used to roam
+lyrics: Every night I hear it calling, like a woman on the shore
+lyrics: I'm a long way from the river, and I'll go no more
+[section verse2]
+bars: 8
+lyrics: Got a job at the plant and a bed in the back
+lyrics: Got a postcard of the river pinned above my rack
+lyrics: The foreman calls me lazy, but I'm only dreaming deep
+lyrics: Of the water in the evening when the world's asleep
+[section solo]
+bars: 8
+[section verse3]
+bars: 8
+lyrics: One of these days I'll pack it up and head on down the line
+lyrics: I'll buy a ticket one way, and the river will be mine
+lyrics: I'll sit there on the bank and I'll listen to it flow
+lyrics: And I'll tell it, I'm sorry, and I'll tell it, I'll never go
+[section outro]
+bars: 4

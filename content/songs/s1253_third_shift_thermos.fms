@@ -1,0 +1,44 @@
+# third shift thermos: batch B04
+id: s1253_third_shift_thermos
+title: Third Shift Thermos
+artist: a191_rick_amundsen
+year: 1986
+genre: heartland_rock
+mood: defiant, hopeful
+energy: 4
+tod: night
+weather: cold
+season: winter
+phase: any
+themes: work, night, family
+vocal: m
+source: library
+bpm: 120
+style: 1980s heartland rock, driving drums, ringing guitar, saxophone solo, gravelly working-man male vocal, anthemic
+seed: 57302
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:04
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Punch the clock at ten past eleven
+lyrics: Steel toe boots and a coat from heaven
+lyrics: Thermos sloshing in my lunch pail
+lyrics: Coffee strong enough to nail
+[section chorus]
+bars: 12
+lyrics: Third shift thermos, hot and black
+lyrics: Holds me up and brings me back
+lyrics: Third shift thermos, one more round
+lyrics: Till the morning whistle sounds
+[section verse2 < verse]
+lyrics: Kids are sleeping in the pink house tonight
+lyrics: Wife left a note by the porch light
+lyrics: Every bolt I tighten is a little for her
+lyrics: Every bolt I tighten brings me home
+[section solo]
+bars: 32
+[section outro]
+bars: 4

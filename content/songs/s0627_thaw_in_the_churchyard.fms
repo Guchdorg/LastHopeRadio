@@ -1,0 +1,60 @@
+id: s0627_thaw_in_the_churchyard
+title: Thaw in the Churchyard
+artist: a145_reverend_amos_pettigrew
+year: 1967
+genre: gospel
+mood: peaceful, hopeful
+energy: 2
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: faith, nature, memory
+vocal: m
+source: library
+bpm: 74
+seed: 60003
+meter: 3
+style: 1960s gospel blues, slow 6/8 piano, soft handclaps, choir humming, booming warm male preacher vocal, gentle and reverent
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:04
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: The snow slid off the cedar
+lyrics: and the graves are showing grass
+lyrics: The ice is leaving gutters
+lyrics: one slow drop at a time
+lyrics: There's a robin on the headstone
+lyrics: where the old folks used to pass
+lyrics: And the bell rope's loose
+lyrics: and ready for a chime
+[section chorus]
+bars: 8
+lyrics: Oh, the ground is letting go
+lyrics: What was frozen starts to flow
+lyrics: Thaw in the churchyard, thaw in my heart
+lyrics: And every winter has to go
+[section verse2 < verse]
+lyrics: Sister Ruth swept off the steps
+lyrics: with a broom of broken straw
+lyrics: Deacon propped the doors
+lyrics: to let the morning in
+lyrics: We buried a good man in the frost
+lyrics: I can't forget what I saw
+lyrics: Now the earth is soft and we can begin
+[section solo]
+bars: 12
+[section verse3 < verse]
+lyrics: Hold on, brother, hold on, sister
+lyrics: to the one who holds the spring
+lyrics: There is mercy in the mud
+lyrics: and mercy in the sun
+lyrics: The cold was only waiting
+lyrics: it was not the final thing
+lyrics: And the sleeping ones will
+lyrics: wake when the winter's done
+[section outro]
+bars: 4

@@ -1,0 +1,43 @@
+# tin roof in july: est 3:22
+id: s1365_tin_roof_in_july
+title: Tin Roof in July
+artist: a176_ada_and_silas_burkett
+year: 1983
+genre: folk
+mood: peaceful, tender
+energy: 2
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: home, family, nature
+vocal: duet
+source: library
+bpm: 90
+style: gentle folk duet, guitar, fiddle, light percussion, intertwined male and female voices, front porch feel, gentle folk duet, guitar, fiddle, light percussion, close intertwined harmony
+seed: 70835
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Tin roof ticking in the afternoon heat
+lyrics: Barefoot kids and a cooler seat
+lyrics: Grandma fans herself with the church bulletin
+lyrics: And the lemonade's gone, we're doing it again
+[section chorus]
+bars: 8
+lyrics: Tin roof in July, hum along
+lyrics: Slow and sweet is the hot day's song
+lyrics: Lie in the shade where the cicadas sing
+lyrics: Tin roof in July, everything
+[section verse2 < verse]
+lyrics: Ice cream truck on the gravel road
+lyrics: Everyone's got a nickel to unload
+lyrics: Hear the bell and we all run out
+lyrics: That's what a summer's all about
+[section solo]
+bars: 28
+[section outro]
+bars: 4

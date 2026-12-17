@@ -1,0 +1,16 @@
+id: j022_dial_morning
+title: Dial Mornings
+genre: pop80s
+style: upbeat bright morning show radio jingle, sunny stacked vocal group, sparkling synth bells, brass stabs, energetic drums, professional jingle package, station ID
+bpm: 128
+seed: 302
+phase: any
+subtitle: 100.4
+form: intro tag
+
+[section intro]
+bars: 1
+[section tag]
+bars: 4
+lyrics: Good morning,
+lyrics: one-oh-oh point four

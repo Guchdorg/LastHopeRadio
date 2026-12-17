@@ -1,0 +1,50 @@
+# brand new key ring: batch AC
+id: s1044_brand_new_key_ring
+title: Brand New Key Ring
+artist: a013_marlene_cobb
+year: 1993
+genre: country
+mood: upbeat, hopeful
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: home, freedom
+vocal: f
+bpm: 110
+style: early 1990s polished country pop, glossy electric guitars, piano, big drums, powerful female vocal, polished mid-tempo country pop, shiny guitars, piano, steady drums, bright confident vocal, 1990s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+source: library
+seed: 68308
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The landlord handed me a key
+lyrics: He said the place is yours, you're free
+lyrics: Three rooms and a window and a floor
+lyrics: And a lock on my own door
+[section chorus]
+bars: 8
+lyrics: A brand new key ring, a brand new start
+lyrics: Three keys and one big heart
+lyrics: Front door, back door, mailbox too
+lyrics: And every single one is mine, it's true
+[section verse2 < verse]
+lyrics: I bought a rug at the five-and-dime
+lyrics: I hung my pictures one at a time
+lyrics: I poured a coffee in my own cup
+lyrics: And I sat down, and I wasn't giving up
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Nobody's here to tell me no
+lyrics: No one to ask me where I go
+lyrics: I jingle the keys and I do a spin
+lyrics: My brand new life can begin
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# the night ferryman s lamp: batch B03
+id: s1199_the_night_ferryman_s_lamp
+title: The Night Ferryman's Lamp
+artist: a174_rowan_pell
+year: 1972
+genre: folk
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: fog
+season: fall
+phase: any
+themes: river, work, night
+vocal: m
+bpm: 92
+style: 1970s folk, fingerpicked acoustic guitar, harmonica, earnest male vocal, quiet fireside storytelling feel
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
+source: library
+seed: 83481
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Old Tom ran the ferry for forty years
+lyrics: Same lamp on the post by the water
+lyrics: Rope in his hands and a hum in his chest
+lyrics: Carried the farmers and the farmers' daughters
+[section chorus]
+bars: 8
+lyrics: Hang the lamp, hang the lamp
+lyrics: So the ones on the far side know
+lyrics: Hang the lamp, hang the lamp
+lyrics: Somebody's coming, somebody's got to go
+[section verse2 < verse]
+lyrics: Fog came down like a quilt on the bank
+lyrics: Tom couldn't see the other side
+lyrics: He called out a name to the dark and the cold
+lyrics: And a voice answered back, shy
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: They say the lamp is still burning
+lyrics: Though the ferry is long since gone
+lyrics: They say if you listen at midnight
+lyrics: You'll hear him singing on
+[section outro]
+bars: 4

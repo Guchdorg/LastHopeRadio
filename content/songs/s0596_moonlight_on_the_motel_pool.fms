@@ -1,0 +1,51 @@
+# moonlight on the motel pool: batch R
+id: s0596_moonlight_on_the_motel_pool
+title: Moonlight on the Motel Pool
+artist: a134_lucky_ferrante
+year: 1964
+genre: jazz_lounge
+mood: tender, wry
+energy: 2
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: night, love, road
+vocal: m
+bpm: 96
+seed: 53518
+source: library
+style: swinging lounge jazz, big band horns, walking bass, snappy drums, suave male vocal, early 1960s, late-night swing
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Room twelve key on a plastic fob
+lyrics: Ice machine humming down the hall
+lyrics: The pool is lit like a blue-green jewel
+lyrics: And there's no one else at all
+[section chorus]
+bars: 8
+lyrics: Moonlight on the motel pool
+lyrics: Silver on the water, cool
+lyrics: Moonlight on the motel pool
+lyrics: And nobody's here to break the rule
+[section verse2]
+bars: 8
+lyrics: Sign out front says vacancy
+lyrics: Neon buzzing in the humid air
+lyrics: Highway's a lullaby of tires to me
+lyrics: Your hand in mine, and a deck chair
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Tomorrow we'll be miles away
+lyrics: Chasing a road to a town unknown
+lyrics: But tonight is a different day
+lyrics: And the moon is all our own
+[section outro]
+bars: 4

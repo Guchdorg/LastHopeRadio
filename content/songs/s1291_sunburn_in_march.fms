@@ -1,0 +1,48 @@
+# sunburn in march: batch B05
+id: s1291_sunburn_in_march
+title: Sunburn in March
+artist: a182_pleasure_cruise
+year: 1988
+genre: pop80s
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: hot
+season: spring
+phase: any
+themes: freedom, road, friends
+vocal: group
+source: library
+bpm: 112
+style: latin-tinged synth pop, congas, shimmering synth, funky bass, breezy group vocals, sunny and danceable, 1988 production
+seed: 70825
+form: intro verse prechorus chorus verse2 prechorus chorus solo chorus chorus outro
+# est 3:00
+
+[section verse]
+bars: 8
+lyrics: Packed the trunk on Friday
+lyrics: Left the winter in the drive
+lyrics: Radio's got congas going
+lyrics: Every window's down, alive
+[section prechorus]
+bars: 4
+lyrics: Sun is on my shoulder
+lyrics: Hot, hot, hot
+[section chorus]
+bars: 8
+lyrics: Sunburn in March
+lyrics: Sunburn in March
+lyrics: Take me to the water
+lyrics: Take me to the sand
+[section verse2 < verse]
+lyrics: Shells upon the dashboard
+lyrics: Salt is on my skin
+lyrics: Everybody's laughing
+lyrics: Let the good times in
+[section intro]
+bars: 4
+[section solo]
+bars: 20
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# pawn shop telecaster: batch B15
+id: s1690_pawn_shop_telecaster
+title: Pawn Shop Telecaster
+artist: a001_rust_county_line
+year: 1985
+genre: classic_rock
+mood: wry, defiant
+energy: 5
+tod: night
+weather: any
+season: any
+phase: any
+themes: humor, work
+vocal: m
+bpm: 142
+style: hard-driving bar-band rock, twin distorted guitars, pounding drums, shout-along gritty male vocal, mid 1980s
+seed: 51830
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Found her in a pawn shop window
+lyrics: Strings were rusted, neck was bent
+lyrics: Fifty bucks and a handshake deal
+lyrics: Every cent I ever spent
+[section chorus]
+bars: 12
+lyrics: Pawn shop Telecaster, play me loud
+lyrics: Pawn shop Telecaster, own the crowd
+lyrics: Dented, scratched, and full of fire
+lyrics: Pawn shop Telecaster, take me higher
+[section verse2 < verse]
+lyrics: Played the Legion hall on Friday
+lyrics: Played a wedding Saturday night
+lyrics: The bride's aunt asked me to stop it
+lyrics: But the cousins wanted a fight
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: One more chord
+lyrics: One more chord
+lyrics: One more night
+lyrics: Turn it up
+[section outro]
+bars: 4

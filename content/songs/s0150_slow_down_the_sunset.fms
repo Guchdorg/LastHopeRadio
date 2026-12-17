@@ -1,0 +1,47 @@
+# slow down the sunset: est 3:06
+id: s0150_slow_down_the_sunset
+title: Slow Down the Sunset
+artist: a079_the_velvet_dials
+year: 1970
+genre: soul_rnb
+mood: tender, peaceful
+energy: 2
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: love, nature
+vocal: group
+source: library
+bpm: 72
+style: 1970s smooth vocal soul, lush strings, mellow clean guitar, soft drums, silky male group harmony, tender falsetto, slow groove
+seed: 15005
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Orange on the water, pink along the hill
+lyrics: crickets tuning up, the whole wide world is still
+lyrics: you lean on my shoulder, I can hear you breathe
+lyrics: and I'd trade a thousand mornings for this evening's ease
+[section verse2 < verse]
+lyrics: Porch swing creaking like it knows our song
+lyrics: lemonade is sweating, the day was long
+lyrics: all the dogs are sleeping and the fields are gold
+lyrics: and I'm holding on to you like a story told
+[section chorus]
+bars: 8
+lyrics: Slow down the sunset, let it linger
+lyrics: slow down the sunset, take my finger
+lyrics: hold it just a little longer, darling, please
+lyrics: slow down the sunset, set me at ease
+[section bridge]
+bars: 8
+lyrics: Ooh, ooh, let the colors run
+lyrics: ooh, ooh, we've got nowhere to be
+lyrics: the stars can wait their turn
+lyrics: this light belongs to you and me
+[section outro]
+bars: 4

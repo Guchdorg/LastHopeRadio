@@ -1,0 +1,53 @@
+# wildflower highway: est 2:52
+id: s0384_wildflower_highway
+title: Wildflower Highway
+artist: a068_chip_valentine
+year: 1988
+genre: pop80s
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: road, nature, freedom
+vocal: m
+source: library
+bpm: 128
+style: teen pop, shiny synthesizers, bouncy drum machine, sugary male vocal, big hooks, late 1980s, windows-down brightness, handclap beat
+seed: 38415
+form: intro verse prechorus chorus verse2 prechorus chorus bridge solo chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Roll the windows down on a Saturday in May
+lyrics: ditches full of daisies, there's a sweet and purple haze
+lyrics: Mom said take the long way, and you know I'm gonna do it
+lyrics: I got a tank of gas and a day to run right through it
+[section prechorus]
+bars: 4
+lyrics: Painted by the sunshine, painted by the rain
+lyrics: nobody had to plant them, they just came back again
+[section chorus]
+bars: 8
+lyrics: Wildflower highway, take me anywhere
+lyrics: yellow, blue and scarlet blowing in my hair
+lyrics: wildflower highway, nothing in my way
+lyrics: it's a wildflower highway kind of day
+[section verse2 < verse]
+lyrics: Stopped to pick a bouquet by a gravel county sign
+lyrics: wrapped it in a napkin for a girl I wanna find
+lyrics: I'm not sure she's waiting, I'm not sure she's home
+lyrics: but I've got a hundred blossoms and a road to roam
+[section bridge]
+bars: 8
+lyrics: Bumblebees are buzzing in the clover and the clay
+lyrics: a pickup passes, waving, and I wave back all the way
+lyrics: sun is on the dashboard and it's warm against my knee
+lyrics: this is what it feels like when you're nineteen and free
+[section outro]
+bars: 8
+[section solo]
+bars: 12

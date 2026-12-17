@@ -1,0 +1,50 @@
+# answering machine valentine: batch B03
+id: s1221_answering_machine_valentine
+title: Answering Machine Valentine
+artist: a185_tasha_monroe
+year: 1990
+genre: soul_rnb
+mood: upbeat, tender
+energy: 4
+tod: evening
+weather: any
+season: winter
+phase: any
+themes: love, humor
+vocal: f
+bpm: 100
+style: early 1990s new jack swing, bouncy drum machine, synth bass, smooth female vocal, slick upbeat groove, finger snaps
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+source: library
+seed: 90819
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Leave a message after the beep
+lyrics: I'll know it's you by the sigh
+lyrics: Played it back twice in my bathrobe
+lyrics: Wondering if I should reply
+[section chorus]
+bars: 8
+lyrics: Answering machine valentine
+lyrics: Say it to the tape, say you're mine
+lyrics: Answering machine valentine
+lyrics: Call me back, I'm doing fine
+[section verse2 < verse]
+lyrics: Cord stretched across the living room
+lyrics: Phone book open on my knee
+lyrics: Dial it slow, then hang it up
+lyrics: Talk to my own machine, me
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Don't be shy, it's just a tape
+lyrics: Say it sweet, say it plain
+lyrics: I'll listen to it in the morning
+lyrics: And in the evening rain
+[section outro]
+bars: 4

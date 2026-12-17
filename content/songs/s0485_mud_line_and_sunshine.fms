@@ -1,0 +1,57 @@
+# mud line and sunshine: batch O
+# est 2:43
+id: s0485_mud_line_and_sunshine
+title: Mud Line and Sunshine
+artist: a106_bluff_city_drive
+year: 1991
+genre: heartland_rock
+mood: upbeat, hopeful
+energy: 4
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: rebuilding, river, small_town
+vocal: group
+source: library
+bpm: 106
+seed: 45432
+style: melodic heartland rock, jangling guitars, driving bass, big drums, warm group vocals, early 1990s, bright anthemic chorus
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: River went back to its bed in the middle of the night
+lyrics: Left a line on every building about shoulder high
+lyrics: Main Street's full of shovels and a hundred pairs of boots
+lyrics: Everybody hauling out the carpets and the roots
+
+[section chorus]
+bars: 8
+lyrics: There's a mud line and sunshine
+lyrics: There's a mud line and sunshine
+lyrics: Every wall's a measure of how far we've come
+lyrics: Mud line and sunshine, and the work's begun
+
+[section verse2]
+bars: 8
+lyrics: The hardware store is open and they're giving out the rakes
+lyrics: The diner's flipping pancakes for everybody's sake
+lyrics: Volunteers from three towns over, trucks along the hill
+lyrics: And the sun comes out, and the whole town stands still
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: We'll paint it up again
+lyrics: We'll paint it up bright
+lyrics: And leave the line on the doorway
+lyrics: To remember the night
+
+[section outro]
+bars: 4

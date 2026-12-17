@@ -1,0 +1,54 @@
+# midnight platform: batch C song
+id: s0090_midnight_platform
+title: Midnight Platform
+artist: a069_glass_metro
+year: 1985
+genre: pop80s
+mood: melancholy, tense
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, road, memory
+vocal: group
+source: library
+bpm: 112
+style: new-romantic synth-pop, cold shimmering synthesizers, rolling arpeggios, electronic drums, smooth detached male vocal, 1985 production, nocturnal and sleek
+seed: 9001
+form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: The departure board is flickering
+lyrics: an empty bench, a paper cup
+lyrics: the last train sighs along the rail
+lyrics: and I'm still holding up
+[section pre]
+bars: 4
+lyrics: Is anyone coming, is anyone leaving
+[section chorus]
+bars: 8
+lyrics: Midnight platform, I'm waiting in the blue
+lyrics: midnight platform, I'm waiting here for you
+lyrics: the wheels are far away, the signal's turning green
+lyrics: midnight platform, the loneliest place I've been
+[section verse2]
+bars: 8
+lyrics: A janitor is mopping up
+lyrics: the tiles in tired arcs
+lyrics: a suitcase left beside the stairs
+lyrics: is ticking like a clock
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: All the strangers come and go
+lyrics: all the lights burn low
+lyrics: I could take the next one anywhere
+lyrics: but I don't want to go
+[section outro]
+bars: 4

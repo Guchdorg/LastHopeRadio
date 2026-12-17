@@ -1,0 +1,30 @@
+id: s0716_attic_boxes
+title: Attic Boxes
+artist: a139_starling_keys
+year: 1989
+genre: instrumental
+mood: peaceful, melancholy
+energy: 1
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: memory, home
+vocal: none
+bpm: 70
+style: ambient synth instrumental, slow warm pads, soft arpeggios, gentle bell tones, dreamy and spacious, late 80s production, quietly nostalgic
+form: intro theme theme2 bridge theme outro
+# est 2:58
+source: library
+seed: 80684
+
+[section intro]
+bars: 4
+[section theme]
+bars: 12
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4
+

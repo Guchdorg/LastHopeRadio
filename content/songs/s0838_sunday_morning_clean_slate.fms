@@ -1,0 +1,44 @@
+# sunday morning clean slate: batch X
+id: s0838_sunday_morning_clean_slate
+title: Sunday Morning Clean Slate
+artist: a049_silver_lake_drive
+year: 1985
+genre: soft_rock
+mood: hopeful, peaceful
+energy: 2
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: hope, rebuilding
+vocal: group
+bpm: 90
+style: easy rock, shimmering electric guitar, synthesizer pad, soft drums, smooth male lead, easy rock, shimmering electric guitar, soft synth pad, gentle drums, smooth male lead, mid 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:01
+source: library
+seed: 82262
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Church bells ring across the street
+lyrics: I'm still in my socks, no shoes on my feet
+lyrics: Sunlight spilling on the floor
+lyrics: A brand new page, a open door
+[section chorus]
+bars: 8
+lyrics: Sunday morning clean slate
+lyrics: Nothing's written yet
+lyrics: Sunday morning clean slate
+lyrics: Nothing to regret
+[section verse2 < verse]
+lyrics: Coffee's fresh and the paper's thin
+lyrics: Whatever I did, I can begin
+lyrics: No one's keeping score today
+lyrics: Just the light and the easy way
+[section solo]
+bars: 20
+[section outro]
+bars: 4

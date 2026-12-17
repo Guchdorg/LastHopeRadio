@@ -1,0 +1,51 @@
+# three hats at the auction: est 2:52
+id: s0258_three_hats_at_the_auction
+title: Three Hats at the Auction
+artist: a100_dakota_fenn
+year: 1990
+genre: heartland_rock
+mood: melancholy, defiant
+energy: 3
+tod: day
+weather: any
+season: fall
+phase: any
+themes: family, work
+vocal: m
+bpm: 100
+seed: 34298
+source: library
+style: plainspoken heartland rock, acoustic strumming, harmonica, steady drums, rough earnest male vocal, early 90s, building to a big chorus
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: They lined the tractors up along the gravel by the road
+lyrics: Three generations' work for any stranger to behold
+lyrics: The auctioneer is singing and the numbers start to fly
+lyrics: And Grandpa sits on a hay bale, looking at the sky
+[section chorus]
+bars: 8
+lyrics: Three hats at the auction, sold to the man in the cap
+lyrics: Sold the plow, sold the wagon, sold the ladder and the strap
+lyrics: But the dirt knows our footsteps, the barn knows our name
+lyrics: Three hats at the auction, and nothing is the same
+[section verse2]
+bars: 8
+lyrics: My daddy shook the hands of men he'd known all his life
+lyrics: They said they were sorry for his trouble, said it twice
+lyrics: He smiled a little crooked and he said, "It's all right"
+lyrics: Sold the plow for fifty dollars, without a fight
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: When the last truck pulls away and the dust begins to clear
+lyrics: There's the three of us together, standing right here
+lyrics: Granddad, Dad and me, with nothing but our name
+lyrics: And the horizon's still wide, and it's not the same
+[section outro]
+bars: 4

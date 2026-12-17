@@ -1,0 +1,50 @@
+# swagger in my sorrow: batch B08
+id: s1425_swagger_in_my_sorrow
+title: Swagger in My Sorrow
+artist: a196_pearl_ann_sutter
+year: 1971
+genre: blues
+mood: defiant, melancholy
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, loss, night
+vocal: f
+source: library
+bpm: 108
+style: Chicago electric blues, harmonica, shuffling drums, walking bass, big female blues belter, early 1970s, strutting shuffle
+seed: 62231
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:58
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: You walked out with my best coat
+lyrics: And the radio too
+lyrics: Left me with a broken heel
+lyrics: And a coffee mug, bad blue
+[section chorus]
+bars: 8
+lyrics: I got swagger in my sorrow
+lyrics: Struttin' down the street
+lyrics: I got swagger in my sorrow
+lyrics: Watch me move my feet
+[section verse2 < verse]
+lyrics: Neighbors peek behind the blinds
+lyrics: Wonder what I'll do
+lyrics: I'll put on my red lipstick
+lyrics: And sing this blues for you
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Don't you pity me now
+lyrics: I've been down before
+lyrics: Heartbreak is just a dance floor
+lyrics: And I own the floor
+[section outro]
+bars: 8

@@ -1,0 +1,44 @@
+# fairground after the fair: batch B04
+id: s1255_fairground_after_the_fair
+title: Fairground After the Fair
+artist: a193_tess_mcbride
+year: 1990
+genre: heartland_rock
+mood: melancholy, peaceful
+energy: 3
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: small_town, memory
+vocal: f
+source: library
+bpm: 98
+style: heartland rock, strummed guitars, harmonica, roots-rock drums, strong female vocal, small-town storytelling, golden hour feel
+seed: 65621
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:06
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Ferris wheel's still but the lights are on
+lyrics: Corn dog sticks and a paper plate lawn
+lyrics: Ribbons in the barn, a blue one for jam
+lyrics: A boy sweeping straw by the poplar stand
+[section chorus]
+bars: 8
+lyrics: Fairground after the fair
+lyrics: Dust hangs gold in the evening air
+lyrics: Fairground after the fair
+lyrics: Everyone's gone, but I'm still there
+[section verse2 < verse]
+lyrics: My daddy won a goat here once
+lyrics: My mama kissed him in the dust
+lyrics: I'm walking through the empty stalls
+lyrics: Hearing every lonely call
+[section solo]
+bars: 24
+[section outro]
+bars: 8

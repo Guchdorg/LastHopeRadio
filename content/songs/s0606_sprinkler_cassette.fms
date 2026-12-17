@@ -1,0 +1,49 @@
+# sprinkler cassette: batch R
+id: s0606_sprinkler_cassette
+title: Sprinkler Cassette
+artist: a087_paper_lanterns_burn
+year: 1990
+genre: alt_rock
+mood: melancholy, wry
+energy: 3
+tod: day, evening
+weather: hot
+season: summer
+phase: any
+themes: memory, home, small_town
+vocal: group
+bpm: 126
+seed: 50969
+source: library
+style: jangly alternative rock, chiming guitars, loose drums, mumbled male vocal, melodic bass, 1990, hazy nostalgic summer
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:03
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: You taped me a mix and you wrote it in pen
+lyrics: Songs for the sprinkler in your front-yard grass
+lyrics: We ran through the water and we ran back again
+lyrics: Time was the only thing that would pass
+[section chorus]
+bars: 16
+lyrics: Play it back, play it back
+lyrics: Hiss on the tape and the bass is slack
+lyrics: Play it back, play it back
+lyrics: The summer's on the cassette track
+[section verse2]
+bars: 8
+lyrics: Your brother's old Nova with the dented door
+lyrics: The radio only caught a country station
+lyrics: We didn't care, we didn't want more
+lyrics: Than the hum of a wide-open vacation
+[section bridge]
+bars: 16
+lyrics: The tape got stuck and the label peeled
+lyrics: Now it's only a ghost on the shelf
+lyrics: But the spin of the sprinkler is wide and real
+lyrics: In the part of me that's still yourself
+[section outro]
+bars: 8

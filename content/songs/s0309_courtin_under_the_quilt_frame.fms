@@ -1,0 +1,47 @@
+# courtin' under the quilt frame: est 3:00
+id: s0309_courtin_under_the_quilt_frame
+title: Courtin' Under the Quilt Frame
+artist: a117_roscoe_and_alma_teague
+year: 1965
+genre: bluegrass
+mood: upbeat, tender
+energy: 4
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: love, family, home
+vocal: duet
+source: library
+bpm: 128
+style: bluegrass duet, banjo, flat-top guitar, fiddle, tight male and female harmony vocals, 1960s traditional bluegrass duet, driving banjo rolls, fast fiddle, mandolin chop, upright bass, high lonesome male and female harmony, lively and sweet
+seed: 11544
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Mama had a quilt frame stretched across the room
+lyrics: Seven women stitching, and a girl in bloom
+lyrics: I came in with a pie that I'd baked myself
+lyrics: And I put it on the table by the shelf
+[section chorus]
+bars: 8
+lyrics: Courtin' under the quilt frame, my hands in the thread
+lyrics: Courtin' under the quilt frame, with all that's left unsaid
+lyrics: He winked at me over the seam
+lyrics: And I stitched his name in my dream
+[section verse2 < verse]
+lyrics: The ladies all were watching and they weren't one bit shy
+lyrics: One of them said that boy's got a gleam in his eye
+lyrics: I got up my nerve and I sat down by her side
+lyrics: And she handed me a needle and said I'll be your guide
+[section bridge]
+bars: 8
+lyrics: Stitch by stitch, and day by day
+lyrics: We sewed up our hearts, and we're here to stay
+[section intro]
+bars: 8
+[section solo]
+bars: 32
+[section outro]
+bars: 8

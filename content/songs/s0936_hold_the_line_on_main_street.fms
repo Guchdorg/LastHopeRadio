@@ -1,0 +1,44 @@
+# hold the line on main street: batch Z
+id: s0936_hold_the_line_on_main_street
+title: Hold the Line on Main Street
+artist: a105_tommy_rourke
+year: 1988
+genre: heartland_rock
+mood: defiant, hopeful
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, small_town, friends
+vocal: m
+bpm: 120
+style: earnest heartland rock, acoustic and electric guitars, piano, steady drums, urgent male vocal, warm 80s heartland rock, crunchy guitar, organ, steady drums, earnest gravelly male vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:04
+source: library
+seed: 82360
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: They closed the plant on Friday
+lyrics: They boarded up the shops
+lyrics: But we're still on the corner
+lyrics: Where the old-timer stops
+[section chorus]
+bars: 8
+lyrics: Hold the line on Main Street
+lyrics: Say we're staying here
+lyrics: Hold the line on Main Street
+lyrics: Raise another cheer
+[section verse2 < verse]
+lyrics: There's still a diner open
+lyrics: There's still a church bell ringing
+lyrics: There's still some folks who'll stand
+lyrics: And that's enough for singing
+[section solo]
+bars: 44
+[section outro]
+bars: 4

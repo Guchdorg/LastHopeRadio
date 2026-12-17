@@ -1,0 +1,54 @@
+# the mule outlived the tractor: est 2:54
+id: s0367_the_mule_outlived_the_tractor
+title: The Mule Outlived the Tractor
+artist: a012_the_prewitt_brothers
+year: 1968
+genre: country
+mood: wry, upbeat
+energy: 3
+tod: day
+weather: any
+season: spring
+phase: any
+themes: humor, work, nature
+vocal: group
+source: library
+bpm: 132
+style: vintage country harmony, acoustic guitars, upright bass, light snare, tight brother harmonies, 1960s honky tonk shuffle, playful and bouncy, humorous storytelling
+seed: 36704
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: I bought a shiny tractor in the spring of fifty-nine
+lyrics: Red as a fire engine, gonna plow a perfect line
+lyrics: The neighbor's mule named Pearl gave it one long look
+lyrics: And chewed her hay like she had read the book
+lyrics: The tractor wouldn't start in March, the battery was dead
+lyrics: Pearl plowed my whole field, yawning, with a nod of her head
+[section chorus]
+bars: 8
+lyrics: The mule outlived the tractor, she's still out in the lot
+lyrics: Chewing on a clover patch and taking what she's got
+lyrics: The tractor's in the pasture where the morning glories climb
+lyrics: But the mule outlived the tractor, and she's right on time
+[section verse2 < verse]
+lyrics: The dealer said the engine had a modern kind of spark
+lyrics: It died halfway through the clover, stalled out in the dark
+lyrics: Pearl walked up and sized it up and down
+lyrics: Stepped around the wreckage, headed on to town
+lyrics: Seven years of payments, and I drained my bank account
+lyrics: Pearl just ate her oats and plowed, and never missed a beat
+[section solo]
+bars: 12
+[section verse3 < verse]
+lyrics: Now the grandkids climb that tractor, honk the rusty horn
+lyrics: Pretending they're in races in the middle of the corn
+lyrics: But when the garden needs a furrow, Pearl gets the call
+lyrics: She's twenty-nine and swaybacked, never missed at all
+lyrics: Here's the lesson for the farmers and the fellas in the town
+lyrics: The loudest thing you ever buy's the first to break down
+[section outro]
+bars: 4

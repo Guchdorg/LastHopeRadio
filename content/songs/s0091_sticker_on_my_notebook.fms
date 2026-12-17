@@ -1,0 +1,54 @@
+# sticker on my notebook: batch C song
+id: s0091_sticker_on_my_notebook
+title: Sticker on My Notebook
+artist: a070_kimi_laurent
+year: 1990
+genre: pop80s
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: love, humor, small_town
+vocal: f
+source: library
+bpm: 120
+style: playful dance pop, bright synths, snappy drums, cheerful backing vocals, bubbly female vocal, early 1990s pop sparkle
+seed: 9101
+form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
+# est 2:48
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: I drew your initials on my hand
+lyrics: then washed them off, then drew again
+lyrics: I pasted a star on my notebook cover
+lyrics: just so you'd ask me when
+[section pre]
+bars: 4
+lyrics: Don't you notice, don't you see
+[section chorus]
+bars: 8
+lyrics: Sticker on my notebook, sticker on my heart
+lyrics: every little doodle is a way to start
+lyrics: stick with me, stick with me, we could go so far
+lyrics: sticker on my notebook, shining like a star
+[section verse2]
+bars: 8
+lyrics: You borrowed my purple pen
+lyrics: and you forgot to give it back
+lyrics: now I have a perfect reason
+lyrics: to follow you down the track
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: If you tell your friends I like you
+lyrics: I will blush a hundred shades
+lyrics: I will blame the heat, the gym, the sun
+lyrics: and the lemonade
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# payday promise: batch B08
+id: s1430_payday_promise
+title: Payday Promise
+artist: a183_clarence_dupree
+year: 1966
+genre: soul_rnb
+mood: upbeat, hopeful
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, love, hope
+vocal: m
+source: library
+bpm: 112
+style: 1960s Memphis soul, punchy horn section, tight bass, organ, passionate male tenor, live-in-the-room feel, driving groove
+seed: 89464
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Worked all week in the warehouse
+lyrics: Hands are rough and sore
+lyrics: Friday comes with an envelope
+lyrics: And I want to give you more
+[section chorus]
+bars: 8
+lyrics: Payday promise, hear me now
+lyrics: Baby, I'm coming home
+lyrics: Payday promise, hear me now
+lyrics: You won't be alone
+[section verse2 < verse]
+lyrics: Put a little aside for shoes
+lyrics: A little for the rent
+lyrics: Then a dance floor on Saturday
+lyrics: Where all the cash is spent
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: You know I'm good for it
+lyrics: Don't need a golden key
+lyrics: Just a steady heart
+lyrics: And you believing me
+[section outro]
+bars: 8

@@ -1,0 +1,43 @@
+# glitter and gasoline: est 3:30
+id: s1375_glitter_and_gasoline
+title: Glitter and Gasoline
+artist: a220_tavia_sterling
+year: 1989
+genre: pop80s
+mood: defiant, upbeat
+energy: 5
+tod: night
+weather: any
+season: summer
+phase: any
+themes: road, freedom, night
+vocal: f
+source: library
+bpm: 132
+style: 1980s dance-pop superstar, bold synths, punchy drum machine, funky bass, big hooks, confident female vocal, 1980s dance-pop, bold synths, punchy drum machine, funky bass, big female vocal
+seed: 18482
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 16
+lyrics: Silver jacket and a rented car
+lyrics: Radio loud and I'm going far
+lyrics: City lights are a long black line
+lyrics: Everything's gonna turn out fine
+[section chorus]
+bars: 16
+lyrics: Glitter and gasoline, glitter and gasoline
+lyrics: Burn it all down, I'm a queen
+lyrics: Pedal to the floor, the night is mine
+lyrics: Glitter and gasoline, go
+[section verse2 < verse]
+lyrics: Boys at the light give a whistling cheer
+lyrics: I don't need them, I've got my own gear
+lyrics: Stars in my eyes and a tank that's full
+lyrics: Nothing here could slow me, nothing could pull
+[section solo]
+bars: 20
+[section outro]
+bars: 8

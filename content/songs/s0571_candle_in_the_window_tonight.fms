@@ -1,0 +1,43 @@
+# candle in the window tonight: batch Q
+id: s0571_candle_in_the_window_tonight
+title: Candle in the Window Tonight
+artist: a147_faith_ann_corley
+year: 1991
+genre: gospel
+mood: tender, hopeful
+energy: 2
+tod: evening, night
+weather: cold
+season: winter
+phase: any
+themes: faith, home, hope
+vocal: f
+bpm: 74
+seed: 44023
+source: library
+style: contemporary gospel, piano, light synth, soft drums, uplifting female vocal and choir, slow builds to soaring chorus, late 80s and early 90s production
+form: intro verse chorus verse2 chorus chorus outro
+# est 3:01
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: There's a candle in the window tonight
+lyrics: For the traveler who's lost his way
+lyrics: Snow is falling on the empty road
+lyrics: And I'm praying for the light of day
+[section chorus]
+bars: 8
+lyrics: Candle in the window tonight
+lyrics: Shining so you know you're home
+lyrics: Candle in the window tonight
+lyrics: You'll never walk alone
+[section verse2]
+bars: 8
+lyrics: A thousand miles of darkness, but a single flame can be seen
+lyrics: A little light is all it takes to find a way back through
+lyrics: I'll keep it burning till the morning comes in clean
+lyrics: And the road is clear, and I'm waiting up for you
+[section outro]
+bars: 8

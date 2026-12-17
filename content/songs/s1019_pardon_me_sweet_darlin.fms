@@ -1,0 +1,50 @@
+# pardon me, sweet darlin': batch AB
+id: s1019_pardon_me_sweet_darlin
+title: Pardon Me, Sweet Darlin'
+artist: a203_opal_and_wiley_strunk
+year: 1969
+genre: bluegrass
+mood: upbeat, hopeful
+energy: 3
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: love, home
+vocal: duet
+bpm: 104
+style: bluegrass duet, mandolin, banjo, guitar, dobro, close high harmony between male and female, bluegrass duet, mandolin, banjo, guitar, dobro, close high harmony between male and female, 1960s, easy two-step
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+source: library
+seed: 82443
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I tracked mud on your clean floor
+lyrics: I forgot your name day
+lyrics: I left the gate wide open
+lyrics: And the cows got away
+[section chorus]
+bars: 8
+lyrics: Pardon me, sweet darlin'
+lyrics: Say you'll take me back
+lyrics: Pardon me, sweet darlin'
+lyrics: I'll mend the fence and the crack
+[section verse2 < verse]
+lyrics: I'll chop the wood and fill the pail
+lyrics: I'll rise before the crow
+lyrics: I'll sing you every morning
+lyrics: Anywhere you go
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Oh, the creek runs on forever
+lyrics: And the hills don't care
+lyrics: But I care, sweet darlin'
+lyrics: So come sit with me there
+[section outro]
+bars: 4

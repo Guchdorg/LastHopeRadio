@@ -1,0 +1,49 @@
+# paper boats: batch C song
+id: s0076_paper_boats
+title: Paper Boats
+artist: a046_gentle_weather
+year: 1976
+genre: soft_rock
+mood: peaceful, hopeful
+energy: 2
+tod: day, morning
+weather: clear
+season: spring
+phase: any
+themes: river, nature, memory
+vocal: group
+source: library
+bpm: 96
+style: breezy 1970s soft rock, acoustic guitars, airy flute, soft round bass, sweet unhurried harmony vocals, light shaker percussion
+seed: 7601
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: We folded up the Sunday news
+lyrics: and set it on the creek
+lyrics: a hundred little paper boats
+lyrics: no destination, so to speak
+[section chorus]
+bars: 8
+lyrics: Paper boats, paper boats
+lyrics: float on down the stream
+lyrics: carry all the things we meant to say
+lyrics: and every little dream
+[section verse2]
+bars: 8
+lyrics: The current took the red one first
+lyrics: it spun beneath the bridge
+lyrics: we ran along the muddy bank
+lyrics: and cheered from the ridge
+[section solo]
+bars: 12
+[section bridge]
+bars: 4
+lyrics: Some of them will sink somewhere
+lyrics: some will find the sea
+[section outro]
+bars: 8

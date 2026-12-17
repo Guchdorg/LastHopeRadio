@@ -1,0 +1,44 @@
+# saturday matinee light: batch V
+id: s0757_saturday_matinee_light
+title: Saturday Matinee Light
+artist: a043_paul_delacroix
+year: 1978
+genre: soft_rock
+mood: tender, peaceful
+energy: 2
+tod: evening
+weather: any
+season: any
+phase: any
+themes: memory, love, small_town
+vocal: m
+bpm: 88
+style: mellow soft rock, electric piano, soft saxophone, brushed drums, smooth male tenor vocal, late 1970s, warm and wistful
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:55
+source: library
+seed: 82181
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: There's a flicker on the screen in the old picture show
+lyrics: Popcorn on the floor and the lights hanging low
+lyrics: You held out your hand, and I took it for a while
+lyrics: And we watched a whole world end in a smile
+[section chorus]
+bars: 8
+lyrics: Saturday matinee light, shining on your face
+lyrics: Saturday matinee light, in a quiet place
+lyrics: I don't remember what the movie was about
+lyrics: Just your Saturday matinee light, and no doubt
+[section verse2 < verse]
+lyrics: They tore down the theater, but they saved the sign
+lyrics: It still glows at dusk, and I think of that time
+lyrics: Funny how a moment can hold on like glue
+lyrics: Saturday matinee light, and you
+[section solo]
+bars: 16
+[section outro]
+bars: 4

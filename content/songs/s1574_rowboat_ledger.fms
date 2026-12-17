@@ -1,0 +1,44 @@
+# rowboat ledger: batch B12
+id: s1574_rowboat_ledger
+title: Rowboat Ledger
+artist: a064_lantern_creek
+year: 1987
+genre: folk
+mood: wry, melancholy
+energy: 3
+tod: day
+weather: fog
+season: spring
+phase: any
+themes: river, work, memory
+vocal: group
+source: library
+bpm: 108
+style: folk rock, acoustic guitars, mandolin, light snare, bright group harmonies, 1980s
+seed: 64644
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: My granddad kept a rowboat ledger
+lyrics: Every fish and every day
+lyrics: Wrote it down in pencil lead
+lyrics: So the rain wouldn't take it away
+[section chorus]
+bars: 8
+lyrics: Row, row, write it down
+lyrics: Every catch in the book
+lyrics: Row, row, write it down
+lyrics: Come back when it stops
+[section verse2 < verse]
+lyrics: The river keeps the biggest ones
+lyrics: That's what the old men say
+lyrics: I read his pages by the lamp
+lyrics: And I follow where they lead
+[section solo]
+bars: 32
+[section outro]
+bars: 4

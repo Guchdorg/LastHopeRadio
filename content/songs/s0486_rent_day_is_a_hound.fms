@@ -1,0 +1,57 @@
+# rent day is a hound: batch O
+# est 3:12
+id: s0486_rent_day_is_a_hound
+title: Rent Day Is a Hound
+artist: a107_big_eddie_moss
+year: 1962
+genre: blues
+mood: melancholy, wry
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, home, humor
+vocal: m
+source: library
+bpm: 80
+seed: 45433
+style: delta blues, slide guitar, stomping foot percussion, harmonica, deep gravelly male vocal, 1960s, slow and raw
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: Rent day is a hound, it sniffs me out at night
+lyrics: Tracks me down the alley by the corner's flickering light
+lyrics: I owe a dollar twenty on a room that's got no floor
+lyrics: Landlord's got a big old ring of keys on every door
+
+[section chorus]
+bars: 8
+lyrics: Oh, rent day, rent day, you ain't no friend of mine
+lyrics: Rent day, rent day, you come around on time
+lyrics: I got a hole in my shoe and a hole in my coat
+lyrics: And a song stuck in my throat
+
+[section verse2]
+bars: 8
+lyrics: Went down to the cotton fields, there was no work to be had
+lyrics: Come back to the city and the city's twice as bad
+lyrics: Slept on a bench, woke up to the dew
+lyrics: Dreamed about my mama and the supper she'd have made
+
+[section solo]
+bars: 8
+
+[section verse3]
+bars: 8
+lyrics: But I'll find a way, I always do
+lyrics: I'll pick and I'll pluck and I'll make it through
+lyrics: The hound's gonna tire, the hound's gonna lie
+lyrics: And I'll be here singing till the day I die
+
+[section outro]
+bars: 4

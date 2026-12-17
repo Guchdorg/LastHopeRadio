@@ -1,0 +1,100 @@
+# Last Hope Radio: event clips (big moments)
+@event_power_off_01
+#: category=event event=power_off once=yes
+Okay. Everybody, stay calm. I'm calm. I'm very calm.
+The grid just went out. Every light, every hum, gone.
+The only thing still running is the generator.
+That's Big Doug, and he's working hard.
+We're still on the air. This station isn't going anywhere.
+But it's a different world now, isn't it.
+
+@event_power_off_02
+#: category=event event=power_off
+It got quiet just now. Not outside. In here.
+The fridge stopped.
+The lights stopped.
+The clock on the wall stopped.
+I never realized how loud electricity was until it left.
+Big Doug is running, so I'm still talking.
+If you're in the dark, I'm sorry. I'm right here with you.
+
+@event_water_off_01
+#: category=event event=water_off once=yes
+I just turned on the tap, and nothing came out.
+Not a drip. Just a cough in the pipes, and then silence.
+So that's the water, folks. It's gone.
+If you've got anything stored, guard it like gold.
+We'll figure this out.
+Rain, creeks, and boiling.
+One step at a time.
+
+@event_first_snow_01
+#: category=event event=first_snow once=yes
+Listen. Do you hear that? Nothing.
+That's snow. The first of the year.
+It's coming down soft and slow over Irvington.
+For one second, it looks like a Christmas card.
+Then I remember, and then I just let it be pretty.
+Stay warm, everybody. Winter's here.
+
+@event_storm_over_01
+#: category=event event=storm_over
+It stopped. The storm is finally over.
+The thunder is rolling off to the east,
+and the wind is dying down.
+We made it through, and so did the signal.
+Go check your windows and your buckets.
+It's quiet again, and you can breathe. I just did.
+
+@event_day7_01
+#: category=event event=day7 once=yes days=3-
+It's been one week.
+Seven days since the world went sideways.
+I want to say something, and I'm not sure how.
+A week ago I couldn't find the right fader.
+Today I didn't even look down.
+I think I've got a rhythm now. I think this is my voice.
+You're still here. I'm still here. We're doing it.
+That's Last Hope Radio's first week, and I'm proud of it.
+Tonight at seven, something new. The first ever Milo Minute.
+It won't be a minute. Bring a chair.
+Thank you for listening. It means more than I can say.
+
+@event_day30_01
+#: category=event event=day30 once=yes
+Thirty days. That's one month.
+I looked at the calendar I've been marking on the wall.
+It's a lot of little lines.
+I never thought I'd get this far, honestly.
+But here we are, still on one hundred point four.
+If you're still out there, we made it a month.
+Let's keep going.
+
+@event_day100_01
+#: category=event event=day100 once=yes days=3-
+One hundred days.
+I've been staring at that number all morning.
+One hundred sunrises, one hundred nights,
+one hundred little victories.
+I don't have a speech. I just wanted to say it out loud.
+You kept me going. I hope I kept you going, too.
+Last Hope Radio is still here. And so are you.
+
+@event_helicopter_01
+#: category=event event=helicopter
+There's a helicopter. I can hear it.
+It's circling, low and loud, somewhere over town.
+Please, please don't follow it.
+Whatever it's doing,
+it's pulling every one of them behind it.
+Stay inside. Stay quiet. Let it go by.
+I know it's tempting. I want to wave at it, too.
+
+@event_helicopter_02
+#: category=event event=helicopter
+That sound. That's rotors. Real ones.
+It makes my heart do a stupid, hopeful thing.
+But hope is dangerous right now.
+The noise will bring half the county to the street.
+So don't run toward it. Close the curtains and wait.
+If it's coming for us, it'll come back.

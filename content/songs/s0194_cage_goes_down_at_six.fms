@@ -1,0 +1,54 @@
+# cage goes down at six: est 3:20
+id: s0194_cage_goes_down_at_six
+title: Cage Goes Down at Six
+artist: a040_wolf_hollow
+year: 1988
+genre: classic_rock
+mood: tense, defiant
+energy: 4
+tod: morning
+weather: any
+season: any
+phase: any
+themes: work, family, small_town
+vocal: group
+bpm: 110
+style: late 80s hard rock, big chorus guitars, gated snare, melodic bass, dramatic dynamic builds, gruff group vocal, moody verses
+seed: 18411
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+source: library
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Lunch bucket swinging in the pale blue half dark
+lyrics: kiss on the forehead of a sleeping kid
+lyrics: down the hill past the church and the yard and the park
+lyrics: to the iron cage at the pit lid
+lyrics: nobody says what they're thinking
+lyrics: nobody has to say
+[section chorus]
+bars: 8
+lyrics: The cage goes down at six, the cage goes down at six
+lyrics: a thousand feet of nothing and a rope and a prayer
+lyrics: the cage goes down at six, and the sun don't know
+lyrics: where the men go, where the men go
+[section verse2]
+bars: 12
+lyrics: Dark's got a smell down there, damp and old
+lyrics: there's a hum in the timber and it never gets cold
+lyrics: we joke about the ceiling, we joke about the air
+lyrics: and every man is counting on the man who's there
+lyrics: we know the sound of every little creak
+lyrics: and we've got a hundred reasons not to speak
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: When the cage comes up at two there's a ring of light
+lyrics: there's a wife by the fence with her hands held tight
+lyrics: every man steps out and he squints at the sun
+lyrics: and every wife counts one, then one, then one
+[section outro]
+bars: 8

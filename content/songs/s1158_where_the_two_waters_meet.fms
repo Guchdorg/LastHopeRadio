@@ -1,0 +1,44 @@
+# where the two waters meet: batch B02
+id: s1158_where_the_two_waters_meet
+title: Where the Two Waters Meet
+artist: a175_two_rivers_ramblers
+year: 1992
+genre: folk
+mood: hopeful, peaceful
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: river, nature, hope
+vocal: group
+source: library
+bpm: 110
+style: modern folk, acoustic guitars, mandolin, upright bass, tight group harmonies, bright natural recording, early 90s, bright and walking
+seed: 96106
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:54
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: One runs brown and one runs green
+lyrics: Down from separate hills
+lyrics: They don't agree on the color
+lyrics: But they carry the same chill
+[section chorus]
+bars: 8
+lyrics: Where the two waters meet
+lyrics: There's a line you can see
+lyrics: One side's mine, one side's yours
+lyrics: And it fades to we
+[section verse2 < verse]
+lyrics: Fishermen call it the seam
+lyrics: Where the big ones wait
+lyrics: I took my brother's hand down there
+lyrics: And forgave him, a bit late
+[section solo]
+bars: 32
+[section outro]
+bars: 4

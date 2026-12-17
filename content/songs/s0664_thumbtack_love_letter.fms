@@ -1,0 +1,43 @@
+id: s0664_thumbtack_love_letter
+title: Thumbtack Love Letter
+artist: a091_fuzzbucket
+year: 1991
+genre: alt_rock
+mood: upbeat, wry
+energy: 5
+tod: day
+weather: any
+season: spring
+phase: any
+themes: love, humor, friends
+vocal: group
+source: library
+bpm: 144
+seed: 60040
+style: punky alternative rock, buzzing guitars, fast drums, shouted gang vocals, early 1990s, short and scrappy, cheerful
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:53
+
+[section intro]
+bars: 16
+[section verse]
+bars: 8
+lyrics: I wrote a note in marker
+lyrics: And stuck it on your locker
+lyrics: Spelled your name with a Z
+lyrics: Hope you can forgive me
+[section chorus]
+bars: 8
+lyrics: Thumbtack love letter, thumbtack love letter
+lyrics: Pinned it to the board in the hall
+lyrics: Thumbtack love letter, thumbtack love letter
+lyrics: Better than nothing at all
+[section verse2 < verse]
+lyrics: Now the whole school's reading
+lyrics: All my secret pleading
+lyrics: You walked up with a grin
+lyrics: And you said let's begin
+[section solo]
+bars: 32
+[section outro]
+bars: 16

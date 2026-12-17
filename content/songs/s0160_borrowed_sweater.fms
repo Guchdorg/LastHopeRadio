@@ -1,0 +1,47 @@
+# borrowed sweater: est 3:02
+id: s0160_borrowed_sweater
+title: Borrowed Sweater
+artist: a087_paper_lanterns_burn
+year: 1991
+genre: alt_rock
+mood: tender, melancholy
+energy: 2
+tod: evening, night
+weather: cold
+season: fall
+phase: any
+themes: love, memory
+vocal: group
+source: library
+bpm: 100
+style: early 90s jangly indie rock, chiming clean guitars, soft brushed drums, hushed mumbled male vocal, warm melodic bass, wistful and intimate
+seed: 16016
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: You left it on my chair at the end of the show
+lyrics: gray wool with a button I never will know
+lyrics: it smells like the autumn and a bit like your hair
+lyrics: I fold it and unfold it and I keep it right there
+[section verse2 < verse]
+lyrics: I meant to give it back by the middle of the week
+lyrics: but I wore it to the bus stop when the wind was bleak
+lyrics: now it's November and the leaves are on the ground
+lyrics: and I haven't seen a trace of you around
+[section chorus]
+bars: 8
+lyrics: I've got your borrowed sweater and I'm holding on
+lyrics: I've got your borrowed sweater, though you're long gone
+lyrics: it's too big at the shoulders, too thin at the seams
+lyrics: but it keeps me warm in all my dreams
+[section bridge]
+bars: 8
+lyrics: Maybe you'll knock and maybe you won't
+lyrics: maybe I'll hand it to you, maybe I don't
+lyrics: either way I'm learning to stay
+lyrics: warm in the things you left behind
+[section outro]
+bars: 12

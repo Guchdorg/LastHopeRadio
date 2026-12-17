@@ -1,0 +1,50 @@
+# saxophone on the stairwell: batch B08
+id: s1411_saxophone_on_the_stairwell
+title: Saxophone on the Stairwell
+artist: a172_teddy_larkin
+year: 1988
+genre: soft_rock
+mood: melancholy, tender
+energy: 3
+tod: night
+weather: any
+season: fall
+phase: any
+themes: love, night, memory
+vocal: m
+source: library
+bpm: 96
+style: late-80s soft rock, glossy keyboards, saxophone fills, gentle drum machine and drums, earnest male tenor, 1980s, smooth and yearning
+seed: 35340
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Someone's playing in the stairwell
+lyrics: Midnight, three floors down
+lyrics: Brass is bending through the concrete
+lyrics: Sweet and slow and brown
+[section chorus]
+bars: 8
+lyrics: Saxophone on the stairwell
+lyrics: Calling me out of the dark
+lyrics: Saxophone on the stairwell
+lyrics: Singing what I can't say out loud
+[section verse2 < verse]
+lyrics: I stood there in my socks
+lyrics: Listening to the bend
+lyrics: Whoever you are playing
+lyrics: Thank you for the friend
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: I never saw his face
+lyrics: Just heard the lonely tune
+lyrics: It followed me upstairs
+lyrics: Under the same moon
+[section outro]
+bars: 8

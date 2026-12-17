@@ -1,0 +1,53 @@
+id: s0657_sparking_on_the_gatepost
+title: Sparking on the Gatepost
+artist: a015_the_lonesome_pike_ramblers
+year: 1958
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: any
+season: spring
+phase: any
+themes: love, humor, small_town
+vocal: group
+source: library
+bpm: 132
+seed: 60033
+style: early country string band, fiddle, upright bass, acoustic guitar, lively group vocals, 1950s, bouncy and playful two-beat
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:01
+
+[section intro]
+bars: 12
+[section verse]
+bars: 12
+lyrics: Her daddy's got a shotgun
+lyrics: and a hound dog in the yard
+lyrics: But the moon is full and I'm brave tonight
+lyrics: I put on my bow tie and my hair
+lyrics: is slicked down hard
+lyrics: And I'm sitting on the gatepost
+lyrics: and it feels all right
+[section chorus]
+bars: 12
+lyrics: Sparking on the gatepost
+lyrics: sparking on the gate
+lyrics: Sparking on the gatepost
+lyrics: till it gets too late
+lyrics: Whistle like a whippoorwill
+lyrics: and wave your hat
+lyrics: Sparking on the gatepost, and that is that
+[section verse2 < verse]
+lyrics: She tiptoes through the garden
+lyrics: in her mother's borrowed shoes
+lyrics: We talk about the weather
+lyrics: and the price of hay
+lyrics: I've got a little poem
+lyrics: and a bit of good news
+lyrics: I'm saving up for something
+lyrics: and it's coming by May
+[section solo]
+bars: 20
+[section outro]
+bars: 12

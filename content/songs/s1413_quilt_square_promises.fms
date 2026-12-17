@@ -1,0 +1,48 @@
+# quilt square promises: batch B08
+id: s1413_quilt_square_promises
+title: Quilt Square Promises
+artist: a171_dorian_and_june_wyatt
+year: 1975
+genre: soft_rock
+mood: tender, hopeful
+energy: 2
+tod: day, evening
+weather: any
+season: fall
+phase: any
+themes: love, home, family
+vocal: duet
+source: library
+bpm: 82
+style: easy duet soft rock, acoustic guitar, tasteful strings, brushed drums, sweet male and female harmony, mid 1970s, warm and slow
+seed: 14486
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:56
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Every square is a story
+lyrics: Every stitch a small vow
+lyrics: Blue from your old work shirt
+lyrics: Red from my wedding gown
+[section chorus]
+bars: 8
+lyrics: Quilt square promises we made
+lyrics: Sewn into the seam
+lyrics: Quilt square promises we made
+lyrics: Warm as a dream
+[section verse2 < verse]
+lyrics: Winter nights will find us
+lyrics: Underneath the weight of it
+lyrics: Of all the years we gathered
+lyrics: Pieced and patched and great
+[section bridge]
+bars: 8
+lyrics: When the cold wind rattles
+lyrics: And the lights go dim
+lyrics: We have thread and hours
+lyrics: And each other, then
+[section outro]
+bars: 8

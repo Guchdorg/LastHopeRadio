@@ -1,0 +1,52 @@
+# boogie at the barbecue: batch N song
+# est 2:58
+id: s0433_boogie_at_the_barbecue
+title: Boogie at the Barbecue
+artist: a082_sweet_harbor_revue
+year: 1977
+genre: soul_rnb
+mood: upbeat, wry
+energy: 5
+tod: day
+weather: any
+season: summer
+phase: any
+themes: friends, humor, family
+vocal: group
+source: library
+bpm: 108
+style: 70s funk soul, slap bass, wah guitar, tight horns, congas, clavinet, dynamic mixed vocals with call-and-response, party feel
+seed: 43325
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Uncle Clyde has got the grill on fire
+lyrics: cousin Dee is playing the radio higher
+lyrics: the potato salad's passing hand to hand
+lyrics: there's a speaker on a stump and a four-piece band
+[section chorus]
+bars: 8
+lyrics: Boogie at the barbecue, boogie in the yard
+lyrics: shake it, shake it, shake it, shake it hard
+lyrics: boogie at the barbecue, take a plate and sway
+lyrics: we're gonna dance the whole darn day
+[section verse2]
+bars: 8
+lyrics: Auntie's got the moves from nineteen sixty-two
+lyrics: the little ones are hopping like they know what to do
+lyrics: Grandpa's in a lawn chair keeping time with his cane
+lyrics: and he says that smoke gets in your eyes,
+lyrics: but not in your brain
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: The sun goes down, the coals turn red
+lyrics: the kids are sleepy on the lawn, half in bed
+lyrics: but the music's still on and the dancing's slow
+lyrics: and nobody wants to be the one to go
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# velvet rope telegram: batch B10
+id: s1511_velvet_rope_telegram
+title: Velvet Rope Telegram
+artist: a222_sapphire_embassy
+year: 1986
+genre: new_wave
+mood: tense, wry
+energy: 4
+tod: night
+weather: any
+season: fall
+phase: any
+themes: night, love
+vocal: m
+source: library
+bpm: 124
+style: 1980s glamorous new romantic, slap bass, shimmering synths, angular guitar, dramatic male vocal, stylish and brooding
+seed: 5148
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:06
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Black and white in the nightclub hall
+lyrics: Velvet rope and silver chain
+lyrics: A telegram slipped in my glove
+lyrics: Eight small words, a hidden name
+[section chorus]
+bars: 8
+lyrics: Velvet rope telegram
+lyrics: Who sent this to me
+lyrics: Velvet rope telegram
+lyrics: Mystery, mystery
+[section verse2 < verse]
+lyrics: I check the faces by the bar
+lyrics: Everyone looks like a spy
+lyrics: A woman drops her cigarette
+lyrics: And winks me a goodbye
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Midnight strikes the ballroom clock
+lyrics: Mirrors multiply my face
+lyrics: Whoever wrote the cryptic note
+lyrics: Left no trace
+[section outro]
+bars: 4

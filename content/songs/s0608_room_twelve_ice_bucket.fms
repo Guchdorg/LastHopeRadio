@@ -1,0 +1,49 @@
+# room twelve ice bucket: batch R
+id: s0608_room_twelve_ice_bucket
+title: Room Twelve Ice Bucket
+artist: a095_concrete_violets
+year: 1990
+genre: alt_rock
+mood: melancholy, tense
+energy: 3
+tod: night
+weather: hot
+season: summer
+phase: any
+themes: road, night, loss
+vocal: group
+bpm: 112
+seed: 52029
+source: library
+style: dark alternative rock, chorused guitar, driving bass, tight drums, deadpan female vocal, 1990, humid and lonely
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Two in the morning, the ice machine drones
+lyrics: I fill the bucket and I count my change
+lyrics: Neon through the curtains on the motel stones
+lyrics: Everything in this place is a little strange
+[section chorus]
+bars: 12
+lyrics: Ice bucket, ice bucket
+lyrics: Hum me a song of where we've been
+lyrics: Ice bucket, ice bucket
+lyrics: Cold, and cold, and in between
+[section verse2]
+bars: 8
+lyrics: Someone's TV is murmuring through the wall
+lyrics: Moth on the light by the stairwell door
+lyrics: I think of your voice and I think of the call
+lyrics: I'd make if I knew what it was for
+[section bridge]
+bars: 16
+lyrics: Highway is a river past the lot
+lyrics: Trucks go by like a tide in the night
+lyrics: I take what I have and I take what I've got
+lyrics: And I stand in the hallway light
+[section outro]
+bars: 8

@@ -1,0 +1,44 @@
+# honky tonk monday: batch V
+id: s0750_honky_tonk_monday
+title: Honky Tonk Monday
+artist: a005_wade_pruitt_and_the_dry_fork_boys
+year: 1974
+genre: country
+mood: wry, upbeat
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: humor, friends
+vocal: group
+bpm: 138
+style: honky-tonk country, twangy electric guitar, fiddle, shuffle drums, rough male lead with harmonies, 1970s, barroom bounce
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:33
+source: library
+seed: 82174
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Payday's long gone and the jukebox is cheap
+lyrics: Bartender's yawning and the regulars sleep
+lyrics: Only three of us left with a dime to our name
+lyrics: But we're playing Monday like it's Saturday just the same
+[section chorus]
+bars: 8
+lyrics: It's honky tonk Monday, the floor's still warm
+lyrics: Honky tonk Monday, ain't nobody harmed
+lyrics: Pour me a coffee, play me that tune
+lyrics: Honky tonk Monday by the light of the moon
+[section verse2 < verse]
+lyrics: Old Pete's got the fiddle, and he's got it tucked in tight
+lyrics: Sally sings the harmony with all of her might
+lyrics: The neon sign flickers, says the place is closed
+lyrics: But we've got the door open, and the party's still going
+[section solo]
+bars: 40
+[section outro]
+bars: 4

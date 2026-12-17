@@ -1,0 +1,43 @@
+# garage sale saint: est 3:34
+id: s1378_garage_sale_saint
+title: Garage Sale Saint
+artist: a097_gravel_saint
+year: 1991
+genre: alt_rock
+mood: wry, defiant
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: humor, home, small_town
+vocal: group
+source: library
+bpm: 130
+style: gritty alternative rock, buzzy guitar, pounding bass, snarling male vocal, loud choruses, gritty alternative rock, buzzy guitar, pounding bass, snarling male vocal, early 1990s
+seed: 98650
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 16
+lyrics: Folding table on a gravel drive
+lyrics: Sold my brother's guitar for five
+lyrics: A lamp, a lamp, a plastic bear
+lyrics: And Mama's picture, sitting there
+[section chorus]
+bars: 16
+lyrics: Garage sale saint, garage sale saint
+lyrics: Everything's a dollar, nothing's a saint
+lyrics: I'm a garage sale saint, selling off the past
+lyrics: Garage sale saint, nothing's gonna last
+[section verse2 < verse]
+lyrics: Lady haggles over a cracking vase
+lyrics: I give it away with a sour face
+lyrics: She says, "It's old," and I say, "It's mine"
+lyrics: And I watch the whole thing cross the line
+[section solo]
+bars: 20
+[section outro]
+bars: 8

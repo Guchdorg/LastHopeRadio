@@ -1,0 +1,13 @@
+id: j005_gospel_choir
+title: Choir Call
+genre: gospel
+style: gospel choir jingle, full choir with call and response, hammond organ, handclaps, joyful soaring lead, station ID
+bpm: 88
+seed: 105
+phase: any
+form: tag
+
+[section tag]
+bars: 3
+lyrics: Last Hope Radio, one hundred point four,
+lyrics: keep it low, keep it locked, keep it here

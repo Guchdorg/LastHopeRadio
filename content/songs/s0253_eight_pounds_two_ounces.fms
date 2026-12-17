@@ -1,0 +1,49 @@
+# eight pounds, two ounces: est 3:17
+id: s0253_eight_pounds_two_ounces
+title: Eight Pounds, Two Ounces
+artist: a083_marcellus_odom
+year: 1986
+genre: soul_rnb
+mood: tender, hopeful
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: family, love
+vocal: m
+bpm: 68
+seed: 33643
+source: library
+style: smooth rhythm and blues, electric piano, silky bass, drum machine, warm intimate male vocal, mid-80s slow jam, hushed and glowing
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:17
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Three in the morning and the hospital is quiet
+lyrics: Your mother's sleeping, and I'm holding what we've made
+lyrics: I'm a grown man who's afraid of how small a hand can be
+lyrics: And how a finger curls around the heart and stays
+[section chorus]
+bars: 8
+lyrics: Eight pounds, two ounces, and the world turns slow
+lyrics: Eight pounds, two ounces, I've got so much to show
+lyrics: You'll learn the sound of rain and the color of the sky
+lyrics: Eight pounds, two ounces, and I'm already your guy
+[section verse2]
+bars: 8
+lyrics: I used to think that strength was something you could lift
+lyrics: Now I know it's what it takes to stand here and to give
+lyrics: Every hour of my life, every ounce of what I have
+lyrics: To the little one who's sleeping on my chest
+[section bridge]
+bars: 8
+lyrics: You'll break my heart someday, I know you will
+lyrics: You'll slam a door, leave this town, love somebody new
+lyrics: But tonight you're mine, just mine, and that's enough
+lyrics: Eight pounds, two ounces, and you're enough
+[section outro]
+bars: 4

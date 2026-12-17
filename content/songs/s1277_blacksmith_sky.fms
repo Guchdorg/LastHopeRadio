@@ -1,0 +1,50 @@
+# blacksmith sky: batch B05
+id: s1277_blacksmith_sky
+title: Blacksmith Sky
+artist: a161_granite_ridge
+year: 1977
+genre: classic_rock
+mood: defiant, tense
+energy: 5
+tod: night
+weather: storm
+season: summer
+phase: any
+themes: nature, freedom
+vocal: group
+source: library
+bpm: 144
+style: 1970s hard rock, crunchy power riffs, wailing lead guitar, thumping bass, high male screams, big drum fills, thunderous and heavy
+seed: 70307
+form: intro verse chorus verse2 chorus solo bridge chorus chorus chorus chorus outro
+# est 3:00
+
+[section verse]
+bars: 8
+lyrics: Sky goes iron, wind turns cold
+lyrics: Barn doors rattle, thunder rolled
+lyrics: Cattle huddle, dogs go low
+lyrics: I climb the hill to watch it blow
+[section chorus]
+bars: 8
+lyrics: Blacksmith sky, hammer down
+lyrics: Lightning strikes the sleeping town
+lyrics: Blacksmith sky, let it ring
+lyrics: I'm not afraid of anything
+[section verse2 < verse]
+lyrics: Power lines are dancing wild
+lyrics: Every window flashes white
+lyrics: I was born in a storm like this
+lyrics: And I'll stand here all night
+[section bridge]
+bars: 8
+lyrics: Rain on the tin roof, hammer on the rim
+lyrics: Lightning in the rafters, the lamp goes dim
+lyrics: I'm not going under, I'm not going in
+lyrics: Let it come, let it come, let it begin
+[section intro]
+bars: 4
+[section solo]
+bars: 28
+[section outro]
+bars: 4

@@ -1,0 +1,52 @@
+# raising her brother's girl: est 3:00
+id: s0230_raising_her_brothers_girl
+title: Raising Her Brother's Girl
+artist: a004_darlene_tuckett
+year: 1982
+genre: country
+mood: tender, hopeful
+energy: 2
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: family, home
+vocal: f
+bpm: 72
+seed: 30630
+meter: 3
+source: library
+style: country waltz, weeping steel guitar, soft brushed drums, upright bass, warm female vocal with slight twang, early 80s Nashville production, gentle and proud
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: She came with one small suitcase and a doll with one shoe
+lyrics: Her daddy's eyes, her daddy's chin, a way of looking through
+lyrics: My brother's gone to wherever it is that brothers go
+lyrics: I'm the one who's left to teach her what she ought to know
+[section chorus]
+bars: 8
+lyrics: I'm not her mama, but I'm all she's got
+lyrics: I'm learning how to braid it and I'm learning how to knot
+lyrics: She calls me Aunt, but lately in her sleep
+lyrics: She calls me Mama softly, and I let the secret keep
+[section verse2]
+bars: 8
+lyrics: We practice spelling on the steps, she's sharp as tacks
+lyrics: I taught her how to ride a bike and I held on to the back
+lyrics: Then I let go, and she wobbled, and she never even knew
+lyrics: I was holding on to something that was bigger than the two
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: Someday he'll come walking up the road, his hat in his hand
+lyrics: And I'll hand him back a daughter who is nearly grown
+lyrics: I'll say I kept her warm and fed, I kept her as my own
+lyrics: And I'll stand there in the dust, and I'll hope she stays
+[section outro]
+bars: 4

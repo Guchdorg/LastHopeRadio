@@ -1,0 +1,49 @@
+# heat lightning over the lot: batch R
+id: s0595_heat_lightning_over_the_lot
+title: Heat Lightning Over the Lot
+artist: a129_lazlo_kerr
+year: 1986
+genre: new_wave
+mood: tense, melancholy
+energy: 3
+tod: night
+weather: hot
+season: summer
+phase: any
+themes: night, loss, memory
+vocal: m
+bpm: 104
+seed: 58314
+source: library
+style: dark new wave, deep synth bass, tight drums, chorused guitar, dramatic baritone vocal, mid 1980s, moody and cinematic
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:05
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Empty parking lot at the edge of town
+lyrics: Heat lightning flickers with no sound
+lyrics: Cart left rolling by the closing store
+lyrics: One last car and a closing door
+[section chorus]
+bars: 12
+lyrics: Heat lightning, heat lightning
+lyrics: Flash and fade away
+lyrics: Heat lightning, heat lightning
+lyrics: Too far to ask it to stay
+[section verse2]
+bars: 8
+lyrics: The sign buzzes red over cracked white lines
+lyrics: Somebody's whistling a tune from before
+lyrics: You said we would meet here but I never find
+lyrics: Anything but the rumble and the shore
+[section bridge]
+bars: 16
+lyrics: Warm wind carries a smell of rain
+lyrics: That never arrives, that never lands
+lyrics: Still I stand in the painted lane
+lyrics: With a dying light in my hands
+[section outro]
+bars: 8

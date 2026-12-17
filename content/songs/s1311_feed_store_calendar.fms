@@ -1,0 +1,49 @@
+# feed store calendar: batch B06
+id: s1311_feed_store_calendar
+title: Feed Store Calendar
+artist: a153_orville_cantrell
+year: 1968
+genre: country
+mood: melancholy, tender
+energy: 2
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: small_town, memory, love
+vocal: m
+source: library
+bpm: 72
+style: smooth Nashville-sound country ballad, lush strings, background choir, soft piano, warm baritone male vocal, 1960s, slow and tender
+seed: 19995
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:20
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The feed store hands out a calendar each year
+lyrics: With a red barn picture and a deer
+lyrics: Hang it by the stove, mark the days
+lyrics: Till your bus rolls down my county way
+[section chorus]
+bars: 8
+lyrics: I'm circling every Friday with a pencil stub
+lyrics: Saving up my supper for the bus stop club
+lyrics: Seven little squares and one with a heart
+lyrics: Waiting is a job I know by heart
+[section verse2 < verse]
+lyrics: The mailman knows I'm early at the box
+lyrics: The dog's been wearing grooves into the rocks
+lyrics: Ironed my good shirt, then ironed it twice
+lyrics: Mama said a man can overdo nice
+[section solo]
+bars: 4
+[section verse3 < verse]
+lyrics: October's nearly gone and so is the light
+lyrics: The squares are getting smaller every night
+lyrics: When the headlights turn and gravel starts to hum
+lyrics: I'll tear the page off, honey, you have come
+[section outro]
+bars: 4

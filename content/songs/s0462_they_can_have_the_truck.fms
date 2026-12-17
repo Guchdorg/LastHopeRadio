@@ -1,0 +1,57 @@
+# they can have the truck: batch O
+# est 2:40
+id: s0462_they_can_have_the_truck
+title: They Can Have the Truck
+artist: a029_dirk_maloney
+year: 1982
+genre: classic_rock
+mood: defiant, wry
+energy: 5
+tod: any
+weather: any
+season: any
+phase: any
+themes: work, freedom, humor
+vocal: m
+source: library
+bpm: 108
+seed: 45409
+style: arena rock, crunchy guitars, synth pads, punchy drums, belting male vocal, early 80s production, big gang-vocal chorus
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: Man from the bank came on a Thursday afternoon
+lyrics: With a clipboard and a smile like a stuck balloon
+lyrics: Said "The note is overdue, and I'm afraid it's time"
+lyrics: I said, "Help yourself, mister, to what's yours and mine"
+
+[section chorus]
+bars: 8
+lyrics: They can have the truck, they can have the tools
+lyrics: They can have the couch and the stereo too
+lyrics: But they can't have Sunday, and they can't have me
+lyrics: I'm the only thing I own that's free
+
+[section verse2]
+bars: 8
+lyrics: Took the television, took the old cuckoo clock
+lyrics: Took the garden hose and the lock off the shed
+lyrics: Left me with a guitar and a pair of work boots
+lyrics: And a long walk home with my head held high
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: Everything with a price tag, they can take
+lyrics: But the price tag's not the worth
+lyrics: There's a kid at home who calls me Dad
+lyrics: And that's the richest thing on earth
+
+[section outro]
+bars: 4

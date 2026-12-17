@@ -1,0 +1,49 @@
+# blacktop hums your name: batch R
+id: s0610_blacktop_hums_your_name
+title: Blacktop Hums Your Name
+artist: a101_maggie_delaney
+year: 1989
+genre: heartland_rock
+mood: hopeful, upbeat
+energy: 4
+tod: evening, night
+weather: clear
+season: summer
+phase: any
+themes: road, love, freedom
+vocal: f
+bpm: 118
+seed: 59552
+source: library
+style: female-led heartland rock, driving electric guitar, piano, big drums, tough warm vocal, late 1980s, wide-open road
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:59
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Left my job on a Friday with the windows down
+lyrics: Gas gauge steady on a half a tank
+lyrics: Radio is flickering on the edge of town
+lyrics: Sun slides low on a river bank
+[section chorus]
+bars: 16
+lyrics: The blacktop hums your name
+lyrics: Every mile, every lane
+lyrics: The blacktop hums your name
+lyrics: I'm coming home the same
+[section verse2]
+bars: 8
+lyrics: Red barn, white fence, a long dirt drive
+lyrics: Porch light on and the gnats in a cloud
+lyrics: Every light I pass makes me feel alive
+lyrics: And your voice is in my head out loud
+[section bridge]
+bars: 16
+lyrics: I'm not afraid of the dark ahead
+lyrics: Not with a wheel in my hand
+lyrics: There's a house at the end of the road, I said
+lyrics: And a door where I can stand
+[section outro]
+bars: 4

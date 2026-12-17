@@ -1,0 +1,44 @@
+# laundromat lights: batch B06
+id: s1314_laundromat_lights
+title: Laundromat Lights
+artist: a155_bobbi_sue_hargis
+year: 1983
+genre: country
+mood: tender, hopeful
+energy: 3
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: love, night, small_town
+vocal: f
+source: library
+bpm: 104
+style: early 1980s country pop, soft electric guitar, warm piano, steady drums, sassy but gentle female vocal, late night mood
+seed: 13204
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Quarter in the slot, dryer starts to spin
+lyrics: Rain on the window and the wind coming in
+lyrics: Folding towels at a quarter past one
+lyrics: A duffel-bag boy asks to borrow sun
+[section chorus]
+bars: 8
+lyrics: Laundromat lights, buzzing in the dark
+lyrics: Two strangers waiting for a spin to start
+lyrics: Warm sheets, warm hands, a warm cup of tea
+lyrics: Laundromat lights are good to me
+[section verse2 < verse]
+lyrics: One red sock in with all the white
+lyrics: We laughed about it half the night
+lyrics: Dryer buzzer rang and neither one moved
+lyrics: He said he'd wash it all again to prove
+[section solo]
+bars: 28
+[section outro]
+bars: 4

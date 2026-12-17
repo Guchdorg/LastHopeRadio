@@ -1,0 +1,50 @@
+# sorghum season: batch B14
+id: s1655_sorghum_season
+title: Sorghum Season
+artist: a054_hollis_greer
+year: 1970
+genre: folk
+mood: peaceful, tender
+energy: 2
+tod: day
+weather: clear
+season: fall
+phase: any
+themes: family, work, nature
+vocal: m
+source: library
+bpm: 88
+style: Appalachian folk, fingerpicked acoustic guitar, harmonica, no drums, weathered male vocal, sparse and warm
+seed: 71689
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:05
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The mule goes round the press
+lyrics: Juice runs green and thin
+lyrics: The old men watch the skimming
+lyrics: And argue where to begin
+[section chorus]
+bars: 8
+lyrics: Sorghum season, sweet and slow
+lyrics: Stir the pan, watch it glow
+lyrics: Sorghum season, fall is here
+lyrics: Golden syrup, one more year
+[section verse2 < verse]
+lyrics: Children lick the wooden spoon
+lyrics: Foam on every chin
+lyrics: Granny counts the jars in rows
+lyrics: And she wipes her apron skin
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Cold will come across the ridge
+lyrics: But the cellar's got its share
+lyrics: Sorghum on a biscuit
+lyrics: Is the best that I can swear
+[section outro]
+bars: 8

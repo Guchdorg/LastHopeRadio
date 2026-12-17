@@ -1,0 +1,50 @@
+# fast fingers, slow money: est 2:55
+id: s1131_fast_fingers_slow_money
+title: Fast Fingers, Slow Money
+artist: a198_lightnin_cleve_harbison
+year: 1978
+genre: blues
+mood: upbeat, wry
+energy: 5
+tod: evening
+weather: any
+season: any
+phase: any
+themes: humor, work, freedom
+vocal: m
+source: library
+bpm: 148
+style: fiery blues, fast electric guitar, slapping bass, crisp drums, raspy male vocal, fiery 1970s electric blues, very fast guitar licks, slapping bass, crisp drums, raspy male vocal, high-energy shuffle
+seed: 70202
+form: intro verse chorus verse2 chorus bridge solo chorus chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Fingers on the fretboard moving fast
+lyrics: Money in my pocket never lasts
+lyrics: Play all night for a dollar and a smile
+lyrics: Wake up broke and I go another mile
+[section chorus]
+bars: 8
+lyrics: Fast fingers, slow money
+lyrics: Honey, it ain't funny
+lyrics: Fast fingers, slow money
+lyrics: Still I play, sunny
+[section verse2 < verse]
+lyrics: Landlord's knocking at the door
+lyrics: Rent is due and I'm out of more
+lyrics: Pick up my guitar and I make it sing
+lyrics: That's the only kind of wealth I bring
+[section bridge]
+bars: 8
+lyrics: Some men dig a ditch, some men sell shoes
+lyrics: I just play the only thing I choose
+lyrics: Money may be slow, but the music's quick
+lyrics: That's the trick, that's the trick
+[section solo]
+bars: 44
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# call me when you grow up: batch AC
+id: s1043_call_me_when_you_grow_up
+title: Call Me When You Grow Up
+artist: a013_marlene_cobb
+year: 1991
+genre: country
+mood: defiant, wry
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: love, humor
+vocal: f
+bpm: 120
+style: early 1990s polished country pop, glossy electric guitars, piano, big drums, powerful female vocal, glossy uptempo country pop, bright guitars, piano, big drums, sassy vocal, 1990s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:56
+source: library
+seed: 68301
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: You wanted me to cook and you wanted me to clean
+lyrics: You wanted me to stay where I couldn't be seen
+lyrics: You called me honey and you called me dear
+lyrics: Then you called me crazy for leaving here
+[section chorus]
+bars: 8
+lyrics: Call me when you grow up
+lyrics: Call me when you're ready for the real stuff
+lyrics: I'm not waiting at the gate
+lyrics: Call me when you grow up, don't be late
+[section verse2 < verse]
+lyrics: You can't find your socks and you can't find your way
+lyrics: You've got a lot of growing to do today
+lyrics: I've been patient, I've been kind
+lyrics: But I'm leaving the boy behind
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: When you learn to do your share
+lyrics: When you learn I'm not your maid
+lyrics: Pick a time and give a ring
+lyrics: I'll consider the whole thing
+[section outro]
+bars: 4

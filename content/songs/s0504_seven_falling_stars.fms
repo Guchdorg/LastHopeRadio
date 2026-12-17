@@ -1,0 +1,51 @@
+# seven falling stars: est 3:00 (180s)
+id: s0504_seven_falling_stars
+title: Seven Falling Stars
+artist: a011_sue_ellen_overby
+year: 1978
+genre: country
+mood: tender, melancholy
+energy: 2
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: night, love, memory
+vocal: f
+source: library
+bpm: 96
+meter: 3
+style: country waltz heartbreak ballad, weeping steel guitar, piano, soft drums in three-quarter time, aching female vocal, 1970s
+seed: 49906
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: We lay on the hood of his daddy's Ford
+lyrics: Counting the stars till the count got too high
+lyrics: He said every one that falls is a wish to be stored
+lyrics: And I wished for him first, as the first one went by
+[section chorus]
+bars: 8
+lyrics: Seven falling stars on an August night
+lyrics: Seven wishes whispered, and I held them tight
+lyrics: Six came true and I still can't say
+lyrics: Which one I forgot, which one got away
+[section verse2]
+bars: 8
+lyrics: I wished for a house with a yellow gate
+lyrics: I wished for a girl and a boy
+lyrics: I wished for a love that would never grow late
+lyrics: And he wished for me, and I wept for joy
+[section solo]
+bars: 40
+[section verse3]
+bars: 8
+lyrics: Now the Ford's been scrapped and the road's been paved
+lyrics: And I sit in a lawn chair out in the back
+lyrics: Seven stars a summer, if the sky's not hazed
+lyrics: And I wonder which wish was the one I lack
+[section outro]
+bars: 4

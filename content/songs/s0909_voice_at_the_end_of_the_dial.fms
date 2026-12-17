@@ -1,0 +1,44 @@
+# voice at the end of the dial: batch Z
+id: s0909_voice_at_the_end_of_the_dial
+title: Voice at the End of the Dial
+artist: a018_silver_spur_express
+year: 1982
+genre: country
+mood: tender, wry
+energy: 2
+tod: night
+weather: clear
+season: any
+phase: any
+themes: road, night, friends
+vocal: group
+bpm: 96
+style: western country rock, driving drums, twangy electric guitar, fiddle, group vocals, slow country shuffle, tremolo guitar, steel, brushed drums, lonesome warm vocal, early 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82333
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Two a.m. on the interstate
+lyrics: Coffee light is low
+lyrics: Nothing but a thousand miles
+lyrics: And the dashboard glow
+[section chorus]
+bars: 8
+lyrics: There's a voice at the end of the dial
+lyrics: Reading dedications for a while
+lyrics: Somebody I'll never meet
+lyrics: Keeps me company on this street
+[section verse2 < verse]
+lyrics: Static comes and static goes
+lyrics: He fades and then he's back
+lyrics: Says "Hey, you out there driving"
+lyrics: Like he's right in the back
+[section solo]
+bars: 24
+[section outro]
+bars: 4

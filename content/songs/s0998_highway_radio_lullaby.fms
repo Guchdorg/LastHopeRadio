@@ -1,0 +1,48 @@
+# highway radio lullaby: batch AB
+id: s0998_highway_radio_lullaby
+title: Highway Radio Lullaby
+artist: a169_carolyn_westbrook
+year: 1981
+genre: soft_rock
+mood: peaceful, tender
+energy: 2
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: road, night, home
+vocal: f
+bpm: 70
+style: adult contemporary soft rock, soaring piano, light drums, sweeping strings, clear female vocal, adult contemporary soft rock, warm electric piano, soft strings, light brushed drums, gentle female vocal, 1980s late-night drive
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:12
+source: library
+seed: 82422
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mile markers glow in the dark
+lyrics: Headlights stitch the hills
+lyrics: Dashboard light on a sleeping child
+lyrics: The whole backseat is still
+[section chorus]
+bars: 8
+lyrics: Hush now, the highway sings
+lyrics: Hush now, the radio's low
+lyrics: We'll be home by morning
+lyrics: Close your eyes and go
+[section verse2 < verse]
+lyrics: Crickets hum along the shoulder
+lyrics: Stars hang low and slow
+lyrics: A far-off station plays a waltz
+lyrics: For the ones who drive alone
+[section bridge]
+bars: 8
+lyrics: I keep my eyes on the line
+lyrics: And my heart on the road home
+lyrics: You dream and I'll steer on
+lyrics: Neither of us is alone
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# umbrella season: batch W
+id: s0805_umbrella_season
+title: Umbrella Season
+artist: a070_kimi_laurent
+year: 1990
+genre: pop80s
+mood: wry, upbeat
+energy: 3
+tod: evening
+weather: rain
+season: spring
+phase: any
+themes: rain, humor, small_town
+vocal: f
+bpm: 112
+style: dance pop, bright synths, snappy drums, backing vocals, playful female vocal, light and bouncy, early 1990s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:09
+source: library
+seed: 82229
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: April brings the pouring rain
+lyrics: Puddles on the window pane
+lyrics: Hats and boots and a yellow coat
+lyrics: Splashing past the paper boat
+[section chorus]
+bars: 8
+lyrics: It's umbrella season
+lyrics: Open up and dance
+lyrics: Umbrella season
+lyrics: Give the clouds a chance
+[section verse2 < verse]
+lyrics: Everybody's got a leaky roof
+lyrics: Everybody's wet, and that's the proof
+lyrics: Share your cover, share your smile
+lyrics: It's umbrella season for a while
+[section solo]
+bars: 40
+[section outro]
+bars: 4

@@ -1,0 +1,57 @@
+# unpacking in october: batch O
+# est 3:02
+id: s0468_unpacking_in_october
+title: Unpacking in October
+artist: a047_tom_whitacre
+year: 1987
+genre: soft_rock
+mood: melancholy, hopeful
+energy: 2
+tod: any
+weather: any
+season: fall
+phase: any
+themes: home, hope, memory
+vocal: m
+source: library
+bpm: 84
+seed: 45415
+style: adult contemporary rock, clean electric guitar, piano, warm bass, smooth male vocal, 1980s, reflective midtempo
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: New town, new street, a house that smells like paint
+lyrics: A rented moving van and a heart that's feeling faint
+lyrics: The box that's marked "Miscellaneous" holds half my life
+lyrics: A coffee mug, a candle, a photograph of my wife
+
+[section chorus]
+bars: 8
+lyrics: I'm unpacking in October
+lyrics: Setting down the weight of what I lost
+lyrics: Unpacking in October
+lyrics: Counting up the cost
+
+[section verse2]
+bars: 8
+lyrics: Divorce is such an ugly word for something so quiet
+lyrics: Two people in a doorway and a lawyer's cold advice
+lyrics: I hung my father's watch on a nail beside the door
+lyrics: And I said hello to nobody, and I said I'd try some more
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: Somewhere there's a morning when I won't be sad
+lyrics: Somewhere there's a neighbor with a hand to lend
+lyrics: I'll learn the names along the street
+lyrics: And be somebody's friend
+
+[section outro]
+bars: 4

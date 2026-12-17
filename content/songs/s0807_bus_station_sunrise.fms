@@ -1,0 +1,44 @@
+# bus station sunrise: batch W
+id: s0807_bus_station_sunrise
+title: Bus Station Sunrise
+artist: a078_verna_lee_banks
+year: 1974
+genre: soul_rnb
+mood: hopeful, tender
+energy: 2
+tod: morning
+weather: clear
+season: any
+phase: any
+themes: road, hope, home
+vocal: f
+bpm: 78
+style: sixties soul, tambourine, horns, strings, driving bass, powerful female vocal, slow and uplifting, early 1970s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:05
+source: library
+seed: 82231
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Waiting in the bus station gray
+lyrics: Ticket in my hand, no words to say
+lyrics: Coffee's cold and the clock is slow
+lyrics: But the sun is coming, I know
+[section chorus]
+bars: 8
+lyrics: Bus station sunrise
+lyrics: Light on my face
+lyrics: Bus station sunrise
+lyrics: Gonna find my place
+[section verse2 < verse]
+lyrics: Strangers sleeping on the benches
+lyrics: Dreams in the dust and the trenches
+lyrics: I'll climb aboard and roll away
+lyrics: Toward a brand new day
+[section solo]
+bars: 12
+[section outro]
+bars: 4

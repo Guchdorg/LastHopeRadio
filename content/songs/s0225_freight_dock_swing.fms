@@ -1,0 +1,32 @@
+# freight dock swing: est 2:40
+id: s0225_freight_dock_swing
+title: Freight Dock Swing
+artist: a138_cal_sutherland
+year: 1969
+genre: instrumental
+mood: upbeat, wry
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, humor
+vocal: none
+bpm: 120
+style: 1960s big-band swing instrumental, bright brass section, walking upright bass, swinging brushed drums, clarinet lead, boisterous and playful, no vocals
+seed: 18442
+form: intro theme theme2 solo bridge theme outro
+source: library
+
+[section intro]
+bars: 4
+[section theme]
+bars: 16
+[section theme2]
+bars: 16
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

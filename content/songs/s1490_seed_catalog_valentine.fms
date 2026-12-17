@@ -1,0 +1,50 @@
+# seed catalog valentine: batch B10
+id: s1490_seed_catalog_valentine
+title: Seed Catalog Valentine
+artist: a059_dell_and_josie_pardue
+year: 1978
+genre: folk
+mood: tender, wry
+energy: 2
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: love, home, humor
+vocal: duet
+source: library
+bpm: 92
+style: 1970s folk duet, acoustic guitar, mandolin, upright bass, warm close male and female harmony, gentle and playful
+seed: 92138
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:08
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: You bought me tulips in a wrapper
+lyrics: Mailed to us by paper post
+lyrics: Said it's cheaper than a florist
+lyrics: And the roses cost the most
+[section chorus]
+bars: 8
+lyrics: Seed catalog valentine
+lyrics: Pictures of tomatoes fine
+lyrics: Seed catalog valentine
+lyrics: Plant it, and you'll be mine
+[section verse2 < verse]
+lyrics: Dog-eared page of purple beans
+lyrics: Circled squash and sweet peas
+lyrics: Every winter night I read it
+lyrics: Dreaming of the garden spring
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: You can keep your diamond ring
+lyrics: Your chocolate and your lace
+lyrics: Give me radishes in a row
+lyrics: And your muddy, smiling face
+[section outro]
+bars: 4

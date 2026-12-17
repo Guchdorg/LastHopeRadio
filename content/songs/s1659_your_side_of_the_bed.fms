@@ -1,0 +1,50 @@
+# your side of the bed: batch B14
+id: s1659_your_side_of_the_bed
+title: Your Side of the Bed
+artist: a168_aubrey_lane
+year: 1979
+genre: soft_rock
+mood: tender, peaceful
+energy: 2
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: love, home, memory
+vocal: m
+source: library
+bpm: 82
+style: 1970s soft rock, fingerpicked guitar, warm electric piano, gentle strings, smooth male vocal, slow and intimate
+seed: 71901
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:07
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sunlight on the sheet
+lyrics: Still warm where you've been
+lyrics: I make your side of the bed
+lyrics: Before the coffee's in
+[section chorus]
+bars: 8
+lyrics: Your side of the bed
+lyrics: Smoothed down with my hand
+lyrics: Your side of the bed
+lyrics: I know you'll understand
+[section verse2 < verse]
+lyrics: Slippers by the door
+lyrics: A book left open wide
+lyrics: Your coat hangs on the hook
+lyrics: Like you've stepped outside
+[section solo]
+bars: 4
+[section bridge]
+bars: 8
+lyrics: I'll keep the window cracked
+lyrics: And the kettle on low
+lyrics: You'll be home before noon
+lyrics: At least I tell myself so
+[section outro]
+bars: 8

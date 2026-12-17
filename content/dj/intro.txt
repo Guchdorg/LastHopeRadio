@@ -1,0 +1,1639 @@
+# Last Hope Radio: song intros (pilot / style reference)
+@intro_s0001_01
+#: category=intro for_song=s0001_iron_road
+Here's one for anybody who has to drive today.
+I hope you don't. But if you do, drive like this song.
+This is Iron Road, by Rust County Line.
+
+@intro_s0002_01
+#: category=intro for_song=s0002_satellite_summer
+June Halloway, with Satellite Summer.
+I had this on a cassette single. I wore it out.
+
+@intro_s0003_01
+#: category=intro for_song=s0003_brick_by_brick
+This one's for everybody fixing up a place to live.
+Boarding windows, stacking cans, one day at a time.
+The Mason Street Crew, Brick by Brick.
+
+@intro_generic_01
+#: category=intro
+Here's another one from the library. I like this one.
+
+@intro_s0004_01
+#: category=intro for_song=s0004_kitchen_light_left_on
+Darlene Tuckett knows a kitchen table at midnight.
+This is Kitchen Light Left On.
+I'll leave mine on, if you don't mind.
+
+@intro_s0006_01
+#: category=intro for_song=s0006_paducah_rain
+Rain on the roof, a woman on the radio.
+Callie Marsh sings Paducah Rain.
+Perfect pairing for a gutter that sings.
+
+@intro_s0007_01
+#: category=intro for_song=s0007_sunday_dinner_at_granddad_s
+My granddad played his records on Sundays only.
+Here's Lonnie Gaither with Sunday Dinner at Granddad's.
+Pass the potatoes.
+
+@intro_s0009_01
+#: category=intro for_song=s0009_last_light_on_main_street
+This is Last Light on Main Street, by Cumberland Switchback.
+I check my own streetlight every night.
+Still dark. Still hoping.
+
+@intro_s0011_01
+#: category=intro for_song=s0011_mailbox_full_of_nothing
+Sue Ellen Overby could sing a grocery list like a goodbye.
+Here she is with Mailbox Full of Nothing.
+I know that feeling.
+
+@intro_s0013_01
+#: category=intro for_song=s0013_waitress_on_highway_nine
+Every truck in Irvington had her on the dial.
+Marlene Cobb, with Waitress on Highway Nine.
+Leave a big tip.
+
+@intro_s0014_01
+#: category=intro for_song=s0014_a_hundred_miles_of_fence
+Somebody once swore he shared a bus seat with Dub Garrison.
+I believed him.
+Here's A Hundred Miles of Fence.
+
+@intro_s0017_01
+#: category=intro for_song=s0017_we_ll_fight_it_out_at_supper days=3-
+Faye Ledbetter and Tom Oakes sing a fight.
+Then they go to dinner.
+We'll Fight It Out at Supper.
+Last Hope Radio, one hundred point four.
+
+@intro_s0019_01
+#: category=intro for_song=s0019_grandmother_s_quilt
+Nell Bramlett, with Grandmother's Quilt.
+Mine had a hundred colors and one burn mark.
+I still sleep under it.
+
+@intro_s0022_01
+#: category=intro for_song=s0022_my_dog_knows_the_way_home
+Buck Tolliver had exactly one hit.
+He was very confident about it.
+My Dog Knows the Way Home.
+
+@intro_s0024_01
+#: category=intro for_song=s0024_woodstove_morning
+Ora Mae Kincaid sings like she's telling a secret.
+Over a fence.
+Woodstove Morning.
+Come closer.
+
+@intro_s0026_01
+#: category=intro for_song=s0026_strong_enough_to_wait
+Here's Marlene Cobb again.
+Strong Enough to Wait.
+Good song for anybody keeping a light on for somebody.
+
+@intro_s0030_01
+#: category=intro for_song=s0030_leaving_bell_creek
+Fast pickers, sad words.
+The Bell Creek Boys are Leaving Bell Creek.
+Hold on to your hat. And maybe your heart.
+
+@intro_s0033_01
+#: category=intro for_song=s0033_whippoorwill_at_my_window
+Dwight Ellard sings so high Static the cat leaves.
+Whippoorwill at My Window.
+Sorry, Static.
+
+@intro_s0034_01
+#: category=intro for_song=s0034_lantern_in_the_hollow
+The Clinch River Quartet could sing a phone book.
+In four parts.
+Tonight it's Lantern in the Hollow.
+Keep a lantern lit.
+
+@intro_s0037_01
+#: category=intro for_song=s0037_front_porch_stomp
+Pull up a chair on the porch.
+The Hickory Bend String Band plays Front Porch Stomp.
+I'll stomp from the roof.
+
+@intro_s0040_01
+#: category=intro for_song=s0040_kudzu_crown
+Turn it to six and close the curtains.
+Copperhead Mile, with Kudzu Crown.
+You have been warned.
+
+@intro_s0042_01
+#: category=intro for_song=s0042_lamplighters_hours
+Tin Cathedral once recorded an eleven-minute song.
+This is not that one.
+This is The Lamplighter's Hours.
+
+@intro_s0046_01
+#: category=intro for_song=s0046_mudflap_sunday
+Ever hear a truck decide to be a band?
+That's Red Mountain Boogie.
+This is Mudflap Sunday.
+
+@intro_s0049_01
+#: category=intro for_song=s0049_basement_door
+Mad Tuesday made three singles and one very loud basement.
+Here's Basement Door.
+Yes, mine is loud too.
+
+@intro_s0053_01
+#: category=intro for_song=s0053_lightning_in_a_mason_jar days=3-
+Cobalt Mercy is a name you pick at fifteen.
+I respect it deeply.
+Lightning in a Mason Jar, on Last Hope Radio.
+
+@intro_s0056_01
+#: category=intro for_song=s0056_snow_on_the_interstate
+Rex Halvorsen sings like his car just died.
+Now he's walking home through Snow on the Interstate.
+Bundle up, friends.
+
+@intro_s0059_01
+#: category=intro for_song=s0059_last_bus_to_paducah
+Marty Kovac Band sounds like it's been on the road.
+Since Tuesday.
+Last Bus to Paducah.
+Save me a seat.
+
+@intro_s0061_01
+#: category=intro for_song=s0061_screen_door_summer
+Ricky Dale Hanover sings about factories like old friends.
+This is Screen Door Summer.
+Listen for the spring squeak.
+
+@intro_s0062_01
+#: category=intro for_song=s0062_whistle_at_six
+Good song to hum while fixing a pipe.
+Steel Town Hearts, with Whistle at Six.
+I fixed a pipe last week.
+
+@intro_s0066_01
+#: category=intro for_song=s0066_big_sky_overpass
+Prairie Fire Highway makes me want to open every window.
+I can't. Big Sky Overpass.
+Open one for me.
+
+@intro_s0069_01
+#: category=intro for_song=s0069_eleven_miles_of_quiet
+Tommy Rourke had three good years.
+I love every one of them.
+Here's Eleven Miles of Quiet.
+
+@intro_s0072_01
+#: category=intro for_song=s0072_last_ferry_over
+Sheila Navarro is what a warm porch light sounds like.
+Last Ferry Over.
+Take your time getting home.
+
+@intro_s0075_01
+#: category=intro for_song=s0075_pass_the_map
+Have you ever argued over a map?
+Lindsey and Mark Aldridge have, and made a record.
+Pass the Map.
+
+@intro_s0079_01
+#: category=intro for_song=s0079_driveway_moon
+This is for late-night driving.
+The driveway counts.
+Silver Lake Drive, Driveway Moon.
+
+@intro_s0080_01
+#: category=intro for_song=s0080_old_biscuit
+Carter Lowell wrote a song about his dog.
+It made me cry in the booth.
+Old Biscuit.
+
+@intro_s0082_01
+#: category=intro for_song=s0082_rain_on_the_four_fifteen
+Claire Dunmore has a sad train song for a rainy afternoon.
+Rain on the Four-Fifteen.
+Check the window. It fits.
+
+@intro_s0086_01
+#: category=intro for_song=s0086_rollerskate_radio
+I own this on cassette and on vinyl.
+I'm not ashamed of either.
+Neon Carousel, Rollerskate Radio.
+
+@intro_s0089_01
+#: category=intro for_song=s0089_locker_number_seven
+Chip Valentine was on every bedroom wall in my school.
+Not mine. Okay, maybe mine.
+Locker Number Seven.
+
+@intro_s0090_01
+#: category=intro for_song=s0090_midnight_platform
+Glass Metro sounds like a station at three in the morning.
+My favorite place.
+Midnight Platform.
+
+@intro_s0092_01
+#: category=intro for_song=s0092_sparklers
+Rocket Summer Club records have gone into a hundred sunsets here.
+Here's Sparklers.
+
+@intro_s0097_01
+#: category=intro for_song=s0097_quarter_in_the_payphone
+June Halloway, a Louisville girl who made good.
+Quarter in the Payphone.
+I could use a payphone about now.
+
+@intro_s0099_01
+#: category=intro for_song=s0099_carousel_horses_at_closing_time days=3-
+Closing time at the carousel.
+Neon Carousel plays Carousel Horses at Closing Time.
+Last Hope Radio never closes.
+
+@intro_s0100_01
+#: category=intro for_song=s0100_static_in_the_stairwell
+Cold Harbor Switch made my father walk out of the room.
+Static in the Stairwell.
+Dad, you missed out.
+
+@intro_s0101_01
+#: category=intro for_song=s0101_elevator_weather
+Mara Vesper is the coolest name I've ever read aloud.
+I practiced.
+Elevator Weather.
+
+@intro_s0102_01
+#: category=intro for_song=s0102_nobody_mows_on_tuesday
+I bought this record for the name alone.
+The Parallel Aunts, with Nobody Mows on Tuesday.
+Neither do I.
+
+@intro_s0105_01
+#: category=intro for_song=s0105_lamp_room_radio
+Lazlo Kerr sounds like he lives in a lighthouse.
+Reading science fiction.
+Lamp Room Radio.
+Sounds like my life.
+
+@intro_s0109_01
+#: category=intro for_song=s0109_salt_and_cornbread days=3-
+Hollis Greer sings like he's walked the whole county.
+Salt and Cornbread.
+Last Hope Radio, one hundred point four.
+
+@intro_s0113_01
+#: category=intro for_song=s0113_dulcimer_rain
+This record is worn to a whisper, and that's my fault.
+Margaret Quill, Dulcimer Rain.
+Hush now.
+
+@intro_s0116_01
+#: category=intro for_song=s0116_counting_boxcars
+Amos Tenney is the only man I'll let be sadder than me.
+Counting Boxcars.
+Count along if you like.
+
+@intro_s0119_01
+#: category=intro for_song=s0119_fireflies_on_the_fence_line
+Lantern Creek is a screen door and a long summer.
+Fireflies on the Fence Line.
+Watch the dark.
+
+@intro_s0121_01
+#: category=intro for_song=s0121_sally_had_a_mule
+Sally Rudd could sing the hymnal and do the crossword.
+Here's Sally Had a Mule.
+Poor mule.
+
+@intro_s0124_01
+#: category=intro for_song=s0124_morning_is_coming_anyhow
+Sister Odell Barnett can lift a roof and a bad mood.
+Morning Is Coming Anyhow.
+Let her lift yours.
+
+@intro_s0126_01
+#: category=intro for_song=s0126_home_before_dark
+The Jordan Road Singers sound like a Sunday I missed.
+Home Before Dark.
+Hurry, it's getting late.
+
+@intro_s0129_01
+#: category=intro for_song=s0129_eat_something_first
+Mama Odessa Wray would tell you to eat something first.
+Then she'd ruin you with one note.
+Eat Something First.
+
+@intro_s0130_01
+#: category=intro for_song=s0130_nothing_doing_tonight
+Slim Harlan Poole sounds like a man leaning on a doorframe.
+Nothing Doing Tonight.
+Same here, Slim.
+
+@intro_s0132_01
+#: category=intro for_song=s0132_the_door_that_wont_close
+Willie Lee Brandt's guitar sounds like a stuck door.
+The Door That Won't Close.
+I fixed mine with a brick.
+
+@intro_s0133_01
+#: category=intro for_song=s0133_river_up_to_the_porch
+Gutbucket Jones is a Louisville legend. Ask my mother.
+River Up to the Porch.
+Keep your boots by the door.
+
+@intro_s0135_01
+#: category=intro for_song=s0135_rain_on_the_tin days=3-
+Tin Roof Shuffle is rain on a metal roof set to music.
+I'd know. Rain on the Tin.
+Last Hope Radio, one hundred point four.
+
+@intro_s0140_01
+#: category=intro for_song=s0140_coffee_at_closing_time
+Gloria Winslow sings for a bar I'd be too shy to enter.
+Coffee at Closing Time.
+Mine's cold already.
+
+@intro_s0142_01
+#: category=intro for_song=s0142_you_said_tuesday
+Dolores Quince sings about someone who never called back.
+I'm okay with it.
+You Said Tuesday.
+
+@intro_s0143_01
+#: category=intro for_song=s0143_dealers_choice
+Lucky Ferrante dresses the way he sounds, extremely well.
+Dealer's Choice.
+Cut the deck, friends.
+
+@intro_s0147_01
+#: category=intro for_song=s0147_kitchen_floor_waltz
+Leon Whitfield is why my mother dances in the kitchen.
+Kitchen Floor Waltz.
+Clear the floor.
+
+@intro_s0148_01
+#: category=intro for_song=s0148_lamp_in_the_window
+Verna Lee Banks has more soul in one breath than I own.
+Lamp in the Window.
+Leave yours lit.
+
+@intro_s0149_01
+#: category=intro for_song=s0149_take_your_time_monday
+Is it Monday? I lost track.
+Verna Lee Banks says Take Your Time, Monday.
+I will. I have nowhere to be.
+
+@intro_s0151_01
+#: category=intro for_song=s0151_funky_little_town
+Curtis Hightower is why my bass knowledge is made up.
+Funky Little Town.
+Irvington, this is yours.
+
+@intro_s0155_01
+#: category=intro for_song=s0155_two_cups_on_the_counter
+Marcellus Odom could sell you a rain jacket in a drought.
+Here's Two Cups on the Counter.
+I'll take one cup. And the jacket.
+
+@intro_s0159_01
+#: category=intro for_song=s0159_seventeen_miles_of_cornfield
+Paper Lanterns Burn sounds like my college radio station.
+I loved that station.
+Seventeen Miles of Cornfield.
+
+@intro_s0162_01
+#: category=intro for_song=s0162_third_floor_apartment
+Third Floor Apartment, by Dim Hallway.
+Good for a long wait with the lights down.
+Lights are down. Wait's on.
+
+@intro_s0164_01
+#: category=intro for_song=s0164_moms_station_wagon days=3-
+Fuzzbucket is the loudest group I've ever played.
+Static the cat disagrees.
+Mom's Station Wagon, on Last Hope Radio.
+
+@intro_s0167_01
+#: category=intro for_song=s0167_warehouse_sunrise
+The Third Shift is a name I understand.
+It's my whole job.
+Warehouse Sunrise.
+
+@intro_s0169_01
+#: category=intro for_song=s0169_laundromat_philosophy
+Concrete Violets sounds like a parking lot in love.
+It's Laundromat Philosophy.
+Fold your thoughts neatly.
+
+@intro_s0172_01
+#: category=intro for_song=s0172_two_turntables_one_town
+MC Quickstep and DJ Brass are older than my turntable.
+They're twice as cool.
+Two Turntables, One Town.
+
+@intro_s0173_01
+#: category=intro for_song=s0173_mamas_recipe
+Lady Ember is the best new voice I got in.
+She was also the last.
+Mama's Recipe.
+
+@intro_s0176_01
+#: category=intro for_song=s0176_both_hands
+Lady Ember again, with Both Hands.
+It's a song about work and rebuilding.
+Roll up those sleeves.
+
+@intro_s0180_01
+#: category=intro for_song=s0180_brushed_rain
+The Glen Ames Ensemble played in my dentist's office.
+I'm fond of it.
+This is Brushed Rain.
+
+@intro_s0182_01
+#: category=intro for_song=s0182_midnight_wave_rider
+This is the closest I get to a beach.
+The Reverb Rangers, Midnight Wave Rider.
+I'll take it.
+
+@intro_shelf_01
+#: category=intro
+Here's one from the library shelf.
+I pulled it out by feel.
+Hope you like it.
+
+@intro_shelf_02
+#: category=intro
+Time for another record.
+Don't ask what it is. I'll tell you when it's over.
+Actually, I might forget.
+
+@intro_shelf_03
+#: category=intro
+This next one's been in the stack a long while.
+It deserves some air.
+Here it goes.
+
+@intro_shelf_04
+#: category=intro days=3-
+I'm going to put something on.
+Eyes closed, if you can.
+Last Hope Radio, one hundred point four.
+
+@intro_shelf_05
+#: category=intro
+Let's go to the shelf.
+My finger lands on a record.
+That's the whole system.
+
+@intro_shelf_06
+#: category=intro
+Here's a song for whoever's listening.
+Maybe it's you.
+I hope it's you.
+
+@intro_shelf_07
+#: category=intro
+The needle's down.
+Take a breath, friends.
+We'll talk again in a few minutes.
+
+@intro_shelf_08
+#: category=intro
+Here's another one from the pile.
+I'm out of clever things to say.
+Music will do it.
+
+@intro_shelf_09
+#: category=intro
+Time to give my voice a rest.
+Here's somebody better.
+Enjoy.
+
+@intro_shelf_10
+#: category=intro
+I picked this one on a hunch.
+Hunches are all I have left.
+Let's see how it goes.
+
+@intro_shelf_11
+#: category=intro
+This one goes out to anybody awake.
+Which means you.
+And a moth. Hi, moth.
+
+@intro_shelf_12
+#: category=intro
+Up next, a good record.
+Turn it up a little.
+The neighbors are fine. They're gone.
+
+@intro_shelf_13
+#: category=intro days=3-
+You're listening to Last Hope Radio.
+And now, a little something.
+Don't go anywhere.
+
+@intro_shelf_14
+#: category=intro
+One more from the library.
+It's got a good bit in the middle.
+I'll tell you when.
+
+@intro_shelf_15
+#: category=intro
+Let me find a record.
+There. That one.
+Dust and all.
+
+@intro_shelf_16
+#: category=intro
+Here's a song for the road we're not on.
+Pretend with me.
+Windows down.
+
+@intro_shelf_17
+#: category=intro
+I'll let the music talk for a bit.
+It's better at it.
+Here we go.
+
+@intro_shelf_18
+#: category=intro
+Put your feet up if you've got feet to put.
+Here's the next one.
+One hundred point four.
+
+@intro_shelf_19
+#: category=intro
+Something warm coming up.
+I could use it.
+Maybe you could too.
+
+@intro_shelf_20
+#: category=intro match=guitar
+A little music, no strings attached.
+Well, some strings.
+Mostly guitar ones.
+
+@intro_s0544_kate_01
+#: category=intro for_song=s0544_in_memory_of_kate once=yes
+There was a tape in the Trading Post can this morning.
+No trade. No note. Just the label.
+It says In Memory of Kate, and it's signed BS.
+I listened to it once, alone, before I decided.
+I think whoever made this wanted somebody to hear it.
+So this is for Kate. And for you, BS, wherever you are.
+
+@intro_s0186_01
+#: category=intro for_song=s0186_perm_day_at_dot_s
+Perm day at the beauty shop was an event. Sue Ellen Overby turns it into a song.
+This is Perm Day at Dot's.
+
+@intro_s0188_01
+#: category=intro for_song=s0188_scrip_and_sundown days=3-
+Miners got paid in scrip, and it only spent at one store.
+The Prewitt Brothers, with Scrip and Sundown.
+Last Hope Radio, one hundred point four.
+
+@intro_s0191_01
+#: category=intro for_song=s0191_count_the_hands
+Count the Hands, from Tin Cathedral.
+Somebody told me the best part of a concert is the crowd.
+I miss that.
+
+@intro_s0193_01
+#: category=intro for_song=s0193_forty_five_seconds_per_door
+Forty-five seconds a door. That's the whole job in this one.
+The Ohio Fuse, with Forty-Five Seconds Per Door.
+
+@intro_s0196_01
+#: category=intro for_song=s0196_tuesday_after_the_gold_watch days=3-
+Retirement, day two. Nobody to answer to.
+That's Tuesday After the Gold Watch, by Tom Whitacre.
+This is Last Hope Radio.
+
+@intro_s0198_01
+#: category=intro for_song=s0198_skating_on_the_reservoir
+Annette Fairbanks sings about skating on a frozen reservoir.
+It's called Skating on the Reservoir.
+Bundle up.
+
+@intro_s0201_01
+#: category=intro for_song=s0201_foreman_s_ledger
+A quiet one about a man keeping the books in a small town.
+Foreman's Ledger, by Eli Montrose.
+
+@intro_s0203_01
+#: category=intro for_song=s0203_time_clock_romance days=3-
+Love at the punch clock. Only in the eighties.
+Neon Carousel, with Time Clock Romance.
+You're on Last Hope Radio, one hundred point four.
+
+@intro_s0206_01
+#: category=intro for_song=s0206_double_shift_dreams
+Double Shift Dreams, by Brent Ashworth.
+If you've ever slept on your feet, this one's for you. I have. Standing at the board.
+
+@intro_s0208_01
+#: category=intro for_song=s0208_overtime_don_t_love_you_back
+Overtime doesn't love you back. Marcellus Odom says so in Overtime Don't Love You Back.
+He's not wrong.
+
+@intro_s0211_01
+#: category=intro for_song=s0211_forklift_sunrise
+The sun coming up over the loading dock after a long night.
+Forklift Sunrise, from The Third Shift.
+I know that gold.
+
+@intro_s0213_01
+#: category=intro for_song=s0213_banked_furnace
+Steel Town Hearts sings about a furnace that's banked but not dead.
+It's called Banked Furnace.
+I like the hopeful part.
+
+@intro_s0216_01
+#: category=intro for_song=s0216_boss_man_don_t_know_my_name
+Everybody's had that boss.
+Big Eddie Moss knows him well. This is Boss Man Don't Know My Name.
+
+@intro_s0218_01
+#: category=intro for_song=s0218_layoff_slip_blues days=3-
+Here's a sad one, fellow indoor enthusiasts.
+Jubal Frye, with Layoff Slip Blues.
+Last Hope Radio, still here, still talking.
+
+@intro_s0221_01
+#: category=intro for_song=s0221_punch_card_sunday
+Alone in a humming building on a Sunday. I know that one.
+Cold Harbor Switch, with Punch Card Sunday.
+
+@intro_s0223_01
+#: category=intro for_song=s0223_coat_check_confessions
+Gloria Winslow sings about what people hand a coat check girl.
+This is Coat Check Confessions.
+
+@intro_s0226_01
+#: category=intro for_song=s0226_quitting_time
+No words on this one. Just the end of a long work day, played by Sandra Whitlock.
+It's called Quitting Time.
+
+@intro_s0228_01
+#: category=intro for_song=s0228_time_clock_hustle
+Nine to five, but the rhyme's all mine.
+MC Quickstep and DJ Brass, with Time Clock Hustle.
+One hundred point four.
+
+@intro_s0231_01
+#: category=intro for_song=s0231_reunion_plates
+Fill your plate and meet a cousin you've never met.
+The Prewitt Brothers brings you Reunion Plates.
+
+@intro_s0233_01
+#: category=intro for_song=s0233_mamaws_hands
+Ora Mae Kincaid sings about a grandmother's hands. Every line a road she walked.
+This is Mamaw's Hands.
+
+@intro_s0236_01
+#: category=intro for_song=s0236_dads_old_coupe
+Dirk Maloney drives fast and sings about it.
+Here's Dad's Old Coupe, by Dirk Maloney.
+
+@intro_s0238_01
+#: category=intro for_song=s0238_crooked_family_tree
+Every family has a branch nobody talks about.
+Sundown Parade, with Crooked Family Tree.
+Mine has several.
+
+@intro_s0241_01
+#: category=intro for_song=s0241_taller_than_me days=3-
+Remember when your kid first looked down at you?
+Annette Fairbanks, with Taller Than Me.
+Last Hope Radio, keeping it low.
+
+@intro_s0243_01
+#: category=intro for_song=s0243_two_boys_and_a_rowboat
+Two brothers, one rowboat, nowhere to be.
+Two Boys and a Rowboat, by Paul Delacroix.
+That sounds nice right now.
+
+@intro_s0246_01
+#: category=intro for_song=s0246_sing_the_low_part
+Sing the low part, sister, I'll take the high.
+That's Sing the Low Part, from Dell and Josie Pardue.
+Harmonies help.
+
+@intro_s0248_01
+#: category=intro for_song=s0248_grounded_till_graduation
+Grounded till graduation. I was grounded for a week once. Felt like a decade.
+Chip Valentine, with Grounded Till Graduation.
+
+@intro_s0251_01
+#: category=intro for_song=s0251_before_mom_gets_home
+Hide the mess before your mother gets home. I still do that.
+Mandy Kessler, with Before Mom Gets Home.
+
+@intro_s0253_01
+#: category=intro for_song=s0253_eight_pounds_two_ounces
+A new baby, and the whole world slows down.
+Eight Pounds, Two Ounces, by Marcellus Odom.
+This is one hundred point four.
+
+@intro_s0256_01
+#: category=intro for_song=s0256_grandmothers_eyebrows
+Pale Antenna sings about whose eyebrows you inherited.
+This is Grandmother's Eyebrows.
+Mine are my grandfather's. I'm sorry.
+
+@intro_s0258_01
+#: category=intro for_song=s0258_three_hats_at_the_auction
+The auction at the end of a farm. It's a hard one.
+Dakota Fenn, with Three Hats at the Auction.
+
+@intro_s0261_01
+#: category=intro for_song=s0261_granny_had_a_hickory_switch
+Granny had a switch, and everybody walked the line.
+Granny Had a Hickory Switch, by Big Eddie Moss.
+
+@intro_s0263_01
+#: category=intro for_song=s0263_daddys_harmonica days=3-
+A harmonica left behind, and a son who wants to learn it.
+Jubal Frye, with Daddy's Harmonica.
+Last Hope Radio, one hundred point four.
+
+@intro_s0266_01
+#: category=intro for_song=s0266_mom_before_me
+Who was your mother before she was your mother?
+Mirror Hotel, with Mom Before Me.
+
+@intro_s0268_01
+#: category=intro for_song=s0268_borrowed_lullaby
+A lullaby that isn't yours, sung anyway, to a little one who isn't yours either.
+Borrowed Lullaby, by Dolores Quince.
+
+@intro_s0271_01
+#: category=intro for_song=s0271_sunday_drive_with_grandpa
+Sunday drive with Grandpa. Window down, radio low.
+Here's Sunday Drive With Grandpa, by Glen Ames Ensemble.
+
+@intro_s0273_01
+#: category=intro for_song=s0273_little_cousins_first_verse days=3-
+A little cousin's first verse. Everybody cheers.
+Easy Mike Rollins, with Little Cousin's First Verse.
+Last Hope Radio, still here.
+
+@intro_s0276_01
+#: category=intro for_song=s0276_take_the_lead_roy
+Take the lead, Roy, I'll follow.
+Fifty years of stepping on toes.
+Take the Lead, Roy, by Birdie and Roy Lyle.
+
+@intro_s0278_01
+#: category=intro for_song=s0278_sorry_doesnt_dance
+Sorry doesn't dance. It stands against the wall.
+That's Sorry Doesn't Dance, by Lonnie Gaither.
+
+@intro_s0281_01
+#: category=intro for_song=s0281_pack_light
+Pack light, only take what you can hold. Good advice, actually.
+Dirk Maloney, with Pack Light.
+
+@intro_s0283_01
+#: category=intro for_song=s0283_lay_your_head_down_slow days=3-
+Lay your head down slow. It's late, and the world can wait.
+Lay Your Head Down Slow, by Sundown Parade.
+Last Hope Radio, one hundred point four.
+
+@intro_s0286_01
+#: category=intro for_song=s0286_meet_me_by_the_fountain_clock
+Meet me by the fountain clock at two.
+Gentle Weather, with Meet Me by the Fountain Clock.
+I hope somebody got there.
+
+@intro_s0288_01
+#: category=intro for_song=s0288_say_it_again_slower
+Say it again, slower. I want to hear every word.
+Claire Dunmore asks sweetly in Say It Again, Slower.
+
+@intro_s0291_01
+#: category=intro for_song=s0291_i_asked_her_daddy_first
+You ask the father first, then you faint.
+I Asked Her Daddy First, by Amos Tenney.
+
+@intro_s0293_01
+#: category=intro for_song=s0293_skating_rink_slow_song days=3-
+Roller rink, lights down, slow song. Everybody paired up but me.
+Chip Valentine, with Skating Rink Slow Song.
+Last Hope Radio.
+
+@intro_s0296_01
+#: category=intro for_song=s0296_dress_rehearsal_heart
+A dress rehearsal heart. Didn't make it to the real show.
+Mandy Kessler, with Dress Rehearsal Heart.
+
+@intro_s0298_01
+#: category=intro for_song=s0298_down_on_one_knee_in_the_lot
+Down on one knee in a parking lot, a shopping cart in the way.
+Down on One Knee in the Lot, by Marcellus Odom.
+
+@intro_s0301_01
+#: category=intro for_song=s0301_divide_the_furniture
+Divide the furniture, divide the years. Who gets the couch?
+Pale Antenna knows. This is Divide the Furniture.
+
+@intro_s0303_01
+#: category=intro for_song=s0303_mill_town_wedding
+Everybody comes to a mill town wedding. The whistle blows, and then they dance.
+Dakota Fenn, with Mill Town Wedding.
+One hundred point four.
+
+@intro_s0306_01
+#: category=intro for_song=s0306_keep_the_dog_keep_the_truck
+Keep the dog, keep the truck. I'm leaving.
+Keep the Dog, Keep the Truck, from Roxanne Teal.
+Fair division, honestly.
+
+@intro_s0308_01
+#: category=intro for_song=s0308_fifty_years_of_your_snoring
+Fifty years of snoring, and he wouldn't trade a night.
+Fifty Years of Your Snoring, by Jubal Frye.
+That's love.
+
+@intro_s0311_01
+#: category=intro for_song=s0311_eye_contact_at_the_coat_check
+Eye contact at the coat check. I've been there.
+Mirror Hotel, with Eye Contact at the Coat Check.
+
+@intro_s0313_01
+#: category=intro for_song=s0313_dont_close_the_piano_yet days=3-
+One more slow one before they close the lid.
+Dolores Quince plays Don't Close the Piano Yet.
+Last Hope Radio, one hundred point four.
+
+@intro_s0316_01
+#: category=intro for_song=s0316_fortieth_anniversary_bossa
+This one has no words. Just a fortieth anniversary and a gentle beat.
+Glen Ames Ensemble, with Fortieth Anniversary Bossa.
+
+@intro_s0318_01
+#: category=intro for_song=s0318_ask_her_out_already
+Ask her out already. We've all been that friend.
+Ask Her Out Already, from Easy Mike Rollins.
+
+@intro_s0321_01
+#: category=intro for_song=s0321_green_river_waltz
+Down the Green River past the ferry and the bridge.
+Ora Mae Kincaid sings Green River Waltz.
+Slow water, slow song.
+
+@intro_s0323_01
+#: category=intro for_song=s0323_thumb_and_a_duffel_bag
+All he had was a thumb and a duffel bag.
+Gentry Vance, with Thumb and a Duffel Bag.
+
+@intro_s0326_01
+#: category=intro for_song=s0326_last_ten_miles days=3-
+The last ten miles are the longest. They always are.
+That's Last Ten Miles, by Dirk Maloney.
+Last Hope Radio, one hundred point four.
+
+@intro_s0328_01
+#: category=intro for_song=s0328_saw_the_ocean_once
+Have you ever seen the ocean? I haven't.
+Highway Sparrow saw it once and wrote Saw the Ocean Once.
+
+@intro_s0331_01
+#: category=intro for_song=s0331_departures_board
+Read me the departures board, tell me where to go.
+Annette Fairbanks, with Departures Board.
+
+@intro_s0333_01
+#: category=intro for_song=s0333_down_to_the_ohio
+Down where it all began, the Ohio.
+Claire Dunmore sings Down to the Ohio.
+I can almost smell it from here.
+
+@intro_s0336_01
+#: category=intro for_song=s0336_one_stoplight
+One stoplight in town. We had one too. I miss waiting at it.
+One Stoplight, from Margaret Quill.
+
+@intro_s0338_01
+#: category=intro for_song=s0338_packed_the_car_at_midnight days=3-
+Packed the car at midnight, nothing left to be.
+Neon Carousel, with Packed the Car at Midnight.
+Last Hope Radio keeps the road company.
+
+@intro_s0341_01
+#: category=intro for_song=s0341_bus_station_boy
+Bus station boy, what's your hurry? Don't you worry.
+A flirty one. Mandy Kessler, with Bus Station Boy.
+
+@intro_s0343_01
+#: category=intro for_song=s0343_checkout_time_at_noon
+Checkout time at noon, and we will never be here again.
+Marcellus Odom, with Checkout Time at Noon.
+
+@intro_s0346_01
+#: category=intro for_song=s0346_gas_station_mirror
+A mirror in a gas station. A person deciding to go.
+Gas Station Mirror, by Nora Pike.
+
+@intro_s0348_01
+#: category=intro for_song=s0348_blacktop_till_morning
+Blacktop till morning. Lights down, windows up.
+Dakota Fenn, with Blacktop Till Morning.
+One hundred point four.
+
+@intro_s0351_01
+#: category=intro for_song=s0351_left_on_the_levee
+Woke up on the levee with a guitar in his lap.
+That's Left on the Levee, from Slim Harlan Poole.
+
+@intro_s0353_01
+#: category=intro for_song=s0353_long_way_from_the_river
+A long way from the river, and longing for it.
+Jubal Frye, with Long Way from the River.
+
+@intro_s0356_01
+#: category=intro for_song=s0356_time_zone_line
+One side of the time zone line is later than the other.
+Cold Harbor Switch, with Time Zone Line.
+Nerds like me get excited about this.
+
+@intro_s0358_01
+#: category=intro for_song=s0358_layover
+It's only a layover, darling, only a night in between.
+Dolores Quince sings Layover.
+Smoky and slow.
+
+@intro_s0361_01
+#: category=intro for_song=s0361_mile_markers days=3-
+No words, just the quiet counting of mile markers.
+Mile Markers, from Sandra Whitlock.
+Last Hope Radio, one hundred point four.
+
+@intro_s0363_01
+#: category=intro for_song=s0363_bus_fare_math
+Bus fare math. Add it up, add it up.
+Bus Fare Math, from Easy Mike Rollins.
+My math never comes out either.
+
+@intro_s0366_01
+#: category=intro for_song=s0366_deer_stand_sunrise
+Hush now, son, the woods are waking.
+Jimmy Ray Stallworth brings you Deer Stand Sunrise.
+
+@intro_s0368_01
+#: category=intro for_song=s0368_hay_down_before_the_thunder
+Hay down before the thunder. Hurry, babe.
+Birdie and Roy Lyle, with Hay Down Before the Thunder.
+
+@intro_s0371_01
+#: category=intro for_song=s0371_coyote_chorus days=3-
+Howling at the harvest moon, out of tune on purpose.
+Coyote Chorus, from Wolf Hollow.
+This is Last Hope Radio.
+
+@intro_s0373_01
+#: category=intro for_song=s0373_geese_go_south_tonight
+The geese go south tonight, following the river.
+Highway Sparrow, with Geese Go South Tonight.
+I watch for them from the roof.
+
+@intro_s0376_01
+#: category=intro for_song=s0376_leaves_let_go_gently
+Leaves let go gently. No struggle, no goodbye.
+Annette Fairbanks sings Leaves Let Go Gently.
+
+@intro_s0378_01
+#: category=intro for_song=s0378_spring_peeper_evening
+Peep, peep, peep. Little frogs calling in the cold.
+Evening Harbor, with Spring Peeper Evening.
+
+@intro_s0381_01
+#: category=intro for_song=s0381_counting_crows_on_the_wire days=3-
+Crows on a wire, like a row of notes.
+Counting Crows on the Wire, by Barley Moon.
+Last Hope Radio, one hundred point four.
+
+@intro_s0383_01
+#: category=intro for_song=s0383_monarch_weather
+It's monarch weather, take me with you. I'm light as a feather.
+Monarch Weather, by Kimi Laurent.
+
+@intro_s0386_01
+#: category=intro for_song=s0386_bluebird_morning
+Bluebird morning, bluebird morning. Sing me something sweet.
+Mandy Kessler, with Bluebird Morning.
+Let's hope.
+
+@intro_s0388_01
+#: category=intro for_song=s0388_sparrow_in_the_snow
+How does a sparrow stay warm in the snow? Toni Rae Pickett wonders in Sparrow in the Snow.
+
+@intro_s0391_01
+#: category=intro for_song=s0391_moss_grows_north days=3-
+Moss grows north. A green compass on the bark.
+Pale Antenna, with Moss Grows North.
+Last Hope Radio, one hundred point four.
+
+@intro_s0393_01
+#: category=intro for_song=s0393_frost_on_the_soybeans
+Frost on the soybeans. You can't afford to quit.
+Frost on the Soybeans, by Steel Town Hearts.
+
+@intro_s0396_01
+#: category=intro for_song=s0396_catfish_mornin
+Woke up this morning with catfish on his mind.
+Big Eddie Moss, with Catfish Mornin'.
+Same, honestly.
+
+@intro_s0398_01
+#: category=intro for_song=s0398_crawdad_hole_shuffle
+Wiggle your toes in the mud with me.
+That's the Crawdad Hole Shuffle, from Tin Roof Shuffle.
+
+@intro_s0401_01
+#: category=intro for_song=s0401_migration_grid days=3-
+Where do the birds go? They know.
+Migration Grid, from Mirror Hotel.
+Last Hope Radio, still here, still talking.
+
+@intro_s0403_01
+#: category=intro for_song=s0403_october_smoke
+October smoke hangs around the window like a ghost.
+Dolores Quince, with October Smoke.
+It does that here too.
+
+@intro_s0406_01
+#: category=intro for_song=s0406_slow_water_over_limestone
+No words, just slow water over limestone.
+Slow Water Over Limestone, played by Cal Sutherland.
+
+@intro_s0408_01
+#: category=intro for_song=s0408_tomato_season
+Tomato season, even on an empty lot.
+Easy Mike Rollins, with Tomato Season.
+I want to plant some tomatoes.
+
+@intro_s0411_01
+#: category=intro for_song=s0411_down_by_six_at_homecoming days=3-
+Down by six at homecoming, two minutes left.
+Gentry Vance sings Down by Six at Homecoming.
+Last Hope Radio, one hundred point four.
+
+@intro_s0413_01
+#: category=intro for_song=s0413_boat_in_the_barn
+Boat in the barn, and the sky has been dry a year.
+Silver Spur Express, with Boat in the Barn.
+Optimistic folks, those.
+
+@intro_s0416_01
+#: category=intro for_song=s0416_saturday_night_sideshow
+Step inside, step inside, a quarter buys the mystery.
+Saturday Night Sideshow, by Mad Tuesday.
+
+@intro_s0418_01
+#: category=intro for_song=s0418_the_rooster_next_door
+My neighbor's rooster would drive me nuts. Now I'd welcome him.
+The Rooster Next Door, by Burnt Orange Sky.
+
+@intro_s0421_01
+#: category=intro for_song=s0421_the_one_that_got_away_grew days=3-
+Every time he tells it, the fish grows.
+The One That Got Away Grew, from Gentle Weather.
+Last Hope Radio.
+
+@intro_s0423_01
+#: category=intro for_song=s0423_quarter_to_eight_on_saturday
+It's a quarter to eight on Saturday. He's late and doesn't mind.
+Silver Lake Drive, with Quarter to Eight on Saturday.
+
+@intro_s0426_01
+#: category=intro for_song=s0426_talkin_pie_judge_blues
+A man trying to judge pies and keep his friends.
+Talkin' Pie Judge Blues, from Amos Tenney.
+That's a tough job.
+
+@intro_s0428_01
+#: category=intro for_song=s0428_two_quarters_and_a_slice
+Two quarters and a slice, and a hopeful appetite.
+Chip Valentine, with Two Quarters and a Slice.
+
+@intro_s0431_01
+#: category=intro for_song=s0431_grocery_store_choreography
+Grocery store choreography. Do the cart, do the freeze.
+Pastel Riot, with Grocery Store Choreography.
+One hundred point four.
+
+@intro_s0433_01
+#: category=intro for_song=s0433_boogie_at_the_barbecue
+Boogie at the barbecue, boogie in the yard.
+Boogie at the Barbecue, from Sweet Harbor Revue.
+Wish I had some ribs.
+
+@intro_s0436_01
+#: category=intro for_song=s0436_practice_is_cancelled
+Practice is cancelled, the garage is a mess.
+The Third Shift, with Practice Is Cancelled.
+Every band I was in, honestly.
+
+@intro_s0438_01
+#: category=intro for_song=s0438_number_twelve_is_my_brother
+Number twelve is my brother, and he's running for the town.
+Number Twelve Is My Brother, from Steel Town Hearts.
+
+@intro_s0441_01
+#: category=intro for_song=s0441_blues_for_the_borrowed_lawnmower days=3-
+Somebody borrowed his lawnmower and never brought it back.
+Blues for the Borrowed Lawnmower, by Slim Harlan Poole.
+Last Hope Radio, one hundred point four.
+
+@intro_s0443_01
+#: category=intro for_song=s0443_parking_ticket_boogie
+Parking ticket boogie, and I've got nothing left to lose.
+Tin Roof Shuffle, with Parking Ticket Boogie.
+
+@intro_s0446_01
+#: category=intro for_song=s0446_dance_like_a_test_pattern
+Dance like a test pattern. Hold still, hold still.
+Cold Harbor Switch, with Dance Like a Test Pattern.
+I know test patterns well.
+
+@intro_s0448_01
+#: category=intro for_song=s0448_cat_on_the_keys
+She's got a cat on the keys, and she's got the swing.
+Cat on the Keys, by Ellis Marchand.
+Static would approve.
+
+@intro_s0451_01
+#: category=intro for_song=s0451_midway_twist days=3-
+A little twist at the midway. No words, all fun.
+Midway Twist, from The Reverb Rangers.
+Last Hope Radio.
+
+@intro_s0453_01
+#: category=intro for_song=s0453_last_pick_on_the_blacktop
+Last pick on the blacktop, but still on the court.
+Easy Mike Rollins, with Last Pick on the Blacktop.
+
+@intro_s0456_01
+#: category=intro for_song=s0456_forty_trucks_in_the_yard
+Forty trucks rolled up the drive, lumber in every bed.
+Cumberland Switchback sings Forty Trucks in the Yard.
+A barn raising, basically.
+
+@intro_s0458_01
+#: category=intro for_song=s0458_sell_the_herd_keep_the_dog
+Sell the herd, but keep the dog.
+That's Sell the Herd, Keep the Dog, from Faye Ledbetter and Tom Oakes.
+Priorities.
+
+@intro_s0461_01
+#: category=intro for_song=s0461_foundation_stone days=3-
+You can burn the house but you can't burn the bone.
+Foundation Stone, from Red Mountain Boogie.
+Last Hope Radio, one hundred point four.
+
+@intro_s0463_01
+#: category=intro for_song=s0463_everybody_brought_a_little
+Everybody brought a little. A can of beans, a loaf of bread.
+Sundown Parade, with Everybody Brought a Little.
+
+@intro_s0466_01
+#: category=intro for_song=s0466_green_through_the_ashes
+Green through the ashes. A little shoot saying hello.
+Gentle Weather, with Green Through the Ashes.
+
+@intro_s0468_01
+#: category=intro for_song=s0468_unpacking_in_october
+I'm unpacking in October.
+Tom Whitacre sings Unpacking in October.
+Slowly setting down what he lost.
+
+@intro_s0471_01
+#: category=intro for_song=s0471_the_mine_is_closed_little_one days=3-
+The mine is closed, little one. Sleep till the morning.
+Amos Tenney, with The Mine Is Closed, Little One.
+Last Hope Radio.
+
+@intro_s0473_01
+#: category=intro for_song=s0473_typed_up_and_ready
+Typed up and ready for the interview.
+Mandy Kessler, with Typed Up and Ready.
+Wish me luck, I'm applying for the job of surviving.
+
+@intro_s0476_01
+#: category=intro for_song=s0476_landing_on_my_feet
+Landing on my feet, after a long fall.
+Landing on My Feet, from Crystal Avenue.
+
+@intro_s0478_01
+#: category=intro for_song=s0478_we_been_through_worse
+We been through worse than this.
+Lamar and Denise Pryor says so in We Been Through Worse.
+I'd like to believe it.
+
+@intro_s0481_01
+#: category=intro for_song=s0481_everything_has_a_ticket_number
+Everything has a ticket number, even a mother's ring.
+Nora Pike, with Everything Has a Ticket Number.
+One hundred point four.
+
+@intro_s0483_01
+#: category=intro for_song=s0483_severance_handshake
+A handshake is a small thing to give a man at the end of a job.
+Severance Handshake, by Steel Town Hearts.
+
+@intro_s0486_01
+#: category=intro for_song=s0486_rent_day_is_a_hound
+Rent day is a hound, and it comes around on time.
+Big Eddie Moss, with Rent Day Is a Hound.
+
+@intro_s0488_01
+#: category=intro for_song=s0488_carrying_a_cardboard_box
+Carrying a cardboard box through the lobby and out the door.
+Carrying a Cardboard Box, from Jubal Frye.
+
+@intro_s0491_01
+#: category=intro for_song=s0491_take_a_number_forty_two days=3-
+Take a number, forty-two. They're only on thirty-six.
+Angular Sunday, with Take a Number, Forty-Two.
+Last Hope Radio, still here.
+
+@intro_s0493_01
+#: category=intro for_song=s0493_broke_but_elegant
+Broke but elegant, that's the plan, and the song.
+Dolores Quince, with Broke but Elegant.
+I relate on the first half.
+
+@intro_s0496_01
+#: category=intro for_song=s0496_foremans_two_step
+No lyrics, just a work crew rebuilding, step by step.
+Cal Sutherland, with Foreman's Two-Step.
+
+@intro_s0498_01
+#: category=intro for_song=s0498_plan_b_is_my_middle_name
+Lost his job at the plant, but not his mind.
+Easy Mike Rollins brings you Plan B Is My Middle Name.
+Notebook full of ideas.
+
+@intro_s0501_01
+#: category=intro for_song=s0501_mile_marker_nine days=3-
+Don't stop at mile marker nine. She's been trying to get home since fifty-nine.
+Lonnie Gaither, with Mile Marker Nine.
+Last Hope Radio.
+
+@intro_s0503_01
+#: category=intro for_song=s0503_long_haul_moon
+Long haul moon, ride along with me.
+A hundred miles to daylight.
+Long Haul Moon, by Cumberland Switchback.
+
+@intro_s0506_01
+#: category=intro for_song=s0506_the_four_o_clock_gate
+Walk through the four o'clock gate, where yesterday and tomorrow wait.
+Tin Cathedral, with The Four O'Clock Gate.
+
+@intro_s0508_01
+#: category=intro for_song=s0508_skyglow
+Skyglow. That orange light over town at night.
+Skyglow, from Dirk Maloney.
+I miss it.
+
+@intro_s0511_01
+#: category=intro for_song=s0511_constellation_names
+Teach me the constellation names, the ones that you make up.
+Constellation Names, by Evening Harbor.
+One hundred point four.
+
+@intro_s0513_01
+#: category=intro for_song=s0513_four_in_the_morning_hallway
+Four in the morning in the hallway. I know it well.
+Annette Fairbanks, with Four in the Morning Hallway.
+
+@intro_s0516_01
+#: category=intro for_song=s0516_tell_me_what_you_dreamed
+Tell me what you dreamed, tell me what you saw.
+Tell Me What You Dreamed, from Dell and Josie Pardue.
+
+@intro_s0518_01
+#: category=intro for_song=s0518_stay_up_past_midnight
+Let's stay up past midnight, where everything's all right.
+Chip Valentine, with Stay Up Past Midnight.
+
+@intro_s0521_01
+#: category=intro for_song=s0521_after_midnight_request_line days=3-
+A request line after midnight. I wish I had one.
+Mandy Kessler, with After-Midnight Request Line.
+Last Hope Radio, one hundred point four.
+
+@intro_s0523_01
+#: category=intro for_song=s0523_graveyard_shift_groove
+The graveyard shift groove. I spent a lot of nights on that shift.
+Graveyard Shift Groove, from Curtis Hightower.
+
+@intro_s0526_01
+#: category=intro for_song=s0526_ceiling_fan_math
+Ceiling fan math. Subtract the hours I got from the hours I need.
+Ceiling Fan Math, by Dim Hallway.
+
+@intro_s0528_01
+#: category=intro for_song=s0528_lunch_bucket_at_midnight
+Lunch bucket at midnight, and the steel mill glows.
+Steel Town Hearts, with Lunch Bucket at Midnight.
+
+@intro_s0531_01
+#: category=intro for_song=s0531_woke_up_at_three_again days=3-
+Woke up at three again. The old ghost in the room.
+Woke Up at Three Again, from Big Eddie Moss.
+Last Hope Radio.
+
+@intro_s0533_01
+#: category=intro for_song=s0533_haint_on_the_levee
+The haint on the levee means no harm.
+Haint on the Levee, by Tin Roof Shuffle.
+
+@intro_s0536_01
+#: category=intro for_song=s0536_sleep_study
+Everybody's watching while he tries to be unconscious.
+Cold Harbor Switch, with Sleep Study.
+I'd fail that test too.
+
+@intro_s0538_01
+#: category=intro for_song=s0538_the_last_set_of_the_night
+Let the room go dim and the smoke take flight.
+The Last Set of the Night, from Dolores Quince.
+
+@intro_s0541_01
+#: category=intro for_song=s0541_before_the_birds_start
+No words. Just before the birds start singing.
+Before the Birds Start, played by Sandra Whitlock.
+One hundred point four.
+
+@intro_s0543_01
+#: category=intro for_song=s0543_all_night_cypher
+Midnight on the block and the circle's getting loud.
+MC Quickstep and DJ Brass, with All Night Cypher.
+
+@intro_s0546_01
+#: category=intro for_song=s0546_hanging_burley
+Hang that burley, let it cure.
+Hanging Burley, by The Lonesome Pike Ramblers.
+A tobacco barn song, for Kentucky.
+
+@intro_s0548_01
+#: category=intro for_song=s0548_first_frost_on_the_fence_wire
+First frost on the fence wire. A clean white page.
+Painted Gate, with First Frost on the Fence Wire.
+
+@intro_s0551_01
+#: category=intro for_song=s0551_thermos_on_the_bleachers days=3-
+Hot cocoa on the bleachers, a hundred voices raising the roof.
+Maple Street Social, with Thermos on the Bleachers.
+Last Hope Radio.
+
+@intro_s0553_01
+#: category=intro for_song=s0553_tinsel_on_the_dashboard
+Tinsel on the dashboard. A little Christmas riding along.
+Tinsel on the Dashboard, from Sheila Navarro.
+
+@intro_s0556_01
+#: category=intro for_song=s0556_quilt_frame_in_november
+A quilt frame in November and the wind at the pane.
+Opal Farnsworth, with Quilt Frame in November.
+
+@intro_s0558_01
+#: category=intro for_song=s0558_river_ice_breaking
+The river ice is breaking, hear her rolling on.
+River Ice Breaking, from Sally Rudd.
+
+@intro_s0561_01
+#: category=intro for_song=s0561_warm_church_basement days=3-
+A warm church basement, come on in out of the cold.
+Bonnie Jean Foxworth, with Warm Church Basement.
+Last Hope Radio, one hundred point four.
+
+@intro_s0563_01
+#: category=intro for_song=s0563_frost_on_the_window
+Frost on the window, write your name. It's all the same.
+Mara Vesper sings Frost on the Window.
+
+@intro_s0566_01
+#: category=intro for_song=s0566_splitting_kindling_for_two
+Splitting kindling for two, warming the house for you and me.
+Roscoe and Alma Teague, with Splitting Kindling for Two.
+
+@intro_s0568_01
+#: category=intro for_song=s0568_bring_the_wood_in_before_dark
+Bring the wood in before dark. Good advice.
+Bring the Wood In Before Dark, by Shiloh Road Harmonizers.
+
+@intro_s0571_01
+#: category=intro for_song=s0571_candle_in_the_window_tonight
+A candle in the window, shining so you know you're home.
+Faith Ann Corley, with Candle in the Window Tonight.
+One hundred point four.
+
+@intro_s0573_01
+#: category=intro for_song=s0573_gym_floor_squeak
+Squeak on the gym floor, and hear the crowd roar.
+The Mason Street Crew, with Gym Floor Squeak.
+
+@intro_s0576_01
+#: category=intro for_song=s0576_layaway_on_main_street
+Two dollars at a time, layaway on Main Street.
+Layaway on Main Street, from The Mason Street Crew.
+
+@intro_s0578_01
+#: category=intro for_song=s0578_hot_toddy_swing
+Hot toddies and swing. Fight the cold from within.
+Hot Toddy Swing, by Lucky Ferrante.
+
+@intro_s0581_01
+#: category=intro for_song=s0581_winter_wheat_waltz days=3-
+Winter wheat, waltzing in the field. No words.
+Winter Wheat Waltz, from Harmon Lake Orchestra.
+Last Hope Radio.
+
+@intro_s0583_01
+#: category=intro for_song=s0583_gym_floor_twist
+No words, only a stomp in the gym.
+The Reverb Rangers, with Fast Break Stomp.
+
+@intro_s0586_01
+#: category=intro for_song=s0586_tar_beach_saturday
+Tar beach Saturday, rooftop high, stars close by.
+The Mason Street Crew, with Tar Beach Saturday.
+I know a roof or two.
+
+@intro_s0588_01
+#: category=intro for_song=s0588_block_party_extension_cord
+Plug it in, stretch it down the street.
+Block Party Extension Cord, from Easy Mike Rollins.
+Safe on the extension cords.
+
+@intro_s0591_01
+#: category=intro for_song=s0591_a_lamp_in_the_window_till_you_re_home days=3-
+I'll leave a lamp in the window till you're home.
+Faith Ann Corley, with A Lamp in the Window Till You're Home.
+I keep one lit too. Last Hope Radio, one hundred point four.
+
+@intro_s0593_01
+#: category=intro for_song=s0593_sodium_streetlight_sunburn
+Sunburn in the streetlight, after dark.
+A glowy new wave one, from Mara Vesper.
+It's called Sodium Streetlight Sunburn.
+
+@intro_s0596_01
+#: category=intro for_song=s0596_moonlight_on_the_motel_pool
+Moonlight on the motel pool. Silver on the water.
+Lucky Ferrante, with Moonlight on the Motel Pool.
+
+@intro_s0598_01
+#: category=intro for_song=s0598_screen_door_slow_dance
+Screen door, slow dance, nothing needed.
+Screen Door Slow Dance, from The Harlan Beaumont Trio.
+
+@intro_s0601_01
+#: category=intro for_song=s0601_sunday_drive_through_tassel_corn days=3-
+No words, just a Sunday drive through the tassel corn.
+Sunday Drive Through Tassel Corn, from Harmon Lake Orchestra.
+Last Hope Radio.
+
+@intro_s0603_01
+#: category=intro for_song=s0603_blue_ribbon_pie
+Blue ribbon pie. Hold your breath as the judge walks by.
+Roscoe and Alma Teague, with Blue Ribbon Pie.
+
+@intro_s0606_01
+#: category=intro for_song=s0606_sprinkler_cassette
+Hiss on the tape and a bass line slack.
+Paper Lanterns Burn plays Sprinkler Cassette.
+
+@intro_s0608_01
+#: category=intro for_song=s0608_room_twelve_ice_bucket
+Ice bucket, hum me a song of where we've been.
+Concrete Violets, with Room Twelve Ice Bucket.
+
+@intro_s0611_01
+#: category=intro for_song=s0611_tailgate_down_by_the_ohio
+Tailgate down, let the river roll.
+Prairie Fire Highway, with Tailgate Down by the Ohio.
+One hundred point four.
+
+@intro_s0613_01
+#: category=intro for_song=s0613_hot_night_fish_fry
+Hot night fish fry, come on by.
+Hot Night Fish Fry, by The Delta Salt Kings.
+
+@intro_s0616_01
+#: category=intro for_song=s0616_moonlight_at_the_roller_rink
+Moonlight at the roller rink. Take my hand and don't you blink.
+Deacon Rhodes, with Moonlight at the Roller Rink.
+
+@intro_s0618_01
+#: category=intro for_song=s0618_dial_glowing_green
+The dial glowing green. I know that glow.
+Dial Glowing Green, from Bonnie Jean Foxworth.
+
+@intro_s0621_01
+#: category=intro for_song=s0621_cannonball_day days=3-
+It's a cannonball day.
+Rocket Summer Club, with Cannonball Day.
+Last Hope Radio, one hundred point four.
+
+@intro_s0623_01
+#: category=intro for_song=s0623_thunder_at_the_drive_in
+Thunder at the drive-in, roll on through.
+Shake the screen, shake the lot.
+Thunder at the Drive-In, from Johnny Vandergriff.
+
+@intro_s0626_01
+#: category=intro for_song=s0626_seeds_and_a_prayer
+Seeds and a prayer. Do your part.
+Shiloh Road Harmonizers, with Seeds and a Prayer.
+
+@intro_s0628_01
+#: category=intro for_song=s0628_new_mercy_at_the_window
+New mercy at the window, new mercy on the floor.
+New Mercy at the Window, by Faith Ann Corley.
+
+@intro_s0631_01
+#: category=intro for_song=s0631_sweep_up_the_block days=3-
+Sweep up the block, spring is here.
+MC Quickstep and DJ Brass, with Sweep Up the Block.
+Last Hope Radio.
+
+@intro_s0633_01
+#: category=intro for_song=s0633_waltz_me_past_the_last_frost
+Waltz me past the last frost, waltz me through the door.
+Waltz Me Past the Last Frost, by Lucky Ferrante.
+
+@intro_s0636_01
+#: category=intro for_song=s0636_orchard_waltz_at_daybreak
+No words. Just an orchard waking up at daybreak.
+Harmon Lake Orchestra, with Orchard Waltz at Daybreak.
+Take a slow breath.
+
+@intro_s0638_01
+#: category=intro for_song=s0638_garden_gate_promenade
+No words, just a promenade through a garden gate.
+Garden Gate Promenade, from Glen Ames Ensemble.
+Pretty and light.
+
+@intro_s0641_01
+#: category=intro for_song=s0641_greenhouse_transmission days=3-
+A signal from the soil.
+Greenhouse Transmission, from Digital Zoo.
+Last Hope Radio, one hundred point four.
+
+@intro_s0643_01
+#: category=intro for_song=s0643_write_me_back_by_planting_time
+Write me back by planting time.
+Roscoe and Alma Teague, with Write Me Back by Planting Time.
+
+@intro_s0646_01
+#: category=intro for_song=s0646_try_me_again_on_maple_lane
+Try me again on Maple Lane, in the April rain.
+Try Me Again on Maple Lane, from Leon Whitfield.
+
+@intro_s0648_01
+#: category=intro for_song=s0648_knock_twice_like_before
+Knock twice like before, so I know it's you.
+Bonnie Jean Foxworth, with Knock Twice Like Before.
+I'd answer.
+
+@intro_s0651_01
+#: category=intro for_song=s0651_new_town_same_sky
+New town, same sky. Different street, same bluebird flying by.
+Neal Everett, with New Town, Same Sky.
+
+@intro_s0653_01
+#: category=intro for_song=s0653_furrow_and_fiddle
+Furrow and fiddle, row by row, and a tune in the middle.
+Furrow and Fiddle, by Lantern Creek.
+
+@intro_s0656_01
+#: category=intro for_song=s0656_moving_boxes_and_magnolias
+Moving boxes and magnolias, starting over, starting new.
+Moving Boxes and Magnolias, from Marlene Cobb.
+Take your time unpacking.
+
+@intro_s0658_01
+#: category=intro for_song=s0658_rebuilding_the_fence_line
+We're rebuilding the fence line, one post at a time.
+Silver Spur Express, with Rebuilding the Fence Line.
+One hundred point four.
+
+@intro_s0661_01
+#: category=intro for_song=s0661_buttercup_boulevard
+Buttercup Boulevard, where everything is yellow and okay.
+Rocket Summer Club, with Buttercup Boulevard.
+Fun, bright, a little silly.
+
+@intro_s0663_01
+#: category=intro for_song=s0663_swept_the_porch_for_nobody
+Swept the porch for nobody. Set the table just in case.
+Paper Lanterns Burn, with Swept the Porch for Nobody.

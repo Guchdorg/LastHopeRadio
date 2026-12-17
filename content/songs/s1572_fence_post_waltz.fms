@@ -1,0 +1,44 @@
+# fence post waltz: batch B12
+id: s1572_fence_post_waltz
+title: Fence Post Waltz
+artist: a059_dell_and_josie_pardue
+year: 1976
+genre: folk
+mood: tender, peaceful
+energy: 2
+tod: evening
+weather: clear
+season: spring
+phase: any
+themes: love, home, family
+vocal: duet
+source: library
+bpm: 90
+style: folk duet, acoustic guitar, mandolin, upright bass, warm close male and female harmony, 1970s, gentle three-feel sway
+seed: 48806
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:50
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: We set the posts the spring we wed
+lyrics: Forty holes and a rented auger
+lyrics: You held the line, I swung the maul
+lyrics: Neither of us said a word
+[section chorus]
+bars: 8
+lyrics: Fence post waltz, one two three
+lyrics: Hold the wire and hold on to me
+lyrics: What we build will hold the cows
+lyrics: And keep us close somehow
+[section verse2 < verse]
+lyrics: Now the posts are gray and leaning
+lyrics: But the wire is humming still
+lyrics: I walk the fence at dusk and find
+lyrics: Your glove on number nine
+[section solo]
+bars: 16
+[section outro]
+bars: 4

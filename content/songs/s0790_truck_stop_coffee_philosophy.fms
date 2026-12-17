@@ -1,0 +1,44 @@
+# truck stop coffee philosophy: batch W
+id: s0790_truck_stop_coffee_philosophy
+title: Truck Stop Coffee Philosophy
+artist: a005_wade_pruitt_and_the_dry_fork_boys
+year: 1974
+genre: country
+mood: wry, tender
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: road, humor, night
+vocal: group
+bpm: 108
+style: honky-tonk country, twangy electric guitar, fiddle, shuffle drums, rough male lead with harmonies, early 1970s, loose and wry
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:07
+source: library
+seed: 82214
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Midnight diner by the interstate
+lyrics: Waitress says the pie won't wait
+lyrics: Trucker leans on a cup of black
+lyrics: Says, son, there's no turning back
+[section chorus]
+bars: 8
+lyrics: Truck stop coffee, wisdom on tap
+lyrics: Truck stop coffee, one more lap
+lyrics: Every cup's a lesson learned
+lyrics: The road is long and the pot is burned
+[section verse2 < verse]
+lyrics: He says the road's like a river wide
+lyrics: It carries you on, so enjoy the ride
+lyrics: Then he asks me to pass the cream
+lyrics: And that's the end of his big old theme
+[section solo]
+bars: 36
+[section outro]
+bars: 4

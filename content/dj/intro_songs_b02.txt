@@ -1,0 +1,253 @@
+# Last Hope Radio: song intros, batch B02
+
+@intro_s1143_01
+#: category=intro for_song=s1143_feed_store_radio
+Nothing sounds like a Friday at the feed store.
+Here are the Tater Hill Drifters, with Feed Store Radio.
+I own zero hogs, and I still checked the report.
+
+@intro_s1144_01
+#: category=intro for_song=s1144_quarter_tank_courage
+Quarter Tank Courage. I know that feeling exactly.
+That's the Tater Hill Drifters, and the needle really is on empty.
+I checked mine twice.
+
+@intro_s1145_01
+#: category=intro for_song=s1145_smokehouse_door
+Rufus Tackett has a song about a smokehouse door and a grandfather.
+It's called Smokehouse Door.
+Maybe grab a tissue. Or a ham sandwich, which is the same thing around here.
+
+@intro_s1146_01
+#: category=intro for_song=s1146_your_side_of_the_quilt
+Dale and Wynona Fisk, married a very long time, sing Your Side of the Quilt.
+It's a song about cold feet in the best way.
+I'm going to go check my blankets.
+
+@intro_s1147_01
+#: category=intro for_song=s1147_sweet_tea_alibi
+Cheyenne Mabry has a big sweet-tea secret.
+It's called Sweet Tea Alibi.
+Mine would be a very boring alibi. I was at home. Alone. With a crossword.
+
+@intro_s1148_01
+#: category=intro for_song=s1148_cufflinks_in_the_gravel
+Lyle Stamper in a good suit, dropping something small and shiny.
+This is Cufflinks in the Gravel.
+It's a love song about bad luck. I respect it.
+
+@intro_s1149_01
+#: category=intro for_song=s1149_pawn_ticket_heart
+The Shady Grove Gamblers lost another bet.
+This one is called Pawn Ticket Heart.
+Never trust a heart that has a fifteen-dollar interest rate.
+
+@intro_s1150_01
+#: category=intro for_song=s1150_seat_forty_one_row_nine
+Dennis Hollister played one stadium night and lived on it for years.
+This is Seat Forty-One, Row Nine.
+Somewhere, a man still has that ticket stub. I like to imagine it laminated.
+
+@intro_s1151_01
+#: category=intro for_song=s1151_lantern_fuel_boogie
+The Kerosene Saints are fuel for a good Saturday.
+This one is Lantern Fuel Boogie.
+Please do not actually use lantern fuel for anything. I read the label.
+
+@intro_s1152_01
+#: category=intro for_song=s1152_anvil_weather
+Granite Ridge is what I blast when I need to feel brave.
+This is Anvil Weather.
+I am not brave. But I own the record.
+
+@intro_s1153_01
+#: category=intro for_song=s1153_kudzu_over_the_chapel
+Black Ash Highway wrote a song about a church the kudzu is winning.
+It's called Kudzu Over the Chapel.
+Honestly, kudzu is the most committed plant in Kentucky.
+
+@intro_s1154_01
+#: category=intro for_song=s1154_reverb_in_the_root_cellar
+The Vinyl Wolves sound like a basement that learned to howl.
+This one is Reverb in the Root Cellar.
+Which is, technically, a better acoustic space than my bathroom.
+
+@intro_s1155_01
+#: category=intro for_song=s1155_wire_and_smoke
+Sable Cross could shake a rafter loose with her breath.
+This is Wire and Smoke.
+It's a slow one. Maybe sit down.
+
+@intro_s1156_01
+#: category=intro for_song=s1156_the_millers_third_daughter
+Hattie Combs sang songs her grandmother handed down.
+This one is The Miller's Third Daughter.
+Some of these are older than the state, and you can hear it.
+
+@intro_s1157_01
+#: category=intro for_song=s1157_read_the_whole_sleeve
+Rowan Pell wrote songs for people who read the whole liner notes.
+This is Read the Whole Sleeve.
+I am one of those people. I have read the thank-yous at three in the morning.
+
+@intro_s1158_01
+#: category=intro for_song=s1158_where_the_two_waters_meet
+Two Rivers Ramblers were just getting good.
+Here is Where the Two Waters Meet.
+Which is a very nice thing to hear about rivers right now.
+
+@intro_s1159_01
+#: category=intro for_song=s1159_closet_recording
+Fern Hollis recorded in a closet.
+It's called Closet Recording, and it's the nicest thing in my collection.
+Please keep the volume low. It's for a small room.
+
+@intro_s1160_01
+#: category=intro for_song=s1160_ferry_schedule
+Aubrey Lane is what an easy afternoon sounds like.
+This one is Ferry Schedule.
+I have never read a ferry schedule so slowly in my life.
+
+@intro_s1161_01
+#: category=intro for_song=s1161_slow_boat_to_the_mailbox
+Moonlit Pines would make a pothole feel like a slow boat ride.
+This is Slow Boat to the Mailbox.
+I would love to get mail. Anyone. Even a bill.
+
+@intro_s1162_01
+#: category=intro for_song=s1162_gym_floor_lights
+Carolyn Westbrook sang the songs everyone slow danced to in the gym.
+This is Gym Floor Lights.
+I stood by the punch bowl. Respectfully.
+
+@intro_s1163_01
+#: category=intro for_song=s1163_glitter_tax
+Nikki Vale is pure glitter, and I refuse to feel guilty about it.
+This is Glitter Tax.
+The tax is high and the dance floor is worth it.
+
+@intro_s1164_01
+#: category=intro for_song=s1164_wear_it_loud
+Chrome Parade is a record you can wear.
+Here they are with Wear It Loud.
+I have a jacket like that. It lives in a box. Maybe today is the day.
+
+@intro_s1165_01
+#: category=intro for_song=s1165_locker_combination
+Kyle Brandon had posters on half the bedroom walls in Jefferson County.
+This is Locker Combination.
+I still remember mine. Left to twelve, I think. That is my best skill.
+
+@intro_s1166_01
+#: category=intro for_song=s1166_deck_chair_weather
+Pleasure Cruise sounds like a vacation I've never taken.
+Here's Deck Chair Weather.
+Close your eyes. Pretend the attic fan is an ocean breeze.
+
+@intro_s1167_01
+#: category=intro for_song=s1167_dial_tone_apology
+Nina Kowalczyk sounds mad at the whole world, and honestly, I get it.
+This is Dial Tone Apology.
+I've made that call. Eleven times is a normal number.
+
+@intro_s1168_01
+#: category=intro for_song=s1168_record_store_rain
+Bourbon Static is the sound of a sad kid with a good record collection.
+This is Record Store Rain.
+I have been that kid. I might still be that kid.
+
+@intro_s1169_01
+#: category=intro for_song=s1169_basement_show_math
+Gristmill sounds like a basement show.
+This one is Basement Show Math.
+I love basement shows. Mostly in theory. In practice I would be by the wall.
+
+@intro_s1170_01
+#: category=intro for_song=s1170_mill_whistle_at_six
+Rick Amundsen sings about mill whistles like he blew every one.
+This is Mill Whistle at Six.
+It makes me want to put on boots, which is a stretch.
+
+@intro_s1171_01
+#: category=intro for_song=s1171_punch_the_clock_anyway
+Blue Collar Sky wrote the hymn for every guy who kept showing up.
+This is Punch the Clock Anyway.
+I clock in every day. It's a strange comfort.
+
+@intro_s1172_01
+#: category=intro for_song=s1172_barrelhouse_tuesday
+Juke Joint Marrow should only be played loud with the windows down.
+This is Barrelhouse Tuesday.
+I will say that Tuesdays have not always been this exciting.
+
+@intro_s1173_01
+#: category=intro for_song=s1173_fast_hands_slow_rent
+Lightnin' Cleve Harbison plays guitar like his hands are on fire.
+This is Fast Hands Slow Rent.
+Every musician has written this song. Cleve just plays it faster.
+
+@intro_s1174_01
+#: category=intro for_song=s1174_well_water_blues
+Blind Henry Tolbert taught me how to listen with my eyes shut.
+This one is Well Water Blues.
+It's dry out there. Drink some water. I mean it.
+
+@intro_s1175_01
+#: category=intro for_song=s1175_fiddle_string_fever
+The Slate Creek Boys played so fast the fiddle strings needed a warning label.
+Here is Fiddle String Fever.
+Hold on to your hat.
+
+@intro_s1176_01
+#: category=intro for_song=s1176_mandolin_on_the_midnight_bus
+Big Sandy Pickers are young guys playing old songs like brand new.
+This is Mandolin on the Midnight Bus.
+It's a very Kentucky mix of tired and joyful.
+
+@intro_s1177_01
+#: category=intro for_song=s1177_bus_stop_automaton
+Cold Fountain sounds like a pretty sad robot at a bus stop.
+This one is Bus Stop Automaton.
+I stood in that exact spot once. I have no further comment.
+
+@intro_s1178_01
+#: category=intro for_song=s1178_four_cups_before_noon
+Plastic Meridian lasted four years and sounded like forty minutes of caffeine.
+This is Four Cups Before Noon.
+I have had three. I'm fine. I'm very fine.
+
+@intro_s1179_01
+#: category=intro for_song=s1179_dishes_in_the_sink
+Walter and Ruthie Gaines argue so beautifully you'll want them to stay mad.
+This is Dishes in the Sink.
+I will not comment on the state of my sink.
+
+@intro_s1183_01
+#: category=intro for_song=s1183_leave_a_little_at_the_edges
+The Mount Zion Gleaners could pull a prayer out of a stone.
+This is Leave a Little at the Edges.
+It's gentle advice. I'm taking it.
+
+@intro_s1184_01
+#: category=intro for_song=s1184_louisville_drawl
+Kid Cumberland is a kid with a chip on his shoulder and a Louisville drawl.
+This is Louisville Drawl.
+I say y'all in my sleep. It's fine.
+
+@intro_s1180_01
+#: category=intro for_song=s1180_thumbpick_morning
+Reuben Ashcroft says more with his thumb than most singers do.
+This is Thumbpick Morning.
+No words. Just the sun coming up.
+
+@intro_s1181_01
+#: category=intro for_song=s1181_fins_and_taillights
+The Starlight Drive-In Sound makes me want a car with fins.
+This is Fins and Taillights.
+I don't have a car with fins. I have a car with a loose bumper.
+
+@intro_s1182_01
+#: category=intro for_song=s1182_last_vibraphone_in_the_hall
+The Corner Table Quartet is who I play when the world needs to hush.
+This is Last Vibraphone in the Hall.
+Dim the lights if you have any to dim.

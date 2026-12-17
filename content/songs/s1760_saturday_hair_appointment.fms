@@ -1,0 +1,48 @@
+# saturday hair appointment: batch B16
+id: s1760_saturday_hair_appointment
+title: Saturday Hair Appointment
+artist: a185_tasha_monroe
+year: 1991
+genre: soul_rnb
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: any
+season: spring
+phase: any
+themes: friends, humor, small_town
+vocal: f
+source: library
+bpm: 104
+style: new jack swing, early 90s polish, bouncy drum machine, synth bass, smooth female vocal
+seed: 86889
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:46
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Saturday morning, ten o'clock sharp
+lyrics: Cousin's in the chair next to me
+lyrics: Magazines are piled up on the counter
+lyrics: Gossip's flowing like iced tea
+[section chorus]
+bars: 8
+lyrics: Saturday hair appointment, ten sharp
+lyrics: Gotta look good for tonight
+lyrics: Saturday hair appointment, ten sharp
+lyrics: Everything's gonna be all right
+[section verse2 < verse]
+lyrics: Curlers spinning and the dryer humming
+lyrics: Radio's playing something sweet
+lyrics: Auntie's got a story about the deacon
+lyrics: Laughing till we're off our feet
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Come out shining, come out new
+lyrics: Ready for whatever's coming through
+[section outro]
+bars: 4

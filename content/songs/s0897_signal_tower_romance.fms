@@ -1,0 +1,44 @@
+# signal tower romance: batch Y
+id: s0897_signal_tower_romance
+title: Signal Tower Romance
+artist: a124_cold_harbor_switch
+year: 1983
+genre: new_wave
+mood: tense, upbeat
+energy: 4
+tod: night
+weather: clear
+season: any
+phase: any
+themes: love, road
+vocal: group
+bpm: 130
+style: angular new wave, jittery guitar, synth stabs, tight drums, deadpan male vocal, early 1980s new wave, cold synth arpeggios, tight drum machine, angular guitar, detached male vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:57
+source: library
+seed: 82321
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Red light, green light
+lyrics: Switch on the line
+lyrics: Tower operator
+lyrics: Keeps me on time
+[section chorus]
+bars: 8
+lyrics: Signal tower romance
+lyrics: Blink and I'm gone
+lyrics: Signal tower romance
+lyrics: All night long
+[section verse2 < verse]
+lyrics: Telegraph and coffee
+lyrics: Passing in the dark
+lyrics: Signal tower, lover
+lyrics: Keep the engine's spark
+[section solo]
+bars: 48
+[section outro]
+bars: 4

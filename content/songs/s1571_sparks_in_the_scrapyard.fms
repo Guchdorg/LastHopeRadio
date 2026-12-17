@@ -1,0 +1,48 @@
+# sparks in the scrapyard: batch B12
+id: s1571_sparks_in_the_scrapyard
+title: Sparks in the Scrapyard
+artist: a036_cobalt_mercy
+year: 1985
+genre: classic_rock
+mood: defiant, tense
+energy: 5
+tod: night
+weather: clear
+season: fall
+phase: any
+themes: work, freedom, night
+vocal: group
+source: library
+bpm: 136
+style: hard rock, twin guitar harmonies, pounding drums, high soaring male vocal, mid-1980s, big chorus
+seed: 40887
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:56
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Sixteen hours of grinding steel
+lyrics: Shirt soaked through to the bone
+lyrics: Every spark's a little comet
+lyrics: Every shift's a dream
+[section chorus]
+bars: 8
+lyrics: Sparks in the scrapyard, fly
+lyrics: Sparks in the scrapyard, light the sky
+lyrics: Whatever they break, we build
+lyrics: Sparks in the scrapyard, fly high
+[section verse2 < verse]
+lyrics: The foreman says tomorrow's the same
+lyrics: I say tonight's the fire
+lyrics: We forge a blade from the broken gate
+lyrics: And carve our names in the dark
+[section bridge]
+bars: 8
+lyrics: Let it burn, let it burn
+lyrics: Let the whole shift see
+[section solo]
+bars: 36
+[section outro]
+bars: 8

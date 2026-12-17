@@ -1,0 +1,43 @@
+# mule skinner's daughter: est 2:42
+id: s1356_mule_skinner_s_daughter
+title: Mule Skinner's Daughter
+artist: a021_the_calloway_sisters
+year: 1959
+genre: country
+mood: upbeat, defiant
+energy: 4
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: family, work, freedom
+vocal: group
+source: library
+bpm: 118
+style: 1950s country harmony, acoustic guitar, upright bass, soft snare, three-part female vocals, 1950s harmony country, bright acoustic strum, slap bass, three-part girl harmonies
+seed: 63550
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Daddy drove mules down the Green River road
+lyrics: She learned to hold a heavy load
+lyrics: He taught her how to stand her ground
+lyrics: And never let a rope hang down
+[section chorus]
+bars: 8
+lyrics: I'm the mule skinner's daughter
+lyrics: I don't back up, I don't bend
+lyrics: I'm the mule skinner's daughter
+lyrics: Stubborn all the way to the end
+[section verse2 < verse]
+lyrics: Boys come calling with a pocket comb
+lyrics: She sends them whistling back home
+lyrics: Says a girl should know her own mind
+lyrics: And leave the sweet talk way behind
+[section solo]
+bars: 32
+[section outro]
+bars: 4

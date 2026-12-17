@@ -1,0 +1,44 @@
+# hush, the fireflies are out: batch Z
+id: s0922_hush_the_fireflies_are_out
+title: Hush, the Fireflies Are Out
+artist: a060_barley_moon
+year: 1985
+genre: folk
+mood: peaceful, tender
+energy: 1
+tod: evening, night
+weather: clear
+season: summer
+phase: any
+themes: family, nature, home
+vocal: group
+bpm: 68
+style: contemporary folk, acoustic guitars, hand drum, accordion, gentle group harmonies, quiet 1980s acoustic folk lullaby, fingerpicked guitar, soft fiddle, gentle group harmonies, hushed and warm
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:18
+source: library
+seed: 82346
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hush, the fireflies are out
+lyrics: The grass is cool and deep
+lyrics: The whole world's slowing down now
+lyrics: And it's time for sleep
+[section chorus]
+bars: 8
+lyrics: Hush, the fireflies are out
+lyrics: Little lanterns in the air
+lyrics: Hush, the fireflies are out
+lyrics: And I'm sitting right here
+[section verse2 < verse]
+lyrics: The frogs begin their chorus
+lyrics: The porch swing starts to sigh
+lyrics: Close your eyes and listen
+lyrics: To the summer night go by
+[section solo]
+bars: 8
+[section outro]
+bars: 4

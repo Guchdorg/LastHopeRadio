@@ -1,0 +1,48 @@
+# say it again slowly: batch AD love ballads
+id: s1060_say_it_again_slowly
+title: Say It Again Slowly
+artist: a084_toni_rae_pickett
+year: 1991
+genre: soul_rnb
+mood: tender, hopeful
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, night
+vocal: f
+bpm: 66
+style: early 1990s R and B diva ballad, lush keys, soft drum machine, soaring female vocal with gospel runs, truck-driver key change into final chorus, 1990s
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:24
+source: library
+seed: 44012
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: You whispered it at midnight
+lyrics: Across the kitchen floor
+lyrics: I pretended not to hear it
+lyrics: So you would say it more
+[section chorus]
+bars: 8
+lyrics: Say it again, say it slowly
+lyrics: Say it like you mean
+lyrics: Say it again, say it slowly
+lyrics: The sweetest words I've seen
+[section verse2 < verse]
+lyrics: I've waited all my life, my love
+lyrics: To hear it from your lips
+lyrics: Now every breath you take is gold
+lyrics: And every kiss, a gift
+[section bridge]
+bars: 8
+lyrics: Don't rush the words, there's time
+lyrics: We've got the whole night long
+lyrics: Let them drift across the room
+lyrics: Like an old familiar song
+[section outro]
+bars: 4

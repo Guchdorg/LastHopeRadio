@@ -1,0 +1,44 @@
+# back forty flow: batch Y
+id: s0903_back_forty_flow
+title: Back Forty Flow
+artist: a149_lady_ember
+year: 1992
+genre: hiphop
+mood: defiant, upbeat
+energy: 3
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: work, home, freedom
+vocal: f
+bpm: 94
+style: smooth hip hop, mellow samples, deep bass, crisp drums, confident female rap, early 1990s hip hop, boom-bap drums, dusty sample loop, deep bass, confident female rap delivery
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:03
+source: library
+seed: 82327
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sun up, boots on, back forty calling
+lyrics: Dew on the tractor seat, no time for stalling
+lyrics: Got my daddy's hat and my granny's grit
+lyrics: Dirt in my hands and I'm proud of it
+[section chorus]
+bars: 8
+lyrics: Back forty, back forty, that's the flow
+lyrics: Where the corn grows and the rivers go
+lyrics: Back forty, back forty, that's my home
+lyrics: Dirt road dreams, I'm bringing it home
+[section verse2 < verse]
+lyrics: Neighbors wave from the pickup truck
+lyrics: Dust cloud trailing, that's good luck
+lyrics: City cousins think it's slow
+lyrics: I say watch the cornfield grow
+[section solo]
+bars: 24
+[section outro]
+bars: 4

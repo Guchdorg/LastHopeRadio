@@ -1,0 +1,48 @@
+# grain elevator saturday: batch B16
+id: s1750_grain_elevator_saturday
+title: Grain Elevator Saturday
+artist: a104_corn_belt_revival
+year: 1985
+genre: heartland_rock
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: clear
+season: fall
+phase: any
+themes: small_town, friends, work
+vocal: group
+source: library
+bpm: 130
+style: roots rock, mid 1980s, ringing guitars, organ, fiddle, rolling drums, shouted harmonies
+seed: 89139
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:50
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Trucks line up by the grain elevator
+lyrics: Dust is floating gold and bright
+lyrics: Farmers swap their stories at the scale
+lyrics: Everybody's laughing in the light
+[section chorus]
+bars: 8
+lyrics: Grain elevator Saturday night
+lyrics: Fill it up and haul it away
+lyrics: Grain elevator Saturday sun
+lyrics: Tall as the day is long
+[section verse2 < verse]
+lyrics: Boys up top in the dusty beams
+lyrics: Little girls with ice cream cones
+lyrics: Tractor parade on the county road
+lyrics: Everyone is going home
+[section solo]
+bars: 36
+[section bridge]
+bars: 8
+lyrics: Raise a glass to the golden grain
+lyrics: Every bushel's worth the strain
+[section outro]
+bars: 4

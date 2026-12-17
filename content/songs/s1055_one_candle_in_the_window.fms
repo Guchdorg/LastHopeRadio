@@ -1,0 +1,50 @@
+# one candle in the window: batch AD love ballads
+id: s1055_one_candle_in_the_window
+title: One Candle in the Window
+artist: a029_dirk_maloney
+year: 1984
+genre: classic_rock
+mood: tender, hopeful
+energy: 2
+tod: night
+weather: any
+season: winter
+phase: any
+themes: love, home
+vocal: m
+bpm: 76
+style: 1980s arena rock power ballad, clean arpeggio guitar verses, big distorted chorus, soaring guitar solo after second chorus, lighters-up, slow tempo, early 1980s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:22
+source: library
+seed: 43011
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: There's a quiet in the hallway
+lyrics: There's a chill upon the stair
+lyrics: I still feel you in the quiet
+lyrics: Everywhere you are not there
+[section chorus]
+bars: 8
+lyrics: One candle in the window
+lyrics: Burning for you tonight
+lyrics: One candle in the window
+lyrics: Come in from the cold, hold me tight
+[section verse2 < verse]
+lyrics: I've tried to fill the silence
+lyrics: With the radio turned loud
+lyrics: But all it plays is your song
+lyrics: Drifting over the crowd
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Lift your lighter to the sky
+lyrics: Let the flame say what we can't
+lyrics: I will wait here till the morning
+lyrics: For the one who'd understand
+[section outro]
+bars: 4

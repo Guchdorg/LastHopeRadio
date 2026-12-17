@@ -1,0 +1,57 @@
+# green through the ashes: batch O
+# est 2:50
+id: s0466_green_through_the_ashes
+title: Green Through the Ashes
+artist: a046_gentle_weather
+year: 1977
+genre: soft_rock
+mood: hopeful, peaceful
+energy: 2
+tod: morning
+weather: any
+season: spring
+phase: any
+themes: nature, rebuilding, hope
+vocal: group
+source: library
+bpm: 90
+seed: 45413
+style: breezy soft rock, acoustic guitars, flute, soft bass, sweet group harmony vocals, 1970s, gentle bright morning feel
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: The whole hillside was burnt last fall
+lyrics: A black and silver wall of pine
+lyrics: But I walked up in April with a basket and a thought
+lyrics: And I found a little thing that still was mine
+
+[section chorus]
+bars: 8
+lyrics: Green through the ashes, green through the gray
+lyrics: A little shoot of something coming up to say
+lyrics: It isn't over, it isn't done
+lyrics: Green through the ashes, here comes the sun
+
+[section verse2]
+bars: 8
+lyrics: The farmhouse is a chimney and a pile of scorched-up beams
+lyrics: But there's a patch of clover where the garden used to be
+lyrics: Bees have found it, humming, like they know the cold is done
+lyrics: And I kneel down in the ashes to say hello to you
+
+[section bridge]
+bars: 8
+lyrics: Nothing is lost that was ever loved
+lyrics: Nothing so gone it can't be grown
+lyrics: Roots go down where the fire can't reach
+lyrics: And what we plant is never alone
+
+[section solo]
+bars: 8
+
+[section outro]
+bars: 4

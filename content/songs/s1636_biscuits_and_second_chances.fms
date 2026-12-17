@@ -1,0 +1,49 @@
+# biscuits and second chances: batch B13
+id: s1636_biscuits_and_second_chances
+title: Biscuits and Second Chances
+artist: a186_walter_and_ruthie_gaines
+year: 1976
+genre: soul_rnb
+mood: upbeat, hopeful
+energy: 3
+tod: morning
+weather: any
+season: spring
+phase: any
+themes: love, home, hope
+vocal: duet
+source: library
+bpm: 100
+style: mid 1970s soul duet, funky bass, wah guitar, string swells, conversational male and female vocals, warm and playful groove
+seed: 41636
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+# est 3:12
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: You burned the first batch black
+lyrics: I ate them with a grin
+lyrics: Said every cook gets one more try
+lyrics: Now the kitchen's warm again
+[section chorus]
+bars: 8
+lyrics: Biscuits and second chances
+lyrics: Hot out of the oven
+lyrics: Biscuits and second chances
+lyrics: Love is worth one more try
+[section verse2 < verse]
+lyrics: You said I'm sorry, Walter
+lyrics: I said sugar, so am I
+lyrics: Let's start again with flour
+lyrics: And a little bit of pie
+[section solo]
+bars: 16
+[section verse3 < verse]
+lyrics: Jam on the table, tea in the cup
+lyrics: Morning in your eyes
+lyrics: Everyone deserves a do-over
+lyrics: Underneath the skies
+[section outro]
+bars: 4

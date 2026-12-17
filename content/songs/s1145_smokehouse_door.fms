@@ -1,0 +1,48 @@
+# smokehouse door: batch B02
+id: s1145_smokehouse_door
+title: Smokehouse Door
+artist: a156_rufus_tackett
+year: 1989
+genre: country
+mood: melancholy, tender
+energy: 2
+tod: morning
+weather: fog
+season: fall
+phase: any
+themes: family, memory, home
+vocal: m
+source: library
+bpm: 76
+style: neo-traditional country, mournful fiddle, acoustic guitar, soft steel, slow shuffle drums, gravelly male vocal, late 1980s, fireside warmth
+seed: 96015
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:56
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Granddad hung the hams in October
+lyrics: Hickory smoke in his coat
+lyrics: Hinge that sang a little off key
+lyrics: Every time he'd go
+[section chorus]
+bars: 8
+lyrics: The smokehouse door still swings
+lyrics: On a hinge that remembers things
+lyrics: I can smell him in the morning air
+lyrics: And the door says he's still there
+[section verse2 < verse]
+lyrics: Cured the country salt by hand
+lyrics: Never wrote the recipe down
+lyrics: Said you learn it with your nose
+lyrics: And a little sleep unwound
+[section bridge]
+bars: 8
+lyrics: I oiled that hinge last summer
+lyrics: And it hurt to hear it hush
+lyrics: Some things you ought to leave a little broken
+lyrics: Out of love
+[section outro]
+bars: 4

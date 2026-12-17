@@ -1,0 +1,44 @@
+# tuesday pay stub blues: batch AA
+id: s0968_tuesday_pay_stub_blues
+title: Tuesday Pay Stub Blues
+artist: a184_the_honeywell_sisters
+year: 1965
+genre: soul_rnb
+mood: melancholy, defiant
+energy: 3
+tod: morning
+weather: cold
+season: winter
+phase: any
+themes: work, loss, hope
+vocal: group
+bpm: 84
+style: 1960s Memphis soul, horns, organ, tight bass, passionate tenor, slow burn
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82392
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pay stub says what the foreman said
+lyrics: Short a few hours, short on bread
+lyrics: Coffee's cold on the kitchen sill
+lyrics: Baby's got a cough, that's the bill
+[section chorus]
+bars: 8
+lyrics: Pay stub blues, Tuesday blues
+lyrics: Got to keep walking in these shoes
+lyrics: Tomorrow's check will mend the leak
+lyrics: Hold on, hold on, don't speak
+[section verse2 < verse]
+lyrics: Mama says that the Lord provides
+lyrics: Pastor says take it in stride
+lyrics: I walk to the plant in the morning gray
+lyrics: Sing myself a better day
+[section solo]
+bars: 16
+[section outro]
+bars: 4

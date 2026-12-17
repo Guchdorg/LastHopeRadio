@@ -1,0 +1,50 @@
+# burley barn two-step: batch B10
+id: s1479_burley_barn_two_step
+title: Burley Barn Two-Step
+artist: a005_wade_pruitt_and_the_dry_fork_boys
+year: 1974
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: night
+weather: hot
+season: summer
+phase: any
+themes: friends, small_town, humor
+vocal: group
+source: library
+bpm: 132
+style: 1970s honky-tonk country, twangy electric guitar, fiddle, shuffle drums, rough male lead with harmonies, fast two-step
+seed: 36001
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hang the lanterns on the rafters
+lyrics: Sweep the sawdust off the floor
+lyrics: Every boy in Hardin County
+lyrics: Wants a dance and one thing more
+[section chorus]
+bars: 8
+lyrics: Two-step in the burley barn
+lyrics: Boots are loud and the fiddle's hot
+lyrics: Two-step in the burley barn
+lyrics: Dance till the sweet smoke's gone
+[section verse2 < verse]
+lyrics: Her daddy's watching from the doorway
+lyrics: Arms crossed like a gatepost
+lyrics: I'll take her round three times, no more
+lyrics: And bring her back like I borrowed her
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Moths are dancing round the bulb
+lyrics: Sweat runs down the fiddle neck
+lyrics: Nobody wants to go home yet
+lyrics: The night is just a long rope
+[section outro]
+bars: 8

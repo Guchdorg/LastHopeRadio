@@ -1,0 +1,48 @@
+# flour on his sleeve: batch B16
+id: s1729_flour_on_his_sleeve
+title: Flour on His Sleeve
+artist: a017_faye_ledbetter_and_tom_oakes
+year: 1981
+genre: country
+mood: tender, peaceful
+energy: 1
+tod: night
+weather: any
+season: winter
+phase: any
+themes: love, home, memory
+vocal: duet
+source: library
+bpm: 78
+style: slow country duet ballad, early 1980s, soft steel guitar, piano, brushed drums
+seed: 59091
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:17
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Dishes done and the lights turned down
+lyrics: Radio hums a slow old tune
+lyrics: He takes her hand in a flour-dusted way
+lyrics: Dancing by the light of the moon
+[section chorus]
+bars: 8
+lyrics: Kitchen radio, slow dance
+lyrics: Linoleum under our feet
+lyrics: Kitchen radio, slow dance
+lyrics: Nothing in the world to beat
+[section verse2 < verse]
+lyrics: Thirty years of coffee and cornbread
+lyrics: Thirty years of you and me
+lyrics: Still I want the last dance every night
+lyrics: Right here where we've always been
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Let the world go by outside
+lyrics: We've got all we need inside
+[section outro]
+bars: 4

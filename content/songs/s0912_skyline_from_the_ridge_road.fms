@@ -1,0 +1,44 @@
+# skyline from the ridge road: batch Z
+id: s0912_skyline_from_the_ridge_road
+title: Skyline From the Ridge Road
+artist: a027_tin_cathedral
+year: 1975
+genre: classic_rock
+mood: melancholy, hopeful
+energy: 3
+tod: night
+weather: clear
+season: any
+phase: any
+themes: night, freedom, road
+vocal: group
+bpm: 100
+style: progressive rock, soaring electric guitar, choir keyboard, shifting drums, dramatic male vocal, spacious 1970s rock, ringing electric guitars, organ, steady drums, soaring group vocals, wide echo
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82336
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: We parked up on the ridge road
+lyrics: Engine ticking low
+lyrics: Thirty miles of lights below
+lyrics: A glittering show
+[section chorus]
+bars: 8
+lyrics: I see the city shining
+lyrics: Like a promise far away
+lyrics: Someday I'll be driving there
+lyrics: But tonight I'll stay
+[section verse2 < verse]
+lyrics: Dad said there's nothing in that town
+lyrics: But I just had to see
+lyrics: All those lights like fallen stars
+lyrics: Are calling out to me
+[section solo]
+bars: 28
+[section outro]
+bars: 4

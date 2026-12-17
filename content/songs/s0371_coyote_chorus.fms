@@ -1,0 +1,53 @@
+# coyote chorus: est 2:57
+id: s0371_coyote_chorus
+title: Coyote Chorus
+artist: a040_wolf_hollow
+year: 1986
+genre: classic_rock
+mood: tense, wry
+energy: 5
+tod: night
+weather: clear
+season: fall
+phase: any
+themes: night, nature, freedom
+vocal: group
+source: library
+bpm: 146
+style: heavy rock, razor-sharp guitar riffs, bass-heavy rhythm, double-kick drums, powerful male vocal, 1980s, pounding and menacing, shout-along chant chorus
+seed: 37102
+form: intro verse chorus verse2 chorus solo bridge chorus chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Moon hangs low over the ridge like a coin
+lyrics: First one starts up, thin and lonesome and high
+lyrics: Then the hollow answers from the fence row and the creek
+lyrics: A hundred throats are laughing at the stars in the sky
+lyrics: I'm sitting on the tailgate with a bottle and a plan
+lyrics: Wondering who's the stranger here, the wild or the man
+[section chorus]
+bars: 8
+lyrics: Howl, howl, howl at the harvest moon
+lyrics: Sing it for the empty fields, sing it out of tune
+lyrics: We were here before the fences, we'll be here when they go
+lyrics: Howl, howl, howl until the morning's blue
+[section verse2 < verse]
+lyrics: Barn cat slips beneath the shed, the rooster holds breath
+lyrics: Old dog on his chain just trembles, wants to join the rest
+lyrics: Farmer cracks his shutter for a peek into the night
+lyrics: And the song goes through the glass, and he's a boy again
+lyrics: It's a wild kind of laughter, it's a wild kind of grief
+lyrics: And I'm sitting here between them like a guest
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Then it stops, all at once, like a hand on a string
+lyrics: And the whole night waits in silence, listening
+lyrics: Then one lone voice begins and breaks the quiet through
+lyrics: And I'm howling back, I'm howling too
+[section outro]
+bars: 8

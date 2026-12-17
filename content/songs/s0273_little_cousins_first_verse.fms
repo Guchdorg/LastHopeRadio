@@ -1,0 +1,59 @@
+# little cousin's first verse: est 3:03
+id: s0273_little_cousins_first_verse
+title: Little Cousin's First Verse
+artist: a150_easy_mike_rollins
+year: 1991
+genre: hiphop
+mood: upbeat, wry
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: family, humor
+vocal: m
+bpm: 94
+seed: 36263
+source: library
+style: laid-back hip hop, jazzy samples, soft drum break, deep bass, smooth easy male rap delivery, 1991, clean and playful
+form: intro verse chorus verse2 chorus bridge verse3 chorus outro
+# est 3:03
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: My little cousin Jerome is only ten years old
+lyrics: Walked up with a notebook, and he said he's feeling bold
+lyrics: Said, "Cuz, I wrote a rhyme about my teacher and my shoes"
+lyrics: I said, "Let's hear it, little man, don't you try to lose"
+lyrics: He cleared his throat, stood up straight, met my eye
+lyrics: He said, "My name is Jerome, and I'm the fly guy"
+[section chorus]
+bars: 8
+lyrics: Little cousin's first verse, it's a real big deal
+lyrics: Little cousin's first verse, and he's got the feel
+lyrics: Pen to the paper, you can hear him shine
+lyrics: Little cousin's first verse, and he's all mine
+[section verse2]
+bars: 12
+lyrics: He rhymed about his sister and the dog who ate his sock
+lyrics: The bus that's always late and the ticking of the clock
+lyrics: He rhymed about his mama and the dinner on the stove
+lyrics: And the way I always showed him how to live and love
+lyrics: Now I'm standing there amazed at what he's got
+lyrics: A little bit of sauce and a whole lot of thought
+[section bridge]
+bars: 8
+lyrics: Remember when you started, with a tape and a beat
+lyrics: Somebody gave you room to rock, and somebody gave you heat
+lyrics: Now it's my turn to pass it on, to hand the mic along
+lyrics: That's how the whole thing works, that's how you stay strong
+[section verse3]
+bars: 8
+lyrics: So Jerome, keep on writing, keep on telling it true
+lyrics: Write about the family and what you've been through
+lyrics: And when you're on the big stage with your name in lights
+lyrics: Just remember who was there to hold the mic that night
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# keep the radio on low: batch Z
+id: s0919_keep_the_radio_on_low
+title: Keep the Radio On Low
+artist: a045_lindsey_and_mark_aldridge
+year: 1983
+genre: soft_rock
+mood: tender, peaceful
+energy: 2
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, home, night
+vocal: duet
+bpm: 84
+style: soft rock duet, acoustic piano, light guitar, easy drums, intertwined male and female vocals, warm soft rock duet, acoustic guitar, electric piano, soft harmonies, brushed drums, 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:03
+source: library
+seed: 82343
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Keep the radio on low
+lyrics: While we wash the dishes
+lyrics: Some old song is playing
+lyrics: Granting all our wishes
+[section chorus]
+bars: 8
+lyrics: Keep the radio on low
+lyrics: It's company for two
+lyrics: A voice that says it's late
+lyrics: And we've made it through
+[section verse2 < verse]
+lyrics: Your hands are in the suds
+lyrics: Mine are on the plates
+lyrics: We sway a little bit
+lyrics: Before it gets too late
+[section solo]
+bars: 16
+[section outro]
+bars: 4

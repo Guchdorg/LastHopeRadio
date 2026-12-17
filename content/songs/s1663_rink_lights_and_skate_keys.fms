@@ -1,0 +1,50 @@
+# rink lights and skate keys: batch B14
+id: s1663_rink_lights_and_skate_keys
+title: Rink Lights and Skate Keys
+artist: a179_chrome_parade
+year: 1987
+genre: pop80s
+mood: upbeat
+energy: 5
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: friends, memory, freedom
+vocal: group
+source: library
+bpm: 124
+style: 1980s dance pop, slap bass synth, electronic drums, shiny synth stabs, group chant vocals, bright and bouncy
+seed: 72113
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:58
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Skates tied up with double knots
+lyrics: Wheels all painted blue
+lyrics: Disco ball above the floor
+lyrics: Everybody's in the groove
+[section chorus]
+bars: 8
+lyrics: Skate key, skate key, summer, summer
+lyrics: Round and round we go
+lyrics: Skate key, skate key, summer, summer
+lyrics: Never going slow
+[section verse2 < verse]
+lyrics: Boys in mirror sunglasses
+lyrics: Girls in satin shorts
+lyrics: Couple skating backward
+lyrics: Doing all the fancy sorts
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Lights go down, the music slows
+lyrics: Hold my hand once more
+lyrics: Round the rink we float together
+lyrics: Like we've done before
+[section outro]
+bars: 8

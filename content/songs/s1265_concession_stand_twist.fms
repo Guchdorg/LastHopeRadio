@@ -1,0 +1,30 @@
+# concession stand twist: batch B04
+id: s1265_concession_stand_twist
+title: Concession Stand Twist
+artist: a208_the_starlight_drive_in_sound
+year: 1963
+genre: instrumental
+mood: upbeat, wry
+energy: 5
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: friends, small_town, freedom
+vocal: none
+source: library
+bpm: 148
+style: instrumental surf and twang, reverb-drenched electric guitar, driving drums, tremolo, 1960s feel, fast and bright
+seed: 26041
+form: intro theme theme2 bridge theme outro
+# est 2:49
+
+[section intro]
+bars: 8
+[section theme]
+bars: 24
+[section theme2 < theme]
+[section bridge]
+bars: 16
+[section outro]
+bars: 8

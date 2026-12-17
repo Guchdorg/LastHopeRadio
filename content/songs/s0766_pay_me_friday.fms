@@ -1,0 +1,44 @@
+# pay me friday: batch V
+id: s0766_pay_me_friday
+title: Pay Me Friday
+artist: a077_leon_whitfield
+year: 1968
+genre: soul_rnb
+mood: defiant, upbeat
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, freedom
+vocal: m
+bpm: 122
+style: classic soul, punchy horns, tight rhythm section, organ, passionate male vocal, 1960s, driving and joyful
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:53
+source: library
+seed: 82190
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Monday morning, the foreman's looking mean
+lyrics: Tuesday, I'm sweating over that machine
+lyrics: Wednesday, I'm counting every single hour
+lyrics: Thursday, I'm still standing strong, got power
+[section chorus]
+bars: 8
+lyrics: Pay me Friday, pay me right
+lyrics: Pay me Friday, one more night
+lyrics: I've done my work, I've done it well
+lyrics: Pay me Friday, ring that bell
+[section verse2 < verse]
+lyrics: Got a girl at home and a table to feed
+lyrics: Got a little saved up for what I need
+lyrics: When the whistle blows, and the envelope's there
+lyrics: I'm walking out proud, with my head in the air
+[section solo]
+bars: 40
+[section outro]
+bars: 4

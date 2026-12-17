@@ -1,0 +1,44 @@
+# hand me down the porch swing: batch AA
+id: s0966_hand_me_down_the_porch_swing
+title: Hand Me Down the Porch Swing
+artist: a184_the_honeywell_sisters
+year: 1967
+genre: soul_rnb
+mood: tender, hopeful
+energy: 3
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: home, family, love
+vocal: group
+bpm: 92
+style: 1960s Memphis soul, punchy horn section, tight bass, organ, passionate tenor
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:57
+source: library
+seed: 82390
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Granddaddy built it with a hammer and a prayer
+lyrics: Hung it from the rafters, with plenty to spare
+lyrics: Three generations rocking in the heat
+lyrics: Hand me down the porch swing, sweet
+[section chorus]
+bars: 8
+lyrics: Hand me down the porch swing, I'm coming home
+lyrics: Hand me down the porch swing, I'm not alone
+lyrics: Chains are rusty and the paint is cracked
+lyrics: Hand me down the porch swing, bring it back
+[section verse2 < verse]
+lyrics: Little sister learned to walk by the rail
+lyrics: Aunt Louise told her best tale
+lyrics: Evening comes and the crickets start
+lyrics: Swing me gently, steal my heart
+[section solo]
+bars: 20
+[section outro]
+bars: 4

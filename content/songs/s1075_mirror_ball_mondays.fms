@@ -1,0 +1,50 @@
+# mirror ball mondays: batch AF tribute acts
+id: s1075_mirror_ball_mondays
+title: Mirror Ball Mondays
+artist: a220_tavia_sterling
+year: 1983
+genre: pop80s
+mood: upbeat, defiant
+energy: 5
+tod: night
+weather: any
+season: any
+phase: any
+themes: freedom, night
+vocal: f
+bpm: 124
+style: early 1980s dance-pop club track, punchy drum machine, bold analog synths, funky bass, confident female vocal, 1983
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:58
+source: library
+seed: 7836
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Shift is done
+lyrics: Heels are on
+lyrics: Mondays mine
+lyrics: Till the dawn
+[section chorus]
+bars: 8
+lyrics: Mirror ball Monday
+lyrics: I do what I please
+lyrics: Mirror ball Monday
+lyrics: Got the floor on my knees
+[section verse2 < verse]
+lyrics: Bass drops low
+lyrics: Lights go gold
+lyrics: Take my hand
+lyrics: Watch me roll
+[section solo]
+bars: 36
+[section bridge]
+bars: 8
+lyrics: Nobody owns me
+lyrics: Nobody calls
+lyrics: I write the rules
+lyrics: On these four walls
+[section outro]
+bars: 4

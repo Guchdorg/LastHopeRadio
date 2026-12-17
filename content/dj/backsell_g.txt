@@ -1,0 +1,221 @@
+# Last Hope Radio: generic backsells (any song)
+
+@backsell_g_01
+#: category=backsell
+That was something.
+I need a second.
+Okay, I'm good.
+
+@backsell_g_02
+#: category=backsell
+Well.
+I did not expect to feel that much today.
+
+@backsell_g_03
+#: category=backsell
+And that's why I keep the volume low.
+Otherwise Static would run for the door.
+
+@backsell_g_04
+#: category=backsell
+Wow.
+Okay.
+Let me gather myself. Sorry, I got caught up listening.
+
+@backsell_g_05
+#: category=backsell tod=night
+If that didn't brighten your night, I at least hope it kept you company.
+
+@backsell_g_06
+#: category=backsell
+I always forget to talk right when a song ends.
+Hi.
+I'm here.
+
+@backsell_g_07
+#: category=backsell
+I wrote that down on my list of favorites.
+The list is long.
+It's getting longer.
+
+@backsell_g_08
+#: category=backsell
+See, that's what a good song does.
+It makes the room feel bigger.
+
+@backsell_g_09
+#: category=backsell
+That was a nice one to sit with.
+Thank you for sitting with it.
+
+@backsell_g_10
+#: category=backsell
+My hand's still on the fader.
+I didn't want to let go.
+Okay, letting go.
+
+@backsell_g_11
+#: category=backsell power=off
+I swear the generator hummed along on that one.
+Big Doug has taste.
+
+@backsell_g_12
+#: category=backsell
+Hope you got a minute to close your eyes during that.
+I did.
+Don't tell anyone.
+
+@backsell_g_13
+#: category=backsell
+Hold on, I'm writing something on my notepad.
+Nope, just doodling.
+Back to you.
+
+@backsell_g_14
+#: category=backsell
+And now the room's quiet again.
+I kind of like that part, too.
+
+@backsell_g_15
+#: category=backsell
+That's the end of that one.
+I could listen to it twice.
+Maybe I will, later.
+
+@backsell_g_16
+#: category=backsell
+Hope that gave you a little warmth.
+It did for me, anyway.
+
+@backsell_g_17
+#: category=backsell
+That one made me forget to check my watch.
+Rare.
+Take note.
+
+@backsell_g_18
+#: category=backsell
+Okay, who else tapped their foot?
+Just me?
+Fine.
+
+@backsell_g_19
+#: category=backsell
+Quick moment of silence for how good that was.
+Okay, moment over.
+
+@backsell_g_20
+#: category=backsell
+I want to say something smart about that one.
+Nothing's coming.
+It was just good.
+
+@backsell_g_21
+#: category=backsell
+Static's tail flicked on the last note.
+That's his highest praise.
+
+@backsell_g_22
+#: category=backsell
+There you go, fellow indoor enthusiasts.
+Hope that helped.
+
+@backsell_g_23
+#: category=backsell
+That's three minutes where nothing went wrong.
+I'll take it.
+
+@backsell_g_24
+#: category=backsell
+You still with me?
+Good.
+I wasn't sure if I'd lost you to a daydream. Totally fine either way.
+
+@backsell_g_25
+#: category=backsell
+Let me just say, I'm glad that exists.
+That's all.
+That's the whole review.
+
+@backsell_g_26
+#: category=backsell
+I had a whole comment ready for that one.
+It evaporated.
+Sometimes music does that.
+
+@backsell_g_27
+#: category=backsell
+Mm.
+Yeah.
+Okay. That's the sound I wanted to hear today.
+
+@backsell_g_28
+#: category=backsell
+Careful, I could get used to this.
+Playing good songs and then pretending I'm in charge.
+
+@backsell_g_29
+#: category=backsell
+Sorry, was I humming over the ending?
+I wasn't supposed to be in the mic.
+
+@backsell_g_30
+#: category=backsell
+Some things don't need explaining.
+That was one of them.
+
+@backsell_g_31
+#: category=backsell
+Alright, I'm back.
+Did I miss anything?
+Probably not. It's just me here.
+
+@backsell_g_32
+#: category=backsell
+That one felt like a deep breath.
+I needed it.
+
+@backsell_g_33
+#: category=backsell
+You can open your eyes now.
+Or keep them closed.
+Nobody's checking.
+
+@backsell_g_34
+#: category=backsell
+I think I'll remember that one.
+I'm gonna try, anyway.
+My memory's been rough lately.
+
+@backsell_g_35
+#: category=backsell
+Gosh.
+Okay.
+Let me adjust the mic and pretend I wasn't listening.
+
+@backsell_g_36
+#: category=backsell
+Thank you for listening to that with me.
+It's better with company.
+
+@backsell_g_37
+#: category=backsell
+I'd say it again, but that'd be cheating.
+Let's keep moving.
+
+@backsell_g_38
+#: category=backsell
+Smooth as anything.
+I wish my transitions were like that.
+
+@backsell_g_39
+#: category=backsell
+And we're back.
+That's it.
+That's the whole segment. Carry on.
+
+@backsell_g_40
+#: category=backsell
+Somebody's heartbeat just slowed down a little.
+Maybe mine.
+Good.

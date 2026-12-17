@@ -1,0 +1,31 @@
+# heat shimmer on route sixty: batch R
+id: s0599_heat_shimmer_on_route_sixty
+title: Heat Shimmer on Route Sixty
+artist: a139_starling_keys
+year: 1989
+genre: instrumental
+mood: peaceful, hopeful
+energy: 2
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: road, nature
+vocal: none
+bpm: 96
+seed: 57105
+source: library
+style: ambient synth instrumental, slow warm pads, soft arpeggios, gentle pulse, shimmering highway heat, late 1980s, no vocals
+form: intro theme theme2 bridge theme theme2 outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section theme]
+bars: 12
+[section theme2]
+bars: 12
+[section bridge]
+bars: 16
+[section outro]
+bars: 4

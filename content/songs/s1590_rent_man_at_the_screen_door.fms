@@ -1,0 +1,44 @@
+# rent man at the screen door: batch B12
+id: s1590_rent_man_at_the_screen_door
+title: Rent Man at the Screen Door
+artist: a107_big_eddie_moss
+year: 1966
+genre: blues
+mood: tense, wry
+energy: 3
+tod: day
+weather: any
+season: winter
+phase: any
+themes: work, home, humor
+vocal: m
+source: library
+bpm: 88
+style: delta blues, slide guitar, stomping foot percussion, harmonica, deep gravelly male vocal, 1960s, slow grind
+seed: 91349
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:54
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rent man's at my screen door
+lyrics: Wants his money by the noon
+lyrics: I told him I'd pay Thursday
+lyrics: He said Thursday came and went
+[section chorus]
+bars: 8
+lyrics: Rent man at the screen door
+lyrics: Hat in hand and nothing more
+lyrics: I'd offer him a chair
+lyrics: But the chair is what I owe
+[section verse2 < verse]
+lyrics: I sold my watch to the barber
+lyrics: Sold my shoes to the baker
+lyrics: Now I'm barefoot in the hallway
+lyrics: Singing for the landlord
+[section solo]
+bars: 16
+[section outro]
+bars: 4

@@ -1,0 +1,43 @@
+# dry creek dance: est 2:32
+id: s1358_dry_creek_dance
+title: Dry Creek Dance
+artist: a155_bobbi_sue_hargis
+year: 1984
+genre: country
+mood: upbeat, hopeful
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: love, friends, small_town
+vocal: f
+source: library
+bpm: 126
+style: 1980s country pop, polished electric guitars, gentle synth pad, big drums, sassy female vocal, 1980s country pop dance feel, bouncy bass, synth pad, bright female vocal
+seed: 28496
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Friday night and the fiddle's tuned
+lyrics: Streamers hanging from the barn at noon
+lyrics: I borrowed boots a size too tall
+lyrics: But I'm gonna dance in them anyway, y'all
+[section chorus]
+bars: 8
+lyrics: Meet me at the dry creek dance
+lyrics: Where the whole town takes a chance
+lyrics: Spin me round till the stars come out
+lyrics: That's what a Friday's all about
+[section verse2 < verse]
+lyrics: Mister Hoyt calls out the steps
+lyrics: The old folks show us all their pep
+lyrics: A little girl stands on her daddy's shoes
+lyrics: And nobody's got a thing to lose
+[section solo]
+bars: 32
+[section outro]
+bars: 4

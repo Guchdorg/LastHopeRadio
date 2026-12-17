@@ -1,0 +1,50 @@
+# hog-killing weather: batch B10
+id: s1509_hog_killing_weather
+title: Hog-Killing Weather
+artist: a116_the_bell_creek_boys
+year: 1962
+genre: bluegrass
+mood: upbeat, defiant
+energy: 4
+tod: morning
+weather: cold
+season: winter
+phase: any
+themes: family, work, home
+vocal: group
+source: library
+bpm: 130
+style: traditional bluegrass, fast banjo, mandolin, fiddle, upright bass, high lonesome harmony vocals, brisk and cheerful
+seed: 65067
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:05
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: First hard freeze is on the ground
+lyrics: Neighbors gather round the fire
+lyrics: Kettle's hot and knives are sharp
+lyrics: Granddad calls the chore
+[section chorus]
+bars: 8
+lyrics: Hog-killing weather
+lyrics: Cold and clear and bright
+lyrics: Hog-killing weather
+lyrics: Work till supper light
+[section verse2 < verse]
+lyrics: Women stir the lard and salt
+lyrics: Kids haul wood from the pile
+lyrics: Sausage sizzles in the pan
+lyrics: Everybody's got a smile
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Winter's coming, don't you know
+lyrics: Pantry's got to last
+lyrics: So we work and share the load
+lyrics: And sing it fast
+[section outro]
+bars: 8

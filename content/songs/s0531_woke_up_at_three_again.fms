@@ -1,0 +1,45 @@
+# woke up at three again: est 2:58 (178s)
+id: s0531_woke_up_at_three_again
+title: Woke Up at Three Again
+artist: a107_big_eddie_moss
+year: 1964
+genre: blues
+mood: melancholy, wry
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, loss, humor
+vocal: m
+source: library
+bpm: 78
+style: delta blues, slide guitar, stomping foot percussion, harmonica, deep gravelly male vocal, slow twelve-bar groove, 1960s
+seed: 49933
+form: intro verse verse2 verse3 solo verse4 outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 4
+lyrics: Woke up at three o'clock, woke up at three again
+lyrics: Same old ghost in the room, he's an old and dear friend
+[section verse2]
+bars: 6
+lyrics: Got a hound dog on the floor, he don't move a bone
+lyrics: Got a hound dog on the floor, he don't move a bone
+lyrics: I'm the only one awake in this whole lonesome zone
+[section verse3]
+bars: 6
+lyrics: Tried warm milk and whiskey, tried a little prayer
+lyrics: Tried warm milk and whiskey, tried a little prayer
+lyrics: Sleep, she took a train, left me standing there
+[section solo]
+bars: 28
+[section verse4]
+bars: 6
+lyrics: When the roosters start to crow I'll finally close my eyes
+lyrics: When the roosters start to crow I'll finally close my eyes
+lyrics: That's the way it goes, that's the way the whole thing lies
+[section outro]
+bars: 4

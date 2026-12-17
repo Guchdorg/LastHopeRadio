@@ -1,0 +1,48 @@
+# thirteen cents and a train whistle: batch B03
+id: s1216_thirteen_cents_and_a_train_whistle
+title: Thirteen Cents and a Train Whistle
+artist: a195_blind_henry_tolbert
+year: 1960
+genre: blues
+mood: melancholy, tender
+energy: 2
+tod: evening
+weather: hot
+season: summer
+phase: any
+themes: road, loss
+vocal: m
+bpm: 76
+style: 1950s acoustic delta blues, slide guitar, stomping foot, gravelly male vocal, crackling old recording, slow and haunting
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:56
+source: library
+seed: 42016
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Thirteen cents in my overall pocket
+lyrics: Train whistle's calling my name
+lyrics: Sun's going down on the cotton field
+lyrics: Ain't nothing here but the same
+[section chorus]
+bars: 8
+lyrics: Thirteen cents and a train whistle
+lyrics: That's all I got to my name
+lyrics: Thirteen cents and a train whistle
+lyrics: Don't ask me to explain
+[section verse2 < verse]
+lyrics: Left my sweetheart sleeping at the station
+lyrics: Left a note in a coffee tin
+lyrics: Told her I'd be back when the harvest was done
+lyrics: But I never did, I never did
+[section bridge]
+bars: 8
+lyrics: Now I'm a long way from the Mississippi shore
+lyrics: Playing on a street I don't know
+lyrics: Thirteen cents and a train whistle
+lyrics: Everywhere I go
+[section outro]
+bars: 4

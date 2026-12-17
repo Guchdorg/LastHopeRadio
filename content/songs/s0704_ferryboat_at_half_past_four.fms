@@ -1,0 +1,51 @@
+# ferryboat at half past four: batch T
+id: s0704_ferryboat_at_half_past_four
+title: Ferryboat at Half Past Four
+artist: a123_hickory_bend_string_band
+year: 1988
+genre: bluegrass
+mood: peaceful, hopeful
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: river, work, road
+vocal: group
+bpm: 112
+seed: 70050
+source: library
+style: old-time string band, clawhammer banjo, fiddle, guitar, stomping feet, group vocals, late 1980s, easy rolling mid-tempo
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:51
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Whistle at the landing on the Kentucky side
+lyrics: Ferryboat's loading for the evening ride
+lyrics: Typists and welders and a grocer with his hat
+lyrics: Standing in the bow as the river rolls flat
+[section chorus]
+bars: 8
+lyrics: Ferryboat at half past four, carry us across
+lyrics: Ferryboat at half past four, take us to the shore
+lyrics: Water's gold and the day's near done
+lyrics: Ferryboat at half past four, one by one
+[section verse2]
+bars: 8
+lyrics: Captain's got a coffee and a thumb on the wheel
+lyrics: Deckhand with a rope and a ten-cent meal
+lyrics: Birds on the rail and the barge goes by
+lyrics: Ferryboat at half past four, the sky
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: Gangplank's dropping on the Indiana side
+lyrics: Everybody's walking with a long, easy stride
+lyrics: See you in the morning with the sunrise in the stern
+lyrics: Ferryboat's turning, and the river turns
+[section outro]
+bars: 8

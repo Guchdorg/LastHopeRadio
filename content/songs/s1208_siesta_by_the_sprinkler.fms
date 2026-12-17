@@ -1,0 +1,50 @@
+# siesta by the sprinkler: batch B03
+id: s1208_siesta_by_the_sprinkler
+title: Siesta by the Sprinkler
+artist: a182_pleasure_cruise
+year: 1988
+genre: pop80s
+mood: peaceful, upbeat
+energy: 3
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: home, humor
+vocal: group
+bpm: 112
+style: late 80s latin-tinged synth pop, congas, shimmering synth, funky bass, breezy group vocal, easy sunny groove
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 3:00
+source: library
+seed: 94731
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Lawn chair sinking in the clover and the heat
+lyrics: Hose on a timer, tick-tick-tick
+lyrics: Neighbor's radio is playing something sweet
+lyrics: Cold lemonade, ice cubes click
+[section chorus]
+bars: 8
+lyrics: Siesta by the sprinkler, close your eyes
+lyrics: Siesta by the sprinkler, clear blue skies
+lyrics: Everyone's asleep and the day's gone slow
+lyrics: Siesta by the sprinkler, let it flow
+[section verse2 < verse]
+lyrics: Dog is on his side like a rug on the grass
+lyrics: Cat's on the fence, thinking deep
+lyrics: Fan in the window is turning slow circles
+lyrics: Everything's easy, everything's cheap
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Wake me up at five when the shadows get long
+lyrics: Wake me up for the barbecue song
+lyrics: Until then I'm floating on a cloud of cut grass
+lyrics: Let the sprinkler sing, let the hours pass
+[section outro]
+bars: 4

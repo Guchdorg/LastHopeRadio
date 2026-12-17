@@ -1,0 +1,50 @@
+# weather radio said maybe: batch B14
+id: s1647_weather_radio_said_maybe
+title: Weather Radio Said Maybe
+artist: a006_callie_marsh
+year: 1984
+genre: country
+mood: tender, wry
+energy: 2
+tod: day
+weather: rain
+season: spring
+phase: any
+themes: love, rain, home
+vocal: f
+source: library
+bpm: 90
+style: 1980s smooth country pop, sweet clear female vocal, acoustic guitar, pedal steel, gentle strings, soft brushed drums
+seed: 71265
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:01
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Weather radio said maybe
+lyrics: Clouds over the county line
+lyrics: I hung the wash out anyway
+lyrics: On a thin and hopeful line
+[section chorus]
+bars: 8
+lyrics: Maybe rain and maybe sun
+lyrics: Maybe you'll come home by one
+lyrics: Weather radio said maybe
+lyrics: And maybe's good enough for me
+[section verse2 < verse]
+lyrics: Dry creek bed behind the shed
+lyrics: Cracked like an old plate
+lyrics: Every cloud that rolls on by
+lyrics: I let myself wait
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Then the first drop hit the tin
+lyrics: And the second hit the glass
+lyrics: I ran to bring the laundry in
+lyrics: And laughed as I ran past
+[section outro]
+bars: 8

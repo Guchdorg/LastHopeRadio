@@ -1,0 +1,47 @@
+# yellow window: est 2:54 (174s)
+id: s0064_yellow_window
+title: Yellow Window
+artist: a101_maggie_delaney
+year: 1988
+genre: heartland_rock
+mood: tender, hopeful
+energy: 3
+tod: night, evening
+weather: any
+season: any
+phase: any
+themes: home, family, night
+vocal: f
+source: library
+bpm: 88
+style: female-led heartland rock, driving electric guitar, piano, steady drums, strong clear female vocal, warm and rising, mid-tempo, late 1980s production
+seed: 4304
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+
+[section verse]
+bars: 8
+lyrics: I always leave the kitchen light on when I go out
+lyrics: Yellow on the linoleum, I never have a doubt
+lyrics: Not that anybody's looking from the road
+lyrics: But it's for the one who's coming with a heavy load
+[section verse2 < verse]
+lyrics: My sister left at midnight with a duffel and a dream
+lyrics: Said she'd write when she was settled, we'll see
+lyrics: So I'm washing up the dishes with the little window bright
+lyrics: Just in case she's looking for a home tonight
+[section chorus]
+bars: 8
+lyrics: Yellow window, leave it low
+lyrics: Yellow window for the ones who go
+lyrics: Wherever you wander, whatever you do
+lyrics: The yellow window's lit, and it's lit for you
+[section bridge]
+bars: 8
+lyrics: Someone's gonna see it, and they'll know
+lyrics: There's a place to land, there's a place to go
+[section intro]
+bars: 4
+[section solo]
+bars: 8
+[section outro]
+bars: 4

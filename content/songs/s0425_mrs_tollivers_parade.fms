@@ -1,0 +1,50 @@
+# mrs. tolliver's parade: batch N song
+# est 3:08
+id: s0425_mrs_tollivers_parade
+title: Mrs. Tolliver's Parade
+artist: a058_margaret_quill
+year: 1970
+genre: folk
+mood: tender, wry
+energy: 2
+tod: morning, day
+weather: any
+season: any
+phase: any
+themes: humor, small_town, memory
+vocal: f
+source: library
+bpm: 88
+meter: 3
+style: gentle folk waltz, fingerpicked acoustic guitar, soft fiddle, light upright bass, clear tender female vocal, 1960s coffeehouse feel
+seed: 42517
+form: intro verse chorus verse2 chorus verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 20
+lyrics: Every Fourth of July at the stroke of ten
+lyrics: Mrs. Tolliver marches down our street again
+lyrics: she's got a baton and a hat with a plume
+lyrics: and a kazoo that fills the whole room
+[section chorus]
+bars: 8
+lyrics: Oh, let her march, let her march
+lyrics: with her flag and her fine little drum
+lyrics: there's nobody following her down the road
+lyrics: but we all know that she'll never be done
+[section verse2]
+bars: 20
+lyrics: She taught third grade in the school at the square
+lyrics: for forty-one years, and she taught us to care
+lyrics: and the band that she led had a hundred kids strong
+lyrics: now it's only her and a ragged old song
+[section verse3]
+bars: 20
+lyrics: So we stand on the curb with our paper flags, too
+lyrics: and we clap, and we wave, and we whistle for you
+lyrics: and one by one, the kids fall in line
+lyrics: and by the square, it's a parade of all of us
+[section outro]
+bars: 4

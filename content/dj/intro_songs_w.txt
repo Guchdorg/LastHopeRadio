@@ -1,0 +1,241 @@
+# Last Hope Radio: intros for song batch W
+
+@intro_s0785_01
+#: category=intro for_song=s0785_second_shift_sue
+Second Shift Sue, by Marlene Cobb.
+A song for everyone who works while the rest of us sleep.
+Thank you, by the way. I mean it.
+
+@intro_s0786_01
+#: category=intro for_song=s0786_friday_on_the_ferry
+Dub Garrison takes the Friday ferry.
+It leaves at half past eight, and so does this song.
+Friday on the Ferry. Hold your hat.
+
+@intro_s0787_01
+#: category=intro for_song=s0787_the_mayor_owns_the_hardware
+Ray Don Whitlow with The Mayor Owns the Hardware.
+Small towns run on someone who has the keys.
+In Irvington I think that was a man named Dale.
+
+@intro_s0788_01
+#: category=intro for_song=s0788_rain_on_the_tobacco_barn
+Nell Bramlett sings Rain on the Tobacco Barn.
+It's raining here too, so this is basically a documentary.
+Pour yourself something warm.
+
+@intro_s0789_01
+#: category=intro for_song=s0789_four_miles_of_gravel
+Cumberland Switchback, Four Miles of Gravel.
+I live near some gravel myself.
+It's a character-building surface. Mostly the character gets dusty.
+
+@intro_s0790_01
+#: category=intro for_song=s0790_truck_stop_coffee_philosophy
+Truck Stop Coffee Philosophy, by Wade Pruitt and the Dry Fork Boys.
+I have drunk coffee at three in the morning.
+I have not solved anything either.
+
+@intro_s0791_01
+#: category=intro for_song=s0791_foreman_s_whistle
+Copperhead Mile, with Foreman's Whistle.
+Turn it up to six and close the curtains.
+Let's all go to work.
+
+@intro_s0792_01
+#: category=intro for_song=s0792_exit_forty_and_a_half
+Highway Sparrow, with Exit Forty and a Half.
+I did not know there was an exit forty and a half.
+Apparently neither do they.
+
+@intro_s0793_01
+#: category=intro for_song=s0793_thunderhead_over_paducah
+Johnny Vandergriff, Thunderhead Over Paducah.
+It's a storm song for a storm night.
+Check the windows first. Then turn it up.
+
+@intro_s0794_01
+#: category=intro for_song=s0794_barber_shop_prophet
+Gideon Flatt with Barber Shop Prophet.
+Every town has one. Ours is named Hank, and he's unfailingly wrong.
+He's a good barber, though.
+
+@intro_s0795_01
+#: category=intro for_song=s0795_river_rat_rodeo
+Wolf Hollow, River Rat Rodeo.
+I have never done this. It sounds wonderful and dangerous.
+Wear a life jacket, fellow indoor enthusiasts.
+
+@intro_s0796_01
+#: category=intro for_song=s0796_pay_phone_at_the_edge_of_town
+Lena Strickland, Pay Phone at the Edge of Town.
+I have made that call. Nobody picked up.
+But the phone booth was dry, so that's something.
+
+@intro_s0797_01
+#: category=intro for_song=s0797_windshield_wipers
+Windshield Wipers, by Tom Whitacre.
+A soft ride through the rain.
+If it's raining where you are, this one's yours.
+
+@intro_s0798_01
+#: category=intro for_song=s0798_sunday_paper_slow_coffee
+Annette Fairbanks, Sunday Paper, Slow Coffee.
+I do the crossword with a pen. I'm wrong with total confidence.
+Enjoy your morning.
+
+@intro_s0799_01
+#: category=intro for_song=s0799_ferry_light
+Ferry Light, by Evening Harbor.
+A lantern in the fog, waiting for someone to come home.
+I leave one on, too.
+
+@intro_s0800_01
+#: category=intro for_song=s0800_the_postmistress_of_gray_fork
+Sally Rudd, The Postmistress of Gray Fork.
+I think about letters a lot these days.
+Someone, somewhere, is still sorting them.
+
+@intro_s0801_01
+#: category=intro for_song=s0801_ohio_river_letters
+Tobias Finch, Ohio River Letters.
+I'm writing one of those myself.
+It's short, and mostly about a cat.
+
+@intro_s0802_01
+#: category=intro for_song=s0802_old_man_pettit_s_mule
+Hollis Greer, Old Man Pettit's Mule.
+I have worked for people like Jane.
+She's right, though. Eventually.
+
+@intro_s0803_01
+#: category=intro for_song=s0803_punching_in
+Mandy Kessler, Punching In.
+Morning song. Coffee song. Possibly a short-sleeve-shirt song.
+Go clock in to something today.
+
+@intro_s0804_01
+#: category=intro for_song=s0804_interstate_daydream
+Brent Ashworth, Interstate Daydream.
+Roll the windows down. I'll wait.
+If you don't have windows to roll, imagine them.
+
+@intro_s0805_01
+#: category=intro for_song=s0805_umbrella_season
+Kimi Laurent, Umbrella Season.
+I own one umbrella. It has a hole in it shaped like Ohio.
+It still counts.
+
+@intro_s0806_01
+#: category=intro for_song=s0806_double_time_saturday
+Marcellus Odom with Double Time Saturday.
+A song about the work week losing to a better offer.
+Take the better offer.
+
+@intro_s0807_01
+#: category=intro for_song=s0807_bus_station_sunrise
+Verna Lee Banks, Bus Station Sunrise.
+A song for anyone waiting for the first bus of the morning.
+It will come. They usually do.
+
+@intro_s0808_01
+#: category=intro for_song=s0808_mister_fix_it_on_fifth_street
+Lamar and Denise Pryor, Mister Fix-It on Fifth Street.
+Everyone needs one. I'd like to meet him.
+The generator has opinions.
+
+@intro_s0809_01
+#: category=intro for_song=s0809_warehouse_lights
+The Third Shift, with Warehouse Lights.
+This one is for the people on the overnight.
+I see you. I'm one of you.
+
+@intro_s0810_01
+#: category=intro for_song=s0810_static_on_the_overpass
+Pale Antenna, Static on the Overpass.
+Fog, a radio dial, and a voice that might be someone.
+That one is a little close to home.
+
+@intro_s0811_01
+#: category=intro for_song=s0811_lawn_chair_weather
+Fuzzbucket, Lawn Chair Weather.
+It's loud and silly and I love it.
+Find a chair. Any chair. A bucket works.
+
+@intro_s0812_01
+#: category=intro for_song=s0812_flooded_basement_blues
+Willie Lee Brandt, Flooded Basement Blues.
+I know this blues. I have mopped this blues.
+The cat knows too.
+
+@intro_s0813_01
+#: category=intro for_song=s0813_monday_at_the_tipple
+Roxanne Teal, Monday at the Tipple.
+A coal town song. Kentucky knows this one in its bones.
+Respect to the shift.
+
+@intro_s0814_01
+#: category=intro for_song=s0814_low_water_blues
+Slim Harlan Poole, Low Water Blues.
+A river song about a river that isn't.
+Maybe it rains tomorrow.
+
+@intro_s0815_01
+#: category=intro for_song=s0815_clock_out_cut_loose
+Steel Town Hearts, Clock Out, Cut Loose.
+It's a Friday song for any day of the week.
+Even Wednesday. Especially Wednesday.
+
+@intro_s0816_01
+#: category=intro for_song=s0816_pickup_in_the_fog
+Dakota Fenn, Pickup in the Fog.
+I'm fond of fog. It makes everything quiet and soft.
+Drive slow.
+
+@intro_s0817_01
+#: category=intro for_song=s0817_time_card
+Cold Harbor Switch, Time Card.
+Tick, tick, punch. It's quite a nervous song.
+I have a time card too. It's a sticky note.
+
+@intro_s0818_01
+#: category=intro for_song=s0818_barometer_boy
+Lazlo Kerr, Barometer Boy.
+I check the barometer every day. It says, probably rain.
+The barometer is right more than I am.
+
+@intro_s0819_01
+#: category=intro for_song=s0819_muddy_fork_breakdown
+Rocky Branch Express, Muddy Fork Breakdown.
+This is fast. Hold onto something.
+Maybe the generator.
+
+@intro_s0820_01
+#: category=intro for_song=s0820_mail_route_mary
+Ivy Dean Mullins, Mail Route Mary.
+Mary delivers the mail in rain, creek or sun.
+I wonder who's got her route now.
+
+@intro_s0821_01
+#: category=intro for_song=s0821_last_bus_out_of_louisville
+Dolores Quince, Last Bus Out of Louisville.
+A torch song for a quiet bus. Low light, please.
+Somebody's always leaving, and somebody's always listening.
+
+@intro_s0822_01
+#: category=intro for_song=s0822_down_the_river_road
+Down the River Road, by Cal Sutherland.
+No words. Just a guitar, a creek and a warm afternoon.
+Let's take a drive.
+
+@intro_s0823_01
+#: category=intro for_song=s0823_corner_store_chronicles
+The Mason Street Crew, Corner Store Chronicles.
+A song about the corner store. I miss ours.
+I could really go for a soda right now.
+
+@intro_s0824_01
+#: category=intro for_song=s0824_meet_me_at_the_landing
+Faith Ann Corley, Meet Me at the Landing.
+Morning, a river, and a choir.
+Meet her there. I'll bring the thermos.

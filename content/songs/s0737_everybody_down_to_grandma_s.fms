@@ -1,0 +1,48 @@
+id: s0737_everybody_down_to_grandma_s
+title: Everybody Down to Grandma's
+artist: a082_sweet_harbor_revue
+year: 1979
+genre: soul_rnb
+mood: upbeat, hopeful
+energy: 5
+tod: day
+weather: any
+season: summer
+phase: any
+themes: family, home
+vocal: group
+bpm: 118
+style: disco-tinged soul, strings, congas, bouncy bass, joyful group vocals with handclaps, late 70s dance floor, bright and warm
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:59
+source: library
+seed: 81797
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Pack the station wagon, grab the pie
+lyrics: count the cousins twice, say goodbye
+lyrics: Grandma's got a screen door, slamming loud
+lyrics: porch ten feet wide, with a Sunday crowd
+lyrics: she'll hug you till your feet leave the floor
+lyrics: then fill your plate and ask for more
+[section chorus]
+bars: 12
+lyrics: Everybody down to Grandma's, hey, hey
+lyrics: everybody down to Grandma's, come and play
+lyrics: bring your appetite and your Sunday shoes
+lyrics: everybody down to Grandma's today
+[section verse2 < verse]
+lyrics: Uncle Ray's got a record he's gotta spin
+lyrics: the kids in the yard with a hose and a grin
+lyrics: Auntie's casserole sits untouched
+lyrics: but she's proud, and she tells us how much
+lyrics: the sun goes down on the gravel drive
+lyrics: and everybody's here, and we're alive
+[section solo]
+bars: 12
+[section outro]
+bars: 8
+

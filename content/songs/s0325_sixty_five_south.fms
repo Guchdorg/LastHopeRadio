@@ -1,0 +1,51 @@
+# sixty-five south: batch L
+# est 2:52 (172s, 96 bars)
+id: s0325_sixty_five_south
+title: Sixty-Five South
+artist: a031_stonecutter
+year: 1976
+genre: classic_rock
+mood: upbeat, defiant
+energy: 5
+tod: day, evening
+weather: clear
+season: summer
+phase: any
+themes: road, freedom, work
+vocal: m
+source: library
+bpm: 134
+style: heavy boogie rock, thick guitar riffs, rolling bass, loud drums, gritty male vocal, driving highway shuffle, 1970s production
+seed: 5418
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 16
+[section verse]
+bars: 8
+lyrics: Punched out at the foundry with the sun still on my back
+lyrics: Pay stub in my pocket and a quarter tank of gas
+lyrics: Mama said don't leave, but the wheels are on the track
+lyrics: Got a hundred miles of daylight and I'm burning it fast
+[section chorus]
+bars: 8
+lyrics: Sixty-five south, hammer down, don't look back
+lyrics: Sixty-five south, with the moon on the hood
+lyrics: A radio that's screaming and a mile of black
+lyrics: Sixty-five south, and I'm leaving like I should
+[section verse2]
+bars: 8
+lyrics: Billboards for the cave tours, billboards for the fudge
+lyrics: A state trooper by the bridge with a doughnut in his hand
+lyrics: Truck stop in Horse Cave where the waitresses don't judge
+lyrics: And the jukebox plays a boogie for a working man
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: Every mile marker's a promise that I made
+lyrics: Every exit is a girl I never knew
+lyrics: Got the glass rolled down, and the engine's got a roar
+lyrics: And there's nothing back in Kentucky I'd go back to
+[section outro]
+bars: 16

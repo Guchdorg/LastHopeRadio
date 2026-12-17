@@ -1,0 +1,47 @@
+# borrowed tuxedo: est 3:01
+id: s0282_borrowed_tuxedo
+title: Borrowed Tuxedo
+artist: a036_cobalt_mercy
+year: 1985
+genre: classic_rock
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: love, humor, friends
+vocal: m
+source: library
+bpm: 132
+style: hard rock, twin guitar harmonies, pounding drums, high soaring male vocal, mid 1980s classic rock, chiming guitars, punchy drums, shouted gang vocals, bright energetic male lead, fun and fast
+seed: 10545
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: The sleeves are two inches too long on my arms
+lyrics: My best man lost the ring, but he's got the charm
+lyrics: The preacher's got a cold and my cousin's got the hiccups
+lyrics: And I'm sweating through my collar in the church vestibule
+[section chorus]
+bars: 8
+lyrics: Borrowed tuxedo, borrowed shoes
+lyrics: Nothing in my pockets but the nerves I use
+lyrics: Borrowed tuxedo, borrowed time
+lyrics: But the girl at the end of the aisle is mine
+[section verse2 < verse]
+lyrics: The organ starts to play and the big doors swing wide
+lyrics: Everybody stands up, and I forget to breathe inside
+lyrics: She's coming down the aisle in her grandmother's lace
+lyrics: And I can't tell the sweat from the tears on my face
+[section bridge]
+bars: 8
+lyrics: I do, I do, I do, I do
+lyrics: And I'll bring the suit back Tuesday, too
+[section intro]
+bars: 8
+[section solo]
+bars: 36
+[section outro]
+bars: 8

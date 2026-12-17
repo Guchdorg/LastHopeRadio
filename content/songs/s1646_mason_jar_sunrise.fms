@@ -1,0 +1,50 @@
+# mason jar sunrise: batch B14
+id: s1646_mason_jar_sunrise
+title: Mason Jar Sunrise
+artist: a215_ginny_lou_hatcher
+year: 1992
+genre: country
+mood: hopeful, peaceful
+energy: 3
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: home, family, work
+vocal: f
+source: library
+bpm: 100
+style: early 1990s neo-traditional country, fiddle, pedal steel, acoustic guitar, upright bass, clear twangy female vocal, warm mid-tempo
+seed: 71212
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mama's up before the birds
+lyrics: Boiling lids in the pot
+lyrics: Tomatoes lined along the sill
+lyrics: Red as they ever got
+[section chorus]
+bars: 8
+lyrics: Mason jar sunrise, gold on the glass
+lyrics: Tomorrow's winter sealed up fast
+lyrics: Mason jar sunrise, hear them ping
+lyrics: Every little lid is a song to sing
+[section verse2 < verse]
+lyrics: Daddy hauls the bushel in
+lyrics: Sweat across his brow
+lyrics: My sister counts the quarts by name
+lyrics: We'll be full by the first cow
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Nothing here is wasted
+lyrics: Not a seed, not a peel
+lyrics: We put the summer in a jar
+lyrics: And we call that a meal
+[section outro]
+bars: 8

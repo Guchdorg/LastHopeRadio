@@ -1,0 +1,49 @@
+# gravel truck boogie: batch B11
+id: s1525_gravel_truck_boogie
+title: Gravel Truck Boogie
+artist: a031_stonecutter
+year: 1977
+genre: classic_rock
+mood: defiant, upbeat
+energy: 5
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: work, road, freedom
+vocal: group
+bpm: 138
+style: heavy boogie rock, thick guitar riffs, rolling bass, loud drums, 1970s, hard shuffle groove
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:47
+source: library
+seed: 71825
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Loaded up at the quarry gate
+lyrics: Foot to the floor, I'm running late
+lyrics: Dust in my teeth, chain on the hitch
+lyrics: Rolling out like a bumblebee itch
+[section chorus]
+bars: 8
+lyrics: Gravel truck boogie, rock and roll
+lyrics: Gravel truck boogie, shake my soul
+lyrics: Gears are grinding, engine's wild
+lyrics: Gravel truck boogie, all day long
+[section verse2 < verse]
+lyrics: Dump at the site by half past noon
+lyrics: Radio blasting a loud tune
+lyrics: Sweat runs down and the horn blows twice
+lyrics: Boss says hurry, I say hold tight
+[section verse3 < verse]
+lyrics: Pay's not much but the ride is free
+lyrics: Eighteen wheels and a mind like me
+lyrics: Lunch is a sandwich on the dash
+lyrics: Back to the pit in a dust cloud
+[section solo]
+bars: 40
+[section outro]
+bars: 4

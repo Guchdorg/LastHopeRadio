@@ -1,0 +1,49 @@
+# your grandfather's whistle: est 3:23
+id: s0242_your_grandfathers_whistle
+title: Your Grandfather's Whistle
+artist: a052_claire_dunmore
+year: 1979
+genre: soft_rock
+mood: tender, peaceful
+energy: 1
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: family, memory
+vocal: f
+bpm: 66
+seed: 32202
+source: library
+style: tender soft rock ballad, piano, gentle strings, light drums, intimate female vocal, late 1970s, slow and hushed
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:23
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Your grandfather whistled when he walked, one note, then two
+lyrics: A little tune that wandered and never really knew
+lyrics: Where it was going, but it always found the way
+lyrics: You could hear him from the road at the end of the day
+[section chorus]
+bars: 8
+lyrics: I caught myself whistling in the hallway today
+lyrics: Your grandfather's tune in my mouth, and it won't go away
+lyrics: It's the only thing he left me that I never had to keep
+lyrics: It just rises up in me when I'm half asleep
+[section verse2]
+bars: 8
+lyrics: You were just a baby when he sat you on his knee
+lyrics: And he whistled you a lullaby, and you looked up at me
+lyrics: You don't remember him, and that's a thing I understand
+lyrics: The tune is in your breathing, the rhythm's in your hand
+[section bridge]
+bars: 8
+lyrics: I'll teach it to you someday when you're old enough to learn
+lyrics: When the world gets loud and you've lost your way
+lyrics: You'll purse your lips, and a strange old song will come
+lyrics: And somewhere he'll be listening, with his hat tipped to you
+[section outro]
+bars: 4

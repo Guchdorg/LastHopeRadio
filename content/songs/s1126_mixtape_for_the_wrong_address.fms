@@ -1,0 +1,50 @@
+# mixtape for the wrong address: est 2:55
+id: s1126_mixtape_for_the_wrong_address
+title: Mixtape for the Wrong Address
+artist: a190_bourbon_static
+year: 1991
+genre: alt_rock
+mood: melancholy, wry
+energy: 3
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: love, memory, night
+vocal: group
+source: library
+bpm: 104
+style: college-radio alt rock, chiming guitars, driving bass, melancholy male vocal, reverb-drenched, college-radio alt rock, chiming reverb guitars, driving bass, melancholy male vocal, early 90s dreamy lo-fi
+seed: 26571
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Twenty-two songs and a hand-drawn cover
+lyrics: Mailed it to a girl who was never my lover
+lyrics: Wrote her name on the case in pen
+lyrics: Wrong street number, and then again
+[section chorus]
+bars: 8
+lyrics: It came back stamped return to sender
+lyrics: Mixtape for the wrong address
+lyrics: Every song was a small surrender
+lyrics: Mixtape for the wrong address
+[section verse2 < verse]
+lyrics: Side A is the one I hoped she'd play
+lyrics: Side B is the one that I'd take away
+lyrics: I rewind it in the car at night
+lyrics: The tape is stretched but the words are right
+[section bridge]
+bars: 8
+lyrics: Somewhere there's a porch light waiting for me
+lyrics: Somewhere there's a girl who'd turn it on, see
+lyrics: Till then I'll play the stretched out tape
+lyrics: And hope someone else hears it, and escape
+[section solo]
+bars: 20
+[section outro]
+bars: 4

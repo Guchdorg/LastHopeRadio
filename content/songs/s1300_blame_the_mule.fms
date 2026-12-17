@@ -1,0 +1,50 @@
+# blame the mule: batch B05
+id: s1300_blame_the_mule
+title: Blame the Mule
+artist: a198_lightnin_cleve_harbison
+year: 1979
+genre: blues
+mood: upbeat, wry
+energy: 4
+tod: morning
+weather: any
+season: spring
+phase: any
+themes: humor, work, small_town
+vocal: m
+source: library
+bpm: 120
+style: fiery fast blues, fast electric guitar, slapping bass, crisp drums, raspy male vocal, boogie shuffle, humorous 1970s
+seed: 71158
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:56
+
+[section verse]
+bars: 8
+lyrics: Six a.m., no clock to ring
+lyrics: Sun is on my nose
+lyrics: Mule's got a grin and a guilty look
+lyrics: Standing in my clothes
+[section chorus]
+bars: 8
+lyrics: Blame the mule, blame the mule
+lyrics: Now I'm late again
+lyrics: Blame the mule, blame the mule
+lyrics: Tell the boss amen
+[section verse2 < verse]
+lyrics: Gears across the barn floor
+lyrics: Springs are in the hay
+lyrics: Boss man says a mule's no reason
+lyrics: I say it is today
+[section bridge]
+bars: 8
+lyrics: Don't look at me that way
+lyrics: It was the mule, I say
+lyrics: Coffee's cold, the shirt is torn
+lyrics: Blame the mule since I was born
+[section intro]
+bars: 4
+[section solo]
+bars: 24
+[section outro]
+bars: 4

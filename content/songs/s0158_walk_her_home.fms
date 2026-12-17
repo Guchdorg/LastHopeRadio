@@ -1,0 +1,43 @@
+# walk her home: est 3:12
+id: s0158_walk_her_home
+title: Walk Her Home
+artist: a086_deacon_rhodes
+year: 1961
+genre: soul_rnb
+mood: tender, upbeat
+energy: 3
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: love, small_town
+vocal: m
+source: library
+bpm: 100
+style: 1960s early soul, warm saxophone, doo-wop backing vocals, simple shuffle drums, upright bass, pleading sweet male vocal, vintage mono feel
+seed: 15813
+form: intro verse chorus verse2 chorus sax chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: The dance is over and the band's packing up
+lyrics: fall leaves are blowing past the old sock hop
+lyrics: she's standing by the gym with her coat held tight
+lyrics: and I'm working up my nerve in the porch-lamp light
+[section verse2 < verse]
+lyrics: Seven blocks of sidewalk, every one a mile
+lyrics: she says her mama's waiting, but she gives a little smile
+lyrics: shoes scuffing on the gravel, hearts a-pounding loud
+lyrics: I've never been so happy, I've never felt so proud
+[section chorus]
+bars: 8
+lyrics: Oh, let me walk her home, walk her home
+lyrics: down the lane where the autumn winds roam
+lyrics: I won't say a thing, I'll just stay close by
+lyrics: let me walk her home, my oh my
+[section sax]
+bars: 16
+[section outro]
+bars: 8

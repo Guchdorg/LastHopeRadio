@@ -1,0 +1,47 @@
+# second chance saturday: est 3:02
+id: s0277_second_chance_saturday
+title: Second Chance Saturday
+artist: a017_faye_ledbetter_and_tom_oakes
+year: 1982
+genre: country
+mood: hopeful, wry
+energy: 3
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: love, hope
+vocal: duet
+source: library
+bpm: 100
+style: country duet ballad, acoustic guitar, piano, soft steel guitar, male and female harmony, early 1980s country duet, bright steady two-beat, steel guitar, piano, male and female trading lines then harmonizing, cheerful honky-tonk bounce
+seed: 10360
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: I said some things I had no right to say
+lyrics: And I said worse and threw your boots away
+lyrics: I found them in the yard by the old oak tree
+lyrics: I figured that was the end of you and me
+[section chorus]
+bars: 8
+lyrics: But it's Saturday, and I'm at your door
+lyrics: Asking for a second chance, and maybe one more
+lyrics: Saturday, and I left the door unlatched
+lyrics: Come on in, we're a perfect match
+[section verse2 < verse]
+lyrics: Six weeks of eating cereal for supper
+lyrics: Six weeks of nobody to call me a rascal
+lyrics: I learned the washer eats one sock a load
+lyrics: I learned the quiet isn't worth the road
+[section bridge]
+bars: 4
+lyrics: Nobody's perfect, but we're practiced at this
+lyrics: Start with an apology and finish with a kiss
+[section intro]
+bars: 4
+[section solo]
+bars: 24
+[section outro]
+bars: 4

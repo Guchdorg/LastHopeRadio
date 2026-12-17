@@ -1,0 +1,49 @@
+# cold coffee boulevard: batch B13
+id: s1631_cold_coffee_boulevard
+title: Cold Coffee Boulevard
+artist: a109_slim_harlan_poole
+year: 1963
+genre: blues
+mood: melancholy, wry
+energy: 2
+tod: night
+weather: any
+season: winter
+phase: any
+themes: night, loss, road
+vocal: m
+source: library
+bpm: 72
+style: early 1960s raw electric blues, twangy guitar, upright bass, harmonica, dry laconic male vocal, slow shuffle, smoky late-night
+seed: 41631
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:26
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Diner's got one light on
+lyrics: Counter's wiped and bare
+lyrics: Waitress turns the pot off
+lyrics: And I'm left just sitting there
+[section chorus]
+bars: 8
+lyrics: Cold coffee boulevard
+lyrics: Where the lonely boys all go
+lyrics: Cold coffee boulevard
+lyrics: Every cup's too low
+[section verse2 < verse]
+lyrics: My baby left on Tuesday
+lyrics: Took the good coat and the keys
+lyrics: Now I stir a bitter cup
+lyrics: And I'm down on bended knees
+[section solo]
+bars: 6
+[section verse3 < verse]
+lyrics: Well, the dawn comes up in grays
+lyrics: Over rooftops tall and thin
+lyrics: I'll pay my dime for the weary cup
+lyrics: And I'll start it all again
+[section outro]
+bars: 4

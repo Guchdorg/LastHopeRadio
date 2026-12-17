@@ -1,0 +1,57 @@
+# two jobs deep: batch O
+# est 2:42
+id: s0464_two_jobs_deep
+title: Two Jobs Deep
+artist: a041_marcus_kane_band
+year: 1984
+genre: classic_rock
+mood: defiant, upbeat
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, humor, family
+vocal: m
+source: library
+bpm: 112
+seed: 45411
+style: gritty rock and roll, honking saxophone, driving guitars, bar-room piano, hoarse male vocal, 1980s, fast shuffle, working-man anthem
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: Six to two I'm slinging steel, two to ten I'm pouring beer
+lyrics: Coffee's what I live on, and there's no time left for fear
+lyrics: My little girl is sleeping when I get home from the shift
+lyrics: So I leave a dollar by her bed, a little Friday gift
+
+[section chorus]
+bars: 8
+lyrics: I'm two jobs deep and I'm still going
+lyrics: Two jobs deep and the river's flowing
+lyrics: Burning the candle at both ends tonight
+lyrics: Two jobs deep and I'm gonna be all right
+
+[section verse2]
+bars: 8
+lyrics: Gonna save up for the day she wants a violin
+lyrics: Gonna fix the leaky roof and let the sunshine in
+lyrics: Ain't nobody gonna tell me I can't hold on
+lyrics: Another double, another dawn
+
+[section solo]
+bars: 12
+
+[section bridge]
+bars: 8
+lyrics: Sleep is for the rich
+lyrics: And the folks who've got it made
+lyrics: Me, I'll sleep on Sunday
+lyrics: When the bills are paid
+
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# silo shadow: est 2:56
+id: s0215_silo_shadow
+title: Silo Shadow
+artist: a104_corn_belt_revival
+year: 1986
+genre: heartland_rock
+mood: upbeat, hopeful
+energy: 4
+tod: day, evening
+weather: any
+season: fall
+phase: any
+themes: work, freedom, small_town
+vocal: group
+bpm: 120
+style: 1980s heartland rock, jangly guitars, roots-rock piano, thumping drums, shout-along group chorus, harvest-time energy, fiddle accents
+seed: 18432
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+source: library
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Harvest is on and the trucks line up
+lyrics: a mile of dust and a paper cup
+lyrics: the elevator man is in his glory
+lyrics: he's weighing every load and telling every story
+[section chorus]
+bars: 8
+lyrics: Stand in the silo shadow, the day is long
+lyrics: there's wheat in the air and there's wheat in the song
+lyrics: we haul it, we weigh it, we're proud, we're free
+lyrics: in the silo shadow, you and me
+[section verse2]
+bars: 8
+lyrics: Little Dan's on his dad's knee, helping drive the truck
+lyrics: he thinks he's in a race and he's pressing on the luck
+lyrics: the sun is going down on a field gone to gold
+lyrics: and there's more to haul than we'll ever hold
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: You can feel it in the ground, you can feel it in the air
+lyrics: the whole town's here and everybody's there
+lyrics: and there's a girl on the roof with a fiddle in her hand
+lyrics: and she's playing for the harvest of the land
+[section outro]
+bars: 8

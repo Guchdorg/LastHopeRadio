@@ -1,0 +1,49 @@
+# truck stop valentine: batch B13
+id: s1602_truck_stop_valentine
+title: Truck Stop Valentine
+artist: a160_shady_grove_gamblers
+year: 1986
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: any
+season: winter
+phase: any
+themes: love, humor, road
+vocal: group
+source: library
+bpm: 138
+style: 1980s honky-tonk country rock, boogie piano, twin guitars, driving shuffle drums, rough group vocals, barroom energy, fast and fun
+seed: 41602
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+# est 2:46
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: She poured my coffee at midnight
+lyrics: Wrote her number on my cup
+lyrics: Said it's heart-shaped, can't you tell
+lyrics: Then she topped me off again
+[section chorus]
+bars: 8
+lyrics: Truck stop Valentine
+lyrics: Pie and a candy heart
+lyrics: Truck stop Valentine
+lyrics: Love at the pump, you bet
+[section verse2 < verse]
+lyrics: Diesel smoke and cherry pie
+lyrics: Her name tag said Darlene
+lyrics: I tipped her twenty dollars
+lyrics: Cause she's the best I've seen
+[section solo]
+bars: 32
+[section verse3 < verse]
+lyrics: I've got three hundred miles to go
+lyrics: But I'm turning this rig round
+lyrics: I'll leave a rose on her counter
+lyrics: Before the sun comes up
+[section outro]
+bars: 4

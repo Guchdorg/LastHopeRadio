@@ -1,0 +1,48 @@
+# thunder over the quarry: batch V
+id: s0755_thunder_over_the_quarry
+title: Thunder Over the Quarry
+artist: a040_wolf_hollow
+year: 1987
+genre: classic_rock
+mood: tense, defiant
+energy: 5
+tod: evening
+weather: storm
+season: summer
+phase: any
+themes: nature, work
+vocal: group
+bpm: 146
+style: heavy rock, razor-sharp guitar riffs, bass-heavy rhythm, double-kick drums, powerful male vocal, late 80s, stormy and huge
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:38
+source: library
+seed: 82179
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Black cloud building on the limestone wall
+lyrics: Wind starts howling through the empty hall
+lyrics: Men with hard hats run for the trucks
+lyrics: Thunder over the quarry, tough luck
+[section chorus]
+bars: 8
+lyrics: Thunder over the quarry, let it roar
+lyrics: Thunder over the quarry, rock and more
+lyrics: Lightning split the sky like a hammer to stone
+lyrics: Thunder over the quarry, we're alone
+[section verse2 < verse]
+lyrics: Dust turns to mud and the engines groan
+lyrics: Standing in the open, we're hard as bone
+lyrics: Every blast we ever set couldn't match this sound
+lyrics: Thunder over the quarry, shakes the ground
+[section bridge]
+bars: 8
+lyrics: Oh, let it rain, let it rain
+lyrics: Wash away the stone and the pain
+[section solo]
+bars: 40
+[section outro]
+bars: 4

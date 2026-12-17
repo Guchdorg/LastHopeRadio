@@ -1,0 +1,50 @@
+# mountain mail: batch D song
+# est 3:00
+id: s0112_mountain_mail
+title: Mountain Mail
+artist: a057_eli_montrose
+year: 1976
+genre: folk
+mood: wry, upbeat
+energy: 3
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: road, humor, small_town
+vocal: m
+source: library
+bpm: 96
+style: singer-songwriter folk, steel-string guitar, harmonica, light fiddle, honest raspy male vocal, loping mid-tempo groove, 1970s
+seed: 4104
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mail comes up the mountain on a Tuesday if it's lucky
+lyrics: by a man named Walt in a truck that's mostly rust
+lyrics: he's delivered births and funerals
+lyrics: and seed catalogs and bills
+lyrics: and every piece of news you'd never trust
+[section chorus]
+bars: 8
+lyrics: Mountain mail, slow and sure
+lyrics: a letter at the bottom of the hill
+lyrics: mountain mail, knock at the door
+lyrics: it's a long way up, but it's coming still
+[section verse2]
+bars: 8
+lyrics: I got a card from my brother with a picture of the ocean
+lyrics: said he's doing fine and wishes I could see
+lyrics: I wrote him back a postcard of a cow in a snowbank
+lyrics: said the weather's much the same up here for me
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Walt says every envelope is somebody's heart in a sleeve
+lyrics: he'll never tell you what he's learned, but he'll wave
+[section outro]
+bars: 4

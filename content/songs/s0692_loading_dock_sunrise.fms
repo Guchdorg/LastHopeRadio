@@ -1,0 +1,49 @@
+# loading dock sunrise: batch T
+id: s0692_loading_dock_sunrise
+title: Loading Dock Sunrise
+artist: a092_hollow_cassette
+year: 1989
+genre: alt_rock
+mood: hopeful, wry
+energy: 2
+tod: morning
+weather: any
+season: any
+phase: any
+themes: work, hope, river
+vocal: group
+bpm: 118
+seed: 70038
+source: library
+style: college rock, jangly guitars, steady bass, clean drums, earnest male vocal, 1989 production, bright and hopeful
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:58
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Pallet jack's rolling in the cold of the dawn
+lyrics: Coffee in a thermos and my sleeves are drawn
+lyrics: Truck at bay six with the engine running slow
+lyrics: Somebody calls my name and I turn around to go
+[section chorus]
+bars: 8
+lyrics: Loading dock sunrise, pink on the steel
+lyrics: Loading dock sunrise, how good does it feel
+lyrics: Eight hours to go, but the sky's on fire
+lyrics: Loading dock sunrise lifting me higher
+[section verse2]
+bars: 8
+lyrics: Forklift beeping in a friendly kind of way
+lyrics: River barge is blowing at the end of the bay
+lyrics: Crew on the platform with their lunches in a line
+lyrics: Every one of us is doing fine
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: It won't last long, but it's mine
+lyrics: That little streak of gold on the cardboard line
+[section outro]
+bars: 8

@@ -1,0 +1,44 @@
+# husking bee in the loft: batch Y
+id: s0881_husking_bee_in_the_loft
+title: Husking Bee in the Loft
+artist: a065_opal_farnsworth
+year: 1963
+genre: folk
+mood: upbeat, peaceful
+energy: 2
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: friends, family, home
+vocal: f
+bpm: 92
+style: traditional ballads, solo autoharp, plain high female voice, no other instruments, early 1960s traditional folk, solo autoharp, plain high female voice, gentle and bright
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:57
+source: library
+seed: 82305
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Lanterns hung in the hayloft
+lyrics: Neighbors came from miles
+lyrics: Stacks of corn on the creaking boards
+lyrics: And everybody's smiles
+[section chorus]
+bars: 8
+lyrics: Husk and husk, a red ear found
+lyrics: Then you get a kiss all around
+lyrics: Husk and husk till the pile is down
+lyrics: Singing the old songs round
+[section verse2 < verse]
+lyrics: Mama's pie came out at ten
+lyrics: Fiddle tuned in the barn
+lyrics: Old and young in the golden light
+lyrics: Gave the evening its charm
+[section solo]
+bars: 20
+[section outro]
+bars: 4

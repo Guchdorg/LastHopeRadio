@@ -1,0 +1,49 @@
+# one stoplight: batch L
+# est 3:00 (180s, 60 bars)
+id: s0336_one_stoplight
+title: One Stoplight
+artist: a058_margaret_quill
+year: 1969
+genre: folk
+mood: melancholy, tender
+energy: 1
+tod: evening
+weather: any
+season: any
+phase: any
+themes: small_town, memory, home
+vocal: f
+source: library
+bpm: 80
+style: early folk revival, acoustic guitar, dulcimer, pure clear female soprano vocal, sparse and quiet, unhurried, 1960s
+seed: 6001
+form: intro verse chorus verse2 chorus verse3 chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: One stoplight in our town, and it blinks all night in red
+lyrics: The boys sit on the hardware steps and wait for it to change
+lyrics: Daddy says there's nothing here, Mama says there's bread
+lyrics: And I say there's a whole wide world, so far and strange
+[section chorus]
+bars: 8
+lyrics: One stoplight, one stoplight, red and yellow and green
+lyrics: The only thing in town the whole wide world might see
+lyrics: One stoplight, one stoplight, never cross it twice
+lyrics: I'm leaving on the morning bus, and it's goodbye
+[section verse2]
+bars: 8
+lyrics: Mrs. Pruitt waves at me from her garden on the hill
+lyrics: The preacher's boy is whittling a whistle for the fair
+lyrics: The old mill whistle sounds, and the whole town goes still
+lyrics: I'm folding up my summer dress and a picture of the square
+[section verse3]
+bars: 8
+lyrics: If I come back, I'll bring a story from far away
+lyrics: If I don't, then I'll remember where the road began
+lyrics: One stoplight, one stoplight, I will think of you
+lyrics: When the traffic's loud and many, and I'm lost in the view
+[section outro]
+bars: 4

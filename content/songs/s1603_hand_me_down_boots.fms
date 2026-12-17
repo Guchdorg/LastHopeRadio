@@ -1,0 +1,49 @@
+# hand-me-down boots: batch B13
+id: s1603_hand_me_down_boots
+title: Hand-Me-Down Boots
+artist: a213_dee_dee_calhoun
+year: 1992
+genre: country
+mood: upbeat, defiant
+energy: 4
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: work, family, humor
+vocal: f
+source: library
+bpm: 128
+style: early 1990s honky-tonk country, sassy uptempo, twangy telecaster, honky-tonk piano, fiddle, shuffle drums, sassy female vocal
+seed: 41603
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Size nine and a half on my feet
+lyrics: Scuffed up toe and a crooked heel
+lyrics: Sister wore them to the fair
+lyrics: Now I'm dancing in her steel
+[section chorus]
+bars: 8
+lyrics: Hand-me-down boots
+lyrics: Still know how to kick
+lyrics: Hand-me-down boots
+lyrics: Walk me out of this town quick
+[section verse2 < verse]
+lyrics: Mama said you'll grow into them
+lyrics: Daddy said they'd never last
+lyrics: I've worn out two good soles by now
+lyrics: And I'm only going fast
+[section solo]
+bars: 28
+[section verse3 < verse]
+lyrics: Someday I'll hand them down myself
+lyrics: To a girl who's got my chin
+lyrics: She'll stomp across the kitchen floor
+lyrics: And she'll know where to begin
+[section outro]
+bars: 4

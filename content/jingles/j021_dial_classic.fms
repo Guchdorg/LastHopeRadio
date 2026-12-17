@@ -1,0 +1,17 @@
+id: j021_dial_classic
+title: Dial Classic
+genre: soft_rock
+style: polished 1980s adult contemporary radio station ID jingle, big stacked mixed vocal group in tight harmony, bright brass hits, shimmering electric piano, punchy drums, professional jingle package, station ID
+bpm: 112
+seed: 301
+phase: any
+subtitle: 100.4
+pick: j021_dial_classic.flac 6.50-16.50
+form: intro tag
+
+[section intro]
+bars: 1
+[section tag]
+bars: 3
+lyrics: One hundred point four,
+lyrics: the best variety

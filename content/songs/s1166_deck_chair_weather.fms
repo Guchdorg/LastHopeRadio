@@ -1,0 +1,44 @@
+# deck chair weather: batch B02
+id: s1166_deck_chair_weather
+title: Deck Chair Weather
+artist: a182_pleasure_cruise
+year: 1989
+genre: pop80s
+mood: peaceful, upbeat
+energy: 3
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: freedom, nature, love
+vocal: group
+source: library
+bpm: 108
+style: latin-tinged synth pop, congas, shimmering synth, funky bass, breezy group vocals, sunny and lazy, late 1980s
+seed: 96162
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:48
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Lemonade is sweating on the rail
+lyrics: Sunburn on my nose
+lyrics: Nobody's got a plan today
+lyrics: But nobody's feeling low
+[section chorus]
+bars: 8
+lyrics: It's deck chair weather
+lyrics: Lean back and let it go
+lyrics: Deck chair weather
+lyrics: Nowhere else to go
+[section verse2 < verse]
+lyrics: Radio is playing soft
+lyrics: A kite is on the breeze
+lyrics: You wave a paper fan at me
+lyrics: And my worries drift off with the breeze
+[section solo]
+bars: 28
+[section outro]
+bars: 4

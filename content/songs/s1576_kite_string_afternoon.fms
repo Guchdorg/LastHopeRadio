@@ -1,0 +1,44 @@
+# kite string afternoon: batch B12
+id: s1576_kite_string_afternoon
+title: Kite String Afternoon
+artist: a046_gentle_weather
+year: 1977
+genre: soft_rock
+mood: peaceful, hopeful
+energy: 2
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: nature, family, hope
+vocal: group
+source: library
+bpm: 92
+style: breezy soft rock, acoustic guitars, flute, soft bass, sweet harmony vocals, 1970s, airy and unhurried
+seed: 80482
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Wind came up behind the barn
+lyrics: Found the kite string in my hand
+lyrics: Paper tail and bamboo spine
+lyrics: Lifting over fields of green
+[section chorus]
+bars: 8
+lyrics: Let it out, let it go
+lyrics: Kite string afternoon, up high
+lyrics: Let it climb, let it show
+lyrics: How the sky looks from there
+[section verse2 < verse]
+lyrics: Daddy stands with his hat pulled low
+lyrics: Pointing where the thermal turns
+lyrics: I feel the tug through every finger
+lyrics: Like a heartbeat on a wire
+[section solo]
+bars: 20
+[section outro]
+bars: 4

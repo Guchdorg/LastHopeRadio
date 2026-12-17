@@ -1,0 +1,44 @@
+# lightning bugs on the fence: batch AA
+id: s0949_lightning_bugs_on_the_fence
+title: Lightning Bugs on the Fence
+artist: a160_shady_grove_gamblers
+year: 1986
+genre: country
+mood: upbeat, peaceful
+energy: 3
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: nature, memory, small_town
+vocal: group
+bpm: 112
+style: honky-tonk country rock, boogie piano, shuffle, warm 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82373
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mason jar with a nail-holed lid
+lyrics: Barefoot runners, every kid
+lyrics: Chasing sparks in the long grass
+lyrics: Letting the little lanterns pass
+[section chorus]
+bars: 8
+lyrics: Lightning bugs on the fence, blinking out a song
+lyrics: Lightning bugs on the fence, all the night is long
+lyrics: Catch a few and let them go
+lyrics: Summer's moving slow
+[section verse2 < verse]
+lyrics: Daddy on the porch with a glass of tea
+lyrics: Mama snaps beans on her knee
+lyrics: Crickets tuning, the dark comes down
+lyrics: Lightning bugs light up the town
+[section solo]
+bars: 36
+[section outro]
+bars: 4

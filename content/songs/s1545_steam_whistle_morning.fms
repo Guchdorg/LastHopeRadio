@@ -1,0 +1,49 @@
+# steam whistle morning: batch B11
+id: s1545_steam_whistle_morning
+title: Steam Whistle Morning
+artist: a191_rick_amundsen
+year: 1988
+genre: heartland_rock
+mood: hopeful, defiant
+energy: 4
+tod: morning
+weather: clear
+season: any
+phase: any
+themes: work, small_town, family
+vocal: m
+bpm: 126
+style: heartland rock, driving drums, ringing guitar, saxophone solo, gravelly working-man male vocal, late 1980s
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:03
+source: library
+seed: 72085
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Lunch pail packed on the kitchen chair
+lyrics: Daddy kissed Mama and the cold night air
+lyrics: Boots by the door and the kettle's low
+lyrics: Whistle's gonna blow and we're all gonna go
+[section chorus]
+bars: 8
+lyrics: Steam whistle morning, shaking the town
+lyrics: Steam whistle morning, calling us down
+lyrics: Hands and hearts and a steady beat
+lyrics: Steam whistle morning, on every street
+[section verse2 < verse]
+lyrics: Shift change crowds at the iron gate
+lyrics: Everybody knows everybody's fate
+lyrics: Joke about the foreman's tie
+lyrics: Wave goodbye as the day goes by
+[section verse3 < verse]
+lyrics: Someday that whistle will fall quiet
+lyrics: We'll stand outside and watch it riot
+lyrics: But I'll hear it in my bones
+lyrics: Steam whistle morning, it holds my tears
+[section solo]
+bars: 40
+[section outro]
+bars: 4

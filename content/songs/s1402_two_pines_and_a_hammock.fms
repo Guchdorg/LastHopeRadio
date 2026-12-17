@@ -1,0 +1,50 @@
+# two pines and a hammock: batch B08
+id: s1402_two_pines_and_a_hammock
+title: Two Pines and a Hammock
+artist: a039_burnt_orange_sky
+year: 1975
+genre: classic_rock
+mood: peaceful, wry
+energy: 2
+tod: day, evening
+weather: clear
+season: any
+phase: any
+themes: nature, home, friends
+vocal: group
+source: library
+bpm: 84
+style: laid-back southern rock, slide guitar, electric piano, loose drums, easy male group vocal, mid 1970s, swaying slow groove
+seed: 75650
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:03
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rope between two pine trees
+lyrics: Knots Daddy tied with care
+lyrics: Swing me gently in the breeze
+lyrics: Hum along with the air
+[section chorus]
+bars: 8
+lyrics: Two pines and a hammock
+lyrics: Nothing else to prove
+lyrics: Two pines and a hammock
+lyrics: Not a thing to do
+[section verse2 < verse]
+lyrics: Neighbor's mower started up
+lyrics: I never even blinked
+lyrics: Coffee cooling on the grass
+lyrics: Gave me time to think
+[section solo]
+bars: 4
+[section bridge]
+bars: 8
+lyrics: Some folks build a mansion
+lyrics: On a hill above the town
+lyrics: I got two tall evergreens
+lyrics: And a little sag to settle down
+[section outro]
+bars: 8

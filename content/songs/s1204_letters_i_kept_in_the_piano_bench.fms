@@ -1,0 +1,48 @@
+# letters i kept in the piano bench: batch B03
+id: s1204_letters_i_kept_in_the_piano_bench
+title: Letters I Kept in the Piano Bench
+artist: a169_carolyn_westbrook
+year: 1984
+genre: soft_rock
+mood: melancholy, tender
+energy: 2
+tod: evening
+weather: snow
+season: winter
+phase: any
+themes: memory, love, loss
+vocal: f
+bpm: 74
+style: mid 80s adult contemporary soft rock, soaring piano, light drums, sweeping strings, clear female vocal, gentle ballad build
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:01
+source: library
+seed: 46037
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Lift the lid on the old piano bench
+lyrics: Past the hymnals and the metronome
+lyrics: A ribbon and a stack of blue-lined sheets
+lyrics: Postmarked from a place called home
+[section chorus]
+bars: 8
+lyrics: Letters I kept in the piano bench
+lyrics: Letters I could never throw away
+lyrics: Read them once, then read them again
+lyrics: Letters that learned how to stay
+[section verse2 < verse]
+lyrics: Snow on the sill and a lamp turned low
+lyrics: The keys are cold and out of tune
+lyrics: I play a few bars of the song he wrote
+lyrics: And I hum the rest of the room
+[section bridge]
+bars: 8
+lyrics: Some things don't fade with the ink
+lyrics: Some things keep their shape
+lyrics: Folded in thirds in a wooden box
+lyrics: Warm as a hand on your cape
+[section outro]
+bars: 4

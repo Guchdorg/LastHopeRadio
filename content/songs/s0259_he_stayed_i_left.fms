@@ -1,0 +1,51 @@
+# he stayed, i left: est 2:57
+id: s0259_he_stayed_i_left
+title: He Stayed, I Left
+artist: a105_tommy_rourke
+year: 1988
+genre: heartland_rock
+mood: melancholy, hopeful
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: family, road
+vocal: m
+bpm: 108
+seed: 34429
+source: library
+style: earnest heartland rock, acoustic and electric guitars, piano, steady drums, warm male vocal, late 80s, midtempo and yearning
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: We grew up in one bed in one room on one street
+lyrics: He loved the hardware store and the sound of the town
+lyrics: I loved the trains that pulled away and never came back
+lyrics: He got a wife and a mortgage, I got a bag on my back
+[section chorus]
+bars: 8
+lyrics: He stayed, I left, and we both think we chose right
+lyrics: He's got the town, I've got the miles, I've got the night
+lyrics: We'll meet at Christmas, shake hands, not know what to say
+lyrics: He stayed, I left, but I'll be back someday
+[section verse2]
+bars: 8
+lyrics: He calls when it's snowing, and he says, "It's coming down"
+lyrics: I say, "It's sunny here," and we laugh a little sound
+lyrics: He asks about the city and I ask about the farm
+lyrics: And neither one of us can say we meant it any harm
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Maybe it takes both of us, one to hold and one to go
+lyrics: Maybe every family needs a root and a road
+lyrics: I'll send a postcard from the coast, he'll tack it up
+lyrics: And somewhere in between us, we're both home after all
+[section outro]
+bars: 8

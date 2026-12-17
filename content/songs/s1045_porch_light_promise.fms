@@ -1,0 +1,48 @@
+# porch light promise: batch AD love ballads
+id: s1045_porch_light_promise
+title: Porch Light Promise
+artist: a216_wade_ellison
+year: 1982
+genre: soul_rnb
+mood: tender, hopeful
+energy: 1
+tod: evening, night
+weather: clear
+season: summer
+phase: any
+themes: love, home
+vocal: m
+bpm: 66
+style: early 1980s smooth piano ballad, warm tender male vocal, soft strings, gentle electric piano, slow and sincere, 1980s
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:24
+source: library
+seed: 41011
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The screen door sighs behind me now
+lyrics: I've driven all this way
+lyrics: There's one light burning on your porch
+lyrics: It's burned there every day
+[section chorus]
+bars: 8
+lyrics: Porch light, porch light, you kept it on
+lyrics: Porch light promise, I'm coming home
+lyrics: Through all the miles and all the years
+lyrics: You left it shining, so I'm here
+[section verse2 < verse]
+lyrics: I rehearsed a speech at every stop
+lyrics: Along the county line
+lyrics: But all I want to say tonight
+lyrics: Is that your hand fits mine
+[section bridge]
+bars: 8
+lyrics: I'm sorry that I stayed so long
+lyrics: I'm sorry that I tried
+lyrics: To find a better place to be
+lyrics: There's none on the other side
+[section outro]
+bars: 4

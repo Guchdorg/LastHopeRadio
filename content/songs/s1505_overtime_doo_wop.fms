@@ -1,0 +1,50 @@
+# overtime doo-wop: batch B10
+id: s1505_overtime_doo_wop
+title: Overtime Doo-Wop
+artist: a221_the_payroll_horns
+year: 1985
+genre: heartland_rock
+mood: upbeat, wry
+energy: 4
+tod: night
+weather: any
+season: winter
+phase: any
+themes: work, friends, humor
+vocal: group
+source: library
+bpm: 126
+style: 1980s good-time bar-band pop-rock, punchy sax and horns, doo-wop harmonies, harmonica, warm everyman male lead, swinging and fun
+seed: 66124
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:03
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Clock says eight, the boss says stay
+lyrics: Double time is pretty sweet
+lyrics: Doo-wop, doo-wop, shoo-bop, shoo
+lyrics: Warehouse tune with a funky beat
+[section chorus]
+bars: 8
+lyrics: Overtime, overtime
+lyrics: Doo-wop all night long
+lyrics: Overtime, overtime
+lyrics: Pay me for this song
+[section verse2 < verse]
+lyrics: Forklift driver in the back
+lyrics: Sings a bass line to the crates
+lyrics: Girl at the dock does the tenor
+lyrics: We harmonize till eight
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: When the shift is finally over
+lyrics: And the stars are in the sky
+lyrics: We go home with sore feet
+lyrics: But a song to hum goodbye
+[section outro]
+bars: 4

@@ -1,0 +1,45 @@
+# dust and dandelions: est 2:56 (176s)
+id: s0063_dust_and_dandelions
+title: Dust and Dandelions
+artist: a100_dakota_fenn
+year: 1989
+genre: heartland_rock
+mood: tender, melancholy
+energy: 2
+tod: day, evening
+weather: clear
+season: spring
+phase: any
+themes: home, memory, nature
+vocal: m
+source: library
+bpm: 76
+style: plainspoken heartland ballad, acoustic strumming, harmonica, soft steady drums, warm male vocal, gentle pedal steel hush, late 1980s production
+seed: 4303
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: The old place is empty, the paint has gone pale
+lyrics: There's a rusted wagon wheel by the mailbox and the rail
+lyrics: Windows hold the sunlight like the days I knew
+lyrics: Dust in every doorway where the breeze came through
+[section verse2 < verse]
+lyrics: Mother's rows of lilacs are a tangle by the wall
+lyrics: Father's measuring marks are still there in the hall
+lyrics: I put my hand against them, and I'm eight years old
+lyrics: And the whole house hums like a story being told
+[section chorus]
+bars: 8
+lyrics: Dust and dandelions, that's what's left
+lyrics: Dust and dandelions, and I'm not bereft
+lyrics: But the sun still comes in the kitchen at noon
+lyrics: Dust and dandelions, singing me home soon
+[section bridge]
+bars: 4
+lyrics: Someone planted love here, and it grows
+lyrics: In the way the whole yard knows
+[section outro]
+bars: 8
+[section intro]
+bars: 4

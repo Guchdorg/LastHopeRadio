@@ -1,0 +1,44 @@
+# table for one at ten: batch V
+id: s0781_table_for_one_at_ten
+title: Table for One at Ten
+artist: a135_ellis_marchand
+year: 1980
+genre: jazz_lounge
+mood: wry, melancholy
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, memory
+vocal: m
+bpm: 72
+style: modern jazz vocal, electric piano, soft saxophone, bass, light drums, smoky male baritone, early 1980s, dim and sophisticated
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:07
+source: library
+seed: 82205
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The waiter knows my order, he nods and brings the wine
+lyrics: A candle on the table, and a clock that's out of time
+lyrics: I read the evening paper, but I'm watching all the door
+lyrics: For a face I used to know, from a night before
+[section chorus]
+bars: 8
+lyrics: Table for one at ten, I'm fine
+lyrics: Table for one at ten, sipping wine
+lyrics: The band plays something sweet, and I tap my toe
+lyrics: Table for one at ten, nowhere to go
+[section verse2 < verse]
+lyrics: The pianist looks over with a grin and a nod
+lyrics: He knows what I'm thinking, and he plays it, by God
+lyrics: A slow, soft melody that fills the empty seat
+lyrics: Table for one at ten, almost complete
+[section solo]
+bars: 8
+[section outro]
+bars: 4

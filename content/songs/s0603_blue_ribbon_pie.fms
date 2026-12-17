@@ -1,0 +1,49 @@
+# blue ribbon pie: batch R
+id: s0603_blue_ribbon_pie
+title: Blue Ribbon Pie
+artist: a117_roscoe_and_alma_teague
+year: 1965
+genre: bluegrass
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: humor, small_town, family
+vocal: duet
+bpm: 132
+seed: 51487
+source: library
+style: bluegrass duet, banjo, flat-top guitar, fiddle, tight male and female harmony vocals, mid 1960s, county fair jaunty
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Alma baked a pie for the county fair
+lyrics: Cherry and a crust like a golden crown
+lyrics: Roscoe's got a hog that's a sight to compare
+lyrics: Both of us heading to the fairground town
+[section chorus]
+bars: 16
+lyrics: Blue ribbon pie, blue ribbon pie
+lyrics: Hold your breath as the judge walks by
+lyrics: Blue ribbon pie, blue ribbon pie
+lyrics: Gonna get it or gonna cry
+[section verse2]
+bars: 12
+lyrics: Mister Hoskins' peach cobbler has a crowd
+lyrics: Mrs. Pratt says hers is the finest ever made
+lyrics: Judge takes a bite and his eyes go proud
+lyrics: Alma holds my arm and she's not afraid
+[section bridge]
+bars: 16
+lyrics: Ferris wheel is turning in the evening glow
+lyrics: Cotton candy melting on my sleeve
+lyrics: Win or lose, we're going to go
+lyrics: Home by dark, and that's a fine reprieve
+[section outro]
+bars: 8

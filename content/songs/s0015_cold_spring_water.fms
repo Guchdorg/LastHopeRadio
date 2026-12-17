@@ -1,0 +1,49 @@
+# cold spring water: batch A
+id: s0015_cold_spring_water
+title: Cold Spring Water
+artist: a015_the_lonesome_pike_ramblers
+year: 1958
+genre: country
+mood: peaceful, tender
+energy: 3
+tod: morning, day
+weather: any
+season: summer
+phase: any
+themes: nature, home, memory
+vocal: group
+bpm: 88
+seed: 15210
+source: library
+style: early country string band, fiddle, upright bass, acoustic guitar, raw male group vocals, 1950s mono recording, simple and plain
+form: intro verse chorus verse2 chorus fiddle verse3 chorus outro
+# est 2:54
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Down behind the smokehouse where the maples bend and sway
+lyrics: there's a spring that never stops, it runs night and day
+lyrics: Mama keeps the buttermilk in a crock beneath the stone
+lyrics: and the water's so cold it hurts the bone
+[section chorus]
+bars: 8
+lyrics: Cold spring water, bring a dipper, bring a cup
+lyrics: cold spring water, come and drink it up
+lyrics: keep your city fountains and your bottles from the store
+lyrics: there ain't nothing sweeter by the cellar door
+[section verse2 < verse]
+lyrics: We were barefoot boys in August with a jar and a net
+lyrics: we caught a hundred minnows and we let them go again
+lyrics: and Daddy said the water knows the way back to the sea
+lyrics: and so does any boy who's growing up like me
+[section fiddle]
+bars: 8
+[section verse3 < verse]
+lyrics: I've been gone to Louisville and I've been gone to Ohio
+lyrics: I've drunk the finest drink a dollar buys
+lyrics: but when I'm sick of everything, I think of that old spring
+lyrics: and the cold clean taste of home behind my eyes
+[section outro]
+bars: 4

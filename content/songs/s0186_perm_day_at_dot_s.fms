@@ -1,0 +1,60 @@
+# perm day at dot's: est 3:05
+id: s0186_perm_day_at_dot_s
+title: Perm Day at Dot's
+artist: a011_sue_ellen_overby
+year: 1978
+genre: country
+mood: wry, upbeat
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: humor, small_town, work
+vocal: f
+bpm: 124
+style: 1970s country-pop, bouncy piano, twangy guitar, steady shuffle, playful female vocal, handclaps, storytelling
+seed: 18403
+form: intro verse chorus verse2 chorus solo verse3 chorus bridge chorus outro
+source: library
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Thursday at Dot's you can hear it from the street
+lyrics: a dozen dryer hoods and a dozen kinds of heat
+lyrics: Dot's got her scissors going and her mouth is going faster
+lyrics: she knows who's seeing who and who's marrying the pastor
+lyrics: there's a rack of magazines from a year or two ago
+lyrics: and a girl who just got dumped and a boy who didn't know
+[section chorus]
+bars: 8
+lyrics: Hold still, honey, it's perm day at Dot's
+lyrics: a little bit of curl and a lot of what's what
+lyrics: you walk in with your troubles, walk out with a bounce
+lyrics: and the whole town knows it, every ounce
+[section verse2]
+bars: 12
+lyrics: Miss Ruth gets her blue rinse and swears it's just a tint
+lyrics: Dot says, sweetheart, I was here before you went
+lyrics: the preacher's wife is under there and swears she won't tell
+lyrics: but she's heard it all, and she's keeping it well
+lyrics: the coffee's from this morning and the cookies are from May
+lyrics: and nobody's in a hurry on a Thursday
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: I came in here in sorrow, leaving in a cloud
+lyrics: of hairspray and of gossip and of laughter way too loud
+lyrics: Dot spun the chair around and held up the mirror
+lyrics: and the girl in the glass was a whole lot clearer
+[section bridge]
+bars: 8
+lyrics: Oh, it's not the curl, it's the sitting still
+lyrics: it's six chairs full of women and a good long spill
+lyrics: you can't buy a Thursday like that
+lyrics: you can only come in and sit where you sat
+[section outro]
+bars: 4

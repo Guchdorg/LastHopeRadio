@@ -1,0 +1,48 @@
+id: s0724_wash_day_gossip
+title: Wash Day Gossip
+artist: a119_dwight_ellard
+year: 1970
+genre: bluegrass
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: family, humor
+vocal: m
+bpm: 136
+style: bluegrass, driving banjo, mandolin, fiddle, upright bass, high energetic male lead, 1970s, quick and cheerful
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:49
+source: library
+seed: 81108
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Monday's wash day and the line is full
+lyrics: Aunt Ruth's got news and Ma's got more
+lyrics: they pin the sheets, they pass the word
+lyrics: over the fence and out the door
+lyrics: the whole town's business hangs out to dry
+lyrics: snapping in the wind for all passersby
+[section chorus]
+bars: 12
+lyrics: Wash day gossip, hang it on the line
+lyrics: wash day gossip, everybody knows
+lyrics: sheets in the wind, and the news is fine
+lyrics: wash day gossip, off it goes
+[section verse2 < verse]
+lyrics: Cousin Pearl is sweet on the preacher's son
+lyrics: the baby's got a tooth, the dog's got a bun
+lyrics: Grandpa lost a bet at the county fair
+lyrics: and the whole clean world is flapping in the air
+lyrics: pillowcases wave like a flag of truce
+lyrics: and Monday's secrets all come loose
+[section solo]
+bars: 20
+[section outro]
+bars: 8
+

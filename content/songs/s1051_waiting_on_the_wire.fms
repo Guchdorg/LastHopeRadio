@@ -1,0 +1,48 @@
+# waiting on the wire: batch AD love ballads
+id: s1051_waiting_on_the_wire
+title: Waiting on the Wire
+artist: a217_cole_prentiss
+year: 1986
+genre: pop80s
+mood: tense, tender
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, loss
+vocal: m
+bpm: 76
+style: mid-1980s moody synth ballad, atmospheric synth pads, drum machine, huge gated reverb drums enter late, emotional male vocal, 1986, urgent but slow
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:57
+source: library
+seed: 42012
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The phone is sitting on the floor
+lyrics: The cord is stretched so tight
+lyrics: I've dialed your number twice tonight
+lyrics: And hung up in the light
+[section chorus]
+bars: 8
+lyrics: I'm waiting on the wire
+lyrics: Waiting for your call
+lyrics: I'm waiting on the wire
+lyrics: My heart against the wall
+[section verse2 < verse]
+lyrics: The clock above the stove ticks on
+lyrics: The coffee's gone to ice
+lyrics: I'd say the words if you were here
+lyrics: But I can't say them twice
+[section bridge]
+bars: 8
+lyrics: Ring, ring, ring me back
+lyrics: Say that it's not too late
+lyrics: I'll pick it up on the first ring
+lyrics: I won't ask you where you've been
+[section outro]
+bars: 4

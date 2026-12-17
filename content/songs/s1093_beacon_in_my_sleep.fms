@@ -1,0 +1,50 @@
+# beacon in my sleep: batch AF tribute acts
+id: s1093_beacon_in_my_sleep
+title: Beacon in My Sleep
+artist: a224_the_pale_umbrellas
+year: 1988
+genre: alt_rock
+mood: tender, melancholy
+energy: 3
+tod: night
+weather: fog
+season: winter
+phase: any
+themes: love, night
+vocal: m
+bpm: 84
+style: late 1980s huge dreamy love song, shimmering chorus-drenched guitars, soaring melodic bass, big drums, yearning wailing male vocal, 1988
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:51
+source: library
+seed: 7962
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Eyes won't close
+lyrics: Moon is wide
+lyrics: Your face the light
+lyrics: I steer by
+[section chorus]
+bars: 8
+lyrics: You're a beacon in my sleep
+lyrics: Sweeping through the night
+lyrics: You're a beacon in my sleep
+lyrics: Keep me in your light
+[section verse2 < verse]
+lyrics: Waves roll in
+lyrics: Dreams roll out
+lyrics: Love is all
+lyrics: I know about
+[section solo]
+bars: 4
+[section bridge]
+bars: 8
+lyrics: Fog on the bay
+lyrics: Sheets are cold
+lyrics: Tell me stay
+lyrics: Tell me hold
+[section outro]
+bars: 4

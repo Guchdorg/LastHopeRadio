@@ -1,0 +1,48 @@
+# yard sale heartbreak: batch B05
+id: s1271_yard_sale_heartbreak
+title: Yard Sale Heartbreak
+artist: a155_bobbi_sue_hargis
+year: 1986
+genre: country
+mood: wry, defiant
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: humor, love, small_town
+vocal: f
+source: library
+bpm: 120
+style: 1980s country pop, polished electric guitars, gentle synth pad, big drums, sassy female vocal, bright and bouncy, radio-ready
+seed: 70085
+form: intro verse prechorus chorus verse2 prechorus chorus solo chorus chorus outro
+# est 2:56
+
+[section verse]
+bars: 8
+lyrics: Set up tables in the driveway
+lyrics: Every shirt of his on the line
+lyrics: Price tag taped to his fishing pole
+lyrics: Says make an offer, I'm doing fine
+[section prechorus]
+bars: 4
+lyrics: Neighbors slow down
+lyrics: Pick through my pain
+[section chorus]
+bars: 8
+lyrics: Yard sale heartbreak, everything must go
+lyrics: A quarter for the memories, a dollar for the show
+lyrics: Yard sale heartbreak, hang the sign up high
+lyrics: He can have his records back, I'll keep the goodbye
+[section verse2 < verse]
+lyrics: Mrs. Dobbs bought his recliner
+lyrics: Paid in nickels, wished me luck
+lyrics: The boom box went for three dollars
+lyrics: Still had his tape stuck
+[section intro]
+bars: 4
+[section solo]
+bars: 24
+[section outro]
+bars: 4

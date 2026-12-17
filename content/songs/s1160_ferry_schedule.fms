@@ -1,0 +1,44 @@
+# ferry schedule: batch B02
+id: s1160_ferry_schedule
+title: Ferry Schedule
+artist: a168_aubrey_lane
+year: 1979
+genre: soft_rock
+mood: peaceful, tender
+energy: 2
+tod: morning
+weather: fog
+season: spring
+phase: any
+themes: river, road, work
+vocal: m
+source: library
+bpm: 90
+style: 1970s soft rock, fingerpicked guitar, warm electric piano, gentle strings, smooth male vocal, easy morning glide
+seed: 96120
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:50
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Boat leaves at a quarter past
+lyrics: Crossing to the other side
+lyrics: Coffee in a paper cup
+lyrics: Mist across the tide
+[section chorus]
+bars: 8
+lyrics: Take the ferry, take your time
+lyrics: Nothing's waiting but the shore
+lyrics: Take the ferry, take your time
+lyrics: You've got a little more
+[section verse2 < verse]
+lyrics: Captain tips his cap to me
+lyrics: Same hello each day
+lyrics: The river's got its own bright mind
+lyrics: I let it have its way
+[section solo]
+bars: 16
+[section outro]
+bars: 4

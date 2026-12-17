@@ -1,0 +1,44 @@
+# last row of the harvest: batch Y
+id: s0904_last_row_of_the_harvest
+title: Last Row of the Harvest
+artist: a144_sister_odell_barnett
+year: 1971
+genre: gospel
+mood: hopeful, peaceful
+energy: 2
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: faith, work, hope
+vocal: f
+bpm: 82
+style: gospel, organ, tambourine, piano, strong church-choir backing, powerful female vocal, 1970s gospel, warm choir, church organ, soft piano, handclaps, rich female lead vocal, reverent
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:55
+source: library
+seed: 82328
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: We have plowed and we have planted
+lyrics: We have prayed for sun and rain
+lyrics: Now the last row's in the basket
+lyrics: Thank the Lord for every grain
+[section chorus]
+bars: 8
+lyrics: Bring in the last row of the harvest
+lyrics: Bring it in with a song
+lyrics: Bring in the last row of the harvest
+lyrics: Thank the Lord all day long
+[section verse2 < verse]
+lyrics: Winter coming, barns are filled
+lyrics: Every hand is rough and worn
+lyrics: Praise the hands that held the plow
+lyrics: Praise the Lord for every morn
+[section solo]
+bars: 12
+[section outro]
+bars: 4

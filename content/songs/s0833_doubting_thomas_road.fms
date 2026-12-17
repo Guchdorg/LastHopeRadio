@@ -1,0 +1,44 @@
+# doubting thomas road: batch X
+id: s0833_doubting_thomas_road
+title: Doubting Thomas Road
+artist: a035_the_ohio_fuse
+year: 1970
+genre: classic_rock
+mood: tense, wry
+energy: 3
+tod: night
+weather: fog
+season: fall
+phase: any
+themes: faith, road
+vocal: group
+bpm: 108
+style: late-sixties rock, jangly guitar, combo organ, driving drums, harmonized group vocals, late sixties style rock, jangly guitar, combo organ, pulsing drums, harmonized group vocals, moody
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:57
+source: library
+seed: 82257
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I walked down Thomas Road tonight
+lyrics: Past the steeple, past the light
+lyrics: Asked the sky for something clear
+lyrics: All I got was fog and fear
+[section chorus]
+bars: 8
+lyrics: Doubting Thomas Road
+lyrics: Show me what I know
+lyrics: Put my hand in the wound
+lyrics: Or let me go
+[section verse2 < verse]
+lyrics: Preacher said just trust the sound
+lyrics: Of a still, small voice around
+lyrics: I listen and the engine hums
+lyrics: Maybe that's the answer, it comes
+[section solo]
+bars: 32
+[section outro]
+bars: 4

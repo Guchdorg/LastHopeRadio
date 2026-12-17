@@ -1,0 +1,51 @@
+# gray lady of mill hill: est 2:55 (175s)
+id: s0515_gray_lady_of_mill_hill
+title: Gray Lady of Mill Hill
+artist: a055_wren_ashby
+year: 1974
+genre: folk
+mood: melancholy, tense
+energy: 2
+tod: night
+weather: fog
+season: fall
+phase: any
+themes: night, memory, loss
+vocal: f
+source: library
+bpm: 78
+meter: 3
+style: acoustic folk ballad in three-quarter time, nylon guitar, soft fiddle, delicate female vocal, haunting and sparse, 1970s
+seed: 49917
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: They say she walks the old mill road when the fog comes down
+lyrics: In a long gray dress with her hair let down
+lyrics: Looking for her sweetheart, who sailed away to war
+lyrics: With a lantern in her hand and the dress she always wore
+[section chorus]
+bars: 8
+lyrics: Oh, the Gray Lady walks on Mill Hill
+lyrics: She's been walking there so long, she is walking there still
+lyrics: Don't be afraid if you meet her in the mist
+lyrics: She only wants someone to ask, Who is it you've missed
+[section verse2]
+bars: 8
+lyrics: My grandmother said she saw her in nineteen forty-two
+lyrics: Standing at the wheel with the water running through
+lyrics: She nodded at her kindly and she said, Child, go home
+lyrics: Not everyone who wanders is a thing to leave alone
+[section solo]
+bars: 20
+[section verse3]
+bars: 8
+lyrics: So I took my own lamp up the hill one night
+lyrics: Stood in the fog till I found her light
+lyrics: I said, Lady, I'm here, will you tell me who you've lost
+lyrics: She said, Every soul who wandered, and I've counted the cost
+[section outro]
+bars: 4

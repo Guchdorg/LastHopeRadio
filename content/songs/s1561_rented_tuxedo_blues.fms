@@ -1,0 +1,48 @@
+# rented tuxedo blues: batch B12
+id: s1561_rented_tuxedo_blues
+title: Rented Tuxedo Blues
+artist: a023_painted_gate
+year: 1989
+genre: country
+mood: wry, upbeat
+energy: 4
+tod: evening
+weather: any
+season: spring
+phase: any
+themes: humor, love, friends
+vocal: group
+source: library
+bpm: 126
+style: 1980s country rock, twangy guitars, steady backbeat, fiddle fills, rowdy male lead with shouted group harmonies
+seed: 61696
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:47
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Cousin Dwayne's wedding is Saturday noon
+lyrics: They fitted me Thursday, it's two sizes wrong
+lyrics: The sleeves hang down past my knuckles
+lyrics: The pants ride up like a dare
+[section chorus]
+bars: 8
+lyrics: I got the rented tuxedo blues
+lyrics: Cummerbund squeezing my shoes
+lyrics: Everyone's dancing but I'm stuck here
+lyrics: In somebody else's good news
+[section verse2 < verse]
+lyrics: Band plays a waltz, I stomp her foot
+lyrics: She smiles like a woman who's seen it before
+lyrics: I'll pay by the hour till Monday at nine
+lyrics: And the shirt has a stain that's not mine
+[section bridge]
+bars: 8
+lyrics: Bring it back clean, said the shop man
+lyrics: I told him I'd try, that's all
+[section solo]
+bars: 32
+[section outro]
+bars: 4

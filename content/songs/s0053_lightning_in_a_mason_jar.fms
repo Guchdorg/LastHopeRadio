@@ -1,0 +1,51 @@
+# lightning in a mason jar: est 2:55 (175s)
+id: s0053_lightning_in_a_mason_jar
+title: Lightning in a Mason Jar
+artist: a036_cobalt_mercy
+year: 1985
+genre: classic_rock
+mood: defiant, tense
+energy: 5
+tod: night
+weather: storm
+season: summer
+phase: any
+themes: nature, freedom
+vocal: group
+source: library
+bpm: 142
+style: hard rock, twin guitar harmonies, pounding drums, high soaring male vocal, thunderous chorus, dramatic storm atmosphere, 1980s production
+seed: 4207
+form: intro verse prechorus chorus verse2 prechorus chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Clouds are stacking up like a hammer in the west
+lyrics: Dogs under the porch and the cattle are restless
+lyrics: Dad's counting seconds on the kitchen clock
+lyrics: Lightning cracks the dark with a hell of a knock
+[section verse2 < verse]
+lyrics: I was seven when I tried to catch it in a jar
+lyrics: Held it up to the window of the pickup, then the stars
+lyrics: Never got the spark, but I got a burn on my hand
+lyrics: And I got a thing I never could understand
+[section prechorus]
+bars: 4
+lyrics: Wind is howling, wind is rising
+lyrics: Every minute is surprising
+[section chorus]
+bars: 8
+lyrics: Lightning in a mason jar, I held the storm
+lyrics: Lightning in a mason jar, it was warm
+lyrics: Everybody's running but I'm standing still
+lyrics: Lightning in a mason jar, and I always will
+[section bridge]
+bars: 4
+lyrics: Thunder, roll on over
+lyrics: Thunder, make me older
+[section solo]
+bars: 44
+[section intro]
+bars: 4
+[section outro]
+bars: 4

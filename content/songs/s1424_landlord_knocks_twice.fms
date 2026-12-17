@@ -1,0 +1,50 @@
+# landlord knocks twice: batch B08
+id: s1424_landlord_knocks_twice
+title: Landlord Knocks Twice
+artist: a196_pearl_ann_sutter
+year: 1964
+genre: blues
+mood: wry, defiant
+energy: 3
+tod: morning
+weather: any
+season: winter
+phase: any
+themes: work, home, humor
+vocal: f
+source: library
+bpm: 88
+style: Chicago electric blues, harmonica, shuffling drums, walking bass, big female blues belter, 1960s, slow shuffle
+seed: 71653
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:05
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Landlord knocks two times
+lyrics: Never knocks a third
+lyrics: I hide behind the curtain
+lyrics: Not a single word
+[section chorus]
+bars: 8
+lyrics: Landlord knocks twice at my door
+lyrics: The rent is overdue again
+lyrics: Landlord knocks twice at my door
+lyrics: I got the Monday blues
+[section verse2 < verse]
+lyrics: Cupboard's got a bay leaf
+lyrics: Pantry's got a prayer
+lyrics: Heater's cold as heaven
+lyrics: And twice as far from here
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Payday's on its way now
+lyrics: Hear it in the pipes
+lyrics: I'll pay him in the morning
+lyrics: And he'll knock no more tonight
+[section outro]
+bars: 8

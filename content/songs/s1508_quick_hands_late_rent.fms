@@ -1,0 +1,50 @@
+# quick hands late rent: batch B10
+id: s1508_quick_hands_late_rent
+title: Quick Hands Late Rent
+artist: a198_lightnin_cleve_harbison
+year: 1983
+genre: blues
+mood: defiant, wry
+energy: 5
+tod: night
+weather: any
+season: summer
+phase: any
+themes: work, humor
+vocal: m
+source: library
+bpm: 138
+style: 1980s fiery blues, fast electric guitar, slapping bass, crisp drums, raspy male vocal, shuffling and furious
+seed: 54382
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:01
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Landlord knocks at nine o'clock
+lyrics: I'm picking by the stove
+lyrics: Fingers faster than a train
+lyrics: Wallet empty as a glove
+[section chorus]
+bars: 8
+lyrics: Quick hands, late rent
+lyrics: Late rent, quick hands
+lyrics: Quick hands, late rent
+lyrics: Play until it's paid
+[section verse2 < verse]
+lyrics: Brother, this is how I earn
+lyrics: Bar's got a tip jar by the stage
+lyrics: Every lick's a dollar bill
+lyrics: And every bend's a wage
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Hold on, landlord, hear me out
+lyrics: This solo's worth a week
+lyrics: Give me one more chorus
+lyrics: Then you can have the keys
+[section outro]
+bars: 8

@@ -1,0 +1,44 @@
+# outrun the water tower: batch Z
+id: s0935_outrun_the_water_tower
+title: Outrun the Water Tower
+artist: a102_prairie_fire_highway
+year: 1983
+genre: heartland_rock
+mood: defiant, upbeat
+energy: 5
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: road, freedom, small_town
+vocal: group
+bpm: 138
+style: big-sky rock, soaring guitars, piano, thundering drums, anthemic male group vocals, driving heartland rock, ringing guitar, piano, big drums, anthemic male group vocals
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:47
+source: library
+seed: 82359
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sun is on the corn
+lyrics: Engine's on the hum
+lyrics: Gonna race the morning
+lyrics: See where I come from
+[section chorus]
+bars: 8
+lyrics: Outrun the water tower
+lyrics: Outrun the old school
+lyrics: Outrun the water tower
+lyrics: Outrun the rules
+[section verse2 < verse]
+lyrics: Radio is screaming
+lyrics: Nothing's holding me
+lyrics: All the fields are blurring
+lyrics: Past the county's edge to see
+[section solo]
+bars: 48
+[section outro]
+bars: 4

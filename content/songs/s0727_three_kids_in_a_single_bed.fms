@@ -1,0 +1,46 @@
+id: s0727_three_kids_in_a_single_bed
+title: Three Kids in a Single Bed
+artist: a062_sally_rudd
+year: 1989
+genre: folk
+mood: tender, upbeat
+energy: 3
+tod: night
+weather: cold
+season: winter
+phase: any
+themes: family, memory
+vocal: f
+bpm: 98
+style: mountain folk, banjo, acoustic guitar, fiddle, strong clear female vocal, late 80s, warm and homespun, rolling rhythm
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:06
+source: library
+seed: 81267
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Three to a mattress, snow in the cracks
+lyrics: Daddy's coat on top, our feet to the wall
+lyrics: the stove died by midnight, we shared the warmth
+lyrics: and nobody complained at all
+[section chorus]
+bars: 12
+lyrics: Three kids in a single bed, tell us a story, Ma
+lyrics: three kids in a bed, the wind at the door
+lyrics: whispering together in the dark
+lyrics: three kids in a single bed, we wanted nothing more
+[section verse2 < verse]
+lyrics: Now each of us has a bed and a furnace
+lyrics: and a thousand miles of road between us all
+lyrics: but when it storms, I remember how we slept
+lyrics: and I'd trade it all for that crowded bed
+[section bridge]
+bars: 8
+lyrics: We'll get through this winter, Ma used to say
+lyrics: we always have, we always will, in our way
+[section outro]
+bars: 8
+

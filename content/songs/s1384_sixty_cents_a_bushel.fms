@@ -1,0 +1,43 @@
+# sixty cents a bushel: est 3:24
+id: s1384_sixty_cents_a_bushel
+title: Sixty Cents a Bushel
+artist: a203_opal_and_wiley_strunk
+year: 1966
+genre: bluegrass
+mood: upbeat, wry
+energy: 5
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: work, family, humor
+vocal: duet
+source: library
+bpm: 150
+style: bluegrass duet, mandolin, banjo, guitar, dobro, close high harmony between male and female, bluegrass duet, mandolin, banjo, guitar, dobro, close high harmony, fast and bright, 1960s
+seed: 11072
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 16
+lyrics: Pick the beans in the August heat
+lyrics: Sixty cents a bushel, can't be beat
+lyrics: My back is bent and my hat is wide
+lyrics: But the whole family's by my side
+[section chorus]
+bars: 16
+lyrics: Sixty cents a bushel, sixty cents a bushel
+lyrics: Sing it fast, the sun is high
+lyrics: Sixty cents a bushel, sixty cents a bushel
+lyrics: We're gonna eat tonight, oh my
+[section verse2 < verse]
+lyrics: Little brother's picking with a grin
+lyrics: Sister's eating, but she's fit to win
+lyrics: Mama cooks a pot of everything we pick
+lyrics: It's a family business, and it does the trick
+[section solo]
+bars: 32
+[section outro]
+bars: 8

@@ -1,0 +1,47 @@
+# geese go south tonight: est 2:52
+id: s0373_geese_go_south_tonight
+title: Geese Go South Tonight
+artist: a030_highway_sparrow
+year: 1981
+genre: classic_rock
+mood: melancholy, hopeful
+energy: 3
+tod: evening, night
+weather: cold
+season: fall
+phase: any
+themes: nature, road, memory
+vocal: group
+source: library
+bpm: 100
+style: melodic rock, bright electric guitars, steady bass, crisp drums, smooth male vocal with harmonies, 1980s, wide open mid-tempo, wistful and soaring chorus
+seed: 37304
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I heard them overhead before I ever saw them there
+lyrics: A ragged line of arrows drawing letters on the air
+lyrics: The whole town stopped its business, every neck was craned
+lyrics: A kid stood in the schoolyard with his lunch box in his hand
+[section chorus]
+bars: 8
+lyrics: Geese go south tonight, following the river
+lyrics: they know the way by starlight, they know it by the shiver
+lyrics: in the bones and in the cold, in the turning of the year
+lyrics: geese go south tonight, and I'm still here
+[section verse2 < verse]
+lyrics: Every fall I swear I'll pack the truck and leave this place
+lyrics: Chase the sun to Georgia, find a new familiar face
+lyrics: But the maple's going red and the cider's in the jar
+lyrics: I can't say why I'm staying, only that it's where we are
+[section solo]
+bars: 12
+[section bridge]
+bars: 4
+lyrics: Honk and answer, honk and call
+lyrics: the one in front gets tired, and the others take it all
+[section outro]
+bars: 4

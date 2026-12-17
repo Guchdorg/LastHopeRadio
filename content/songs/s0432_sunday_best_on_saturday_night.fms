@@ -1,0 +1,51 @@
+# sunday best on saturday night: batch N song
+# est 3:02
+id: s0432_sunday_best_on_saturday_night
+title: Sunday Best on Saturday Night
+artist: a079_the_velvet_dials
+year: 1970
+genre: soul_rnb
+mood: upbeat, hopeful
+energy: 4
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: friends, humor, love
+vocal: group
+source: library
+bpm: 116
+style: late 60s soul, punchy horn section, tight rhythm guitar, bouncing bass, Hammond organ, smooth group vocals with a gritty tenor lead, handclaps
+seed: 43224
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: Pressed my pants and I shined my shoes
+lyrics: I got a tie that's got nothing to lose
+lyrics: the one good suit I save for church
+lyrics: I'm wearing it out on a different search
+[section chorus]
+bars: 8
+lyrics: Sunday best on Saturday night
+lyrics: I'm gonna dance till the morning light
+lyrics: got my collar starched, got my hair laid down
+lyrics: there's no finer fella in this town
+[section verse2]
+bars: 16
+lyrics: Mama said it's a sin to waste
+lyrics: a perfectly good suit on a Saturday taste
+lyrics: I said, Mama, the Lord won't mind
+lyrics: if I'm dancing with the finest girl I find
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Oh, the band is hot and the floor is slick
+lyrics: and I'm spinning round on a lucky trick
+lyrics: somebody's uncle has stolen the show
+lyrics: with a move that nobody quite knows
+[section outro]
+bars: 4

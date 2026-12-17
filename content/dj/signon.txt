@@ -1,0 +1,75 @@
+# Last Hope Radio: sign-on clips (pilot / style reference)
+@signon_morning_01
+#: category=signon tod=morning
+Good morning, fellow indoor enthusiasts.
+This is Milo, on one hundred point four.
+I slept four hours, which is a personal best this week.
+The coffee is instant and the sun is up.
+Let's ease into the day together, nice and quiet.
+
+@signon_morning_rain_01
+#: category=signon tod=morning weather=rain,storm
+Morning, everybody. It's Milo.
+It rained all night, and the roof only leaked in one spot.
+I'm calling that a win.
+If you've got pots and buckets, put them outside right now.
+Rainwater is free water. Then come back and listen.
+
+@signon_power_off_01
+#: category=signon power=off
+Good morning from Big Doug, the generator.
+And also from me, Milo, the guy who feeds Big Doug.
+The grid is still dead, so every song costs a little fuel.
+I think you're worth it. Don't make it weird.
+
+@signon_morning_clear_01
+#: category=signon tod=morning weather=clear days=3-
+Good morning, Last Hope Radio listeners.
+It's Milo, back on the air on one hundred point four.
+The sun is out, the transmitter is warm,
+and the coffee is terrible.
+Perfect combination, really.
+Let's take it nice and easy today.
+I'll bring the records. You bring the quiet.
+
+@signon_morning_fog_01
+#: category=signon tod=morning weather=fog
+Morning, everyone. This is Milo.
+The fog came in overnight and it's still sitting out there.
+I can't see the mast from the window.
+But the signal doesn't need me to see it, so here we are.
+Stay in, listen up, and let's wait for the sun together.
+
+@signon_power_off_02
+#: category=signon power=off tod=morning
+Morning, from the control room and Big Doug.
+He's running a little rough, but he's running.
+The grid is still down, and every hour is a gift of diesel.
+So I'll keep the show short on talk and long on music.
+Mostly. I can't promise about the talk part.
+
+@signon_rough_night_01
+#: category=signon tod=morning lead=yes
+Morning. Hi. It's Milo.
+I didn't sleep much.
+Noises outside, and my brain did the rest.
+But I'm here, the coffee's made, and the board is lit.
+Sometimes that's all the victory you get.
+Let's play some records and see how the day goes.
+
+@signon_snow_01
+#: category=signon tod=morning weather=snow days=3- lead=yes
+Good morning, and look at that. Snow.
+It's all over the parking lot and quiet as a library.
+Last Hope Radio is officially open, and officially cold.
+I'm wearing a hat indoors. You should, too.
+Let's start the day with something warm.
+
+@signon_power_off_night_01
+#: category=signon power=off tod=evening,night
+Good evening. It's Milo, and the lights are off.
+We're running on Big Doug tonight,
+so the station is a little candle in the dark.
+It's one hundred point four, and I'm glad you found it.
+If you're sitting in the dark, too, you're not alone.
+Let's turn this thing up. Just a little.

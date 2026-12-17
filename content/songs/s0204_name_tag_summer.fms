@@ -1,0 +1,50 @@
+# name tag summer: est 2:50
+id: s0204_name_tag_summer
+title: Name Tag Summer
+artist: a068_chip_valentine
+year: 1988
+genre: pop80s
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: work, freedom, friends
+vocal: m
+bpm: 124
+style: 1980s teen synth pop, bright synth riff, punchy drum machine, saxophone-like synth lead, shimmering chorus guitars, youthful male vocal
+seed: 18421
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+source: library
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: First job at the ice cream stand, paper hat and a tag
+lyrics: four dollars an hour and a scoop and a bag
+lyrics: I'm sixteen and I'm bouncing, I've got money in my hand
+lyrics: and a girl in a visor says my name like it's grand
+[section chorus]
+bars: 8
+lyrics: Name tag summer, I'm the man with the scoop
+lyrics: a name tag summer, we're a happy little group
+lyrics: there's sprinkles in my pockets and the sun is on my face
+lyrics: a name tag summer, and the best of all the days
+[section verse2]
+bars: 8
+lyrics: Mister Hodge says smile and don't lean on the cone
+lyrics: I smile till my cheeks hurt, and I smile alone
+lyrics: till Becky from the register brings a cup, ice cold
+lyrics: and says, hey, you're doing great, so I'm told
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Someday I'll buy a car and I'll drive across the state
+lyrics: and I'll tell my kids about the summer, how it tasted great
+lyrics: but right now it's July and the cones are melting down
+lyrics: and I'm the king of the ice cream town
+[section outro]
+bars: 8

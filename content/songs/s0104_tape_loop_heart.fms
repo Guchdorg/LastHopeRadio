@@ -1,0 +1,51 @@
+# tape loop heart: batch C song
+id: s0104_tape_loop_heart
+title: Tape Loop Heart
+artist: a128_digital_zoo
+year: 1983
+genre: new_wave
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: love, humor
+vocal: group
+source: library
+bpm: 132
+style: robotic synth new wave, sequenced bubbling synthesizers, rigid drum machine, playful vocoder-like group vocals, 1983 computer-lab sound
+seed: 10401
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:47
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Beep beep, the program's on
+lyrics: the cursor's blinking slow
+lyrics: you typed my name and then you ran
+lyrics: and I didn't know where to go
+[section chorus]
+bars: 8
+lyrics: Tape loop heart, tape loop heart
+lyrics: playing the same old song
+lyrics: tape loop heart, tape loop heart
+lyrics: rewind, play along
+[section verse2]
+bars: 8
+lyrics: My circuits hum a lonely tune
+lyrics: my fan is spinning fast
+lyrics: I've got a screen of green and gold
+lyrics: and a love that's going to last
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: If I could reboot all my days
+lyrics: I'd start again with you
+lyrics: I'd press the key that says begin
+lyrics: and I'd see the whole thing through
+[section outro]
+bars: 12

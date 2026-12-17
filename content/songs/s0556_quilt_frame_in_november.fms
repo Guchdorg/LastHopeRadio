@@ -1,0 +1,48 @@
+# quilt frame in november: batch Q
+id: s0556_quilt_frame_in_november
+title: Quilt Frame in November
+artist: a065_opal_farnsworth
+year: 1963
+genre: folk
+mood: peaceful, tender
+energy: 1
+tod: day, evening
+weather: cold
+season: fall
+phase: any
+themes: home, family, memory
+vocal: f
+bpm: 72
+seed: 43903
+meter: 3
+source: library
+style: traditional ballad, solo autoharp, plain high female voice, no other instruments, slow waltz, 1960s field-recording intimacy
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: The frame comes down from the ceiling hook
+lyrics: The women gather round
+lyrics: Needles in the lamplight and the thread
+lyrics: And quiet is the sound
+[section chorus]
+bars: 8
+lyrics: Stitch by stitch in November
+lyrics: The wind is at the pane
+lyrics: Stitch by stitch in November
+lyrics: We'll piece the year again
+[section verse2]
+bars: 16
+lyrics: Here's a scrap of Grandpa's shirt
+lyrics: A flour sack from the war
+lyrics: Here's the blue of Mary's dress
+lyrics: The dress she wed in, long before
+[section bridge]
+bars: 8
+lyrics: Every square's a story told
+lyrics: Every thread a hand to hold
+[section outro]
+bars: 4

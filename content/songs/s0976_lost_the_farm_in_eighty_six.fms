@@ -1,0 +1,44 @@
+# lost the farm in eighty-six: batch AA
+id: s0976_lost_the_farm_in_eighty_six
+title: Lost the Farm in Eighty-Six
+artist: a196_pearl_ann_sutter
+year: 1974
+genre: blues
+mood: melancholy, wry
+energy: 2
+tod: day
+weather: cold
+season: fall
+phase: any
+themes: loss, work, memory
+vocal: f
+bpm: 70
+style: slow electric blues, harmonica, brushed drums, walking bass, big female belter
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:12
+source: library
+seed: 82400
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The bank sent a letter in a plain white sleeve
+lyrics: Said the note was due and I'd have to leave
+lyrics: Grandpa's plow in the barn rusts slow
+lyrics: A hundred acres and a nowhere to go
+[section chorus]
+bars: 8
+lyrics: Lost the farm, lost the farm
+lyrics: Lord, I did no harm
+lyrics: Mortgage swallowed all we sowed
+lyrics: Lost the farm and the road
+[section verse2 < verse]
+lyrics: Cows were sold in the autumn sun
+lyrics: Neighbors came by and shook my hand, done
+lyrics: I'll build back up with a hammer and nails
+lyrics: Somewhere the sun still sails
+[section solo]
+bars: 8
+[section outro]
+bars: 4

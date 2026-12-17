@@ -1,0 +1,254 @@
+# Last Hope Radio: Donations (the pledge drive, supporter thank-yous)
+@donation_ask_early_01
+#: category=donation phase=early days=5-
+This is Last Hope Radio, one hundred point four.
+I'm sure this is all temporary.
+Still, a small note while the lights are on.
+If this station has helped you through a night,
+and you can spare it, you can leave a little something by the back door.
+Batteries, a can of food, a bottle of water.
+Only what you can spare.
+Last Hope Radio is free, and always will be.
+
+@donation_ask_early_02
+#: category=donation phase=early
+Hello out there, fellow indoor enthusiasts.
+Hear me out, this will be quick.
+If you like what I do, and you're able,
+there's a coffee can by the step at the back door.
+Leave what you can spare.
+Food, water, a spare nine-volt battery.
+I take it in from the doorway at dawn.
+I never go outside, and you shouldn't either.
+Stay safe first.
+
+@donation_ask_weeks_01
+#: category=donation phase=weeks,months days=5- power=off
+Last Hope Radio pledge drive, day something or other.
+Here's what the station could use this week.
+Gas cans for Big Doug, he's thirsty.
+Light bulbs, duct tape, and tapes for the library.
+Leave them by the back door, in daylight.
+Don't risk a single step for us.
+If you can't give, just listen.
+That's already plenty.
+Last Hope Radio is free, and always will be.
+
+@donation_ask_weeks_02
+#: category=donation phase=weeks,months power=off
+You're listening to one hundred point four.
+I'd like to say a word about keeping this station on.
+It takes power, and power takes gas.
+If you have a can to spare, Big Doug would be grateful.
+Batteries help too, and so does canned food.
+There's a step by the back door.
+Leave it there and walk away.
+Only give what you can spare.
+Nobody has to give anything.
+
+@donation_pledge_01
+#: category=donation days=5-
+Welcome to the Last Hope Radio pledge drive.
+Operators are standing by.
+It's me, and I'm sitting.
+We're asking for canned food, bottled water, and batteries.
+There are no tote bags.
+You'll have my undying gratitude, though.
+That's worth, I'd say, about one tote bag.
+Leave it by the back door, and Milo takes it in at dawn.
+
+@donation_pledge_02
+#: category=donation phase=weeks,months days=5-
+Friends, this is the part of the show where I beg.
+Politely, with good posture.
+If Last Hope Radio has kept you company,
+say it with a light bulb.
+Or a roll of duct tape, or a can of peaches.
+We have no mugs and no pins.
+We do have a coffee fund, though there is no coffee.
+Leave anything at the step, and I'll thank you on the air.
+
+@donation_coffee_01
+#: category=donation days=5-
+A reminder about the Last Hope Radio coffee fund.
+Right now it contains one button and a lint ball.
+There is no coffee, there hasn't been for weeks.
+If you ever find a tin, you know where we are.
+Not at the risk of anything, mind you.
+Only when you're already safe at home,
+and only if you can spare it.
+
+@donation_gas_urgent_01
+#: category=donation power=off days=5-
+Last Hope Radio, one hundred point four, on borrowed time.
+The power's out, and Big Doug is running low.
+Gas cans are what we need most.
+If you have one to spare, leave it at the back door.
+Please, only if it's safe, and only in daylight.
+If it isn't, then stay put.
+We'll find a way.
+Thank you for listening.
+
+@donation_gas_urgent_02
+#: category=donation power=off phase=weeks,months days=5-
+Big Doug coughed twice this morning.
+That's a bad sign, so I'll say it plainly.
+We're low on fuel, and the grid isn't coming back.
+If you can spare a can of gas, we'd be grateful.
+Drop it at the step, and walk away.
+Never go out of your way, or into danger, for this.
+Last Hope Radio is free, and always will be.
+Stay safe first.
+
+@donation_heartfelt_01
+#: category=donation phase=months days=5-
+It's been a long while, hasn't it.
+I want to tell you something, and I mean it.
+You're why we're still on.
+Every can, every battery, every note under the door.
+Last Hope Radio keeps going because of you.
+I can't thank you properly from up here.
+So I'll just say it again, on the air, to everyone.
+Thank you.
+
+@donation_heartfelt_02
+#: category=donation phase=months
+This is one hundred point four, late in the season.
+Somebody left a handwritten note by the door.
+It said, "Your voice got us through the winter."
+I read it three times, then once more to Static.
+He was unmoved, but I wasn't.
+You keep me broadcasting, and I hope I keep you company.
+Only give what you can spare.
+Listening is plenty.
+
+@donation_shout_beans_01
+#: category=donation days=5-
+A thank you from Last Hope Radio.
+Whoever left two cans of beans and a nine-volt battery,
+you are a saint, and I'd shake your hand.
+But I'll be honest, I can't go out there.
+So I'll shake the can instead.
+The battery went straight into the good radio.
+Thank you, whoever you are.
+
+@donation_shout_cassettes_01
+#: category=donation days=5-
+Quick thanks to the person who left a box of cassettes.
+Mostly polka, I'm grateful, and I'm learning.
+There's a song about a pickle I can't stop humming.
+The library of Last Hope Radio just got bigger,
+and a good deal more cheerful.
+Whoever you are, leave more polka if you've got it.
+I have never been this educated.
+
+@donation_shout_cat_01
+#: category=donation
+Someone left cat food at the back door.
+On behalf of Static, thank you.
+Static would like to thank you personally.
+He won't, but he would like to.
+He ate it so fast I worried for his manners.
+That's the highest praise a cat can give.
+Thank you from both of us, on one hundred point four.
+
+@donation_shout_water_01
+#: category=donation days=5-
+This is for the person who left six bottles of water.
+I found them at dawn, lined up like little soldiers.
+Last Hope Radio runs on a lot of things,
+but mostly water, and sometimes spite.
+Thank you.
+You didn't have to do that, and you did.
+I'll drink to your health, from your bottle.
+
+@donation_shout_bulbs_01
+#: category=donation phase=weeks,months days=5-
+A word of thanks to whoever left the light bulbs.
+Three of them, wrapped in a sock for safety.
+The sock was warm, which I did not expect.
+The break room has been dim for a week.
+Now I can see my own sandwich.
+Thank you, kind stranger.
+Last Hope Radio owes you a song.
+
+@donation_shout_tape_01
+#: category=donation
+Thanks to the one who left duct tape.
+A full roll, still sealed.
+Duct tape holds the antenna, the window, and my confidence.
+I have already used a third of it.
+That's the most useful gift I've had since the cat.
+Thank you, from one hundred point four.
+
+@donation_shout_gas_01
+#: category=donation power=off days=5-
+To the one who left a full gas can:
+thank you, Big Doug thanks you, and so do I.
+We were down to a few hours.
+Now we're good for a good while longer.
+I took it in from the doorway, and I never stepped out.
+I hope you're safe, and warm, and well.
+Last Hope Radio stays on because of people like you.
+
+@donation_shout_records_01
+#: category=donation phase=weeks,months days=5-
+A thank you to whoever left a stack of records.
+Some are scratched, and some are very sad.
+One was just a man reading the weather in French.
+We will not be airing that one, but I admire it.
+The rest go straight onto the shelf.
+Thank you, and keep your head down.
+Last Hope Radio is free, and always will be.
+
+@donation_shout_batteries_01
+#: category=donation days=5-
+Somebody left a bag of batteries by the back door.
+Double A, triple A, and one brave nine-volt.
+I held the bag up to the window like a trophy.
+You've kept the little radios running for a week.
+That's you, you wonderful anonymous person.
+Thank you, from Last Hope Radio, one hundred point four.
+
+@donation_shout_food_01
+#: category=donation phase=weeks,months
+Heard at the back door at dawn:
+a quiet thump, and then footsteps.
+I found canned peaches, canned corn, and a note.
+The note said, "Keep talking."
+I'm trying.
+I'm also eating the peaches.
+Thank you, kind stranger.
+You keep me broadcasting.
+
+@donation_gentle_01
+#: category=donation days=5-
+A gentle reminder from Last Hope Radio.
+Nobody has to give anything, ever.
+This station is free, and it always will be.
+Listen anyway.
+Stay safe first.
+But if you have something spare,
+and it's safe to bring,
+the step by the back door is open.
+I'll thank you on the air, I promise.
+
+@donation_gentle_02
+#: category=donation phase=early,weeks days=5-
+This is one hundred point four, Last Hope Radio.
+If you've ever thought, "I should help that guy,"
+here's how: a can, a battery, a bottle of water.
+Leave it by the back door in daylight.
+If it's not safe, then don't.
+Never put yourself in danger for a radio station.
+I mean that completely.
+Thanks for listening, friends.
+
+@donation_shout_blanket_01
+#: category=donation phase=weeks,months days=5-
+Thank you to whoever left the wool blanket.
+It was folded on the step with a jar of pickles on top.
+Last Hope Radio's cold break room is a little warmer.
+Static claimed the blanket within the minute.
+I got the pickles, so I think we both did fine.
+You're very kind, and I won't forget it.

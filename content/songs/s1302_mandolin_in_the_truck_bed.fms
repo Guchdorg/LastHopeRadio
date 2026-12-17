@@ -1,0 +1,50 @@
+# mandolin in the truck bed: batch B05
+id: s1302_mandolin_in_the_truck_bed
+title: Mandolin in the Truck Bed
+artist: a204_big_sandy_pickers
+year: 1991
+genre: bluegrass
+mood: upbeat, hopeful
+energy: 5
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: road, freedom, friends
+vocal: group
+source: library
+bpm: 124
+style: progressive bluegrass, banjo, fiddle, mandolin, tight harmonies, bright modern recording, fast and joyful, early 1990s
+seed: 71232
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:58
+
+[section verse]
+bars: 8
+lyrics: Rolling down the county line
+lyrics: Tailgate's rattling free
+lyrics: Banjo's tied with baling twine
+lyrics: We're playing for the sea
+[section chorus]
+bars: 8
+lyrics: Mandolin in the truck bed
+lyrics: Banjo by its side
+lyrics: Mandolin in the truck bed
+lyrics: We're playing on the ride
+[section verse2 < verse]
+lyrics: Stopped at a gas pump in the sun
+lyrics: Started up a tune
+lyrics: The attendant clapped his hands along
+lyrics: And joined us by the moon
+[section bridge]
+bars: 8
+lyrics: Pick it, pick it, pick it hot
+lyrics: Take it, take it, take it all we've got
+lyrics: Hear the fiddle, hear it cry
+lyrics: Let the banjo fly
+[section intro]
+bars: 4
+[section solo]
+bars: 28
+[section outro]
+bars: 4

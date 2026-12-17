@@ -1,0 +1,48 @@
+# basement door: est 2:59 (179s)
+id: s0049_basement_door
+title: Basement Door
+artist: a033_mad_tuesday
+year: 1968
+genre: classic_rock
+mood: defiant, upbeat
+energy: 5
+tod: night
+weather: any
+season: any
+phase: any
+themes: friends, freedom
+vocal: group
+source: library
+bpm: 150
+style: garage rock, fuzz guitar, rattling tambourine, raw fast drums, shouted male group vocals, lo-fi 1960s tape sound, snarling energy
+seed: 4203
+form: intro verse chorus verse2 chorus solo verse3 chorus solo outro
+
+[section verse]
+bars: 8
+lyrics: Mama's yelling from the upstairs
+lyrics: Neighbors banging on the wall
+lyrics: We got three amps and a drum kit
+lyrics: Nothing's gonna stop us all
+[section verse2 < verse]
+lyrics: Bobby's brother brought a tambourine
+lyrics: Sally's got a flashlight on the stage
+lyrics: We don't know how to play a note
+lyrics: But we're gonna be the rage
+[section verse3 < verse]
+lyrics: Cops came by to check the noise
+lyrics: Stood and listened to the boys
+lyrics: Said keep it under midnight, please
+lyrics: Then he tapped his foot with ease
+[section chorus]
+bars: 8
+lyrics: Down the basement door, down the basement door
+lyrics: Turn it up till the floor shakes more
+lyrics: Down the basement door, one, two, three
+lyrics: Nobody's gonna tell us what we gotta be
+[section solo]
+bars: 28
+[section intro]
+bars: 4
+[section outro]
+bars: 4

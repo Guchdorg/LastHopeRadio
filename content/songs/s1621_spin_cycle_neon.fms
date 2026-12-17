@@ -1,0 +1,49 @@
+# spin cycle neon: batch B13
+id: s1621_spin_cycle_neon
+title: Spin Cycle Neon
+artist: a069_glass_metro
+year: 1985
+genre: pop80s
+mood: wry, melancholy
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, love, small_town
+vocal: group
+source: library
+bpm: 120
+style: mid 1980s new-romantic synth-pop, cold synthesizers, arpeggios, electronic drums, smooth male vocal, glossy and nocturnal, dance beat
+seed: 41621
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+# est 2:48
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Quarters in the pocket
+lyrics: Midnight on the clock
+lyrics: Sorting out the colors
+lyrics: In a quiet, spinning shock
+[section chorus]
+bars: 8
+lyrics: Spin cycle neon
+lyrics: Light up my midnight blue
+lyrics: Spin cycle neon
+lyrics: I'm spinning here with you
+[section verse2 < verse]
+lyrics: You're folding in the corner
+lyrics: With a sweater on your arm
+lyrics: Our eyes meet over towels
+lyrics: And I forget the alarm
+[section solo]
+bars: 20
+[section verse3 < verse]
+lyrics: Rinse and spin and tumble down
+lyrics: Round and round we go
+lyrics: Out into the empty street
+lyrics: Where the warm winds blow
+[section outro]
+bars: 4

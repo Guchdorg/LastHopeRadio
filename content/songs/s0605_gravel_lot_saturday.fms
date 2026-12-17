@@ -1,0 +1,51 @@
+# gravel lot saturday: batch R
+id: s0605_gravel_lot_saturday
+title: Gravel Lot Saturday
+artist: a097_gravel_saint
+year: 1992
+genre: alt_rock
+mood: defiant, wry
+energy: 4
+tod: night
+weather: any
+season: summer
+phase: any
+themes: friends, small_town, freedom
+vocal: group
+bpm: 142
+seed: 56956
+source: library
+style: gritty alternative rock, buzzy guitar, pounding bass, snarling male vocal, loud choruses, early 1990s, loud and sweaty
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:03
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Cars parked sideways in the gravel behind the bar
+lyrics: Somebody's got a cooler and a boom box on a hood
+lyrics: Cigarette ember like a falling star
+lyrics: Nobody's going anywhere, it feels so good
+[section chorus]
+bars: 16
+lyrics: Gravel lot Saturday
+lyrics: Gravel lot Saturday
+lyrics: Yell it at the sky
+lyrics: Nowhere left to go but by
+[section verse2]
+bars: 8
+lyrics: Cut-off jeans and a busted tail light
+lyrics: Guy with a guitar playing three loud chords
+lyrics: Moths on the lamp and the heat of the night
+lyrics: Words come out in loose reward
+[section solo]
+bars: 16
+[section bridge]
+bars: 16
+lyrics: Dawn's a long way off and nobody cares
+lyrics: Hey, hey, we're all right
+lyrics: Dust on the boots and in our hair
+lyrics: Gravel lot Saturday, one more night
+[section outro]
+bars: 8

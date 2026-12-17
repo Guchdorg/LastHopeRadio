@@ -1,0 +1,4 @@
+@greet_morning_rain_01
+#: category=greeting tod=morning weather=rain phase=any
+#: weight=1
+Morning, fellow indoor enthusiasts. It's raining on Irvington, which means the roof gutter is singing again, and I put a pot under it. Free water is free water.

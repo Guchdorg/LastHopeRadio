@@ -1,0 +1,50 @@
+# owl hours: est 2:57 (177s)
+id: s0532_owl_hours
+title: Owl Hours
+artist: a113_roxanne_teal
+year: 1988
+genre: blues
+mood: defiant, wry
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, work, freedom
+vocal: f
+source: library
+bpm: 92
+style: modern blues rock, fiery electric guitar, organ, solid drums, smoky female vocal, slow stomping blues, late 80s
+seed: 49934
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I work from midnight till the sun comes up
+lyrics: Pour the drinks and sweep the floor and wash the cup
+lyrics: Day people think we're lazy, think we're lost
+lyrics: But we pay in sleep, and it's a heavy cost
+[section chorus]
+bars: 8
+lyrics: Owl hours, owl hours, they belong to me
+lyrics: Owl hours, owl hours, the dark's my company
+lyrics: Everybody else is at home in their beds
+lyrics: I'm out here making it, with the stars in my head
+[section verse2]
+bars: 8
+lyrics: There's a cabbie and a cook and a girl who sells flowers
+lyrics: We're a church of the sleepless in the lonesome hours
+lyrics: We trade our little stories and a cigarette or two
+lyrics: And we all say the same thing, Honey, what else can you do
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: Come the morning I go home with the blinds drawn tight
+lyrics: Dream in the daytime like a thief in the light
+lyrics: But I wouldn't trade it, no, I wouldn't change
+lyrics: The owl hours, they're mine, and they're a little strange
+[section outro]
+bars: 4

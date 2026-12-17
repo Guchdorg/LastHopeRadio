@@ -1,0 +1,44 @@
+# bait shop radio: batch B04
+id: s1227_bait_shop_radio
+title: Bait Shop Radio
+artist: a154_the_tater_hill_drifters
+year: 1981
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: humor, river, small_town
+vocal: group
+source: library
+bpm: 122
+style: 1980s country rock, twangy telecaster, pedal steel, rolling drums, rowdy group harmonies, bouncy summer groove
+seed: 66896
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:09
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Minnow bucket sweating on the counter
+lyrics: Cricket cups stacked up in a tower
+lyrics: Old man Hobart swears he caught a catfish
+lyrics: Big as a coffee table, nearly
+[section chorus]
+bars: 12
+lyrics: Turn it up, the bait shop radio
+lyrics: Fishing report and a fiddle tune
+lyrics: Turn it up, the bait shop radio
+lyrics: Hooks and ice and a Saturday noon
+[section verse2 < verse]
+lyrics: Cooler full of sodas and the worms
+lyrics: Screen door slapping like it's keeping time
+lyrics: Two kids pooling pennies for a bobber
+lyrics: Nobody here is in a hurry or on the dime
+[section solo]
+bars: 32
+[section outro]
+bars: 8

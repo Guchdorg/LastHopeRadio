@@ -1,0 +1,35 @@
+# foreman's two-step: batch O
+# est 3:08
+id: s0496_foremans_two_step
+title: Foreman's Two-Step
+artist: a138_cal_sutherland
+year: 1966
+genre: instrumental
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, rebuilding, small_town
+vocal: none
+source: library
+bpm: 112
+seed: 45443
+style: instrumental country guitar, clean twangy electric lead, steel guitar, upright bass, snappy drums, 1960s, bright two-step, no vocals
+form: intro theme theme2 solo theme theme2 outro
+
+[section intro]
+bars: 4
+
+[section theme]
+bars: 16
+
+[section theme2]
+bars: 16
+
+[section solo]
+bars: 16
+
+[section outro]
+bars: 4

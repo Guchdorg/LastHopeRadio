@@ -1,0 +1,49 @@
+# letters i didn't send: batch C song
+id: s0084_letters_i_didn_t_send
+title: Letters I Didn't Send
+artist: a042_sheila_navarro
+year: 1985
+genre: soft_rock
+mood: melancholy, tender
+energy: 1
+tod: night
+weather: any
+season: winter
+phase: any
+themes: memory, love, loss
+vocal: f
+source: library
+bpm: 70
+style: intimate soft rock ballad, sparse electric piano, soft nylon guitar, faint strings, hushed female vocal, slow tempo, mid-1980s warmth
+seed: 8401
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:12
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: There's a shoebox on the closet shelf
+lyrics: with your name on every one
+lyrics: I wrote them in the quiet hours
+lyrics: when the working day was done
+[section chorus]
+bars: 8
+lyrics: Letters I didn't send
+lyrics: they're safe inside the box
+lyrics: the stamps are still in order
+lyrics: and the ink has lost its shock
+[section verse2]
+bars: 8
+lyrics: I told you how the garden grew
+lyrics: I told you how I cried
+lyrics: I told you about the winter
+lyrics: and the way the old pipes sighed
+[section bridge]
+bars: 8
+lyrics: Maybe someday I'll walk them down
+lyrics: and put them in your hand
+lyrics: and you'll read them in the kitchen light
+lyrics: and you will understand
+[section outro]
+bars: 4

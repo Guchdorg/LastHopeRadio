@@ -1,0 +1,50 @@
+# foreman's last whistle: batch B15
+id: s1710_foreman_s_last_whistle
+title: Foreman's Last Whistle
+artist: a192_blue_collar_sky
+year: 1990
+genre: heartland_rock
+mood: hopeful, tender
+energy: 4
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: work, small_town, rebuilding
+vocal: group
+bpm: 120
+style: big-hearted heartland rock, ringing guitars, piano, driving drums, warm male vocal with crowd backing, 1990
+seed: 51970
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:04
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Foreman blows the final whistle
+lyrics: Sixty years of mill is through
+lyrics: Handshakes round a lunch bucket
+lyrics: And a gold watch, or two
+[section chorus]
+bars: 12
+lyrics: Blow that whistle one last time
+lyrics: Let it echo down the line
+lyrics: We'll build tomorrow out of what we know
+lyrics: Blow that whistle, let it go
+[section verse2 < verse]
+lyrics: Kids in the lot with banners high
+lyrics: A cake from the church ladies
+lyrics: Old boy wipes a tear and sighs
+lyrics: Says we did it, maybe
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Hand to hand, we'll carry on
+lyrics: Hand to hand, we'll carry on
+lyrics: When the whistle's gone
+lyrics: We are not done
+[section outro]
+bars: 4

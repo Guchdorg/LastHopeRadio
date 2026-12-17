@@ -1,0 +1,57 @@
+# rent is due, love is too: batch O
+# est 3:00
+id: s0475_rent_is_due_love_is_too
+title: Rent Is Due, Love Is Too
+artist: a073_jordan_and_vee
+year: 1989
+genre: pop80s
+mood: upbeat, tender
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, home, work
+vocal: duet
+source: library
+bpm: 96
+seed: 45422
+style: romantic pop duet, soft synths, drum machine, saxophone, smooth male and female vocals, late 1980s, bouncy and warm
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: We split a plate of fries on the last of the wages
+lyrics: Two jobs and a dream and a drawer full of bills
+lyrics: Pennies in the jar and a landlord at the door
+lyrics: But I'd rather be here than anywhere, for sure
+
+[section chorus]
+bars: 8
+lyrics: Rent is due, love is too
+lyrics: Let the envelopes wait, I'll dance with you
+lyrics: Rent is due, love is too
+lyrics: We'll pay it Friday, but tonight we dance
+
+[section verse2]
+bars: 8
+lyrics: You wear the same old sweater and you make it look brand new
+lyrics: I fix the same old radio and play it just for you
+lyrics: Neighbors bang the ceiling when we dance across the floor
+lyrics: We don't have a lot, but we're not asking for more
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: And if the lights go out
+lyrics: I'll light a match for you
+lyrics: I'll hold it up and watch your face
+lyrics: And that will see us through
+
+[section outro]
+bars: 4

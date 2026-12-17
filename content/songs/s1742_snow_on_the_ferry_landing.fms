@@ -1,0 +1,48 @@
+# snow on the ferry landing: batch B16
+id: s1742_snow_on_the_ferry_landing
+title: Snow on the Ferry Landing
+artist: a044_evening_harbor
+year: 1981
+genre: soft_rock
+mood: peaceful, melancholy
+energy: 2
+tod: evening
+weather: snow
+season: winter
+phase: any
+themes: memory, river, home
+vocal: group
+source: library
+bpm: 82
+style: lush soft rock, early 1980s, layered harmonies, acoustic guitar, warm strings, gentle drums
+seed: 55600
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:07
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Snow is falling on the ferry landing
+lyrics: Bell is quiet, boat is gone
+lyrics: Footprints fill and disappear
+lyrics: Lamps along the river's on
+[section chorus]
+bars: 8
+lyrics: Snow on the ferry landing
+lyrics: Silence on the shore
+lyrics: Snow on the ferry landing
+lyrics: Nothing's coming here anymore
+[section verse2 < verse]
+lyrics: Once the whistle called for supper
+lyrics: Now there's only drifting white
+lyrics: I wait here as I used to
+lyrics: Holding on through the night
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Maybe spring will bring the boat
+lyrics: Maybe not, but I'll still hope
+[section outro]
+bars: 4

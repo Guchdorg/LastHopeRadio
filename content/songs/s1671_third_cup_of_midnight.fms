@@ -1,0 +1,48 @@
+# third cup of midnight: batch B14
+id: s1671_third_cup_of_midnight
+title: Third Cup of Midnight
+artist: a115_jubal_frye
+year: 1986
+genre: blues
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: any
+season: winter
+phase: any
+themes: night, road, loss
+vocal: m
+source: library
+bpm: 66
+style: late-night blues, clean electric guitar, bass, slow drums, weary male vocal, slow and spare
+seed: 72537
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:23
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Truck stop open all night long
+lyrics: Pie behind the glass
+lyrics: The jukebox hums a slow one
+lyrics: And the minutes slowly pass
+[section chorus]
+bars: 8
+lyrics: Third cup of midnight, black as coal
+lyrics: Third cup of midnight, warms my soul
+lyrics: Third cup of midnight, long and low
+lyrics: Heading wherever I go
+[section verse2 < verse]
+lyrics: Waitress calls me honey now
+lyrics: Though she never knew my name
+lyrics: A trucker eats his eggs alone
+lyrics: And he does the same
+[section bridge]
+bars: 8
+lyrics: Dawn will break across the lot
+lyrics: And I'll pay and head away
+lyrics: But the cup will still be warm
+lyrics: On the counter where I lay
+[section outro]
+bars: 4

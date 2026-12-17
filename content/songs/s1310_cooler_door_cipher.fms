@@ -1,0 +1,56 @@
+# cooler door cipher: batch B05
+id: s1310_cooler_door_cipher
+title: Cooler Door Cipher
+artist: a210_tru_element
+year: 1992
+genre: hiphop
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: friends, small_town, humor
+vocal: group
+source: library
+bpm: 92
+style: hip hop crew, jazzy samples, heavy drum break, deep bass, tag-team group raps, laid-back summer groove, early 90s
+seed: 71528
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
+
+[section verse]
+bars: 8
+lyrics: Hot July, the asphalt's sticky
+lyrics: Cooler by the door humming slow
+lyrics: Pop bottles sweating, penny candy
+lyrics: Five of us ready, here we go
+lyrics: Mike drops one about his sister's bike
+lyrics: Jay says his rhymes are tight
+lyrics: Cooler door cipher, throw it down
+lyrics: Every verse is a good sound
+[section chorus]
+bars: 8
+lyrics: Cooler door cipher, circle tight
+lyrics: Trading bars into the night
+lyrics: Cooler door cipher, one more round
+lyrics: Hear the beat go down
+[section verse2 < verse]
+lyrics: Clerk is shaking his head and smiling
+lyrics: Yes, we know we've been here an hour
+lyrics: Mrs. Lee brings out a bag of ice
+lyrics: Says keep it up, you've got the power
+lyrics: Drum break clapping off the glass
+lyrics: Every kid in town will pass
+lyrics: Cooler door cipher, make it clear
+lyrics: We're not going anywhere
+[section bridge]
+bars: 8
+lyrics: One, two, three, four
+lyrics: Pass the mic and do some more
+[section intro]
+bars: 4
+[section solo]
+bars: 12
+[section outro]
+bars: 4

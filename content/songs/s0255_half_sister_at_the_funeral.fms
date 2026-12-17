@@ -1,0 +1,49 @@
+# half-sister at the funeral: est 3:00
+id: s0255_half_sister_at_the_funeral
+title: Half-Sister at the Funeral
+artist: a090_nora_pike
+year: 1992
+genre: alt_rock
+mood: melancholy, tense
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: family, loss
+vocal: f
+bpm: 96
+seed: 33905
+source: library
+style: lo-fi alternative, distorted guitar, minimal drums, raw cracked female vocal, early 90s bedroom recording, stark and spare
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: She stood in the back in a coat that didn't fit
+lyrics: Looking at the casket like she wasn't sure of it
+lyrics: We've got the same chin, we've got the same stare
+lyrics: And a father who was somewhere, but never really there
+[section chorus]
+bars: 8
+lyrics: Hello, half-sister, I've been waiting for you
+lyrics: Twenty years of birthdays that we never knew
+lyrics: There's a stranger in my mirror and she's got my eyes
+lyrics: Hello, half-sister, and it's no surprise
+[section verse2]
+bars: 8
+lyrics: We sat on the church steps with the paper cups of tea
+lyrics: Trading all the stories that he'd told to you and me
+lyrics: He was a different man to each, a different face to show
+lyrics: And we found we had the same joke and the same way to say no
+[section bridge]
+bars: 8
+lyrics: Maybe we can start now, maybe we've got time
+lyrics: Maybe we can write the story with a line by line
+lyrics: He left us each other, and it's more than we had
+lyrics: Hello, half-sister, I'm glad
+[section outro]
+bars: 16

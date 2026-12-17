@@ -1,0 +1,48 @@
+# call me after the late show: batch B05
+id: s1304_call_me_after_the_late_show
+title: Call Me After the Late Show
+artist: a185_tasha_monroe
+year: 1991
+genre: soul_rnb
+mood: tender, upbeat
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, night
+vocal: f
+source: library
+bpm: 104
+style: new jack swing, bouncy drum machine, synth bass, smooth female vocal, slick early 90s polish, groovy and flirty
+seed: 71306
+form: intro verse prechorus chorus verse2 prechorus chorus solo chorus chorus outro
+# est 2:55
+
+[section verse]
+bars: 8
+lyrics: Phone is by the pillow
+lyrics: Cord is stretched across the floor
+lyrics: TV's got the news and weather
+lyrics: Then I wait for you to call
+[section prechorus]
+bars: 4
+lyrics: Tick, tick
+lyrics: Ring, ring
+[section chorus]
+bars: 8
+lyrics: Call me after the late show
+lyrics: When the whole town is asleep
+lyrics: Call me after the late show
+lyrics: Let the quiet whisper deep
+[section verse2 < verse]
+lyrics: Mama's snoring down the hall
+lyrics: Dog is on the bed
+lyrics: I'll pick it up on the first ring
+lyrics: And hear the words you said
+[section intro]
+bars: 4
+[section solo]
+bars: 12
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# tower hum: est 3:00 (181s)
+id: s0525_tower_hum
+title: Tower Hum
+artist: a088_static_orchard
+year: 1991
+genre: alt_rock
+mood: tense, defiant
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, small_town, freedom
+vocal: group
+source: library
+bpm: 138
+style: noisy alternative rock, fuzzy distorted guitar, melodic bass, crashing drums, raw male vocal, loud-quiet dynamics, early 90s
+seed: 49927
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Climbed the fence behind the water plant
+lyrics: Got a blanket and a flashlight and a reason I can't say
+lyrics: The tower's humming at a frequency I feel in my teeth
+lyrics: And I lie in the weeds till the ground starts to sway
+[section chorus]
+bars: 8
+lyrics: Tower hum, tower hum
+lyrics: Everything I wanted to say is in the drone
+lyrics: Tower hum, tower hum
+lyrics: I'm not leaving till it tells me I'm not alone
+[section verse2]
+bars: 8
+lyrics: Dave says it's the wind in the guy wires, but he's wrong
+lyrics: I've been listening since September, it's a song
+lyrics: It sounds like all of us trying to talk at once
+lyrics: Like a sleeping town dreaming in a trance
+[section solo]
+bars: 48
+[section verse3]
+bars: 8
+lyrics: Quarter to five and the sky is going pale
+lyrics: The hum's getting softer like it's turning a page
+lyrics: I walk home through the fields with my ears all ringing
+lyrics: And I think it was singing, I think it was singing
+[section outro]
+bars: 4

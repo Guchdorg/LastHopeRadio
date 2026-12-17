@@ -1,0 +1,50 @@
+# mile marker nine: est 2:55 (175s)
+id: s0501_mile_marker_nine
+title: Mile Marker Nine
+artist: a007_lonnie_gaither
+year: 1966
+genre: country
+mood: tense, wry
+energy: 3
+tod: night
+weather: fog, rain
+season: any
+phase: any
+themes: road, night, memory
+vocal: m
+source: library
+bpm: 104
+style: early country ballad, slap bass, twangy guitar, brushed snare, plainspoken baritone male vocal, spooky storytelling feel, 1960s
+seed: 49903
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Truckers swear it happens past the bend at Hollis Creek
+lyrics: A girl in a white dress with her thumb out, pale and meek
+lyrics: She'll ask you for a ride to the house on Pruitt Hill
+lyrics: And she's gone off the seat, and the cab sits still
+[section chorus]
+bars: 8
+lyrics: Don't stop at mile marker nine
+lyrics: She's been trying to get home since fifty-nine
+lyrics: Her voice is soft, her coat is wet and thin
+lyrics: And the seat is cold when you let her in
+[section verse2]
+bars: 8
+lyrics: I drove it last October, hauling feed to Bowling Green
+lyrics: Saw a girl by the guardrail, the palest I have seen
+lyrics: I slowed, then remembered the stories, and I hit the gas
+lyrics: I swear I saw her smiling in my mirror as I passed
+[section solo]
+bars: 20
+[section verse3]
+bars: 8
+lyrics: Now I take the long way round, it adds an hour or more
+lyrics: The boys at the depot won't use that road anymore
+lyrics: Some nights on the CB there's a voice that's soft and slow
+lyrics: Asking is anybody going where she's got to go
+[section outro]
+bars: 4

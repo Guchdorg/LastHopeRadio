@@ -1,0 +1,50 @@
+# lighthouse in my chest: batch AE funk
+id: s1067_lighthouse_in_my_chest
+title: Lighthouse in My Chest
+artist: a218_jericho_satin
+year: 1984
+genre: soul_rnb
+mood: tender, hopeful
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, hope
+vocal: m
+bpm: 66
+style: mid-1980s Minneapolis rock power ballad, slow burn, falsetto male vocal, warm electric piano, big drum machine, huge soaring wailing electric guitar solo, 1984
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:23
+source: library
+seed: 61013
+
+[section intro]
+bars: 2
+[section verse]
+bars: 6
+lyrics: The harbor's dark tonight
+lyrics: The ships have all gone home
+lyrics: But there's a turning light
+lyrics: That never leaves me alone
+[section chorus]
+bars: 6
+lyrics: Lighthouse in my chest
+lyrics: Burning for you
+lyrics: Lighthouse in my chest
+lyrics: Whatever storm comes through
+[section verse2 < verse]
+lyrics: You were the far-off shore
+lyrics: I was the foggy sea
+lyrics: You never asked for more
+lyrics: Than to keep faith with me
+[section solo]
+bars: 16
+[section bridge]
+bars: 6
+lyrics: And if the water rises
+lyrics: And if the night runs long
+lyrics: I'll lift this light for you
+lyrics: Until the break of dawn
+[section outro]
+bars: 2

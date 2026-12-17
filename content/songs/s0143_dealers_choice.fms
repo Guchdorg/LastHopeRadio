@@ -1,0 +1,51 @@
+# dealer's choice: batch D song
+# est 2:54
+id: s0143_dealers_choice
+title: Dealer's Choice
+artist: a134_lucky_ferrante
+year: 1966
+genre: jazz_lounge
+mood: upbeat, wry
+energy: 4
+tod: night, evening
+weather: any
+season: any
+phase: any
+themes: humor, night, friends
+vocal: m
+source: library
+bpm: 132
+style: swinging lounge jazz, big band horns, walking bass, snappy drums, suave male vocal, up-tempo swing, mid 1960s
+seed: 4405
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: The deck is warm, the lights are
+lyrics: low, the band is on the stand
+lyrics: I've got a lady luck, a lucky tie and a tailored suit
+lyrics: the boys are at the corner with a cigar and a grin
+lyrics: and the room is swinging like a pendulum
+[section chorus]
+bars: 8
+lyrics: It's dealer's choice, baby, dealer's choice
+lyrics: what'll it be, what'll it be tonight
+lyrics: I'll take the one with the laugh in her voice
+lyrics: it's dealer's choice, and the stakes are right
+[section verse2]
+bars: 16
+lyrics: The dealer deals, the bartender
+lyrics: stirs, the waitress winks at me
+lyrics: I bet a dime on love and I'll bet it twice
+lyrics: I don't need a royal flush or an ace up my sleeve
+lyrics: I've got a song, and that's enough
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Shuffle up the night, boys, let the bass walk through
+lyrics: there's a wink in every note, and a trick or two
+[section outro]
+bars: 4

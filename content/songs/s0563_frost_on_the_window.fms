@@ -1,0 +1,47 @@
+# frost on the window: batch Q
+id: s0563_frost_on_the_window
+title: Frost on the Window
+artist: a125_vera_lux
+year: 1984
+genre: new_wave
+mood: melancholy, tender
+energy: 3
+tod: night, morning
+weather: cold
+season: winter
+phase: any
+themes: night, home, love
+vocal: f
+bpm: 116
+seed: 43959
+source: library
+style: stylish new wave, pulsing synthesizer, drum machine, staccato guitar, cool female vocal, icy and glittering, mid 80s production
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Ferns of ice across the glass, I draw a heart with my thumb
+lyrics: The streetlight through the ice makes a thousand stars
+lyrics: The bus goes by empty and the town is deaf and dumb
+lyrics: I'm waiting for a figure to walk under the lamp
+[section chorus]
+bars: 16
+lyrics: Frost on the window, write your name
+lyrics: Frost on the window, it's all the same
+lyrics: Frost on the window, melting slow
+lyrics: Where I touch the glass, I know
+[section verse2]
+bars: 8
+lyrics: Radiator ticking like a heart beneath the floor
+lyrics: Kettle on the burner and a letter on my knee
+lyrics: Wrote it twice and tore it up and wrote it all once more
+lyrics: Nothing you could read in it, just maybe me
+[section bridge]
+bars: 8
+lyrics: Cold outside, but here I glow
+lyrics: Pulses in the dark, below
+[section outro]
+bars: 8

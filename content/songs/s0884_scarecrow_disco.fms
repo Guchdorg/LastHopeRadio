@@ -1,0 +1,44 @@
+# scarecrow disco: batch Y
+id: s0884_scarecrow_disco
+title: Scarecrow Disco
+artist: a071_rocket_summer_club
+year: 1985
+genre: pop80s
+mood: upbeat
+energy: 5
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: humor, friends
+vocal: group
+bpm: 128
+style: bouncy one-hit synth-pop, sparkly keys, handclaps, drum machine, group chant chorus, mid-1980s bouncy synth-pop, sparkly keys, handclaps, drum machine, cheerful group vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82308
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Scarecrow stepped off his pole
+lyrics: Shook the straw from his sleeve
+lyrics: Crows were clapping on the fence line
+lyrics: It's the night before Halloween
+[section chorus]
+bars: 8
+lyrics: Scarecrow disco, do the stuff
+lyrics: Straw and sparkle, that's enough
+lyrics: Scarecrow disco, one more spin
+lyrics: Let the dance begin
+[section verse2 < verse]
+lyrics: Pumpkins glowing, cornfield beat
+lyrics: Moonlight on the dance floor
+lyrics: Scarecrow does the moonwalk slide
+lyrics: Then asks the crows for more
+[section solo]
+bars: 48
+[section outro]
+bars: 4

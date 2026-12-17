@@ -1,0 +1,55 @@
+id: s0655_courting_by_the_thawing_creek
+title: Courting by the Thawing Creek
+artist: a056_sparrow_hill_singers
+year: 1965
+genre: folk
+mood: upbeat, tender
+energy: 3
+tod: day, evening
+weather: any
+season: spring
+phase: any
+themes: love, river, nature
+vocal: group
+source: library
+bpm: 104
+seed: 60031
+style: traditional folk harmony, acoustic guitar, banjo, upright bass, warm group vocals, early 1960s revival, lilting and playful
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:04
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: The ice went out on Tuesday
+lyrics: with a rumble and a crack
+lyrics: The creek is running high
+lyrics: and she's running down the lane
+lyrics: I washed my face and combed my hair
+lyrics: and put my Sunday jacket back
+lyrics: And I'm meeting her at sundown
+lyrics: by the willows in the rain
+[section chorus]
+bars: 8
+lyrics: Oh, courting by the thawing creek
+lyrics: Words are hard and the water's loud
+lyrics: Courting by the thawing creek
+lyrics: I'll be bold and I'll be proud
+[section verse2 < verse]
+lyrics: She brought a basket with a loaf
+lyrics: and a jar of honey, too
+lyrics: We sat upon a boulder
+lyrics: with our feet above the foam
+lyrics: I said I'd like to marry you
+lyrics: she said I think I do
+lyrics: And we watched the ice go floating
+lyrics: down the stream toward home
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Run, creek, run, and take the winter down
+lyrics: We'll be walking back to town
+[section outro]
+bars: 8

@@ -1,0 +1,50 @@
+# wait for me at the gate: batch AD love ballads
+id: s1058_wait_for_me_at_the_gate
+title: Wait for Me at the Gate
+artist: a040_wolf_hollow
+year: 1989
+genre: classic_rock
+mood: hopeful, tender
+energy: 3
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: love, road
+vocal: group
+bpm: 74
+style: 1980s arena rock power ballad, clean arpeggio guitar verses, big distorted chorus, soaring guitar solo after second chorus, lighters-up, slow tempo, late 1980s, heavy but tender
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:28
+source: library
+seed: 43014
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I'm on the long road headed back
+lyrics: The night is closing in
+lyrics: I've got a ring inside my coat
+lyrics: And a lifetime to begin
+[section chorus]
+bars: 8
+lyrics: Wait for me at the gate
+lyrics: I'm not that far away
+lyrics: Wait for me at the gate
+lyrics: I'll be there by the break of day
+[section verse2 < verse]
+lyrics: The tour is over, the lights are down
+lyrics: There's nothing left to prove
+lyrics: The only crowd I want to see
+lyrics: Is you and only you
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: So keep the porch light shining bright
+lyrics: Leave the screen door wide
+lyrics: I'm coming home, I'm coming home
+lyrics: With my heart at your side
+[section outro]
+bars: 4

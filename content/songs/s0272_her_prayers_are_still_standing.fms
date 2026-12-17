@@ -1,0 +1,49 @@
+# her prayers are still standing: est 2:57
+id: s0272_her_prayers_are_still_standing
+title: Her Prayers Are Still Standing
+artist: a146_jordan_road_singers
+year: 1984
+genre: gospel
+mood: hopeful, tender
+energy: 3
+tod: morning, evening
+weather: any
+season: any
+phase: any
+themes: faith, family
+vocal: group
+bpm: 92
+seed: 36132
+source: library
+style: southern gospel choir, piano, organ, bass, warm mixed choir, call and response, 1980s, rising and joyful
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:57
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Mother knelt beside the bed in the early morning gray
+lyrics: She prayed for every one of us in her own simple way
+lyrics: She called out all our names, one by one by one
+lyrics: And she never missed a morning, till her work was done
+[section chorus]
+bars: 8
+lyrics: Her prayers are still standing, they're still standing
+lyrics: Like an oak tree in the storm, they're still standing
+lyrics: Every word she whispered, every tear she cried
+lyrics: Her prayers are still standing, by our side
+[section verse2]
+bars: 8
+lyrics: She's gone on up to glory, but the prayers are in the air
+lyrics: Holding up the children and the grandchildren with care
+lyrics: When I'm lost, I feel them like a hand beneath my feet
+lyrics: Lifting up my steps, making a way that's sweet
+[section bridge]
+bars: 8
+lyrics: Now I kneel beside the bed with my own children near
+lyrics: And I pray the prayers she taught me, loud and clear
+lyrics: And the line goes on and on, mother to daughter to son
+lyrics: Her prayers are still standing, and we are not done
+[section outro]
+bars: 12

@@ -1,0 +1,4 @@
+name=Survivor Radio Spike
+id=SurvivorRadioSpike
+description=Throwaway test: plays mod audio through an in-game radio tuned to 100.4 FM.
+versionMin=42.0.0

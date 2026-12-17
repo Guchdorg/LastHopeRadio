@@ -1,0 +1,247 @@
+# Last Hope Radio: song intros, batch B15
+
+@intro_s1683_01
+#: category=intro for_song=s1683_tobacco_barn_dance
+Shady Grove Gamblers, with Tobacco Barn Dance.
+Somewhere a loft is swept and waiting.
+I would go. I would stand by the wall and tap one foot.
+
+@intro_s1684_01
+#: category=intro for_song=s1684_quarters_in_a_coffee_can
+Dee Dee Calhoun sings Quarters in a Coffee Can.
+I have never felt so seen by a laundry room.
+Bring your own quarters, and maybe a tissue.
+
+@intro_s1685_01
+#: category=intro for_song=s1685_mama_keeps_the_gravy_spoon
+Rhonda Faye Whitlow says Mama keeps the gravy spoon.
+I respect any woman with a spoon and a plan.
+This is Mama Keeps the Gravy Spoon.
+
+@intro_s1686_01
+#: category=intro for_song=s1686_eight_miles_of_gravel_dust
+Ginny Lou Hatcher, with Eight Miles of Gravel Dust.
+My truck would not survive eight miles of anything.
+Ginny Lou's would, apparently.
+
+@intro_s1687_01
+#: category=intro for_song=s1687_candle_in_the_barn_window
+Callie Marsh, with a candle in a barn window.
+It is a very small light, and it is plenty.
+This is Candle in the Barn Window.
+
+@intro_s1688_01
+#: category=intro for_song=s1688_two_names_on_a_mailbox
+Birdie and Roy Lyle sing Two Names on a Mailbox.
+Roy painted the letters himself, and Birdie corrected the spacing.
+I am told that is marriage.
+
+@intro_s1689_01
+#: category=intro for_song=s1689_radiator_summer
+Rex Halvorsen with Radiator Summer.
+Every kid in Kentucky has stood beside a steaming car.
+It is practically a rite of passage. Here we go.
+
+@intro_s1690_01
+#: category=intro for_song=s1690_pawn_shop_telecaster
+Rust County Line, and Pawn Shop Telecaster.
+I once bought a banjo at a pawn shop. It was missing three strings and a story.
+Let's see what these guys did.
+
+@intro_s1691_01
+#: category=intro for_song=s1691_speaker_hung_on_the_window
+Johnny Vandergriff, and Speaker Hung on the Window.
+Drive-in movies, tinny sound, and a mosquito in the back seat.
+This is the best summer you ever had.
+
+@intro_s1692_01
+#: category=intro for_song=s1692_furnace_eyes
+Tin Cathedral, with Furnace Eyes.
+This one is loud and a little scary, like a steel mill at midnight.
+I have my ear plugs ready.
+
+@intro_s1693_01
+#: category=intro for_song=s1693_lava_lamp_sermon
+Velvet Hammer Union, with Lava Lamp Sermon.
+I have a lamp like that. It has never once given me advice.
+Maybe I was not listening.
+
+@intro_s1694_01
+#: category=intro for_song=s1694_paper_flag_in_the_rain
+Sundown Parade, and Paper Flag in the Rain.
+A flag made of paper has no business in a storm.
+That is exactly why I love it.
+
+@intro_s1695_01
+#: category=intro for_song=s1695_clothesline_weather
+Sally Rudd, with Clothesline Weather.
+A good morning is wet sheets and a decent breeze.
+I am hanging my towel out right now. It is going well.
+
+@intro_s1696_01
+#: category=intro for_song=s1696_the_ferryman_s_boy
+Hollis Greer sings The Ferryman's Boy.
+Fog on a river, a lantern, and a boy who stayed behind.
+It is gentle and a little sad. Sit down for this one.
+
+@intro_s1697_01
+#: category=intro for_song=s1697_quilting_frame_song
+Sparrow Hill Singers, with Quilting Frame Song.
+Seven women, one table, and every scrap has a name.
+I would trade my whole blanket pile for one quilt like that.
+
+@intro_s1698_01
+#: category=intro for_song=s1698_pickup_truck_almanac
+Two Rivers Ramblers, with Pickup Truck Almanac.
+Frost on the thirteenth, according to a glove box.
+It is wrong about as often as I am. Enjoy.
+
+@intro_s1699_01
+#: category=intro for_song=s1699_silver_moth_on_the_screen
+Sheila Navarro sings Silver Moth on the Screen.
+One kitchen bulb, one moth, one very patient heart.
+Listen close, it gets quiet in the middle.
+
+@intro_s1700_01
+#: category=intro for_song=s1700_rowboat_in_the_reeds
+Evening Harbor, with Rowboat in the Reeds.
+Fog, a heron, and a thermos. That is my entire retirement plan.
+Row gently.
+
+@intro_s1701_01
+#: category=intro for_song=s1701_thermos_of_cocoa
+Lindsey and Mark Aldridge, with Thermos of Cocoa.
+Snow day, thermos, and someone to pour for.
+This is the nicest sentence I know. Here is the song.
+
+@intro_s1702_01
+#: category=intro for_song=s1702_polaroid_on_the_dashboard
+Neal Everett, with Polaroid on the Dashboard.
+Instant photos fade, and so do dashboards, and so does my patience.
+Anyway, nice song. Truly.
+
+@intro_s1703_01
+#: category=intro for_song=s1703_food_court_wishing_well
+Glass Metro, and Food Court Wishing Well.
+I have wished at a mall fountain. I wished for a better haircut. It did not work.
+Anyway, dance.
+
+@intro_s1704_01
+#: category=intro for_song=s1704_answering_machine_tape
+Crystal Avenue, with Answering Machine Tape.
+We all had that one message we replayed until the tape wore thin.
+Mine was from a dentist. Anyway, this one is better.
+
+@intro_s1705_01
+#: category=intro for_song=s1705_skate_night_slipstream
+Pastel Riot, with Skate Night Slipstream.
+I fell down at a roller rink in nineteen eighty-five. I have never gotten up all the way.
+Join me on the floor.
+
+@intro_s1706_01
+#: category=intro for_song=s1706_thrift_store_cardigan
+Fuzzbucket, with Thrift Store Cardigan.
+I own a cardigan like that. It came with a coupon in the pocket, from nineteen seventy.
+Loud and fuzzy. Hold on.
+
+@intro_s1707_01
+#: category=intro for_song=s1707_cellar_stack_hum
+Gravel Saint, with Cellar Stack Hum.
+Four kids, a wet cellar, and an amplifier older than all of them.
+My ears hurt just thinking about it.
+
+@intro_s1708_01
+#: category=intro for_song=s1708_grain_dust_daydream
+Gristmill, with Grain Dust Daydream.
+Fog, a silo, and that smell of warm corn at six in the morning.
+It is my favorite smell, and I will not apologize.
+
+@intro_s1709_01
+#: category=intro for_song=s1709_clock_in_hymn
+Jack Loomis and the Night Shift, with Clock-In Hymn.
+This one is for anyone who ever ate supper from a vending machine.
+That is a lot of you. I see you.
+
+@intro_s1710_01
+#: category=intro for_song=s1710_foreman_s_last_whistle
+Blue Collar Sky, with Foreman's Last Whistle.
+A whole career, a cake, and a whistle. I get a little misty at cake.
+Here it is.
+
+@intro_s1711_01
+#: category=intro for_song=s1711_bus_station_coffee_blues
+Slim Harlan Poole, and Bus Station Coffee Blues.
+If you have never drunk coffee at a bus station at two in the morning, you have lived a fuller life.
+Go ahead, Slim.
+
+@intro_s1712_01
+#: category=intro for_song=s1712_flooded_cellar_boogie
+The Delta Salt Kings, with Flooded Cellar Boogie.
+I have had a wet basement. Nobody boogied.
+These fellows took the better approach.
+
+@intro_s1713_01
+#: category=intro for_song=s1713_broke_down_on_a_borrowed_mule
+Willie Lee Brandt sings Broke Down on a Borrowed Mule.
+I have been broken down on many things. A mule is a new one.
+Please enjoy his difficulty.
+
+@intro_s1714_01
+#: category=intro for_song=s1714_cold_crock_mornings
+Laurel Fork Mountain Band, with Cold Crock Mornings.
+There is nothing colder or better than spring water in July.
+Here comes the banjo. Hold your hat.
+
+@intro_s1715_01
+#: category=intro for_song=s1715_whippoorwill_at_the_gate
+Dwight Ellard, and Whippoorwill at the Gate.
+If you have ever heard a whippoorwill at dusk, you know the sound.
+Dwight sings what it would say, if it could.
+
+@intro_s1716_01
+#: category=intro for_song=s1716_escalator_daydream
+Digital Zoo, and Escalator Daydream.
+I have also ridden an escalator very slowly on purpose.
+We are not so different, Digital Zoo and I.
+
+@intro_s1717_01
+#: category=intro for_song=s1717_static_in_the_streetlamp
+Cold Fountain, with Static in the Streetlamp.
+A flickering streetlamp in the fog is the best cover art I can think of.
+It is a little eerie. Lights on.
+
+@intro_s1718_01
+#: category=intro for_song=s1718_kitchen_radio_slow_dance
+Walter and Ruthie Gaines, with Kitchen Radio Slow Dance.
+A radio on the counter, soap on your hands, and someone who still asks.
+I am putting my radio on the counter.
+
+@intro_s1719_01
+#: category=intro for_song=s1719_double_shift_devotion
+Rory Whitlock, with Double Shift Devotion.
+Two jobs, one bus pass, and a lot of love.
+I have never worked a double shift. I have worked a very long single one.
+
+@intro_s1720_01
+#: category=intro for_song=s1720_gravel_lane_matinee
+Glen Ames Ensemble, with Gravel Lane Matinee.
+No words on this one, just strings, flute, and a nice spring afternoon.
+Take your time. It will wait.
+
+@intro_s1721_01
+#: category=intro for_song=s1721_dime_tip_jar_serenade
+Lucky Ferrante, and Dime Tip Jar Serenade.
+Smoky room, small change, big heart.
+If you are ever in a lounge, tip the piano. They remember.
+
+@intro_s1722_01
+#: category=intro for_song=s1722_bell_rope_morning
+Sister Lorraine Tibbs, with Bell Rope Morning.
+A church bell at dawn is one of the best alarm clocks in Kentucky.
+Let her ring it for you.
+
+@intro_s1723_01
+#: category=intro for_song=s1723_ice_cooler_cipher
+Tru Element, with Ice Cooler Cipher.
+A corner store, a cold soda, and a lot of rhymes.
+I like how they treat the step like a stage.

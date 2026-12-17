@@ -1,0 +1,44 @@
+# flicker in the stairwell: batch V
+id: s0769_flicker_in_the_stairwell
+title: Flicker in the Stairwell
+artist: a089_dim_hallway
+year: 1988
+genre: alt_rock
+mood: melancholy, tense
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, memory
+vocal: group
+bpm: 100
+style: moody indie rock, reverb guitar, steady drums, hushed male vocal, brooding bass, late 80s, cold and echoing
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82193
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sixth floor landing, and the bulb's gone weak
+lyrics: Footsteps in the concrete, nobody speaks
+lyrics: I count the steps and I lose my place
+lyrics: There's a flicker in the stairwell, on your face
+[section chorus]
+bars: 8
+lyrics: Flicker in the stairwell, don't go out
+lyrics: Flicker in the stairwell, there's a doubt
+lyrics: I'm halfway home, and I can't tell where
+lyrics: Flicker in the stairwell, and you're there
+[section verse2 < verse]
+lyrics: The elevator's broken, so we climb the old way
+lyrics: Past the doors of strangers, with the radios that play
+lyrics: I knock at your door, and the light goes on
+lyrics: And the flicker in the stairwell is gone
+[section solo]
+bars: 28
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# mandolin on the midnight bus: batch B02
+id: s1176_mandolin_on_the_midnight_bus
+title: Mandolin on the Midnight Bus
+artist: a204_big_sandy_pickers
+year: 1991
+genre: bluegrass
+mood: wry, tender
+energy: 4
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: road, night, friends
+vocal: group
+source: library
+bpm: 120
+style: progressive bluegrass, banjo, fiddle, mandolin, tight harmonies, bright recording, early 90s, driving and rainy
+seed: 96232
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:48
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Seat belongs to nobody
+lyrics: Rain is on the glass
+lyrics: Mandolin across my knees
+lyrics: I pick as miles pass
+[section chorus]
+bars: 8
+lyrics: Mandolin on the midnight bus
+lyrics: Playing for the driver
+lyrics: Mandolin on the midnight bus
+lyrics: And a sleepy fiddler
+[section verse2 < verse]
+lyrics: Old man in the back row nods
+lyrics: Counts the time with a cane
+lyrics: Passing through a small town
+lyrics: Where a streetlamp's in the rain
+[section solo]
+bars: 36
+[section outro]
+bars: 4

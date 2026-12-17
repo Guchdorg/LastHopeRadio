@@ -1,0 +1,51 @@
+# leaving bell creek: batch A
+id: s0030_leaving_bell_creek
+title: Leaving Bell Creek
+artist: a116_the_bell_creek_boys
+year: 1963
+genre: bluegrass
+mood: melancholy, defiant
+energy: 5
+tod: day
+weather: any
+season: any
+phase: any
+themes: road, family, small_town
+vocal: group
+bpm: 132
+seed: 30101
+source: library
+style: traditional bluegrass, blazing fast banjo, mandolin chop, fiddle, upright bass, high lonesome harmony vocals, 1960s mono, driving breakdown tempo
+form: intro verse chorus banjo verse2 chorus fiddle verse3 chorus banjo chorus outro
+# est 3:01
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Daddy drove the coal truck and he coughed at night in bed
+lyrics: I swore I'd never follow where the black dust leads
+lyrics: I've got a cardboard suitcase and a dollar bill in hand
+lyrics: and a bus ticket to a bigger place than here
+[section chorus]
+bars: 8
+lyrics: I'm leaving Bell Creek, but Bell Creek's leaving never me
+lyrics: every hill I climb will be the one I used to see
+lyrics: I'll carry all the mountains in the pocket of my coat
+lyrics: I'm leaving Bell Creek, but I'm not leaving home
+[section banjo]
+bars: 12
+[section verse2 < verse]
+lyrics: Mama packed a biscuit and she wiped her eyes on her sleeve
+lyrics: she said the bus is waiting, and she said it with a smile
+lyrics: my little brother's holding on, he doesn't want to let go
+lyrics: and the whistle's calling, calling down the mile
+[section fiddle]
+bars: 12
+[section verse3 < verse]
+lyrics: Now I've been in Cincinnati for a good ten years or more
+lyrics: I've got a job and kids and a house with a brick wall
+lyrics: but I wake up in the morning with the mountain on my tongue
+lyrics: and I dream of Bell Creek, clear and tall
+[section outro]
+bars: 4

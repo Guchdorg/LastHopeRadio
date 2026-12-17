@@ -1,0 +1,50 @@
+# ferryman's daughter: batch A
+id: s0020_ferryman_s_daughter
+title: Ferryman's Daughter
+artist: a020_jimmy_ray_stallworth
+year: 1976
+genre: country
+mood: tender, melancholy
+energy: 2
+tod: evening, night
+weather: rain
+season: any
+phase: any
+themes: river, love
+vocal: m
+bpm: 80
+seed: 20765
+source: library
+style: country soul, warm electric piano, steel guitar, mid-tempo drums, husky male vocal, 1970s, rainy-night groove
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:12
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: She works the old ferry when the rain comes down
+lyrics: she knows the sandbars like the lines inside her hand
+lyrics: I crossed with her one evening with a suitcase and a plan
+lyrics: and I never made it over to the other side of land
+[section chorus]
+bars: 8
+lyrics: Oh, the ferryman's daughter, she carried me across
+lyrics: she laughed at all my questions and she told me I was lost
+lyrics: the water's deep and brown, and the rain won't let me go
+lyrics: the ferryman's daughter, I'll never let her go
+[section verse2 < verse]
+lyrics: Her daddy plays harmonica and he never says a word
+lyrics: he watches me and smiles at every plank I pound
+lyrics: she says the river's older than the both of us combined
+lyrics: and there's nowhere that I'd rather be than in her sound
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Some men cross the water just to get the other side
+lyrics: some men cross it twice and swear they'll never cross again
+lyrics: I stayed upon the landing and I learned to tie the rope
+lyrics: and I watched for her lantern in the rain
+[section outro]
+bars: 4

@@ -1,0 +1,48 @@
+# roller rink heartbeat: batch V
+id: s0763_roller_rink_heartbeat
+title: Roller Rink Heartbeat
+artist: a067_dana_mercer
+year: 1987
+genre: pop80s
+mood: upbeat, hopeful
+energy: 5
+tod: evening
+weather: any
+season: any
+phase: any
+themes: friends, love
+vocal: f
+bpm: 126
+style: dance pop, glossy synthesizers, punchy drum machine, slap bass, confident female vocal, late 80s production, glittering and fast
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 3:03
+source: library
+seed: 82187
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Disco ball spinning and the floor's like glass
+lyrics: Skates on my feet and I'm learning to pass
+lyrics: He's by the snack bar with a soda in his hand
+lyrics: I'm gonna glide on over, and I'll make my stand
+[section chorus]
+bars: 8
+lyrics: My heart beats on the roller rink
+lyrics: Round and round, I can't even think
+lyrics: Lights go low, the music's loud
+lyrics: Roller rink heartbeat, in the crowd
+[section verse2 < verse]
+lyrics: Backwards, backwards, show him what I got
+lyrics: Couples skate slow, but I'm feeling hot
+lyrics: He takes my hand, and the world just flies
+lyrics: Roller rink heartbeat, in his eyes
+[section bridge]
+bars: 8
+lyrics: Spin me round, spin me round
+lyrics: Never touch the ground
+[section solo]
+bars: 40
+[section outro]
+bars: 4

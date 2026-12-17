@@ -1,0 +1,62 @@
+# Last Hope Radio: lore
+@lore_station_name_01
+#: category=lore days=3-
+I'll tell you how this station got its name.
+Day three, it was late, and I was staring at the dead air.
+The old name, Hometown one hundred point four,
+felt like it belonged to someone else.
+So I wrote a new name on a sticky note and put it on the
+board.
+Last Hope Radio.
+It sounded dramatic when I said it out loud. I'm keeping it.
+It's still stuck up there, a little crooked.
+
+@lore_irvington_01
+#: category=lore
+Irvington's a small town.
+Quiet, with a long main street.
+We had one stoplight, one diner,
+and one very good feed store.
+When I was a kid, I thought it was the whole world.
+Then I got a ham radio and found out how far away
+everything was.
+Funny.
+I think I like it better small.
+
+@lore_overnight_01
+#: category=lore tod=night
+Before all this, I ran the overnight shift as the summer intern.
+Four hours of music, a weather break, and one phone call,
+if I was lucky.
+Usually it was a trucker asking for a slow song.
+I always played him one.
+I miss that guy.
+I hope he's somewhere with the windows down.
+
+@lore_news_01
+#: category=lore phase=early
+In the first days, the TV said stay indoors.
+Then the radio said stay indoors.
+Then both of them said nothing for a long time.
+That's when I turned the transmitter on and started talking.
+Somebody had to say something.
+So I did.
+
+@lore_library_01
+#: category=lore
+The station library has thousands of records.
+Big wooden shelves,
+all alphabetized by somebody with excellent handwriting.
+I don't know who she was, but I'd like to thank her.
+Every one of those spines is a little door.
+I open one, and for three minutes, the world is bigger.
+
+@lore_generator_01
+#: category=lore
+The backup generator was installed after a big ice storm
+years ago.
+The old manager insisted,
+and everybody grumbled about the cost.
+Now it's the most important thing in the building.
+Funny how the person who worries the most is usually right.
+Thank you, old manager, wherever you are.

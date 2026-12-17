@@ -1,0 +1,32 @@
+# lullaby for someone not yet born: est 3:00
+id: s0270_lullaby_for_someone_not_yet_born
+title: Lullaby for Someone Not Yet Born
+artist: a141_sandra_whitlock
+year: 1991
+genre: instrumental
+mood: tender, hopeful
+energy: 1
+tod: night
+weather: any
+season: any
+phase: any
+themes: family, hope
+vocal: none
+bpm: 72
+seed: 35870
+meter: 3
+source: library
+style: solo piano instrumental, gentle melodic piano in three-four time, light reverb, slow lullaby theme, tender and unhurried, early 90s
+form: intro theme theme2 bridge theme outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section theme]
+bars: 16
+[section theme2]
+bars: 16
+[section bridge]
+bars: 8
+[section outro]
+bars: 8

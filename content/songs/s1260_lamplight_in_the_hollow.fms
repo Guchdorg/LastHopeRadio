@@ -1,0 +1,48 @@
+# lamplight in the hollow: batch B04
+id: s1260_lamplight_in_the_hollow
+title: Lamplight in the Hollow
+artist: a204_big_sandy_pickers
+year: 1990
+genre: bluegrass
+mood: peaceful, tender
+energy: 3
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: home, family, nature
+vocal: group
+source: library
+bpm: 96
+style: progressive bluegrass, banjo, fiddle, mandolin, tight harmonies, bright modern recording, easy waltz-like sway, early 1990s
+seed: 29265
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Smoke curls up from the chimney stack
+lyrics: Coon dog sleeping by the back
+lyrics: Mama's got the lamp lit low
+lyrics: Down in the hollow where the creek runs slow
+[section chorus]
+bars: 12
+lyrics: Lamplight in the hollow, shining through
+lyrics: Lamplight in the hollow, calling you
+lyrics: However far the road might wind
+lyrics: There's a lamp for you to find
+[section verse2 < verse]
+lyrics: Brother's on the banjo, sister's on the strings
+lyrics: Granddad's tapping time on his knee
+lyrics: Biscuits on the stove and an apple pie
+lyrics: The stars come out, and so do I
+[section bridge]
+bars: 8
+lyrics: Mountains fold around us like a quilt
+lyrics: Stars are stitches in the sky
+lyrics: We don't need a whole lot more
+lyrics: Than this old lamp and an open door
+[section outro]
+bars: 8

@@ -1,0 +1,31 @@
+# tobacco barn two-step: batch Q
+id: s0584_tobacco_barn_two_step
+title: Tobacco Barn Two-Step
+artist: a138_cal_sutherland
+year: 1970
+genre: instrumental
+mood: upbeat, peaceful
+energy: 3
+tod: day
+weather: clear
+season: fall
+phase: any
+themes: work, small_town
+vocal: none
+bpm: 108
+seed: 44127
+source: library
+style: instrumental country guitar, clean twangy electric lead, steel guitar, light drums, no vocals, easy two-step, 1970s
+form: intro theme theme2 theme bridge theme2 theme outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section theme]
+bars: 16
+[section theme2]
+bars: 8
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

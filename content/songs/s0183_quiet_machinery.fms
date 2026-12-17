@@ -1,0 +1,29 @@
+# quiet machinery: est 3:15
+id: s0183_quiet_machinery
+title: Quiet Machinery
+artist: a139_starling_keys
+year: 1992
+genre: instrumental
+mood: hopeful, wry
+energy: 3
+tod: morning, day
+weather: any
+season: any
+phase: any
+themes: work, rebuilding
+vocal: none
+source: library
+bpm: 108
+style: ambient synth instrumental, pulsing sequenced arpeggios, warm analog pads, steady soft drum machine, bubbling bass, early 90s, forward-moving and hopeful, no vocals
+seed: 18339
+form: intro theme theme2 bridge theme outro
+
+[section intro]
+bars: 4
+[section theme]
+bars: 24
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

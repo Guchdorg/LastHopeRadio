@@ -1,0 +1,49 @@
+# calculator romance: batch B13
+id: s1634_calculator_romance
+title: Calculator Romance
+artist: a128_digital_zoo
+year: 1983
+genre: new_wave
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: any
+season: spring
+phase: any
+themes: love, humor
+vocal: group
+source: library
+bpm: 130
+style: early 1980s robotic synth new wave, sequenced synthesizers, drum machine, playful vocoder-like group vocals, quirky and mechanical, bouncy
+seed: 41634
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+# est 2:49
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Seven plus eight is fifteen
+lyrics: That is how I feel
+lyrics: You are my decimal point
+lyrics: In the plus and minus reel
+[section chorus]
+bars: 8
+lyrics: Calculator romance
+lyrics: Push the button, take a chance
+lyrics: Calculator romance
+lyrics: Count me in for the dance
+[section verse2 < verse]
+lyrics: Divide the night by two of us
+lyrics: Multiply the stars
+lyrics: Square root of your sweetness
+lyrics: Beats the beeps on Mars
+[section solo]
+bars: 28
+[section verse3 < verse]
+lyrics: Clear the screen and start again
+lyrics: Every day brand new
+lyrics: Press the equals button
+lyrics: And it comes out me and you
+[section outro]
+bars: 4

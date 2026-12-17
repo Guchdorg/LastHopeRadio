@@ -1,0 +1,44 @@
+# midnight bus stop: batch V
+id: s0768_midnight_bus_stop
+title: Midnight Bus Stop
+artist: a084_toni_rae_pickett
+year: 1991
+genre: soul_rnb
+mood: tender, melancholy
+energy: 2
+tod: night
+weather: rain
+season: any
+phase: any
+themes: night, love, rain
+vocal: f
+bpm: 70
+style: contemporary rhythm and blues, synth bass, programmed beat, lush keys, smooth female vocal, early 1990s, slow and intimate
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:58
+source: library
+seed: 82192
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Streetlight humming over the empty bench
+lyrics: The last bus is late in the drizzling drench
+lyrics: Your coat's around my shoulders, it smells like rain
+lyrics: I'm not in any hurry for the ride again
+[section chorus]
+bars: 8
+lyrics: Midnight bus stop, stay with me
+lyrics: Midnight bus stop, wait and see
+lyrics: If the bus never comes, I won't mind
+lyrics: Midnight bus stop, you're so kind
+[section verse2 < verse]
+lyrics: Puddles on the pavement, reflecting every light
+lyrics: Your hand finds my hand in the soft midnight
+lyrics: The driver's out there somewhere, lost in the stream
+lyrics: Midnight bus stop, like a dream
+[section solo]
+bars: 4
+[section outro]
+bars: 4

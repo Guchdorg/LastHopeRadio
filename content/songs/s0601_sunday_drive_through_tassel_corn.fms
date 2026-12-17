@@ -1,0 +1,31 @@
+# sunday drive through tassel corn: batch R
+id: s0601_sunday_drive_through_tassel_corn
+title: Sunday Drive Through Tassel Corn
+artist: a137_harmon_lake_orchestra
+year: 1970
+genre: instrumental
+mood: peaceful, hopeful
+energy: 2
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: road, nature, home
+vocal: none
+bpm: 84
+seed: 51145
+source: library
+style: easy listening orchestra, lush strings, soft brass, harp, gentle rhythm, instrumental, early 1970s, sunny country drive
+form: intro theme theme2 bridge theme outro
+# est 3:03
+
+[section intro]
+bars: 4
+[section theme]
+bars: 16
+[section theme2]
+bars: 16
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

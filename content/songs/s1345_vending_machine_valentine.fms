@@ -1,0 +1,48 @@
+# vending machine valentine: batch B06
+id: s1345_vending_machine_valentine
+title: Vending Machine Valentine
+artist: a200_marta_lindqvist
+year: 1984
+genre: new_wave
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: clear
+season: winter
+phase: any
+themes: humor, love, small_town
+vocal: f
+source: library
+bpm: 132
+style: quirky synth new wave, staccato keyboard, bouncy bass, brisk drums, cool deadpan female vocal, mid 1980s, jerky and bright
+seed: 42952
+form: intro verse chorus solo verse2 chorus solo bridge chorus chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Quarter in the slot and the candy drops
+lyrics: Heart-shaped box and a bag of pops
+lyrics: I bought you a valentine from a machine
+lyrics: It's the best thing that I've ever seen
+[section chorus]
+bars: 8
+lyrics: Vending machine valentine
+lyrics: Press the button, you are mine
+lyrics: Vending machine valentine
+lyrics: Exact change, and you're fine
+[section solo]
+bars: 16
+[section verse2 < verse]
+lyrics: Row B four, a chocolate heart
+lyrics: Row C seven, a paper dart
+lyrics: The coil goes round and the treat comes down
+lyrics: You're the only one in this town
+[section bridge]
+bars: 8
+lyrics: Beep, beep, boop, beep
+lyrics: Love is cheap, cheap, cheap
+[section outro]
+bars: 4

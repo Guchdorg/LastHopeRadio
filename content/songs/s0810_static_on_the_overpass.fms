@@ -1,0 +1,44 @@
+# static on the overpass: batch W
+id: s0810_static_on_the_overpass
+title: Static on the Overpass
+artist: a094_pale_antenna
+year: 1990
+genre: alt_rock
+mood: melancholy, peaceful
+energy: 3
+tod: night
+weather: fog
+season: fall
+phase: any
+themes: road, night, memory
+vocal: group
+bpm: 118
+style: dreamy alternative rock, shimmering guitars, soft drums, whispery female and male vocals, hazy and wide, early 1990s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:07
+source: library
+seed: 82234
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Radio dial in the dark
+lyrics: Fog around the parking lot
+lyrics: A voice through the static says hello
+lyrics: I can't tell where it wants to go
+[section chorus]
+bars: 8
+lyrics: Static on the overpass
+lyrics: Hum of the night, hum of the glass
+lyrics: Signal fading, signal near
+lyrics: Static on the overpass, are you here?
+[section verse2 < verse]
+lyrics: Passing cars like silver fish
+lyrics: Every taillight is a wish
+lyrics: Hold the line and turn it low
+lyrics: Someone out there, I know
+[section solo]
+bars: 44
+[section outro]
+bars: 4

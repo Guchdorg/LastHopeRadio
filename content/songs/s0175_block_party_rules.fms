@@ -1,0 +1,59 @@
+# block party rules: est 3:03
+id: s0175_block_party_rules
+title: Block Party Rules
+artist: a003_the_mason_street_crew
+year: 1992
+genre: hiphop
+mood: upbeat, hopeful
+energy: 4
+tod: day, evening
+weather: clear
+season: summer
+phase: any
+themes: friends, small_town, home
+vocal: group
+source: library
+bpm: 94
+style: 1992 boom-bap hip hop, dusty drum breaks, warm funky bass, bright horn sample stab, group raps trading verses, shout-along crowd hook
+seed: 17531
+form: intro verse hook verse2 hook break hook outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Rule number one: bring something to share
+lyrics: potato salad, speakers, or a folding chair
+lyrics: rule number two: if you're hungry, you eat
+lyrics: rule number three: keep the music on the street
+lyrics: Fire hydrant sprinkler, kids in a line
+lyrics: grandma on the stoop says everything is fine
+lyrics: rule number four: if you're new, you're a friend
+lyrics: we don't do a stranger, we do a start with no end
+lyrics: Barbecue smoke and the bassline thump
+lyrics: uncle's on the grill with a grin and a pump
+lyrics: rule number five: if the beat is right
+lyrics: you can dance till the porch lights come on at night
+[section verse2 < verse]
+lyrics: Rule number six: we look out for each other
+lyrics: if you lose your keys, you can crash at my mother's
+lyrics: rule number seven: bring a smile, leave a frown
+lyrics: we got the whole block holding the whole town down
+lyrics: Double-dutch ropes and a boom-box wave
+lyrics: seven-year-old champion, ain't got a thing to save
+lyrics: rule number eight: don't forget your name
+lyrics: and remember every face when you walk back to your lane
+lyrics: Moon over the roof and the sparklers go high
+lyrics: somebody's got a story and it makes us cry
+lyrics: rule number nine: you can't fake the feeling
+lyrics: and the last rule's love, that's the one we're dealing
+[section hook]
+bars: 8
+lyrics: Block party rules, we run it tonight
+lyrics: block party rules, everybody's alright
+lyrics: bring your people, bring your heart
+lyrics: block party rules, that's the start
+[section break]
+bars: 16
+[section outro]
+bars: 4

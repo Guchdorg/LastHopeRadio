@@ -1,0 +1,44 @@
+# kitchen light across the lane: batch AA
+id: s0957_kitchen_light_across_the_lane
+title: Kitchen Light Across the Lane
+artist: a168_aubrey_lane
+year: 1980
+genre: soft_rock
+mood: tender, peaceful
+energy: 2
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: home, small_town, love
+vocal: m
+bpm: 88
+style: 1970s soft rock, fingerpicked guitar, warm electric piano, gentle strings, smooth
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:54
+source: library
+seed: 82381
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Your kitchen light across the lane
+lyrics: Yellow squares in the soft rain
+lyrics: I wave at the window when I walk the dog
+lyrics: You wave back through the evening fog
+[section chorus]
+bars: 8
+lyrics: Kitchen light across the lane
+lyrics: Steady glow, a quiet flame
+lyrics: Who needs more than a neighbor's hand
+lyrics: A little light in this land
+[section verse2 < verse]
+lyrics: You left a plate of cornbread on my rail
+lyrics: Gave me a tomato, bruised and pale
+lyrics: We never say much when we talk
+lyrics: Just the weather and a porch swing walk
+[section solo]
+bars: 16
+[section outro]
+bars: 4

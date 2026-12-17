@@ -1,0 +1,50 @@
+# neon taxi, wet street: batch AB
+id: s1003_neon_taxi_wet_street
+title: Neon Taxi, Wet Street
+artist: a179_chrome_parade
+year: 1986
+genre: pop80s
+mood: upbeat, wry
+energy: 4
+tod: night
+weather: rain
+season: summer
+phase: any
+themes: rain, night, freedom
+vocal: group
+bpm: 116
+style: dance pop, slap bass synth, electronic drums, shiny synth stabs, group chant chorus, dance pop, slap bass synth, electronic drums, shiny synth stabs, group chant chorus, 1980s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:53
+source: library
+seed: 82427
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rain on the glass, city lights spin
+lyrics: Taxi in the dark, let me in
+lyrics: Neon on the pavement, red and blue
+lyrics: Take me anywhere with you
+[section chorus]
+bars: 8
+lyrics: Neon taxi, wet street
+lyrics: Hear the engine, feel the beat
+lyrics: Neon taxi, wet street
+lyrics: Dance all night till we meet
+[section verse2 < verse]
+lyrics: Wipers keeping time with the radio
+lyrics: Driver's got a story, don't you know
+lyrics: Puddles splash and the stars go out
+lyrics: We're the only ones about
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Stop at the corner, one more song
+lyrics: Everybody sing along
+lyrics: Rain keeps falling, we keep going
+lyrics: Taxi, take me home
+[section outro]
+bars: 4

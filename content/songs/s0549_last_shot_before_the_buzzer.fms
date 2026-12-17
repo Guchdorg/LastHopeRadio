@@ -1,0 +1,47 @@
+# last shot before the buzzer: batch Q
+id: s0549_last_shot_before_the_buzzer
+title: Last Shot Before the Buzzer
+artist: a098_ricky_dale_hanover
+year: 1985
+genre: heartland_rock
+mood: defiant, hopeful
+energy: 5
+tod: evening, night
+weather: cold
+season: winter
+phase: any
+themes: small_town, friends, hope
+vocal: m
+bpm: 136
+seed: 43847
+source: library
+style: heartland rock, anthemic guitar, rolling piano, saxophone, hoarse sincere male vocal, driving drums, stadium sing-along, 1980s
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:03
+
+[section intro]
+bars: 8
+[section verse]
+bars: 16
+lyrics: Friday night, the gym is packed from wall to wall
+lyrics: Two hundred folks in coats and every one will call
+lyrics: Number twenty-two is dribbling down the floor
+lyrics: Town of nine hundred and the whole town's at the door
+[section chorus]
+bars: 16
+lyrics: Last shot before the buzzer
+lyrics: Hold your breath, the whole place stands
+lyrics: Last shot before the buzzer
+lyrics: Whole town in his hands
+[section verse2]
+bars: 16
+lyrics: Mama's in the third row with a cowbell and a prayer
+lyrics: The barber and the preacher shouting out of their chair
+lyrics: Down by two with seconds left, the clock is running thin
+lyrics: Cold wind in the parking lot but it's warm in here
+[section bridge]
+bars: 8
+lyrics: Win or lose, we'll all be back next Friday night
+lyrics: Same old gym and same old lights
+[section outro]
+bars: 8

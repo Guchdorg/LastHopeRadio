@@ -1,0 +1,50 @@
+# thrift store overcoat: batch B10
+id: s1503_thrift_store_overcoat
+title: Thrift Store Overcoat
+artist: a087_paper_lanterns_burn
+year: 1990
+genre: alt_rock
+mood: wry, hopeful
+energy: 3
+tod: day
+weather: cold
+season: fall
+phase: any
+themes: memory, freedom
+vocal: group
+source: library
+bpm: 116
+style: jangly alternative rock, chiming guitars, loose drums, mumbled male vocal, melodic bass, laid-back and scruffy
+seed: 51594
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Three dollars for a wool grey coat
+lyrics: Smells like somebody's attic
+lyrics: There's a bus pass in the pocket
+lyrics: And a note that says, panic
+[section chorus]
+bars: 8
+lyrics: Thrift store overcoat
+lyrics: Walk around in someone's life
+lyrics: Thrift store overcoat
+lyrics: It fits me just right
+[section verse2 < verse]
+lyrics: Somebody loved this button hole
+lyrics: Somebody wore it to a wake
+lyrics: Now it's mine to scuff and tear
+lyrics: Make a few more mistakes
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Every thread's a story
+lyrics: Every stain a day
+lyrics: I don't need to know the owner
+lyrics: I only know it's warm today
+[section outro]
+bars: 4

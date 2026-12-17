@@ -1,0 +1,51 @@
+# daddy's harmonica: est 3:33
+id: s0263_daddys_harmonica
+title: Daddy's Harmonica
+artist: a115_jubal_frye
+year: 1986
+genre: blues
+mood: melancholy, tender
+energy: 1
+tod: night
+weather: any
+season: any
+phase: any
+themes: family, loss
+vocal: m
+bpm: 72
+seed: 34953
+source: library
+style: late-night blues, clean electric guitar, bass, slow drums, smoky tired male vocal, 1980s, sparse and aching
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:33
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Found it in the dresser drawer beneath a stack of socks
+lyrics: A silver harmonica, wrapped in a handkerchief box
+lyrics: It still smelled like tobacco and a Saturday night
+lyrics: I put it to my lips and I played it, but not right
+[section chorus]
+bars: 8
+lyrics: Daddy's harmonica, sitting in my hand
+lyrics: Daddy's harmonica, I'll learn it if I can
+lyrics: He played it by the barn when the day was through
+lyrics: Daddy's harmonica, I'd give anything to hear it too
+[section verse2]
+bars: 8
+lyrics: I never learned to play it, I was always off to the side
+lyrics: Too busy being young, with too much pride
+lyrics: Now I blow a single note and it wobbles and it cracks
+lyrics: And I swear I hear him laughing from way, way back
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: I'll practice every evening till I get the one song right
+lyrics: The one he used to play me when I couldn't sleep at night
+lyrics: I'll play it for my children, tell them whose it was
+lyrics: And the notes will carry on, just because
+[section outro]
+bars: 4

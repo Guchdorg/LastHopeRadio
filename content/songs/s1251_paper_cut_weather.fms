@@ -1,0 +1,44 @@
+# paper cut weather: batch B04
+id: s1251_paper_cut_weather
+title: Paper Cut Weather
+artist: a189_nina_kowalczyk
+year: 1992
+genre: alt_rock
+mood: defiant, tense
+energy: 5
+tod: night
+weather: storm
+season: fall
+phase: any
+themes: night, freedom
+vocal: f
+source: library
+bpm: 138
+style: angular alt rock, abrasive guitar, tight drums, snarling female vocal, raw dry recording, early 90s loud-quiet dynamics
+seed: 11918
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:08
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Everything's sharp, it's paper cut weather
+lyrics: The wind is a letter that I won't read
+lyrics: Slam the screen door, kick the cat dish
+lyrics: Say what I mean and mean what I said
+[section chorus]
+bars: 16
+lyrics: Paper cut weather, bleeding slow
+lyrics: Paper cut weather, let me go
+lyrics: Paper cut weather, I won't be nice
+lyrics: Paper cut weather, tear it twice
+[section verse2 < verse]
+lyrics: Bus is late and the umbrella's gone
+lyrics: Coffee's cold and the day's too long
+lyrics: I'll write it on the wall in marker black
+lyrics: And I'll never, never take it back
+[section solo]
+bars: 32
+[section outro]
+bars: 8

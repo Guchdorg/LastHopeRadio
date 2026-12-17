@@ -1,0 +1,48 @@
+# sleep study: est 2:54 (175s)
+id: s0536_sleep_study
+title: Sleep Study
+artist: a124_cold_harbor_switch
+year: 1983
+genre: new_wave
+mood: wry, tense
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, humor, work
+vocal: group
+source: library
+bpm: 132
+style: angular new wave, jittery staccato guitar, synth stabs, tight drums, deadpan male vocal, nervous and clipped, early 80s
+seed: 49938
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Wires on my forehead, wires on my chest
+lyrics: They tell me to relax, and to do my very best
+lyrics: A man in a white coat is watching from the glass
+lyrics: Counting every breath, and he's counting every pass
+[section chorus]
+bars: 8
+lyrics: Sleep study, sleep study
+lyrics: Everybody's watching while I try to be unconscious
+lyrics: Sleep study, sleep study
+lyrics: Fall asleep on schedule, that's the only thing they want
+[section verse2]
+bars: 8
+lyrics: Eleven-forty-five and the room is cold and bright
+lyrics: I am thinking about sleeping and I'm wide awake all night
+lyrics: Doctor says my brain waves are interesting, he sighs
+lyrics: I say, That's the nicest thing a man has told me tonight
+[section solo]
+bars: 44
+[section bridge]
+bars: 4
+lyrics: Beep, beep, beep, beep
+lyrics: Breathe, breathe, breathe, breathe
+[section outro]
+bars: 4

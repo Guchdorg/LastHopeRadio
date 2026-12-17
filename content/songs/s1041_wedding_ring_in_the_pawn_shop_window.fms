@@ -1,0 +1,50 @@
+# wedding ring in the pawn shop window: batch AC
+id: s1041_wedding_ring_in_the_pawn_shop_window
+title: Wedding Ring in the Pawn Shop Window
+artist: a019_nell_bramlett
+year: 1991
+genre: country
+mood: wry, defiant
+energy: 3
+tod: day, evening
+weather: any
+season: fall
+phase: any
+themes: love, small_town
+vocal: f
+bpm: 118
+style: early 1990s neo-traditional country, fiddle, acoustic guitar, steel guitar, bright earnest female vocal, mid-tempo neo-traditional country, steel guitar, fiddle, snappy snare, wry vocal, 1990s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:51
+source: library
+seed: 68287
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I walked on down to Main and Third
+lyrics: With a little gold band and a final word
+lyrics: The man behind the counter raised his brow
+lyrics: I said, what'll you give me for it now
+[section chorus]
+bars: 8
+lyrics: There's a wedding ring in the pawn shop window
+lyrics: Shining like a promise that came and went
+lyrics: I'll buy myself some boots with the money
+lyrics: And call it a lesson I don't regret
+[section verse2 < verse]
+lyrics: He said a ring like this means something, ma'am
+lyrics: I said it did, and now I understand
+lyrics: It means a twelve-month wait in the sun
+lyrics: For the day when I could finally run
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Somebody else will wear it fine
+lyrics: Somebody who's got more time
+lyrics: As for me, I've got a pair of shoes
+lyrics: And nothing left to lose
+[section outro]
+bars: 4

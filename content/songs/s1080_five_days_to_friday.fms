@@ -1,0 +1,50 @@
+# five days to friday: batch AF tribute acts
+id: s1080_five_days_to_friday
+title: Five Days to Friday
+artist: a221_the_payroll_horns
+year: 1984
+genre: heartland_rock
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, friends
+vocal: group
+bpm: 128
+style: mid-1980s horn-driven pop-rock, brassy sax riffs, tight doo-wop harmonies, shuffle groove, harmonica, warm male lead, 1984
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:52
+source: library
+seed: 7871
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Monday drags
+lyrics: Tuesday too
+lyrics: Wednesday's long
+lyrics: Thursday's blue
+[section chorus]
+bars: 8
+lyrics: Five days to Friday
+lyrics: Count them on one hand
+lyrics: Five days to Friday
+lyrics: Then we'll make our stand
+[section verse2 < verse]
+lyrics: Whistle blows
+lyrics: Gates swing wide
+lyrics: Pay in hand
+lyrics: Friends outside
+[section solo]
+bars: 36
+[section bridge]
+bars: 8
+lyrics: Punch the clock
+lyrics: Eat the pie
+lyrics: Wave at Joe
+lyrics: As he goes by
+[section outro]
+bars: 4

@@ -1,0 +1,51 @@
+# granddaddy's pocketknife: est 2:55
+id: s0229_granddaddys_pocketknife
+title: Granddaddy's Pocketknife
+artist: a007_lonnie_gaither
+year: 1963
+genre: country
+mood: tender, wry
+energy: 2
+tod: any
+weather: any
+season: any
+phase: any
+themes: family, memory
+vocal: m
+bpm: 104
+seed: 30499
+source: library
+style: early country, slap bass, twangy guitar, brushed snare, plain warm male vocal, 1960s honky-tonk shuffle, easy storytelling feel
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: He kept it in his bib pocket, thirty years or more
+lyrics: Peeled his apples with it, cut the twine on every bale
+lyrics: Whittled me a whistle from the willow by the door
+lyrics: Said a good knife and a good name are never for sale
+[section chorus]
+bars: 8
+lyrics: Pass it down, pass it down, it gets thinner every year
+lyrics: Handle's got his thumbprint, and the blade still cuts clean
+lyrics: So I'll put it in your pocket, boy, and you won't let it go
+lyrics: He's peeling apples with us, though he left so long ago
+[section verse2]
+bars: 8
+lyrics: Mama said we'd sell it with the tractor and the tools
+lyrics: Auction man would give us three dollars for the lot
+lyrics: I said sell the tractor, Mama, but the knife stays with me
+lyrics: She dried her hands, she nodded, and she let it be
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: Now my boy is nine years old and he's waiting by the gate
+lyrics: With his hand held out and open like a cup
+lyrics: I show him how to hold it, how to turn the apple slow
+lyrics: He peels it in one ribbon, and I say, "Granddad'd know"
+[section outro]
+bars: 8

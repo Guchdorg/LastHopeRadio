@@ -1,0 +1,44 @@
+# floor wax and fine shoes: batch X
+id: s0847_floor_wax_and_fine_shoes
+title: Floor Wax and Fine Shoes
+artist: a082_sweet_harbor_revue
+year: 1977
+genre: soul_rnb
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: friends, small_town
+vocal: group
+bpm: 116
+style: disco-tinged soul, strings, congas, bouncy bass, group vocals with falsetto lead, disco-tinged soul, sweeping strings, congas, bouncy bass, group vocals with falsetto lead, late 1970s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82271
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Get your shoes shined, get your hair done
+lyrics: Saturday night has just begun
+lyrics: Floor is wax and the ceiling's low
+lyrics: The band is hot and the lights are low
+[section chorus]
+bars: 8
+lyrics: Floor wax and fine shoes
+lyrics: Nothing left to lose
+lyrics: Slide to the left, slide to the right
+lyrics: Floor wax and fine shoes tonight
+[section verse2 < verse]
+lyrics: Cousin Ray is working the door
+lyrics: Auntie Jean on the dance floor
+lyrics: Everybody's in their best
+lyrics: Saturday night, forget the rest
+[section solo]
+bars: 40
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# ferry rope lullaby: batch B06
+id: s1324_ferry_rope_lullaby
+title: Ferry Rope Lullaby
+artist: a176_ada_and_silas_burkett
+year: 1987
+genre: folk
+mood: peaceful, tender
+energy: 2
+tod: morning
+weather: fog
+season: spring
+phase: any
+themes: river, work, memory
+vocal: duet
+source: library
+bpm: 80
+style: folk duet, acoustic guitar, fiddle, light hand percussion, close male and female harmony, late 1980s, misty and slow
+seed: 50552
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Fog on the river, I can't see the shore
+lyrics: Pull on the rope and the ferry moves more
+lyrics: Two cars, a farmer, a calf in back
+lyrics: The landing bell says don't look back
+[section chorus]
+bars: 8
+lyrics: Hand over hand, hand over hand
+lyrics: Singing to the water, singing to the land
+lyrics: Rope in the current, rope in my palm
+lyrics: Hand over hand, the river stays calm
+[section verse2 < verse]
+lyrics: My daddy pulled this rope till his shoulders bent
+lyrics: Now I hum his tune to water lent
+lyrics: A girl in yellow waves from the rail
+lyrics: I wave back through the thin gray veil
+[section solo]
+bars: 12
+[section outro]
+bars: 4

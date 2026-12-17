@@ -1,0 +1,43 @@
+# thank you for the supper table: batch Q
+id: s0569_thank_you_for_the_supper_table
+title: Thank You for the Supper Table
+artist: a144_sister_odell_barnett
+year: 1972
+genre: gospel
+mood: upbeat, hopeful
+energy: 4
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: faith, family, friends
+vocal: f
+bpm: 104
+seed: 44007
+source: library
+style: gospel, organ, tambourine, piano, strong church-choir backing, powerful female vocal, handclapping praise, 1970s
+form: intro verse chorus verse2 chorus chorus outro
+# est 3:04
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Thank You, Lord, for the supper table, long and wide
+lyrics: Thank You for the neighbors and the cornbread by my side
+lyrics: Thank You for the chicken that the sisters brought
+lyrics: Thank You for the blessing, and I'm asking for no more
+[section chorus]
+bars: 16
+lyrics: Thank You, Lord, for the table, thank You for the bread
+lyrics: Thank You, Lord, for the table, for the friends who are fed
+lyrics: Thank You, Lord, for the table, let it never be bare
+lyrics: Thank You, Lord, for the table, and the love we share
+[section verse2]
+bars: 8
+lyrics: Thank You for the children with their faces washed and clean
+lyrics: Thank You for the widow who has someone by her side
+lyrics: Thank You for the stranger who is welcome in the scene
+lyrics: Thank You for the open door where nobody has to hide
+[section outro]
+bars: 8

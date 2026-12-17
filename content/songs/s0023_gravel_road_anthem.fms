@@ -1,0 +1,50 @@
+# gravel road anthem: batch A
+id: s0023_gravel_road_anthem
+title: Gravel Road Anthem
+artist: a023_painted_gate
+year: 1987
+genre: country
+mood: upbeat, defiant
+energy: 4
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: friends, freedom, small_town
+vocal: group
+bpm: 98
+seed: 23098
+source: library
+style: country rock, jangly electric guitars, pedal steel, solid drums, rough male lead with group harmony, late 80s, tailgate party singalong
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:56
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Cooler in the truck bed and a radio up loud
+lyrics: a hundred miles of nothing and a bonfire for a crowd
+lyrics: friends since second grade and fighting just as long
+lyrics: a guitar's out on the tailgate and it's time for a song
+[section chorus]
+bars: 8
+lyrics: Turn it up on the gravel road, dust is flying high
+lyrics: we don't need a stadium, we've got the open sky
+lyrics: nobody here is famous and nobody wants to be
+lyrics: turn it up on the gravel road, there's nobody but we
+[section verse2 < verse]
+lyrics: Jimmy's got a girlfriend now and Dale's about to wed
+lyrics: Carla's moving off to school, I can't get it in my head
+lyrics: we're sitting on the fender at the edge of town tonight
+lyrics: and we've got to make it last, boys, until the morning light
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Somebody take a picture, though we haven't got a camera
+lyrics: somebody say a few words, though we've never been the type
+lyrics: we'll remember all of this in thirty years or more
+lyrics: and we'll swear that it was brighter than it was
+[section outro]
+bars: 4

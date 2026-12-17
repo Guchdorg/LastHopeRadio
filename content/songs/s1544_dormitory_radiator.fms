@@ -1,0 +1,49 @@
+# dormitory radiator: batch B11
+id: s1544_dormitory_radiator
+title: Dormitory Radiator
+artist: a087_paper_lanterns_burn
+year: 1990
+genre: alt_rock
+mood: wry, upbeat
+energy: 3
+tod: morning
+weather: cold
+season: winter
+phase: any
+themes: humor, friends, small_town
+vocal: group
+bpm: 112
+style: jangly alternative rock, chiming guitars, loose drums, mumbled male vocal, melodic bass, college-radio feel, 1990
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:00
+source: library
+seed: 72072
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Radiator banging like a drum
+lyrics: Roommate's socks on the heater, hum
+lyrics: Frost on the window, a dozen frowns
+lyrics: Alarm clock ringing in thirteen towns
+[section chorus]
+bars: 8
+lyrics: Dormitory radiator, clank and sigh
+lyrics: Dormitory radiator, warm and dry
+lyrics: You're the only friend I trust
+lyrics: Dormitory radiator, rust and dust
+[section verse2 < verse]
+lyrics: Pizza box and a textbook pile
+lyrics: Poster of a band is curling in style
+lyrics: Exam at nine and I haven't slept
+lyrics: Coffee spilled where the secrets are kept
+[section verse3 < verse]
+lyrics: Campus bells and a snowy quad
+lyrics: Everybody's late, nobody's flawed
+lyrics: We sing along to a cheap boombox
+lyrics: Radiator beats the loudest clocks
+[section solo]
+bars: 28
+[section outro]
+bars: 4

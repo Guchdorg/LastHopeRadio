@@ -1,0 +1,44 @@
+# river bend sunday: batch V
+id: s0784_river_bend_sunday
+title: River Bend Sunday
+artist: a146_jordan_road_singers
+year: 1983
+genre: gospel
+mood: hopeful, upbeat
+energy: 4
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: faith, river, small_town
+vocal: group
+bpm: 104
+style: southern gospel choir, piano, organ, bass, warm mixed choir harmonies, early 1980s, joyful and swaying
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:05
+source: library
+seed: 82208
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Dress in white at the river bend
+lyrics: Sing it loud, my friend
+lyrics: Preacher's got his Bible high
+lyrics: Sunday sun is in the sky
+[section chorus]
+bars: 8
+lyrics: Come on down to the river bend
+lyrics: Come on down and make amends
+lyrics: Wash your worries away today
+lyrics: Come on down and sing and pray
+[section verse2 < verse]
+lyrics: Dinner on the grounds with a hundred plates
+lyrics: Everybody's singing at the church-yard gates
+lyrics: Hands go up, and voices rise
+lyrics: River bend Sunday, to the skies
+[section solo]
+bars: 32
+[section outro]
+bars: 4

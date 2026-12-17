@@ -1,0 +1,44 @@
+# wishing well waiting: batch AA
+id: s0978_wishing_well_waiting
+title: Wishing Well Waiting
+artist: a200_marta_lindqvist
+year: 1986
+genre: new_wave
+mood: hopeful, wry
+energy: 4
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: hope, small_town, humor
+vocal: f
+bpm: 126
+style: quirky synth new wave, staccato keyboard, bouncy bass, brisk drums, cool female vocal, bright
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82402
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Coin in my palm and a hope in my sleeve
+lyrics: Down the old well where the wishes weave
+lyrics: Echoes splash in the quiet stone
+lyrics: Wishing well waiting alone
+[section chorus]
+bars: 8
+lyrics: Wishing well, wishing well
+lyrics: Tell me what the quarters tell
+lyrics: Tuesday morning, a new day
+lyrics: Wishing well, make it stay
+[section verse2 < verse]
+lyrics: Neighbor's kid says a frog lives there
+lyrics: Says he wishes for a bike and a chair
+lyrics: I wish for rent and a better shoe
+lyrics: A girl can dream or two
+[section solo]
+bars: 48
+[section outro]
+bars: 4

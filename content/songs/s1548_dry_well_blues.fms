@@ -1,0 +1,50 @@
+# dry well blues: batch B11
+id: s1548_dry_well_blues
+title: Dry Well Blues
+artist: a195_blind_henry_tolbert
+year: 1960
+genre: blues
+mood: melancholy, tense
+energy: 2
+tod: night
+weather: hot
+season: summer
+phase: any
+themes: loss, home, nature
+vocal: m
+bpm: 80
+style: acoustic delta blues, slide guitar, stomping foot, gravelly male vocal, crackling field recording, 1950s
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 3:00
+source: library
+seed: 72124
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Lowered the bucket and it came up dry
+lyrics: Sun's been beating on the sky
+lyrics: Rope's all frayed and the crows won't call
+lyrics: Dry well blues, that's all
+[section chorus]
+bars: 8
+lyrics: Dry well, dry well, nothing down below
+lyrics: Dry well, dry well, where'd the water go
+lyrics: Dry well, dry well, Lord, I'm thirsty tonight
+lyrics: Dry well, dry well, and nothing in sight
+[section verse2 < verse]
+lyrics: Walked to the creek, the creek had gone
+lyrics: Dust on the path and a cricket's song
+lyrics: Neighbor shared a jar of tea
+lyrics: Said we'll make it, you and me
+[section bridge]
+bars: 8
+lyrics: Maybe it'll rain by Tuesday morn
+lyrics: Maybe the cotton will see new corn
+lyrics: Till then I'll hum and stomp my shoe
+lyrics: Dry well blues is all I knew
+[section solo]
+bars: 4
+[section outro]
+bars: 4

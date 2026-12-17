@@ -1,0 +1,49 @@
+# persimmon seed winter: est 3:00
+id: s0365_persimmon_seed_winter
+title: Persimmon Seed Winter
+artist: a011_sue_ellen_overby
+year: 1976
+genre: country
+mood: wry, tender
+energy: 2
+tod: evening, night
+weather: cold
+season: fall
+phase: any
+themes: memory, nature, family
+vocal: f
+source: library
+bpm: 76
+meter: 3
+style: country waltz, weeping steel guitar, soft piano, brushed drums, aching female vocal, 1970s Nashville ballad, slow and wistful
+seed: 36502
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mama split the seed with a paring knife one fall
+lyrics: Said the shape inside would tell us, one and all
+lyrics: A fork means a mild one, a knife, a wind that bites
+lyrics: And a spoon means shoveling snow on the longest nights
+[section chorus]
+bars: 8
+lyrics: Persimmon seed, persimmon seed
+lyrics: Tell me what the cold will be
+lyrics: A little white spoon, so stack it high
+lyrics: Snow is coming down the sky
+[section verse2 < verse]
+lyrics: Daddy called it foolishness, but stacked the cords up tall
+lyrics: Then I caught him with a seed behind the barn wall
+lyrics: The old folks and the weather struck a bargain long ago
+lyrics: You don't ask the almanac, you ask the fruit, and know
+[section solo]
+bars: 12
+[section verse3 < verse]
+lyrics: Now I split the seed myself, with nobody to see
+lyrics: And the spoon looks back at me, as plain as plain can be
+lyrics: So I stack the wood to the eaves, the way you showed me how
+lyrics: And I tell the empty orchard, Mama, I'm ready now
+[section outro]
+bars: 4

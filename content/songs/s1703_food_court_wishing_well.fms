@@ -1,0 +1,50 @@
+# food court wishing well: batch B15
+id: s1703_food_court_wishing_well
+title: Food Court Wishing Well
+artist: a069_glass_metro
+year: 1985
+genre: pop80s
+mood: upbeat, hopeful
+energy: 4
+tod: evening
+weather: hot
+season: summer
+phase: any
+themes: love, friends
+vocal: group
+bpm: 126
+style: bright mid-80s synth-pop, bouncy synth bass, gated drum machine, shimmering keys, catchy group vocals
+seed: 51921
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Pennies in the fountain spray
+lyrics: Sneakers squeaking on the tile
+lyrics: You said meet me after play
+lyrics: And I came running with a smile
+[section chorus]
+bars: 12
+lyrics: Food court wishing well, make one now
+lyrics: Food court wishing well, tell me how
+lyrics: Closing time and the lights go low
+lyrics: Food court wishing well, don't let go
+[section verse2 < verse]
+lyrics: Pretzel stand and the music store
+lyrics: Posters on the wall
+lyrics: You are all I came here for
+lyrics: Over the speaker's call
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Toss it in, toss it in
+lyrics: One wish, one chance
+lyrics: Toss it in, toss it in
+lyrics: Teach my feet to dance
+[section outro]
+bars: 4

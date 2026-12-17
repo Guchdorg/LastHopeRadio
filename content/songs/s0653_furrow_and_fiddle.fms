@@ -1,0 +1,57 @@
+id: s0653_furrow_and_fiddle
+title: Furrow and Fiddle
+artist: a064_lantern_creek
+year: 1985
+genre: folk
+mood: upbeat, hopeful
+energy: 3
+tod: day
+weather: any
+season: spring
+phase: any
+themes: work, nature, friends
+vocal: group
+source: library
+bpm: 120
+seed: 60029
+style: folk rock, acoustic guitars, mandolin, light snare, bright group harmonies, mid 1980s, walking pace and good humor
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:04
+
+[section intro]
+bars: 12
+[section verse]
+bars: 12
+lyrics: Up before the rooster
+lyrics: with a hoe across my back
+lyrics: Neighbors on the fence line
+lyrics: and a fiddler on the cart
+lyrics: We'll plant the whole bottom
+lyrics: field before the sun goes black
+lyrics: And have a supper after with a song to start
+[section chorus]
+bars: 8
+lyrics: Furrow and fiddle, furrow and fiddle
+lyrics: Row by row, and a tune in the middle
+lyrics: Furrow and fiddle, furrow and fiddle
+lyrics: Bring a hat, bring a hoe
+lyrics: bring a bit of a riddle
+[section verse2 < verse]
+lyrics: Jenny's got the seed bag
+lyrics: and Tom is on the line
+lyrics: We walk a little crooked
+lyrics: but the corn won't mind
+lyrics: By the time the shadows lengthen
+lyrics: the whole field looks fine
+lyrics: And a hundred little promises
+lyrics: are tucked in behind
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Dig and drop and cover
+lyrics: dig and drop and sing
+lyrics: There's no better work
+lyrics: than a day in the spring
+[section outro]
+bars: 12

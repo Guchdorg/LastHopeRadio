@@ -1,0 +1,45 @@
+# seven chairs: est 3:09 (189s)
+id: s0050_seven_chairs
+title: Seven Chairs
+artist: a034_lena_strickland
+year: 1984
+genre: classic_rock
+mood: tender, hopeful
+energy: 2
+tod: morning, evening
+weather: any
+season: any
+phase: any
+themes: family, faith, home
+vocal: f
+source: library
+bpm: 66
+style: bluesy rock ballad, slide guitar, warm organ, slow tight drums, powerful raspy female vocal, gospel-tinged backing, soulful guitar solo, 1980s production
+seed: 4204
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Grandma's got the coffee and the radio on low
+lyrics: Flour on her apron and the morning sun a-glow
+lyrics: Seven chairs around the table and they're every one in use
+lyrics: Sunday ain't a holy day without the biscuits and the news
+[section verse2 < verse]
+lyrics: Daddy says the blessing with his head bowed to the floor
+lyrics: Little brother's peeking out and giggling for more
+lyrics: Mama's passing butter and she's humming something sweet
+lyrics: There's a hymn in every kitchen where the family eats
+[section chorus]
+bars: 8
+lyrics: Sing it round the table, sing it low
+lyrics: Sing it for the ones who had a long way to go
+lyrics: Bread and salt and everybody's here
+lyrics: Sing it round the table, sing it clear
+[section bridge]
+bars: 4
+lyrics: Someday the chairs will empty, and the house will go quiet
+lyrics: But the song stays in the walls, and the song won't die
+[section intro]
+bars: 4
+[section outro]
+bars: 4

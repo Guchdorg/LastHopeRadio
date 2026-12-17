@@ -1,0 +1,49 @@
+# two rooms and a porch: batch A
+id: s0008_two_rooms_and_a_porch
+title: Two Rooms and a Porch
+artist: a008_birdie_and_roy_lyle
+year: 1974
+genre: country
+mood: hopeful, tender
+energy: 3
+tod: morning, day
+weather: any
+season: any
+phase: any
+themes: home, love
+vocal: duet
+bpm: 88
+seed: 8533
+source: library
+style: country duet, strummed acoustic guitar, dobro, soft drums, close male and female harmony vocals, 1970s warm mid-tempo
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:54
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I've got a hundred dollars and a pickup with a dent
+lyrics: I've got a quilt my mother made and the rent
+lyrics: it's not a lot to offer, but it's all I've got to give
+lyrics: it's plenty for a start, honey, it's enough to live
+[section chorus]
+bars: 8
+lyrics: Two rooms and a porch, that's all we need
+lyrics: a window for the sunrise and a garden for the seed
+lyrics: two rooms and a porch and you by my side
+lyrics: we'll make a house a home with the doors open wide
+[section verse2 < verse]
+lyrics: the roof leaks by the stove, I'll fix it Saturday
+lyrics: I'll paint the kitchen yellow so it's sunny anyway
+lyrics: we'll hang your mother's picture right above the door
+lyrics: and fill the empty corners up with children and more
+[section solo]
+bars: 8
+[section verse3 < verse]
+lyrics: forty years of Saturdays and patches on the tin
+lyrics: the yellow paint has faded but we keep the neighbors in
+lyrics: we never got a mansion and we never wanted one
+lyrics: we got the best of everything beneath the setting sun
+[section outro]
+bars: 4

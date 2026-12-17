@@ -1,0 +1,54 @@
+# diesel gospel: est 3:02
+id: s0192_diesel_gospel
+title: Diesel Gospel
+artist: a029_dirk_maloney
+year: 1982
+genre: classic_rock
+mood: upbeat, wry
+energy: 4
+tod: day, night
+weather: any
+season: any
+phase: any
+themes: road, work, freedom
+vocal: m
+bpm: 126
+style: 1980s road rock, chugging rhythm guitar, gritty slide guitar, driving drums, raspy male vocal, truck-stop swagger
+seed: 18409
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+source: library
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Got a rig that sings in a Sunday voice
+lyrics: a dashboard saint and a radio choice
+lyrics: I've been preaching to the highway since I was twenty-two
+lyrics: and the highway's heard it all, it's still not through
+lyrics: the stacks are shining chrome in the dawn
+lyrics: and the sermon is the road, rolling on
+[section chorus]
+bars: 8
+lyrics: Diesel gospel, hear it roar
+lyrics: a hymn of horsepower, nothing more
+lyrics: from the Ohio line to the Gulf of Mexico
+lyrics: the big wheels sing and I've got somewhere to go
+[section verse2]
+bars: 12
+lyrics: There's a waitress in Terre Haute who knows my name by heart
+lyrics: she pours it black and lets the stories start
+lyrics: there's a trucker with a daughter and a trailer full of toys
+lyrics: and we trade a little wisdom with the noise
+lyrics: the scale-house man has a clipboard and a grin
+lyrics: he blesses me and sends me on again
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: So I'll drive till the sun comes up, drive till it goes down
+lyrics: I'll sing along with the engine in a hundred little towns
+lyrics: when I'm gone put a horn on my headstone, let it blow
+lyrics: the diesel gospel, long and low
+[section outro]
+bars: 8

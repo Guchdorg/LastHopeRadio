@@ -1,0 +1,50 @@
+id: s0719_smile_for_the_camera_timer
+title: Smile for the Camera Timer
+artist: a126_the_parallel_aunts
+year: 1982
+genre: new_wave
+mood: wry, upbeat
+energy: 4
+tod: day
+weather: any
+season: summer
+phase: any
+themes: family, humor
+vocal: group
+bpm: 138
+style: quirky new wave, jerky guitar, wobbly keyboards, tight drums, deadpan group vocal, early 80s, jittery and playful
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:01
+source: library
+seed: 80843
+
+[section intro]
+bars: 8
+[section verse]
+bars: 16
+lyrics: Dad sets the tripod on the lawn
+lyrics: ten seconds to run before the flash
+lyrics: Mom fixes hair while the cousins yawn
+lyrics: he trips on the cord in a mad dash
+lyrics: the dog won't sit, the baby's crying
+lyrics: and the little red light is blinking
+[section chorus]
+bars: 16
+lyrics: Smile for the camera timer, ten, nine, eight
+lyrics: smile for the camera timer, hold it, wait
+lyrics: everybody's blinking, everybody's late
+lyrics: smile for the camera timer, great
+[section verse2 < verse]
+lyrics: Grandma's in the middle, purse on her knee
+lyrics: little brother's bunny ear is up high
+lyrics: the dog's in the frame, chasing a bee
+lyrics: worst picture ever, and we'll love it, oh my
+lyrics: the shutter catches Dad mid-stride
+lyrics: grinning like he's got nothing to hide
+[section bridge]
+bars: 8
+lyrics: Click, whir, click, whir
+lyrics: forty years from now they'll say, aww
+[section outro]
+bars: 8
+

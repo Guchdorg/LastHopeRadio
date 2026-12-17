@@ -1,0 +1,49 @@
+# pass the map: batch C song
+id: s0075_pass_the_map
+title: Pass the Map
+artist: a045_lindsey_and_mark_aldridge
+year: 1983
+genre: soft_rock
+mood: wry, upbeat
+energy: 3
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: road, love, humor
+vocal: duet
+source: library
+bpm: 96
+style: soft rock duet, bright acoustic piano, light jangly guitar, easy mid-tempo drums, playful call-and-response male and female vocals, early 1980s
+seed: 7501
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: He says we're lost, she says we're not
+lyrics: he says the sign said left
+lyrics: she says the sign was talking to the other car
+lyrics: and he's feeling quite bereft
+[section chorus]
+bars: 8
+lyrics: Pass the map, I'll find the road
+lyrics: pass the map, you read it wrong
+lyrics: we've been going wrong together
+lyrics: for about as long as we've been going on
+[section verse2]
+bars: 8
+lyrics: There's a diner twelve miles back
+lyrics: and a pie we never ate
+lyrics: she says we'll turn around at the next big town
+lyrics: he says that's what he said
+[section solo]
+bars: 12
+[section bridge]
+bars: 4
+lyrics: Still, I'd get lost with you in any state
+lyrics: rather than find my way alone
+[section outro]
+bars: 8

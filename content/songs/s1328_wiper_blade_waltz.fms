@@ -1,0 +1,44 @@
+# wiper blade waltz: batch B06
+id: s1328_wiper_blade_waltz
+title: Wiper Blade Waltz
+artist: a172_teddy_larkin
+year: 1992
+genre: soft_rock
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: road, night, rain
+vocal: m
+source: library
+bpm: 72
+style: early 90s soft rock, glossy keyboards, saxophone fills, brushed drums, earnest male tenor, late-night rainy mood
+seed: 6497
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:53
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rain on the windshield, ten o'clock
+lyrics: Wipers keep a rhythm like a tick-tock
+lyrics: Dash light glowing on an empty seat
+lyrics: Radio low and the road's wet street
+[section chorus]
+bars: 8
+lyrics: It's the wiper blade waltz, one, two, three
+lyrics: You're across the miles and you're dancing with me
+lyrics: Left and right, left and right
+lyrics: Wiper blade waltz through the long night
+[section verse2 < verse]
+lyrics: A truck goes by with a wall of spray
+lyrics: Taillights bleed and fade away
+lyrics: I'm talking to nobody, I'm talking to you
+lyrics: Telling you the rain is coming through
+[section solo]
+bars: 4
+[section outro]
+bars: 4

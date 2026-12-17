@@ -1,0 +1,48 @@
+# the barn dance alphabet: batch B09
+id: s1450_the_barn_dance_alphabet
+title: The Barn Dance Alphabet
+artist: a060_barley_moon
+year: 1983
+genre: folk
+mood: upbeat, hopeful
+energy: 4
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: friends, small_town, rebuilding
+vocal: group
+source: library
+bpm: 120
+style: contemporary folk, acoustic guitars, hand drum, accordion, group harmonies, 1980s, lively and warm
+seed: 42997
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:04
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: A is for the apples in the loft
+lyrics: B is for the banjo hung up high
+lyrics: C is for the caller, loud and soft
+lyrics: D is for the dust we're stirring by
+[section chorus]
+bars: 8
+lyrics: Swing your partner round and round
+lyrics: Learn the barn dance alphabet
+lyrics: Every letter makes a sound
+lyrics: Nobody's tired of dancing yet
+[section verse2 < verse]
+lyrics: F is for the fiddle going strong
+lyrics: H is for the hay bales stacked as seats
+lyrics: K is for the kids who can't sit still
+lyrics: M is for the music and the heat
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Z is for the last one standing there
+lyrics: Hand in hand, no time to spare
+[section outro]
+bars: 8

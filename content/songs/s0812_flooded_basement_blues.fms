@@ -1,0 +1,44 @@
+# flooded basement blues: batch W
+id: s0812_flooded_basement_blues
+title: Flooded Basement Blues
+artist: a111_willie_lee_brandt
+year: 1972
+genre: blues
+mood: wry, melancholy
+energy: 2
+tod: night
+weather: storm
+season: spring
+phase: any
+themes: humor, home, rain
+vocal: m
+bpm: 72
+style: texas blues, stinging electric guitar, horn section, rolling drums, soulful male vocal, slow shuffle, early 1970s, funny and sad
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:07
+source: library
+seed: 82236
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rain's been falling since last night
+lyrics: Water's rising out of sight
+lyrics: Basement full of boots and boxes
+lyrics: Floating socks and wooden foxes
+[section chorus]
+bars: 8
+lyrics: Got the flooded basement blues
+lyrics: Wet to the knees and nothing to lose
+lyrics: Pump is dead and the cat's gone up
+lyrics: Flooded basement blues, pour me a cup
+[section verse2 < verse]
+lyrics: Grandma's photos on the shelf
+lyrics: Float on by like they've got themselves
+lyrics: I'll bail all night with a plastic pail
+lyrics: And write this song to tell the tale
+[section solo]
+bars: 8
+[section outro]
+bars: 4

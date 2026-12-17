@@ -1,0 +1,30 @@
+id: s0717_saturday_morning_pancakes
+title: Saturday Morning Pancakes
+artist: a140_glen_ames_ensemble
+year: 1971
+genre: instrumental
+mood: upbeat, wry
+energy: 3
+tod: morning
+weather: any
+season: any
+phase: any
+themes: family, home
+vocal: none
+bpm: 116
+style: easy-listening instrumental, bouncy vibraphone, soft guitar, upright bass, light brushed drums, sunny and playful, early 1970s lounge groove
+form: intro theme theme2 bridge theme outro
+# est 2:54
+source: library
+seed: 80737
+
+[section intro]
+bars: 4
+[section theme]
+bars: 20
+[section theme2 < theme]
+[section bridge]
+bars: 12
+[section outro]
+bars: 8
+

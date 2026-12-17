@@ -1,0 +1,49 @@
+# whippoorwill telegram: batch B13
+id: s1633_whippoorwill_telegram
+title: Whippoorwill Telegram
+artist: a119_dwight_ellard
+year: 1971
+genre: bluegrass
+mood: melancholy, tender
+energy: 3
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: love, loss, nature
+vocal: m
+source: library
+bpm: 112
+style: early 1970s bluegrass, driving banjo, mandolin, fiddle, upright bass, high lonesome male vocal, wistful yet lively dusk tempo
+seed: 41633
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+# est 2:51
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The evening comes on soft and slow
+lyrics: Over the hollow ground
+lyrics: A whippoorwill is calling out
+lyrics: With a sad and lonesome sound
+[section chorus]
+bars: 8
+lyrics: Whippoorwill, whippoorwill
+lyrics: Carry my word to her
+lyrics: Whippoorwill, whippoorwill
+lyrics: Over the hill and the burr
+[section verse2 < verse]
+lyrics: I told her I'd be home by spring
+lyrics: But the spring has come and gone
+lyrics: Now every night the whippoorwill
+lyrics: Sings my sorry song
+[section solo]
+bars: 16
+[section verse3 < verse]
+lyrics: So if you see her at the gate
+lyrics: With her shawl and her hair
+lyrics: Tell her I'm coming down the road
+lyrics: And I'm nearly there
+[section outro]
+bars: 4

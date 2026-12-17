@@ -1,0 +1,50 @@
+# bell rope morning: batch B15
+id: s1722_bell_rope_morning
+title: Bell Rope Morning
+artist: a212_sister_lorraine_tibbs
+year: 1989
+genre: gospel
+mood: hopeful, upbeat
+energy: 3
+tod: morning
+weather: clear
+season: any
+phase: any
+themes: faith, hope
+vocal: f
+bpm: 92
+style: uplifting gospel, rolling piano, Hammond organ, handclaps, soaring female lead with choir backing, late 1980s
+seed: 52054
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:07
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Bell rope hangs by the vestibule
+lyrics: Deacon takes it in his hand
+lyrics: Pull it once and the valley's cool
+lyrics: With a hope across the land
+[section chorus]
+bars: 8
+lyrics: Ring that bell, it's morning
+lyrics: Ring that bell, rise up
+lyrics: Ring that bell, it's morning
+lyrics: Fill my little cup
+[section verse2 < verse]
+lyrics: Mother Pearl is in the front pew
+lyrics: Children in their best
+lyrics: The sermon's old but it feels new
+lyrics: And lets the weary rest
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Hallelujah, hallelujah
+lyrics: The sun is on the sill
+lyrics: Hallelujah, hallelujah
+lyrics: He's with us still
+[section outro]
+bars: 4

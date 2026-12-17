@@ -1,0 +1,54 @@
+# count the hands: est 3:07
+id: s0191_count_the_hands
+title: Count the Hands
+artist: a027_tin_cathedral
+year: 1975
+genre: classic_rock
+mood: defiant, hopeful
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, friends, freedom
+vocal: group
+bpm: 118
+style: 1970s arena rock, big organ, crunchy rhythm guitar, soaring lead guitar, stomping drums, gang vocals, anthemic singalong
+seed: 19408
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+source: library
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Folding chairs in the basement of the hall
+lyrics: a coffee urn that's older than us all
+lyrics: the foreman's got a table and the men are on their feet
+lyrics: nobody's got the answer but we've got a place to meet
+lyrics: a boy from the loading dock, a woman from the press
+lyrics: and a man here forty years who's never said a word
+[section chorus]
+bars: 8
+lyrics: Count the hands, count the hands
+lyrics: one more voice and the whole room stands
+lyrics: they can't fire all of us, they can't fire a crowd
+lyrics: count the hands, say it loud
+[section verse2]
+bars: 12
+lyrics: They said it's just a rumor, we'll talk it over soon
+lyrics: they said it's for the best, they said it'd pass by June
+lyrics: but the man at the machine knows what the machine is worth
+lyrics: and it's more than what he's paid, on this earth
+lyrics: so we passed the hat around and we signed the line
+lyrics: and we told each other, brother, we'll be fine
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: It's a long walk home with a lighter heart
+lyrics: a cold wind in the lot and a brand new start
+lyrics: you can lose a job but you can't lose the friend
+lyrics: who counted with you to the end
+[section outro]
+bars: 4

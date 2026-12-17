@@ -1,0 +1,44 @@
+# tape hiss friend: batch Z
+id: s0930_tape_hiss_friend
+title: Tape Hiss Friend
+artist: a092_hollow_cassette
+year: 1988
+genre: alt_rock
+mood: melancholy, wry
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, friends, memory
+vocal: group
+bpm: 90
+style: college rock, jangly guitars, steady bass, clean drums, earnest male vocal, lo-fi late 80s indie, chiming guitar, drum machine, hazy reverb, quiet male vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:01
+source: library
+seed: 82354
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: My four-track's got a hiss
+lyrics: That I can't get rid of
+lyrics: It sits there in the mix
+lyrics: Like a friend that I love
+[section chorus]
+bars: 8
+lyrics: Tape hiss friend
+lyrics: You never leave my side
+lyrics: Tape hiss friend
+lyrics: Through all of the night
+[section verse2 < verse]
+lyrics: I record a line or two
+lyrics: Rewind and listen back
+lyrics: And hear myself like someone else
+lyrics: Who's sitting in the black
+[section solo]
+bars: 20
+[section outro]
+bars: 4

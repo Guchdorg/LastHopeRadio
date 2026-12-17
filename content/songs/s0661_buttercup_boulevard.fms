@@ -1,0 +1,54 @@
+id: s0661_buttercup_boulevard
+title: Buttercup Boulevard
+artist: a071_rocket_summer_club
+year: 1985
+genre: pop80s
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: love, humor
+vocal: group
+source: library
+bpm: 126
+seed: 60037
+style: bouncy one-hit synth-pop, sparkly keys, handclaps, drum machine, cheerful group vocals, mid 1980s, sugary and catchy
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 12
+[section verse]
+bars: 12
+lyrics: Walking down the avenue
+lyrics: with yellow in the grass
+lyrics: My heart goes pitter-patter
+lyrics: in the shiny afternoon
+lyrics: Everybody's grinning
+lyrics: at the girls and boys who pass
+lyrics: And I'm humming something silly
+lyrics: like a chirpy little tune
+[section chorus]
+bars: 8
+lyrics: Buttercup Boulevard, hey, hey
+lyrics: Everything is yellow, everything's okay
+lyrics: Buttercup Boulevard, hey, hey
+lyrics: I'm in love with the whole entire day
+[section verse2 < verse]
+lyrics: The ice cream man is ringing
+lyrics: and the puppies roll in grass
+lyrics: There's a girl across
+lyrics: the street in a yellow dress
+lyrics: Maybe I will wave to her
+lyrics: and she will look and pass
+lyrics: Or maybe she'll say hello, and I'll say yes
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Clap your hands and tap your feet
+lyrics: Spring is here, and life is sweet
+[section outro]
+bars: 12

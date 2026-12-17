@@ -1,0 +1,50 @@
+# apples in the cellar dark: batch B08
+id: s1407_apples_in_the_cellar_dark
+title: Apples in the Cellar Dark
+artist: a176_ada_and_silas_burkett
+year: 1982
+genre: folk
+mood: peaceful, tender
+energy: 2
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: home, family, memory
+vocal: duet
+source: library
+bpm: 90
+style: gentle folk duet, guitar, fiddle, light percussion, intertwined male and female voices, 1980s acoustic warmth
+seed: 71007
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:01
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Down the steps with a kerosene lamp
+lyrics: Cold stone, sweet and tart
+lyrics: Baskets stacked from last October
+lyrics: Each one a little work of art
+[section chorus]
+bars: 8
+lyrics: Apples in the cellar dark
+lyrics: Waiting out the snow
+lyrics: Apples in the cellar dark
+lyrics: Keep the winter low
+[section verse2 < verse]
+lyrics: Silas sorts the bruised ones
+lyrics: Ada saves the best
+lyrics: Sauce for Sunday morning
+lyrics: Pies for all the rest
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: We've been picking forty autumns
+lyrics: Same trees, same two hands
+lyrics: The sweetest fruit is patience
+lyrics: The kind a good year brings
+[section outro]
+bars: 8

@@ -1,0 +1,44 @@
+# letting go at the gate: batch Y
+id: s0868_letting_go_at_the_gate
+title: Letting Go at the Gate
+artist: a017_faye_ledbetter_and_tom_oakes
+year: 1982
+genre: country
+mood: tender, melancholy
+energy: 1
+tod: night
+weather: any
+season: fall
+phase: any
+themes: love, loss, home
+vocal: duet
+bpm: 70
+style: country duet ballad, acoustic guitar, piano, soft steel guitar, male and female harmony, 1980s country duet ballad, slow acoustic guitar, soft steel, sparse piano, two voices trading lines
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:12
+source: library
+seed: 82292
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I've loaded up the truck, the last box tied down
+lyrics: You stand on the porch with your arms crossed tight
+lyrics: Neither one of us can say it now
+lyrics: So we just say, drive safe tonight
+[section chorus]
+bars: 8
+lyrics: Letting go at the gate, letting go
+lyrics: The hinge sings what we both know
+lyrics: Twenty years of mornings here
+lyrics: Now one headlight in the rear
+[section verse2 < verse]
+lyrics: The dog runs after me to the road
+lyrics: Then stops and looks back at you
+lyrics: You call him and he won't come yet
+lyrics: He's got a heart like ours, it's true
+[section solo]
+bars: 8
+[section outro]
+bars: 4

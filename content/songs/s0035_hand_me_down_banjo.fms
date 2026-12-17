@@ -1,0 +1,51 @@
+# hand-me-down banjo: batch A
+id: s0035_hand_me_down_banjo
+title: Hand-Me-Down Banjo
+artist: a121_ivy_dean_mullins
+year: 1983
+genre: bluegrass
+mood: upbeat, tender
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: family, memory, friends
+vocal: f
+bpm: 126
+seed: 35656
+source: library
+style: bluegrass, bright banjo, fiddle, mandolin, upright bass, clear high female vocal, early 80s, joyful fast tempo
+form: intro verse chorus banjo verse2 chorus fiddle verse3 chorus banjo chorus outro
+# est 3:10
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: It came down from my granddad, who had it from his pa
+lyrics: a crack along the neck where a mule once kicked the door
+lyrics: a groundhog hide for a head and strings three years old
+lyrics: and it plays the best of any I've heard before
+[section chorus]
+bars: 8
+lyrics: Hand-me-down banjo, pick it up and play
+lyrics: hand-me-down banjo, it's the only way
+lyrics: every scratch and every dent is a story of its own
+lyrics: hand-me-down banjo, carry it home
+[section banjo]
+bars: 12
+[section verse2 < verse]
+lyrics: Uncle Dewey played it at a wedding in the rain
+lyrics: Aunt Lou used it for a tray and carried out the pie
+lyrics: my cousin took it into school and drew on it with chalk
+lyrics: and every one of us has made it cry
+[section fiddle]
+bars: 12
+[section verse3 < verse]
+lyrics: Now I'm teaching it to Katie, who is seven and a half
+lyrics: her fingers are too little, but her heart is plenty wide
+lyrics: she plucks it and she giggles and the whole house hums
+lyrics: and the banjo's finding someone new to guide
+[section outro]
+bars: 4

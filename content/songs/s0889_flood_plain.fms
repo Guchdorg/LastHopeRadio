@@ -1,0 +1,44 @@
+# flood plain: batch Y
+id: s0889_flood_plain
+title: Flood Plain
+artist: a088_static_orchard
+year: 1991
+genre: alt_rock
+mood: tense, defiant
+energy: 4
+tod: night
+weather: storm
+season: spring
+phase: any
+themes: river, night
+vocal: group
+bpm: 132
+style: noisy alternative rock, fuzzy guitar, melodic bass, crashing drums, raw male vocal, early 1990s noisy alternative rock, fuzzy guitar, melodic bass, crashing drums, restless male vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:01
+source: library
+seed: 82313
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: River's in the kitchen
+lyrics: Mud on every stair
+lyrics: Sleeping on the roof tonight
+lyrics: Counting the lights out there
+[section chorus]
+bars: 8
+lyrics: Flood plain, flood plain
+lyrics: Washing out my name
+lyrics: Flood plain, flood plain
+lyrics: Every year the same
+[section verse2 < verse]
+lyrics: Sandbags on the levee
+lyrics: Neighbors in the rain
+lyrics: Dogs are on the rooftop
+lyrics: Barking at the train
+[section solo]
+bars: 52
+[section outro]
+bars: 4

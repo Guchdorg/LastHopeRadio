@@ -1,0 +1,45 @@
+# eleven miles of quiet: est 2:58 (178s)
+id: s0069_eleven_miles_of_quiet
+title: Eleven Miles of Quiet
+artist: a105_tommy_rourke
+year: 1988
+genre: heartland_rock
+mood: melancholy, peaceful
+energy: 2
+tod: night
+weather: clear
+season: winter
+phase: any
+themes: road, night, loss
+vocal: m
+source: library
+bpm: 70
+style: earnest heartland rock ballad, soft acoustic and clean electric guitars, piano, slow brushed drums, hushed male vocal, late 1980s production
+seed: 4309
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Eleven miles of quiet on the road out of town
+lyrics: No headlights on the ridge and the streets are all shut down
+lyrics: Frost on the fence post and the stars are cold and thin
+lyrics: I walk it slow, just to hear the night come in
+[section verse2 < verse]
+lyrics: I passed the old church and I passed the school
+lyrics: I passed the field where we learned to play it cool
+lyrics: Every house I know has a story it won't say
+lyrics: Everyone is sleeping at the end of the day
+[section chorus]
+bars: 8
+lyrics: Eleven miles of quiet, take me through
+lyrics: Eleven miles of quiet, and I'm thinking of you
+lyrics: Nothing in the distance but the stars and the snow
+lyrics: Eleven miles of quiet, and I'm learning how to go
+[section bridge]
+bars: 4
+lyrics: There's a kind of peace when the world is still
+lyrics: There's a hush on every hill
+[section intro]
+bars: 4
+[section outro]
+bars: 4

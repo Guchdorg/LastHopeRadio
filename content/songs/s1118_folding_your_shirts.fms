@@ -1,0 +1,50 @@
+# folding your shirts: est 2:55
+id: s1118_folding_your_shirts
+title: Folding Your Shirts
+artist: a168_aubrey_lane
+year: 1979
+genre: soft_rock
+mood: tender, peaceful
+energy: 2
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, home, memory
+vocal: m
+source: library
+bpm: 82
+style: 1970s soft rock, fingerpicked guitar, warm electric piano, gentle strings, smooth male vocal, 1970s soft rock, fingerpicked guitar, warm electric piano, gentle strings, smooth male vocal, easy slow groove
+seed: 16367
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Laundry on the bed in a basket of white
+lyrics: Your blue shirt's warm from the dryer light
+lyrics: I fold the sleeves like you showed me how
+lyrics: Tuck the collar and smooth the brow
+[section chorus]
+bars: 8
+lyrics: Folding your shirts, I'm learning to stay
+lyrics: Folding your shirts at the end of the day
+lyrics: It's not the grand things, it's not the sea
+lyrics: It's the small ones that count with me
+[section verse2 < verse]
+lyrics: You laugh from the kitchen at what I do
+lyrics: Say the creases are wrong, but they'll do
+lyrics: Radio low and the supper's on
+lyrics: We'll fold the evening till the dawn
+[section bridge]
+bars: 8
+lyrics: I used to think love was a mountain climb
+lyrics: But it's a basket, and it's a clothesline
+lyrics: Warm hands, warm shirts, a quiet day
+lyrics: Folding the love, and putting it away
+[section solo]
+bars: 4
+[section outro]
+bars: 4

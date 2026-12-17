@@ -1,0 +1,49 @@
+# paper sun revival: batch B13
+id: s1610_paper_sun_revival
+title: Paper Sun Revival
+artist: a028_velvet_hammer_union
+year: 1971
+genre: classic_rock
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: freedom, friends, nature
+vocal: group
+source: library
+bpm: 112
+style: 1970s psychedelic hard rock, wah guitar, swirling organ, heavy drums, group vocals, fuzzy bass, sunny tent-revival jam feel
+seed: 41610
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Cut a sun from yellow paper
+lyrics: Tacked it to the barn
+lyrics: Everybody came for miles
+lyrics: Barefoot, none the worse for harm
+[section chorus]
+bars: 8
+lyrics: Paper sun, shine on
+lyrics: Burn away the gray
+lyrics: Paper sun, shine on
+lyrics: We'll dance until the day
+[section verse2 < verse]
+lyrics: Organ in the hayloft
+lyrics: Wah guitar in the tree
+lyrics: A hundred voices humming
+lyrics: Like a swarm of bees
+[section solo]
+bars: 20
+[section verse3 < verse]
+lyrics: When the real sun went down slow
+lyrics: We just hung the paper higher
+lyrics: Said it kept the night away
+lyrics: And we stoked a little fire
+[section outro]
+bars: 4

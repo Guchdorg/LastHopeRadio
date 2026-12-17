@@ -1,0 +1,48 @@
+# three a.m. radio: batch D song
+# est 3:00
+id: s0136_three_am_radio
+title: Three A.M. Radio
+artist: a115_jubal_frye
+year: 1986
+genre: blues
+mood: melancholy, tender
+energy: 1
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, memory, friends
+vocal: m
+source: library
+bpm: 64
+style: late-night blues, clean electric guitar, bass, slow drums, weary male vocal, sparse and spacious, mid 1980s
+seed: 4309
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 2
+[section verse]
+bars: 8
+lyrics: Can't sleep, so I tune the dial to something far away
+lyrics: there's a voice out there at three
+lyrics: a.m. that's keeping me company
+lyrics: he reads the weather, plays a song, says goodnight to no one
+lyrics: and I know exactly what he means
+[section chorus]
+bars: 8
+lyrics: Three a.m. radio, are you out there?
+lyrics: Three a.m. radio, play it low
+lyrics: I'm a stranger in a quiet room, with a hum and a glow
+lyrics: three a.m. radio, don't let go
+[section verse2]
+bars: 8
+lyrics: Static in between the stations like the sea against a shore
+lyrics: I turn the knob and listen to the distant ones go by
+lyrics: a truck stop in the Delta, and a preacher out of Tulsa
+lyrics: and a lonely little signal in the sky
+[section bridge]
+bars: 4
+lyrics: There's somebody awake on the other end
+lyrics: and that's enough, it's enough, my friend
+[section outro]
+bars: 2

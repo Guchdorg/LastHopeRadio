@@ -1,0 +1,49 @@
+# dry fork shuffle: batch A
+id: s0005_dry_fork_shuffle
+title: Dry Fork Shuffle
+artist: a005_wade_pruitt_and_the_dry_fork_boys
+year: 1972
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: humor, friends
+vocal: group
+bpm: 112
+seed: 5207
+source: library
+style: honky-tonk country shuffle, twangy electric guitar, fiddle, walking bass, shuffle drums, rough male lead with group harmonies, 1970s dance hall
+form: intro verse chorus verse2 chorus fiddle verse3 chorus fiddle chorus outro
+# est 2:51
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Payday Friday and the mill lets out at four
+lyrics: I've got a clean shirt hanging on the bedroom door
+lyrics: fifteen dollars and a borrowed pair of boots
+lyrics: and a girl named Loretta who is hard to suit
+[section chorus]
+bars: 8
+lyrics: Do the Dry Fork shuffle, left foot, right foot slide
+lyrics: the floor is sticky as molasses but the band is on our side
+lyrics: do the Dry Fork shuffle till the lights go down
+lyrics: there's a dance on Saturday in every little town
+[section verse2 < verse]
+lyrics: My brother plays the fiddle and my cousin plays the spoons
+lyrics: we all got thrown out of church for humming dancing tunes
+lyrics: the preacher said to practice but he tapped his foot in time
+lyrics: and I saw him buy a ticket for the show for just a dime
+[section fiddle]
+bars: 8
+[section verse3 < verse]
+lyrics: Now Loretta wants to waltz and I just can't learn the steps
+lyrics: she says I dance like somebody stepping on a nest
+lyrics: I'll hold her till the last song and I hope she doesn't mind
+lyrics: that the floor is all I'm watching and she's a step behind
+[section outro]
+bars: 4

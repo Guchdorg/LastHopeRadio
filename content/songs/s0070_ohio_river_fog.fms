@@ -1,0 +1,47 @@
+# ohio river fog: est 2:50 (170s)
+id: s0070_ohio_river_fog
+title: Ohio River Fog
+artist: a106_bluff_city_drive
+year: 1991
+genre: heartland_rock
+mood: melancholy, tender
+energy: 3
+tod: morning
+weather: fog
+season: fall
+phase: any
+themes: river, memory, small_town
+vocal: group
+source: library
+bpm: 96
+style: melodic heartland rock, jangling guitars, driving bass, big drums, warm group vocals with harmonies, misty early 1990s production
+seed: 4310
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Fog is on the river and it covers every bank
+lyrics: Ferryman is waiting with his lantern on the plank
+lyrics: Barges in the distance are a whisper and a sigh
+lyrics: Foghorn calls the morning like a lonesome lullaby
+[section verse2 < verse]
+lyrics: Dad used to take us fishing in a boat with a leak
+lyrics: Taught me how to listen when the water starts to speak
+lyrics: Now I'm on the shoreline and I'm older and alone
+lyrics: But the river's still the river, and the river knows its own
+[section chorus]
+bars: 8
+lyrics: Ohio River fog, hold me in
+lyrics: Ohio River fog, where it all begins
+lyrics: You hide the other side but you can't hide the sound
+lyrics: Ohio River fog, and I'm homeward bound
+[section bridge]
+bars: 4
+lyrics: Slow it down, slow it down
+lyrics: Take your time to find the town
+[section solo]
+bars: 16
+[section intro]
+bars: 4
+[section outro]
+bars: 4

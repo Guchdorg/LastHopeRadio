@@ -1,0 +1,50 @@
+# every voice in the house: batch AF tribute acts
+id: s1077_every_voice_in_the_house
+title: Every Voice in the House
+artist: a220_tavia_sterling
+year: 1988
+genre: pop80s
+mood: hopeful, defiant
+energy: 4
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: faith, hope
+vocal: f
+bpm: 112
+style: late 1980s gospel-tinged dance-pop anthem, full choir, big drum machine, organ stabs, funky bass, powerful female vocal, 1988
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:51
+source: library
+seed: 7850
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I came in quiet
+lyrics: Hands in my sleeves
+lyrics: Heard a choir rise
+lyrics: Like wind through leaves
+[section chorus]
+bars: 8
+lyrics: Every voice in the house
+lyrics: Sing it out, sing it loud
+lyrics: Every voice in the house
+lyrics: Lift the roof off the crowd
+[section verse2 < verse]
+lyrics: Now I'm standing tall
+lyrics: With my own sound
+lyrics: Nobody's quiet
+lyrics: When we're found
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Say it for the ones
+lyrics: Who held their tongue
+lyrics: Say it like it's
+lyrics: The first time sung
+[section outro]
+bars: 4

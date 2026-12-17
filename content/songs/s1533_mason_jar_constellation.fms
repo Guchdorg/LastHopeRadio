@@ -1,0 +1,49 @@
+# mason jar constellation: batch B11
+id: s1533_mason_jar_constellation
+title: Mason Jar Constellation
+artist: a064_lantern_creek
+year: 1987
+genre: folk
+mood: hopeful, upbeat
+energy: 3
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: friends, nature, memory
+vocal: group
+bpm: 108
+style: bright folk rock, acoustic guitars, mandolin, light snare, group harmony vocals, late 1980s
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:58
+source: library
+seed: 71929
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Caught a hundred in the cow pasture
+lyrics: Fireflies blinking, getting faster
+lyrics: Poked the lid with a hole or two
+lyrics: Hung it on a nail in the blue
+[section chorus]
+bars: 8
+lyrics: Mason jar constellation, swinging by the door
+lyrics: Mason jar constellation, stars to spare
+lyrics: Let them go when the night turns cool
+lyrics: Mason jar constellation, bright and small
+[section verse2 < verse]
+lyrics: Cousins counted till they lost track
+lyrics: Somebody's mama called us back
+lyrics: Barefoot kids on the cold clay ground
+lyrics: Wishing on a light that goes round
+[section verse3 < verse]
+lyrics: Now I'm grown and I live in town
+lyrics: No fireflies come, the lights shut down
+lyrics: But I keep a jar on the shelf
+lyrics: Just to remember that light, myself
+[section solo]
+bars: 24
+[section outro]
+bars: 4

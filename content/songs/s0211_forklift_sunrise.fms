@@ -1,0 +1,50 @@
+# forklift sunrise: est 2:47
+id: s0211_forklift_sunrise
+title: Forklift Sunrise
+artist: a093_the_third_shift
+year: 1992
+genre: alt_rock
+mood: hopeful, wry
+energy: 4
+tod: morning
+weather: any
+season: any
+phase: any
+themes: work, night, hope
+vocal: group
+bpm: 126
+style: early 90s grunge-tinged alt rock, loud-quiet dynamics, fuzzy distorted guitars, thick bass, crashing drums, raw group vocals, weary but hopeful
+seed: 18428
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+source: library
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Third shift, the warehouse hums, the radio's got a tune
+lyrics: a fork in the pallet and a moon in the sky
+lyrics: the boxes go up and the boxes come down
+lyrics: and I'm the only man in this town
+[section chorus]
+bars: 8
+lyrics: Forklift sunrise, the roof turns gold
+lyrics: the end of the night and the shift gone cold
+lyrics: I'm backing out the bay door into the light
+lyrics: forklift sunrise, and I'm all right
+[section verse2]
+bars: 8
+lyrics: Eleven hours in and my ears are ringing
+lyrics: there's a bird on the dock and I think it's singing
+lyrics: the day crew's coming in with their coffee and their keys
+lyrics: and I hand them the night like a set of keys
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Everybody sleeping while I'm loading in the dark
+lyrics: a whole town running that nobody will mark
+lyrics: but when the light comes through the high bay glass
+lyrics: it's the best thing I've ever watched pass
+[section outro]
+bars: 8

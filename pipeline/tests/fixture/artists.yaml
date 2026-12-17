@@ -1,0 +1,17 @@
+- id: a001_rust_county_line
+  name: Rust County Line
+  genre: classic_rock          # primary genre
+  vocal: m
+  hometown: Elizabethtown, Kentucky
+  active: 1979-1991
+  style: gritty bar-band rock, twin guitars, harmonica
+  dj_note: Milo saw them at a county fair when he was twelve.
+
+- id: a002_pine_hollow_sisters
+  name: Pine Hollow Sisters
+  genre: folk
+  vocal: group
+  hometown: Bardstown, Kentucky
+  active: 1968-1984
+  style: close harmony acoustic folk, banjo, fiddle
+  dj_note: Their only record spent a winter in Milo's mother's kitchen.

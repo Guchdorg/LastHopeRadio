@@ -1,0 +1,50 @@
+# gravel truck thunder: batch B10
+id: s1484_gravel_truck_thunder
+title: Gravel Truck Thunder
+artist: a031_stonecutter
+year: 1977
+genre: classic_rock
+mood: defiant, upbeat
+energy: 5
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: work, road
+vocal: group
+source: library
+bpm: 138
+style: 1970s heavy boogie rock, thick guitar riffs, rolling bass, loud drums, gritty male vocal, fast and pounding
+seed: 50970
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:01
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Six a.m. and the quarry's loud
+lyrics: Dust cloud rolling like a storm
+lyrics: Load her up and let her roll
+lyrics: Gears are grinding, engine's warm
+[section chorus]
+bars: 8
+lyrics: Gravel truck thunder
+lyrics: Shaking every town
+lyrics: Gravel truck thunder
+lyrics: Never slowing down
+[section verse2 < verse]
+lyrics: Hands like leather, back like steel
+lyrics: Pay the bills, then pay the beers
+lyrics: Sun is high and the road is hot
+lyrics: I've been hauling twenty years
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Hear the rocks fall in the bed
+lyrics: Hear the horn go long and low
+lyrics: Some men sing about the stars
+lyrics: I just drive and let it go
+[section outro]
+bars: 8

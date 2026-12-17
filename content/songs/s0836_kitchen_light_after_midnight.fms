@@ -1,0 +1,44 @@
+# kitchen light after midnight: batch X
+id: s0836_kitchen_light_after_midnight
+title: Kitchen Light After Midnight
+artist: a039_burnt_orange_sky
+year: 1973
+genre: classic_rock
+mood: peaceful, tender
+energy: 2
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: night, home
+vocal: group
+bpm: 80
+style: laid-back southern rock, slide guitar, electric piano, loose drums, easy male group vocal, laid-back southern rock, slow slide guitar, warm electric piano, loose drums, easy male group vocal, early 1970s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82260
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Everyone's asleep upstairs
+lyrics: I'm sitting in the kitchen chair
+lyrics: One small bulb above the sink
+lyrics: Time to sit and slowly think
+[section chorus]
+bars: 8
+lyrics: Kitchen light after midnight
+lyrics: Hum of the fridge, nothing's wrong
+lyrics: Kitchen light after midnight
+lyrics: Singing a quiet song
+[section verse2 < verse]
+lyrics: Glass of milk and a slice of pie
+lyrics: Moon is hanging in the sky
+lyrics: Wind chimes ring on the back door rail
+lyrics: The night's a long and gentle tale
+[section solo]
+bars: 12
+[section outro]
+bars: 4

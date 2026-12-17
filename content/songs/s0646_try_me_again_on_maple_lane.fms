@@ -1,0 +1,52 @@
+id: s0646_try_me_again_on_maple_lane
+title: Try Me Again on Maple Lane
+artist: a077_leon_whitfield
+year: 1969
+genre: soul_rnb
+mood: hopeful, upbeat
+energy: 4
+tod: evening
+weather: any
+season: spring
+phase: any
+themes: love, small_town
+vocal: m
+source: library
+bpm: 108
+seed: 60022
+style: classic soul, punchy horns, tight rhythm section, organ, passionate male vocal, 1960s Memphis-style groove, brassy and pleading
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Sunday I was walking past your mama's house
+lyrics: You were on the porch
+lyrics: with a glass of lemonade
+lyrics: I tipped my hat and tried
+lyrics: to look like a mouse
+lyrics: Said I'm a changed man
+lyrics: let me earn the grade
+[section chorus]
+bars: 8
+lyrics: Try me again on Maple Lane
+lyrics: Try me again in the April rain
+lyrics: Try me again, I won't complain
+lyrics: Try me again on Maple Lane
+[section verse2 < verse]
+lyrics: I got a steady job down at the lumber yard
+lyrics: I stopped my running round
+lyrics: I stopped my sorry ways
+lyrics: I put my paycheck by and I never let it jar
+lyrics: I'm just a man who's learning
+lyrics: how to love for days
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Say yes, say maybe, say come by at eight
+lyrics: I'll be there at seven, I won't be late
+[section outro]
+bars: 8

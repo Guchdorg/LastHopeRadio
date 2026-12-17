@@ -1,0 +1,46 @@
+id: s0725_photograph_in_a_cigar_box
+title: Photograph in a Cigar Box
+artist: a058_margaret_quill
+year: 1968
+genre: folk
+mood: tender, melancholy
+energy: 2
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: memory, family
+vocal: f
+bpm: 80
+style: early folk revival, fingerpicked acoustic guitar, dulcimer, pure clear female vocal, intimate and plain, 1960s coffeehouse
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:00
+source: library
+seed: 81161
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I found it in a cigar box under her shawl
+lyrics: a family on a lawn one hot July
+lyrics: the Sunday faces stiff against a wall
+lyrics: a little girl in front, squinting at the sky
+[section chorus]
+bars: 8
+lyrics: Photograph in a cigar box, who you were
+lyrics: photograph in a cigar box, where you went
+lyrics: all the hands that held on, all the names unheard
+lyrics: photograph in a cigar box, what it meant
+[section verse2 < verse]
+lyrics: On the back is Ada, written in a faded hand
+lyrics: like the recipes and letters in the drawer
+lyrics: I never knew her face, but I understand
+lyrics: who I am, and what I'm reaching for
+[section bridge]
+bars: 8
+lyrics: Everyone's gone, and everyone's here
+lyrics: in the creases of the card, year by year
+[section outro]
+bars: 8
+

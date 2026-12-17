@@ -1,0 +1,48 @@
+# one more olive, please: batch B08
+id: s1433_one_more_olive_please
+title: One More Olive, Please
+artist: a205_mavis_dupont
+year: 1961
+genre: jazz_lounge
+mood: wry, melancholy
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, love, humor
+vocal: f
+source: library
+bpm: 70
+style: smoky lounge jazz, upright bass, brushed drums, muted trumpet, piano, smoky female torch vocal, 1960s, slow and slinky
+seed: 75023
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:12
+
+[section intro]
+bars: 4
+[section verse]
+bars: 6
+lyrics: Gin is gentle, the room is low
+lyrics: Piano's in a mood
+lyrics: Bartender's polishing a glass again
+lyrics: And I'm out of food
+[section chorus]
+bars: 8
+lyrics: One more olive, please
+lyrics: One more for the road
+lyrics: One more olive, please
+lyrics: Before I go home tonight
+[section verse2 < verse]
+lyrics: He said he'd be here by nine
+lyrics: Now the clock says eleven
+lyrics: Maybe he's lost in traffic
+lyrics: Maybe he's in heaven
+[section bridge]
+bars: 8
+lyrics: Stir the ice and wait a while
+lyrics: Let the trumpet cry
+lyrics: A lady has her pride
+lyrics: And an olive, by and by
+[section outro]
+bars: 8

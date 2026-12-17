@@ -1,0 +1,45 @@
+# inside the giant chicken: batch N song
+# est 3:06
+id: s0435_inside_the_giant_chicken
+title: Inside the Giant Chicken
+artist: a091_fuzzbucket
+year: 1990
+genre: alt_rock
+mood: wry, defiant
+energy: 4
+tod: day
+weather: any
+season: summer
+phase: any
+themes: humor, work, small_town
+vocal: group
+source: library
+bpm: 134
+style: noisy early 90s alt rock, fuzzed-out guitars, loose crashing drums, bouncing bass, shouty deadpan male vocal, garage energy
+seed: 43527
+form: intro verse chorus verse2 chorus solo chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 24
+lyrics: It's ninety-nine degrees at the baseball game
+lyrics: I'm the mascot, I've got no name
+lyrics: there's a head the size of a laundry bin
+lyrics: and I can't see out, and I can't get in
+[section chorus]
+bars: 8
+lyrics: Inside the giant chicken, I'm sweating through my feathers
+lyrics: inside the giant chicken, I'm dancing in all weathers
+lyrics: somebody's kid just kicked my shin
+lyrics: inside the giant chicken, let me in
+[section verse2]
+bars: 24
+lyrics: They paid me ten bucks and a hot dog
+lyrics: I fell off the dugout like a log
+lyrics: the crowd was cheering, I think that's right
+lyrics: I wave my wings in the stadium light
+[section solo]
+bars: 16
+[section outro]
+bars: 4

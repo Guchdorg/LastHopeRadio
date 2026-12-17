@@ -1,0 +1,50 @@
+# two names on a mailbox: batch B15
+id: s1688_two_names_on_a_mailbox
+title: Two Names on a Mailbox
+artist: a008_birdie_and_roy_lyle
+year: 1972
+genre: country
+mood: tender, hopeful
+energy: 2
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: love, home
+vocal: duet
+bpm: 92
+style: classic country duet, warm steel guitar, brushed snare, close male and female harmony, early 1970s
+seed: 51816
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:07
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: He painted both our names in white
+lyrics: On a mailbox by the road
+lyrics: She said it looks a little tight
+lyrics: He said it's what we owe
+[section chorus]
+bars: 8
+lyrics: Two names on a mailbox
+lyrics: One light on a hill
+lyrics: Two names on a mailbox
+lyrics: And we're living there still
+[section verse2 < verse]
+lyrics: Letters come addressed to us
+lyrics: Bills and birthday cards
+lyrics: Seeds arrive in the spring rush
+lyrics: Bluebirds in the yard
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Rain may rust the lettering
+lyrics: The flag may leave its post
+lyrics: But I'd take any ordinary thing
+lyrics: Over what I miss the most
+[section outro]
+bars: 4

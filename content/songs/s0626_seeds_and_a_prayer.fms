@@ -1,0 +1,49 @@
+id: s0626_seeds_and_a_prayer
+title: Seeds and a Prayer
+artist: a143_zion_hill_harmonizers
+year: 1959
+genre: gospel
+mood: upbeat, hopeful
+energy: 4
+tod: morning, day
+weather: any
+season: spring
+phase: any
+themes: faith, work
+vocal: group
+source: library
+bpm: 112
+seed: 60002
+style: 1950s traditional gospel quartet, tight male harmonies, clapping, bass vocal bounce, light piano, call and response, lively
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 16
+[section verse]
+bars: 12
+lyrics: Turn the ground over, lay the row straight
+lyrics: Corn goes in when the soil is warm
+lyrics: Put your hands to the work
+lyrics: and your heart to the gate
+lyrics: There's a hand that holds back the storm
+[section chorus]
+bars: 8
+lyrics: Seeds and a prayer, seeds and a prayer
+lyrics: Do your part and the Lord will do His
+lyrics: Seeds and a prayer, seeds and a prayer
+lyrics: He sends the rain, and the rain is His
+[section verse2 < verse]
+lyrics: Granddaddy sowed in the old red clay
+lyrics: Said a seed is a promise
+lyrics: you bury in the ground
+lyrics: Bean rows, tomato stakes
+lyrics: a hat against the day
+lyrics: And a song for the sprouts
+lyrics: coming up without a sound
+[section bridge]
+bars: 8
+lyrics: Wait on it, wait on it
+lyrics: Don't you dig it up to see
+[section outro]
+bars: 16

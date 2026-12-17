@@ -1,0 +1,44 @@
+# paper boats in the gutter: batch V
+id: s0756_paper_boats_in_the_gutter
+title: Paper Boats in the Gutter
+artist: a037_sundown_parade
+year: 1971
+genre: classic_rock
+mood: tender, hopeful
+energy: 2
+tod: morning
+weather: rain
+season: spring
+phase: any
+themes: rain, memory, small_town
+vocal: group
+bpm: 92
+style: folk rock, jangling twelve-string guitar, warm organ, loose drums, mellow harmonies, early 1970s, gentle and nostalgic
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:57
+source: library
+seed: 82180
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rain on the sidewalk, rain on the street
+lyrics: Little boy in a slicker with a pair of wet feet
+lyrics: Folded up a boat from a page of the news
+lyrics: Set it in the gutter, let it sail where it choose
+[section chorus]
+bars: 8
+lyrics: Paper boats in the gutter, sailing out to sea
+lyrics: Paper boats in the gutter, as free as can be
+lyrics: Down the hill and round the bend
+lyrics: Paper boats in the gutter, to the very end
+[section verse2 < verse]
+lyrics: I stood on the corner and I watched it go
+lyrics: Past the drugstore window, past the barbershop row
+lyrics: Wondering where I'd be if I'd never grown tall
+lyrics: Paper boats in the gutter, after all
+[section solo]
+bars: 20
+[section outro]
+bars: 4

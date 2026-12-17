@@ -1,0 +1,49 @@
+# mill town ride: batch T
+id: s0700_mill_town_ride
+title: Mill Town Ride
+artist: a035_the_ohio_fuse
+year: 1972
+genre: classic_rock
+mood: upbeat, hopeful
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: road, small_town, work
+vocal: group
+bpm: 124
+seed: 70046
+source: library
+style: late-sixties rock, jangly guitar, combo organ, driving drums, harmonized group vocals, early 1970s, rolling and bright
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:50
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Five o'clock whistle, I'm out the gate
+lyrics: Hop in the Ford and I'm running late
+lyrics: Every smokestack's waving in the setting sun
+lyrics: Mill town ride, and the day is done
+[section chorus]
+bars: 8
+lyrics: Mill town ride, take me down the road
+lyrics: Mill town ride, light the load
+lyrics: Radio's playing and the engine's humming
+lyrics: Mill town ride, and the weekend's coming
+[section verse2]
+bars: 8
+lyrics: Cross the old bridge with the windows down
+lyrics: Past the water tower and the edge of town
+lyrics: Boys on the corner with a ball and a bat
+lyrics: Waving as I'm passing, and I'm waving back
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Turn up the dial, turn up the sound
+lyrics: Mill town ride, we've got it found
+[section outro]
+bars: 8

@@ -1,0 +1,51 @@
+# crooked family tree: est 2:54
+id: s0238_crooked_family_tree
+title: Crooked Family Tree
+artist: a037_sundown_parade
+year: 1972
+genre: classic_rock
+mood: wry, upbeat
+energy: 3
+tod: any
+weather: any
+season: any
+phase: any
+themes: family, humor
+vocal: group
+bpm: 110
+seed: 31678
+source: library
+style: folk rock, jangling twelve-string guitar, warm organ, loose drums, sunny group harmonies, 1970s, wry and loose
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:54
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: My great-uncle ran a still in the county, never got caught
+lyrics: My grandmother married twice, and she'd tell you she forgot
+lyrics: There's a cousin in the circus and a sister in the choir
+lyrics: And a man we don't discuss who's said to be a liar
+[section chorus]
+bars: 8
+lyrics: It's a crooked family tree, but the fruit comes sweet
+lyrics: Branches bending every way, and none of them are neat
+lyrics: A limb that's out of reach, a limb that's out of line
+lyrics: But the roots go down together, and the roots are fine
+[section verse2]
+bars: 8
+lyrics: My daddy can't sit still and my mama can't sit down
+lyrics: My brother keeps on quitting every job in town
+lyrics: My aunt has got a parrot that knows all of our names
+lyrics: And says them in the wrong order, and nobody complains
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: Someday somebody'll write it down on a long, long scroll
+lyrics: The whole ridiculous bunch of us, every foolish soul
+lyrics: They'll read it out and wonder how we ever got along
+lyrics: And I'll be somewhere humming in the middle of the song
+[section outro]
+bars: 8

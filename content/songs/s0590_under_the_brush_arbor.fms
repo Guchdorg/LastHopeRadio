@@ -1,0 +1,49 @@
+# under the brush arbor: batch R
+id: s0590_under_the_brush_arbor
+title: Under the Brush Arbor
+artist: a144_sister_odell_barnett
+year: 1968
+genre: gospel
+mood: hopeful, upbeat
+energy: 4
+tod: evening, night
+weather: hot
+season: summer
+phase: any
+themes: faith, friends, small_town
+vocal: f
+bpm: 108
+seed: 58780
+source: library
+style: gospel, organ, tambourine, piano, strong church-choir backing, powerful female vocal, late 1960s, revival tent energy
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:58
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Cut some branches Saturday and laid them overhead
+lyrics: Sawdust on the ground and the benches in a row
+lyrics: Lanterns on the poles and the stars all spread
+lyrics: Folks come in from the farms to hear the choir blow
+[section chorus]
+bars: 12
+lyrics: Under the arbor, sing it out
+lyrics: Under the arbor, let me shout
+lyrics: Under the arbor, praise to the sky
+lyrics: Under the arbor, glory is nigh
+[section verse2]
+bars: 8
+lyrics: Fans from the funeral parlor wave in the heat
+lyrics: The piano's got a wobble but it never slows
+lyrics: Preacher's sleeves are rolled and he's up on his feet
+lyrics: Every hallelujah rolls to the cornfield rows
+[section bridge]
+bars: 16
+lyrics: Moths around the lantern and the night bugs sing along
+lyrics: Heaven's not far when the sisters raise the key
+lyrics: Hold on to the rhythm, hold on to the song
+lyrics: There's room on the bench, come and sit by me
+[section outro]
+bars: 8

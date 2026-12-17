@@ -1,0 +1,44 @@
+# fox hunt morning: batch V
+id: s0779_fox_hunt_morning
+title: Fox Hunt Morning
+artist: a119_dwight_ellard
+year: 1971
+genre: bluegrass
+mood: upbeat, wry
+energy: 4
+tod: morning
+weather: fog
+season: fall
+phase: any
+themes: nature, friends
+vocal: m
+bpm: 132
+style: bluegrass, driving banjo, mandolin, fiddle, upright bass, high lonesome male vocal, 1970s, brisk and bright
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:40
+source: library
+seed: 82203
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hounds are baying in the misty hollow
+lyrics: Boys in boots are all set to follow
+lyrics: Frost on the fencerow, breath in the air
+lyrics: Fox hunt morning, everywhere
+[section chorus]
+bars: 8
+lyrics: Fox hunt morning, hear the sound
+lyrics: Fox hunt morning, hear the hounds
+lyrics: Over the ridge and down the creek
+lyrics: Fox hunt morning, hide and seek
+[section verse2 < verse]
+lyrics: The old fox laughs from a hollow log
+lyrics: Hounds run circles in the morning fog
+lyrics: We'll all be home by the evening meal
+lyrics: Fox hunt morning, what a deal
+[section solo]
+bars: 40
+[section outro]
+bars: 4

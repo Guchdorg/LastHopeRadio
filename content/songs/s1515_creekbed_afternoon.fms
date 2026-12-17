@@ -1,0 +1,30 @@
+# creekbed afternoon: batch B10
+id: s1515_creekbed_afternoon
+title: Creekbed Afternoon
+artist: a207_reuben_ashcroft
+year: 1984
+genre: instrumental
+mood: peaceful, tender
+energy: 2
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: nature, river, memory
+vocal: none
+source: library
+bpm: 78
+style: instrumental fingerstyle acoustic guitar, light pedal steel, soft upright bass, warm studio ambience, 1980s, slow and sunlit, no vocals
+seed: 60932
+form: intro theme theme2 bridge theme outro
+# est 3:17
+
+[section intro]
+bars: 4
+[section theme]
+bars: 12
+[section theme2 < theme]
+[section bridge]
+bars: 16
+[section outro]
+bars: 8

@@ -1,0 +1,44 @@
+# cufflinks in the kitchen drawer: batch B12
+id: s1564_cufflinks_in_the_kitchen_drawer
+title: Cufflinks in the Kitchen Drawer
+artist: a159_lyle_stamper
+year: 1974
+genre: country
+mood: tender, wry
+energy: 2
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: love, home, memory
+vocal: m
+source: library
+bpm: 88
+style: countrypolitan, lush strings, piano, finger-snap rhythm, smooth crooning male vocal, warm 1970s production
+seed: 85453
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:54
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I found your cufflinks in the kitchen drawer
+lyrics: Between the string and the birthday candles
+lyrics: Thirty years of starched collars gone
+lyrics: But they still shine like they did
+[section chorus]
+bars: 8
+lyrics: Cufflinks in the kitchen drawer
+lyrics: Silver on a Wednesday afternoon
+lyrics: Cufflinks in the kitchen drawer
+lyrics: Waiting for a wedding that's soon
+[section verse2 < verse]
+lyrics: I put them on, stood by the glass
+lyrics: Tried to tie the tie like you
+lyrics: The mirror gave me back your grin
+lyrics: And I let it stay a while
+[section solo]
+bars: 16
+[section outro]
+bars: 4

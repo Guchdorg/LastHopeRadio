@@ -1,0 +1,50 @@
+# open window hallelujah: batch B14
+id: s1681_open_window_hallelujah
+title: Open Window Hallelujah
+artist: a212_sister_lorraine_tibbs
+year: 1988
+genre: gospel
+mood: hopeful, upbeat
+energy: 4
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: faith, hope, home
+vocal: f
+source: library
+bpm: 100
+style: late 1980s gospel soul, hammond organ, tambourine, choir backing, soaring female vocal, joyful and uplifting
+seed: 73067
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sun comes through the open pane
+lyrics: Birds are in the rafter
+lyrics: I wake up with a song in me
+lyrics: And the song is followed after
+[section chorus]
+bars: 8
+lyrics: Open window, hallelujah
+lyrics: Let the morning in
+lyrics: Open window, hallelujah
+lyrics: Let the praise begin
+[section verse2 < verse]
+lyrics: Coffee's on and the radio's low
+lyrics: The kids are up and loud
+lyrics: Every little thing I see
+lyrics: Is a reason to be proud
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Whatever came in the night
+lyrics: Whatever may come again
+lyrics: I lift my hands to the daylight
+lyrics: And I say amen
+[section outro]
+bars: 8

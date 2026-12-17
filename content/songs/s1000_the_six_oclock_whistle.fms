@@ -1,0 +1,50 @@
+# the six o'clock whistle: batch AB
+id: s1000_the_six_oclock_whistle
+title: The Six O'Clock Whistle
+artist: a173_hattie_combs
+year: 1969
+genre: folk
+mood: peaceful, tender
+energy: 1
+tod: morning
+weather: any
+season: fall
+phase: any
+themes: work, small_town, family
+vocal: f
+bpm: 82
+style: Appalachian folk, solo banjo, unaccompanied ballad feel, clear unadorned female voice, mountain tone, Appalachian folk, solo banjo, unaccompanied ballad feel, clear unadorned female voice, 1960s, slow and plain
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+source: library
+seed: 82424
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The whistle called at six o'clock
+lyrics: Over the creek and the cold stone steps
+lyrics: My father laced his heavy boots
+lyrics: And kissed my mother, and he left
+[section chorus]
+bars: 8
+lyrics: Hear the six o'clock whistle blow
+lyrics: Over the valley, soft and low
+lyrics: Hear the six o'clock whistle blow
+lyrics: Telling every man to go
+[section verse2 < verse]
+lyrics: The mill is quiet, the wheel is still
+lyrics: But still I wake before the sun
+lyrics: I set the table, one plate more
+lyrics: Out of habit, till the day is done
+[section solo]
+bars: 4
+[section bridge]
+bars: 8
+lyrics: Some sounds you carry all your life
+lyrics: Like a bell inside the bone
+lyrics: Whistle, whistle, call me home
+lyrics: I'll hear you when I'm gone
+[section outro]
+bars: 4

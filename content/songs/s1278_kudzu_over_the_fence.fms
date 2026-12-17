@@ -1,0 +1,50 @@
+# kudzu over the fence: batch B05
+id: s1278_kudzu_over_the_fence
+title: Kudzu Over the Fence
+artist: a162_black_ash_highway
+year: 1980
+genre: classic_rock
+mood: peaceful, wry
+energy: 3
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: nature, memory, small_town
+vocal: group
+source: library
+bpm: 98
+style: southern-tinged rock, dual slide guitars, organ, steady drums, gritty male vocal, long jam feel, slow hot summer groove
+seed: 70344
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:56
+
+[section verse]
+bars: 8
+lyrics: Old Ford's sitting in the weeds
+lyrics: Hood's wrapped up in leaf
+lyrics: Mailbox leaning, wearing green
+lyrics: Like it's keeping a quiet belief
+[section chorus]
+bars: 8
+lyrics: Kudzu over the fence
+lyrics: Taking back the lot
+lyrics: Kudzu over the fence
+lyrics: Nobody's stopping what it's got
+[section verse2 < verse]
+lyrics: Granny's shed is a green cathedral
+lyrics: Birds are singing in the roof
+lyrics: Some things you can't pull out of the ground
+lyrics: And that, my friend, is the truth
+[section bridge]
+bars: 8
+lyrics: Heat is rising off the road
+lyrics: Sweat is running down my back
+lyrics: Let it climb, let it grow
+lyrics: Leave a little room for the track
+[section intro]
+bars: 4
+[section solo]
+bars: 16
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# back off my porch swing: batch AC
+id: s1035_back_off_my_porch_swing
+title: Back Off My Porch Swing
+artist: a215_ginny_lou_hatcher
+year: 1991
+genre: country
+mood: defiant, wry
+energy: 4
+tod: day, evening
+weather: clear
+season: summer
+phase: any
+themes: small_town, humor
+vocal: f
+bpm: 124
+style: early 1990s neo-traditional country, fiddle, pedal steel, acoustic guitar, upright bass, clear twangy female vocal, fiddle-driven neo-traditional two-step, pedal steel, upright bass, feisty twangy vocal, 1990s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:50
+source: library
+seed: 68245
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I heard you been talking to my man
+lyrics: Over the fence with your hat in hand
+lyrics: Honey, you can smile and you can say hi
+lyrics: But I'm putting up a sign for you passing by
+[section chorus]
+bars: 8
+lyrics: Back off my porch swing
+lyrics: That's my man and my everything
+lyrics: I'll give you a warning, and I'll give it sweet
+lyrics: Go find your own, and your own front street
+[section verse2 < verse]
+lyrics: I'll bring you a pie and a jar of tea
+lyrics: And a piece of advice for free
+lyrics: If you come around here again
+lyrics: I'll show you where the line begins
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: I'm not one for fussing or a fight
+lyrics: But I'll tell you plain by the porch light
+lyrics: I'll smile and wave you down the road
+lyrics: And that's the end of that
+[section outro]
+bars: 4

@@ -1,0 +1,49 @@
+# saturday in the pickup bed: batch N song
+# est 2:57
+id: s0439_saturday_in_the_pickup_bed
+title: Saturday in the Pickup Bed
+artist: a102_prairie_fire_highway
+year: 1984
+genre: heartland_rock
+mood: upbeat, hopeful
+energy: 4
+tod: evening, night
+weather: any
+season: summer
+phase: any
+themes: friends, freedom, road
+vocal: group
+source: library
+bpm: 130
+style: driving heartland rock, jangling guitars, big snare, organ swells, gritty male vocal with group shouts, summer-night open-road feel
+seed: 43931
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: Five of us in the back, with a cooler and a quilt
+lyrics: the stars are coming out like we planned them to be built
+lyrics: Billy's got a guitar and his sister's got the keys
+lyrics: and the radio's too quiet, but the engine's got a breeze
+[section chorus]
+bars: 8
+lyrics: Saturday in the pickup bed
+lyrics: with nowhere to be and the whole sky overhead
+lyrics: the road is long and the night is warm
+lyrics: and we're riding out the storm that never came
+[section verse2]
+bars: 16
+lyrics: We pass the drive-in screen, we pass the empty lot
+lyrics: somebody's got a story, and it's funny, and it's not
+lyrics: Billy plays a chord that nobody understands
+lyrics: and we sing along in whatever key it lands
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Hold on to the rail, hold on to the night
+lyrics: we're all of us young and we're doing it right
+[section outro]
+bars: 4

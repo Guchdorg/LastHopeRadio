@@ -1,0 +1,30 @@
+# quitting time: est 3:12
+id: s0226_quitting_time
+title: Quitting Time
+artist: a141_sandra_whitlock
+year: 1991
+genre: instrumental
+mood: peaceful, hopeful
+energy: 2
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, home, hope
+vocal: none
+bpm: 80
+style: early 90s new age piano instrumental, flowing solo piano, soft synth pads, warm cello, gentle light percussion, unhurried and warm, no vocals
+seed: 18443
+form: intro theme theme2 bridge theme outro
+source: library
+
+[section intro]
+bars: 4
+[section theme]
+bars: 16
+[section theme2]
+bars: 16
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

@@ -1,0 +1,43 @@
+# bruise-colored sunrise: est 2:34
+id: s1377_bruise_colored_sunrise
+title: Bruise-Colored Sunrise
+artist: a096_jade_sorenson
+year: 1992
+genre: alt_rock
+mood: defiant, tense
+energy: 4
+tod: morning
+weather: any
+season: fall
+phase: any
+themes: freedom, loss, night
+vocal: f
+source: library
+bpm: 124
+style: raw alternative rock, scratchy guitar, loud drums, powerful angry female vocal, raw alternative rock, scratchy guitar, loud drums, powerful angry female vocal, quiet-to-loud
+seed: 94872
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Left the party at a quarter to six
+lyrics: Shoes in hand and a head full of tricks
+lyrics: The sky's a bruise, purple and gold
+lyrics: I'm shaking off everything I was told
+[section chorus]
+bars: 8
+lyrics: Bruise-colored sunrise, hit me hard
+lyrics: Bruise-colored sunrise, leave a scar
+lyrics: I'm not sorry and I'm not shy
+lyrics: Bruise-colored sunrise in my eye
+[section verse2 < verse]
+lyrics: Paper cups in a gutter stream
+lyrics: Neon's fading like a bad dream
+lyrics: Bus stop bench and I'm all alone
+lyrics: But the whole big day is mine, my own
+[section solo]
+bars: 32
+[section outro]
+bars: 4

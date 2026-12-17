@@ -1,0 +1,47 @@
+# pack light: est 3:00
+id: s0281_pack_light
+title: Pack Light
+artist: a029_dirk_maloney
+year: 1983
+genre: classic_rock
+mood: melancholy, defiant
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, loss, road
+vocal: m
+source: library
+bpm: 96
+style: arena rock, crunchy guitars, synth pads, punchy drums, belting male vocal, early 1980s classic rock, slow-burning electric guitar, tight snare, thick bass, gravelly male vocal, brooding verses and a soaring chorus
+seed: 10508
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: You said Monday, but it's Friday, and you're gone
+lyrics: Left the radio playing and the spare key on the lawn
+lyrics: A single toothbrush missing, and a dent in the pillow case
+lyrics: And a note that says nothing, just a smudge of your face
+[section chorus]
+bars: 8
+lyrics: Pack light, only take what you can hold
+lyrics: Leave the rest behind you in the dust and the cold
+lyrics: Pack light, I won't be the weight
+lyrics: Pack light, and don't look back at the gate
+[section verse2 < verse]
+lyrics: I walked through every room like a man who lost his keys
+lyrics: Found your hairband on the dresser, and my own two knees
+lyrics: This house has got an echo that I never heard before
+lyrics: Never knew how loud a quiet one could roar
+[section bridge]
+bars: 4
+lyrics: I'd tell you stay, but that's not fair
+lyrics: When part of you was never there
+[section intro]
+bars: 4
+[section solo]
+bars: 20
+[section outro]
+bars: 4

@@ -1,0 +1,47 @@
+# river be gentle: est 3:12
+id: s0153_river_be_gentle
+title: River Be Gentle
+artist: a081_bonnie_jean_foxworth
+year: 1980
+genre: soul_rnb
+mood: tender, melancholy
+energy: 2
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: river, loss, faith
+vocal: f
+source: library
+bpm: 70
+style: 1970s gospel soul ballad, church organ, soft piano, brushed drums, restrained horns, aching female vocal, slow swaying six-eight feel
+seed: 15308
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Down by the Green where my daddy once fished
+lyrics: I sat on the bank with a long-held wish
+lyrics: the water was brown and the current was slow
+lyrics: carrying my sorrows where I couldn't go
+[section verse2 < verse]
+lyrics: Your boat's on the mud and your cap's on the post
+lyrics: I'm still setting the table for your ghost
+lyrics: but the cottonwood whispers that you're not alone
+lyrics: and the river remembers everything it's known
+[section chorus]
+bars: 8
+lyrics: River, be gentle, carry him slow
+lyrics: river, be gentle, wherever you go
+lyrics: if you see my darling, tell him I'm here
+lyrics: river, be gentle, and bring him near
+[section bridge]
+bars: 8
+lyrics: Rolling on, rolling on
+lyrics: to the sea where the saints have gone
+lyrics: but I'll keep the porch lamp lit till dawn
+lyrics: rolling on, rolling on
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# bottom of the coffee can: batch B10
+id: s1480_bottom_of_the_coffee_can
+title: Bottom of the Coffee Can
+artist: a014_dub_garrison
+year: 1971
+genre: country
+mood: melancholy, tender
+energy: 2
+tod: evening
+weather: clear
+season: winter
+phase: any
+themes: home, loss, memory
+vocal: m
+source: library
+bpm: 88
+style: 1970s Texas country ballad, slow shuffle, weeping steel guitar, warm drawling male vocal, sparse brushed drums
+seed: 26548
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:05
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mama kept her money in a can
+lyrics: Behind the flour on the shelf
+lyrics: Folded bills and a button or two
+lyrics: And a note she wrote herself
+[section chorus]
+bars: 8
+lyrics: At the bottom of the coffee can
+lyrics: Was every year she saved
+lyrics: At the bottom of the coffee can
+lyrics: A little love, a little grace
+[section verse2 < verse]
+lyrics: Said buy the boys some good shoes
+lyrics: Said fix the roof before the rain
+lyrics: Never a penny for herself
+lyrics: Just a line that said, don't complain
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: I turned that can upside down
+lyrics: Out fell a ticket stub
+lyrics: A dance hall, nineteen fifty-two
+lyrics: Mama, you had fun once
+[section outro]
+bars: 8

@@ -1,0 +1,44 @@
+# wheels before sunup: batch Z
+id: s0911_wheels_before_sunup
+title: Wheels Before Sunup
+artist: a001_rust_county_line
+year: 1984
+genre: classic_rock
+mood: defiant, upbeat
+energy: 5
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: road, freedom
+vocal: m
+bpm: 138
+style: gritty bar-band hard rock, twin distorted guitars, driving drums, shout-along choruses, hard-driving bar-band rock, twin guitars, harmonica, pounding drums, gritty male vocal, 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:47
+source: library
+seed: 82335
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Truck's loaded up by four
+lyrics: Mama's still asleep
+lyrics: Dust on the dashboard
+lyrics: Promise I will keep
+[section chorus]
+bars: 8
+lyrics: Wheels before sunup
+lyrics: Gone before the sun
+lyrics: Wheels before sunup
+lyrics: Wheels, I'm on the run
+[section verse2 < verse]
+lyrics: Gravel in the driveway
+lyrics: Town's behind my back
+lyrics: Radio on loud now
+lyrics: And I'm not looking back
+[section solo]
+bars: 48
+[section outro]
+bars: 4

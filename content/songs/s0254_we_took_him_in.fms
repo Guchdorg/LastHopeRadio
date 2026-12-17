@@ -1,0 +1,49 @@
+# we took him in: est 3:12
+id: s0254_we_took_him_in
+title: We Took Him In
+artist: a085_lamar_and_denise_pryor
+year: 1984
+genre: soul_rnb
+mood: tender, hopeful
+energy: 2
+tod: evening
+weather: any
+season: any
+phase: any
+themes: family, home
+vocal: duet
+bpm: 70
+seed: 33774
+source: library
+style: soul duet ballad, warm electric piano, soft strings, slow drums, tender male and female vocals trading lines, 1980s, patient and heartfelt
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:12
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Her sister's boy, just eight years old, standing in our hall
+lyrics: With a paper sack of clothes and a face that said it all
+lyrics: She knelt down to his level and she took his tiny hand
+lyrics: And I stood by the doorway, trying hard to understand
+[section chorus]
+bars: 8
+lyrics: We took him in, we took him in
+lyrics: Didn't have a lot, but we had a room, and he had a grin
+lyrics: We took him in, no questions and no fear
+lyrics: Whatever's ours is his, as long as he is here
+[section verse2]
+bars: 8
+lyrics: He didn't talk for two weeks, he watched us from the stairs
+lyrics: He learned our names, the house, and that we'd be there
+lyrics: The night he called me Uncle Lamar, soft, across the table
+lyrics: I had to leave the room a while, as quick as I was able
+[section bridge]
+bars: 8
+lyrics: Now he's got a toothbrush in the cup, a coat upon the hook
+lyrics: And a place beside the window and a favorite chair and book
+lyrics: We never planned to be his own, we never planned at all
+lyrics: But love just sat down, and it answered when we'd call
+[section outro]
+bars: 4

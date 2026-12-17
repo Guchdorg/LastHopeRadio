@@ -1,0 +1,43 @@
+# rust belt valentine: est 3:35
+id: s1364_rust_belt_valentine
+title: Rust Belt Valentine
+artist: a001_rust_county_line
+year: 1988
+genre: classic_rock
+mood: tender, defiant
+energy: 4
+tod: evening
+weather: any
+season: winter
+phase: any
+themes: love, work, home
+vocal: m
+source: library
+bpm: 138
+style: gritty bar-band hard rock, twin distorted guitars, driving drums, shout-along choruses, gritty bar-band rock, twin guitars, driving drums, big shout-along chorus, late 1980s
+seed: 80955
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 16
+lyrics: Wrapped a heart in my work-glove hand
+lyrics: Left it on the dash of her old van
+lyrics: She clocked out in the dark and snow
+lyrics: Found it there with a cardboard bow
+[section chorus]
+bars: 16
+lyrics: Rust belt valentine, roses made of steel
+lyrics: Rust belt valentine, tell me how you feel
+lyrics: Hands are rough but the heart is true
+lyrics: Rust belt valentine, this one's for you
+[section verse2 < verse]
+lyrics: We've got a window and a space heater
+lyrics: Two paychecks and a broken meter
+lyrics: But I've got you and a pot of tea
+lyrics: And a heart of iron is enough for me
+[section solo]
+bars: 28
+[section outro]
+bars: 8

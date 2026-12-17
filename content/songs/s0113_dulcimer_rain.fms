@@ -1,0 +1,50 @@
+# dulcimer rain: batch D song
+# est 2:53
+id: s0113_dulcimer_rain
+title: Dulcimer Rain
+artist: a058_margaret_quill
+year: 1966
+genre: folk
+mood: peaceful, tender
+energy: 1
+tod: evening, night
+weather: rain
+season: spring, fall
+phase: any
+themes: rain, home, night
+vocal: f
+source: library
+bpm: 72
+style: early folk revival, acoustic guitar, mountain dulcimer, pure clear female soprano vocal, quiet and unhurried, 1960s
+seed: 4105
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The rain is on the shingles and the kettle's on the hob
+lyrics: the cat has found the warmest chair and no one's moving her
+lyrics: I've got a quilt, a candle and a book I've read before
+lyrics: and the whole world's been reduced to what's in here
+[section chorus]
+bars: 8
+lyrics: Let it rain, let it rain, on the roof and on the lane
+lyrics: let it wash the dust of all the day away
+lyrics: I'll be here when it clears,
+lyrics: with the lamp and with the years
+lyrics: let it rain, let it rain
+[section verse2]
+bars: 8
+lyrics: The gutter sings a little song, the barrel's nearly full
+lyrics: the lane has turned to ribbons
+lyrics: and the ditch has found a voice
+lyrics: there's nowhere that I have to be,
+lyrics: and no one that I'm missing
+lyrics: I'm learning how to love a quiet evening
+[section bridge]
+bars: 4
+lyrics: Somewhere past the hollow, there's a light across the creek
+lyrics: and I wonder if they're listening as I do
+[section outro]
+bars: 4

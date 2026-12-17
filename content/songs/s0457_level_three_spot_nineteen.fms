@@ -1,0 +1,54 @@
+# level three, spot nineteen: batch O
+# est 3:06
+id: s0457_level_three_spot_nineteen
+title: Level Three, Spot Nineteen
+artist: a011_sue_ellen_overby
+year: 1975
+genre: country
+mood: melancholy, tender
+energy: 1
+tod: any
+weather: any
+season: any
+phase: any
+themes: love, faith, loss
+vocal: f
+source: library
+bpm: 72
+seed: 45404
+style: country heartbreak ballad, weeping steel guitar, soft piano, slow brushed drums, aching female vocal, 1970s Nashville strings, very slow
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: I park on level three, spot nineteen
+lyrics: Same one every morning since the doctor showed the scan
+lyrics: A shadow on the picture and a name I can't pronounce
+lyrics: And I hold his hand in the elevator, counting every floor
+
+[section chorus]
+bars: 8
+lyrics: Level three, spot nineteen
+lyrics: Where I sit and breathe and pray
+lyrics: Then I wipe my face and put on my smile
+lyrics: And walk in like it's an ordinary day
+
+[section verse2]
+bars: 8
+lyrics: I know the nurses by name, the vending machine by heart
+lyrics: The way it eats a dollar bill and spits it back in parts
+lyrics: The chairs are hard, the clock is slow, the hall is tall
+lyrics: I'd sit here for a hundred years if that would help at all
+
+[section bridge]
+bars: 8
+lyrics: They say that faith is a mustard seed
+lyrics: Mine's a parking stub in my hand
+lyrics: I've paid for every day that we've had
+lyrics: And I'll pay for the ones that we can
+
+[section outro]
+bars: 4

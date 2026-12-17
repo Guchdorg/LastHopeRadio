@@ -1,0 +1,50 @@
+# scrip and sundown: est 2:46
+id: s0188_scrip_and_sundown
+title: Scrip and Sundown
+artist: a012_the_prewitt_brothers
+year: 1966
+genre: country
+mood: melancholy, defiant
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, family, small_town
+vocal: group
+bpm: 92
+style: 1960s country harmony brothers, acoustic guitar, upright bass, tight two-part high harmony, plain brushed drums, mournful mountain feel
+seed: 18405
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Daddy dug the coal and he got paid in paper
+lyrics: stamped-up money good at just one store
+lyrics: prices climbed like smoke and the shelves were never fuller
+lyrics: and the debt just grew a little more
+[section chorus]
+bars: 8
+lyrics: Scrip and sundown, scrip and sundown
+lyrics: that's all a miner's family sees
+lyrics: can't spend it past the county, can't save it for tomorrow
+lyrics: only the company counts what it frees
+[section verse2]
+bars: 8
+lyrics: Mama stretched the beans and she patched the knee of Tommy
+lyrics: the preacher said the Lord would see us through
+lyrics: but the Lord don't run the tipple, don't set the wages
+lyrics: and the ledger said we owed it, still, to you
+[section solo]
+bars: 8
+[section verse3]
+bars: 8
+lyrics: Now I'm grown, and I've a boy of my own who's asking
+lyrics: why the old man's hands are black as night
+lyrics: I tell him, son, you're free to go where the dollars go
+lyrics: and I watch the coal dust fade in the light
+[section outro]
+bars: 4

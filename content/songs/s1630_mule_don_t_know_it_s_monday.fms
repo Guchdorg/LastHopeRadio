@@ -1,0 +1,49 @@
+# mule don't know it's monday: batch B13
+id: s1630_mule_don_t_know_it_s_monday
+title: Mule Don't Know It's Monday
+artist: a107_big_eddie_moss
+year: 1961
+genre: blues
+mood: wry, defiant
+energy: 3
+tod: morning
+weather: clear
+season: any
+phase: any
+themes: work, humor, small_town
+vocal: m
+source: library
+bpm: 84
+style: early 1960s delta blues, slide guitar, stomping foot percussion, harmonica, deep gravelly male vocal, loose shuffle, humorous work song
+seed: 41630
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:25
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Woke up with the rooster's yell
+lyrics: Boots by the bed are cold
+lyrics: Coffee's thin and the day is long
+lyrics: And my back feels a hundred years old
+[section chorus]
+bars: 8
+lyrics: The mule don't know it's Monday
+lyrics: He just chews his hay
+lyrics: The mule don't know it's Monday
+lyrics: He's happy either way
+[section verse2 < verse]
+lyrics: I plow from dawn till sundown
+lyrics: Dust in my teeth and hair
+lyrics: That mule just flicks his ear at me
+lyrics: Like he don't have a care
+[section solo]
+bars: 16
+[section verse3 < verse]
+lyrics: So I'll learn from that old mule
+lyrics: And chew the day on by
+lyrics: I'll stop to watch the clouds go past
+lyrics: And I'll let the Monday fly
+[section outro]
+bars: 4

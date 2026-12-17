@@ -1,0 +1,50 @@
+# hoot owl breakdown: est 2:55 (175s)
+id: s0534_hoot_owl_breakdown
+title: Hoot Owl Breakdown
+artist: a116_the_bell_creek_boys
+year: 1963
+genre: bluegrass
+mood: upbeat, wry
+energy: 5
+tod: night, evening
+weather: clear
+season: summer
+phase: any
+themes: nature, night, humor
+vocal: group
+source: library
+bpm: 148
+style: traditional bluegrass, fast banjo rolls, mandolin chop, fiddle, upright bass, high lonesome harmony vocals, breakneck breakdown, 1960s
+seed: 49936
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hoot owl in the hickory calling Who, who, who
+lyrics: Asking all the creatures what they're gonna do
+lyrics: Possum in the persimmon, coon down at the creek
+lyrics: Everybody's out tonight, it's the middle of the week
+[section chorus]
+bars: 8
+lyrics: Oh, hoot owl, hoot owl, sing it out loud
+lyrics: Hoot owl, hoot owl, to the moon and the cloud
+lyrics: Well, I'd tell you who I am, but I'm just a fool
+lyrics: Dancing with a banjo in the moonlight pool
+[section verse2]
+bars: 8
+lyrics: Granny's in the rocker, rocking to the beat
+lyrics: Says she saw a lightning bug the size of a wagon seat
+lyrics: Nobody believes her, but nobody says so
+lyrics: She's the champion liar of the whole county, you know
+[section solo]
+bars: 52
+[section verse3]
+bars: 8
+lyrics: Moon's about to set and the roosters start to crow
+lyrics: Hoot owl's gone to bed and the day's about to show
+lyrics: But I'll be back tomorrow with my fiddle and my bow
+lyrics: For the hoot owl's the best old teacher that I know
+[section outro]
+bars: 4

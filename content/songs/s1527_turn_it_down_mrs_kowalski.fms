@@ -1,0 +1,49 @@
+# turn it down, mrs. kowalski: batch B11
+id: s1527_turn_it_down_mrs_kowalski
+title: Turn It Down, Mrs. Kowalski
+artist: a033_mad_tuesday
+year: 1968
+genre: classic_rock
+mood: defiant, wry
+energy: 5
+tod: day
+weather: any
+season: any
+phase: any
+themes: humor, friends, small_town
+vocal: group
+bpm: 150
+style: raw garage rock, fuzz guitar, rattling tambourine, shouted group vocals, mid-1960s, fast and sloppy
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:34
+source: library
+seed: 71851
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Garage door open, amp turned up
+lyrics: Neighbor's coming with a coffee cup
+lyrics: Lawn gnomes shaking down the street
+lyrics: Our drummer's got two left feet
+[section chorus]
+bars: 8
+lyrics: Turn it down, Mrs. Kowalski
+lyrics: Turn it down, we're almost done
+lyrics: Turn it down, Mrs. Kowalski
+lyrics: Just one more song, then we're gone
+[section verse2 < verse]
+lyrics: She brought us cookies, said please
+lyrics: Then she asked for a tune with ease
+lyrics: Now she's standing on the drive
+lyrics: Shouting, play it live
+[section verse3 < verse]
+lyrics: Two more minutes, hold the beat
+lyrics: Dog next door is on his feet
+lyrics: Everybody yelling, one two three
+lyrics: Mrs. Kowalski, dance with me
+[section solo]
+bars: 40
+[section outro]
+bars: 4

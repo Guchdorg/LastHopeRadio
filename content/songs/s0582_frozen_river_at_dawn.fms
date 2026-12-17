@@ -1,0 +1,31 @@
+# frozen river at dawn: batch Q
+id: s0582_frozen_river_at_dawn
+title: Daybreak Over the Ice
+artist: a139_starling_keys
+year: 1990
+genre: instrumental
+mood: peaceful, tender
+energy: 1
+tod: morning
+weather: cold
+season: winter
+phase: any
+themes: river, nature
+vocal: none
+bpm: 72
+seed: 44111
+source: library
+style: ambient synth instrumental, slow warm pads, soft arpeggios, gentle pulse, no vocals, icy and spacious, early 90s production
+form: intro theme theme2 theme bridge theme2 theme outro
+# est 3:06
+
+[section intro]
+bars: 4
+[section theme]
+bars: 8
+[section theme2]
+bars: 8
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

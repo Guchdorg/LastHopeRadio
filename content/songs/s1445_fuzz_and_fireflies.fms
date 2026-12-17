@@ -1,0 +1,48 @@
+# fuzz and fireflies: batch B09
+id: s1445_fuzz_and_fireflies
+title: Fuzz and Fireflies
+artist: a033_mad_tuesday
+year: 1968
+genre: classic_rock
+mood: upbeat, wry
+energy: 4
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: nature, love, freedom
+vocal: group
+source: library
+bpm: 144
+style: 1960s garage rock, fuzz guitar, rattling tambourine, raw drums, shouted vocals, fast and sloppy
+seed: 30194
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Mason jar and a fuzz box
+lyrics: Chasing sparks across the lawn
+lyrics: She's got honey in her laughter
+lyrics: I've got nothing but this song
+[section chorus]
+bars: 8
+lyrics: Fuzz and fireflies, light them up
+lyrics: Fuzz and fireflies, fill my cup
+lyrics: Nobody's counting, nobody's home
+lyrics: Fuzz and fireflies, we're on our own
+[section verse2 < verse]
+lyrics: Crickets tuned a half step flat
+lyrics: Amp is humming in the shed
+lyrics: Bare feet buzzing on the grass
+lyrics: Stars are hanging by a thread
+[section solo]
+bars: 44
+[section bridge]
+bars: 8
+lyrics: Turn it up until the screen door shakes
+lyrics: Turn it up until the night wakes
+[section outro]
+bars: 8

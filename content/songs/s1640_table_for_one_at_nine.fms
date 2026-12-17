@@ -1,0 +1,31 @@
+# table for one at nine: batch B13
+id: s1640_table_for_one_at_nine
+title: Table for One at Nine
+artist: a206_the_corner_table_quartet
+year: 1964
+genre: jazz_lounge
+mood: wry, peaceful
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: night, memory
+vocal: none
+source: library
+bpm: 108
+style: instrumental cool jazz, vibraphone, upright bass, brushed drums, soft piano, late-night club feel, 1960s, moderate swing, no vocals
+seed: 41640
+form: intro theme theme2 bridge theme outro
+# est 3:15
+
+[section intro]
+bars: 4
+[section theme]
+bars: 24
+[section theme2 < theme]
+
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

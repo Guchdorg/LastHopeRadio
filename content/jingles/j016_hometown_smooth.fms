@@ -1,0 +1,16 @@
+id: j016_hometown_smooth
+title: Hometown Evenings
+genre: jazz_lounge
+style: smooth late-evening adult contemporary radio jingle, mellow vocal group harmony, soft saxophone line, warm electric piano, brushed drums, professional jingle package, station ID
+bpm: 84
+seed: 204
+phase: any
+era: hometown
+subtitle: Hometown 100.4
+pick: j016_hometown_smooth.flac 8.70-20.30
+form: tag
+
+[section tag]
+bars: 3
+lyrics: Hometown one hundred point four,
+lyrics: easy all evening long

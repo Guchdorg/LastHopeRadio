@@ -1,0 +1,49 @@
+# tobacco barn summer: batch A
+id: s0012_tobacco_barn_summer
+title: Tobacco Barn Summer
+artist: a012_the_prewitt_brothers
+year: 1966
+genre: country
+mood: peaceful, upbeat
+energy: 3
+tod: morning, day
+weather: hot
+season: summer
+phase: any
+themes: work, nature, family
+vocal: group
+bpm: 92
+seed: 12977
+source: library
+style: vintage country harmony, strummed acoustic guitars, upright bass, light snare, tight brother harmonies, 1960s mono warmth, easy swinging two-beat
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:46
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Up before the roosters and the dew is on my boots
+lyrics: Daddy hands me down a knife and says the leaves are ripe
+lyrics: the sun climbs up the hillside like a lazy yellow cat
+lyrics: and we cut and hang the rows till noon
+[section chorus]
+bars: 8
+lyrics: Oh, the tobacco barn is hanging full of gold
+lyrics: and we're working till we're sunburned and we're old
+lyrics: but we sing out loud together, every Prewitt on the row
+lyrics: and the barn smells sweet as heaven, don't you know
+[section verse2 < verse]
+lyrics: Mama brings the water jug and cornbread at eleven
+lyrics: we lay beneath the hickory and watch the shadows move
+lyrics: my brother tells a story that gets bigger every time
+lyrics: and we laugh until we're sick of it again
+[section solo]
+bars: 8
+[section verse3 < verse]
+lyrics: Now the barn is standing empty and the fields are weeds
+lyrics: but when August wind comes through I hear them sing
+lyrics: three brothers on a hillside with a hundred years to go
+lyrics: and the barn smells sweet as heaven, don't you know
+[section outro]
+bars: 4

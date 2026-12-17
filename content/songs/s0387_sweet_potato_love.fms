@@ -1,0 +1,47 @@
+# sweet potato love: est 2:57
+id: s0387_sweet_potato_love
+title: Sweet Potato Love
+artist: a080_curtis_hightower
+year: 1977
+genre: soul_rnb
+mood: upbeat, wry
+energy: 4
+tod: day, evening
+weather: any
+season: fall
+phase: any
+themes: love, humor, nature
+vocal: m
+source: library
+bpm: 108
+style: funky soul, wah guitar, clavinet, tight drums, falsetto and growl male vocals, 1970s, greasy groove, horn stabs, playful and sweaty
+seed: 38718
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Dug her up out of the garden on a Sunday afternoon
+lyrics: she was sleeping in the red clay like a baby in the womb
+lyrics: Grandma had a recipe, she said, honey, do it slow
+lyrics: butter, brown sugar, cinnamon, and let that oven glow
+[section chorus]
+bars: 8
+lyrics: Sweet, sweet potato love
+lyrics: baked till you're soft and gold
+lyrics: sweet, sweet potato love
+lyrics: you're the best thing in the ground
+[section verse2 < verse]
+lyrics: You're warm and you're round and you're dressed in your skin
+lyrics: but underneath you're sugar, and I want to dig right in
+lyrics: some folks like their candy and some folks like their pie
+lyrics: but I like what comes up from the earth, and I'm not shy
+[section solo]
+bars: 12
+[section bridge]
+bars: 4
+lyrics: Whoa, mash it up, mash it up
+lyrics: pour the syrup in my cup
+[section outro]
+bars: 8

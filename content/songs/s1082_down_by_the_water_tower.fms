@@ -1,0 +1,50 @@
+# down by the water tower: batch AF tribute acts
+id: s1082_down_by_the_water_tower
+title: Down by the Water Tower
+artist: a221_the_payroll_horns
+year: 1990
+genre: heartland_rock
+mood: tender, hopeful
+energy: 2
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: small_town, memory
+vocal: group
+bpm: 84
+style: early 1990s a cappella-style doo-wop harmonies, finger snaps, one soft sax line, warm everyman male lead, minimal, intimate, 1990
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:51
+source: library
+seed: 8885
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hear us sing
+lyrics: Down below
+lyrics: Crickets hum
+lyrics: Soft and slow
+[section chorus]
+bars: 8
+lyrics: Down by the water tower
+lyrics: We still sing the same
+lyrics: Down by the water tower
+lyrics: Call me by my name
+[section verse2 < verse]
+lyrics: Stars come out
+lyrics: Voices blend
+lyrics: One more song
+lyrics: Then the end
+[section solo]
+bars: 4
+[section bridge]
+bars: 8
+lyrics: Who's still here
+lyrics: Who went home
+lyrics: Sing the part
+lyrics: You used to own
+[section outro]
+bars: 4

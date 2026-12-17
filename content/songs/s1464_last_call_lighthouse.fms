@@ -1,0 +1,48 @@
+# last call lighthouse: batch B09
+id: s1464_last_call_lighthouse
+title: Last Call Lighthouse
+artist: a221_the_payroll_horns
+year: 1988
+genre: heartland_rock
+mood: upbeat, wry
+energy: 5
+tod: night
+weather: any
+season: summer
+phase: any
+themes: friends, night, small_town
+vocal: group
+source: library
+bpm: 138
+style: 1980s good-time bar-band pop-rock, punchy sax and horns, doo-wop style backing vocals, party feel
+seed: 92562
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Neon sign in the window, blinking red
+lyrics: Jukebox plays what we've always said
+lyrics: Bartender flips the lights half down
+lyrics: Everyone's friends in this small town
+[section chorus]
+bars: 8
+lyrics: Last call lighthouse, guide us home
+lyrics: Last call lighthouse, don't be alone
+lyrics: Pour one for the road, one for the day
+lyrics: Last call lighthouse, light the way
+[section verse2 < verse]
+lyrics: Barstool sits like a stubborn friend
+lyrics: Peanut shells crunch beneath my heel
+lyrics: Everyone's singing the wrong words loud
+lyrics: Nobody cares how we feel
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Hold the door and wave goodnight
+lyrics: Hold your head up, it's all right
+[section outro]
+bars: 8

@@ -1,0 +1,52 @@
+# borrowed lullaby: est 2:40
+id: s0268_borrowed_lullaby
+title: Borrowed Lullaby
+artist: a133_dolores_quince
+year: 1969
+genre: jazz_lounge
+mood: tender, melancholy
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: family, love
+vocal: f
+bpm: 126
+seed: 35608
+meter: 3
+source: library
+style: torchy jazz vocal waltz, muted trumpet, piano, upright bass, soft brushes, smoky female vocal, 1960s supper-club, slow-swinging and intimate
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:40
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Another woman's baby is asleep against my shoulder
+lyrics: Her mother's on the night shift, and the hours run cold
+lyrics: I know the words by heart now, though the song's not mine
+lyrics: I hum it low and easy, in a measure and a line
+[section chorus]
+bars: 8
+lyrics: It's a borrowed lullaby for a borrowed little one
+lyrics: I'll sing it till the morning, I'll sing it till she's done
+lyrics: Though she'll wake up in another's arms before the sun
+lyrics: It's a borrowed lullaby, and I'll hold it, hold it, hon
+[section verse2]
+bars: 8
+lyrics: Her fingers wrap around mine like a vine around a gate
+lyrics: She yawns and sighs a baby sigh, a quarter past eight
+lyrics: I tell her all the secrets that a woman ought to know
+lyrics: And she listens, wide and quiet, with her eyes aglow
+[section solo]
+bars: 32
+[section bridge]
+bars: 16
+lyrics: I never had a baby, but I've had a thousand nights
+lyrics: With somebody else's treasure, in the soft and gentle lights
+lyrics: And maybe that's the gift, to be allowed to hold
+lyrics: A little piece of heaven, for a little while, and fold
+[section outro]
+bars: 16

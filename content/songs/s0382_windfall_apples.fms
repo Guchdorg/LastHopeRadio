@@ -1,0 +1,49 @@
+# windfall apples: est 2:55
+id: s0382_windfall_apples
+title: Windfall Apples
+artist: a063_tobias_finch
+year: 1990
+genre: folk
+mood: tender, melancholy
+energy: 2
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: family, memory, nature
+vocal: m
+source: library
+bpm: 78
+meter: 3
+style: modern folk waltz, acoustic guitar, cello, light percussion, earnest male vocal, early 1990s, slow three-four sway, warm and rustic
+seed: 38213
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Grandpa planted twelve trees the year Daddy was born
+lyrics: Now they're twisted, old, and leaning, fruit in the thorn
+lyrics: I walk the rows in October with a bucket in each hand
+lyrics: Picking up the windfalls from the soft and sleepy land
+[section chorus]
+bars: 8
+lyrics: Windfall apples, bruised and sweet
+lyrics: nobody picked them, nobody shook
+lyrics: they let go on their own and fell right at my feet
+lyrics: windfall apples, enough for everyone
+[section verse2 < verse]
+lyrics: Wasps are drunk on cider where the apples split and burst
+lyrics: and the deer come down at twilight to take what they deserve
+lyrics: I fill a box for Mama and a box for the neighbor's girl
+lyrics: and the leftovers go for vinegar and for pie, I would say
+[section solo]
+bars: 12
+[section verse3 < verse]
+lyrics: One of these trees is dying, and I think it knows it too
+lyrics: It's put out all its apples like a gift before it's through
+lyrics: I sit beneath its branches with a knife and a bruised fruit
+lyrics: And I eat it slowly, thanking all the hands beneath the root
+[section outro]
+bars: 4

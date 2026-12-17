@@ -1,0 +1,48 @@
+# midnight won't wait: batch AD love ballads
+id: s1054_midnight_won_t_wait
+title: Midnight Won't Wait
+artist: a217_cole_prentiss
+year: 1989
+genre: pop80s
+mood: tender, defiant
+energy: 2
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: love, night
+vocal: m
+bpm: 78
+style: mid-1980s moody synth ballad, atmospheric synth pads, drum machine, huge gated reverb drums enter late, emotional male vocal, late 1980s, cinematic soundtrack feel
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:52
+source: library
+seed: 42015
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The city's sleeping, we're awake
+lyrics: The highway hums below
+lyrics: We're parked above the river bend
+lyrics: With nowhere else to go
+[section chorus]
+bars: 8
+lyrics: Midnight won't wait for us
+lyrics: So say it while we can
+lyrics: Midnight won't wait for us
+lyrics: Take my heart, take my hand
+[section verse2 < verse]
+lyrics: You asked me if I'm scared of this
+lyrics: I told you that I am
+lyrics: But every road that led me here
+lyrics: Was leading to your hand
+[section bridge]
+bars: 8
+lyrics: So hold me till the sun comes up
+lyrics: Hold me through the dawn
+lyrics: I don't know what tomorrow brings
+lyrics: But I know we'll go on
+[section outro]
+bars: 4

@@ -1,0 +1,56 @@
+id: s0641_greenhouse_transmission
+title: Greenhouse Transmission
+artist: a128_digital_zoo
+year: 1983
+genre: new_wave
+mood: wry, hopeful
+energy: 4
+tod: day
+weather: any
+season: spring
+phase: any
+themes: nature, humor
+vocal: group
+source: library
+bpm: 126
+seed: 60017
+style: robotic synth new wave, sequenced synthesizers, drum machine, vocoder-like group chant, 1980s, bright and mechanical, playful
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Glass walls, warm air, little rows of green
+lyrics: Water the trays at a quarter past ten
+lyrics: Seedlings on the shelf
+lyrics: are the best I've seen
+lyrics: Counting every sprout
+lyrics: and counting them again
+[section chorus]
+bars: 12
+lyrics: Greenhouse transmission
+lyrics: signal from the soil
+lyrics: Greenhouse transmission, after all the toil
+lyrics: Leaves are sending messages
+lyrics: in a language of light
+lyrics: Greenhouse transmission
+lyrics: tuned to the spring tonight
+[section verse2 < verse]
+lyrics: Thermostat is clicking
+lyrics: sunlight on the glass
+lyrics: Moisture meter reading
+lyrics: and the numbers say it's right
+lyrics: Peppers in their pots
+lyrics: and the tomatoes in a mass
+lyrics: Every little stem
+lyrics: is leaning toward the light
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Grow, grow, receiving you
+lyrics: Signal green, coming through
+[section outro]
+bars: 8

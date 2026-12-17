@@ -1,0 +1,49 @@
+# long distance collect: batch A
+id: s0028_long_distance_collect
+title: Long Distance Collect
+artist: a006_callie_marsh
+year: 1982
+genre: country
+mood: tender, hopeful
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: family, love, home
+vocal: f
+bpm: 84
+seed: 28543
+source: library
+style: smooth country pop ballad, acoustic guitar, pedal steel, gentle strings, sweet clear female vocal, early 1980s, warm and intimate
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I'm in a Denver phone booth with a pocketful of change
+lyrics: the operator's patient but I'm running out of dimes
+lyrics: I can hear the kitchen clock and I can hear the dog bark
+lyrics: I can hear that I've been gone a thousand times
+[section chorus]
+bars: 8
+lyrics: Will you accept the charges from a daughter far away
+lyrics: I'm calling long distance, collect, just to hear you say
+lyrics: that the porch light's still shining and the biscuits warm
+lyrics: long distance, collect, it's a call from the storm
+[section verse2 < verse]
+lyrics: Daddy picks the telephone and says, hello, who's there
+lyrics: and then he's very quiet, and I can hear him breathe
+lyrics: Mama's in the background with a dish towel in her hands
+lyrics: and she says, is it her, and he says, yes, it's me
+[section solo]
+bars: 8
+[section verse3 < verse]
+lyrics: I'm coming home on Friday on the bus from Albuquerque
+lyrics: I'll be there by the weekend if the weather lets me through
+lyrics: don't go to any trouble, just leave the kitchen light
+lyrics: and the door unlocked for me, and I'll come through
+[section outro]
+bars: 4

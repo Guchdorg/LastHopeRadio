@@ -1,0 +1,52 @@
+# every river has a mouth: batch L
+# est 3:00 (180s, 84 bars)
+id: s0335_every_river_has_a_mouth
+title: Every River Has a Mouth
+artist: a055_wren_ashby
+year: 1975
+genre: folk
+mood: peaceful, hopeful
+energy: 1
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: river, nature, hope
+vocal: f
+source: library
+bpm: 84
+meter: 3
+style: acoustic folk waltz, nylon guitar, soft fiddle, delicate female vocal, minimal percussion, gentle flowing feel, 1970s
+seed: 5948
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 12
+[section verse]
+bars: 8
+lyrics: Up where the spring comes out of the stone
+lyrics: The river is a whisper, just a thread
+lyrics: It doesn't know the sea, it only knows the slope
+lyrics: And the way the water goes where it's led
+[section chorus]
+bars: 8
+lyrics: Every river has a mouth, every road has an end
+lyrics: Every thing that's running finds its way back to a bend
+lyrics: And I won't be afraid of the rushing or the drought
+lyrics: For every river, love, has a mouth
+[section verse2]
+bars: 8
+lyrics: It meets a creek at Cutler's Mill, and the two of them sing
+lyrics: It picks up all the leaves and all the rain
+lyrics: It carries logs and children's boats and every little thing
+lyrics: And it never says it's tired or complains
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: Someday I'll be water, and I'll rest in the salt
+lyrics: Someday I'll be nothing but the sound
+lyrics: So I'll ride this river gently, with my hands upon the rail
+lyrics: For the salt is only waiting at the end of every trail
+[section outro]
+bars: 8

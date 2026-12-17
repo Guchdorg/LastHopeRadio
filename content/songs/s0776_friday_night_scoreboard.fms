@@ -1,0 +1,44 @@
+# friday night scoreboard: batch V
+id: s0776_friday_night_scoreboard
+title: Friday Night Scoreboard
+artist: a106_bluff_city_drive
+year: 1990
+genre: heartland_rock
+mood: upbeat, hopeful
+energy: 4
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: small_town, friends
+vocal: group
+bpm: 130
+style: melodic heartland rock, jangling guitars, driving bass, big drums, warm group vocals, early 1990s, anthemic and bright
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:42
+source: library
+seed: 82200
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Stadium lights buzz over the little town
+lyrics: Marching band's blasting as the sun goes down
+lyrics: Cheerleaders cheering for a boy named Dale
+lyrics: The scoreboard flickers, and he's not gonna fail
+[section chorus]
+bars: 8
+lyrics: Friday night scoreboard, light it up
+lyrics: Friday night scoreboard, fill the cup
+lyrics: Whole town's here and we're all on our feet
+lyrics: Friday night scoreboard, and the beat
+[section verse2 < verse]
+lyrics: Hot dogs on the bleachers, and the cold wind blows
+lyrics: Everybody's shouting as the clock slowly goes
+lyrics: I'm just a kid in the crowd, with a banner and a prayer
+lyrics: Friday night scoreboard, we all care
+[section solo]
+bars: 40
+[section outro]
+bars: 4

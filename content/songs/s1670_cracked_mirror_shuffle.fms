@@ -1,0 +1,50 @@
+# cracked mirror shuffle: batch B14
+id: s1670_cracked_mirror_shuffle
+title: Cracked Mirror Shuffle
+artist: a197_juke_joint_marrow
+year: 1988
+genre: blues
+mood: wry, tense
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, humor, love
+vocal: group
+source: library
+bpm: 100
+style: electric blues, stinging guitar, barrelhouse piano, loose rhythm section, growly male vocal, shuffle groove
+seed: 72484
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Woke up with a broken mirror
+lyrics: Seven years is what they say
+lyrics: My baby threw her shoe at me
+lyrics: And walked out the door to stay
+[section chorus]
+bars: 8
+lyrics: Cracked mirror shuffle, cracked mirror shuffle
+lyrics: Dance on the shards of luck
+lyrics: Cracked mirror shuffle, cracked mirror shuffle
+lyrics: I'm a man out of luck
+[section verse2 < verse]
+lyrics: Tomorrow's lucky number's nine
+lyrics: Tonight it's just a three
+lyrics: Black cat crossing every step
+lyrics: And the cat won't look at me
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: I'll sweep the glass up in the morning
+lyrics: Pour a little drink
+lyrics: The mirror and the girl are gone
+lyrics: And I'm left to think
+[section outro]
+bars: 8

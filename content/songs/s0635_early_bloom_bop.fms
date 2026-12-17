@@ -1,0 +1,30 @@
+id: s0635_early_bloom_bop
+title: Early Bloom Bop
+artist: a136_sapphire_room_sextet
+year: 1958
+genre: jazz_lounge
+mood: upbeat, wry
+energy: 4
+tod: day, evening
+weather: any
+season: spring
+phase: any
+themes: nature, night
+vocal: none
+source: library
+bpm: 168
+seed: 60011
+style: 1950s bebop-flavored jazz sextet, saxophone and trumpet unison head, piano, upright bass, fast swinging drums, bright and playful
+form: intro theme solo theme2 solo theme outro
+# est 3:02
+
+[section intro]
+bars: 12
+[section theme]
+bars: 24
+[section solo]
+bars: 16
+[section theme2]
+bars: 24
+[section outro]
+bars: 12

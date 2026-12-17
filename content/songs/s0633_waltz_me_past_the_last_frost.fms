@@ -1,0 +1,59 @@
+id: s0633_waltz_me_past_the_last_frost
+title: Waltz Me Past the Last Frost
+artist: a134_lucky_ferrante
+year: 1962
+genre: jazz_lounge
+mood: tender, upbeat
+energy: 3
+tod: evening
+weather: any
+season: spring
+phase: any
+themes: love, hope
+vocal: m
+source: library
+bpm: 120
+seed: 60009
+meter: 3
+style: swinging lounge jazz waltz, big band horns, walking bass, snappy drums, smooth crooner male vocal, 1960s, warm and romantic
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 16
+[section verse]
+bars: 12
+lyrics: Hang the winter coats up
+lyrics: honey, put them far away
+lyrics: Open every window
+lyrics: for the evening's softer air
+lyrics: Frost is all we're worried
+lyrics: of, and frost won't last the day
+lyrics: So come and take my arm
+lyrics: and meet me on the stair
+[section chorus]
+bars: 12
+lyrics: Waltz me past the last frost
+lyrics: waltz me through the door
+lyrics: Waltz me down the sidewalk
+lyrics: baby, to the dance hall floor
+lyrics: One, two, three, and the cold is gone
+lyrics: Waltz me past the last frost and on and on
+[section verse2 < verse]
+lyrics: The band is tuning up beneath
+lyrics: the paper lantern strings
+lyrics: The trumpet blows a kiss across the room
+lyrics: You laugh and kick your shoes off
+lyrics: and your laughter is the thing
+lyrics: That makes the whole town
+lyrics: feel like it's in bloom
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Some folks wait for summer
+lyrics: but I'll take the in-between
+lyrics: The greenest, softest
+lyrics: shyest time that's ever been seen
+[section outro]
+bars: 16

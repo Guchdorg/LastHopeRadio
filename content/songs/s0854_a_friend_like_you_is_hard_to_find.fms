@@ -1,0 +1,44 @@
+# a friend like you is hard to find: batch X
+id: s0854_a_friend_like_you_is_hard_to_find
+title: A Friend Like You Is Hard to Find
+artist: a112_gutbucket_jones
+year: 1966
+genre: blues
+mood: tender, wry
+energy: 3
+tod: day
+weather: clear
+season: any
+phase: any
+themes: friends, small_town
+vocal: m
+bpm: 98
+style: rough barrelhouse blues, honky-tonk piano, bottleneck guitar, simple drums, rasping male vocal, rough barrelhouse blues, honky-tonk piano, bottleneck guitar, simple drums, rasping male vocal, mid 1960s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:56
+source: library
+seed: 82278
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Money's tight and the work is slow
+lyrics: You showed up with a sack to go
+lyrics: Didn't say a word of pity
+lyrics: Just a pot of stew from the city
+[section chorus]
+bars: 8
+lyrics: A friend like you is hard to find
+lyrics: Worth more than silver, worth more than wine
+lyrics: You never asked for a thing back
+lyrics: A friend like you, I got no lack
+[section verse2 < verse]
+lyrics: Some will run when the road gets rough
+lyrics: You sit down and say, that's enough
+lyrics: Pour a cup and break the bread
+lyrics: Friends like you keep the blues from my head
+[section solo]
+bars: 24
+[section outro]
+bars: 4

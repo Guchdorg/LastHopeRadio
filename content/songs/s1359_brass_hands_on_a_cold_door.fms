@@ -1,0 +1,43 @@
+# brass hands on a cold door: est 3:27
+id: s1359_brass_hands_on_a_cold_door
+title: Brass Hands on a Cold Door
+artist: a166_brass_knuckle_choir
+year: 1987
+genre: classic_rock
+mood: defiant, tense
+energy: 5
+tod: night
+weather: storm
+season: any
+phase: any
+themes: freedom, night, work
+vocal: group
+source: library
+bpm: 148
+style: 1980s hard rock, screaming lead guitar, pounding double-kick drums, gang vocals, glossy production, 1980s hard rock, searing lead guitar, thundering double-kick, gang vocals
+seed: 54726
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 16
+lyrics: Graveyard shift at the steel mill gate
+lyrics: Clock punches in and it's getting late
+lyrics: Sparks rain down like a summer storm
+lyrics: Iron in my hands and I'm keeping warm
+[section chorus]
+bars: 16
+lyrics: Hammer it down, hammer it down
+lyrics: Hands of brass on a cold, cold town
+lyrics: Hammer it down, hammer it down
+lyrics: Nobody's gonna turn us around
+[section verse2 < verse]
+lyrics: Foreman's yelling over the roar
+lyrics: But the night shift's family, we've heard it before
+lyrics: Union card in my back pocket
+lyrics: We burn like a fuse, we won't drop it
+[section solo]
+bars: 32
+[section outro]
+bars: 8

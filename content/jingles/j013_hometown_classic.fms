@@ -1,0 +1,18 @@
+id: j013_hometown_classic
+title: Hometown Classic
+genre: soft_rock
+style: polished 1980s adult contemporary radio station ID jingle, big stacked mixed vocal group in tight harmony, bright brass hits, shimmering electric piano, punchy drums, professional jingle package, station ID
+bpm: 112
+seed: 201
+phase: any
+era: hometown
+subtitle: Hometown 100.4
+pick: j013_hometown_classic.flac 6.60-15.20
+form: intro tag
+
+[section intro]
+bars: 1
+[section tag]
+bars: 3
+lyrics: Home-town one hundred point four,
+lyrics: the best variety

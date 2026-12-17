@@ -1,0 +1,48 @@
+# letters from the cannery: batch B16
+id: s1739_letters_from_the_cannery
+title: Letters from the Cannery
+artist: a057_eli_montrose
+year: 1976
+genre: folk
+mood: melancholy, tender
+energy: 2
+tod: morning
+weather: rain
+season: spring
+phase: any
+themes: work, love, memory
+vocal: m
+source: library
+bpm: 96
+style: singer-songwriter folk, mid 1970s, steel-string guitar, harmonica, light fiddle, honest raspy male vocal
+seed: 64682
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:50
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Dear Annie, the peas are coming in
+lyrics: Forty hours of cans and steam
+lyrics: I smell like salt and tomato soup
+lyrics: But I'm working toward our dream
+[section chorus]
+bars: 8
+lyrics: Dear Annie, I'm saving what I can
+lyrics: Dear Annie, I'm still your man
+lyrics: Rain on the cannery roof tonight
+lyrics: Every dollar's a step toward home
+[section verse2 < verse]
+lyrics: The foreman's kind, the shifts are long
+lyrics: The bunkhouse leaks along the wall
+lyrics: I read your letter twice today
+lyrics: And that was the best of all
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Seal this letter with a kiss
+lyrics: There's nothing here that I would miss
+[section outro]
+bars: 4

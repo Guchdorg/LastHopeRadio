@@ -1,0 +1,44 @@
+# seven sisters quilt: batch V
+id: s0761_seven_sisters_quilt
+title: Seven Sisters Quilt
+artist: a062_sally_rudd
+year: 1988
+genre: folk
+mood: tender, hopeful
+energy: 2
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: family, memory, work
+vocal: f
+bpm: 90
+style: mountain folk, banjo, acoustic guitar, fiddle, strong clear female vocal, late 1980s, warm and earthy
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:01
+source: library
+seed: 82185
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Seven sisters sewed it in a cabin by the creek
+lyrics: Every scrap a story from a dress or a sleek
+lyrics: Blue from Sunday's best, red from a ribbon bold
+lyrics: Yellow from a curtain in the light of old
+[section chorus]
+bars: 8
+lyrics: Stitch by stitch, we hold the night
+lyrics: Stitch by stitch, the thread is tight
+lyrics: Seven sisters, seven years
+lyrics: Seven sisters quilt, and no more tears
+[section verse2 < verse]
+lyrics: I lay it on my bed when the wind gets cold
+lyrics: It smells like cedar and the stories it's told
+lyrics: Every piece is someone I will never meet
+lyrics: And I'm sleeping safe beneath their warm heartbeat
+[section solo]
+bars: 20
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# the ferryman's boy: batch B15
+id: s1696_the_ferryman_s_boy
+title: The Ferryman's Boy
+artist: a054_hollis_greer
+year: 1966
+genre: folk
+mood: melancholy, tender
+energy: 2
+tod: evening
+weather: fog
+season: fall
+phase: any
+themes: river, memory
+vocal: m
+bpm: 82
+style: traditional-style 1960s folk, solo acoustic guitar, harmonica, plain male vocal, quiet and weathered
+seed: 51872
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:07
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: My father poled the ferry through
+lyrics: A river wide and brown
+lyrics: I held the lantern, learned the crew
+lyrics: And never left the town
+[section chorus]
+bars: 8
+lyrics: Oh, the ferryman's boy
+lyrics: Keeps the lantern bright
+lyrics: Oh, the ferryman's boy
+lyrics: Crossing in the night
+[section verse2 < verse]
+lyrics: Then came the bridge of stone and steel
+lyrics: The ferry rots in reeds
+lyrics: I walk the bank and still can feel
+lyrics: The rope between my hands
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Fog comes up and covers all
+lyrics: The water hums a tune
+lyrics: Fog comes up and covers all
+lyrics: The ferry and the moon
+[section outro]
+bars: 4

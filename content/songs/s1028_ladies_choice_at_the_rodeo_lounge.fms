@@ -1,0 +1,50 @@
+# ladies' choice at the rodeo lounge: batch AC
+id: s1028_ladies_choice_at_the_rodeo_lounge
+title: Ladies' Choice at the Rodeo Lounge
+artist: a213_dee_dee_calhoun
+year: 1991
+genre: country
+mood: upbeat, defiant
+energy: 5
+tod: night
+weather: any
+season: summer
+phase: any
+themes: friends, night
+vocal: f
+bpm: 140
+style: early 1990s honky-tonk country, sassy uptempo, twangy telecaster, honky-tonk piano, fiddle, shuffle drums, sassy female vocal, fast barroom honky-tonk, honky-tonk piano, fiddle breakdown, stomping drums, joyful group-singalong feel, 1990s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:51
+source: library
+seed: 68196
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Me and the girls in our Friday best
+lyrics: Left the men at home with the rest
+lyrics: We've got ten dollars and a jukebox song
+lyrics: And we're dancing till the night is gone
+[section chorus]
+bars: 8
+lyrics: It's ladies' choice at the Rodeo Lounge
+lyrics: Spinning, stepping, not going home
+lyrics: Pick your partner, or pick no one
+lyrics: Girls' night out and we've just begun
+[section verse2 < verse]
+lyrics: Loretta's got a brand new dress
+lyrics: Janelle's still wearing her sparkle vest
+lyrics: The bartender's pouring one on the house
+lyrics: And nobody's asking us to leave
+[section solo]
+bars: 44
+[section bridge]
+bars: 8
+lyrics: Hold the door and sweep the floor
+lyrics: We want the fiddle to give us more
+lyrics: Tomorrow's work is far away
+lyrics: Tonight we dance till the break of day
+[section outro]
+bars: 4

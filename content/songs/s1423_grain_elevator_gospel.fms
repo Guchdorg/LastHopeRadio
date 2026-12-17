@@ -1,0 +1,50 @@
+# grain elevator gospel: batch B08
+id: s1423_grain_elevator_gospel
+title: Grain Elevator Gospel
+artist: a193_tess_mcbride
+year: 1990
+genre: heartland_rock
+mood: hopeful, defiant
+energy: 4
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: small_town, work, faith
+vocal: f
+source: library
+bpm: 110
+style: heartland rock, strummed guitars, harmonica, roots-rock drums, strong female vocal, small-town storytelling, 1990
+seed: 12945
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:03
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Silver tower in the wheat
+lyrics: Casting long evening shade
+lyrics: Daddy hauled the harvest in
+lyrics: Mama said her prayers
+[section chorus]
+bars: 8
+lyrics: Grain elevator gospel, rise
+lyrics: Rising from the plain
+lyrics: Grain elevator gospel, rise
+lyrics: Sing it in the grain
+[section verse2 < verse]
+lyrics: Boys at the scale in coveralls
+lyrics: Dust in every beam
+lyrics: Girl in her best Sunday dress
+lyrics: Climbing on the stream
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: It's not a tall cathedral
+lyrics: But it holds the whole year's keep
+lyrics: Everyone who built it
+lyrics: Has a harvest they can reap
+[section outro]
+bars: 8

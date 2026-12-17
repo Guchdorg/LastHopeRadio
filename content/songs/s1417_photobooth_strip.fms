@@ -1,0 +1,50 @@
+# photobooth strip: batch B08
+id: s1417_photobooth_strip
+title: Photobooth Strip
+artist: a220_tavia_sterling
+year: 1987
+genre: pop80s
+mood: upbeat, tender
+energy: 4
+tod: day
+weather: any
+season: summer
+phase: any
+themes: memory, love, friends
+vocal: f
+source: library
+bpm: 118
+style: 1980s dance-pop, bold synths, punchy drum machine, funky bass, big hooks, confident female vocal, glossy 1987 production
+seed: 22415
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:59
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Four little frames in a row
+lyrics: Dime in the slot, we're laughing
+lyrics: Curtain pulled across our knees
+lyrics: Making faces, no one's asking
+[section chorus]
+bars: 8
+lyrics: Photobooth strip in my hand
+lyrics: Four frames of you and me
+lyrics: Photobooth strip in my hand
+lyrics: Everything we used to be
+[section verse2 < verse]
+lyrics: First one: serious and proud
+lyrics: Second: look at that grin
+lyrics: Third: you're kissing my cheek
+lyrics: Fourth: we both fall in
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: I keep it in my wallet
+lyrics: Creased from every move
+lyrics: Little paper proof that
+lyrics: We were happy, we were two
+[section outro]
+bars: 8

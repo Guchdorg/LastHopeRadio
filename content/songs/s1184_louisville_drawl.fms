@@ -1,0 +1,44 @@
+# louisville drawl: batch B02
+id: s1184_louisville_drawl
+title: Louisville Drawl
+artist: a209_kid_cumberland
+year: 1992
+genre: hiphop
+mood: defiant, wry
+energy: 3
+tod: evening
+weather: any
+season: summer
+phase: any
+themes: small_town, freedom
+vocal: m
+source: library
+bpm: 94
+style: early-90s hip hop, funky bass loop, hard snare, scratched samples, young male rap, laid-back swagger
+seed: 96288
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:53
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Born where the river bends slow
+lyrics: Where the vowels stretch and go
+lyrics: Speak it long, speak it low
+lyrics: Louisville drawl, you know
+[section chorus]
+bars: 8
+lyrics: Louisville drawl, Louisville drawl
+lyrics: Rolling out the front door and the hall
+lyrics: Louisville drawl, Louisville drawl
+lyrics: Say it slow and say it tall
+[section verse2 < verse]
+lyrics: Mama said talk proper
+lyrics: I said I do just fine
+lyrics: Every word's a hammock
+lyrics: Swinging off the line
+[section solo]
+bars: 20
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# good neighbor soul: batch AA
+id: s0967_good_neighbor_soul
+title: Good Neighbor Soul
+artist: a186_walter_and_ruthie_gaines
+year: 1976
+genre: soul_rnb
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: friends, small_town, home
+vocal: duet
+bpm: 108
+style: 1970s soul duet, funky bass, wah guitar, string swells, conversational male and female vocals
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:57
+source: library
+seed: 82391
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Borrowed sugar, borrowed tools
+lyrics: Bring the casserole, break the rules
+lyrics: Hey, neighbor, how's your day
+lyrics: Let's talk across the way
+[section chorus]
+bars: 8
+lyrics: Good neighbor soul, good neighbor soul
+lyrics: Make the whole block whole
+lyrics: When you need a hand, I'll be there
+lyrics: Good neighbor soul, everywhere
+[section verse2 < verse]
+lyrics: You watched my kids when the baby cried
+lyrics: I fixed your fence with pride
+lyrics: We don't have much but we share it all
+lyrics: Good neighbor, stand tall
+[section solo]
+bars: 32
+[section outro]
+bars: 4

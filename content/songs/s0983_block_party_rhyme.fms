@@ -1,0 +1,44 @@
+# block party rhyme: batch AA
+id: s0983_block_party_rhyme
+title: Block Party Rhyme
+artist: a210_tru_element
+year: 1992
+genre: hiphop
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: friends, small_town, humor
+vocal: group
+bpm: 96
+style: hip hop crew, jazzy samples, heavy drum break, deep bass, tag-team group raps
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82407
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hydrant open, kids in a line
+lyrics: Auntie's got the grill and the grill's divine
+lyrics: Boombox on the stoop with a funky beat
+lyrics: Everybody's dancing in the street
+[section chorus]
+bars: 8
+lyrics: Block party, block party, come on down
+lyrics: Block party, block party, all around
+lyrics: Neighbors, cousins, spin it round
+lyrics: Block party, best in town
+[section verse2 < verse]
+lyrics: Old Mr. Jones with a lawn chair throne
+lyrics: Says I remember when this was home
+lyrics: Little girl on a trike with a big grin
+lyrics: Everybody's in, everybody's in
+[section solo]
+bars: 24
+[section outro]
+bars: 4

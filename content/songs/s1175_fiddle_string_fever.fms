@@ -1,0 +1,44 @@
+# fiddle string fever: batch B02
+id: s1175_fiddle_string_fever
+title: Fiddle String Fever
+artist: a202_slate_creek_boys
+year: 1965
+genre: bluegrass
+mood: upbeat, defiant
+energy: 5
+tod: evening
+weather: any
+season: summer
+phase: any
+themes: friends, humor
+vocal: group
+source: library
+bpm: 150
+style: traditional bluegrass, fast banjo, fiddle, flat-pick guitar, upright bass, high lonesome male harmony, breakneck breakdown, 1960s
+seed: 96225
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Fiddle string's a-singing
+lyrics: Fingers burning red
+lyrics: Banjo's in a hurry
+lyrics: Bass is out of bed
+[section chorus]
+bars: 8
+lyrics: Got the fiddle string fever
+lyrics: Can't sit down
+lyrics: Fiddle string fever
+lyrics: All over town
+[section verse2 < verse]
+lyrics: Square dance caller hollers
+lyrics: Boots begin to pound
+lyrics: Somebody's mama's dancing
+lyrics: Her hair's come all unwound
+[section solo]
+bars: 60
+[section outro]
+bars: 4

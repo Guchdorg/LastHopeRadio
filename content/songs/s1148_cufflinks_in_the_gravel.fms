@@ -1,0 +1,50 @@
+# cufflinks in the gravel: batch B02
+id: s1148_cufflinks_in_the_gravel
+title: Cufflinks in the Gravel
+artist: a159_lyle_stamper
+year: 1976
+genre: country
+mood: tender, melancholy
+energy: 2
+tod: evening
+weather: clear
+season: spring
+phase: any
+themes: love, memory
+vocal: m
+source: library
+bpm: 82
+style: 1970s countrypolitan, lush string section, piano, finger-snap rhythm, smooth crooning male vocal, late-night supper-club polish
+seed: 96036
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I wore the good suit to your door
+lyrics: Dropped a cufflink on the ground
+lyrics: Got on my knees to find it there
+lyrics: And couldn't make a sound
+[section chorus]
+bars: 8
+lyrics: Cufflinks in the gravel
+lyrics: Words I couldn't say
+lyrics: I found the shiny little things
+lyrics: But you had gone away
+[section verse2 < verse]
+lyrics: The hall bulb flickered once or twice
+lyrics: Dogs began to bark
+lyrics: I tucked the cufflinks in my vest
+lyrics: And walked home in the dark
+[section solo]
+bars: 4
+[section bridge]
+bars: 8
+lyrics: I still have both of them
+lyrics: In a dish beside the bed
+lyrics: Some night I'll polish them for you
+lyrics: That's what I said
+[section outro]
+bars: 4

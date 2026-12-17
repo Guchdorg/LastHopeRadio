@@ -1,0 +1,48 @@
+# letter from the ridge: batch AA
+id: s0961_letter_from_the_ridge
+title: Letter from the Ridge
+artist: a176_ada_and_silas_burkett
+year: 1984
+genre: folk
+mood: tender, hopeful
+energy: 2
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: love, memory, hope
+vocal: duet
+bpm: 92
+style: gentle 1980s folk duet, guitar, fiddle, soft percussion, intertwined voices
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
+source: library
+seed: 82385
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I walked the ridge at the break of dawn
+lyrics: Wrote this down by a kerosene lawn
+lyrics: The leaves are turning, the sky is clear
+lyrics: I wish that you were here
+[section chorus]
+bars: 8
+lyrics: Dear one, I wrote you from the ridge
+lyrics: Past the creek and the covered bridge
+lyrics: The mountain's quiet and so am I
+lyrics: Dear one, don't ask me why
+[section verse2 < verse]
+lyrics: I read it back and I smile once more
+lyrics: A letter's just a window and door
+lyrics: I send it down with the mail boy's hand
+lyrics: Hoping you'll understand
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Come up in the fall, the colors are free
+lyrics: Come up and sit by me
+[section outro]
+bars: 4

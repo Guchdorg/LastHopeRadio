@@ -1,0 +1,6 @@
+{
+ "ref_audio": "hal_ref.wav",
+ "ref_text": "Good morning, Meade County, it's nine o'clock on Hometown one hundred point four, and I'm Hal Whitaker. (chuckle) Twenty-five years I've been saying that, and it still beats working. Now, folks, the county asks you to stay indoors today, keep your doors locked, and check on your neighbors by phone. We'll get through this one together. Here's some music.",
+ "origin": "Breeze TTS 2 Voice Design, design hal_h1_velvet, seed 42, cfg 4",
+ "design_instruction": "A seasoned American radio announcer in his mid fifties with a rich, smooth velvet baritone. Polished and reassuring, unhurried, with a warm smile in his voice, like a beloved small-market morning host."
+}

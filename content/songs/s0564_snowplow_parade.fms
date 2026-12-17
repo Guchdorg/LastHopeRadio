@@ -1,0 +1,45 @@
+# snowplow parade: batch Q
+id: s0564_snowplow_parade
+title: Snowplow Parade
+artist: a128_digital_zoo
+year: 1983
+genre: new_wave
+mood: upbeat, wry
+energy: 4
+tod: morning
+weather: snow
+season: winter
+phase: any
+themes: humor, small_town, work
+vocal: group
+bpm: 132
+seed: 43967
+source: library
+style: robotic synth new wave, sequenced synthesizers, drum machine, playful vocoder-like group vocals, bouncy and mechanical, early 80s production
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:01
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: Beep beep beep, the plow is on the road
+lyrics: Orange light is spinning in the white
+lyrics: County man is driving with his cap pulled low
+lyrics: Clearing every driveway out of sight
+[section chorus]
+bars: 16
+lyrics: Snowplow, snowplow, push it to the side
+lyrics: Snowplow, snowplow, take it for a ride
+lyrics: Snowplow, snowplow, push it to the side
+lyrics: Everybody waves, it's the morning parade
+[section verse2]
+bars: 16
+lyrics: Kids are on the porch with their mittens held up high
+lyrics: Dogs are barking circles at the blade
+lyrics: Mailbox disappears beneath the berm piled high
+lyrics: The county never sleeps, it's a big parade
+[section solo]
+bars: 8
+[section outro]
+bars: 8

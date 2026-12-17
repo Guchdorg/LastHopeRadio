@@ -1,0 +1,54 @@
+id: s0640_wallflower_under_the_mirrorball
+title: Wallflower Under the Mirrorball
+artist: a125_vera_lux
+year: 1984
+genre: new_wave
+mood: tender, wry
+energy: 3
+tod: night
+weather: any
+season: spring
+phase: any
+themes: love, night
+vocal: f
+source: library
+bpm: 112
+seed: 60016
+style: stylish new wave, pulsing synthesizer, drum machine, staccato guitar, cool detached female vocal, 1980s, glittering and wistful
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Streamers in the rafters
+lyrics: and a tray of paper cups
+lyrics: I'm leaning on the bleachers
+lyrics: in a dress that doesn't fit
+lyrics: Everybody's partnered up
+lyrics: and the lights are spinning up
+lyrics: Silver on the floorboards
+lyrics: and I'm taking it bit by bit
+[section chorus]
+bars: 8
+lyrics: Wallflower under the mirrorball
+lyrics: Waiting for a slow song to call
+lyrics: Wallflower under the mirrorball
+lyrics: Somebody's walking over, that's all
+[section verse2 < verse]
+lyrics: You hold out a hand like
+lyrics: you're asking for the time
+lyrics: I say I can't dance, you say neither can I
+lyrics: The synthesizer's humming
+lyrics: and the room begins to climb
+lyrics: We shuffle in a circle
+lyrics: underneath the spinning sky
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Turn, turn, silver turn
+lyrics: Lessons that we never learn
+[section outro]
+bars: 8

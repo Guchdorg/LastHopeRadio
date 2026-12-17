@@ -1,0 +1,51 @@
+# tuning the upright: est 3:16
+id: s0224_tuning_the_upright
+title: Tuning the Upright
+artist: a135_ellis_marchand
+year: 1979
+genre: jazz_lounge
+mood: peaceful, tender
+energy: 1
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: work, memory, home
+vocal: m
+bpm: 66
+meter: 3
+style: 1970s jazz ballad waltz, soft piano trio, brushed drums, walking upright bass, muted guitar, warm intimate male crooner, slow and spare
+seed: 18441
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: He comes on Tuesdays with a leather case
+lyrics: a tuning fork, a mallet, and a quiet face
+lyrics: he plays one note and he tilts his ear
+lyrics: and he turns a pin and the note comes clear
+[section chorus]
+bars: 8
+lyrics: Tuning the upright, one string at a time
+lyrics: turning the wrench, finding the line
+lyrics: two hundred strings in a frame of iron
+lyrics: and he listens for the one that's lying
+[section verse2]
+bars: 8
+lyrics: The house is old and the keys are yellow
+lyrics: the felt's gone thin but the sound is mellow
+lyrics: a child once learned her scales right here
+lyrics: and the piano remembers every year
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: He plays a little waltz when he's all done
+lyrics: nothing grand, just a gentle one
+lyrics: and the room goes still, the way it should
+lyrics: and the old piano's finally good
+[section outro]
+bars: 4

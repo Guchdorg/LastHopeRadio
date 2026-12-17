@@ -1,0 +1,50 @@
+# mama keeps the gravy spoon: batch B15
+id: s1685_mama_keeps_the_gravy_spoon
+title: Mama Keeps the Gravy Spoon
+artist: a214_rhonda_faye_whitlow
+year: 1991
+genre: country
+mood: upbeat, wry
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: family, humor, home
+vocal: f
+bpm: 108
+style: bright country shuffle, snappy acoustic guitar, banjo roll, hand claps, sassy female vocal, early 1990s
+seed: 51795
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:06
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mama's up before the rooster crows
+lyrics: Biscuits rising in the pan
+lyrics: She hums a tune nobody knows
+lyrics: And bosses everybody's plan
+[section chorus]
+bars: 8
+lyrics: Mama keeps the gravy spoon
+lyrics: Mama runs the whole kitchen show
+lyrics: Mama keeps the gravy spoon
+lyrics: Nobody argues, and you know
+[section verse2 < verse]
+lyrics: Daddy tries to flip an egg
+lyrics: It lands upon the floor
+lyrics: She laughs and says, well, bless his leg
+lyrics: And hands him out the door
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Stir it slow, stir it slow
+lyrics: Lumps will never win
+lyrics: Stir it slow, stir it slow
+lyrics: Let the good times in
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# rain falls on chrome boulevard: batch AB
+id: s1017_rain_falls_on_chrome_boulevard
+title: Rain Falls on Chrome Boulevard
+artist: a199_cold_fountain
+year: 1984
+genre: new_wave
+mood: melancholy, wry
+energy: 3
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: rain, night
+vocal: group
+bpm: 118
+style: moody new wave, chorus guitar, driving synth bass, tight drum machine, deadpan male vocal, moody new wave, chorus guitar, driving synth bass, tight drum machine, deadpan male vocal, 1980s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:58
+source: library
+seed: 82441
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Wet pavement, red and blue
+lyrics: Taillights stretch in a line
+lyrics: Phone booth glowing like a lantern
+lyrics: Nobody's picking up
+[section chorus]
+bars: 8
+lyrics: Rain falls on Chrome Boulevard
+lyrics: Neon drips like candle wax
+lyrics: Rain falls on Chrome Boulevard
+lyrics: And I'm not coming back
+[section verse2 < verse]
+lyrics: A busker packs his saxophone
+lyrics: A bus sighs at the stop
+lyrics: I check my coat for change and keys
+lyrics: There's nothing in the pocket
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: The city never sleeps, they say
+lyrics: But tonight it holds its breath
+lyrics: I'll walk until the morning comes
+lyrics: And the rain forgets
+[section outro]
+bars: 4

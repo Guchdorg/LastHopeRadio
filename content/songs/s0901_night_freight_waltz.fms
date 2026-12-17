@@ -1,0 +1,31 @@
+# night freight waltz: batch Y
+id: s0901_night_freight_waltz
+title: Night Freight Waltz
+artist: a136_sapphire_room_sextet
+year: 1960
+genre: jazz_lounge
+mood: melancholy, peaceful
+energy: 2
+tod: night
+weather: fog
+season: any
+phase: any
+themes: road, night
+vocal: none
+bpm: 104
+style: smoky late-night jazz, saxophone lead, muted trumpet, brushed drums, upright bass, rolling train-like rhythm, 1960s, no vocals
+form: intro theme theme2 theme bridge theme2 theme outro
+# est 3:04
+source: library
+seed: 82325
+
+[section intro]
+bars: 4
+[section theme]
+bars: 16
+[section theme2]
+bars: 8
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

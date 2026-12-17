@@ -1,0 +1,15 @@
+id: j001_country_twang
+title: Country Twang
+genre: country
+style: twangy country jingle, bright telecaster licks, steel guitar, upbeat shuffle, warm male lead vocal, radio station ID, short and punchy
+bpm: 112
+seed: 101
+phase: any
+form: intro tag
+
+[section intro]
+bars: 1
+[section tag]
+bars: 3
+lyrics: Last Hope Radio, one hundred point four,
+lyrics: still here, still talking, and we're playin' more

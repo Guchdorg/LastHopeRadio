@@ -1,0 +1,51 @@
+# granny had a hickory switch: est 3:02
+id: s0261_granny_had_a_hickory_switch
+title: Granny Had a Hickory Switch
+artist: a107_big_eddie_moss
+year: 1962
+genre: blues
+mood: wry, defiant
+energy: 3
+tod: any
+weather: any
+season: any
+phase: any
+themes: family, humor
+vocal: m
+bpm: 84
+seed: 34691
+source: library
+style: delta blues, slide guitar, stomping foot percussion, harmonica, gravelly male vocal, 1960s, slow shuffle with a grin
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Granny had a hickory switch hanging by the door
+lyrics: She never had to use it, she just pointed at the floor
+lyrics: Eight of us grandchildren, and we all turned out all right
+lyrics: We never had to touch it, we just shook with fright
+[section chorus]
+bars: 8
+lyrics: Oh, Granny had a switch, and I walked the line
+lyrics: Granny had a switch, and I did all right
+lyrics: Not a word of cussing, not a word of lie
+lyrics: Granny had a switch, and I'm still alive
+[section verse2]
+bars: 8
+lyrics: She'd stand there in her apron with her hands upon her hips
+lyrics: Say, "Boy, I know what you did," and she'd purse her lips
+lyrics: I'd hang my head and mumble, "Yes, ma'am, I'll do it right"
+lyrics: And she'd say, "That's my good boy," and she'd hold me tight
+[section solo]
+bars: 8
+[section verse3]
+bars: 8
+lyrics: Now I'm an old man with grandkids of my own
+lyrics: And I keep a little switch hanging by the phone
+lyrics: They look at it and giggle, but they know I'm no fool
+lyrics: It's the love does the teaching, and not the rule
+[section outro]
+bars: 4

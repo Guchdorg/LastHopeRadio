@@ -1,0 +1,30 @@
+# vibraphone snowfall: batch B12
+id: s1599_vibraphone_snowfall
+title: Vibraphone Snowfall
+artist: a206_the_corner_table_quartet
+year: 1964
+genre: jazz_lounge
+mood: peaceful, tender
+energy: 1
+tod: evening
+weather: snow
+season: winter
+phase: any
+themes: night, nature
+vocal: none
+source: library
+bpm: 72
+style: instrumental cool jazz, vibraphone, upright bass, brushed drums, soft piano, late-night club feel, hushed and slow, 1960s, no vocals
+seed: 62621
+form: intro theme theme2 bridge theme outro
+# est 2:53
+
+[section intro]
+bars: 4
+[section theme]
+bars: 12
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

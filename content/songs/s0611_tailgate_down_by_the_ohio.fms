@@ -1,0 +1,49 @@
+# tailgate down by the ohio: batch R
+id: s0611_tailgate_down_by_the_ohio
+title: Tailgate Down by the Ohio
+artist: a102_prairie_fire_highway
+year: 1984
+genre: heartland_rock
+mood: hopeful, peaceful
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: river, friends, freedom
+vocal: group
+bpm: 116
+seed: 51014
+source: library
+style: big-sky rock, soaring guitars, piano, thundering drums, anthemic male group vocals, mid 1980s, riverbank sunset
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Truck backed up to the water's edge
+lyrics: Radio on and a cooler of ice
+lyrics: Boys with their jeans rolled over the ledge
+lyrics: Barges drifting by, and the sun's a slice
+[section chorus]
+bars: 16
+lyrics: Tailgate down, let the river roll
+lyrics: Tailgate down, let the evening go
+lyrics: Tailgate down, let it all unwind
+lyrics: We've got the water and a friend of mine
+[section verse2]
+bars: 8
+lyrics: Girls with their feet in the muddy shore
+lyrics: Somebody's got a guitar and a hat
+lyrics: Catfish jump where the water is deep
+lyrics: Nobody here is counting sheep
+[section bridge]
+bars: 16
+lyrics: One more story and one more drink
+lyrics: One more song till the stars appear
+lyrics: Come the morning, we'll all go think
+lyrics: Tonight's the best of the year
+[section outro]
+bars: 4

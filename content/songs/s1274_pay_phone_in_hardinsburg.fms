@@ -1,0 +1,48 @@
+# pay phone in hardinsburg: batch B05
+id: s1274_pay_phone_in_hardinsburg
+title: Pay Phone in Hardinsburg
+artist: a158_cheyenne_mabry
+year: 1992
+genre: country
+mood: wry, hopeful
+energy: 4
+tod: night
+weather: clear
+season: fall
+phase: any
+themes: road, home, love
+vocal: f
+source: library
+bpm: 126
+style: early 90s new country, bright acoustic strum, crisp electric lead, fiddle fills, powerful female vocal, driving and radio-friendly, big chorus
+seed: 70196
+form: intro verse prechorus chorus verse2 prechorus chorus solo chorus chorus outro
+# est 2:55
+
+[section verse]
+bars: 8
+lyrics: Gas light flickered, midnight road
+lyrics: Pickup coughing, running low
+lyrics: One lit booth beside a barn
+lyrics: I'm digging for some change to throw
+[section prechorus]
+bars: 4
+lyrics: Ring, ring, ring
+lyrics: Please answer, please
+[section chorus]
+bars: 8
+lyrics: Pay phone in Hardinsburg
+lyrics: Quarter in the slot
+lyrics: Pay phone in Hardinsburg
+lyrics: Tell me that you haven't forgot
+[section verse2 < verse]
+lyrics: Moths are dancing round the bulb
+lyrics: Every number's in my head
+lyrics: I hear your voice come on the line
+lyrics: Say where are you, I'll come instead
+[section intro]
+bars: 4
+[section solo]
+bars: 28
+[section outro]
+bars: 4

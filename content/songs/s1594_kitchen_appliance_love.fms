@@ -1,0 +1,44 @@
+# kitchen appliance love: batch B12
+id: s1594_kitchen_appliance_love
+title: Kitchen Appliance Love
+artist: a201_plastic_meridian
+year: 1983
+genre: new_wave
+mood: wry, upbeat
+energy: 4
+tod: day
+weather: any
+season: spring
+phase: any
+themes: love, humor, home
+vocal: group
+source: library
+bpm: 136
+style: new wave pop, angular guitar, buzzing synth, electronic drums, nasal male vocal, early 1980s, jerky and quirky
+seed: 23026
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:49
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Toaster pops and I jump
+lyrics: Blender whirls and I fall
+lyrics: You are my favorite appliance
+lyrics: Plug me into the wall
+[section chorus]
+bars: 8
+lyrics: Kitchen appliance love, love, love
+lyrics: Kitchen appliance love, love, love
+lyrics: Spin me round, warm me up
+lyrics: Kitchen appliance love, oh yeah
+[section verse2 < verse]
+lyrics: The refrigerator hums our song
+lyrics: The microwave counts the time
+lyrics: I'd marry the whole countertop
+lyrics: If you'd just say yes
+[section solo]
+bars: 40
+[section outro]
+bars: 8

@@ -1,0 +1,50 @@
+# take back the last goodbye: batch AB
+id: s1005_take_back_the_last_goodbye
+title: Take Back the Last Goodbye
+artist: a181_moxie_rae
+year: 1991
+genre: pop80s
+mood: hopeful, upbeat
+energy: 4
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: love, hope
+vocal: f
+bpm: 112
+style: pop dance, hip drum machine, bright synth hooks, sassy female vocal, polished late-80s production, pop dance, bright synth hooks, punchy drum machine, sassy female vocal, glossy early 90s production, bright and bouncy
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+source: library
+seed: 82429
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I called your name down the hall
+lyrics: You never turned around
+lyrics: The elevator closed on us
+lyrics: I never made a sound
+[section chorus]
+bars: 8
+lyrics: Take back the last goodbye
+lyrics: Let me try one more time
+lyrics: Take back the last goodbye
+lyrics: I'll be right on time
+[section verse2 < verse]
+lyrics: I wrote it on a postcard
+lyrics: Then I tore it up
+lyrics: Now I'm at your doorstep
+lyrics: With a bag and a cup
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Maybe it's too late
+lyrics: Maybe you won't stay
+lyrics: But I had to come and say
+lyrics: Sorry's a start today
+[section outro]
+bars: 4

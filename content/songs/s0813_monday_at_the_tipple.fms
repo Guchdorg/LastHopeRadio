@@ -1,0 +1,44 @@
+# monday at the tipple: batch W
+id: s0813_monday_at_the_tipple
+title: Monday at the Tipple
+artist: a113_roxanne_teal
+year: 1988
+genre: blues
+mood: melancholy, defiant
+energy: 2
+tod: morning
+weather: cold
+season: any
+phase: any
+themes: work, home, small_town
+vocal: f
+bpm: 66
+style: modern blues rock, fiery electric guitar, organ, solid drums, smoky female vocal, slow and heavy, late 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:24
+source: library
+seed: 82237
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Alarm goes off in the dark
+lyrics: Dust on the window, sky still dark
+lyrics: He's been down in the shaft for years
+lyrics: Coal on his hands and coal in his tears
+[section chorus]
+bars: 8
+lyrics: Monday at the tipple
+lyrics: Another long day of toil
+lyrics: Monday at the tipple
+lyrics: Hands as black as oil
+[section verse2 < verse]
+lyrics: Church bell rings at the end of the lane
+lyrics: Same old shift and the same old rain
+lyrics: But Sunday's coming, I can wait
+lyrics: Monday at the tipple, don't be late
+[section solo]
+bars: 8
+[section outro]
+bars: 4

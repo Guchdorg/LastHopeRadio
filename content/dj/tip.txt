@@ -1,0 +1,146 @@
+# Last Hope Radio: tips (pilot / style reference)
+@tip_noise_01
+#: category=tip
+Survival tip from your friendly neighborhood coward.
+Noise travels. A lot farther than you'd think.
+A car alarm out there pulls them in from blocks away.
+So if you have to break something, break it quietly.
+Or better yet, find the key.
+
+@tip_water_before_01
+#: category=tip water=on
+Here's one I learned from a ham radio guy in Ohio.
+The water is still running, but he doubts it will last.
+Fill everything. The tub, the sinks, every pot you own.
+Future you will be very, very thankful.
+
+@tip_boil_01
+#: category=tip water=off
+Water tip, because I care about your stomach.
+Boil it. Rainwater, creek water, puddle water, all of it.
+A rolling boil for a minute, then let it cool.
+Being sick out here is the last thing you need.
+
+@tip_curtains_01
+#: category=tip
+Milo's household tip of the day.
+Close your curtains at night. Every night.
+A lit window is a signal to anyone looking.
+If you must have light, make it small and low.
+A candle behind a blanket is better than a lamp.
+
+@tip_food_fresh_01
+#: category=tip power=on
+Here's a thing I wish I'd done sooner.
+Eat the fresh food first.
+The meat, the dairy, the leftovers.
+I doubt the power stays on forever,
+and a warm freezer is a sad one.
+Save the canned stuff for later. It'll still be there.
+It's the only food that is actually patient.
+
+@tip_food_cold_01
+#: category=tip power=off
+Hard-earned lesson from the dark side of the grid.
+Your freezer is not a freezer anymore.
+Cook what's left, eat it fast,
+and don't take chances with the smell test.
+A bad meal can put you down for days.
+And nobody out here has days to spare.
+
+@tip_water_fill_02
+#: category=tip water=on
+Water tip, because it's running for now.
+Fill the bathtub.
+Fill the pots.
+Fill every bottle you can find.
+Put the lids on and keep them in the coolest room.
+When the faucet goes dry, you'll be glad you did.
+My guess is it'll go dry. I'd bet my records on it.
+
+@tip_water_rain_01
+#: category=tip water=off days=3-
+Water's gone, so let's talk about rain.
+Set out every bucket, pan and trash can you've got.
+Cover them loosely, and boil whatever you catch.
+Last Hope Radio now has a rain collection department.
+It's two buckets and a lot of hope.
+
+@tip_generator_01
+#: category=tip power=off
+Generator tip from someone who talks to one daily.
+Never run it indoors. Not in a garage, not near a window.
+The fumes will put you to sleep and not wake you up.
+Keep it outside, keep the gas stored away from it,
+and let it cool before refilling.
+Big Doug agrees. He's very safety-minded.
+
+@tip_generator_02
+#: category=tip power=off
+Here's one for the fuel hoarders out there.
+Run your generator in short bursts, not all day.
+A few hours of power is plenty for a fridge or a radio.
+Let it rest, and save the fuel for when it matters.
+It's the same advice I give myself.
+I just don't always listen.
+
+@tip_wounds_01
+#: category=tip
+First aid, from a guy who just reads the manual.
+If you get a cut, clean it right away.
+Soap and boiled water, then a clean bandage.
+Change it every day and watch for redness.
+Small wounds turn into big problems when you ignore them.
+
+@tip_rest_01
+#: category=tip tod=evening,night
+Tonight's tip is a weird one. Go to sleep.
+Being tired makes you clumsy and slow.
+Clumsy and slow is how people get hurt out here.
+So when your eyes start to droop, stop.
+Find a safe corner, and rest.
+The world will still be there in the morning. Sadly.
+
+@tip_helicopter_01
+#: category=tip
+Here's something I picked up from a ham operator.
+If you hear a helicopter, don't run toward it.
+He says whatever it's looking for, it drags a crowd behind it.
+Stay quiet. Stay low. Let it pass.
+Nobody ever got saved by being the loudest person in town.
+
+@tip_fight_01
+#: category=tip
+Tip from someone who avoids fights professionally.
+Don't fight in the open. Don't fight when you're tired.
+Don't let yourself get surrounded.
+If it goes wrong, you want a door behind you.
+Running away is a fine strategy.
+I'm basically a champion at it.
+
+@tip_winter_01
+#: category=tip season=fall,winter
+Winter's coming, fellow indoor enthusiasts.
+Start gathering firewood and warm clothes now.
+Wool socks, a heavy coat, blankets, whatever you can find.
+It's easier to prepare in a mild afternoon than in a
+blizzard.
+Take it from a guy who procrastinates professionally.
+
+@tip_garden_01
+#: category=tip season=spring,summer days=3-
+It's growing season, and that's a gift.
+If you've got seeds, plant them.
+Tomatoes, beans, potatoes, anything.
+Water them, and keep the weeds off.
+Last Hope Radio's gardening department is one sad tomato
+plant.
+But it's alive, and that counts for something.
+
+@tip_read_01
+#: category=tip
+Here's a tip you might not expect from a radio guy.
+Read. Anything you find, books, manuals, magazines.
+You'll pick up skills you never knew you needed.
+How to fix a wire, cook a meal, patch a wall.
+A good book is a toolbox you can carry around.

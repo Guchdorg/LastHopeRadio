@@ -1,0 +1,44 @@
+# barn wall calendar: batch B12
+id: s1560_barn_wall_calendar
+title: Barn Wall Calendar
+artist: a023_painted_gate
+year: 1986
+genre: country
+mood: upbeat, wry
+energy: 3
+tod: day
+weather: any
+season: fall
+phase: any
+themes: work, small_town, memory
+vocal: group
+source: library
+bpm: 118
+style: country rock, jangly guitars, pedal steel, solid drums, rough male lead with group harmonies, 1980s
+seed: 53777
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:42
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The barn wall calendar's three months behind
+lyrics: Nobody's had the heart to turn it
+lyrics: Hangs by the scale where sacks are weighed
+lyrics: Still showing a hayfield in the shade
+[section chorus]
+bars: 8
+lyrics: Hold that page, let September stay
+lyrics: I'm in no hurry to get to May
+lyrics: Every square's a Saturday, circled twice
+lyrics: Barn wall calendar, you're doing fine
+[section verse2 < verse]
+lyrics: Old Mr. Tolliver counts out the change
+lyrics: Says time is just something that slips
+lyrics: He keeps a pencil behind his ear
+lyrics: And a tab for me every year
+[section solo]
+bars: 32
+[section outro]
+bars: 4

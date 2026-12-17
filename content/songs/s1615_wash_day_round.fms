@@ -1,0 +1,49 @@
+# wash day round: batch B13
+id: s1615_wash_day_round
+title: Wash Day Round
+artist: a056_sparrow_hill_singers
+year: 1964
+genre: folk
+mood: upbeat, wry
+energy: 3
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: work, family, humor
+vocal: group
+source: library
+bpm: 104
+style: early 1960s traditional folk harmony, acoustic guitar, banjo, upright bass, unison group vocals, bouncy work-song clapping feel
+seed: 41615
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+# est 3:04
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Monday morning, tub's on the fire
+lyrics: Lye soap and a scrubbing board
+lyrics: Mama's sleeves are rolled up high
+lyrics: Shirts and sheets in a long pour
+[section chorus]
+bars: 8
+lyrics: Wash day round, wash day round
+lyrics: Scrub it and rinse it and hang it high
+lyrics: Wash day round, wash day round
+lyrics: Dry on the line in the sky
+[section verse2 < verse]
+lyrics: Bluing in the rinse bucket
+lyrics: Starch to stand up straight
+lyrics: Pegs between her teeth she hums
+lyrics: Quick before it's late
+[section solo]
+bars: 16
+[section verse3 < verse]
+lyrics: All the shirts like flags unfurled
+lyrics: Snapping in the wind
+lyrics: Daddy says the wash is done
+lyrics: And we all grin
+[section outro]
+bars: 4

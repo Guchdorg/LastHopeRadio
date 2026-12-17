@@ -1,0 +1,51 @@
+# two a.m. refill: batch R
+id: s0609_two_a_m_refill
+title: Two A.M. Refill
+artist: a098_ricky_dale_hanover
+year: 1987
+genre: heartland_rock
+mood: wry, tender
+energy: 4
+tod: night
+weather: any
+season: summer
+phase: any
+themes: road, work, night
+vocal: m
+bpm: 124
+seed: 53658
+source: library
+style: heartland rock, anthemic guitar, rolling piano, saxophone, hoarse sincere male vocal, late 1980s, midnight interstate
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:06
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Waitress calls me honey and she tops it off
+lyrics: Diesel growling in the lot out back
+lyrics: Trucker at the counter with a graveled cough
+lyrics: Flipping through a map with a long gray track
+[section chorus]
+bars: 12
+lyrics: Two a.m. refill, honey
+lyrics: Another hundred miles to you
+lyrics: Two a.m. refill, honey
+lyrics: The road is long, but I'm coming through
+[section verse2]
+bars: 8
+lyrics: Jukebox in the corner plays a song I know
+lyrics: Pie in the case with a hundred-mile glow
+lyrics: Photo on the visor of a girl and a boy
+lyrics: Smiles at me and I go
+[section solo]
+bars: 16
+[section bridge]
+bars: 16
+lyrics: Everybody's heading to some other place
+lyrics: Some of us find it and some of us wait
+lyrics: Sun comes up on a tired face
+lyrics: And I climb in the cab, and it's not too late
+[section outro]
+bars: 8

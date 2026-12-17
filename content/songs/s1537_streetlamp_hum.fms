@@ -1,0 +1,50 @@
+# streetlamp hum: batch B11
+id: s1537_streetlamp_hum
+title: Streetlamp Hum
+artist: a049_silver_lake_drive
+year: 1985
+genre: soft_rock
+mood: peaceful, tender
+energy: 2
+tod: night
+weather: cold
+season: winter
+phase: any
+themes: night, love, home
+vocal: group
+bpm: 90
+style: easy rock, shimmering electric guitar, synthesizer pad, soft drums, smooth male lead, 1980s, hushed and glowing
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 3:01
+source: library
+seed: 71981
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Frost on the glass and a quiet street
+lyrics: One streetlamp humming a low heartbeat
+lyrics: You're asleep with your head on my arm
+lyrics: Winter wind has no power to harm
+[section chorus]
+bars: 8
+lyrics: Streetlamp hum, soft and steady
+lyrics: Streetlamp hum, I'm already
+lyrics: Home in the glow of this orange light
+lyrics: Streetlamp hum, hold me tonight
+[section verse2 < verse]
+lyrics: A stray dog trots through the gold
+lyrics: A distant train says the night is old
+lyrics: Everything's tidy and everything's still
+lyrics: Your breathing is calmer than any hill
+[section bridge]
+bars: 8
+lyrics: Count the moths against the pane
+lyrics: Count the ticks of the radiator's rain
+lyrics: Count my blessings, there's only one
+lyrics: And she's here till the morning sun
+[section solo]
+bars: 12
+[section outro]
+bars: 4

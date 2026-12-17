@@ -1,0 +1,48 @@
+# seven stones in the creek: batch B03
+id: s1198_seven_stones_in_the_creek
+title: Seven Stones in the Creek
+artist: a173_hattie_combs
+year: 1969
+genre: folk
+mood: peaceful, tender
+energy: 1
+tod: morning
+weather: fog
+season: spring
+phase: any
+themes: nature, memory, river
+vocal: f
+bpm: 66
+style: 1960s Appalachian folk, solo banjo, unaccompanied ballad feel, clear unadorned female vocal, slow and spare
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:23
+source: library
+seed: 44719
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Seven stones in the creek bed
+lyrics: Where my brother used to cross
+lyrics: Seven stones, worn smooth and gray
+lyrics: Fog on every one of the moss
+[section chorus]
+bars: 8
+lyrics: Step on the first, step on the third
+lyrics: Step on the seventh and be heard
+lyrics: Seven stones in the morning mist
+lyrics: Carry me over, carry me home
+[section verse2 < verse]
+lyrics: He counted them aloud as a boy
+lyrics: I counted them under my breath
+lyrics: Now I count them for the little ones
+lyrics: And the water doesn't care for the rest
+[section bridge]
+bars: 8
+lyrics: The creek runs on to the river
+lyrics: The river runs on to the sea
+lyrics: But the stones stay put in the morning
+lyrics: And they're all that's left of he
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# reverb in the root cellar: batch B02
+id: s1154_reverb_in_the_root_cellar
+title: Reverb in the Root Cellar
+artist: a164_the_vinyl_wolves
+year: 1969
+genre: classic_rock
+mood: defiant, tense
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, friends
+vocal: group
+source: library
+bpm: 126
+style: 1960s garage psych rock, fuzz guitar, farfisa organ, tambourine, snarling male vocal, lo-fi reverb, raw and sloppy
+seed: 96078
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Plugged in under the canning shelf
+lyrics: Amp is borrowed from my cousin
+lyrics: Ceiling shakes and the jars all hum
+lyrics: Peaches and beans in dozens
+[section chorus]
+bars: 8
+lyrics: Reverb, reverb, in the root cellar
+lyrics: Louder than a sleeping town
+lyrics: Reverb, reverb, in the root cellar
+lyrics: Mama says turn it down
+[section verse2 < verse]
+lyrics: Drummer's got a cardboard box
+lyrics: The organ's on a stool
+lyrics: Neighbor knocks and asks the time
+lyrics: We say we play for school
+[section solo]
+bars: 44
+[section outro]
+bars: 4

@@ -1,0 +1,31 @@
+id: s0636_orchard_waltz_at_daybreak
+title: Orchard Waltz at Daybreak
+artist: a137_harmon_lake_orchestra
+year: 1970
+genre: instrumental
+mood: peaceful, hopeful
+energy: 2
+tod: morning
+weather: any
+season: spring
+phase: any
+themes: nature, hope
+vocal: none
+source: library
+bpm: 90
+seed: 60012
+meter: 3
+style: 1970s easy listening orchestra waltz, lush strings, soft brass, harp, gentle flute, sunrise pastoral mood
+form: intro theme theme2 bridge theme outro
+# est 3:04
+
+[section intro]
+bars: 8
+[section theme]
+bars: 24
+[section theme2]
+bars: 20
+[section bridge]
+bars: 8
+[section outro]
+bars: 8

@@ -1,0 +1,47 @@
+# down to the ohio: batch L
+# est 3:07 (187s, 56 bars)
+id: s0333_down_to_the_ohio
+title: Down to the Ohio
+artist: a052_claire_dunmore
+year: 1980
+genre: soft_rock
+mood: tender, hopeful
+energy: 2
+tod: evening
+weather: any
+season: any
+phase: any
+themes: river, home, memory
+vocal: f
+source: library
+bpm: 72
+style: tender soft rock ballad, piano, gentle strings, light drums, expressive female vocal, slow build, late 1970s
+seed: 5842
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: I'm going down to the Ohio where the water's wide and slow
+lyrics: Where my mother used to wash her hands in the evening
+lyrics: And the river doesn't ask me why I stayed away so long
+lyrics: It just keeps on moving, never leaving, never grieving
+[section chorus]
+bars: 8
+lyrics: Down to the Ohio, down where I began
+lyrics: Down to the Ohio, as only the river can
+lyrics: Take the weight of all my wandering and wash it clean
+lyrics: Down to the Ohio, where the water's slow and green
+[section verse2]
+bars: 8
+lyrics: Barges slide like sleeping giants past the willow trees
+lyrics: A boy on the bank is whistling a tune I used to know
+lyrics: And the evening sun is lying on the water like a hand
+lyrics: And I'm lying on the shore, and I'm letting go
+[section bridge]
+bars: 4
+lyrics: I thought I'd find some answers in a city built of stone
+lyrics: But the river had them all along
+[section outro]
+bars: 4

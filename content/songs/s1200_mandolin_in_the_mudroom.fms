@@ -1,0 +1,50 @@
+# mandolin in the mudroom: batch B03
+id: s1200_mandolin_in_the_mudroom
+title: Mandolin in the Mudroom
+artist: a175_two_rivers_ramblers
+year: 1992
+genre: folk
+mood: upbeat, wry
+energy: 3
+tod: evening
+weather: cold
+season: winter
+phase: any
+themes: friends, home, humor
+vocal: group
+bpm: 112
+style: early 1990s modern folk, acoustic guitars, mandolin, upright bass, tight group harmonies, bright cheerful stomping rhythm
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 3:00
+source: library
+seed: 79722
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Snow on the boots and the boots on the mat
+lyrics: Somebody's got a mandolin out
+lyrics: Wet wool socks on the radiator
+lyrics: Everybody's talking, nobody's out
+[section chorus]
+bars: 8
+lyrics: Mandolin in the mudroom, pass the cocoa round
+lyrics: Mandolin in the mudroom, the best seat in town
+lyrics: Stomp the snow off, shut the door
+lyrics: Mandolin in the mudroom, play some more
+[section verse2 < verse]
+lyrics: Aunt Lou's got a lead on a gravy recipe
+lyrics: Uncle Ray's got a story that grows
+lyrics: The dog's got his chin on the mandolin case
+lyrics: And everybody knows
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Hang the coat on the nail by the wall
+lyrics: Sing a verse for the one who's not here
+lyrics: Keep the lamp lit, keep the kettle full
+lyrics: It's a long way to spring this year
+[section outro]
+bars: 4

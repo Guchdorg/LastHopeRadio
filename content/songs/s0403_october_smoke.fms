@@ -1,0 +1,43 @@
+# october smoke: est 3:03
+id: s0403_october_smoke
+title: October Smoke
+artist: a133_dolores_quince
+year: 1968
+genre: jazz_lounge
+mood: melancholy, tender
+energy: 1
+tod: night
+weather: fog
+season: fall
+phase: any
+themes: nature, love, memory
+vocal: f
+source: library
+bpm: 68
+style: torchy jazz vocal, muted trumpet, piano, upright bass, soft drums, warm female voice, 1960s, smoky late-night ballad, slow and sultry
+seed: 40334
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Somebody's burning leaves down the road tonight
+lyrics: and the smoke comes curling blue through the evening light
+lyrics: it's the smell of every autumn that I ever had
+lyrics: and it makes me think of you, and it makes me kind of sad
+[section chorus]
+bars: 8
+lyrics: October smoke, October smoke
+lyrics: you hang around my window like a ghost
+lyrics: sweet and sad and gone before I wake
+lyrics: October smoke, for old time's sake
+[section verse2 < verse]
+lyrics: We were sitting on the curb with a blanket round us two
+lyrics: As the neighbors raked their lawns and the sky turned blue
+lyrics: you said you'd never leave me, and I said that I would stay
+lyrics: but the smoke goes up to heaven and it takes the words away
+[section solo]
+bars: 4
+[section outro]
+bars: 4

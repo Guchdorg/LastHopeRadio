@@ -1,0 +1,44 @@
+# empty chair at joe's: batch V
+id: s0774_empty_chair_at_joe_s
+title: Empty Chair at Joe's
+artist: a115_jubal_frye
+year: 1986
+genre: blues
+mood: melancholy, tender
+energy: 1
+tod: night
+weather: any
+season: any
+phase: any
+themes: loss, friends, memory
+vocal: m
+bpm: 60
+style: late-night blues, clean electric guitar, bass, slow drums, weary male vocal, mid 1980s, sparse and lonesome
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:28
+source: library
+seed: 82198
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: There's a chair at the end of the bar, nobody sits
+lyrics: Joe keeps it dusted and he says it fits
+lyrics: A man who laughed the loudest on a Friday night
+lyrics: Now it's just a seat in the corner light
+[section chorus]
+bars: 8
+lyrics: Empty chair at Joe's, I'll pour you a drink
+lyrics: Empty chair at Joe's, make me think
+lyrics: Of every song you called for and every joke you told
+lyrics: Empty chair at Joe's, growing old
+[section verse2 < verse]
+lyrics: The jukebox plays your number once a night
+lyrics: Joe puts in the coin, and he keeps it light
+lyrics: We raise our glasses to the vacant space
+lyrics: Empty chair at Joe's, I see your face
+[section solo]
+bars: 4
+[section outro]
+bars: 4

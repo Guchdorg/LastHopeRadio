@@ -1,0 +1,44 @@
+# stray dog summer: batch Y
+id: s0890_stray_dog_summer
+title: Stray Dog Summer
+artist: a092_hollow_cassette
+year: 1988
+genre: alt_rock
+mood: wry, melancholy
+energy: 3
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: friends, memory
+vocal: group
+bpm: 118
+style: college rock, jangly guitars, steady bass, clean drums, earnest male vocal, late 1980s college rock, jangly guitars, steady bass, clean drums, earnest male vocal, sunburnt
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:58
+source: library
+seed: 82314
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: A stray dog followed me home
+lyrics: Skinny and the color of dust
+lyrics: Ate the sandwich out of my hand
+lyrics: Looked at me like I could be trusted
+[section chorus]
+bars: 8
+lyrics: It was a stray dog summer
+lyrics: We were both on the run
+lyrics: It was a stray dog summer
+lyrics: Hot and slow and done
+[section verse2 < verse]
+lyrics: He slept beside the oscillating fan
+lyrics: I named him after a street
+lyrics: By September someone came for him
+lyrics: Said thanks, and I stood in the heat
+[section solo]
+bars: 40
+[section outro]
+bars: 4

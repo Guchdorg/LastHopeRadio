@@ -1,0 +1,44 @@
+# fast fingers slow rent: batch B04
+id: s1257_fast_fingers_slow_rent
+title: Fast Fingers Slow Rent
+artist: a198_lightnin_cleve_harbison
+year: 1982
+genre: blues
+mood: wry, defiant
+energy: 5
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, humor, night
+vocal: m
+source: library
+bpm: 136
+style: fiery blues, fast electric guitar, slapping bass, crisp drums, raspy male vocal, jump blues shuffle, 1980s bar band
+seed: 82879
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:04
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: My fingers fly across the strings
+lyrics: My landlord flies at the first of the month
+lyrics: I can play a hundred notes a minute
+lyrics: But I can't make a dollar in it
+[section chorus]
+bars: 16
+lyrics: Fast fingers, slow rent
+lyrics: Fast fingers, slow rent
+lyrics: Strings are hot and the money's spent
+lyrics: Fast fingers, slow rent
+[section verse2 < verse]
+lyrics: Played the Elks Hall on a Wednesday night
+lyrics: Got paid in pickles and a sandwich bright
+lyrics: The drummer's cousin took a quarter off the till
+lyrics: I'll pick till I'm broke, and I'm picking still
+[section solo]
+bars: 32
+[section outro]
+bars: 4

@@ -1,0 +1,49 @@
+# the lamplighter's hours: est 3:09 (189s)
+id: s0042_lamplighters_hours
+title: The Lamplighter's Hours
+artist: a027_tin_cathedral
+year: 1976
+genre: classic_rock
+mood: hopeful, tender
+energy: 2
+tod: evening, night
+weather: clear
+season: fall
+phase: any
+themes: night, hope, small_town
+vocal: group
+source: library
+bpm: 76
+style: progressive rock, soaring electric guitar, choir keyboard, shifting drums, dramatic male vocal, slow building arrangement, mellotron strings, 1970s studio sound
+seed: 4104
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+
+[section verse]
+bars: 8
+lyrics: He walks the empty avenue with a ladder on his back
+lyrics: Lifting up his little flame to every lamp in black
+lyrics: Nobody asked him to, and nobody pays him now
+lyrics: He just says a lit street is a promise anyhow
+[section verse2 < verse]
+lyrics: Windows close on every side, the curtains drawn up tight
+lyrics: But they peek out through the gaps to see his little light
+lyrics: He nods to the shadows and he tips his tired hat
+lyrics: Whispers to the dark, I will be back
+[section chorus]
+bars: 8
+lyrics: Light the last one, light the last one on the street
+lyrics: So the ones who walk it later know where to set their feet
+lyrics: Somewhere out beyond the hill, somebody's coming home
+lyrics: Light the last one, so they won't be walking alone
+[section bridge]
+bars: 8
+lyrics: Rain begins to whisper on the glass
+lyrics: Time goes by and by, and the hours pass
+lyrics: He counts them off like beads, one by one
+lyrics: Until the lamps outshine the morning sun
+[section solo]
+bars: 4
+[section intro]
+bars: 4
+[section outro]
+bars: 4

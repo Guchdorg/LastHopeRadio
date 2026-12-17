@@ -1,0 +1,45 @@
+# rain on the tour bus roof: est 3:21 (201s)
+id: s0060_rain_on_the_tour_bus_roof
+title: Rain on the Tour Bus Roof
+artist: a026_johnny_vandergriff
+year: 1978
+genre: classic_rock
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: rain
+season: any
+phase: any
+themes: rain, road, loss
+vocal: m
+source: library
+bpm: 62
+style: slow blues-based hard rock ballad, fuzzy guitar swells, thumping bass, big slow drums, wailing male vocal, smoky and tired, long bluesy guitar solo, 1970s production
+seed: 4214
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Bunk is hard as a plank and the engine's got a hum
+lyrics: Two hundred miles of nothing till the next town comes
+lyrics: Boys are dead asleep and I'm the only one awake
+lyrics: Writing out your name on the window, for old time's sake
+[section verse2 < verse]
+lyrics: Windshield wipers counting out the minutes till the dawn
+lyrics: Everything I used to know is slowly moving on
+lyrics: Mama never wrote me, but she answered when I called
+lyrics: Stood in a phone booth with a nickel, and that was all
+[section chorus]
+bars: 8
+lyrics: Rain on the tour bus roof, keeping time
+lyrics: Rain on the tour bus roof, and I'm missing mine
+lyrics: All the lights I played to couldn't make this one go
+lyrics: Rain on the tour bus roof, and I'm far from home
+[section bridge]
+bars: 4
+lyrics: They'll never know about the nights like these
+lyrics: The empty seats, the sound of keys
+[section outro]
+bars: 4
+[section intro]
+bars: 4

@@ -1,0 +1,44 @@
+# thrift store sweater: batch B12
+id: s1585_thrift_store_sweater
+title: Thrift Store Sweater
+artist: a087_paper_lanterns_burn
+year: 1990
+genre: alt_rock
+mood: wry, melancholy
+energy: 3
+tod: day
+weather: rain
+season: fall
+phase: any
+themes: memory, humor, small_town
+vocal: group
+source: library
+bpm: 114
+style: jangly alternative rock, chiming guitars, loose drums, mumbled male vocal, 1990, lo-fi charm
+seed: 51754
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:48
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Found a sweater at the thrift store
+lyrics: Somebody's name was on the tag
+lyrics: It smells like cedar and cigarettes
+lyrics: And the cuffs are coming loose
+[section chorus]
+bars: 8
+lyrics: Thrift store sweater, I'll wear it
+lyrics: Thrift store sweater, don't care if
+lyrics: It belonged to someone sad
+lyrics: Thrift store sweater, it's mine now
+[section verse2 < verse]
+lyrics: There's a movie stub in the pocket
+lyrics: And a phone number in smeared ink
+lyrics: I wonder if he ever called her
+lyrics: Or if he just wore it out
+[section solo]
+bars: 32
+[section outro]
+bars: 4

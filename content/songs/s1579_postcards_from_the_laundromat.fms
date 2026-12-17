@@ -1,0 +1,44 @@
+# postcards from the laundromat: batch B12
+id: s1579_postcards_from_the_laundromat
+title: Postcards from the Laundromat
+artist: a051_maple_street_social
+year: 1991
+genre: soft_rock
+mood: upbeat, hopeful
+energy: 3
+tod: day
+weather: clear
+season: fall
+phase: any
+themes: home, friends, small_town
+vocal: group
+source: library
+bpm: 112
+style: bright soft rock, acoustic guitar, piano, light percussion, warm group vocals, early 1990s, cheerful
+seed: 4240
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:51
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Dryer number six has a story
+lyrics: Quarters spinning in the drum
+lyrics: Strangers pass the soap and sweaters
+lyrics: Folding up their week
+[section chorus]
+bars: 8
+lyrics: Postcards from the laundromat
+lyrics: Write them while the clothes get warm
+lyrics: Postcards from the laundromat
+lyrics: Every load's a little storm
+[section verse2 < verse]
+lyrics: A boy in a team shirt does his homework
+lyrics: An old man sorts his socks
+lyrics: The woman with the baby hums
+lyrics: A tune we all pretend not to know
+[section solo]
+bars: 32
+[section outro]
+bars: 4

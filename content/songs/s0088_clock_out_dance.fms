@@ -1,0 +1,54 @@
+# clock-out dance: batch C song
+id: s0088_clock_out_dance
+title: Clock-Out Dance
+artist: a067_dana_mercer
+year: 1987
+genre: pop80s
+mood: upbeat, defiant
+energy: 5
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, freedom, friends
+vocal: f
+source: library
+bpm: 126
+style: dance pop, glossy synthesizers, punchy drum machine, slap bass, confident female vocal, handclaps, driving four-on-the-floor, 1987 production
+seed: 8801
+form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
+# est 2:55
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Nine to five on a plastic chair
+lyrics: coffee gone to cold
+lyrics: the clock above the water cooler
+lyrics: is the slowest thing I know
+[section pre]
+bars: 4
+lyrics: Five o'clock, five o'clock, here it comes
+[section chorus]
+bars: 8
+lyrics: Clock out, dance now, shake the whole week off
+lyrics: clock out, dance now, kick the weekend on
+lyrics: the paper's piled up high but I'm not looking back
+lyrics: clock out, dance now, till the morning comes along
+[section verse2]
+bars: 8
+lyrics: Parking lot, my windows down
+lyrics: the radio is loud
+lyrics: I'm not the girl who filed those forms
+lyrics: I'm a queen above the crowd
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Monday's got a long long shadow
+lyrics: but it can't reach me tonight
+lyrics: I got my heels and my heart on fire
+lyrics: no wait, I got my heart in flight
+[section outro]
+bars: 8

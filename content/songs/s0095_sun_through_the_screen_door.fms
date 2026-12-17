@@ -1,0 +1,54 @@
+# sun through the screen door: batch C song
+id: s0095_sun_through_the_screen_door
+title: Sun Through the Screen Door
+artist: a075_mandy_kessler
+year: 1991
+genre: pop80s
+mood: upbeat, hopeful
+energy: 4
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: home, small_town, hope
+vocal: f
+source: library
+bpm: 124
+style: late-eighties-style pop, bright keyboards, programmed drums, bouncy bass, cheerful clear female vocal, handclaps, sunny 1991 production
+seed: 9501
+form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
+# est 2:50
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: The screen door slaps behind my feet
+lyrics: the grass is wet with dew
+lyrics: the neighbor's waving from his porch
+lyrics: and he's got nothing to do
+[section pre]
+bars: 4
+lyrics: Hey, the day is on its way
+[section chorus]
+bars: 8
+lyrics: Sun through the screen door, light up the floor
+lyrics: sun through the screen door, who could ask for more
+lyrics: the coffee's on, the day is long
+lyrics: sun through the screen door, singing me a song
+[section verse2]
+bars: 8
+lyrics: A robin's got a worm to fight
+lyrics: the sprinkler spins around
+lyrics: my sister's in her bathing suit
+lyrics: and the dog's begun to bound
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Nothing's very big today
+lyrics: nothing's very hard
+lyrics: I'm sitting on the front step
+lyrics: with the sunshine in the yard
+[section outro]
+bars: 8

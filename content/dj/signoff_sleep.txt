@@ -1,0 +1,54 @@
+# Last Hope Radio: sleep sign-offs (pilot / style reference)
+@signoff_01
+#: category=signoff_sleep tod=night
+That's it for me tonight.
+My eyes are doing the blurry thing.
+I'm going to grab a few hours of sleep.
+The automation tape will keep you company until morning.
+Lock the door, keep the lights low, and keep listening.
+This is Milo, on one hundred point four.
+
+@signoff_02
+#: category=signoff_sleep tod=night
+Okay. I'm fading fast.
+Static is curled up on the amp, which means it's bedtime.
+The tape will play music until I'm back.
+Don't go anywhere. And don't answer any door tonight.
+Lock up, keep the lights low, and keep listening.
+This is Milo, on one hundred point four.
+
+@signoff_03
+#: category=signoff_sleep tod=night days=3- power=off
+I'm going to close my eyes for a few hours.
+If something happens, I'll hear it. Probably.
+Big Doug is fed and the doors are checked.
+Last Hope Radio doesn't sleep, it just goes on autopilot.
+Rest up, if you can. Tomorrow's another day to get through.
+Goodnight, fellow indoor enthusiasts.
+
+@signoff_04
+#: category=signoff_sleep tod=night weather=rain,storm
+It's still raining, and that's the best lullaby I know.
+So I'm going to let it put me to sleep.
+The tape is loaded and the lights are low.
+If the rain wakes you, just listen to the music.
+I'll be back in the morning. Goodnight, everybody.
+This is Milo, on one hundred point four.
+
+@signoff_05
+#: category=signoff_sleep tod=night
+Last words for tonight.
+You made it through another day. That's no small thing.
+I don't say that enough, so I'm saying it now.
+I'm going to sleep, and the tape takes over.
+Lock the door, keep the lights low, and keep listening.
+Goodnight. This is Milo.
+
+@signoff_06
+#: category=signoff_sleep tod=night power=off
+That's all the fuel I can spare for talking tonight.
+Big Doug needs his rest, and so do I.
+The tape will carry the music a while longer.
+Sleep light. Dream something nice, if you can.
+Lock the door, keep the lights low, and keep listening.
+This is Milo, on one hundred point four.

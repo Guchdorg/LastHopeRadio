@@ -1,0 +1,44 @@
+# tobacco barn breakdown: batch B06
+id: s1344_tobacco_barn_breakdown
+title: Tobacco Barn Breakdown
+artist: a202_slate_creek_boys
+year: 1962
+genre: bluegrass
+mood: upbeat, defiant
+energy: 5
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: work, friends, small_town
+vocal: group
+source: library
+bpm: 164
+style: traditional bluegrass, fast banjo, fiddle, flat-pick guitar, upright bass, high lonesome male harmony, 1960s, blazing and fast
+seed: 60292
+form: intro verse chorus solo verse2 chorus solo chorus chorus outro
+# est 2:56
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hang it in the rafter
+lyrics: Stick it up high
+lyrics: Pickers in the loft now
+lyrics: Fiddle to the sky
+[section chorus]
+bars: 8
+lyrics: Barn breakdown, barn breakdown
+lyrics: Pick it fast, the whole town
+lyrics: Barn breakdown, barn breakdown
+lyrics: Stomp the dust down
+[section solo]
+bars: 32
+[section verse2 < verse]
+lyrics: Cut the stalks and carry
+lyrics: Lantern on the beam
+lyrics: Banjo rolls like thunder
+lyrics: Faster than a dream
+[section outro]
+bars: 4

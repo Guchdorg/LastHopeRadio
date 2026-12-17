@@ -1,0 +1,48 @@
+# four casseroles: batch Q
+id: s0547_four_casseroles
+title: Four Casseroles
+artist: a022_buck_tolliver
+year: 1981
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: any
+season: fall, winter
+phase: any
+themes: humor, small_town, family
+vocal: m
+bpm: 128
+seed: 43831
+source: library
+style: bouncy novelty country, banjo, honky-tonk piano, shuffle drums, cheerful male vocal, playful church-supper humor, 1980s
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: There's a long folding table in the church basement hall
+lyrics: Seven kinds of Jell-O and a ham for us all
+lyrics: Sister Ruth brought a pie and Miss Clara brought two
+lyrics: And I stood in the line with my elbow in my shoe
+[section chorus]
+bars: 16
+lyrics: Four casseroles, four casseroles
+lyrics: Somebody's mama made them every one
+lyrics: Four casseroles, four casseroles
+lyrics: I'll have a little taste of each, then I'm done
+[section verse2]
+bars: 16
+lyrics: Brother Dale says grace and it lasts twenty minutes
+lyrics: The beans are getting cold and so are all the limits
+lyrics: Little Tommy found the rolls and he's hiding in the hall
+lyrics: With a pocket full of butter, he's got no shame at all
+[section bridge]
+bars: 8
+lyrics: Now the tuna one's mysterious, the green one's a surprise
+lyrics: The one with all the crackers brings a tear to my eyes
+lyrics: But I'd eat them all again for a church supper night
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# the clockmaker's weather: batch B13
+id: s1609_the_clockmaker_s_weather
+title: The Clockmaker's Weather
+artist: a027_tin_cathedral
+year: 1975
+genre: classic_rock
+mood: melancholy, tense
+energy: 3
+tod: night
+weather: fog
+season: fall
+phase: any
+themes: memory, night, home
+vocal: group
+source: library
+bpm: 100
+style: 1970s progressive rock, soaring electric guitar, choir keyboard, shifting drums, dramatic male vocal, long mellotron washes, moody
+seed: 41609
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:12
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Fog rolls down the cobbled street
+lyrics: Where the old shop keeps its hours
+lyrics: A thousand ticking hearts inside
+lyrics: Beat out the lives of ours
+[section chorus]
+bars: 8
+lyrics: The clockmaker watches the weather
+lyrics: Winding the wheels of the sky
+lyrics: The clockmaker watches the weather
+lyrics: As the hours go drifting by
+[section verse2 < verse]
+lyrics: He sets the springs by candlelight
+lyrics: And counts the falling rain
+lyrics: Each hand a prayer for somebody
+lyrics: Who won't come round again
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Brass and glass and patient gears
+lyrics: Turn through the silver mist
+lyrics: The minutes slip like water through
+lyrics: The fingers of the wrist
+[section outro]
+bars: 4

@@ -1,0 +1,47 @@
+# a cord of three strands: est 3:02
+id: s0317_a_cord_of_three_strands
+title: A Cord of Three Strands
+artist: a146_jordan_road_singers
+year: 1982
+genre: gospel
+mood: hopeful, peaceful
+energy: 2
+tod: morning, evening
+weather: any
+season: any
+phase: any
+themes: faith, love
+vocal: group
+source: library
+bpm: 84
+style: southern gospel choir, piano, organ, bass, warm mixed choir harmonies, 1980s gospel choir, warm Hammond organ, gentle piano, soft drums, upright bass, rich group harmonies with a powerful lead, uplifting and tender
+seed: 11840
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Two are better than one when the road gets steep
+lyrics: When the night is long and the promise is deep
+lyrics: A hand to hold and a heart to share
+lyrics: A voice that says I'll be there
+[section chorus]
+bars: 8
+lyrics: A cord of three strands is not quickly broken
+lyrics: You and me and the Word that's spoken
+lyrics: A cord of three strands, so strong and so tight
+lyrics: We will hold on through the longest night
+[section verse2 < verse]
+lyrics: When a man and a woman stand up before the Lord
+lyrics: They are weaving a promise that is stronger than a cord
+lyrics: Through the fire and flood, through the dark and the dawn
+lyrics: They are standing together, and carrying on
+[section bridge]
+bars: 4
+lyrics: Hallelujah, hallelujah, bound by love
+lyrics: Sent from heaven up above
+[section intro]
+bars: 4
+[section solo]
+bars: 12
+[section outro]
+bars: 4

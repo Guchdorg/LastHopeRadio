@@ -1,0 +1,32 @@
+# Last Hope Radio: Milo Minute opens (seven o'clock)
+@mm_open_01
+#: category=mm_open days=7-
+It's seven o'clock on Last Hope Radio. Time for the Milo Minute. It will not be a minute.
+
+@mm_open_02
+#: category=mm_open
+Seven o'clock, fellow indoor enthusiasts. This is the Milo Minute, now in its ninth consecutive minute.
+
+@mm_open_03
+#: category=mm_open
+It's seven on one hundred point four. Pull up a chair. This is the Milo Minute. Bring snacks. I have none.
+
+@mm_open_04
+#: category=mm_open
+Seven o'clock. That means the Milo Minute. I'd like to apologize in advance for the word minute.
+
+@mm_open_05
+#: category=mm_open
+Good evening. It's seven o'clock and the Milo Minute begins. Please ignore the clock. The clock has.
+
+@mm_open_06
+#: category=mm_open power=off
+It's seven o'clock in Irvington. Big Doug is humming, Static is yawning, and this is the Milo Minute.
+
+@mm_open_07
+#: category=mm_open phase=months
+Seven o'clock again. Still here, still proud of it. This is the Milo Minute. It's longer than it sounds.
+
+@mm_open_08
+#: category=mm_open phase=months
+Seven o'clock, one hundred point four. A little worn, a little proud. Here's tonight's Milo Minute.

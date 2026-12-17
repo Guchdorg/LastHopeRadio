@@ -1,0 +1,55 @@
+id: s0639_marigolds_by_mail_order
+title: Marigolds by Mail Order
+artist: a126_the_parallel_aunts
+year: 1981
+genre: new_wave
+mood: wry, upbeat
+energy: 4
+tod: any
+weather: any
+season: spring
+phase: any
+themes: love, humor
+vocal: group
+source: library
+bpm: 138
+seed: 60015
+style: quirky new wave, jerky guitar, wobbly keyboards, tight drums, deadpan group vocals with shouted hooks, 1980s, playful and nervous
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 12
+[section verse]
+bars: 12
+lyrics: I circled all the tomatoes
+lyrics: in the glossy catalog
+lyrics: I circled you in my notebook
+lyrics: then I crossed it out
+lyrics: Marigolds by the fence post
+lyrics: a fence post and a dog
+lyrics: And a postcard with your handwriting
+lyrics: I'm reading all about
+[section chorus]
+bars: 12
+lyrics: Mail-order heart, mail-order heart
+lyrics: Everything's a promise when
+lyrics: you're just getting a start
+lyrics: Mail-order heart, mail-order heart
+lyrics: Send away for sunshine
+lyrics: and hope it plays its part
+[section verse2 < verse]
+lyrics: Twelve cents for a packet, thirty for a rose
+lyrics: I'll order every color
+lyrics: and I'll sort them in a drawer
+lyrics: Nobody has told me how a garden really grows
+lyrics: But I'll dig a hole for hope
+lyrics: and wait to see what's in store
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Plant it, plant it, row by row
+lyrics: Water, water, wait and go
+[section outro]
+bars: 12

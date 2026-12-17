@@ -1,0 +1,48 @@
+# anvil cloud: est 2:58
+id: s0372_anvil_cloud
+title: Anvil Cloud
+artist: a031_stonecutter
+year: 1976
+genre: classic_rock
+mood: defiant, upbeat
+energy: 5
+tod: day
+weather: storm
+season: summer
+phase: any
+themes: work, nature, freedom
+vocal: group
+source: library
+bpm: 118
+style: heavy boogie rock, thick guitar riffs, rolling bass, loud drums, gritty male vocal, 1970s, stomping shuffle, barroom swagger
+seed: 37203
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Smithy at the forge stops and wipes his brow
+lyrics: Says the sky's been hammering since half past one
+lyrics: Iron-black bottom with a flat white crown
+lyrics: Shaping up the heavens like they're beating something down
+[section chorus]
+bars: 8
+lyrics: Hear that anvil cloud ringing, strike, strike, strike
+lyrics: Sparks of lightning flying from a hundred miles of night
+lyrics: Hear that anvil cloud ringing, hammer on the plain
+lyrics: Making something out of nothing, something out of rain
+[section verse2 < verse]
+lyrics: Boys in the quarry pull their hats down tight
+lyrics: Foreman blows his whistle and the dynamite's put by
+lyrics: limestone dust is rising as the first wind finds the town
+lyrics: and the rooftops start to rattle like a thousand drums
+[section solo]
+bars: 16
+[section verse3 < verse]
+lyrics: When it's done the gutters gurgle and the ground steams
+lyrics: Every puddle holds a patch of blue like a mended seam
+lyrics: The smithy lifts his hammer and he strikes the red-hot bar
+lyrics: The sky and he are working just as hard as they are
+[section outro]
+bars: 8

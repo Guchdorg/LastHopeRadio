@@ -1,0 +1,44 @@
+# never left your side: batch X
+id: s0832_never_left_your_side
+title: Never Left Your Side
+artist: a032_gideon_flatt
+year: 1983
+genre: classic_rock
+mood: defiant, hopeful
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: friends, small_town
+vocal: m
+bpm: 128
+style: guitar-driven rock, crunchy rhythm guitar, big drums, gritty male vocal, singalong chorus, crunchy guitar rock, big drums, gritty male vocal, singalong chorus, early 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82256
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Years go by, we lose the way
+lyrics: Some friends drift, some friends stay
+lyrics: When I fell, you knew the call
+lyrics: You were the first to catch me, y'all
+[section chorus]
+bars: 8
+lyrics: I never left your side
+lyrics: Through the rain or the tide
+lyrics: Wherever you roam
+lyrics: I'll walk you home
+[section verse2 < verse]
+lyrics: Beat-up car and an empty tank
+lyrics: We shared the road and the loan at the bank
+lyrics: Never a word about who owed
+lyrics: Just a handshake and a rolled-down road
+[section solo]
+bars: 48
+[section outro]
+bars: 4

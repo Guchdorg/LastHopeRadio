@@ -1,0 +1,43 @@
+# static on the dial of my heart: est 2:57
+id: s1376_static_on_the_dial_of_my_heart
+title: Static on the Dial of My Heart
+artist: a188_paper_hymnal
+year: 1992
+genre: alt_rock
+mood: melancholy, wry
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, love, memory
+vocal: group
+source: library
+bpm: 108
+style: fuzzy indie rock, detuned guitars, wandering bass, loose drums, mumbled male vocal, fuzzy indie rock, detuned guitars, wandering bass, loose drums, mumbled male vocal
+seed: 77998
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Turning the knob past the jazz and the news
+lyrics: Looking for something that fits my blues
+lyrics: It's all just static, a soft white hiss
+lyrics: But there's a voice in there, I swear
+[section chorus]
+bars: 8
+lyrics: There's static on the dial of my heart
+lyrics: Every station's tearing me apart
+lyrics: I'll turn the knob till I find you
+lyrics: There's static on the dial, it's true
+[section verse2 < verse]
+lyrics: Cassette's half-eaten, tape's gone thin
+lyrics: But I'm gonna play it again
+lyrics: You said a word I couldn't catch
+lyrics: Through the crackle, through the latch
+[section solo]
+bars: 32
+[section outro]
+bars: 4

@@ -1,0 +1,48 @@
+# streetlight serenade: batch AF tribute acts
+id: s1088_streetlight_serenade
+title: Streetlight Serenade
+artist: a223_rory_whitlock
+year: 1985
+genre: soul_rnb
+mood: tender, melancholy
+energy: 2
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: love, night
+vocal: m
+bpm: 68
+style: mid-1980s sax-led slow ballad, lush warm sax, soft electric piano, brushed drum machine, tender smooth male vocal, 1985
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:18
+source: library
+seed: 7927
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rain on the glass
+lyrics: Streetlight glow
+lyrics: You said goodbye
+lyrics: Soft and slow
+[section chorus]
+bars: 8
+lyrics: Streetlight serenade
+lyrics: Play it just for me
+lyrics: Streetlight serenade
+lyrics: Till the morning's free
+[section verse2 < verse]
+lyrics: Puddles shine
+lyrics: Taxi's gone
+lyrics: Who will sing
+lyrics: When I'm alone
+[section bridge]
+bars: 8
+lyrics: Sax is low
+lyrics: Night is wide
+lyrics: I wait here
+lyrics: By your side
+[section outro]
+bars: 4

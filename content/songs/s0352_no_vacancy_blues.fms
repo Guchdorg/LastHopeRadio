@@ -1,0 +1,51 @@
+# no vacancy blues: batch L
+# est 2:56 (176s, 72 bars)
+id: s0352_no_vacancy_blues
+title: No Vacancy Blues
+artist: a113_roxanne_teal
+year: 1988
+genre: blues
+mood: wry, defiant
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: road, night, humor
+vocal: f
+source: library
+bpm: 98
+style: modern blues rock, fiery electric guitar, organ, solid drums, smoky female vocal, slow strut, late 80s
+seed: 6849
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Drove all night through Bardstown with a spare and a map
+lyrics: Sign says No Vacancy, in a flickering red
+lyrics: Man behind the counter says, I'm sorry, that's that
+lyrics: And I'm gonna sleep in the car, with a blanket on my head
+[section chorus]
+bars: 8
+lyrics: Got the no vacancy blues, got a bag and a pair of shoes
+lyrics: Got a full moon and a full tank and nothing left to lose
+lyrics: Every motel says no, every motel says no
+lyrics: Got the no vacancy blues, and nowhere to go
+[section verse2]
+bars: 8
+lyrics: A church on the corner, but the church is locked up tight
+lyrics: There's a diner with a booth, but the cook's gone home
+lyrics: There's a swing on a house, but the dog's got a bite
+lyrics: So I'm left with the highway and a long-playing poem
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: Morning comes up gently on a field of golden grain
+lyrics: And I'm stiff from the seat belt and I'm hungry as can be
+lyrics: But I'm still alive, and I'm still on my way
+lyrics: And I'm laughing at the blues, and I'm laughing at me
+[section outro]
+bars: 4

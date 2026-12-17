@@ -1,0 +1,48 @@
+# prom date roulette: batch N song
+# est 2:56
+id: s0430_prom_date_roulette
+title: Prom Date Roulette
+artist: a074_crystal_avenue
+year: 1988
+genre: pop80s
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: any
+season: spring
+phase: any
+themes: love, humor, friends
+vocal: group
+source: library
+bpm: 120
+style: glossy 80s dance-pop, pulsing synth bass, shimmering keys, gated drums, bright female lead with layered harmonies, hand claps
+seed: 43022
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 20
+lyrics: I asked the quarterback, he said, maybe in a week
+lyrics: I asked the chemistry kid,
+lyrics: who just stared and couldn't speak
+lyrics: I asked my cousin's friend who lives across the river
+lyrics: and he said yes before I'd finished, and I started to shiver
+[section chorus]
+bars: 8
+lyrics: It's prom date roulette, spin the wheel and see
+lyrics: who'll be waiting at my door with a corsage and a plea
+lyrics: prom date roulette, I'll take whoever's brave
+lyrics: a dance is just a dance, I've got a dress I want to save
+[section verse2]
+bars: 20
+lyrics: He showed up in a tux the color of a lime
+lyrics: and the corsage was a cactus, but I laughed the whole time
+lyrics: we danced to every slow song and a few that were too fast
+lyrics: and I think he's the best date that I've ever had at last
+[section bridge]
+bars: 8
+lyrics: The band plays something old, the punch is turning warm
+lyrics: the gym's a galaxy of paper stars in a storm
+[section outro]
+bars: 4

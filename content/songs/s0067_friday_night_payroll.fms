@@ -1,0 +1,47 @@
+# friday night payroll: est 2:54 (174s)
+id: s0067_friday_night_payroll
+title: Friday Night Payroll
+artist: a103_jack_loomis_and_the_night_shift
+year: 1985
+genre: heartland_rock
+mood: upbeat, wry
+energy: 4
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: work, friends, humor
+vocal: group
+source: library
+bpm: 132
+style: bar-band heartland rock, saxophone, bright guitar, driving drums, rowdy group vocals, handclaps, barroom piano, mid 1980s production
+seed: 4307
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Envelope in the pocket and the jukebox is loud
+lyrics: Lonnie's buying rounds for the whole damn crowd
+lyrics: Carol's dancing in her work boots on the floor
+lyrics: Everybody knows the check is good for one more round
+[section verse2 < verse]
+lyrics: Foreman's at the corner with a sheepish little grin
+lyrics: He's dancing with the secretary, and she's about to win
+lyrics: Pool shark in the corner and a barmaid with a laugh
+lyrics: Friday night is paid for, every hour and a half
+[section chorus]
+bars: 8
+lyrics: It's Friday night payroll, spend it while it's hot
+lyrics: Friday night payroll, give it all we've got
+lyrics: We worked the whole week for a couple of hours
+lyrics: Friday night payroll, and the night is ours
+[section bridge]
+bars: 4
+lyrics: Monday's gonna come, but not tonight
+lyrics: Pour another glass and hold on tight
+[section solo]
+bars: 44
+[section intro]
+bars: 4
+[section outro]
+bars: 4

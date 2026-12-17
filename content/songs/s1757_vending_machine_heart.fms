@@ -1,0 +1,48 @@
+# vending machine heart: batch B16
+id: s1757_vending_machine_heart
+title: Vending Machine Heart
+artist: a200_marta_lindqvist
+year: 1984
+genre: new_wave
+mood: wry, tense
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, love, humor
+vocal: f
+source: library
+bpm: 132
+style: quirky synth new wave, mid 1980s, staccato keyboard, bouncy bass, brisk drums, cool female vocal
+seed: 60622
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:47
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Quarter in the slot and nothing's moving
+lyrics: Hum of the lights at a quarter to three
+lyrics: You press the button, I press the button
+lyrics: Something is stuck and I can't break free
+[section chorus]
+bars: 8
+lyrics: Vending machine heart, no change
+lyrics: Vending machine heart, rearrange
+lyrics: Insert, select, then I wait
+lyrics: Vending machine heart, too late
+[section verse2 < verse]
+lyrics: Buzz of the neon, click of the dial
+lyrics: Candy bars in a perfect row
+lyrics: You put your hand in, I pull it back
+lyrics: Never know what I'll get, I know
+[section solo]
+bars: 36
+[section bridge]
+bars: 8
+lyrics: Press for love, press for more
+lyrics: Press the button, hit the floor
+[section outro]
+bars: 4

@@ -1,0 +1,29 @@
+# velvet rain on the ohio: est 3:20
+id: s1095_velvet_rain_on_the_ohio
+title: Velvet Rain on the Ohio
+artist: a225_denny_z
+year: 1988
+genre: instrumental
+mood: tender, peaceful
+energy: 1
+tod: night
+weather: rain
+season: any
+phase: any
+themes: love, night
+vocal: none
+source: library
+bpm: 68
+style: late 1980s smooth jazz quiet storm ballad, breathy soprano saxophone lead, soft drum machine, electric piano, fretless bass, no vocals
+seed: 25951
+form: intro theme theme2 bridge theme outro
+
+[section intro]
+bars: 4
+[section theme]
+bars: 12
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

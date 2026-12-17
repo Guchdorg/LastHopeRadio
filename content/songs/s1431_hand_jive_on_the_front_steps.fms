@@ -1,0 +1,50 @@
+# hand jive on the front steps: batch B08
+id: s1431_hand_jive_on_the_front_steps
+title: Hand Jive on the Front Steps
+artist: a184_the_honeywell_sisters
+year: 1968
+genre: soul_rnb
+mood: upbeat, hopeful
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: friends, small_town, humor
+vocal: group
+source: library
+bpm: 120
+style: 1960s girl-group soul, tambourine, handclaps, bright horns, sweet female harmonies, late 1960s, bouncy and bright
+seed: 92523
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:56
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Sunday dress and ribbons
+lyrics: Sitting in a row
+lyrics: Clapping out a rhythm
+lyrics: Everybody on the block knows
+[section chorus]
+bars: 8
+lyrics: Hand jive on the front steps
+lyrics: Clap, clap, snap, and sway
+lyrics: Hand jive on the front steps
+lyrics: Bring your friends along
+[section verse2 < verse]
+lyrics: Boys across the street
+lyrics: Pretend they never see
+lyrics: Whistling like they don't care
+lyrics: Looking for you and me
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Slap your knees and laugh out loud
+lyrics: Sing it to the sky
+lyrics: Summer's short and sweet
+lyrics: And we're all passing by
+[section outro]
+bars: 8

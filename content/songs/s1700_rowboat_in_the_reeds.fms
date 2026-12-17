@@ -1,0 +1,50 @@
+# rowboat in the reeds: batch B15
+id: s1700_rowboat_in_the_reeds
+title: Rowboat in the Reeds
+artist: a044_evening_harbor
+year: 1978
+genre: soft_rock
+mood: peaceful, tender
+energy: 2
+tod: morning
+weather: fog
+season: fall
+phase: any
+themes: river, nature
+vocal: group
+bpm: 84
+style: mellow 1970s soft rock, acoustic guitar, light electric piano, gentle harmonies, calm group vocal
+seed: 51900
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mist is lifting off the lake
+lyrics: A heron stands on one leg
+lyrics: Rowboat in the reeds awake
+lyrics: With a coffee can and a peg
+[section chorus]
+bars: 8
+lyrics: Rowboat in the reeds
+lyrics: Rocking soft and slow
+lyrics: Rowboat in the reeds
+lyrics: Where the quiet people go
+[section verse2 < verse]
+lyrics: Dad's old hat is on the seat
+lyrics: A line is in the water
+lyrics: Nothing here is incomplete
+lyrics: Not the son nor the daughter
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Row, row, row away
+lyrics: Past the lily pads
+lyrics: Row, row, row away
+lyrics: Where the morning's had
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# tin roof thunder: batch AA
+id: s0971_tin_roof_thunder
+title: Tin Roof Thunder
+artist: a188_paper_hymnal
+year: 1993
+genre: alt_rock
+mood: tense, wry
+energy: 4
+tod: night
+weather: storm
+season: summer
+phase: any
+themes: rain, night, home
+vocal: group
+bpm: 114
+style: lo-fi 1990s indie rock, detuned guitars, loose drums, mumbled male vocal, thunder dynamics
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:56
+source: library
+seed: 82395
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Tin roof thunder, the whole house hums
+lyrics: A bucket in the hallway where the water comes
+lyrics: Dog under the table with a shaky tail
+lyrics: Lights go out, the porch light fails
+[section chorus]
+bars: 8
+lyrics: Tin roof thunder, tin roof thunder
+lyrics: We sit in the dark and wonder
+lyrics: Count the seconds, hold on tight
+lyrics: Tin roof thunder, all night
+[section verse2 < verse]
+lyrics: Neighbor knocks with a flashlight beam
+lyrics: Says come over, we've got a cream
+lyrics: Pie in the oven and a gas stove flame
+lyrics: Nobody's alone, we're all the same
+[section solo]
+bars: 36
+[section outro]
+bars: 4

@@ -1,0 +1,57 @@
+id: s0645_come_back_before_the_blossoms_go
+title: Come Back Before the Blossoms Go
+artist: a086_deacon_rhodes
+year: 1962
+genre: soul_rnb
+mood: tender, melancholy
+energy: 3
+tod: evening
+weather: any
+season: spring
+phase: any
+themes: love, loss, hope
+vocal: m
+source: library
+bpm: 90
+seed: 60021
+meter: 3
+style: early 1960s soul, 6/8 saxophone, doo-wop backing vocals, simple drums, plaintive male lead vocal, slow and pleading
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:04
+
+[section intro]
+bars: 12
+[section verse]
+bars: 12
+lyrics: The pear tree's in its petals
+lyrics: and you're nowhere to be found
+lyrics: I set a place beside me
+lyrics: and I let the supper cool
+lyrics: Your coat is on the hallway hook
+lyrics: I walk around and round
+lyrics: Forgive me for the foolish
+lyrics: things I said like a fool
+[section chorus]
+bars: 8
+lyrics: Come back before the blossoms go
+lyrics: Come back, baby, take it slow
+lyrics: Oh, come back before the blossoms go
+lyrics: There's a whole new
+lyrics: spring I want you to know
+[section verse2 < verse]
+lyrics: I've been mending up the gate
+lyrics: and I've painted the front door
+lyrics: I put the radio on low
+lyrics: in case you're walking by
+lyrics: I don't ask for much, just one more
+lyrics: Chance beneath this April sky
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Petals on the ground
+lyrics: my love, falling one by one
+lyrics: If you don't come soon
+lyrics: the whole tree will be done
+[section outro]
+bars: 12

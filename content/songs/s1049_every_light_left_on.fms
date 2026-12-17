@@ -1,0 +1,48 @@
+# every light left on: batch AD love ballads
+id: s1049_every_light_left_on
+title: Every Light Left On
+artist: a216_wade_ellison
+year: 1990
+genre: soul_rnb
+mood: tender, hopeful
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, home
+vocal: m
+bpm: 70
+style: early 1980s smooth piano ballad, warm tender male vocal, soft strings, gentle electric piano, slow and sincere, early 1990s, a fuller string arrangement
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:12
+source: library
+seed: 41015
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I walked into the house tonight
+lyrics: And every lamp was lit
+lyrics: You'd said you'd stay up late for me
+lyrics: And you did, just like you said
+[section chorus]
+bars: 8
+lyrics: Every light left on for me
+lyrics: Every light you left on
+lyrics: You never said a word, my love
+lyrics: But I know where I belong
+[section verse2 < verse]
+lyrics: I'll set my keys down by the door
+lyrics: I'll take your hand in mine
+lyrics: There's nothing I could ever say
+lyrics: That's better than this time
+[section bridge]
+bars: 8
+lyrics: The years go by like passing cars
+lyrics: Their headlights on the wall
+lyrics: But you're the one who stays awake
+lyrics: For me, through it all
+[section outro]
+bars: 4

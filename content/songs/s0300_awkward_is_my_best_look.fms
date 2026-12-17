@@ -1,0 +1,47 @@
+# awkward is my best look: est 3:00
+id: s0300_awkward_is_my_best_look
+title: Awkward Is My Best Look
+artist: a090_nora_pike
+year: 1991
+genre: alt_rock
+mood: wry, upbeat
+energy: 4
+tod: any
+weather: any
+season: any
+phase: any
+themes: love, humor
+vocal: f
+source: library
+bpm: 128
+style: lo-fi alternative, distorted guitar, minimal drums, raw cracked female vocal, early 1990s alt rock, fuzzy distorted guitars, loose punchy drums, loud bass, dry sardonic female vocal, quiet verses and loud chorus
+seed: 11211
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: I spilled my soda down your sleeve in the very first minute
+lyrics: Then I tripped on the curb with my whole day in it
+lyrics: You said it's no big deal, you said it's no mess
+lyrics: I said that's the nicest thing I've heard, I confess
+[section chorus]
+bars: 8
+lyrics: Awkward is my best look
+lyrics: Wear it like a dog-eared book
+lyrics: Awkward is my best look
+lyrics: And you're still here, so take a look
+[section verse2 < verse]
+lyrics: I told a joke that nobody got, including me
+lyrics: You laughed anyway, and I laughed at a tree
+lyrics: We walked around the block four times just to stall
+lyrics: I said I had a great time, which was all
+[section bridge]
+bars: 8
+lyrics: I'm not smooth, I'm not slick
+lyrics: But you stayed through the whole trick
+[section intro]
+bars: 8
+[section solo]
+bars: 32
+[section outro]
+bars: 8

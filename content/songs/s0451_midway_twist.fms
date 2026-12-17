@@ -1,0 +1,31 @@
+# midway twist: batch N song
+# est 3:12
+id: s0451_midway_twist
+title: Midway Twist
+artist: a142_the_reverb_rangers
+year: 1964
+genre: instrumental
+mood: upbeat, wry
+energy: 5
+tod: night, evening
+weather: any
+season: summer
+phase: any
+themes: humor, freedom, night
+vocal: none
+source: library
+bpm: 150
+style: early 60s surf instrumental, twangy reverb-drenched electric guitar, driving tom-heavy drums, rolling bass, honky saxophone, carnival midway energy, no vocals
+seed: 45143
+form: intro theme theme2 solo theme theme2 outro
+
+[section intro]
+bars: 4
+[section theme]
+bars: 24
+[section theme2]
+bars: 24
+[section solo]
+bars: 16
+[section outro]
+bars: 4

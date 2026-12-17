@@ -1,0 +1,44 @@
+# slow dance beside the paint cans: batch B12
+id: s1578_slow_dance_beside_the_paint_cans
+title: Slow Dance Beside the Paint Cans
+artist: a049_silver_lake_drive
+year: 1985
+genre: soft_rock
+mood: tender, wry
+energy: 2
+tod: evening
+weather: any
+season: summer
+phase: any
+themes: love, small_town, humor
+vocal: group
+source: library
+bpm: 96
+style: easy rock, shimmering electric guitar, synthesizer pad, soft drums, smooth male vocal, mid-1980s, dreamy
+seed: 96320
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:50
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Radio hummed in the paint department
+lyrics: You were holding a bag of nails
+lyrics: I asked if you knew how to dance
+lyrics: You said not here, then you did
+[section chorus]
+bars: 8
+lyrics: Slow dance beside the paint cans
+lyrics: Between the hammers and the tile
+lyrics: Nobody saw, nobody cared
+lyrics: Slow dance, and the store was ours
+[section verse2 < verse]
+lyrics: The manager coughed by the garden hose
+lyrics: We laughed behind a stack of paint
+lyrics: You bought the nails and I bought the song
+lyrics: And we walked out in the dark
+[section solo]
+bars: 20
+[section outro]
+bars: 4

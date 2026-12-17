@@ -1,0 +1,94 @@
+# Last Hope Radio: roof reports (pilot / style reference)
+@roof_quiet_01
+#: category=roof_report tod=morning,day
+Roof report. I went up the ladder with the binoculars.
+The main street is quiet. A few of them near the gas station.
+Slow walkers, not in a hurry.
+No smoke anywhere today. That's good. Smoke means trouble.
+
+@roof_smoke_01
+#: category=roof_report tod=day,evening
+Roof report, and I'm back down already.
+My knees are not happy.
+There's a thin line of smoke far out past the water tower.
+Could be a chimney.
+Could be a campfire.
+Could be trouble.
+I'm not going to guess.
+I'm going to keep the curtains shut.
+If that's you out there, please keep the fire small.
+
+@roof_rain_01
+#: category=roof_report weather=rain
+Roof report, in the rain, which I do not recommend.
+Everything is gray and shiny.
+The street looks like a river.
+They're out there,
+but they're slow and bunched up near the hardware store.
+They don't seem to mind the wet.
+I mind it very much.
+I'm going back inside before my binoculars fog up.
+
+@roof_birds_01
+#: category=roof_report tod=morning
+Roof report.
+Good news, for once.
+A whole line of birds is sitting on the power wires.
+They look like notes on a sheet of music.
+Nothing else is moving on the main street.
+I stayed up there longer than I needed to,
+just to watch them.
+
+@roof_night_01
+#: category=roof_report tod=evening,night days=3-
+Evening roof report.
+The sky is gorgeous, I'll say that.
+Orange at the bottom, purple at the top, one bright planet.
+The street below is dark.
+No lights anywhere but mine.
+I put a little shade on my window so the light stays low.
+You do the same.
+Last Hope Radio says keep it quiet.
+
+@roof_crowd_01
+#: category=roof_report
+Roof report.
+Not a good one, I'm afraid.
+There's a big crowd shuffling slowly down the main road.
+Maybe thirty, maybe more.
+They're all heading the same way.
+I held very still and counted until they passed the corner.
+If you're out there, stay inside until it's clear.
+Please.
+
+@roof_snow_01
+#: category=roof_report weather=snow
+Roof report, and everything is white.
+Every car on the street is a soft little hill.
+I can see footprints in the snow,
+but none of them are fresh.
+That's actually a relief.
+Fresh prints would worry me.
+The ladder rungs are slippery, so I came down slowly.
+
+@roof_fog_01
+#: category=roof_report weather=fog
+Roof report, if you can call it that.
+I climbed up there and saw nothing but fog.
+I could hear something moving down on the street, though.
+Slow, dragging steps, and then nothing.
+I held my breath.
+That's the news desk for today.
+Sorry.
+I'll do better when it clears.
+
+@roof_helpful_01
+#: category=roof_report tod=day phase=weeks,months days=3-
+Roof report.
+The news desk has a small win today.
+The pharmacy window across the street is still unbroken.
+No one's been in or out, and I can see shelves inside.
+I'm not saying go there.
+I'm saying that's good to know.
+Last Hope Radio, your source for things I can only see from
+a ladder.

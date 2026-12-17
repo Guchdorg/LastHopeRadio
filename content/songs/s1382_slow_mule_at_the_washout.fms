@@ -1,0 +1,43 @@
+# slow mule at the washout: est 3:34
+id: s1382_slow_mule_at_the_washout
+title: Slow Mule at the Washout
+artist: a196_pearl_ann_sutter
+year: 1966
+genre: blues
+mood: melancholy, wry
+energy: 2
+tod: night
+weather: rain
+season: spring
+phase: any
+themes: river, nature, work
+vocal: f
+source: library
+bpm: 76
+style: Chicago electric blues, harmonica, shuffling drums, walking bass, big female blues belter, Chicago electric blues, harmonica, shuffling drums, walking bass, big female vocal, 1960s
+seed: 20683
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Water's up over the county road
+lyrics: Mule won't cross it, and I won't goad
+lyrics: Thunder's rolling and the stars are gone
+lyrics: I'm stuck all night, and the night is long
+[section chorus]
+bars: 8
+lyrics: Slow mule at the washout
+lyrics: Thinks he knows the way
+lyrics: Slow mule at the washout
+lyrics: Gonna be here till the day
+[section verse2 < verse]
+lyrics: I tried to push him, I tried to plead
+lyrics: He just stands there and does his deed
+lyrics: You can't tell a mule what a river means
+lyrics: He's got a mind, and it's pure routine
+[section solo]
+bars: 20
+[section outro]
+bars: 4

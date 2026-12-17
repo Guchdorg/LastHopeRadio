@@ -1,0 +1,50 @@
+# seven thumbtacks: batch B05
+id: s1284_seven_thumbtacks
+title: Seven Thumbtacks
+artist: a177_fern_hollis
+year: 1992
+genre: folk
+mood: melancholy, tender
+energy: 1
+tod: night
+weather: rain
+season: winter
+phase: any
+themes: memory, loss, home
+vocal: f
+source: library
+bpm: 68
+style: intimate indie folk, soft fingerpicked acoustic guitar, cello, breathy female vocal, quiet bedroom production, hushed and close
+seed: 70566
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:31
+
+[section verse]
+bars: 8
+lyrics: Seven thumbtacks in the wall
+lyrics: Where your photographs used to hang
+lyrics: One for every corner and the middle
+lyrics: Little holes the pictures left
+[section chorus]
+bars: 8
+lyrics: Seven thumbtacks, seven holes
+lyrics: Seven small rooms of the past
+lyrics: Seven thumbtacks, seven holes
+lyrics: Some things are made to last
+[section verse2 < verse]
+lyrics: I painted over every mark
+lyrics: But the plaster remembers still
+lyrics: Light comes through the winter window
+lyrics: Falling just where we sat, until
+[section bridge]
+bars: 8
+lyrics: Now I hang a calendar there
+lyrics: Marked with nothing but the rain
+lyrics: And the thumbtacks hold the quiet
+lyrics: Just like they held you, again
+[section intro]
+bars: 4
+[section solo]
+bars: 4
+[section outro]
+bars: 4

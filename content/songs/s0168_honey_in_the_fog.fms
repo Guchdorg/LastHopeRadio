@@ -1,0 +1,47 @@
+# honey in the fog: est 3:04
+id: s0168_honey_in_the_fog
+title: Honey in the Fog
+artist: a094_pale_antenna
+year: 1990
+genre: alt_rock
+mood: peaceful, tender
+energy: 2
+tod: morning
+weather: fog
+season: fall
+phase: any
+themes: nature, love, rain
+vocal: group
+source: library
+bpm: 78
+style: 1990 dreamy alternative rock, shimmering chorus guitars, soft slow drums, whispery female and male vocals in harmony, hazy and floating
+seed: 16824
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: The fields are wrapped in cotton and the barn is gone
+lyrics: we walk down the fence line like we're walking on
+lyrics: your breath makes a little cloud and mine makes two
+lyrics: and the morning's soft and slow like it's waiting for you
+[section verse2 < verse]
+lyrics: Cows are standing silent like they're made of stone
+lyrics: a crow calls out once, then we're all alone
+lyrics: the gate's got a drop of dew on every bar
+lyrics: and the sun is just a coin, but it's not that far
+[section chorus]
+bars: 8
+lyrics: Honey in the fog, honey in the air
+lyrics: everything is golden and I don't know where
+lyrics: honey in the fog, slow it down
+lyrics: I could lose my way and still be found
+[section bridge]
+bars: 8
+lyrics: Ooh, whisper low
+lyrics: ooh, nowhere to go
+lyrics: the world's a little blurry
+lyrics: and I'm in no hurry
+[section outro]
+bars: 4

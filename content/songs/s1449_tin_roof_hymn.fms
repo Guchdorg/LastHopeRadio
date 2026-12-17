@@ -1,0 +1,48 @@
+# tin roof hymn: batch B09
+id: s1449_tin_roof_hymn
+title: Tin Roof Hymn
+artist: a059_dell_and_josie_pardue
+year: 1976
+genre: folk
+mood: peaceful, tender
+energy: 2
+tod: night
+weather: rain
+season: spring
+phase: any
+themes: home, rain, love
+vocal: duet
+source: library
+bpm: 80
+style: folk duet, acoustic guitar, mandolin, upright bass, warm close harmonies, 1970s, gentle waltz
+seed: 55785
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 4
+lyrics: Rain on the tin roof counting
+lyrics: Every little drop we owe
+lyrics: I draw the quilt up to your shoulder
+lyrics: And we let the evening go
+[section chorus]
+bars: 4
+lyrics: Tin roof hymn, tin roof hymn
+lyrics: Sing me soft and sing me slow
+lyrics: Tin roof hymn, tin roof hymn
+lyrics: Shelter's all I need to know
+[section verse2 < verse]
+lyrics: Kettle ticking on the burner
+lyrics: Moths against the window screen
+lyrics: Everything we ever needed
+lyrics: Is a few feet from the dream
+[section solo]
+bars: 28
+[section bridge]
+bars: 4
+lyrics: Let it rain a thousand years
+lyrics: We'll be here, we'll be here
+[section outro]
+bars: 4

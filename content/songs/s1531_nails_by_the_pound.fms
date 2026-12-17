@@ -1,0 +1,50 @@
+# nails by the pound: batch B11
+id: s1531_nails_by_the_pound
+title: Nails by the Pound
+artist: a059_dell_and_josie_pardue
+year: 1978
+genre: folk
+mood: tender, hopeful
+energy: 2
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: work, love, small_town
+vocal: duet
+bpm: 88
+style: gentle folk duet, fingerpicked acoustic guitar, mandolin, upright bass, close male and female harmony, 1970s
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:55
+source: library
+seed: 71903
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: He weighs them out on a brass scale
+lyrics: Nails by the pound in a paper sack
+lyrics: Josie rings up in a leather apron
+lyrics: Says come again, and he comes right back
+[section chorus]
+bars: 8
+lyrics: Nails by the pound, hinges by the pair
+lyrics: A little love in the sawdust air
+lyrics: Hammer and a ledger and a front-door bell
+lyrics: Everything we built we built it well
+[section verse2 < verse]
+lyrics: Rain on the awning, farmer in the aisle
+lyrics: Wants a gate latch, stays a while
+lyrics: Josie's got a story and Dell has two
+lyrics: Nobody leaves with just what they knew
+[section bridge]
+bars: 8
+lyrics: Someday the shelves will be bare and swept
+lyrics: The sign turned over, the lamp unkept
+lyrics: But the nail where a picture hangs
+lyrics: Holds a little of us, and it stands
+[section solo]
+bars: 8
+[section outro]
+bars: 4

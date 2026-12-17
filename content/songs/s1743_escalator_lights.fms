@@ -1,0 +1,48 @@
+# escalator lights: batch B16
+id: s1743_escalator_lights
+title: Escalator Lights
+artist: a069_glass_metro
+year: 1985
+genre: pop80s
+mood: tense, wry
+energy: 4
+tod: night
+weather: any
+season: fall
+phase: any
+themes: night, love, small_town
+vocal: m
+source: library
+bpm: 118
+style: new-romantic synth-pop, mid 1980s, cold synthesizers, arpeggios, electronic drums, smooth male vocal
+seed: 85955
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:51
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Closing bell and the floors go dark
+lyrics: Mannequins stand in their coats
+lyrics: You're riding up in a blur of chrome
+lyrics: Reflections drift like ghosts
+[section chorus]
+bars: 8
+lyrics: Escalator lights, going up
+lyrics: Escalator lights, going down
+lyrics: Turn me round in the glass tonight
+lyrics: Escalator lights, chasing you
+[section verse2 < verse]
+lyrics: Perfume counter, silver case
+lyrics: Footsteps echo on the tile
+lyrics: I see you wave from the floor above
+lyrics: Neon blinking, I smile
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Meet me by the revolving door
+lyrics: Where the city sleeps no more
+[section outro]
+bars: 4

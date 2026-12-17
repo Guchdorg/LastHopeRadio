@@ -1,0 +1,30 @@
+# Last Hope Radio: automation tape IDs (overnight)
+@auto_01
+#: category=automation_id days=3-
+Milo's asleep. This is the tape.
+You're listening to Last Hope Radio, one hundred point four.
+
+@auto_02
+#: category=automation_id days=3-
+This is the overnight tape on Last Hope Radio.
+Milo will be back in the morning. Sleep tight.
+
+@auto_03
+#: category=automation_id days=3-
+Last Hope Radio, one hundred point four.
+The DJ is asleep. The records keep playing.
+
+@auto_04
+#: category=automation_id days=3-
+You're hearing the automation tape.
+Milo's resting. Last Hope Radio will carry on.
+
+@auto_05
+#: category=automation_id
+One hundred point four. The night tape is rolling.
+Milo will be back with you at sunrise.
+
+@auto_06
+#: category=automation_id
+This is a recording. Milo is asleep.
+Lock the door, keep the lights low, and keep listening.

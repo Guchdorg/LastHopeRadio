@@ -1,0 +1,48 @@
+# meet me at the last reel: batch AD love ballads
+id: s1063_meet_me_at_the_last_reel
+title: Meet Me at the Last Reel
+artist: a085_lamar_and_denise_pryor
+year: 1985
+genre: soul_rnb
+mood: tender, melancholy
+energy: 2
+tod: night
+weather: rain
+season: any
+phase: any
+themes: love, memory
+vocal: duet
+bpm: 68
+style: mid-1980s movie-soundtrack duet ballad, warm electric piano, soft strings, slow drums, male and female vocals trading verses and joining in the chorus
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:18
+source: library
+seed: 45012
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The theater's dark, the film's near done
+lyrics: I'm sitting here alone
+lyrics: I saved the seat beside me
+lyrics: For you, though you were gone
+[section chorus]
+bars: 8
+lyrics: Meet me at the last reel
+lyrics: Before the lights come on
+lyrics: Meet me at the last reel
+lyrics: Before the credits are gone
+[section verse2 < verse]
+lyrics: I'm walking down the aisle now
+lyrics: My coat is wet with rain
+lyrics: I couldn't leave the story
+lyrics: Without you in the end
+[section bridge]
+bars: 8
+lyrics: You came
+lyrics: I did
+lyrics: Don't go
+lyrics: I won't, I won't
+[section outro]
+bars: 4

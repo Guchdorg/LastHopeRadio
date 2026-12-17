@@ -1,0 +1,50 @@
+# piano in a pawn shop window: batch B08
+id: s1404_piano_in_a_pawn_shop_window
+title: Piano in a Pawn Shop Window
+artist: a041_marcus_kane_band
+year: 1986
+genre: classic_rock
+mood: melancholy, defiant
+energy: 4
+tod: evening, night
+weather: rain
+season: fall
+phase: any
+themes: memory, loss, small_town
+vocal: m
+source: library
+bpm: 118
+style: gritty rock and roll, saxophone, driving guitars, bar-room piano, hoarse male vocal, mid 1980s, rolling and wistful
+seed: 6270
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:59
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Saw it sitting through the glass
+lyrics: Keys the color of old teeth
+lyrics: Someone's Sunday hymns are in there
+lyrics: Someone's dance is underneath
+[section chorus]
+bars: 8
+lyrics: Piano in a pawn shop window
+lyrics: Who sold you for the rent
+lyrics: Piano in a pawn shop window
+lyrics: Where did all the music go
+[section verse2 < verse]
+lyrics: Tag says forty dollars
+lyrics: Missing two black keys
+lyrics: I played a chord with my knuckle
+lyrics: And the room fell to its knees
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Maybe I'll come back Friday
+lyrics: When the paycheck clears my name
+lyrics: Take it home and feed it ballads
+lyrics: Tune it up and play again
+[section outro]
+bars: 8

@@ -1,0 +1,50 @@
+# sleepwalker's parade: est 3:00 (180s)
+id: s0507_sleepwalker_s_parade
+title: Sleepwalker's Parade
+artist: a028_velvet_hammer_union
+year: 1973
+genre: classic_rock
+mood: wry, tense
+energy: 4
+tod: night
+weather: any
+season: summer
+phase: any
+themes: night, humor, small_town
+vocal: group
+source: library
+bpm: 112
+style: psychedelic hard rock, wah guitar, swirling organ, heavy drums, group vocals with shouted harmonies, trippy and heavy, 1970s
+seed: 49909
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mister Calloway got up at a quarter to three
+lyrics: In his bathrobe and his boots, humming something to the tree
+lyrics: Walked down Main Street with a trombone he can't play
+lyrics: And he led the whole block to the bridge by the bay
+[section chorus]
+bars: 8
+lyrics: Sleepwalker's parade, marching in a line
+lyrics: Nobody's awake and everybody's fine
+lyrics: Sleepwalker's parade, down the middle of the street
+lyrics: With a drum made of pillows and a cat on its feet
+[section verse2]
+bars: 8
+lyrics: Little Sally Barnes in her nightgown and her crown
+lyrics: Waving at the mailbox like the mayor of the town
+lyrics: The baker came out in a coat of flour and foam
+lyrics: And the whole thing marched on, never once looking home
+[section solo]
+bars: 28
+[section verse3]
+bars: 8
+lyrics: At dawn they all woke up in the middle of the square
+lyrics: With a trombone, a mailbox, and a fire hat to spare
+lyrics: Nobody said nothing, they just wandered back to bed
+lyrics: The milkman swears it's true, and that's all he said
+[section outro]
+bars: 4

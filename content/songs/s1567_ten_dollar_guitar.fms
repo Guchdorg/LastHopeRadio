@@ -1,0 +1,48 @@
+# ten dollar guitar: batch B12
+id: s1567_ten_dollar_guitar
+title: Ten Dollar Guitar
+artist: a032_gideon_flatt
+year: 1983
+genre: classic_rock
+mood: hopeful, defiant
+energy: 4
+tod: day
+weather: any
+season: spring
+phase: any
+themes: freedom, memory, hope
+vocal: m
+source: library
+bpm: 124
+style: guitar-driven rock, crunchy rhythm guitar, big drums, gritty male vocal, early 1980s, anthemic
+seed: 9211
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:50
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pawn shop window, a guitar for ten
+lyrics: Missing a string and a strap
+lyrics: I counted my quarters on the counter
+lyrics: Walked out with the crooked neck
+[section chorus]
+bars: 8
+lyrics: Ten dollar guitar, one more try
+lyrics: Ten dollar guitar, make it cry
+lyrics: Won't hold a tune and it won't hold still
+lyrics: Ten dollar guitar, it's mine
+[section verse2 < verse]
+lyrics: I learned three chords in my room that week
+lyrics: Mama knocked and said turn it down
+lyrics: By Friday night the whole street knew
+lyrics: What I wanted to be
+[section bridge]
+bars: 8
+lyrics: Some day they'll ask where it all began
+lyrics: I'll say a pawn shop window
+[section solo]
+bars: 32
+[section outro]
+bars: 4

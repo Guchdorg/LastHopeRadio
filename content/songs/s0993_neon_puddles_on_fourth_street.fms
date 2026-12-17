@@ -1,0 +1,50 @@
+# neon puddles on fourth street: batch AB
+id: s0993_neon_puddles_on_fourth_street
+title: Neon Puddles on Fourth Street
+artist: a163_dennis_hollister
+year: 1980
+genre: classic_rock
+mood: melancholy, tender
+energy: 3
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: rain, night
+vocal: m
+bpm: 104
+style: 1970s arena rock, layered guitars, soaring male tenor, rolling piano, big chorus, 1970s arena rock, layered guitars, rolling piano, soaring male tenor, moody city atmosphere, slow build
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+source: library
+seed: 82417
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Taxi lights in the window glass
+lyrics: Streetcar rattles and wheezes past
+lyrics: Red and blue on the wet black road
+lyrics: Every sign is a story told
+[section chorus]
+bars: 8
+lyrics: Neon puddles on Fourth Street
+lyrics: Walking home with weary feet
+lyrics: Neon puddles on Fourth Street
+lyrics: Where the city and the rain meet
+[section verse2 < verse]
+lyrics: Pawnshop window, a saxophone
+lyrics: Somebody's singing there alone
+lyrics: I turn my collar to the night
+lyrics: Counting every flickering light
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Maybe I'll stay until it clears
+lyrics: Maybe I'll stay a few more years
+lyrics: There's a room above the corner store
+lyrics: And a song behind every door
+[section outro]
+bars: 4

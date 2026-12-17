@@ -1,0 +1,51 @@
+# counting boxcars: batch D song
+# est 3:05
+id: s0116_counting_boxcars
+title: Counting Boxcars
+artist: a061_amos_tenney
+year: 1963
+genre: folk
+mood: melancholy, tender
+energy: 1
+tod: night
+weather: any
+season: any
+phase: any
+themes: home, loss, night
+vocal: m
+source: library
+bpm: 62
+style: early folk ballad, solo acoustic guitar, deep grainy male voice, sparse and quiet, intimate close-mic recording, 1960s
+seed: 4108
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 2
+[section verse]
+bars: 8
+lyrics: The crossing bells are ringing down the line,
+lyrics: the gate comes down across the empty road
+lyrics: I sit here in the pickup with the engine turned off
+lyrics: and I hear her coming, heavy with her load
+lyrics: there's a hobo on the flatcar with his hat over his eyes
+lyrics: and he lifts one hand to no one as he goes
+[section chorus]
+bars: 8
+lyrics: Counting boxcars, counting boxcars,
+lyrics: one more and I'll be done
+lyrics: a hundred cars of other people's cargo
+lyrics: counting boxcars till you come
+[section verse2]
+bars: 8
+lyrics: You went out on a freight one August morning,
+lyrics: said you'd write when you got where you were going
+lyrics: I've been down here every night since the leaves turned
+lyrics: with a pocketful of nickels and a knowing
+lyrics: that the rails don't ever lie
+lyrics: they just carry what they carry, and they leave
+[section bridge]
+bars: 4
+lyrics: The last car has a number I can't read
+lyrics: and the dark closes up behind it, like a seam
+[section outro]
+bars: 2

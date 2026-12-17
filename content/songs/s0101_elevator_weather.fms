@@ -1,0 +1,51 @@
+# elevator weather: batch C song
+id: s0101_elevator_weather
+title: Elevator Weather
+artist: a125_vera_lux
+year: 1983
+genre: new_wave
+mood: wry, tense
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: humor, work
+vocal: f
+source: library
+bpm: 116
+style: stylish new wave, pulsing synthesizer bass, crisp drum machine, staccato clean guitar, cool detached female vocal, 1983 art-pop polish
+seed: 10101
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:45
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Floor eleven, floor twelve
+lyrics: nobody says a word
+lyrics: we all look at the numbers climb
+lyrics: and pretend we haven't heard
+[section chorus]
+bars: 8
+lyrics: Elevator weather, polite and thin
+lyrics: elevator weather, the doors close in
+lyrics: we talk about the rain that isn't here
+lyrics: elevator weather, nothing's very clear
+[section verse2]
+bars: 8
+lyrics: A man in gray is checking his watch
+lyrics: a girl is chewing gum
+lyrics: we're all in the box together
+lyrics: each wishing to be elsewhere
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Ding, the light says ten
+lyrics: ding, it says it again
+lyrics: ding, we go down together
+lyrics: ding, and we're out again
+[section outro]
+bars: 8

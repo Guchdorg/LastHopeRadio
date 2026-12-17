@@ -1,0 +1,43 @@
+# sweet potato pie philosophy: est 2:45
+id: s1388_sweet_potato_pie_philosophy
+title: Sweet Potato Pie Philosophy
+artist: a183_clarence_dupree
+year: 1968
+genre: soul_rnb
+mood: upbeat, tender
+energy: 4
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: family, home, humor
+vocal: m
+source: library
+bpm: 116
+style: 1960s Memphis soul, punchy horn section, tight bass, organ, passionate male tenor, live-in-the-room feel, 1960s Memphis soul, punchy horn section, tight bass, organ, passionate male vocal
+seed: 89991
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Grandma said, "Son, let me tell you true"
+lyrics: "Everything good is in a pie, and a few"
+lyrics: Sugar and spice and a flaky crust
+lyrics: In a hungry world, that's a lot to trust
+[section chorus]
+bars: 8
+lyrics: Sweet potato pie philosophy
+lyrics: Warm and golden, easy, free
+lyrics: Take a bite, forget your woes
+lyrics: That's the way the whole thing goes
+[section verse2 < verse]
+lyrics: Cousins crowd in the kitchen door
+lyrics: Aunt Dee's cutting up slices more
+lyrics: Everybody's talking, nobody's rude
+lyrics: It's a family built on pie and good food
+[section solo]
+bars: 32
+[section outro]
+bars: 4

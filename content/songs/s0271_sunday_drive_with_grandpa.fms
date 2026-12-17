@@ -1,0 +1,31 @@
+# sunday drive with grandpa: est 2:54
+id: s0271_sunday_drive_with_grandpa
+title: Sunday Drive With Grandpa
+artist: a140_glen_ames_ensemble
+year: 1971
+genre: instrumental
+mood: peaceful, upbeat
+energy: 2
+tod: day
+weather: any
+season: summer
+phase: any
+themes: family, road
+vocal: none
+bpm: 110
+seed: 36001
+source: library
+style: easy-listening instrumental, vibraphone, soft guitar, upright bass, light brushed drums, mellow 1970s lounge, windows-down, relaxed and sunny
+form: intro theme theme2 bridge theme outro
+# est 2:54
+
+[section intro]
+bars: 8
+[section theme]
+bars: 16
+[section theme2]
+bars: 16
+[section bridge]
+bars: 8
+[section outro]
+bars: 16

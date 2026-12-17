@@ -1,0 +1,44 @@
+# champagne satellite: batch B12
+id: s1593_champagne_satellite
+title: Champagne Satellite
+artist: a222_sapphire_embassy
+year: 1984
+genre: new_wave
+mood: upbeat, wry
+energy: 4
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: night, love, freedom
+vocal: m
+source: library
+bpm: 122
+style: 1980s glamorous British new romantic, slap bass, shimmering synths, drum machine, crooning male vocal
+seed: 15107
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:37
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Floating in the dark above the town
+lyrics: A glass of bubbles in my hand
+lyrics: The stars are just a ballroom light
+lyrics: And I am dressed for orbit
+[section chorus]
+bars: 8
+lyrics: Champagne satellite, circle round
+lyrics: Champagne satellite, make no sound
+lyrics: Send my love across the sky
+lyrics: Champagne satellite, so long, goodbye
+[section verse2 < verse]
+lyrics: The city blinks in diamond lines
+lyrics: A thousand strangers in the street
+lyrics: I raise a toast to the quiet moon
+lyrics: And dance with my own shadow
+[section solo]
+bars: 32
+[section outro]
+bars: 4

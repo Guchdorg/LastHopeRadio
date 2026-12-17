@@ -1,0 +1,57 @@
+# laid off but not laid down: batch O
+# est 2:50
+id: s0477_laid_off_but_not_laid_down
+title: Laid Off but Not Laid Down
+artist: a083_marcellus_odom
+year: 1984
+genre: soul_rnb
+mood: defiant, tender
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, love, hope
+vocal: m
+source: library
+bpm: 90
+seed: 45424
+style: smooth rhythm and blues, electric piano, silky bass, drum machine, velvet male vocal, 1980s, slow groove, tasteful horns
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: Twelve years at the factory, and they walked me to the door
+lyrics: A handshake and a cardboard box, a check for nothing more
+lyrics: You were waiting on the steps with a glass of sweet tea
+lyrics: Said, "Baby, you're not finished, you're just free"
+
+[section chorus]
+bars: 8
+lyrics: Laid off, but not laid down
+lyrics: Laid off, still hanging around
+lyrics: Got a love at home, got a song to sing
+lyrics: Laid off, but not laid down
+
+[section verse2]
+bars: 8
+lyrics: I'll teach the neighbor boys to fix a car
+lyrics: Fix a lawn mower, fix a screen
+lyrics: We've got a little savings and a whole lot of heart
+lyrics: And the best-kept yard you've ever seen
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: They took my badge, they took my name
+lyrics: They didn't take my pride
+lyrics: I've got you here, I've got my hands
+lyrics: And a long and open stride
+
+[section outro]
+bars: 4

@@ -1,0 +1,58 @@
+# plan b is my middle name: batch O
+# est 2:40
+id: s0498_plan_b_is_my_middle_name
+title: Plan B Is My Middle Name
+artist: a150_easy_mike_rollins
+year: 1991
+genre: hiphop
+mood: upbeat, defiant
+energy: 3
+tod: any
+weather: any
+season: any
+phase: any
+themes: work, hope, humor
+vocal: m
+source: library
+bpm: 96
+seed: 45445
+style: 1991 laid-back hip hop, jazzy samples, soft drum break, deep bass, relaxed male rap flow, clean and positive, smooth chorus hook
+form: intro verse hook verse2 hook break hook outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 12
+lyrics: Lost my job at the plant, but I ain't lost my mind
+lyrics: Got a notebook full of ideas, and some of 'em's mighty fine
+lyrics: Pounded on the pavement and the pavement pounded back
+lyrics: Like a drum machine in the dark, and I stayed on track
+lyrics: Sold my stereo, saved the one good tape
+lyrics: Learned to fix a faucet, learned to make a cake
+lyrics: Down at the laundromat I met a man
+lyrics: Said "Hey, you can rap," so I made a plan
+
+[section hook]
+bars: 8
+lyrics: Plan B is my middle name
+lyrics: Plan B, I'm in the game
+lyrics: When the door slams shut, I find a window
+lyrics: Plan B is my middle name
+
+[section verse2]
+bars: 12
+lyrics: Now I'm doing speeches for a couple of schools
+lyrics: Rhyming for the kids and teaching 'em the rules
+lyrics: Never take a no as a final word
+lyrics: Turn it up, turn it round, make it be heard
+lyrics: Plan A had a flat, Plan B had a chance
+lyrics: Plan C's in the wings with a little dance
+lyrics: Everybody falls and everybody climbs
+lyrics: Everybody's got a rhythm, and it rhymes
+
+[section break]
+bars: 8
+
+[section outro]
+bars: 4

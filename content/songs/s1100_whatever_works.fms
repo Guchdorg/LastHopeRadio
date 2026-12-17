@@ -1,0 +1,54 @@
+# whatever works: batch AG grunge trio
+id: s1100_whatever_works
+title: Whatever Works
+artist: a226_slugbark
+year: 1993
+genre: alt_rock
+mood: wry, defiant
+energy: 4
+tod: evening, night
+weather: rain
+season: spring
+phase: any
+themes: small_town, humor
+vocal: m
+bpm: 110
+style: 1993 abrasive catchy grunge, jagged distorted guitar, pounding drums, snarling male vocal, shouted hook
+form: intro verse prechorus chorus verse2 prechorus chorus solo bridge chorus outro
+# est 2:46
+source: library
+seed: 55871
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mall's half closed
+lyrics: Mill's half gone
+lyrics: Everybody waits
+lyrics: For the weekend song
+[section prechorus]
+bars: 4
+lyrics: Ask me twice
+lyrics: Ask me why
+[section chorus]
+bars: 8
+lyrics: Whatever works
+lyrics: Whatever works
+lyrics: Nothing hurts
+lyrics: Whatever works
+[section verse2 < verse]
+lyrics: Cousin's band
+lyrics: Plays the bowling alley
+lyrics: Nobody's bowling
+lyrics: Everybody's rally
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Gray, gray, gray
+lyrics: Fine, fine, fine
+lyrics: Same old town
+lyrics: Same old line
+[section outro]
+bars: 4

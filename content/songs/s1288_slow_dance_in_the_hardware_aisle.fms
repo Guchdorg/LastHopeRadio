@@ -1,0 +1,50 @@
+# slow dance in the hardware aisle: batch B05
+id: s1288_slow_dance_in_the_hardware_aisle
+title: Slow Dance in the Hardware Aisle
+artist: a172_teddy_larkin
+year: 1991
+genre: soft_rock
+mood: tender, wry
+energy: 2
+tod: evening
+weather: any
+season: winter
+phase: any
+themes: love, small_town, humor
+vocal: m
+source: library
+bpm: 76
+style: late-80s soft rock, glossy keyboards, saxophone fills, gentle drum machine and drums, earnest male tenor, slow and romantic, early 90s polish
+seed: 70714
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:09
+
+[section verse]
+bars: 8
+lyrics: Store's about to close at nine
+lyrics: Radio humming something sweet
+lyrics: Between the nails and paintbrush bins
+lyrics: You took my hand, my feet
+[section chorus]
+bars: 8
+lyrics: Slow dance in the hardware aisle
+lyrics: Under fluorescent light
+lyrics: Slow dance in the hardware aisle
+lyrics: Nothing's ever felt so right
+[section verse2 < verse]
+lyrics: The clerk is pretending not to see
+lyrics: Counting washers by the till
+lyrics: I twirled you past the garden hoses
+lyrics: And my heart was standing still
+[section bridge]
+bars: 8
+lyrics: We'll build a house someday
+lyrics: With a ring and a loaded cart
+lyrics: I'll never pick a lumber nail
+lyrics: Without you in my heart
+[section intro]
+bars: 4
+[section solo]
+bars: 4
+[section outro]
+bars: 4

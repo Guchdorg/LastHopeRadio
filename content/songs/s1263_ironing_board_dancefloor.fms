@@ -1,0 +1,44 @@
+# ironing board dancefloor: batch B04
+id: s1263_ironing_board_dancefloor
+title: Ironing Board Dancefloor
+artist: a185_tasha_monroe
+year: 1991
+genre: soul_rnb
+mood: upbeat, tender
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: home, love, humor
+vocal: f
+source: library
+bpm: 100
+style: new jack swing, bouncy drum machine, synth bass, smooth female vocal, slick early 90s polish, sunny morning groove
+seed: 24897
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Church suit's still wrinkled and the coffee's brewing
+lyrics: Radio's on, and my hips are moving
+lyrics: Steam from the iron, a little bit of spin
+lyrics: Every shirt I press is a dance to begin
+[section chorus]
+bars: 8
+lyrics: Ironing board dancefloor, shimmy and glide
+lyrics: Ironing board dancefloor, with you by my side
+lyrics: Ironing board dancefloor, smooth and flat
+lyrics: Press it, fold it, dance like that
+[section verse2 < verse]
+lyrics: Wrinkles in the morning, gone by nine
+lyrics: Mama's old record keeping time
+lyrics: You come in, take the collar from my hand
+lyrics: We slow dance in the laundry stand
+[section solo]
+bars: 24
+[section outro]
+bars: 8

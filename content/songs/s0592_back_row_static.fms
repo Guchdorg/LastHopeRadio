@@ -1,0 +1,49 @@
+# back row static: batch R
+id: s0592_back_row_static
+title: Back Row Static
+artist: a126_the_parallel_aunts
+year: 1982
+genre: new_wave
+mood: wry, upbeat
+energy: 4
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: humor, night, friends
+vocal: group
+bpm: 138
+seed: 55992
+source: library
+style: quirky new wave, jerky guitar, wobbly keyboards, tight drums, nasal male group vocals, early 80s, fast and nervous
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:01
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Speaker on the window and the popcorn's gone cold
+lyrics: Monster on the screen with a rubber face
+lyrics: Your hair got messy when the car rolled
+lyrics: We missed the whole plot but we saved our place
+[section chorus]
+bars: 16
+lyrics: Back row static, back row static
+lyrics: Back row, back row, back row
+lyrics: Back row static, back row static
+lyrics: Flash the lights and go, go, go
+[section verse2]
+bars: 12
+lyrics: Snack bar's got a hot dog on a spinning rack
+lyrics: Moths on the beam in a flickering swarm
+lyrics: Honk if you can hear it, honk if you want it back
+lyrics: The screen goes white and the night stays warm
+[section bridge]
+bars: 16
+lyrics: Credits roll and the gravel starts to crunch
+lyrics: Headlights waking up in a long slow line
+lyrics: Somebody's got a radio, somebody's got a hunch
+lyrics: Everything's all right, it's just closing time
+[section outro]
+bars: 8

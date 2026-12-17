@@ -1,0 +1,50 @@
+# rhinestone in the dishwater: batch B08
+id: s1400_rhinestone_in_the_dishwater
+title: Rhinestone in the Dishwater
+artist: a155_bobbi_sue_hargis
+year: 1988
+genre: country
+mood: wry, hopeful
+energy: 3
+tod: morning
+weather: any
+season: spring
+phase: any
+themes: love, home, humor
+vocal: f
+source: library
+bpm: 104
+style: 1980s country pop, polished electric guitars, gentle synth pad, big drums, sassy female vocal, bright and cheeky
+seed: 69380
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:05
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Found your ring in the soapy sink
+lyrics: Sparkling like a dime-store star
+lyrics: Fifteen years of wondering
+lyrics: Where on earth the thing got to
+[section chorus]
+bars: 8
+lyrics: Rhinestone in the dishwater
+lyrics: Shining like a promise kept
+lyrics: Rhinestone in the dishwater
+lyrics: Lost but never quite forgot
+[section verse2 < verse]
+lyrics: You swore you'd bring another one
+lyrics: Bigger, brighter, worth the wait
+lyrics: I said honey, this one's fine
+lyrics: It survived the grease and the plate
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Some things don't need a diamond
+lyrics: To prove the worth they hold
+lyrics: A little glass and a lot of grit
+lyrics: Will outshine the gold
+[section outro]
+bars: 8

@@ -1,0 +1,44 @@
+# cabin fever lonesome: batch AA
+id: s0975_cabin_fever_lonesome
+title: Cabin Fever Lonesome
+artist: a198_lightnin_cleve_harbison
+year: 1982
+genre: blues
+mood: wry, defiant
+energy: 4
+tod: evening
+weather: snow
+season: winter
+phase: any
+themes: home, humor, night
+vocal: m
+bpm: 112
+style: fiery 1980s electric blues, fast guitar, slapping bass, crisp drums, raspy male vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82399
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Snowed in seven days with a broken stove
+lyrics: Cat's got opinions on the wood I chopped
+lyrics: Radio's playing the same old song
+lyrics: Cabin's too small, the night's too long
+[section chorus]
+bars: 8
+lyrics: I got cabin fever, got it bad
+lyrics: Cabin fever, the saddest I've had
+lyrics: Dancing with the broom, talking to the walls
+lyrics: Cabin fever, the evening calls
+[section verse2 < verse]
+lyrics: Neighbor's got a lantern up the hill
+lyrics: Waves at me, I wave back still
+lyrics: Tomorrow I'll dig out, wait and see
+lyrics: Tonight it's just me
+[section solo]
+bars: 36
+[section outro]
+bars: 4

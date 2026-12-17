@@ -1,0 +1,48 @@
+# crawdad hole shuffle: est 2:58
+id: s0398_crawdad_hole_shuffle
+title: Crawdad Hole Shuffle
+artist: a114_tin_roof_shuffle
+year: 1981
+genre: blues
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: any
+season: spring
+phase: any
+themes: humor, nature, friends
+vocal: m
+source: library
+bpm: 124
+style: swampy blues, boogie piano, slide guitar, shuffling drums, gruff male lead vocal, 1980s, upbeat boogie shuffle, juke joint party feel
+seed: 39829
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Down in the ditch where the cattails sway
+lyrics: there's a mud-chimney crawdad hole every which way
+lyrics: bring a string and a piece of bacon fat
+lyrics: dangle it down and you'll find where they're at
+[section chorus]
+bars: 8
+lyrics: Do the crawdad hole shuffle, one, two, three
+lyrics: wiggle your toes in the mud with me
+lyrics: crawdad's backing up and he's snapping at your hand
+lyrics: do the crawdad hole shuffle, in the promised land
+[section verse2 < verse]
+lyrics: Brought a bucket and a boy and a bag of corn
+lyrics: caught a hundred crawdads, they were fussing since the morn
+lyrics: biggest one grabbed my cousin by the thumb
+lyrics: and he danced the shuffle faster than he ever did, by gum
+[section solo]
+bars: 20
+[section verse3 < verse]
+lyrics: Boil 'em up with pepper, corn and a little salt
+lyrics: pour 'em on the newspaper, you won't find any fault
+lyrics: Lord have mercy, it's a feast for a king
+lyrics: and we shuffle in the dust till the whippoorwills sing
+[section outro]
+bars: 4

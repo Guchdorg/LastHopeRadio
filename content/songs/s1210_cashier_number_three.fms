@@ -1,0 +1,50 @@
+# cashier number three: batch B03
+id: s1210_cashier_number_three
+title: Cashier Number Three
+artist: a190_bourbon_static
+year: 1991
+genre: alt_rock
+mood: melancholy, wry
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, small_town
+vocal: m
+bpm: 104
+style: early 1990s college-radio alt rock, chiming guitars, driving bass, melancholy male vocal, restless drums, jangly and weary
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+source: library
+seed: 52586
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Six o'clock and the belt keeps rolling
+lyrics: Cans and bread and a bag of ice
+lyrics: The lady asks if I'm the manager
+lyrics: I say I'm not, but I'm nice
+[section chorus]
+bars: 8
+lyrics: Cashier number three, ring me up
+lyrics: Cashier number three, fill my cup
+lyrics: I've got a dream, but it's on a shelf
+lyrics: Cashier number three, that's myself
+[section verse2 < verse]
+lyrics: Coupons in a pile by the register
+lyrics: Radio plays the same old song
+lyrics: I scan a lifetime of other folks' dinners
+lyrics: And wonder where I belong
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: The doors slide open, the doors slide shut
+lyrics: The night shift's coming in
+lyrics: I'll walk home under the parking lot lights
+lyrics: And write down how it begins
+[section outro]
+bars: 4

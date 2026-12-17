@@ -1,0 +1,44 @@
+# wear it loud: batch B02
+id: s1164_wear_it_loud
+title: Wear It Loud
+artist: a179_chrome_parade
+year: 1987
+genre: pop80s
+mood: upbeat, defiant
+energy: 5
+tod: day
+weather: any
+season: summer
+phase: any
+themes: friends, freedom
+vocal: group
+source: library
+bpm: 122
+style: dance pop, slap bass synth, electronic drums, shiny synth stabs, group chant chorus, bright and bouncy, late 1980s
+seed: 96148
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:53
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Neon jacket, shoulder pads
+lyrics: Sunglasses after dark
+lyrics: Everybody's looking now
+lyrics: We're making our mark
+[section chorus]
+bars: 8
+lyrics: Wear it loud, wear it loud
+lyrics: Stand up in the crowd
+lyrics: Wear it loud, wear it loud
+lyrics: Say it out loud
+[section verse2 < verse]
+lyrics: Roller rink at half past eight
+lyrics: Ponytails and sparks
+lyrics: Every wheel a little star
+lyrics: Rolling through the dark
+[section solo]
+bars: 40
+[section outro]
+bars: 4

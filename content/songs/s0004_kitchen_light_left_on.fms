@@ -1,0 +1,50 @@
+# kitchen light left on: batch A
+id: s0004_kitchen_light_left_on
+title: Kitchen Light Left On
+artist: a004_darlene_tuckett
+year: 1981
+genre: country
+mood: tender, melancholy
+energy: 1
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: home, loss
+vocal: f
+bpm: 66
+seed: 4101
+meter: 3
+source: library
+style: classic country waltz ballad, weeping steel guitar, brushed drums, upright bass, warm female vocal with a slight twang, 1970s Nashville warmth, slow and intimate
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:54
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Your coffee cup is sitting where you left it by the sink
+lyrics: the calendar still shows the week you said you'd call
+lyrics: I wiped the table twice today and I don't know why I think
+lyrics: that wiping it will bring you through the door at all
+[section chorus]
+bars: 8
+lyrics: I left the kitchen light on, I left the kitchen light on
+lyrics: a plate beneath the foil and the porch swept clean
+lyrics: it's a small and simple signal when the road is getting long
+lyrics: I left the kitchen light on for you
+[section verse2 < verse]
+lyrics: Mama's old clock on the wall has got a ticking I can hear
+lyrics: the dog lies by the screen door with his chin upon his paws
+lyrics: the neighbors' windows one by one are going dark this year
+lyrics: but mine keeps glowing yellow, and here's what it's for
+[section solo]
+bars: 8
+[section verse3 < verse]
+lyrics: If you're out walking in the dark and can't recall the way
+lyrics: look for one square window gold across the field
+lyrics: I'll be here with a quilt and some bread I baked today
+lyrics: and a heart that never learned the word for yield
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# rearview valentine: batch B12
+id: s1577_rearview_valentine
+title: Rearview Valentine
+artist: a047_tom_whitacre
+year: 1987
+genre: soft_rock
+mood: tender, melancholy
+energy: 3
+tod: evening
+weather: rain
+season: winter
+phase: any
+themes: love, road, memory
+vocal: m
+source: library
+bpm: 100
+style: adult contemporary rock, clean electric guitar, piano, warm bass, smooth male vocal, late 1980s polish
+seed: 88401
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Your card's still tucked behind the visor
+lyrics: Soft at the edges from the sun
+lyrics: I drive the long way past your street
+lyrics: Just to watch the front gate swing
+[section chorus]
+bars: 8
+lyrics: Rearview valentine, still in sight
+lyrics: Rearview valentine, I'm all right
+lyrics: Every mile that puts you behind
+lyrics: Keeps you right here on my mind
+[section verse2 < verse]
+lyrics: February rain on the windshield glass
+lyrics: Wipers keeping time with my heart
+lyrics: I'll never say it, but I've kept
+lyrics: Every card since we were nineteen
+[section solo]
+bars: 24
+[section outro]
+bars: 4

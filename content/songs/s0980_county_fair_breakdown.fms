@@ -1,0 +1,44 @@
+# county fair breakdown: batch AA
+id: s0980_county_fair_breakdown
+title: County Fair Breakdown
+artist: a204_big_sandy_pickers
+year: 1990
+genre: bluegrass
+mood: upbeat, hopeful
+energy: 5
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: friends, small_town, freedom
+vocal: group
+bpm: 134
+style: progressive bluegrass, bright banjo, fiddle, mandolin, tight harmonies, fast breakdown
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:51
+source: library
+seed: 82404
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Blue ribbon on the pickle jar
+lyrics: Fiddle contest and a rusty car
+lyrics: Cousin Roy has a mandolin
+lyrics: Everybody joins in
+[section chorus]
+bars: 8
+lyrics: County fair breakdown, kick it up
+lyrics: County fair breakdown, fill my cup
+lyrics: Fiddle on the stage and a corn dog sign
+lyrics: County fair breakdown, feeling fine
+[section verse2 < verse]
+lyrics: Quilts on the wall and the pies on show
+lyrics: Kids with a goat in a ring they know
+lyrics: The band strikes up when the sun goes low
+lyrics: Dancing on the straw and the show
+[section solo]
+bars: 48
+[section outro]
+bars: 4

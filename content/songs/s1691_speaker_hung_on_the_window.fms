@@ -1,0 +1,50 @@
+# speaker hung on the window: batch B15
+id: s1691_speaker_hung_on_the_window
+title: Speaker Hung on the Window
+artist: a026_johnny_vandergriff
+year: 1974
+genre: classic_rock
+mood: tender, upbeat
+energy: 3
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: love, memory
+vocal: m
+bpm: 116
+style: warm 1970s classic rock, jangly electric guitar, organ, steady drums, smooth male vocal, summer evening feel
+seed: 51837
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Parked in the back row, flags in the grass
+lyrics: Speaker hung on the window glass
+lyrics: Cartoon first and the show comes on
+lyrics: We're laughing till the credits are gone
+[section chorus]
+bars: 8
+lyrics: Speaker hung on the window
+lyrics: Static in the evening air
+lyrics: Speaker hung on the window
+lyrics: I can see you there
+[section verse2 < verse]
+lyrics: Popcorn shaking in a paper sack
+lyrics: Mosquitoes know my name
+lyrics: You lean over and you take me back
+lyrics: To the night we first came
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Turn it up, turn it up
+lyrics: The reel is running low
+lyrics: Turn it up, turn it up
+lyrics: Don't let this evening go
+[section outro]
+bars: 4

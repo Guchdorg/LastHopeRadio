@@ -1,0 +1,44 @@
+# wrecking yard queen: batch B12
+id: s1566_wrecking_yard_queen
+title: Wrecking Yard Queen
+artist: a031_stonecutter
+year: 1976
+genre: classic_rock
+mood: defiant, upbeat
+energy: 5
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: road, freedom, night
+vocal: group
+source: library
+bpm: 138
+style: heavy boogie rock, thick guitar riffs, rolling bass, loud drums, gritty shouted vocal, 1970s, fast and loud
+seed: 1292
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:46
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: She wears a welding glove and a grin
+lyrics: Runs the yard where old cars sleep
+lyrics: Pulls a fender off a wagon ghost
+lyrics: Makes a chandelier of wrecks
+[section chorus]
+bars: 8
+lyrics: Wrecking yard queen, hear me roar
+lyrics: Wrecking yard queen, wants no more
+lyrics: Rust on her boots, gas in her veins
+lyrics: Wrecking yard queen, she's got her own reign
+[section verse2 < verse]
+lyrics: She tunes a block with a rusty wrench
+lyrics: Fires it up in the moonlit mud
+lyrics: Says nothing's ever really dead
+lyrics: It's only waiting for a part
+[section solo]
+bars: 40
+[section outro]
+bars: 8

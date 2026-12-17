@@ -1,0 +1,50 @@
+# window seat to lexington: batch AB
+id: s1001_window_seat_to_lexington
+title: Window Seat to Lexington
+artist: a175_two_rivers_ramblers
+year: 1991
+genre: folk
+mood: peaceful, hopeful
+energy: 2
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: road, freedom, memory
+vocal: group
+bpm: 96
+style: modern folk, acoustic guitars, mandolin, upright bass, tight group harmonies, bright natural recording, modern folk, acoustic guitars, mandolin, upright bass, tight group harmonies, bright natural recording, early 1990s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+source: library
+seed: 82425
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Bus pulls out of the station yard
+lyrics: Diesel cough and a hiss
+lyrics: I put my forehead to the glass
+lyrics: And let my old life go
+[section chorus]
+bars: 8
+lyrics: Window seat to Lexington
+lyrics: Pastures roll and the sky comes down
+lyrics: Window seat to Lexington
+lyrics: I'm not sure what I'll find in town
+[section verse2 < verse]
+lyrics: A woman's knitting beside me
+lyrics: Says she's going to see her son
+lyrics: She hands me half a sandwich
+lyrics: And we ride until the sun is done
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Every mile a little lighter
+lyrics: Every barn a little brighter
+lyrics: I left behind a shadow
+lyrics: And I'm heading toward the light
+[section outro]
+bars: 4

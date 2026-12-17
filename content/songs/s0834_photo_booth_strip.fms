@@ -1,0 +1,44 @@
+# photo booth strip: batch X
+id: s0834_photo_booth_strip
+title: Photo Booth Strip
+artist: a036_cobalt_mercy
+year: 1985
+genre: classic_rock
+mood: wry, tender
+energy: 3
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: memory, friends
+vocal: group
+bpm: 118
+style: hard rock, twin guitar harmonies, pounding drums, high soaring male vocal, hard rock with twin guitar harmonies, high soaring male vocal, mid 1980s, sentimental and loud
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:58
+source: library
+seed: 82258
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Four frames on a paper strip
+lyrics: Corn dog stand and a funfair trip
+lyrics: You made faces, I made ten
+lyrics: We were never the same again
+[section chorus]
+bars: 8
+lyrics: Photo booth strip in my wallet
+lyrics: Four little frames of you
+lyrics: Photo booth strip, still smiling
+lyrics: Wish I could step back through
+[section verse2 < verse]
+lyrics: Third one's blurry, the fourth one's best
+lyrics: You've got your head on my chest
+lyrics: We were seventeen, we were sure
+lyrics: Time would give us more
+[section solo]
+bars: 40
+[section outro]
+bars: 4

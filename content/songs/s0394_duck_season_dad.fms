@@ -1,0 +1,49 @@
+# duck season dad: est 2:54
+id: s0394_duck_season_dad
+title: Duck Season Dad
+artist: a100_dakota_fenn
+year: 1989
+genre: heartland_rock
+mood: tender, wry
+energy: 3
+tod: morning
+weather: fog
+season: fall
+phase: any
+themes: family, nature, memory
+vocal: m
+source: library
+bpm: 110
+style: plainspoken heartland rock, acoustic strumming, harmonica, steady drums, raspy male vocal, late 1980s, rolling and earnest, warm sing-along
+seed: 39425
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: He'd shake me out of bed at four with a catcher's-mitt hand
+lyrics: oatmeal on the stove and a thermos that he filled
+lyrics: we drove to Barren River with the dog between our knees
+lyrics: and he rowed me to the blind in the fog and the freeze
+[section chorus]
+bars: 8
+lyrics: Oh, Duck Season Dad, I miss you more than I can say
+lyrics: you never shot a duck all year, you just liked the day
+lyrics: Duck Season Dad, in your wool and your waders
+lyrics: you taught me how to love the dark before the day
+[section verse2 < verse]
+lyrics: Whistling wings went over and he'd tell me not to shoot
+lyrics: Too high, too far, too pretty, son, let that one through
+lyrics: the dog would shiver, nose pointing at the sky
+lyrics: Dad would say, that's all we need, just watching them go by
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Now I've got a boy of my own, and the old Remington's put by
+lyrics: but I wake him up at four and we're driving through the dark
+lyrics: with a thermos and a dog and a pair of waders too big
+lyrics: I put a finger to my lips, and we both listen for the wings
+[section outro]
+bars: 4

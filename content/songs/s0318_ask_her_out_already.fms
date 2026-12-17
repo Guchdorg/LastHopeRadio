@@ -1,0 +1,54 @@
+# ask her out already: est 2:53
+id: s0318_ask_her_out_already
+title: Ask Her Out Already
+artist: a150_easy_mike_rollins
+year: 1991
+genre: hiphop
+mood: upbeat, wry
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: love, humor, friends
+vocal: m
+source: library
+bpm: 94
+style: laid-back hip hop, jazzy samples, soft drum break, deep bass, relaxed male rap, early 1990s hip hop, dusty drum break, funky bass sample, scratching, horn stab, laid-back clean male rap with storytelling, boom bap, no profanity
+seed: 11877
+form: intro verse chorus verse2 chorus verse3 chorus outro
+
+[section verse]
+bars: 12
+lyrics: Yo, I see her at the bus stop every day at eight
+lyrics: Got a smile that says she's wise and she don't wait
+lyrics: I've been planning what to say for about a week
+lyrics: But when she says hello, I can't even speak
+lyrics: My boy says man, you're stuck, so what's the deal
+lyrics: She's not a mystery, she's a girl, and she's real
+[section chorus]
+bars: 8
+lyrics: Ask her out already, ask her out
+lyrics: What you waiting for, what's it all about
+lyrics: Ask her out already, don't be shy
+lyrics: Worst she says is no, and you'll wave goodbye
+[section verse2 < verse]
+lyrics: So I walked up Tuesday with my heart in my throat
+lyrics: Said I like your jacket, and I like your coat
+lyrics: She laughed and said you're sweet, but you took your time
+lyrics: Then she said yes, and the sun said it's time
+lyrics: Now we're walking to the diner with a plan for two
+lyrics: And my boy's across the street like I told you, I knew
+[section verse3 < verse]
+lyrics: So if you're at the stop with a speech in your head
+lyrics: Just say hey, just say hi, that's all that's said
+lyrics: Don't wait for the perfect line or the perfect day
+lyrics: Walk on up, and let the rest go your way
+lyrics: Cause the girl might be waiting just as scared as you
+lyrics: And the bus is coming, and you've got something to do
+[section solo]
+bars: None
+[section intro]
+bars: 4
+[section outro]
+bars: 4

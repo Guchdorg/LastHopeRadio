@@ -1,0 +1,50 @@
+# nickel ride to nowhere: batch B03
+id: s1193_nickel_ride_to_nowhere
+title: Nickel Ride to Nowhere
+artist: a167_kerosene_saints
+year: 1972
+genre: classic_rock
+mood: upbeat, defiant
+energy: 5
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: road, humor
+vocal: group
+bpm: 132
+style: early 70s boogie rock, fat bass, bluesy guitar, honky piano, raspy male vocal, hand-clap breakdown
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:54
+source: library
+seed: 61450
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Got a nickel and a dream and a rusty Chevrolet
+lyrics: Brother's got the map, but it's upside down
+lyrics: Gas gauge says empty, ain't that always the way
+lyrics: Rolling out of town on a nickel
+[section chorus]
+bars: 8
+lyrics: A nickel ride to nowhere, yeah
+lyrics: A nickel ride to nowhere, yeah
+lyrics: Don't need a plan, don't need a care
+lyrics: A nickel ride to nowhere, yeah
+[section verse2 < verse]
+lyrics: Passed a mule in a field and he gave us a look
+lyrics: Passed a church with a hand-painted sign
+lyrics: Radio's stuck on a polka station
+lyrics: Singing about a long, long line
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Ooh, the dashboard clock says never
+lyrics: The dashboard clock says late
+lyrics: We're not going anywhere
+lyrics: But we're going there straight
+[section outro]
+bars: 4

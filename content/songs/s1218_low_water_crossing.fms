@@ -1,0 +1,50 @@
+# low water crossing: batch B03
+id: s1218_low_water_crossing
+title: Low-Water Crossing
+artist: a204_big_sandy_pickers
+year: 1991
+genre: bluegrass
+mood: hopeful, tender
+energy: 4
+tod: day
+weather: rain
+season: spring
+phase: any
+themes: river, small_town, home
+vocal: group
+bpm: 116
+style: early 1990s progressive bluegrass, banjo, fiddle, mandolin, tight harmonies, bright driving rhythm
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 3:02
+source: library
+seed: 87075
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Creek came up across the county road
+lyrics: Stop sign's underwater by the barn
+lyrics: Neighbor's on the other side with a pickup truck
+lyrics: Waving like he's got a charm
+[section chorus]
+bars: 8
+lyrics: Low-water crossing, wait for the tide
+lyrics: Low-water crossing, the other side
+lyrics: Low-water crossing, we'll cross it soon
+lyrics: Low-water crossing, under the moon
+[section verse2 < verse]
+lyrics: Hang a rope on the old oak tree
+lyrics: Test the stones with a long stick
+lyrics: Mama's sending cornbread over the stream
+lyrics: In a basket, pretty quick
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: When the water falls and the road comes back
+lyrics: We'll walk across the glen
+lyrics: And meet in the middle of what we've lost
+lyrics: And say, hello again
+[section outro]
+bars: 4

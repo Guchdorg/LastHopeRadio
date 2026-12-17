@@ -1,0 +1,55 @@
+# punch clock prayer: batch B13
+id: s1627_punch_clock_prayer
+title: Punch Clock Prayer
+artist: a103_jack_loomis_and_the_night_shift
+year: 1986
+genre: heartland_rock
+mood: defiant, hopeful
+energy: 5
+tod: morning
+weather: clear
+season: any
+phase: any
+themes: work, hope, small_town
+vocal: group
+source: library
+bpm: 132
+style: mid 1980s bar-band heartland rock, saxophone, bright guitar, driving drums, gruff male lead, shout-along chorus, anthemic and energetic
+seed: 41627
+form: intro verse chorus verse2 chorus solo bridge verse3 chorus chorus outro
+# est 2:54
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Lunch pail in my left hand
+lyrics: Steel toes on the floor
+lyrics: Whistle blows at six o'clock
+lyrics: Time to knock at the door
+[section chorus]
+bars: 8
+lyrics: Punch the clock and pray
+lyrics: For a better day
+lyrics: Punch the clock and pray
+lyrics: Let it come my way
+[section verse2 < verse]
+lyrics: Forklift in the aisle ahead
+lyrics: Dust in every beam
+lyrics: Everybody's counting hours
+lyrics: Dreaming of a dream
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Hold the line, stand up tall
+lyrics: We're the ones who build it all
+lyrics: Every nail and every wall
+lyrics: Has a name behind it all
+[section verse3 < verse]
+lyrics: When the five o'clock bell rings
+lyrics: I'll be walking out the gate
+lyrics: A little bit of money
+lyrics: And a night that's good and late
+[section outro]
+bars: 4

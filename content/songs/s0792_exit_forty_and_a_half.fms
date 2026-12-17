@@ -1,0 +1,44 @@
+# exit forty and a half: batch W
+id: s0792_exit_forty_and_a_half
+title: Exit Forty and a Half
+artist: a030_highway_sparrow
+year: 1980
+genre: classic_rock
+mood: upbeat, hopeful
+energy: 4
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: road, freedom, night
+vocal: group
+bpm: 132
+style: melodic rock, bright electric guitars, steady bass, crisp drums, smooth male vocal with harmonies, driving rhythm, early 1980s, open highway feel
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82216
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Lights are low on the interstate
+lyrics: Gas gauge says we can't be late
+lyrics: Radio hum and a half moon
+lyrics: Chasing the exit before noon
+[section chorus]
+bars: 8
+lyrics: Exit forty and a half
+lyrics: Where the road has no path
+lyrics: Missed it twice, but who's counting
+lyrics: Exit forty and a half
+[section verse2 < verse]
+lyrics: Sign is bent and the paint is gone
+lyrics: Rolling onward through the dawn
+lyrics: Maybe the shortcut is the best way
+lyrics: Maybe we're lost, but we're okay
+[section solo]
+bars: 52
+[section outro]
+bars: 4

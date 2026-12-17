@@ -1,0 +1,49 @@
+# rain on the four-fifteen: batch C song
+id: s0082_rain_on_the_four_fifteen
+title: Rain on the Four-Fifteen
+artist: a052_claire_dunmore
+year: 1979
+genre: soft_rock
+mood: melancholy, tender
+energy: 1
+tod: evening
+weather: rain
+season: fall
+phase: any
+themes: rain, loss, road
+vocal: f
+source: library
+bpm: 68
+style: tender 1970s soft rock ballad, piano, gentle strings, soft brushed drums, expressive aching female vocal, slow rolling rhythm like a train
+seed: 8201
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:17
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I watched you board the four-fifteen
+lyrics: with your suitcase and your hat
+lyrics: the rain was running down the glass
+lyrics: and neither of us said what we should have said
+[section chorus]
+bars: 8
+lyrics: Rain on the four-fifteen
+lyrics: carrying you away
+lyrics: I'll stand here on the platform
+lyrics: till the light is gone gray
+[section verse2]
+bars: 8
+lyrics: The station clock went on and on
+lyrics: the whistle called twice more
+lyrics: the porter swept the empty bench
+lyrics: and I stood by the door
+[section bridge]
+bars: 8
+lyrics: Trains come back, that's what they say
+lyrics: they run their lines both ways
+lyrics: I'll be here when the wheels come round
+lyrics: in a hundred rainy days
+[section outro]
+bars: 4

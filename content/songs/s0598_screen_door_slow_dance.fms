@@ -1,0 +1,31 @@
+# screen door slow dance: batch R
+id: s0598_screen_door_slow_dance
+title: Screen Door Slow Dance
+artist: a132_the_harlan_beaumont_trio
+year: 1966
+genre: jazz_lounge
+mood: peaceful, tender
+energy: 2
+tod: evening, night
+weather: clear
+season: summer
+phase: any
+themes: home, night
+vocal: none
+bpm: 84
+seed: 51409
+source: library
+style: cool jazz trio, piano, upright bass, brushed drums, relaxed instrumental, warm summer evening, mid 1960s, no vocals
+form: intro theme theme2 theme solo theme2 theme outro
+# est 3:03
+
+[section intro]
+bars: 4
+[section theme]
+bars: 8
+[section theme2]
+bars: 8
+[section solo]
+bars: 16
+[section outro]
+bars: 4

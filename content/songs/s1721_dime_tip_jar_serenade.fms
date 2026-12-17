@@ -1,0 +1,50 @@
+# dime tip jar serenade: batch B15
+id: s1721_dime_tip_jar_serenade
+title: Dime Tip Jar Serenade
+artist: a134_lucky_ferrante
+year: 1964
+genre: jazz_lounge
+mood: wry, tender
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, humor
+vocal: m
+bpm: 84
+style: smoky late-night jazz lounge, upright bass, brushed drums, muted trumpet, piano, relaxed male crooner, early 1960s
+seed: 52047
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Dime in the jar for the bandstand boy
+lyrics: Nickel for the bass man's thirst
+lyrics: A quarter for the waitress's joy
+lyrics: And a lonely heart that's cursed
+[section chorus]
+bars: 8
+lyrics: Dime tip jar serenade
+lyrics: Drop another, make it paid
+lyrics: Dime tip jar serenade
+lyrics: Play it soft, play it shade
+[section verse2 < verse]
+lyrics: Smoke is curling round the lamp
+lyrics: A couple leaves their drink
+lyrics: The piano man is getting cramped
+lyrics: But he still hits the pink
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: One more tune and one more beat
+lyrics: The night is on its way
+lyrics: One more tune and one more beat
+lyrics: Pay what you can say
+[section outro]
+bars: 4

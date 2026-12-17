@@ -1,0 +1,49 @@
+# cold snap in may: batch D song
+# est 3:09
+id: s0120_cold_snap_in_may
+title: Cold Snap in May
+artist: a065_opal_farnsworth
+year: 1964
+genre: folk
+mood: melancholy, tender
+energy: 1
+tod: night, morning
+weather: cold
+season: spring
+phase: any
+themes: nature, loss, home
+vocal: f
+source: library
+bpm: 66
+style: traditional ballad, solo autoharp, plain high female voice, no other instruments, bare and ancient sounding, 1960s field recording
+seed: 4112
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The apple trees were blooming
+lyrics: when the north wind came to town
+lyrics: it painted all the petals in a crust of silver frost
+lyrics: my father went out walking with a lantern in his hand
+lyrics: and he counted what the morning would have cost
+[section chorus]
+bars: 8
+lyrics: Oh, the cold came late and the cold came cruel
+lyrics: but the root holds on in the dark
+lyrics: there'll be another spring, there'll be another bloom
+lyrics: there's a promise in the bark
+[section verse2]
+bars: 8
+lyrics: He came back in and said no word, and Mother poured the tea
+lyrics: we sat there watching steam rise like a prayer
+lyrics: the blossoms lay like snowfall
+lyrics: on the wet and darkened ground
+lyrics: and the orchard stood like something that was there
+[section bridge]
+bars: 4
+lyrics: Sing low, sing slow
+lyrics: the sap will rise, I know
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# mixtape monday: batch V
+id: s0764_mixtape_monday
+title: Mixtape Monday
+artist: a072_brent_ashworth
+year: 1989
+genre: pop80s
+mood: upbeat, wry
+energy: 4
+tod: morning
+weather: any
+season: any
+phase: any
+themes: friends, humor
+vocal: m
+bpm: 128
+style: upbeat pop rock, synth hooks, electric guitar, big snare, clean male vocal, late 80s, jaunty and catchy
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:45
+source: library
+seed: 82188
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Recorded it off the radio, caught the end of the song
+lyrics: Pushed the buttons with a finger, and it didn't take long
+lyrics: Wrote the titles on the label with a smudgy pen
+lyrics: Made a mixtape Monday, for my friends
+[section chorus]
+bars: 8
+lyrics: Mixtape Monday, press play
+lyrics: Mixtape Monday, make my day
+lyrics: Thirty minutes on each side
+lyrics: Mixtape Monday, take a ride
+[section verse2 < verse]
+lyrics: Passed it to my buddy in the hall before the bell
+lyrics: He said it's got a crackle, but it's pretty swell
+lyrics: Now it's in his tape deck, going round and round
+lyrics: Mixtape Monday, it's the best I've found
+[section solo]
+bars: 40
+[section outro]
+bars: 4

@@ -1,0 +1,51 @@
+# blues for the borrowed lawnmower: batch N song
+# est 3:00
+id: s0441_blues_for_the_borrowed_lawnmower
+title: Blues for the Borrowed Lawnmower
+artist: a109_slim_harlan_poole
+year: 1962
+genre: blues
+mood: wry, melancholy
+energy: 3
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: humor, small_town, friends
+vocal: m
+source: library
+bpm: 96
+style: slow-burn 50s electric blues, twangy guitar, shuffle drums, walking bass, harmonica, weary humorous male vocal
+seed: 44133
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Well, I lent my mower to the man down the block
+lyrics: that was nine years ago, by the town hall clock
+lyrics: now my grass is tall and his is all trimmed
+lyrics: and I wave at him in the evening and it makes me grim
+[section chorus]
+bars: 8
+lyrics: Oh, I've got the borrowed lawnmower blues
+lyrics: I want my machine back, I've got nothing to lose
+lyrics: he says it's still got life, he says I'll get it soon
+lyrics: but I haven't seen it since the first of June
+[section verse2]
+bars: 8
+lyrics: I knocked on his door, he said, come in, have some tea
+lyrics: I said, I'll take my mower, and he looked at me
+lyrics: he said, I think the wheels are gone, and the blade is lame
+lyrics: but I'll make it up to you, friend, I'm not to blame
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: So I'm sitting in the weeds with a weed in my teeth
+lyrics: and I'm thinking of the day that we'll meet
+lyrics: he'll bring a brand-new mower and a tear in his eye
+lyrics: and I'll say, keep it, neighbor, I'm just passing by
+[section outro]
+bars: 4

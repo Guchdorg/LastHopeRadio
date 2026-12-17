@@ -1,0 +1,48 @@
+# beauty parlor gossip: batch B06
+id: s1347_beauty_parlor_gossip
+title: Beauty Parlor Gossip
+artist: a184_the_honeywell_sisters
+year: 1968
+genre: soul_rnb
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: friends, humor, small_town
+vocal: group
+source: library
+bpm: 120
+style: 1960s girl-group soul, tambourine, handclaps, bright horns, sweet female harmonies, mono warmth, bouncy and sassy
+seed: 82209
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:56
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Under the dryer with a magazine
+lyrics: Sally told me what she's seen
+lyrics: Doris at the dance with the boy from Hodgenville
+lyrics: Ooh, I heard it, I heard it all
+[section chorus]
+bars: 8
+lyrics: Beauty parlor gossip, tell me more
+lyrics: Beauty parlor gossip, I'm on the floor
+lyrics: Curlers in my hair and a cup of tea
+lyrics: Beauty parlor gossip, tell it to me
+[section verse2 < verse]
+lyrics: Spray and curl and a little bit of lace
+lyrics: Whisper low, I can't keep a straight face
+lyrics: She said he said and they said too
+lyrics: Beauty parlor gossip, it's all true
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Shh, shh, don't tell a soul
+lyrics: Shh, shh, it's rock and roll
+[section outro]
+bars: 4

@@ -1,0 +1,1073 @@
+# Last Hope Radio: everyday clips, batch W
+
+@greeting_w_01
+#: category=greeting tod=morning weather=clear days=8-
+Morning, fellow indoor enthusiasts.
+Clear sky, cold coffee, warm microphone.
+I've got a good feeling about today.
+That feeling may be the coffee.
+Let's find out together.
+
+@greeting_w_02
+#: category=greeting tod=morning weather=rain days=8-
+Good morning. It's raining on Irvington again.
+The gutter has a rhythm now. I've started tapping along.
+Put a bucket out before you do anything else.
+Free water beats no water.
+Last Hope Radio is open for business.
+
+@greeting_w_03
+#: category=greeting tod=morning weather=fog days=8-
+Morning. The fog is so thick I can't see the mast.
+I know it's there. I climbed it once, by accident.
+Go slow today and trust your ears over your eyes.
+I'll keep the music soft so you can hear the street.
+
+@greeting_w_04
+#: category=greeting tod=morning weather=snow season=winter days=8-
+Good morning. It snowed, and the parking lot is white.
+Nobody has walked on it yet. That's kind of lovely.
+It also means footprints would show.
+So let's enjoy the view from inside.
+Hat on, indoors. That's an order.
+
+@greeting_w_05
+#: category=greeting tod=day weather=clear days=8-
+Afternoon, Knox County. Bright and quiet out there.
+The kind of day that makes you forget for a second.
+Then you remember, and that's okay.
+Take the second anyway.
+I've got records stacked all the way to dinner.
+
+@greeting_w_06
+#: category=greeting tod=day weather=hot season=summer days=8-
+Afternoon. It is a hot one.
+The control room feels like the inside of a toaster.
+I'm sitting very still, which is basically my whole personality.
+Drink water. Rest in the shade.
+We'll do this one slow, together.
+
+@greeting_w_07
+#: category=greeting tod=day weather=cold season=fall,winter days=8-
+Afternoon, everybody. It's cold, and it's not even dark yet.
+My hands are tucked into my sleeves like a bad magician.
+Keep your layers on and your feet dry.
+This is Last Hope Radio, one hundred point four, with the heat turned down.
+
+@greeting_w_08
+#: category=greeting tod=day weather=storm days=8-
+Afternoon, and yes, that was thunder.
+The sky went purple around lunch, and it's been sulking ever since.
+Stay off the roof. I mean it. I'm the one who goes up there.
+We'll ride it out with music.
+
+@greeting_w_09
+#: category=greeting tod=evening weather=clear season=summer days=8-
+Evening, fellow indoor enthusiasts.
+The sun is going down slow and gold behind the water tower.
+It's a good one. I watched the whole thing from the roof.
+Now the curtains are closed, and the night is ours.
+
+@greeting_w_10
+#: category=greeting tod=evening weather=fog days=8-
+Evening. The fog has come back like it forgot something.
+It makes the dusk look soft and far away.
+A good night to keep the lights low and the doors shut.
+I'll be right here, keeping you company.
+
+@greeting_w_11
+#: category=greeting tod=evening weather=snow days=8-
+Good evening. It's snowing again.
+The flakes come down through the dark like tiny static.
+Everything out there sounds muffled, which helps.
+Light a candle, pull up a blanket, and stay a while.
+
+@greeting_w_12
+#: category=greeting tod=night weather=rain days=8-
+Hello, night people. It's raining, and I'm awake.
+Rain on the roof is the best company I know, after you.
+Keep it quiet, keep it dark, and let the water do the talking.
+This is Milo, on one hundred point four.
+
+@greeting_w_13
+#: category=greeting tod=night weather=clear days=8-
+It's a clear night, and the stars are out.
+I went up for a minute and counted until I lost track.
+There are more of them than I remember.
+Maybe nobody was turning the lights off before.
+Anyway. Hi. It's Milo.
+
+@greeting_w_14
+#: category=greeting tod=night weather=cold days=8-
+It's cold, it's late, and you're still up. Same.
+I've got a blanket, a hot water bottle and a very warm cat.
+Static says hello. He didn't say it. I'm translating.
+Let's keep this one low and gentle.
+
+@greeting_w_15
+#: category=greeting tod=morning power=off days=8-
+Good morning. The lights are still out.
+That means it's Big Doug and me again.
+Every minute on the air costs a little fuel, so I'll be brief.
+No. I won't. But I'll try.
+Last Hope Radio, one hundred point four.
+
+@greeting_w_16
+#: category=greeting tod=evening power=off days=8-
+Evening, everybody. It's dark in here, and I mean really dark.
+There's one candle on the console, and the board lights.
+Big Doug is humming away outside.
+It's kind of cozy, if you don't think about it too hard.
+Settle in.
+
+@greeting_w_17
+#: category=greeting tod=night power=off days=8-
+Hello, night owls. The whole county is dark tonight.
+No porch lights, no streetlights. Just the stars and this signal.
+I think that makes us a pretty small, pretty close group.
+Stay low and keep warm. I'm right here.
+
+@greeting_w_18
+#: category=greeting tod=morning phase=months days=8- lead=yes
+Morning. It's been a lot of mornings now.
+I stopped counting out loud, but I haven't stopped counting.
+We're still here, and the sun came up anyway.
+That's the whole report. Let's have some music.
+
+@greeting_w_19
+#: category=greeting tod=day phase=months days=8- lead=yes
+Afternoon, fellow indoor enthusiasts.
+Long time on the air, and you're still tuning in.
+That means more to me than I can fit into a greeting.
+So I'll just say hi, and play a record.
+
+@greeting_w_20
+#: category=greeting tod=evening phase=months days=8-
+Good evening. It's me again.
+After all this time, I still get a little nervous at the start.
+Then I hear the hum, and I remember you're out there.
+Let's make this a quiet one. Last Hope Radio, one hundred point four.
+
+@weather_w_01
+#: category=weather weather=rain season=spring days=8-
+Weather report. Spring rain, soft and steady.
+The kind that makes the yard turn green overnight.
+Good for seeds, good for buckets, bad for my socks.
+Put something out to catch it, and keep your boots by the door.
+
+@weather_w_02
+#: category=weather weather=rain season=fall days=8-
+It's a cold, gray, fall rain out there.
+The leaves are sticking to the parking lot like wet paper.
+It's good for the barrels, but it gets in your bones.
+Dry socks, everybody. That's the whole forecast.
+
+@weather_w_03
+#: category=weather weather=storm season=summer days=8-
+Summer storm alert. It came out of nowhere.
+One minute, sunshine. Next minute, the sky is the color of a bruise.
+Stay in, stay away from windows, and wait it out.
+These ones burn off fast, and the air smells great afterward.
+
+@weather_w_04
+#: category=weather weather=storm season=spring days=8-
+Storm report. The wind is rattling the whole building.
+I can hear the antenna wire singing. It isn't a good tune.
+Stay low and keep away from big trees.
+Spring storms are loud, but they pass. This one will too.
+
+@weather_w_05
+#: category=weather weather=fog season=fall days=8-
+Fog report. It's a thick autumn fog this morning.
+It smells like wet leaves and woodsmoke, which is nice.
+It also hides everything past the end of your arm.
+So move slow, and listen before you step.
+
+@weather_w_06
+#: category=weather weather=fog season=spring days=8-
+It's foggy out there. Misty, soft, and wet.
+The kind of fog that sits in the low spots and won't leave.
+If you're traveling, don't. If you must, go slow.
+You can't see them from far away, and they can't see you.
+
+@weather_w_07
+#: category=weather weather=snow season=winter days=8-
+Snow report. Deep and still coming down.
+The whole county is wearing white, and I'm very warm indoors.
+Be careful out there. Footprints in snow are a map.
+If you leave tracks, know who can follow them.
+
+@weather_w_08
+#: category=weather weather=snow season=winter days=8-
+It's a heavy, wet snow today.
+Branches are cracking under it. Don't stand under any.
+The roads are gone, and so is the noise.
+It's a peaceful kind of dangerous. Stay in, and stay warm.
+
+@weather_w_09
+#: category=weather weather=hot season=summer days=8-
+Hot weather report. The thermometer on the window says too much.
+The air is thick enough to lean on.
+Drink slow and steady. Rest in the afternoon shade.
+Save your heavy work for the cool hours at either end.
+
+@weather_w_10
+#: category=weather weather=hot season=summer days=8-
+It's another scorcher.
+The roof is hot enough to warm a pan, and I've thought about it.
+Keep your water close, and keep your head covered.
+If you feel dizzy, sit down in the shade. Don't be brave about it.
+
+@weather_w_11
+#: category=weather weather=hot season=fall days=8-
+A last hot spell, out of season. It feels like a mistake.
+The leaves are turning, and the air still thinks it's August.
+Water, shade, and light clothes.
+Winter will come soon enough. Enjoy the heat while you can complain about it.
+
+@weather_w_12
+#: category=weather weather=cold season=winter days=8-
+Cold report. It's so cold the ink froze in my pen.
+Wool socks, a hat, and a hot drink if you've got a flame.
+Keep your fingers and toes covered.
+Don't sit still for too long. Move, then rest, then move again.
+
+@weather_w_13
+#: category=weather weather=cold season=fall days=8-
+Cold snap. First real one of the season.
+The grass was white this morning, and I felt weirdly proud of it.
+Dig out the heavy coat now. Don't wait for the worst day.
+Last Hope Radio recommends layers, and so does the cat.
+
+@weather_w_14
+#: category=weather weather=cold season=spring days=8-
+It's a cold spring morning, and a bit of a rude one.
+Frost on the windows when the daffodils are up.
+If you've got seedlings out, cover them tonight.
+A cold night can undo a whole week of planting.
+
+@weather_w_15
+#: category=weather weather=clear season=spring days=8-
+Clear and mild today. The kind of weather that makes promises.
+Birds are loud. I count that as good news.
+It's a fine day to do chores quietly, and to open a window a crack.
+Not wide. But a crack.
+
+@weather_w_16
+#: category=weather weather=clear season=summer days=8-
+Clear skies, a high sun, and a long day ahead.
+It's good light for working outside, if you must.
+Start early, finish early, and be inside before dusk.
+The sky looks innocent. It's not. It's just pretty.
+
+@weather_w_17
+#: category=weather weather=clear season=fall days=8-
+Clear fall day. Crisp air, blue sky, long shadows.
+I could see for miles from the roof, and nothing was moving.
+That's a gift. Use it for the things that need doing.
+Gather wood, check your supplies, and be back before dark.
+
+@weather_w_18
+#: category=weather weather=clear season=winter days=8-
+It's cold and clear and bright as a bell.
+The sun is out, but it's mostly for show.
+Still, it's a good day to dry laundry by a window.
+Then close the curtains by four. The dark comes early now.
+
+@weather_w_19
+#: category=weather weather=rain season=summer days=8-
+Summer rain. It's warm, loud and welcome.
+The pavement is steaming and the air smells like a fresh start.
+Put out every bucket you own.
+This is the kind of rain that fills a barrel by lunch.
+
+@weather_w_20
+#: category=weather weather=rain season=winter days=8-
+Cold winter rain out there. It's the worst kind.
+It's too warm to be snow and too cold to be nice.
+Everything is slick, so don't hurry anywhere.
+A fall out there is a real problem. Stay in if you can.
+
+@tip_w_01
+#: category=tip days=8-
+Tip about sight lines. Before you stop anywhere, look both ways.
+If you can see a long way, so can they.
+Stay behind walls and fences where you can.
+A little cover is worth more than a fast walk.
+Peek, then step. Never the other way around.
+
+@tip_w_02
+#: category=tip days=8-
+Sound tip. Everything you do makes noise, and walking is the quietest.
+Running is louder. Breaking glass is louder still.
+Before you smash a window, try the door handle.
+You'd be amazed how often it was open the whole time.
+
+@tip_w_03
+#: category=tip days=8-
+Here's a tip about your pack. Carry less than you think.
+A heavy bag slows you down and tires you out.
+Leave the stuff you won't use at home, in a safe spot.
+A light pack is a quiet pack, and a quiet pack gets you home.
+
+@tip_w_04
+#: category=tip days=8-
+Heavy loads change how you move.
+If you feel yourself dragging, put something down.
+Drop the extra tools and the second coat.
+When something chases you, you want your legs working for you, not against you.
+
+@tip_w_05
+#: category=tip days=8-
+Let's talk about boredom, because it's real.
+When there's nothing to do, your mood sinks without telling you.
+Read a book. Play a game. Do a crossword with a pencil.
+A bored survivor makes sloppy choices. Keep your mind busy.
+
+@tip_w_06
+#: category=tip days=8-
+If you feel unhappy, don't ignore it.
+Sad is a kind of tired, and it makes everything harder.
+Eat something warm, tidy up, listen to music, go outside if it's safe.
+Small comforts add up. I've built a whole life on them.
+
+@tip_w_07
+#: category=tip days=8-
+Bandage tip. If you're bleeding, stop the bleeding first.
+Then clean the wound and wrap it with something clean.
+Change the wrap before it gets dirty, not after.
+A bad wound left alone gets a lot worse, fast.
+
+@tip_w_08
+#: category=tip days=8-
+Keep a few clean rags and some bandages in your bag at all times.
+When you need them, you won't want to go looking.
+Torn sheets work in a pinch. Boil them first if you can.
+Dirty wraps invite trouble. Clean ones keep you walking.
+
+@tip_w_09
+#: category=tip days=8-
+A scratch isn't nothing, out here.
+Anything that breaks the skin can go bad.
+Clean it and cover it, even if it only stings a little.
+Then check it in the morning. Heat and redness mean trouble.
+Don't wait to find out.
+
+@tip_w_10
+#: category=tip days=8-
+When to sleep. Earlier than you think.
+If your eyes sting and your thoughts get slow, you're past due.
+A tired person misses the noise at the window.
+Find a room with a door and no easy way in, and get some rest.
+
+@tip_w_11
+#: category=tip days=8-
+Sleep in a place you've checked twice.
+Look in the closets, under the beds, behind the curtains.
+Then lock what you can and block what you can't.
+You can't be careful when you're asleep, so do it before.
+
+@tip_w_12
+#: category=tip days=8-
+Farming tip. Plant what you'll actually eat.
+Cabbage and potatoes forgive mistakes. Fancy things don't.
+Water them evenly and keep the weeds down.
+Then be patient. Dirt doesn't work on our schedule.
+
+@tip_w_13
+#: category=tip season=spring days=8-
+Spring is the time to get seeds into the ground.
+Turn the soil first, and get rid of the stones.
+Plant in rows, so you can find everything later.
+If a frost is coming, cover the little ones for the night.
+
+@tip_w_14
+#: category=tip days=8-
+Fishing tip. Be patient, and be quiet.
+Early morning and dusk are the best times, and the water is calmer.
+A simple rod and a bit of bait go a long way.
+Fish is good food, and it doesn't need to be chased.
+
+@tip_w_15
+#: category=tip days=8-
+If you've got a pond or a creek nearby, try fishing.
+Cast, wait, and don't talk to the fish. They hate that.
+Cook what you catch right away, and cook it all the way through.
+Last Hope Radio's fishing department is a catalog of excuses.
+
+@tip_w_16
+#: category=tip power=off days=8-
+Generator tip. Check the fuel before you start it, not after.
+A generator that runs dry in a hurry can be hard to start again.
+Keep a little extra in a safe container, away from any flame.
+Big Doug sulks when I forget.
+
+@tip_w_17
+#: category=tip power=off days=8-
+When you refill a generator, shut it off first and let it cool.
+Hot metal and fuel don't mix.
+Do it in daylight, and do it slowly.
+A spill is a waste, and a spark is a disaster.
+
+@tip_w_18
+#: category=tip power=off days=8-
+Only run what you need on a generator.
+A fridge, a few lights, a radio. That's plenty.
+Every extra plug is another sip of fuel.
+And keep the exhaust well away from any open window.
+
+@tip_w_19
+#: category=tip power=off days=8-
+Generators are loud. That's the cost of having light.
+They can draw attention to a house, so put yours in a place where the noise is covered.
+Run it when you need to, and don't leave it running all night.
+Light is nice. Quiet is nicer.
+
+@tip_w_20
+#: category=tip water=off days=8-
+The taps are dry, so let's talk about rain barrels.
+Put one under every drain pipe you've got.
+Keep a lid or screen on top so the bugs stay out.
+Boil it before you drink it. Always.
+
+@tip_w_21
+#: category=tip water=off days=8-
+If you've got a barrel, check it after every rain.
+Dump out anything green or smelly, and start over.
+Set a few pots out, too, for when the barrel fills up.
+Water is the one thing you can't live without. Treat it kindly.
+
+@tip_w_22
+#: category=tip days=8-
+Car tip. Before you drive anywhere, check the gas gauge.
+Then check the tires, and look under the hood.
+A car that dies in the middle of the road is a bad place to be.
+Walk around it once. Make sure nothing's waiting.
+
+@tip_w_23
+#: category=tip days=8-
+If a car is making a funny sound, believe it.
+It will only get worse, and it will happen at the worst time.
+A little oil and a good battery will keep an engine running.
+Learn the basics. It's a skill worth having.
+
+@tip_w_24
+#: category=tip days=8-
+Cars are loud, and they're fast, but they aren't safe.
+An engine in the night calls everyone for a long way.
+Drive when you have to, not when you want to.
+And always know which way you'd walk if the car stopped.
+
+@tip_w_25
+#: category=tip days=8-
+Fire safety. Never leave a fire alone, not even a small one.
+Keep it in a pit or a metal container, away from curtains and wood.
+Keep water or a bucket of dirt close by.
+A house fire is the end of a house. Don't let a candle start one.
+
+@tip_w_26
+#: category=tip days=8-
+Candles are great, until they aren't.
+Put them in a holder on a flat surface, never near paper.
+Blow them out before you sleep, every single night.
+A fire at night is the worst kind of surprise.
+
+@tip_w_27
+#: category=tip days=8-
+Smoke from a fire can be seen from far away, and so can the glow.
+If you light one, keep it low, and keep it inside a closed room.
+Cover the windows. Cook early in the day.
+A fire is warm and helpful, but it's also a signal flare.
+
+@tip_w_28
+#: category=tip tod=night days=8-
+Night tip. If you have to move after dark, take it slow.
+Dark makes everything quieter, and it makes you quieter too.
+Stay near walls and hedges, and don't use a light.
+Let your eyes adjust for a few minutes. It's worth the wait.
+
+@tip_w_29
+#: category=tip tod=night days=8-
+Stealth at night means fewer steps, not faster ones.
+Walk, don't run. Put your foot down gently.
+Stop every so often, and listen.
+If something is nearby, you'll often hear it before you see it.
+
+@tip_w_30
+#: category=tip tod=night days=8-
+Don't carry a bright light at night. It's a beacon.
+If you must, shield it and keep it low.
+The moon is usually enough, if you give it time.
+Dark is your friend. It hides you as well as it hides them.
+
+@tip_w_31
+#: category=tip days=8-
+Don't fight a crowd. You're not going to win.
+One of them is manageable. Ten of them is a different story.
+If you see a group, go the other way, quietly.
+There's no medal for being brave in the open.
+
+@tip_w_32
+#: category=tip days=8-
+If things go wrong, don't panic. Panic is loud.
+Back up toward a door or a fence, and use it.
+Get through, close it, and keep moving.
+You can fight another day. Or never. That's my plan.
+
+@tip_w_33
+#: category=tip days=8-
+A good fight is a short one.
+If you've got to swing, swing and step back, and don't stand and trade.
+Tired arms miss. Know when to run.
+The best fight is one you walked away from before it started.
+
+@tip_w_34
+#: category=tip days=8-
+Helping each other tip. Share what you can spare.
+Leave a note, leave a can of something, leave a sign.
+Don't open the door for strangers, but don't stop being kind.
+That's Last Hope Radio's whole philosophy, and it fits on a napkin.
+
+@tip_w_35
+#: category=tip days=8-
+If you've got a neighbor, check on them. From a distance.
+A wave from the window, a note under the door.
+Somebody out there is feeling alone right now.
+It's cheap to be kind, and it matters more than you'd think.
+
+@tip_w_36
+#: category=tip days=8-
+A buddy is worth two bags of supplies.
+Take turns keeping watch and take turns sleeping.
+Share the heavy things, and share the plan.
+Out here, two people see twice as much, and fear half as much.
+
+@tip_w_37
+#: category=tip days=8-
+Keep your windows covered at night, and your doors locked.
+Make it a habit. A habit works when you're tired and don't think.
+Check them before you sleep, every single time.
+Safe is boring, and boring is good.
+
+@tip_w_38
+#: category=tip days=8-
+Food tip. Eat before you're starving.
+A hungry person makes bad choices and slow decisions.
+Keep a few snacks that don't spoil in your pocket.
+It's hard to be careful on an empty stomach.
+
+@tip_w_39
+#: category=tip days=8-
+Water tip. Drink before you're thirsty.
+By the time your mouth feels dry, you're already behind.
+Carry a bottle and sip all day.
+It's the easiest habit to build, and the hardest one to regret.
+
+@tip_w_40
+#: category=tip days=8-
+Take a minute at the end of each day.
+Count your food, your water, your bandages, your fuel.
+Write the numbers down, if you've got a pencil.
+Planning for tomorrow is the closest thing to magic we've got.
+
+@backsell_w_01
+#: category=backsell days=8-
+That one had a good beat.
+I tapped my foot on the console.
+Don't tell the engineer. He's me.
+
+@backsell_w_02
+#: category=backsell days=8- match=vocal
+Well, that was lovely.
+I think I held my breath for the last verse.
+Let me breathe, and then we'll go again.
+
+@backsell_w_03
+#: category=backsell days=8-
+I'd forgotten that one was in the stack.
+Finding it again felt like finding a dollar in a coat.
+Good record. Good day.
+
+@backsell_w_04
+#: category=backsell days=8-
+That song always makes me think of a long drive.
+Windows down, no hurry.
+Someday. Maybe. Let's say someday.
+
+@backsell_w_05
+#: category=backsell days=8-
+That was a good one for doing the dishes.
+Not that I did the dishes.
+But I could have.
+
+@backsell_w_06
+#: category=backsell days=8- match=vocal
+I sang along to that.
+The cat left the room.
+I'll take it as a review.
+
+@backsell_w_07
+#: category=backsell days=8-
+That's a record that deserves a bigger room.
+I'm in a small room, so you'll have to imagine it.
+Last Hope Radio, one hundred point four.
+
+@backsell_w_08
+#: category=backsell days=8-
+Some songs are like old friends.
+They show up, they say the thing, and they leave.
+No small talk. I respect that.
+
+@backsell_w_09
+#: category=backsell days=8-
+I like how that one ended.
+Not too fast, not too slow.
+Just enough, and then quiet.
+
+@backsell_w_10
+#: category=backsell tod=morning days=8-
+That's one to have with a hot drink.
+Mine is lukewarm, but I'm grateful.
+Here's to the morning.
+
+@backsell_w_11
+#: category=backsell tod=evening days=8-
+That's an end-of-the-day song if I ever heard one.
+It sounds like a porch light.
+Stay warm, and stay in.
+
+@backsell_w_12
+#: category=backsell tod=night days=8-
+That one belongs to the late hours.
+It's me, the hum of the transmitter and a good record.
+I could do this forever. Maybe I am.
+
+@backsell_w_13
+#: category=backsell weather=rain days=8-
+That was a good rain song.
+Though honestly, everything sounds like a rain song right now.
+The gutter has been performing all along.
+
+@backsell_w_14
+#: category=backsell weather=storm days=8-
+That went well with the thunder.
+I think the sky wants a credit.
+Third-billed, behind the band.
+
+@backsell_w_15
+#: category=backsell weather=snow days=8- match=slow
+Snow and a slow song.
+It's the best combination there is.
+Warm hands, please, if you can find a mug.
+
+@backsell_w_16
+#: category=backsell weather=hot days=8-
+That song didn't help with the heat.
+Nothing helps with the heat.
+But it was nice, and I felt it.
+
+@backsell_w_17
+#: category=backsell power=off days=8-
+That one cost a little diesel, and it was worth it.
+Big Doug grumbled, then purred.
+Next record's on the way.
+
+@backsell_w_18
+#: category=backsell days=8-
+They don't write them like that anymore.
+Well. They don't write them at all.
+Anyway, lucky us, we have the records.
+
+@backsell_w_19
+#: category=backsell days=8-
+I had a point to make there.
+The song made it better.
+I'll take that trade.
+
+@backsell_w_20
+#: category=backsell days=8- match=vocal
+That one has a lot of heart.
+I could feel the singer leaning into the microphone.
+That's what a good record does.
+
+@backsell_w_21
+#: category=backsell days=8-
+I wrote down that title for later.
+I keep a little list of the keepers.
+It's getting long, which is a good problem.
+
+@backsell_w_22
+#: category=backsell days=8-
+If you needed that one, I'm glad.
+If you didn't, I did.
+Either way, it did its job.
+
+@backsell_w_23
+#: category=backsell phase=months days=8-
+Some of these songs are older than I am.
+They're still here, and so are we.
+That counts for something.
+
+@backsell_w_24
+#: category=backsell days=8- match=slow
+That was a quiet one.
+I like the quiet ones best now.
+They fit the world outside the window.
+
+@backsell_w_25
+#: category=backsell days=8-
+That's the one. Good song.
+Let me flip the next record, and we'll keep going.
+Don't go anywhere.
+
+@id_w_01
+#: category=station_id days=8-
+Last Hope Radio, one hundred point four.
+Still on, still here.
+
+@id_w_02
+#: category=station_id days=8-
+This is one hundred point four, Last Hope Radio.
+Keeping the lights on, one record at a time.
+
+@id_w_03
+#: category=station_id days=8-
+You're listening to Last Hope Radio.
+That's one hundred point four on your dial.
+Thanks for being here.
+
+@id_w_04
+#: category=station_id days=8-
+One hundred point four, Last Hope Radio.
+Broadcasting from a small building at the edge of town.
+Quiet, but not gone.
+
+@id_w_05
+#: category=station_id days=8-
+Last Hope Radio, one hundred point four.
+Music for the long indoor hours.
+
+@id_w_06
+#: category=station_id days=8-
+This is Milo, with Last Hope Radio.
+One hundred point four. Same place, same signal.
+
+@id_w_07
+#: category=station_id days=8-
+That's one hundred point four, Last Hope Radio.
+The station that stays on so you can stay in.
+
+@id_w_08
+#: category=station_id tod=night days=8-
+It's late. This is Last Hope Radio, one hundred point four.
+Keep it quiet, keep it low.
+
+@id_w_09
+#: category=station_id tod=morning days=8-
+Morning on Last Hope Radio, one hundred point four.
+The coffee is on. The records are warm.
+
+@id_w_10
+#: category=station_id power=off days=8-
+Last Hope Radio, one hundred point four.
+Brought to you by Big Doug and a tank of diesel.
+
+@id_w_11
+#: category=station_id days=8-
+Last Hope Radio, one hundred point four.
+If you hear this, you've got company.
+
+@id_w_12
+#: category=station_id phase=months days=8-
+Last Hope Radio, one hundred point four.
+Still here, after all this time. Thank you.
+
+@humor_w_01
+#: category=humor days=8-
+I tried to organize the record library alphabetically today.
+Then by decade. Then by mood. Then by how much I like the cover.
+Now it's in piles on the floor.
+I call it the chaos catalog. It's very advanced.
+
+@humor_w_02
+#: category=humor days=8-
+I found a stapler in the supply closet.
+It still works. I stapled something just to hear it.
+Now I'm looking for more things to staple.
+This is what leisure looks like at the end of the world.
+
+@humor_w_03
+#: category=humor days=8-
+The cat knocked a mug off the console again.
+He looked right at me while he did it.
+I think he's testing gravity.
+So far, gravity is winning.
+
+@humor_w_04
+#: category=humor days=8-
+Our station has a new policy.
+If the coffee is bad, we call it a feature.
+This morning's coffee is a feature of the highest order.
+You could stand a spoon in it.
+
+@humor_w_05
+#: category=humor days=8-
+I practiced my radio voice in the mirror today.
+It's lower than my real voice. Slightly.
+Then I forgot and said hello in the regular one.
+The mirror didn't care. The mirror was very kind.
+
+@humor_w_06
+#: category=humor days=8-
+Somebody asked, through the usual channel of me talking to myself,
+what the best part of this job is.
+No commute. That's the answer.
+The ladder to the roof is as long as it gets.
+
+@humor_w_07
+#: category=humor days=8-
+Last Hope Radio's guide to Monday.
+Step one: it's Monday. Step two: there's no step two.
+I lost track of the days of the week weeks ago.
+Today is Maybe-day. Enjoy it.
+
+@humor_w_08
+#: category=humor days=8- power=off
+I'm a very good listener, they say.
+Mostly because nobody here talks back.
+Except Big Doug, who grumbles. And the cat, who judges.
+We're a tough crowd. But we're a crowd.
+
+@humor_w_09
+#: category=humor days=8-
+I found a box of old promo mugs in the closet.
+They say the name of a station that doesn't exist anymore.
+I'm using them to hold pens, and sometimes soup.
+Brand loyalty is a strange thing.
+
+@humor_w_10
+#: category=humor days=8-
+Want to know my plan for world peace?
+Everyone sits very still for a few hours and listens to a record.
+It's not much of a plan. But it's a start.
+And I'll provide the records.
+
+@humor_w_11
+#: category=humor days=8-
+I dropped my sandwich on the floor today.
+The cat looked at it. I looked at it. We both thought about it.
+He got there first.
+Tonight, I'm learning to share.
+
+@humor_w_12
+#: category=humor days=8-
+The old station manager had a sign that said no eating at the board.
+I'm eating at the board right now.
+It's a small rebellion. It tastes like crackers.
+I hope the sign forgives me.
+
+@humor_w_13
+#: category=humor days=8-
+My dice rolled badly again this week.
+I don't mean the game. I mean the generator, the weather, and the coffee.
+If life is a role-playing game, I'm playing a very patient gnome.
+No special abilities. Great hat.
+
+@humor_w_14
+#: category=humor days=8-
+Did you know radio waves travel at the speed of light?
+Yes. And I still can't get my socks to dry in under a day.
+Science has some catching up to do.
+Anyway, that's my report.
+
+@humor_w_15
+#: category=humor days=8-
+The cat sat on the board and played a song for four seconds.
+It was the wrong one. It was also the best one.
+Static, if you're listening, you have the job.
+I'll be in the corner, writing a protest letter.
+
+@breakout_w_01
+#: category=break_out days=8- power=off
+Quick generator check. Big Doug sounds a little off.
+I'm going to listen to him from up close.
+Back in a few minutes. Stay here, and stay low.
+
+@breakout_w_02
+#: category=break_out tod=day days=8-
+Time for lunch.
+Today's menu is crackers, canned fruit, and optimism.
+I'll be right back. Here's some music while I chew.
+
+@breakout_w_03
+#: category=break_out days=8-
+I'm heading up for a roof walk.
+The news desk needs an update, and the view is free.
+Enjoy the music. I'll tell you what I see.
+
+@breakout_w_04
+#: category=break_out days=8-
+I need to stretch my legs and check the doors.
+It's a small station, so that takes about two minutes.
+The rest is me pretending. Back soon.
+
+@breakout_w_05
+#: category=break_out tod=morning days=8-
+Quick break. The coffee is calling, and it's not nice about it.
+I'll be right back with something hot.
+Here's some music to keep you company.
+
+@breakout_w_06
+#: category=break_out tod=evening days=8-
+Hold on, folks. I need to feed the cat and top off the lamp.
+It'll take a few minutes.
+Here's a song while I'm gone. Last Hope Radio will be right back.
+
+@breakback_w_01
+#: category=break_back days=8- power=off
+Back. Big Doug is fine. He just wanted attention.
+I told him I understand that feeling.
+Last Hope Radio is back on the air.
+
+@breakback_w_02
+#: category=break_back tod=day days=8-
+And I'm back from lunch.
+It wasn't much, but it was warm-ish.
+How are you doing out there? I hope you're eating something.
+
+@breakback_w_03
+#: category=break_back days=8- lead=yes
+Back from the roof. The view is quiet.
+A bird looked at me for a while. I think we made peace.
+That's the whole report. On with the music.
+
+@breakback_w_04
+#: category=break_back days=8- lead=yes
+All the doors are locked and the windows are checked.
+I walked the whole building. It took two minutes, including the sigh.
+Everything's fine. Let's play something.
+
+@breakback_w_05
+#: category=break_back tod=morning days=8-
+I'm back, and the coffee is hot.
+Hot enough to hurt a little. Good.
+Thanks for waiting. Here we go.
+
+@breakback_w_06
+#: category=break_back tod=evening days=8- lead=yes
+Back. The cat is fed, the lamp is full, and the mood is good.
+The cat is already asleep. He eats, and then he sleeps.
+He has it figured out. Let's play a record.
+
+@signon_w_01
+#: category=signon tod=morning weather=clear days=8-
+Good morning. This is Milo, on one hundred point four.
+The sky is clear, the coffee is hot, and the board is warm.
+I slept almost five hours, which is basically a vacation.
+Let's start the day gently.
+
+@signon_w_02
+#: category=signon tod=morning weather=rain days=8-
+Morning, everyone. It rained all night.
+I counted three leaks in the control room.
+I gave them names. The big one is Gerald.
+Put out your buckets, and let's start the day.
+
+@signon_w_03
+#: category=signon tod=morning weather=storm days=8-
+Morning. That was a loud night, wasn't it?
+The wind took half the gutter, and thunder shook the shelves.
+But the signal's on, and so am I.
+Let's take it slow and listen to the sky settle down.
+
+@signon_w_04
+#: category=signon tod=morning weather=fog days=8- lead=yes
+Good morning, from inside a cloud.
+That's where the station is today, apparently.
+I can hear a few birds, but I can't see a single one.
+Stay in, stay soft, and we'll start with something gentle.
+
+@signon_w_05
+#: category=signon tod=morning weather=cold days=8-
+Good morning. It's very cold, and I'm very aware of it.
+The coffee froze a little in the mug, and I think that's a record.
+Bundle up, stay in, and let's do this together.
+Last Hope Radio is open.
+
+@signon_w_06
+#: category=signon tod=morning power=off days=8-
+Good morning from the dark side of the grid.
+No lights, no hum, just Big Doug and a candle stub.
+I checked the tank and said a little prayer.
+Let's make this a good day, and a short one on fuel.
+
+@signon_w_07
+#: category=signon tod=morning weather=hot days=8- lead=yes
+Good morning, and it's already hot.
+The air is sitting on the building like a wet towel.
+Drink water now, before the day takes its share.
+We'll start with something slow and cool.
+
+@signon_w_08
+#: category=signon tod=morning phase=months days=8-
+Good morning, fellow indoor enthusiasts.
+I woke up and the first thing I did was check for you.
+You're here. So am I. That's a good start.
+Let's see what the day has in store.
+
+@signoff_w_01
+#: category=signoff_sleep days=8-
+That's all from me tonight.
+I checked the doors twice, and then once more.
+The tape will keep you company until morning.
+Lock up, keep the lights low, and keep listening.
+This is Milo, on one hundred point four.
+
+@signoff_w_02
+#: category=signoff_sleep days=8-
+I'm out of words and nearly out of energy.
+The cat is on the pillow, and I'm on the edge of it.
+Rest well, fellow indoor enthusiasts.
+I'll see you in the morning, if the morning allows it.
+
+@signoff_w_03
+#: category=signoff_sleep days=8-
+It's time for sleep. I mean it this time.
+I've said that three times, and the cat is judging me.
+Goodnight, everybody. Be gentle with yourselves.
+This is Last Hope Radio, one hundred point four.
+
+@signoff_w_04
+#: category=signoff_sleep weather=rain days=8-
+I'm going to sleep to the sound of the rain.
+It's the best lullaby anyone ever wrote.
+The tape will take over. I'll be back at dawn.
+Lock the door, keep the lights low, and keep listening.
+
+@signoff_w_05
+#: category=signoff_sleep weather=storm days=8-
+The storm is still grumbling, but I'm done for tonight.
+I've got a blanket over my head and a record in my heart.
+If the signal drops, it's the weather, not me.
+Goodnight, and stay low.
+
+@signoff_w_06
+#: category=signoff_sleep power=off days=8-
+I'm shutting Big Doug down to a whisper and getting some sleep.
+The tape plays on a small bit of fuel.
+It's dark out there, but we're not alone.
+Goodnight, everybody. Keep the lights low and keep listening.
+
+@signoff_w_07
+#: category=signoff_sleep weather=snow days=8-
+Snow is falling and I'm done for the night.
+The whole world feels like it's holding its breath.
+I'm going to hold mine, too, for about seven hours.
+Goodnight. Stay warm, and keep listening.
+
+@signoff_w_08
+#: category=signoff_sleep phase=months days=8-
+That's it for me tonight.
+Another day on the air. I don't take it for granted.
+Thank you for staying with me this long.
+Goodnight, fellow indoor enthusiasts. This is Milo, on one hundred point four.

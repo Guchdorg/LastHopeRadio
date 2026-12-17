@@ -1,0 +1,50 @@
+# let it ring: batch AC
+id: s1029_let_it_ring
+title: Let It Ring
+artist: a213_dee_dee_calhoun
+year: 1993
+genre: country
+mood: wry, defiant
+energy: 3
+tod: evening, night
+weather: rain
+season: fall
+phase: any
+themes: love, night
+vocal: f
+bpm: 116
+style: early 1990s honky-tonk country, sassy uptempo, twangy telecaster, honky-tonk piano, fiddle, shuffle drums, sassy female vocal, mid-tempo honky-tonk, weeping steel, barroom piano, swaggering vocal with a wink, 1990s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:54
+source: library
+seed: 68203
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I sat by the phone through a whole long week
+lyrics: Rehearsing the words I was gonna speak
+lyrics: Every ring was my aunt or the paper boy
+lyrics: And never the voice I wanted
+[section chorus]
+bars: 8
+lyrics: So let it ring, let it ring
+lyrics: I'm down at the honky-tonk, let it ring
+lyrics: I'm done waiting for you to call
+lyrics: Let it ring, I'm having a ball
+[section verse2 < verse]
+lyrics: The cord's still wrapped around the chair
+lyrics: I left a note that said not there
+lyrics: Let it ring till the dial goes dead
+lyrics: I'm out the door with the band instead
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: I used to jump at every sound
+lyrics: Now I'm the one spinning round
+lyrics: If you call, there's no one there
+lyrics: Just a dance floor and a prayer
+[section outro]
+bars: 4

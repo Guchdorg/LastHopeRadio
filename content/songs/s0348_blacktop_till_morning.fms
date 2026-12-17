@@ -1,0 +1,51 @@
+# blacktop till morning: batch L
+# est 3:00 (180s, 84 bars)
+id: s0348_blacktop_till_morning
+title: Blacktop Till Morning
+artist: a100_dakota_fenn
+year: 1990
+genre: heartland_rock
+mood: hopeful, tense
+energy: 4
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: road, night, freedom
+vocal: m
+source: library
+bpm: 112
+style: plainspoken heartland rock, acoustic strumming, harmonica, steady drums, raspy male vocal, building and open, 1990 production
+seed: 6637
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 12
+[section verse]
+bars: 8
+lyrics: Quit the plant on Friday with a handshake and a check
+lyrics: Gave my work boots to my brother and my radio to Dad
+lyrics: I've got a tank of gas, and a tire I can trust
+lyrics: And a county road that's longer than the one I ever had
+[section chorus]
+bars: 8
+lyrics: Blacktop till morning, blacktop till dawn
+lyrics: Blacktop till morning, till the miles are gone
+lyrics: I don't know where I'm headed, but I know where I've been
+lyrics: Blacktop till morning, and I'll start again
+[section verse2]
+bars: 8
+lyrics: Past the grain elevator, past the one-room school
+lyrics: Past the baseball diamond where I broke my wrist
+lyrics: Past the bar where Daddy drank, past the hill where I kissed
+lyrics: And I'm driving like the night's a thing I can't resist
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: A sky of cold hard diamonds and a moon cut in half
+lyrics: A rabbit on the shoulder and a hawk upon a pole
+lyrics: A farmhouse in the distance and a hound that's got a laugh
+lyrics: And I wonder who'll be living in the life I left behind
+[section outro]
+bars: 8

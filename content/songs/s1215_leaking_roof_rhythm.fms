@@ -1,0 +1,50 @@
+# leaking roof rhythm: batch B03
+id: s1215_leaking_roof_rhythm
+title: Leaking Roof Rhythm
+artist: a198_lightnin_cleve_harbison
+year: 1978
+genre: blues
+mood: wry, tense
+energy: 4
+tod: night
+weather: storm
+season: spring
+phase: any
+themes: home, rain, humor
+vocal: m
+bpm: 132
+style: 1970s fiery electric blues, fast electric guitar, slapping bass, crisp drums, raspy male vocal, driving shuffle
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:54
+source: library
+seed: 91143
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Drip, drip, drip in the kitchen pan
+lyrics: Drip, drip, drip in the bedroom bucket
+lyrics: Drip, drip, drip on the old TV
+lyrics: Rain's got a rhythm, I can't duck it
+[section chorus]
+bars: 8
+lyrics: Leaking roof rhythm, tap on the tin
+lyrics: Leaking roof rhythm, let it in
+lyrics: Pots and pans and a bathtub too
+lyrics: Leaking roof rhythm, the blues is you
+[section verse2 < verse]
+lyrics: Landlord says he'll fix it Tuesday
+lyrics: Landlord said that last July
+lyrics: Thunder's got a bass line going
+lyrics: I'll play along with the sky
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Pass me a pot, pass me a pan
+lyrics: Pass me a spoon, I'll conduct this band
+lyrics: All night long till the sun comes in
+lyrics: Leaking roof rhythm, let it begin
+[section outro]
+bars: 4

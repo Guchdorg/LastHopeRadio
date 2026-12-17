@@ -1,0 +1,50 @@
+# cassette crate cipher: batch B08
+id: s1436_cassette_crate_cipher
+title: Cassette Crate Cipher
+artist: a210_tru_element
+year: 1992
+genre: hiphop
+mood: upbeat, defiant
+energy: 4
+tod: evening, night
+weather: any
+season: summer
+phase: any
+themes: friends, night, small_town
+vocal: group
+source: library
+bpm: 92
+style: hip hop crew, jazzy samples, heavy drum break, deep bass, tag-team group raps, early 1990s, laid-back and confident
+seed: 26698
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Milk crate full of cassettes
+lyrics: Corner of the block
+lyrics: Passing the mic around the circle
+lyrics: Beat knocks like a clock
+[section chorus]
+bars: 8
+lyrics: Cassette crate cipher, round the ring
+lyrics: Trade it round the ring
+lyrics: Cassette crate cipher, round the ring
+lyrics: Everybody sings right along
+[section verse2 < verse]
+lyrics: First verse tight and clever
+lyrics: Second one's a joke
+lyrics: Third one's on a mission
+lyrics: Vibe is gonna soak
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Sun goes down on Broadway
+lyrics: Streetlights flicker slowly on
+lyrics: We'll keep the circle going
+lyrics: Until the break of dawn
+[section outro]
+bars: 8

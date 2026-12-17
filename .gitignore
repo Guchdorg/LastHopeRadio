@@ -1,0 +1,46 @@
+# build output and caches (large, regenerable)
+build/
+.cache/
+spike_audio/
+promo/build_*/
+promo/trailer_vo/
+promo/*.log
+# promo/content is a symlink into content/voice
+promo/content/voice
+promo/content
+
+# voice references and jingle source takes (audio, not distributed here)
+content/voice/*.wav
+content/jingle_sources/
+
+# generated mod files (rebuilt by mod/build.sh)
+mod/Contents/mods/LastHopeRadio/42/media/sound/
+mod/Contents/mods/LastHopeRadio/42/media/lua/shared/LastHopeRadio/SRS_Catalog.lua
+mod/Contents/mods/LastHopeRadio/42/media/scripts/LastHopeRadio_sounds.txt
+
+# python / logs / secrets
+__pycache__/
+*.pyc
+*.log
+.env
+*.key
+
+# private dev journal
+NOTES.md
+
+# any other audio
+*.wav
+*.flac
+*.ogg
+*.mp3
+
+# stray empty file with an unprintable name in the project root
+/
+
+# trailer renders and footage (large, regenerable from promo/blender and promo/trailer)
+promo/blender/out/
+promo/footage/
+promo/trailer/out/
+*.mp4
+*.mkv
+*.blend1

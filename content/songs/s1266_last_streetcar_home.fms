@@ -1,0 +1,30 @@
+# last streetcar home: batch B04
+id: s1266_last_streetcar_home
+title: Last Streetcar Home
+artist: a206_the_corner_table_quartet
+year: 1962
+genre: jazz_lounge
+mood: melancholy, peaceful
+energy: 1
+tod: night
+weather: fog
+season: fall
+phase: any
+themes: night, home, road
+vocal: none
+source: library
+bpm: 66
+style: instrumental cool jazz, vibraphone, upright bass, brushed drums, soft piano, late-night club feel, 1960s, slow and smoky
+seed: 92990
+form: intro theme theme2 bridge theme outro
+# est 3:09
+
+[section intro]
+bars: 4
+[section theme]
+bars: 8
+[section theme2 < theme]
+[section bridge]
+bars: 16
+[section outro]
+bars: 8

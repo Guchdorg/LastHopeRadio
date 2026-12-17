@@ -1,0 +1,44 @@
+id: s0730_dad_s_handwriting_on_the_barn
+title: Dad's Handwriting on the Barn
+artist: a023_painted_gate
+year: 1989
+genre: country
+mood: tender, melancholy
+energy: 3
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: family, memory
+vocal: group
+bpm: 94
+style: country rock, jangly guitars, pedal steel, solid drums, rough group vocal with harmonies, late 80s, earnest and warm
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:54
+source: library
+seed: 81426
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pencil figures on the rafters
+lyrics: every load of hay we stacked
+lyrics: a feed-store calendar on a nail
+lyrics: a note on the door that says come back
+[section chorus]
+bars: 12
+lyrics: Dad's handwriting on the barn, that's where he lives
+lyrics: in the lumber, in the numbers, in the chalk
+lyrics: Dad's handwriting on the barn, every line it gives
+lyrics: a little of the man, a little of his talk
+[section verse2 < verse]
+lyrics: I could tear it down and build it new
+lyrics: but I couldn't swing a hammer at those lines
+lyrics: I'll paint around his numbers, tell my kids
+lyrics: that's the way a farmer leaves his signs
+[section solo]
+bars: 8
+[section outro]
+bars: 4
+

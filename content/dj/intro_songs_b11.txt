@@ -1,0 +1,247 @@
+# Last Hope Radio: song intros, batch B11
+
+@intro_s1519_01
+#: category=intro for_song=s1519_feed_sack_curtains
+Painted Gate, with Feed Sack Curtains.
+Somebody's mother was very good with a needle.
+I respect anyone who can make a window look like a hug.
+
+@intro_s1520_01
+#: category=intro for_song=s1520_grain_elevator_lights
+This is Grain Elevator Lights, by Painted Gate.
+It's about the night shift at the co-op.
+I know a little about being the one light left on.
+
+@intro_s1521_01
+#: category=intro for_song=s1521_two_dollar_dance_floor
+Wade Pruitt and the Dry Fork Boys, with Two-Dollar Dance Floor.
+That's a fair price for a dance and a bruised toe.
+They don't charge that much anymore.
+
+@intro_s1522_01
+#: category=intro for_song=s1522_letter_from_the_panhandle
+Dub Garrison sings Letter from the Panhandle.
+It's a long way from Texas to Irvington.
+He makes the miles sound like a heartbeat.
+
+@intro_s1523_01
+#: category=intro for_song=s1523_the_cow_knows_the_way
+The Cow Knows the Way, by the Lonesome Pike Ramblers.
+This one is from nineteen fifty-nine.
+The cow in it is smarter than most of my plans.
+
+@intro_s1524_01
+#: category=intro for_song=s1524_coal_oil_lamp
+Ora Mae Kincaid, with Coal Oil Lamp.
+She sings it plain and low.
+Turn your own lights down for this one, if you've got any to turn.
+
+@intro_s1525_01
+#: category=intro for_song=s1525_gravel_truck_boogie power=off
+Red Mountain Boogie wants you to hear Gravel Truck Boogie.
+It's loud, it's dusty, and it has no manners.
+I'm turning it up. Big Doug can take it.
+
+@intro_s1526_01
+#: category=intro for_song=s1526_cheap_seats_loud_night
+Gideon Flatt, with Cheap Seats, Loud Night.
+Back-row tickets and a ringing in your ears.
+I'd trade a lot of things for a bad seat tonight.
+
+@intro_s1527_01
+#: category=intro for_song=s1527_turn_it_down_mrs_kowalski
+Mad Tuesday did this one in a garage in nineteen sixty-eight.
+It's called Turn It Down, Mrs. Kowalski.
+She never did, as far as the record shows.
+
+@intro_s1528_01
+#: category=intro for_song=s1528_mud_on_my_slide
+Lena Strickland, with Mud on My Slide.
+It rains in this one, and she doesn't mind.
+Neither do I, really. I just worry about the wiring.
+
+@intro_s1529_01
+#: category=intro for_song=s1529_orange_crate_skateboard
+This is the Ohio Fuse, and Orange Crate Skateboard.
+Someone in nineteen sixty-nine had a hammer and a good idea.
+I wish I'd had that kid's confidence.
+
+@intro_s1530_01
+#: category=intro for_song=s1530_welder_s_moon
+Cobalt Mercy, with Welder's Moon.
+Sparks, steel and a night shift.
+I soldered a ham radio once, and I needed a lie-down.
+
+@intro_s1531_01
+#: category=intro for_song=s1531_nails_by_the_pound
+Dell and Josie Pardue ran a hardware store, and they sing about it.
+This is Nails by the Pound.
+It's the most useful love song I own.
+
+@intro_s1532_01
+#: category=intro for_song=s1532_snow_day_soup
+Barley Moon, with Snow Day Soup.
+It isn't snowing here. I checked twice.
+I'll make the soup anyway and pretend.
+
+@intro_s1533_01
+#: category=intro for_song=s1533_mason_jar_constellation
+Lantern Creek sings Mason Jar Constellation.
+It's about fireflies in a jar.
+My cat Static would absolutely try to eat the constellation.
+
+@intro_s1534_01
+#: category=intro for_song=s1534_the_ferryman_s_daughter
+Opal Farnsworth, a woman and an autoharp.
+This is The Ferryman's Daughter.
+It's slow, it's lovely, and it's about waiting by a lamp.
+
+@intro_s1535_01
+#: category=intro for_song=s1535_lemon_tea_afternoon
+Gentle Weather, with Lemon Tea Afternoon.
+I don't have lemons. I have an opinion about lemons.
+That's close enough for this song.
+
+@intro_s1536_01
+#: category=intro for_song=s1536_keys_to_a_smaller_house
+Tom Whitacre sings Keys to a Smaller House.
+It's about packing up and starting over.
+I've been doing that with my shelves lately, on a very small scale.
+
+@intro_s1537_01
+#: category=intro for_song=s1537_streetlamp_hum
+Silver Lake Drive, with Streetlamp Hum.
+It's a quiet one for a quiet hour.
+Go look at a streetlight if you've got one.
+
+@intro_s1538_01
+#: category=intro for_song=s1538_lawn_chair_sunset
+Maple Street Social, with Lawn Chair Sunset.
+You can almost hear the neighbors talking in this one.
+I'd bring the iced tea. That's my whole contribution.
+
+@intro_s1539_01
+#: category=intro for_song=s1539_mixtape_maybe
+June Halloway, with Mixtape Maybe.
+I made a lot of those in my day.
+The secret is you always start with the song you're afraid of.
+
+@intro_s1540_01
+#: category=intro for_song=s1540_pocket_full_of_quarters
+Neon Carousel, with Pocket Full of Quarters.
+Arcade lights and sticky floors.
+My best score was on a machine that mostly ate coins.
+
+@intro_s1541_01
+#: category=intro for_song=s1541_shoulder_pad_revolution
+Dana Mercer wants you to hear Shoulder Pad Revolution.
+Everyone's blazer was huge in nineteen eighty-nine.
+I own one, and it has opinions.
+
+@intro_s1542_01
+#: category=intro for_song=s1542_wet_concrete_heart
+The Pale Umbrellas, with Wet Concrete Heart.
+It's a rainy song, and I mean that kindly.
+Put a towel by the door and listen.
+
+@intro_s1543_01
+#: category=intro for_song=s1543_moss_on_the_stereo
+Slugbark, with Moss on the Stereo.
+That's the newest record on my shelf, so turn it up a little.
+They make loud sound like honest work.
+
+@intro_s1544_01
+#: category=intro for_song=s1544_dormitory_radiator
+Paper Lanterns Burn, with Dormitory Radiator.
+It's about waking up cold in a college room.
+I'd forgotten how much I liked a clanking pipe.
+
+@intro_s1545_01
+#: category=intro for_song=s1545_steam_whistle_morning
+Rick Amundsen, with Steam Whistle Morning.
+When I was a kid, a whistle told the town what time it was.
+I miss that, a little.
+
+@intro_s1546_01
+#: category=intro for_song=s1546_payday_parade
+The Payroll Horns, with Payday Parade.
+There are horns, there's a conga line, and there's a man's whole week.
+I would join the line, if it were safe.
+
+@intro_s1547_01
+#: category=intro for_song=s1547_foreman_s_last_day
+Ricky Dale Hanover sings Foreman's Last Day.
+It's about forty years of showing up.
+Somebody told me that counts for a lot.
+
+@intro_s1548_01
+#: category=intro for_song=s1548_dry_well_blues
+Blind Henry Tolbert, with Dry Well Blues.
+One guitar, one foot and a thirsty field.
+Fill a glass of water, and listen to this one slowly.
+
+@intro_s1549_01
+#: category=intro for_song=s1549_parking_lot_shuffle
+Lightnin' Cleve Harbison, with Parking Lot Shuffle.
+It's two in the morning and nobody wants to go home.
+I know that feeling, from a different angle.
+
+@intro_s1550_01
+#: category=intro for_song=s1550_coal_dust_on_my_good_shirt
+The Bell Creek Boys, with Coal Dust on My Good Shirt.
+That's the fastest banjo I'll play for you today.
+Hold onto your hat. They won't wait for it.
+
+@intro_s1551_01
+#: category=intro for_song=s1551_co_op_calendar
+Roscoe and Alma Teague sing Co-op Calendar.
+It's about a feed store and a date circled in pencil.
+I love a man who plans his romance around seed corn.
+
+@intro_s1552_01
+#: category=intro for_song=s1552_stranger_on_the_ferry_deck
+Sapphire Embassy, with Stranger on the Ferry Deck.
+There's fog, there's a phone number on a matchbook, and there's drama.
+I've never been that mysterious in my life.
+
+@intro_s1553_01
+#: category=intro for_song=s1553_photocopy_love_letter
+Plastic Meridian, with Photocopy Love Letter.
+It's a love song about the office machine.
+I have deeply personal feelings about toner.
+
+@intro_s1554_01
+#: category=intro for_song=s1554_starch_and_satin
+The Cufflink Syndicate, with Starch and Satin.
+It's smooth, it's swaggering, and it has creases.
+I ironed a shirt for this once, and nobody saw it.
+
+@intro_s1555_01
+#: category=intro for_song=s1555_party_line_sweetheart
+The Honeywell Sisters, and Party Line Sweetheart.
+The whole street can hear every word on the phone.
+I think we're about to get a lot of gossip.
+
+@intro_s1556_01
+#: category=intro for_song=s1556_whittling_by_the_creek
+Here's Reuben Ashcroft and a guitar, with Whittling by the Creek.
+No words on this one.
+Just sit down somewhere and let your shoulders drop.
+
+@intro_s1557_01
+#: category=intro for_song=s1557_taxi_stand_at_three_a_m
+The Sapphire Room Sextet, with Taxi Stand at Three A.M.
+Horns, a walking bass, and a bit of city night air.
+It's the kind of tune that checks its watch.
+
+@intro_s1558_01
+#: category=intro for_song=s1558_snowfall_on_the_vibraphone
+The Corner Table Quartet plays Snowfall on the Vibraphone.
+It's slow and silvery and very good at being quiet.
+Turn the lights down and let it come down on you.
+
+@intro_s1559_01
+#: category=intro for_song=s1559_shoulder_to_the_plow
+The Mount Zion Gleaners, with Shoulder to the Plow.
+Four voices and a piano, and nothing else.
+Whatever you're carrying today, this one helps a little.

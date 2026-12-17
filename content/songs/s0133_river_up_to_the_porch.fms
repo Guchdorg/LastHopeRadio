@@ -1,0 +1,51 @@
+# river up to the porch: batch D song
+# est 3:04
+id: s0133_river_up_to_the_porch
+title: River Up to the Porch
+artist: a112_gutbucket_jones
+year: 1967
+genre: blues
+mood: tense, wry
+energy: 3
+tod: day, evening
+weather: rain, storm
+season: spring
+phase: any
+themes: river, rain, home
+vocal: m
+source: library
+bpm: 78
+style: rough barrelhouse blues, honky-tonk piano, bottleneck guitar, simple drums, rasping male vocal, rolling piano shuffle, 1960s Louisville bar
+seed: 4306
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: River's up to the porch and it's still coming on
+lyrics: we moved the chairs to the attic
+lyrics: and we moved the chickens too
+lyrics: mama's got the family Bible wrapped up in a sheet
+lyrics: and daddy's counting every board of what he built
+[section chorus]
+bars: 8
+lyrics: River up to the porch, river up to the door
+lyrics: I've never seen it rise like this before
+lyrics: we'll ride it out, we'll dig it
+lyrics: out, we'll bail it out and sing
+lyrics: river up to the porch, but we ain't gone
+[section verse2]
+bars: 8
+lyrics: The water's brown and curious, it's visiting the yard
+lyrics: it floated off my boots and my left-hand glove
+lyrics: I watch the fence posts disappear one by one
+lyrics: and I swear the catfish waved as they passed
+[section solo]
+bars: 8
+[section bridge]
+bars: 4
+lyrics: Every spring it takes a little more
+lyrics: but it always leaves the land behind it
+[section outro]
+bars: 4

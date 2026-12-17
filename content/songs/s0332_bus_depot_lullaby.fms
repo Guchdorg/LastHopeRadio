@@ -1,0 +1,52 @@
+# bus depot lullaby: batch L
+# est 3:00 (180s, 76 bars)
+id: s0332_bus_depot_lullaby
+title: Bus Depot Lullaby
+artist: a050_carter_lowell
+year: 1974
+genre: soft_rock
+mood: tender, peaceful
+energy: 1
+tod: night
+weather: any
+season: any
+phase: any
+themes: road, night, love
+vocal: m
+source: library
+bpm: 76
+meter: 3
+style: singer-songwriter soft rock waltz, fingerpicked acoustic guitar, soft strings, brushed drums, gentle male vocal, hushed and sleepy, early 1970s
+seed: 5789
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Hush now, little traveler, the clock says half past two
+lyrics: The bus is running late, but it's going to get here soon
+lyrics: A radiator's humming, and it's humming just for you
+lyrics: And the janitor is mopping to a quiet kind of tune
+[section chorus]
+bars: 8
+lyrics: Sleep, sleep, on the depot bench
+lyrics: Sleep, sleep, till the sun comes up
+lyrics: The road will wait for morning, and the driver's sipping tea
+lyrics: Sleep, sleep, little traveler, rest your head on me
+[section verse2]
+bars: 8
+lyrics: There's a woman with a baby and a cardboard box of shoes
+lyrics: There's a sailor with a paper and a face as young as spring
+lyrics: A man who's lost his wallet and he's trying not to cry
+lyrics: And the tired old terminal has room for everything
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: When the engine starts to rumble and the doors swing wide
+lyrics: I will wake you with a whisper, and I'll carry what you own
+lyrics: But until the morning's coming, close your eyes and slide
+lyrics: Into dreams about the highway, and I'll keep out the cold
+[section outro]
+bars: 8

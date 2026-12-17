@@ -1,0 +1,50 @@
+# boss man don't know my name: est 3:05
+id: s0216_boss_man_don_t_know_my_name
+title: Boss Man Don't Know My Name
+artist: a107_big_eddie_moss
+year: 1964
+genre: blues
+mood: wry, defiant
+energy: 3
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: work, humor
+vocal: m
+bpm: 88
+style: 1960s Chicago electric blues, shuffle drums, stinging guitar, walking bass, barrelhouse piano, big gruff male vocal, twelve-bar groove
+seed: 18433
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Been working here ten long years, ten years in the rain
+lyrics: been working here ten long years, he don't know my name
+lyrics: he gave me a watch last June and the engraving says Jim
+lyrics: and my name's not Jim, but I wore it for him
+[section chorus]
+bars: 8
+lyrics: Boss man don't know my name
+lyrics: Boss man don't know my name
+lyrics: he knows my number, he knows my pay
+lyrics: he don't know my name, no way
+[section verse2]
+bars: 8
+lyrics: Lord, I come in early and I leave at night
+lyrics: I sweep the floor till the whole place shines bright
+lyrics: the big shot walks right by me and he tips his hat
+lyrics: to everybody but me, imagine that
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: So I'll go home to my baby and I'll sit with my guitar
+lyrics: and tell the whole wide world just what we are
+lyrics: and when I finally go and the whistle's blown
+lyrics: they'll say, he was a man of his own
+[section outro]
+bars: 4

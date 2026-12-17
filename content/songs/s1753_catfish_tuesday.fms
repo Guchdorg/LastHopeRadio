@@ -1,0 +1,48 @@
+# catfish tuesday: batch B16
+id: s1753_catfish_tuesday
+title: Catfish Tuesday
+artist: a114_tin_roof_shuffle
+year: 1982
+genre: blues
+mood: upbeat, wry
+energy: 3
+tod: evening
+weather: hot
+season: summer
+phase: any
+themes: friends, humor, river
+vocal: group
+source: library
+bpm: 110
+style: swampy blues, early 1980s, boogie piano, slide guitar, shuffling drums, gruff male lead vocal
+seed: 94856
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:46
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Grease is popping in the iron pot
+lyrics: Cornmeal flying in the air
+lyrics: Uncle Hoyt is working the fryer
+lyrics: Everybody's standing around there
+[section chorus]
+bars: 8
+lyrics: Catfish Tuesday, catfish fried
+lyrics: Hush puppies on the side
+lyrics: Catfish Tuesday, hot and good
+lyrics: Wouldn't change it if I could
+[section verse2 < verse]
+lyrics: Hot sauce dripping down my chin
+lyrics: Cold beer from a wash tub
+lyrics: Piano's rolling on the porch
+lyrics: Everybody's grinning, ear to ear
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Pull a chair up to the table
+lyrics: Eat as much as you are able
+[section outro]
+bars: 4

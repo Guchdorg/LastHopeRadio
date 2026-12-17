@@ -1,0 +1,44 @@
+# glow of the late show: batch X
+id: s0858_glow_of_the_late_show
+title: Glow of the Late Show
+artist: a130_angular_sunday
+year: 1986
+genre: new_wave
+mood: peaceful, wry
+energy: 2
+tod: night
+weather: clear
+season: winter
+phase: any
+themes: night, home
+vocal: group
+bpm: 94
+style: jangly new wave, bright guitar, bubbling synth, danceable drums, earnest male vocal, jangly new wave, bright guitar, bubbling synth, soft danceable drums, earnest male vocal, mid 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:03
+source: library
+seed: 82282
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: TV hums with the sound turned low
+lyrics: Black and white in a bluish glow
+lyrics: Cat on the cushion, blanket tight
+lyrics: Nothing on but the late show light
+[section chorus]
+bars: 8
+lyrics: In the glow of the late show
+lyrics: Nowhere I need to go
+lyrics: Static and a quiet scene
+lyrics: In the glow of the late show, a dream
+[section verse2 < verse]
+lyrics: Host says goodnight to a laugh track crowd
+lyrics: Dishes in the sink, but I'm not loud
+lyrics: Everyone's asleep, it's only me
+lyrics: And the glow of the screen, I see
+[section solo]
+bars: 24
+[section outro]
+bars: 4

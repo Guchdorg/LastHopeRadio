@@ -1,0 +1,49 @@
+# mist on the mountain: batch A
+id: s0032_mist_on_the_mountain
+title: Mist on the Mountain
+artist: a118_laurel_fork_mountain_band
+year: 1976
+genre: bluegrass
+mood: peaceful, tender
+energy: 2
+tod: morning
+weather: fog
+season: any
+phase: any
+themes: nature, home, memory
+vocal: group
+bpm: 84
+seed: 32323
+source: library
+style: progressive bluegrass, soft banjo, mandolin, dobro, upright bass, smooth group harmonies, 1970s, slow misty morning feel
+form: intro verse chorus dobro verse2 chorus verse3 chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The valley's filled with cotton and the roosters sing alone
+lyrics: the creek is just a whisper that I follow by the stone
+lyrics: I can't see the next hill, but I've known it since a boy
+lyrics: and I'm walking on the memory of the joy
+[section chorus]
+bars: 8
+lyrics: There's mist on the mountain, it's covering the town
+lyrics: there's mist on the mountain, and the sun is coming down
+lyrics: slowly, slowly, the world is coming clear
+lyrics: there's mist on the mountain, and I'm here
+[section dobro]
+bars: 8
+[section verse2 < verse]
+lyrics: My father walked this ridgeline in a fog like this
+lyrics: he'd tilt his hat back and he'd smile at what he missed
+lyrics: he said what you can't see is what you hold the most
+lyrics: and I'm thinking of him now, like a ghost
+[section verse3 < verse]
+lyrics: Now the sun is breaking through and the hillsides glow
+lyrics: there's the barn, there's the river, there's the road I know
+lyrics: the fog was just a blanket on a world that's not gone
+lyrics: and I'm standing on the mountain with the dawn
+[section outro]
+bars: 4

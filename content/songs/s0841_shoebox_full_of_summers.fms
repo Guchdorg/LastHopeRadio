@@ -1,0 +1,44 @@
+# shoebox full of summers: batch X
+id: s0841_shoebox_full_of_summers
+title: Shoebox Full of Summers
+artist: a058_margaret_quill
+year: 1969
+genre: folk
+mood: tender, melancholy
+energy: 2
+tod: morning, day
+weather: clear
+season: summer
+phase: any
+themes: memory, family
+vocal: f
+bpm: 92
+style: early folk revival, acoustic guitar, dulcimer, pure clear female soprano vocal, early folk revival, acoustic guitar, dulcimer, pure clear female soprano, late 1960s, wistful
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:57
+source: library
+seed: 82265
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Under the bed there's a shoebox old
+lyrics: Snapshots curling, edges rolled
+lyrics: Me at the lake with a fishing pole
+lyrics: Daddy laughing, tall and bold
+[section chorus]
+bars: 8
+lyrics: Shoebox full of summers
+lyrics: Tied up with a string
+lyrics: Shoebox full of summers
+lyrics: Every little thing
+[section verse2 < verse]
+lyrics: Grandma's hat and the garden hose
+lyrics: Cousins running, wet bare toes
+lyrics: Nobody wrote the dates on back
+lyrics: Still I know each one by sight
+[section solo]
+bars: 20
+[section outro]
+bars: 4

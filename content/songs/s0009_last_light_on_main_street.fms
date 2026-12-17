@@ -1,0 +1,50 @@
+# last light on main street: batch A
+id: s0009_last_light_on_main_street
+title: Last Light on Main Street
+artist: a009_cumberland_switchback
+year: 1991
+genre: country
+mood: wry, hopeful
+energy: 4
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: small_town, home
+vocal: group
+bpm: 100
+seed: 9644
+source: library
+style: modern country rock, bright banjo, crunchy electric guitar, steady stomping drums, group vocals with big harmonies, early 1990s production, anthemic
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hardware store has closed up and the diner's turned the sign
+lyrics: the barber sweeps the sidewalk like a million times
+lyrics: the courthouse clock is stuck at ten past nine
+lyrics: but a light above the pharmacy is shining
+[section chorus]
+bars: 8
+lyrics: The last light on Main Street is burning tonight
+lyrics: somebody's still up and they're keeping it bright
+lyrics: whatever's left of town, whatever's left of us
+lyrics: the last light on Main Street is enough
+[section verse2 < verse]
+lyrics: Pickup trucks are parking where the old drive-in once stood
+lyrics: a couple kids are singing on the tailgate in the dark
+lyrics: Miss Dolores waters ferns that were never going to bloom
+lyrics: she says that anything you tend will leave its mark
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: You can hang a dozen banners, you can paint a dozen signs
+lyrics: but a town is just a handful of the people who stay on
+lyrics: and as long as there's a window and a neighbor and a line
+lyrics: there's a Main Street even after everybody's gone
+[section outro]
+bars: 4

@@ -1,0 +1,30 @@
+# velvet elevator: batch B08
+id: s1432_velvet_elevator
+title: Velvet Elevator
+artist: a225_denny_z
+year: 1989
+genre: instrumental
+mood: peaceful, tender
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, memory
+vocal: none
+source: library
+bpm: 84
+style: late 1980s smooth jazz, breathy soprano saxophone lead, soft drum machine, electric piano, fretless bass, slow and silky
+seed: 48129
+form: intro theme theme2 bridge theme outro
+# est 3:03
+
+[section intro]
+bars: 4
+[section theme]
+bars: 12
+[section theme2 < theme]
+[section bridge]
+bars: 16
+[section outro]
+bars: 8

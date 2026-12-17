@@ -1,0 +1,50 @@
+# temp till further notice: est 2:42
+id: s0210_temp_till_further_notice
+title: Temp Till Further Notice
+artist: a089_dim_hallway
+year: 1989
+genre: alt_rock
+mood: wry, melancholy
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, humor
+vocal: group
+bpm: 112
+style: late 80s college alt rock, chiming jangly guitars, loping bass, restrained drums, deadpan group vocals, quirky and low-key, dry humor
+seed: 18427
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+source: library
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: They sent me to a desk with a stapler and a plant
+lyrics: the plant is plastic and the drawers are slant
+lyrics: there's a sticky note that says, ask Dave
+lyrics: and Dave quit in March, so I just guess and wave
+[section chorus]
+bars: 8
+lyrics: Temp till further notice, that's me
+lyrics: a smile and a lanyard and a borrowed chair
+lyrics: I know where the toner is, I know where it's been
+lyrics: temp till further notice, never seen
+[section verse2]
+bars: 8
+lyrics: I filed a thousand folders in an alphabet that bends
+lyrics: I learned the names of people who are not my friends
+lyrics: I took a long lunch and nobody knew
+lyrics: they have me down as the one in blue
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Nobody throws a party for the temp
+lyrics: nobody learns your name, they just assume
+lyrics: I know where the good chairs are hidden
+lyrics: and the Friday cake, and who's in the room
+[section outro]
+bars: 8

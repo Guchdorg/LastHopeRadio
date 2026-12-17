@@ -1,0 +1,49 @@
+# dial glowing green: batch R
+id: s0618_dial_glowing_green
+title: Dial Glowing Green
+artist: a081_bonnie_jean_foxworth
+year: 1978
+genre: soul_rnb
+mood: tender, hopeful
+energy: 3
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: road, night, memory
+vocal: f
+bpm: 92
+seed: 59121
+source: library
+style: gospel-tinged soul, organ, horns, steady drums, soaring female vocal, late 1970s, slow-burn night drive
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pickup windows rolled and the night is warm
+lyrics: Radio on low, just a station that fades
+lyrics: Dial is glowing green in the dashboard storm
+lyrics: Song comes through in a velvet shade
+[section chorus]
+bars: 8
+lyrics: Dial glowing green, hold me tight
+lyrics: Dial glowing green in the night
+lyrics: Play me the song that makes it right
+lyrics: Dial glowing green, a little light
+[section verse2]
+bars: 8
+lyrics: Voice from a town I will never see
+lyrics: Says it's a long way home to you
+lyrics: Plays a song that is meant for me
+lyrics: And I sing along like I always do
+[section bridge]
+bars: 16
+lyrics: Static comes and the song is gone
+lyrics: Turn the knob and the sky gets wide
+lyrics: Somewhere out there, someone's still on
+lyrics: Keeping a light on my side
+[section outro]
+bars: 8

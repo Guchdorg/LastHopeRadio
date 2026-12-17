@@ -1,0 +1,48 @@
+# glass between us: batch AD love ballads
+id: s1052_glass_between_us
+title: Glass Between Us
+artist: a217_cole_prentiss
+year: 1984
+genre: pop80s
+mood: melancholy, tender
+energy: 2
+tod: evening, night
+weather: fog
+season: any
+phase: any
+themes: love, loss
+vocal: m
+bpm: 70
+style: mid-1980s moody synth ballad, atmospheric synth pads, drum machine, huge gated reverb drums enter late, emotional male vocal, 1984
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:12
+source: library
+seed: 42013
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I see you through the window pane
+lyrics: The fog is on the glass
+lyrics: You wave and I can't hear a word
+lyrics: I watch the moments pass
+[section chorus]
+bars: 8
+lyrics: There's glass between us, only glass
+lyrics: Just a little wall
+lyrics: There's glass between us, hold on fast
+lyrics: I'll break it down, that's all
+[section verse2 < verse]
+lyrics: I pressed my palm against the cold
+lyrics: You pressed yours on the other side
+lyrics: We stood there like two ghosts of love
+lyrics: With nowhere left to hide
+[section bridge]
+bars: 8
+lyrics: Tell me what it is you need
+lyrics: Tell me what to do
+lyrics: I'll climb the highest wall there is
+lyrics: To get back to you
+[section outro]
+bars: 4

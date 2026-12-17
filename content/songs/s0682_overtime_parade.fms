@@ -1,0 +1,49 @@
+# overtime parade: batch T
+id: s0682_overtime_parade
+title: Overtime Parade
+artist: a126_the_parallel_aunts
+year: 1982
+genre: new_wave
+mood: upbeat, wry
+energy: 5
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, humor
+vocal: group
+bpm: 152
+seed: 70028
+source: library
+style: quirky new wave, jerky guitar, wobbly keyboards, tight drums, nasal male group vocals, 1982 production, bouncy and silly
+form: intro verse chorus verse2 chorus solo bridge chorus chorus chorus chorus chorus outro
+# est 2:56
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Whistle in the morning and a boss in a tie
+lyrics: Eight hours stretching to a quarter past nine
+lyrics: Everybody's marching in a wobbly line
+lyrics: Overtime, overtime, the pay is fine
+[section chorus]
+bars: 8
+lyrics: Overtime parade, overtime parade
+lyrics: March around the lathe in the sun and the shade
+lyrics: Overtime parade, we are the band
+lyrics: Time and a half for the clap of a hand
+[section verse2]
+bars: 8
+lyrics: Lunchbox trumpets and a gloves-on drum
+lyrics: Janitor's got a mop and he's playing it, hum
+lyrics: Shirts in a row like a row of flags
+lyrics: Pocket full of pencils and a dozen bags
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Left, right, left, right, count the cash
+lyrics: Left, right, left, right, make it last
+[section outro]
+bars: 8

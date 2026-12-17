@@ -1,0 +1,44 @@
+# coal camp lullaby: batch AA
+id: s0960_coal_camp_lullaby
+title: Coal Camp Lullaby
+artist: a174_rowan_pell
+year: 1969
+genre: folk
+mood: melancholy, tender
+energy: 1
+tod: night
+weather: cold
+season: winter
+phase: any
+themes: family, loss, home
+vocal: m
+bpm: 70
+style: 1960s folk, fingerpicked guitar, soft harmonica, hushed earnest male vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:12
+source: library
+seed: 82384
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hush now, baby, the whistle's gone
+lyrics: Daddy's lantern is on until dawn
+lyrics: Soot on the window and snow on the sill
+lyrics: The mountain is quiet and the mine is still
+[section chorus]
+bars: 8
+lyrics: Sleep, little one, the night is long
+lyrics: Sleep, and I'll hum our song
+lyrics: The shaft goes down but the morning comes
+lyrics: Sleep, little one, sleep
+[section verse2 < verse]
+lyrics: Mama's patching his Sunday sleeve
+lyrics: Sister dreams of a Christmas eve
+lyrics: The camp store lamp is a distant star
+lyrics: We'll make it, wherever we are
+[section solo]
+bars: 8
+[section outro]
+bars: 4

@@ -1,0 +1,48 @@
+# coffee till the sun comes round: batch AB
+id: s0986_coffee_till_the_sun_comes_round
+title: Coffee Till the Sun Comes Round
+artist: a159_lyle_stamper
+year: 1972
+genre: country
+mood: wry, tender
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, road, humor
+vocal: m
+bpm: 76
+style: countrypolitan, string section, piano, finger-snap rhythm, smooth crooning male vocal, smooth finger-snap crooning, brushed drums, string section, early 1970s countrypolitan, late-night diner mood
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:56
+source: library
+seed: 82410
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The waitress knows my name by now
+lyrics: She never asks me why I'm here
+lyrics: I stir my cup and watch the clock
+lyrics: Three a.m. and nothing's clear
+[section chorus]
+bars: 8
+lyrics: Pour me coffee till the sun comes round
+lyrics: I can't sleep, I won't go home
+lyrics: Pour me coffee till the sun comes round
+lyrics: Two more cups and I'm not alone
+[section verse2 < verse]
+lyrics: The jukebox hums a tune I know
+lyrics: A trucker nods across the way
+lyrics: We're two of a kind, awake and kind
+lyrics: Waiting on the break of day
+[section bridge]
+bars: 8
+lyrics: Pie under glass and a flickering sign
+lyrics: A radio low on the shelf
+lyrics: Folks like us keep the lights on late
+lyrics: Just to keep company with ourselves
+[section outro]
+bars: 4

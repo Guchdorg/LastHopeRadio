@@ -1,0 +1,50 @@
+# card carrying square: batch AF tribute acts
+id: s1079_card_carrying_square
+title: Card-Carrying Square
+artist: a221_the_payroll_horns
+year: 1981
+genre: heartland_rock
+mood: upbeat, wry
+energy: 4
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: humor, work
+vocal: group
+bpm: 138
+style: early 1980s bar-band pop-rock, punchy sax and horn section, doo-wop backing harmonies, harmonica, warm everyman male lead, 1981
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:54
+source: library
+seed: 7864
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Tie is straight
+lyrics: Shoes are shined
+lyrics: Home by ten
+lyrics: Peace of mind
+[section chorus]
+bars: 8
+lyrics: I'm a card-carrying square
+lyrics: And I'm proud, yes I am
+lyrics: A card-carrying square
+lyrics: With a thermos and a plan
+[section verse2 < verse]
+lyrics: Lunch is packed
+lyrics: Bills are paid
+lyrics: Early bird
+lyrics: Never strayed
+[section solo]
+bars: 44
+[section bridge]
+bars: 8
+lyrics: Call me boring
+lyrics: Call me plain
+lyrics: I'll be dry
+lyrics: In the rain
+[section outro]
+bars: 4

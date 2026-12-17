@@ -1,0 +1,50 @@
+# pressed and waiting: batch B14
+id: s1642_pressed_and_waiting
+title: Pressed and Waiting
+artist: a159_lyle_stamper
+year: 1976
+genre: country
+mood: melancholy, wry
+energy: 2
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: love, memory, small_town
+vocal: m
+source: library
+bpm: 84
+style: 1970s countrypolitan, smooth crooning male vocal, string section, piano, finger-snap rhythm, slow and wistful
+seed: 71000
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Found a ticket in my coat
+lyrics: Pink paper, soft as cloth
+lyrics: One gray suit at the cleaners
+lyrics: Dated the week you left
+[section chorus]
+bars: 8
+lyrics: Pressed and waiting, pressed and waiting
+lyrics: Hanging on a hook somewhere
+lyrics: Pressed and waiting, pressed and waiting
+lyrics: Like I never went to care
+[section verse2 < verse]
+lyrics: The clerk says it's been years now
+lyrics: Mister, we burned the old books
+lyrics: I said keep it on the rack then
+lyrics: Some things don't need a look
+[section solo]
+bars: 4
+[section bridge]
+bars: 8
+lyrics: I'd wear it to your door
+lyrics: If I knew which door was yours
+lyrics: Instead I fold the ticket
+lyrics: And put it back in the drawer
+[section outro]
+bars: 8

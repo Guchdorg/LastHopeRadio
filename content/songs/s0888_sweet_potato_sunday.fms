@@ -1,0 +1,44 @@
+# sweet potato sunday: batch Y
+id: s0888_sweet_potato_sunday
+title: Sweet Potato Sunday
+artist: a079_the_velvet_dials
+year: 1970
+genre: soul_rnb
+mood: upbeat
+energy: 4
+tod: day
+weather: clear
+season: fall
+phase: any
+themes: family, home, memory
+vocal: group
+bpm: 112
+style: smooth vocal soul, lush strings, mellow guitar, soft drums, silky male group harmony, late 1960s soul, bright horns, organ, tight rhythm section, harmonized group vocals, warm and joyful
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82312
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Church bells ringing down the road
+lyrics: Grandma's got the oven on
+lyrics: Sweet potatoes, brown sugar glaze
+lyrics: Everybody's coming home
+[section chorus]
+bars: 8
+lyrics: Sweet potato Sunday
+lyrics: Pass the plate around
+lyrics: Sweet potato Sunday
+lyrics: Family gathered, safe and sound
+[section verse2 < verse]
+lyrics: Cousins fighting for the biggest slice
+lyrics: Uncle telling his old joke
+lyrics: Mama waves the dish towel high
+lyrics: And the whole house is awoke
+[section solo]
+bars: 36
+[section outro]
+bars: 4

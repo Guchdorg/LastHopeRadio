@@ -1,0 +1,44 @@
+# the dog who met every train: batch Y
+id: s0880_the_dog_who_met_every_train
+title: The Dog Who Met Every Train
+artist: a061_amos_tenney
+year: 1962
+genre: folk
+mood: melancholy, tender
+energy: 2
+tod: day
+weather: clear
+season: any
+phase: any
+themes: loss, small_town, memory
+vocal: m
+bpm: 88
+style: early folk ballad, solo acoustic guitar, deep grainy male voice, sparse and quiet, early 1960s folk ballad, solo acoustic guitar, deep grainy male voice, sparse harmonica
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:54
+source: library
+seed: 82304
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: A yellow dog on the platform
+lyrics: Every morning at half past three
+lyrics: Wagging for a man in a long grey coat
+lyrics: Who'd been gone since twenty-three
+[section chorus]
+bars: 8
+lyrics: He met every train, every train
+lyrics: Through the sunshine and the rain
+lyrics: Waiting at the depot door
+lyrics: For a man who came no more
+[section verse2 < verse]
+lyrics: The conductor brought him water
+lyrics: The station brought him bread
+lyrics: The town took him in like family
+lyrics: Though his heart stayed on the tread
+[section solo]
+bars: 16
+[section outro]
+bars: 4

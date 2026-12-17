@@ -1,0 +1,47 @@
+# back to second street: est 2:56
+id: s0305_back_to_second_street
+title: Back to Second Street
+artist: a099_steel_town_hearts
+year: 1986
+genre: heartland_rock
+mood: hopeful, upbeat
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: love, home, hope
+vocal: group
+source: library
+bpm: 120
+style: working-class rock, ringing guitars, pounding drums, organ, earnest male group vocals, mid 1980s heartland rock, crunchy guitars, driving drums, organ, gang vocals, rough earnest male lead, anthemic and urgent
+seed: 11396
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: I drove all night through Ohio and the rain
+lyrics: With a speech in my head and a stone in my brain
+lyrics: I left you on a Tuesday with nothing but a fight
+lyrics: And I'm coming back to Second Street tonight
+[section chorus]
+bars: 8
+lyrics: Back to Second Street, back to you
+lyrics: Back to everything I thought I'd outgrew
+lyrics: Back to Second Street, I'm coming home
+lyrics: I don't care if I'm alone
+[section verse2 < verse]
+lyrics: I passed the old bakery and the bank on the way
+lyrics: The streetlight's still flickering, same as that day
+lyrics: I left to make a life somewhere
+lyrics: But nothing felt like home without you there
+[section bridge]
+bars: 8
+lyrics: If your door is shut, I'll understand
+lyrics: But I'll knock anyway, and I'll take your hand
+[section intro]
+bars: 8
+[section solo]
+bars: 24
+[section outro]
+bars: 8

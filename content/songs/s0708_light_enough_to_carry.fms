@@ -1,0 +1,46 @@
+id: s0708_light_enough_to_carry
+title: Light Enough to Carry
+artist: a147_faith_ann_corley
+year: 1990
+genre: gospel
+mood: hopeful, tender
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: faith, hope
+vocal: f
+bpm: 68
+style: contemporary gospel ballad, soft piano, light synth pad, gentle drums, uplifting female vocal, late 80s production, building and warm
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:04
+source: library
+seed: 80260
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I sat by your bed and counted every breath
+lyrics: the hall clock ticked, but I wasn't watching time
+lyrics: they say the road is long; love shares the load
+lyrics: it's older than the mountains we climb
+[section chorus]
+bars: 8
+lyrics: It's light enough to carry, lean on me
+lyrics: I'll stay beside you till the morning light
+lyrics: it's heavy only when you're all alone
+lyrics: it's light enough to carry, you and me
+[section verse2 < verse]
+lyrics: You taught me how to pray when I was nine
+lyrics: your hand upon my hair, the porch light low
+lyrics: now I say them back to you, line by line
+lyrics: rest your head, I'll keep the watch, I won't go
+[section bridge]
+bars: 4
+lyrics: Some days the strength is all borrowed
+lyrics: some days the borrowed is enough
+[section outro]
+bars: 4
+

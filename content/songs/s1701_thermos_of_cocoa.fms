@@ -1,0 +1,50 @@
+# thermos of cocoa: batch B15
+id: s1701_thermos_of_cocoa
+title: Thermos of Cocoa
+artist: a045_lindsey_and_mark_aldridge
+year: 1982
+genre: soft_rock
+mood: tender, hopeful
+energy: 2
+tod: day
+weather: cold
+season: winter
+phase: any
+themes: love, home
+vocal: duet
+bpm: 90
+style: warm early 1980s soft pop-rock duet, acoustic guitar, soft synth pad, brushed drums, harmonized male and female vocals
+seed: 51907
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:01
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Snowed out and the school bus slid
+lyrics: Mark is shoveling the drive
+lyrics: I pour the cocoa in a thermos lid
+lyrics: And watch him come alive
+[section chorus]
+bars: 8
+lyrics: A thermos of cocoa and you
+lyrics: The windows white with frost
+lyrics: A thermos of cocoa and you
+lyrics: Nothing's ever lost
+[section verse2 < verse]
+lyrics: Gloves are drying on the stove
+lyrics: The cat is on the chair
+lyrics: The radio plays low, in love
+lyrics: With every snowy air
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Stay a while, stay a while
+lyrics: Warm your hands on mine
+lyrics: Stay a while, stay a while
+lyrics: The snow is doing fine
+[section outro]
+bars: 4

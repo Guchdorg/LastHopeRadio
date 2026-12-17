@@ -1,0 +1,51 @@
+# room four-twelve: batch C song
+id: s0103_room_four_twelve
+title: Room Four-Twelve
+artist: a127_mirror_hotel
+year: 1984
+genre: new_wave
+mood: tense, melancholy
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, memory, love
+vocal: group
+source: library
+bpm: 120
+style: sleek cinematic new wave, shimmering synths, driving pulsing bass, crisp drums, detached male vocal, glossy 1984 production
+seed: 10301
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:48
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: The key is warm from someone's hand
+lyrics: the carpet's worn and red
+lyrics: the curtain frames a neon sign
+lyrics: and a lamp beside the bed
+[section chorus]
+bars: 8
+lyrics: Room four-twelve, room four-twelve
+lyrics: the clock says half past three
+lyrics: room four-twelve, room four-twelve
+lyrics: nobody's here but me
+[section verse2]
+bars: 8
+lyrics: A raincoat on the back of the door
+lyrics: a glass of water, still
+lyrics: the radiator clicks and hums
+lyrics: and the street is dark and chill
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Somebody left a message
+lyrics: somebody called my name
+lyrics: I'm not sure who I'm waiting for
+lyrics: or if they ever came
+[section outro]
+bars: 12

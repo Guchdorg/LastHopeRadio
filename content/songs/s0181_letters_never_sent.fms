@@ -1,0 +1,29 @@
+# letters never sent: est 3:09
+id: s0181_letters_never_sent
+title: Letters Never Sent
+artist: a141_sandra_whitlock
+year: 1991
+genre: instrumental
+mood: melancholy, tender
+energy: 1
+tod: night, evening
+weather: any
+season: any
+phase: any
+themes: memory, loss
+vocal: none
+source: library
+bpm: 66
+style: solo piano instrumental, gentle melodic piano, light reverb, no drums, slow rubato feel, peaceful and reflective, intimate close-miked recording, no vocals
+seed: 18137
+form: intro theme theme2 bridge theme outro
+
+[section intro]
+bars: 4
+[section theme]
+bars: 12
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

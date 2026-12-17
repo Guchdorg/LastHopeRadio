@@ -1,0 +1,50 @@
+# corner store cipher: est 2:57
+id: s1142_corner_store_cipher
+title: Corner Store Cipher
+artist: a209_kid_cumberland
+year: 1992
+genre: hiphop
+mood: defiant, upbeat
+energy: 4
+tod: day
+weather: any
+season: summer
+phase: any
+themes: friends, small_town, freedom
+vocal: m
+source: library
+bpm: 92
+style: early-90s hip hop, funky bass loop, hard snare, scratched samples, young male rap, early 1990s hip hop, funky bass loop, hard snare, scratched samples, young male rap with a Kentucky drawl, boom-bap
+seed: 12671
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Corner store, cold pop, sunlight on the glass
+lyrics: Me and my crew got a little class
+lyrics: Chewing on the tape and the lyric pad
+lyrics: Spitting off the stoop, the best I've had
+[section chorus]
+bars: 8
+lyrics: Corner store cipher, circle round
+lyrics: Corner store cipher, hear the sound
+lyrics: Drop it, flip it, keep it clean
+lyrics: Corner store cipher, you know what I mean
+[section verse2 < verse]
+lyrics: Old man at the counter nods his head
+lyrics: Says that boy's got something to be said
+lyrics: Quarters for a ticket, nickel for a gum
+lyrics: Everybody's rhyming, everybody's from
+[section bridge]
+bars: 8
+lyrics: Gonna make it big or just make it home
+lyrics: Either way I'm gonna roam
+lyrics: Pen in the pocket, beat in the chest
+lyrics: Kentucky kid, and I'll be the best
+[section solo]
+bars: 12
+[section outro]
+bars: 4

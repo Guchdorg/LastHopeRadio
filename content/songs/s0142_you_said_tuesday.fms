@@ -1,0 +1,47 @@
+# you said tuesday: batch D song
+# est 2:54
+id: s0142_you_said_tuesday
+title: You Said Tuesday
+artist: a133_dolores_quince
+year: 1969
+genre: jazz_lounge
+mood: melancholy, wry
+energy: 2
+tod: evening, night
+weather: rain
+season: any
+phase: any
+themes: love, loss, memory
+vocal: f
+source: library
+bpm: 66
+style: torchy jazz vocal, muted trumpet, piano, upright bass, soft drums, warm female voice, slow blues-tinged ballad, late 1960s
+seed: 4404
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 2
+[section verse]
+bars: 8
+lyrics: You said Tuesday, then you said the week after next
+lyrics: you said the roads were slick and the car was in the shop
+lyrics: I've set the table twice, and I have lit the candles twice
+lyrics: and I have watched the window for the sound
+[section chorus]
+bars: 8
+lyrics: You said Tuesday, but it's Thursday now
+lyrics: and I'm still here with the hall light on
+lyrics: maybe you were only joking, maybe you were only gone
+lyrics: you said Tuesday, but it's Thursday now
+[section verse2]
+bars: 8
+lyrics: The bakery's still open and the cake is in the case
+lyrics: I've got a dress I haven't worn since nineteen sixty-three
+lyrics: the trumpet on the radio is crying for the both of us
+lyrics: and I'm only humming something to the rain
+[section bridge]
+bars: 4
+lyrics: I won't say it's all right, but I'll say it's all right
+lyrics: I'll pour a little something for the night
+[section outro]
+bars: 2

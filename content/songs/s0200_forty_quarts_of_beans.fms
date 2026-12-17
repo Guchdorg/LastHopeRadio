@@ -1,0 +1,50 @@
+# forty quarts of beans: est 2:55
+id: s0200_forty_quarts_of_beans
+title: Forty Quarts of Beans
+artist: a055_wren_ashby
+year: 1975
+genre: folk
+mood: wry, tender
+energy: 3
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: work, family, home
+vocal: f
+bpm: 104
+style: 1970s folk, bright fingerpicked acoustic guitar, lively banjo, gentle hand percussion, clear warm female vocal, cheerful storytelling
+seed: 18417
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pull up a bucket, we'll snap them clean
+lyrics: there are forty quarts of beans to go
+lyrics: Granny's got the canner hissing and the jars all lined
+lyrics: and it's ninety degrees by nine
+[section chorus]
+bars: 8
+lyrics: Forty quarts of beans for the winter shelf
+lyrics: no sense in thanking anyone but yourself
+lyrics: you can hold the whole summer in a jar in your hand
+lyrics: and it'll taste like July when the snow's on the land
+[section verse2]
+bars: 8
+lyrics: My cousins sit and gossip, we're all fingers and thumbs
+lyrics: the whole house is a sauna and the steam comes down
+lyrics: Aunt Rose has a story she's told since I was two
+lyrics: and I'd be disappointed if it's new
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: When the January wind blows through the cracks in the door
+lyrics: I'll open up a jar and I'll be here once more
+lyrics: in the heat and the laughter and the green summer smell
+lyrics: and I'll say thank you, Aunt Rose, and thank you, Nell
+[section outro]
+bars: 4

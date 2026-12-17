@@ -1,0 +1,49 @@
+# shoulder to the plow: batch B11
+id: s1559_shoulder_to_the_plow
+title: Shoulder to the Plow
+artist: a211_the_mount_zion_gleaners
+year: 1962
+genre: gospel
+mood: hopeful, upbeat
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: faith, work, hope
+vocal: group
+bpm: 104
+style: traditional gospel quartet, tight four-part male harmony, upright piano, handclaps, mono church recording, 1960s
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:05
+source: library
+seed: 72267
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rise up early in the morning gray
+lyrics: Put your hand to the work today
+lyrics: Lord is walking in the field with you
+lyrics: Every furrow, He sees you through
+[section chorus]
+bars: 8
+lyrics: Shoulder to the plow, shoulder to the plow
+lyrics: Never look back, only look now
+lyrics: Seeds will come in the rain and sun
+lyrics: Shoulder to the plow till day is done
+[section verse2 < verse]
+lyrics: Weary hands and a heavy load
+lyrics: Long and dusty is the road
+lyrics: But a sparrow's falling and He knows
+lyrics: Every seed He's planted grows
+[section verse3 < verse]
+lyrics: Harvest song when the work is done
+lyrics: We will sing 'neath the setting sun
+lyrics: Brother, sister, join the line
+lyrics: Shoulder to the plow, and we'll be fine
+[section solo]
+bars: 24
+[section outro]
+bars: 4

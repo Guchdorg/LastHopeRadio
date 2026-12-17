@@ -1,0 +1,44 @@
+# fair ground fever: batch AA
+id: s0956_fair_ground_fever
+title: Fair Ground Fever
+artist: a166_brass_knuckle_choir
+year: 1985
+genre: classic_rock
+mood: upbeat, defiant
+energy: 5
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: friends, freedom, small_town
+vocal: group
+bpm: 136
+style: 1980s hard rock, driving double-kick, screaming guitar, gang chant chorus, glossy
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:49
+source: library
+seed: 82380
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Ferris wheel is lit up red
+lyrics: Cotton candy on my head
+lyrics: Tickets burning in my hand
+lyrics: Everybody's on the stand
+[section chorus]
+bars: 8
+lyrics: Fair ground fever, fair ground fever
+lyrics: Spin it faster, I'm a believer
+lyrics: Night is young and the lights are bright
+lyrics: Fair ground fever tonight
+[section verse2 < verse]
+lyrics: Demolition derby, mud and cheers
+lyrics: Funnel cake and sticky ears
+lyrics: Meet me by the ring toss stand
+lyrics: Hold on to my hand
+[section solo]
+bars: 48
+[section outro]
+bars: 4

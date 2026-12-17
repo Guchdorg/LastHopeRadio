@@ -1,0 +1,30 @@
+# night drive skyline: batch Z
+id: s0942_night_drive_skyline
+title: Night Drive Skyline
+artist: a139_starling_keys
+year: 1989
+genre: instrumental
+mood: peaceful, hopeful
+energy: 3
+tod: night
+weather: clear
+season: any
+phase: any
+themes: night, road
+vocal: none
+bpm: 112
+style: ambient synth instrumental, slow warm pads, soft arpeggios, gentle pulse, no vocals, late 80s instrumental, warm analog synthesizers, soft electronic drums, shimmering arpeggios, smooth saxophone-like lead, no vocals, no vocals
+form: intro theme theme2 bridge theme outro
+# est 3:09
+source: library
+seed: 82366
+
+[section intro]
+bars: 4
+[section theme]
+bars: 24
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

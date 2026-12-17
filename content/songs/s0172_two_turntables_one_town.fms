@@ -1,0 +1,59 @@
+# two turntables, one town: est 3:02
+id: s0172_two_turntables_one_town
+title: Two Turntables, One Town
+artist: a148_mc_quickstep_and_dj_brass
+year: 1988
+genre: hiphop
+mood: upbeat, wry
+energy: 4
+tod: day, evening
+weather: any
+season: summer
+phase: any
+themes: small_town, friends, humor
+vocal: duet
+source: library
+bpm: 100
+style: 1988 old-school hip hop, scratched turntables, snappy drum machine, funky bass line, two rapped voices trading lines, playful party energy, chant hook
+seed: 17228
+form: intro verse hook verse2 hook break hook outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Check it, check it, from the town you never heard
+lyrics: where the biggest thing around is a water tower bird
+lyrics: I'm MC Quickstep, got the mic in my hand
+lyrics: DJ Brass on the wheels, and he's the master of the band
+lyrics: Two turntables, one town, that's the whole plan
+lyrics: set up on a flatbed with a lemonade stand
+lyrics: sound check, sound check, one, two, three
+lyrics: Mrs. Johnson in the front row shaking her knee
+lyrics: Crates of vinyl dusty from the thrift store sale
+lyrics: every record's got a story and a funky tail
+lyrics: we don't need a stadium, we don't need a stage
+lyrics: just a plug in the wall and a block-party page
+[section verse2 < verse]
+lyrics: Brass, take it away, let the needle drop
+lyrics: cut it, scratch it, never gonna stop
+lyrics: I got rhymes for the barber, rhymes for the baker
+lyrics: rhymes for the guy who fixes the paving maker
+lyrics: Little kids pop-locking on the church-lot ground
+lyrics: grandpa's got the cane and he's spinning around
+lyrics: nobody's too cool and nobody's too old
+lyrics: when the beat drops in, we're a story told
+lyrics: Corner store is shaking with the bass from the van
+lyrics: can't stop the rhythm, can't stop the clan
+lyrics: from the left to the right, from the porch to the street
+lyrics: one town, one beat, and the whole crowd's on its feet
+[section hook]
+bars: 8
+lyrics: Two turntables, one town, spin it around
+lyrics: two turntables, one town, bring the sound
+lyrics: everybody in the place, put your hands in the air
+lyrics: two turntables, one town, we don't care
+[section break]
+bars: 16
+[section outro]
+bars: 4

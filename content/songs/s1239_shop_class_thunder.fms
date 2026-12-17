@@ -1,0 +1,44 @@
+# shop class thunder: batch B04
+id: s1239_shop_class_thunder
+title: Shop Class Thunder
+artist: a166_brass_knuckle_choir
+year: 1987
+genre: classic_rock
+mood: defiant, upbeat
+energy: 5
+tod: day, evening
+weather: any
+season: spring
+phase: any
+themes: freedom, work, friends
+vocal: group
+source: library
+bpm: 150
+style: 1980s hard rock, screaming lead guitar, pounding double-kick drums, gang vocals, glossy production, fast and loud
+seed: 25497
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:06
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Last bell rings and we hit the lot
+lyrics: Welded a muffler out of what we got
+lyrics: Mister Dobbs said it won't survive
+lyrics: We hit the gas and we're alive
+[section chorus]
+bars: 16
+lyrics: Shop class thunder, shake the floor
+lyrics: Shop class thunder, one more roar
+lyrics: Shop class thunder, burn the rubber
+lyrics: Shop class thunder, loud forever
+[section verse2 < verse]
+lyrics: Sparks like confetti on a Friday night
+lyrics: Grease on our knuckles and our eyes lit bright
+lyrics: Nobody told us we'd get so far
+lyrics: On a lawnmower engine and a dream car
+[section solo]
+bars: 32
+[section outro]
+bars: 8

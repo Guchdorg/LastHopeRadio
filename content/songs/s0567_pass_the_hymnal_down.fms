@@ -1,0 +1,45 @@
+# pass the hymnal down: batch Q
+id: s0567_pass_the_hymnal_down
+title: Pass the Hymnal Down
+artist: a120_clinch_river_quartet
+year: 1968
+genre: bluegrass
+mood: peaceful, hopeful
+energy: 2
+tod: evening
+weather: cold
+season: winter
+phase: any
+themes: faith, family, home
+vocal: group
+bpm: 92
+seed: 43991
+source: library
+style: bluegrass gospel, tight a cappella harmonies, banjo, acoustic guitar, upright bass, four-part group vocals, gentle and reverent, 1960s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pass the hymnal down the pew, there's a page that I know
+lyrics: Grandma's name inside the cover, in a hand like falling snow
+lyrics: The stove is ticking and the preacher's reading slow
+lyrics: Pass the hymnal down the row
+[section chorus]
+bars: 8
+lyrics: Pass the hymnal down, down the pew
+lyrics: A song that's older than me and you
+lyrics: Pass the hymnal down, down the pew
+lyrics: Hand to hand, the song gets through
+[section verse2]
+bars: 8
+lyrics: Little ones are sleeping on their mama's wool-wrapped arm
+lyrics: The old ones know the words by heart, no light
+lyrics: Voices rise together, there's a cold outside, no harm
+lyrics: We carry on the singing through the night
+[section solo]
+bars: 16
+[section outro]
+bars: 8

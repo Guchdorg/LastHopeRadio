@@ -1,0 +1,51 @@
+# sing the low part: est 3:00
+id: s0246_sing_the_low_part
+title: Sing the Low Part
+artist: a059_dell_and_josie_pardue
+year: 1980
+genre: folk
+mood: tender, upbeat
+energy: 3
+tod: any
+weather: any
+season: any
+phase: any
+themes: family, friends
+vocal: duet
+bpm: 96
+seed: 32726
+source: library
+style: folk duet, acoustic guitar, mandolin, upright bass, warm close male and female harmonies, 1970s, bright and affectionate
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: We sang in the back of the wagon on the way to Mamaw's
+lyrics: I took the high part, you the low, down in your shoes
+lyrics: Daddy said keep it down, we sang it all the louder
+lyrics: Mama laughed and joined us, and the whole car got prouder
+[section chorus]
+bars: 8
+lyrics: Sing the low part, sister, I'll take the high
+lyrics: We'll sing it for the stars and sing it for the sky
+lyrics: Two voices wound together like a rope
+lyrics: Sing the low part, sister, there's still hope
+[section verse2]
+bars: 8
+lyrics: You went off to college and I stayed home to learn the farm
+lyrics: We don't sing so often now, but the harmony's got charm
+lyrics: I hear you on the phone when you call me on a Sunday
+lyrics: And I find myself still humming the low part, anyway
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: When the day comes that they lay me in the ground
+lyrics: I want you at the graveside making that old sound
+lyrics: Take the low part, sister, and I'll sing it from above
+lyrics: And we'll finish what we started, with all of our love
+[section outro]
+bars: 4

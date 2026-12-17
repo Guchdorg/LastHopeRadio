@@ -1,0 +1,47 @@
+# porch light: est 3:12 (192s)
+id: s0045_porch_light
+title: Porch Light
+artist: a030_highway_sparrow
+year: 1981
+genre: classic_rock
+mood: tender, melancholy
+energy: 2
+tod: night, evening
+weather: any
+season: any
+phase: any
+themes: home, love, night
+vocal: group
+source: library
+bpm: 70
+style: melodic rock power ballad, bright clean electric guitars, steady bass, slow crisp drums, smooth male vocal with warm harmonies, soaring guitar solo, early 1980s production
+seed: 4107
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+
+[section verse]
+bars: 8
+lyrics: I left the porch light burning, you can see it from the road
+lyrics: Past the bend by Miller's barn where the gravel slows
+lyrics: There's a cup of coffee waiting and a quilt across the chair
+lyrics: I've been listening for your engine on the evening air
+[section verse2 < verse]
+lyrics: Dog is at the window and he's watching down the lane
+lyrics: Every set of headlights makes him whine and wag again
+lyrics: I've set the table twice and warmed the supper through
+lyrics: Lost track of midnight, waiting up for you
+[section chorus]
+bars: 8
+lyrics: So come on home, come on home
+lyrics: The light is on and I'm not alone
+lyrics: Wherever you've been, however you've run
+lyrics: Come on home when the work is done
+[section bridge]
+bars: 4
+lyrics: If it's a night, a week, a year
+lyrics: I will keep the little lamp clear
+[section solo]
+bars: 4
+[section intro]
+bars: 4
+[section outro]
+bars: 4

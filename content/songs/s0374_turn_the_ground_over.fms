@@ -1,0 +1,53 @@
+# turn the ground over: est 2:52
+id: s0374_turn_the_ground_over
+title: Turn the Ground Over
+artist: a029_dirk_maloney
+year: 1980
+genre: classic_rock
+mood: defiant, hopeful
+energy: 4
+tod: morning, day
+weather: clear
+season: spring
+phase: weeks, months
+themes: work, rebuilding, nature
+vocal: m
+source: library
+bpm: 128
+style: arena rock, crunchy guitars, synth pads, punchy drums, belting male vocal, 1980 production, big stadium chorus, driving and triumphant
+seed: 37405
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Shovel in the shed where the old man left it hanging
+lyrics: Handle worn to silver by a lifetime of his hands
+lyrics: April sun is warming up the back lot, full of weeds
+lyrics: Earth still holds the winter, but it's loosening its hold
+lyrics: I'm not any kind of farmer, I just need something to do
+lyrics: I'm gonna put my back into a row or two
+[section chorus]
+bars: 8
+lyrics: Turn the ground over, turn it over, turn it over
+lyrics: dig down past the weeds and the stones
+lyrics: turn the ground over, there's black dirt underneath
+lyrics: and it's waiting just for you to plant your own
+[section verse2 < verse]
+lyrics: Found a rusty ring of keys and a button from a coat
+lyrics: Fifty years of somebody's story sunk beneath the oats
+lyrics: Worms are working at my boots, the robins crowd around
+lyrics: And the smell of raw potential rises from the ground
+lyrics: Sweat is in my eyes but I can feel it in my chest
+lyrics: First real thing I've done in years that made me rest
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Seeds in my pocket, nothing on the line
+lyrics: I'm betting on the weather and the sunshine
+lyrics: I don't know what's coming up, but I know I've got to try
+lyrics: see me kneeling in the dirt with my face up toward the sky
+[section outro]
+bars: 8

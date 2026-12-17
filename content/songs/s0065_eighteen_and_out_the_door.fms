@@ -1,0 +1,51 @@
+# eighteen and out the door: est 2:51 (171s)
+id: s0065_eighteen_and_out_the_door
+title: Eighteen and Out the Door
+artist: a101_maggie_delaney
+year: 1990
+genre: heartland_rock
+mood: defiant, upbeat
+energy: 5
+tod: morning, day
+weather: clear
+season: summer
+phase: any
+themes: freedom, family, road
+vocal: f
+source: library
+bpm: 140
+style: female-led heartland rock, driving electric guitar, piano, thundering drums, powerful female vocal, fast anthemic chorus, early 1990s production
+seed: 4305
+form: intro verse prechorus chorus verse2 prechorus chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Diploma in a drawer and a suitcase on the bed
+lyrics: Mama's in the doorway with a thousand things she said
+lyrics: Dad is staring at the ceiling and he's trying not to cry
+lyrics: Bus is at the corner and the sun is in the sky
+[section verse2 < verse]
+lyrics: Little sister's hugging me and she won't let me go
+lyrics: Neighbors on the porch are saying take it slow
+lyrics: But I've got twenty dollars and a map and my name
+lyrics: And a road I'm going to cross, and I won't be the same
+[section prechorus]
+bars: 4
+lyrics: Hold me tight and let me go
+lyrics: There's a world I've got to know
+[section chorus]
+bars: 8
+lyrics: Eighteen and out the door, never looking back
+lyrics: Eighteen and out the door, on a one-way track
+lyrics: I'll write you every Sunday, I'll be home in the spring
+lyrics: Eighteen and out the door, to see what the world will bring
+[section bridge]
+bars: 4
+lyrics: Don't you cry, don't you wait
+lyrics: It's never too early, it's never too late
+[section solo]
+bars: 40
+[section intro]
+bars: 4
+[section outro]
+bars: 4

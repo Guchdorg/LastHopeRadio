@@ -1,0 +1,50 @@
+# ceiling fan math: est 3:00 (180s)
+id: s0526_ceiling_fan_math
+title: Ceiling Fan Math
+artist: a089_dim_hallway
+year: 1989
+genre: alt_rock
+mood: melancholy, wry
+energy: 2
+tod: night
+weather: hot
+season: summer
+phase: any
+themes: night, home, humor
+vocal: group
+source: library
+bpm: 96
+style: moody indie rock, reverb-soaked guitar, steady drums, hushed male vocal, brooding bass, slow-burning, late 80s
+seed: 49928
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Four blades going around, I count the revolutions
+lyrics: Sixty a minute, I've worked out the solutions
+lyrics: If I'd fallen asleep at midnight, I'd have seven by now
+lyrics: Now it's ten past two and I'm doing sums somehow
+[section chorus]
+bars: 8
+lyrics: Ceiling fan math, ceiling fan math
+lyrics: Subtract the hours I got from the hours I need
+lyrics: Ceiling fan math, ceiling fan math
+lyrics: The answer's always less than I need to be
+[section verse2]
+bars: 8
+lyrics: Five hours till the alarm, if I fall asleep right now
+lyrics: Four and a half if I fall asleep in a minute, somehow
+lyrics: Four if I stop doing this, which I can't
+lyrics: Three-forty, three-thirty, the blades go slant
+[section solo]
+bars: 16
+[section verse3]
+bars: 8
+lyrics: There's a moth in the shade and he's doing his math too
+lyrics: He can't figure out the lamp, and I can't figure you
+lyrics: The sheets are sticking, the air is wet and low
+lyrics: And the numbers all dissolve to a quiet that I know
+[section outro]
+bars: 4

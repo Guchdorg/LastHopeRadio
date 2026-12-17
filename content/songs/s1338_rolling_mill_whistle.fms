@@ -1,0 +1,44 @@
+# rolling mill whistle: batch B06
+id: s1338_rolling_mill_whistle
+title: Rolling Mill Whistle
+artist: a194_last_call_mercantile
+year: 1993
+genre: heartland_rock
+mood: defiant, upbeat
+energy: 4
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: work, small_town, family
+vocal: group
+source: library
+bpm: 118
+style: bar-band heartland rock, jangly guitars, organ, rolling bass, worn male vocal, 1993, brisk and proud
+seed: 47962
+form: intro verse chorus verse2 chorus solo chorus chorus outro
+# est 2:59
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Lunch pail swinging in the early gray
+lyrics: Whistle blows and I'm on my way
+lyrics: Daddy walked this road and so did his friend
+lyrics: Now the shift is mine until the end
+[section chorus]
+bars: 8
+lyrics: Hear the rolling mill whistle blow
+lyrics: Telling the whole town where to go
+lyrics: Hear the rolling mill whistle call
+lyrics: Calling to the working man, one and all
+[section verse2 < verse]
+lyrics: Mama packed the bread and the cheese
+lyrics: Boots by the door and a bag of keys
+lyrics: We punch in together, a river of caps
+lyrics: Steam on the glass and the old time claps
+[section solo]
+bars: 32
+[section outro]
+bars: 4

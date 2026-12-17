@@ -1,0 +1,44 @@
+# roller rink rewind: batch B04
+id: s1248_roller_rink_rewind
+title: Roller Rink Rewind
+artist: a179_chrome_parade
+year: 1986
+genre: pop80s
+mood: upbeat, wry
+energy: 5
+tod: evening
+weather: any
+season: any
+phase: any
+themes: friends, memory, humor
+vocal: group
+source: library
+bpm: 118
+style: dance pop, slap bass synth, electronic drums, shiny synth stabs, group chant chorus, bright mid-80s production
+seed: 94725
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:07
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Skate rental smells like popcorn and feet
+lyrics: Disco ball spinning to a four-on-the-floor beat
+lyrics: Tiffany's holding the wall like a friend
+lyrics: Round and round and we never end
+[section chorus]
+bars: 12
+lyrics: Roll it back, roll it back, rewind
+lyrics: Roll it back, leave the world behind
+lyrics: Roll it back, roll it back, tonight
+lyrics: Skate the whole thing one more time
+[section verse2 < verse]
+lyrics: Lights go down for the couples' skate
+lyrics: I'm holding a hand and I'm holding my weight
+lyrics: DJ says it's the last one, come on
+lyrics: Wheels on the wood and the night's still young
+[section solo]
+bars: 32
+[section outro]
+bars: 4

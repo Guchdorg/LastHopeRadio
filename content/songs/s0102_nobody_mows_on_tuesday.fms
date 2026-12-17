@@ -1,0 +1,57 @@
+# nobody mows on tuesday: batch C song
+id: s0102_nobody_mows_on_tuesday
+title: Nobody Mows on Tuesday
+artist: a126_the_parallel_aunts
+year: 1981
+genre: new_wave
+mood: wry, upbeat
+energy: 5
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: humor, small_town, home
+vocal: group
+source: library
+bpm: 150
+style: quirky new wave, jerky staccato guitar, wobbly keyboards, tight fast drums, nasal male group vocals with shouted backing, 1981 energy
+seed: 10201
+form: intro verse chorus verse2 chorus solo bridge verse3 chorus chorus outro
+# est 2:46
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Mister Hale has got a rule
+lyrics: he drew it up in blue
+lyrics: no mowing on a Tuesday
+lyrics: that's what the neighbors do
+[section chorus]
+bars: 8
+lyrics: Nobody mows on Tuesday
+lyrics: that's the rule, that's all
+lyrics: the grass is up to Hale's knees
+lyrics: and the whole street's standing tall
+[section verse2]
+bars: 8
+lyrics: Mrs. Keller trims her hedge
+lyrics: she cuts it with her teeth
+lyrics: the postman has a ladder
+lyrics: and he's looking underneath
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Wednesday brings a neighbor
+lyrics: Thursday brings a rake
+lyrics: Friday we all barbecue
+lyrics: and Saturday, a cake
+[section verse3]
+bars: 8
+lyrics: Sunday has a picnic
+lyrics: Monday has a nap
+lyrics: Tuesday we all stay inside
+lyrics: and watch the grass go flap
+[section outro]
+bars: 12

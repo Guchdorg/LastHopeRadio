@@ -1,0 +1,47 @@
+# short paycheck blues: batch T
+id: s0683_short_paycheck_blues
+title: Short Paycheck Blues
+artist: a108_mama_odessa_wray
+year: 1966
+genre: blues
+mood: melancholy, defiant
+energy: 2
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, loss
+vocal: f
+bpm: 78
+seed: 70029
+source: library
+style: chicago blues, electric guitar, piano, shuffling drums, commanding female vocal, mid 1960s, slow twelve-bar grind
+form: intro verse verse2 solo verse3 verse4 outro
+# est 2:52
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: I worked all week, Lord, and the check came short
+lyrics: I worked all week, and the check came short
+lyrics: Man at the window says he's sorry, then he looks away
+[section verse2]
+bars: 8
+lyrics: The rent man's knocking and the grocer's got a bill
+lyrics: Rent man's knocking, grocer's got a bill
+lyrics: I ain't asking for a fortune, I ask for what I earned
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: I'll take it to the union and I'll tell it to the hall
+lyrics: Take it to the union, tell it to the hall
+lyrics: Ain't nobody gonna cheat me, not while I can sing
+[section verse4]
+bars: 8
+lyrics: So I'll pay what I can and I'll sing what I can't
+lyrics: Pay what I can and sing what I can't
+lyrics: Next week's another payday and I'm gonna be there first
+[section outro]
+bars: 4

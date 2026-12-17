@@ -1,0 +1,49 @@
+# woodpile arithmetic: batch Q
+id: s0545_woodpile_arithmetic
+title: Woodpile Arithmetic
+artist: a010_ray_don_whitlow
+year: 1983
+genre: country
+mood: wry, tender
+energy: 2
+tod: evening
+weather: cold
+season: fall, winter
+phase: any
+themes: work, home, family
+vocal: m
+bpm: 96
+seed: 43815
+source: library
+style: outlaw country, gravelly baritone, twin acoustic guitars, harmonica, laid-back mid-tempo drums, dry wry delivery, 1980s
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: Four cords split and stacked against the shed
+lyrics: Dad says that ought to see us through
+lyrics: I count the rows the way he taught me
+lyrics: Twice, and still it comes up few
+[section chorus]
+bars: 8
+lyrics: Two logs a night and a prayer
+lyrics: That's the arithmetic of a Kentucky cold
+lyrics: Add a little patience, take away the air
+lyrics: Subtract the years, and the stack's still old
+[section verse2]
+bars: 16
+lyrics: Hands are raw from the maul and the wedge
+lyrics: Hickory pops and the splinters fly
+lyrics: Mama's got the kettle by the hearth edge
+lyrics: And a quilt that's been through nine hard winters dry
+[section bridge]
+bars: 8
+lyrics: You can't divide a winter evenly
+lyrics: Some nights take three, some nights take one
+lyrics: But a woodpile is a promise, plain to see
+lyrics: That somebody meant to keep the house warm
+[section outro]
+bars: 4

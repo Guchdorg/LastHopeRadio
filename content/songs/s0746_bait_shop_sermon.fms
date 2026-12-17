@@ -1,0 +1,44 @@
+# bait shop sermon: batch V
+id: s0746_bait_shop_sermon
+title: Bait Shop Sermon
+artist: a010_ray_don_whitlow
+year: 1981
+genre: country
+mood: wry, peaceful
+energy: 2
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: nature, river, humor
+vocal: m
+bpm: 96
+style: outlaw country, gravelly baritone, twin acoustic guitars, harmonica, laid-back mid-tempo drums, 1980s, easy and sly
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82170
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Old Hobart sells night crawlers by the river bridge
+lyrics: He's got a cooler full of sodas and a view of the ridge
+lyrics: Says a man who can't sit still ain't got much to catch
+lyrics: Says the water keeps your secrets if you cast a patient line
+[section chorus]
+bars: 8
+lyrics: Sit down, cast it out, let the morning roll on by
+lyrics: There's a sermon in the bobber and a sermon in the sky
+lyrics: You can't hurry up the catfish, you can't hurry up the sun
+lyrics: Sit down, cast it out, and you'll find you've won
+[section verse2 < verse]
+lyrics: I came in for a minnow, and I left with some peace
+lyrics: Hobart wrapped it in newspaper and he wouldn't take a fee
+lyrics: Said just bring me a story when the big one gets away
+lyrics: I'll be here at the counter at the start of the day
+[section solo]
+bars: 24
+[section outro]
+bars: 4

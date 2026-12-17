@@ -1,0 +1,44 @@
+# two chairs on the porch: batch X
+id: s0825_two_chairs_on_the_porch
+title: Two Chairs on the Porch
+artist: a014_dub_garrison
+year: 1971
+genre: country
+mood: tender, peaceful
+energy: 2
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: friends, home
+vocal: m
+bpm: 88
+style: Texas country, shuffle rhythm, fiddle, steel guitar, warm drawling male vocal, slow shuffle, easy fiddle and steel, early 1970s, warm and unhurried
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:54
+source: library
+seed: 82249
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Two chairs on the porch and one's worn thin
+lyrics: That's the one where you always sat in
+lyrics: We never said much when the work was done
+lyrics: Just watched the road and the setting sun
+[section chorus]
+bars: 8
+lyrics: Two chairs on the porch, side by side
+lyrics: Forty years and we never did hide
+lyrics: If the world gets hard, I know where I'll be
+lyrics: Two chairs on the porch, one for you and me
+[section verse2 < verse]
+lyrics: You hauled my hay when my back went bad
+lyrics: I fixed your truck when the luck got sad
+lyrics: No one kept count and no one asked
+lyrics: Friends like that are built to last
+[section solo]
+bars: 16
+[section outro]
+bars: 4

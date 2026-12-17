@@ -1,0 +1,2033 @@
+- id: a001_rust_county_line
+  name: "Rust County Line"
+  genre: classic_rock
+  vocal: m
+  hometown: "Elizabethtown, Kentucky"
+  active: 1979-1991
+  style: "gritty bar-band hard rock, twin distorted guitars, driving drums, shout-along choruses"
+  dj_note: "Milo saw them at the county fair when he was twelve and his ears rang for two days."
+
+- id: a002_june_halloway
+  name: "June Halloway"
+  genre: pop80s
+  vocal: f
+  hometown: "Louisville, Kentucky"
+  active: 1983-1992
+  style: "bright synth-pop, shimmering keys, upbeat drum machine, clear female vocal"
+  dj_note: "Milo says June Halloway is a Louisville girl who made good, and he can't hear her without smiling."
+
+- id: a003_the_mason_street_crew
+  name: "The Mason Street Crew"
+  genre: hiphop
+  vocal: group
+  hometown: "Louisville, Kentucky"
+  active: 1988-1993
+  style: "boom-bap hip hop, dusty drum breaks, warm bass, confident group raps"
+  dj_note: "Milo says the Mason Street Crew is Louisville's own, and they're all his heroes."
+
+- id: a004_darlene_tuckett
+  name: "Darlene Tuckett"
+  genre: country
+  vocal: f
+  hometown: "Bowling Green, Kentucky"
+  active: 1971-1989
+  style: "classic country ballad, steel guitar, brushed drums, warm female vocal with a slight twang"
+  dj_note: "Milo says her records sound like a kitchen table at midnight, and he means that kindly."
+
+- id: a005_wade_pruitt_and_the_dry_fork_boys
+  name: "Wade Pruitt and the Dry Fork Boys"
+  genre: country
+  vocal: group
+  hometown: "Hopkinsville, Kentucky"
+  active: 1964-1982
+  style: "honky-tonk country, twangy electric guitar, fiddle, shuffle drums, rough male lead with harmonies"
+  dj_note: "Milo found a box of their singles in the back and swears every one skips in the same spot."
+
+- id: a006_callie_marsh
+  name: "Callie Marsh"
+  genre: country
+  vocal: f
+  hometown: "Paducah, Kentucky"
+  active: 1978-1990
+  style: "smooth country pop, acoustic guitar, pedal steel, gentle strings, sweet clear female vocal"
+  dj_note: "Milo says Callie Marsh is the voice he'd want reading him the phone book."
+
+- id: a007_lonnie_gaither
+  name: "Lonnie Gaither"
+  genre: country
+  vocal: m
+  hometown: "Tulsa, Oklahoma"
+  active: 1958-1974
+  style: "early country, slap bass, twangy guitar, brushed snare, plainspoken baritone male vocal"
+  dj_note: "Milo's grandfather owned every Lonnie Gaither record and played them only on Sundays."
+
+- id: a008_birdie_and_roy_lyle
+  name: "Birdie and Roy Lyle"
+  genre: country
+  vocal: duet
+  hometown: "Knoxville, Tennessee"
+  active: 1966-1981
+  style: "country duet, acoustic guitar, dobro, soft drums, close male and female harmony vocals"
+  dj_note: "Milo swears the Lyles were actually married, then admits he made that up."
+
+- id: a009_cumberland_switchback
+  name: "Cumberland Switchback"
+  genre: country
+  vocal: group
+  hometown: "Somerset, Kentucky"
+  active: 1982-1993
+  style: "modern country rock, bright banjo, electric guitar, steady drums, group vocal with harmonies"
+  dj_note: "Milo says their last album came out the same summer as, well, everything. Sorry, fellow indoor enthusiasts."
+
+- id: a010_ray_don_whitlow
+  name: "Ray Don Whitlow"
+  genre: country
+  vocal: m
+  hometown: "Amarillo, Texas"
+  active: 1975-1988
+  style: "outlaw country, gravelly baritone, twin acoustic guitars, harmonica, laid-back mid-tempo drums"
+  dj_note: "Milo thinks Ray Don sounds like a man who has never once hurried."
+
+- id: a011_sue_ellen_overby
+  name: "Sue Ellen Overby"
+  genre: country
+  vocal: f
+  hometown: "Owensboro, Kentucky"
+  active: 1969-1983
+  style: "country heartbreak ballad, weeping steel guitar, piano, soft drums, aching female vocal"
+  dj_note: "Milo says Sue Ellen Overby could make a grocery list sound like a goodbye."
+
+- id: a012_the_prewitt_brothers
+  name: "The Prewitt Brothers"
+  genre: country
+  vocal: group
+  hometown: "Glasgow, Kentucky"
+  active: 1960-1972
+  style: "vintage country harmony, acoustic guitars, upright bass, light snare, tight brother harmonies"
+  dj_note: "Milo says nobody could tell which Prewitt was which, including, he thinks, the Prewitts."
+
+- id: a013_marlene_cobb
+  name: "Marlene Cobb"
+  genre: country
+  vocal: f
+  hometown: "Nashville, Tennessee"
+  active: 1980-1993
+  style: "polished country pop, glossy electric guitars, piano, big drums, powerful female vocal"
+  dj_note: "Milo says Marlene Cobb is what the radio sounded like in every truck in Irvington."
+
+- id: a014_dub_garrison
+  name: "Dub Garrison"
+  genre: country
+  vocal: m
+  hometown: "Lufkin, Texas"
+  active: 1962-1979
+  style: "Texas country, shuffle rhythm, fiddle, steel guitar, warm drawling male vocal"
+  dj_note: "Milo met a man once who swore he'd shared a bus seat with Dub Garrison. Milo believed him."
+
+- id: a015_the_lonesome_pike_ramblers
+  name: "The Lonesome Pike Ramblers"
+  genre: country
+  vocal: group
+  hometown: "Pikeville, Kentucky"
+  active: 1955-1963
+  style: "early country string band, fiddle, upright bass, acoustic guitar, raw male group vocals"
+  dj_note: "Milo says these are the oldest records in the stack and he handles them like eggs."
+
+- id: a016_gentry_vance
+  name: "Gentry Vance"
+  genre: country
+  vocal: m
+  hometown: "Lexington, Kentucky"
+  active: 1984-1993
+  style: "new country, clean electric guitar, pedal steel, crisp drums, smooth male vocal"
+  dj_note: "Milo says Gentry Vance had the best hair on any album cover in the building."
+
+- id: a017_faye_ledbetter_and_tom_oakes
+  name: "Faye Ledbetter and Tom Oakes"
+  genre: country
+  vocal: duet
+  hometown: "Bardstown, Kentucky"
+  active: 1973-1986
+  style: "country duet ballad, acoustic guitar, piano, soft steel guitar, male and female harmony"
+  dj_note: "Milo says they were the sort of couple that sang about fighting and then went to dinner."
+
+- id: a018_silver_spur_express
+  name: "Silver Spur Express"
+  genre: country
+  vocal: group
+  hometown: "Cheyenne, Wyoming"
+  active: 1977-1985
+  style: "western country rock, driving drums, twangy electric guitar, fiddle, group vocals"
+  dj_note: "Milo can't prove it, but he thinks the whole band wore matching boots."
+
+- id: a019_nell_bramlett
+  name: "Nell Bramlett"
+  genre: country
+  vocal: f
+  hometown: "Murray, Kentucky"
+  active: 1986-1993
+  style: "neo-traditional country, fiddle, acoustic guitar, steel guitar, bright earnest female vocal"
+  dj_note: "Milo says Nell Bramlett only got started and then, well, the calendar ran out."
+
+- id: a020_jimmy_ray_stallworth
+  name: "Jimmy Ray Stallworth"
+  genre: country
+  vocal: m
+  hometown: "Shreveport, Louisiana"
+  active: 1967-1985
+  style: "country soul, warm electric piano, steel guitar, mid-tempo drums, husky male vocal"
+  dj_note: "Milo says Jimmy Ray Stallworth is a rainy Tuesday in a song."
+
+- id: a021_the_calloway_sisters
+  name: "The Calloway Sisters"
+  genre: country
+  vocal: group
+  hometown: "Mayfield, Kentucky"
+  active: 1957-1966
+  style: "1950s country harmony, acoustic guitar, upright bass, soft snare, three-part female vocals"
+  dj_note: "Milo says his aunt could sing every Calloway Sisters part, and often did, at dinner."
+
+- id: a022_buck_tolliver
+  name: "Buck Tolliver"
+  genre: country
+  vocal: m
+  hometown: "Hodgenville, Kentucky"
+  active: 1980-1982
+  style: "bouncy novelty country, banjo, honky-tonk piano, shuffle drums, cheerful male vocal"
+  dj_note: "Milo says Buck Tolliver had exactly one hit and a lot of confidence about it."
+
+- id: a023_painted_gate
+  name: "Painted Gate"
+  genre: country
+  vocal: group
+  hometown: "Abilene, Texas"
+  active: 1983-1991
+  style: "country rock, jangly guitars, pedal steel, solid drums, rough male lead with group harmony"
+  dj_note: "Milo says Painted Gate is what he plays when Big Doug needs cheering up."
+
+- id: a024_ora_mae_kincaid
+  name: "Ora Mae Kincaid"
+  genre: country
+  vocal: f
+  hometown: "Harlan, Kentucky"
+  active: 1959-1971
+  style: "mountain country, acoustic guitar, fiddle, plain unadorned female vocal, sparse percussion"
+  dj_note: "Milo says Ora Mae Kincaid sang like she was telling you a secret across a fence."
+
+- id: a025_copperhead_mile
+  name: "Copperhead Mile"
+  genre: classic_rock
+  vocal: group
+  hometown: "Memphis, Tennessee"
+  active: 1974-1986
+  style: "swaggering southern rock, twin lead guitars, organ, pounding drums, raspy male vocal"
+  dj_note: "Milo says Copperhead Mile is best played with the volume at six, and the curtains closed."
+
+- id: a026_johnny_vandergriff
+  name: "Johnny Vandergriff"
+  genre: classic_rock
+  vocal: m
+  hometown: "Cleveland, Ohio"
+  active: 1968-1980
+  style: "blues-based hard rock, fuzzy guitar riffs, thumping bass, big drums, wailing male vocal"
+  dj_note: "Milo says Johnny Vandergriff once broke a guitar on a stage. Or that's what the sleeve says."
+
+- id: a027_tin_cathedral
+  name: "Tin Cathedral"
+  genre: classic_rock
+  vocal: group
+  hometown: "Cincinnati, Ohio"
+  active: 1970-1979
+  style: "progressive rock, soaring electric guitar, choir keyboard, shifting drums, dramatic male vocal"
+  dj_note: "Milo says Tin Cathedral has a song that's eleven minutes long, and he's played it twice for company."
+
+- id: a028_velvet_hammer_union
+  name: "Velvet Hammer Union"
+  genre: classic_rock
+  vocal: group
+  hometown: "St. Louis, Missouri"
+  active: 1969-1977
+  style: "psychedelic hard rock, wah guitar, swirling organ, heavy drums, group vocals"
+  dj_note: "Milo says the Union's cover art gives him a headache. A good one."
+
+- id: a029_dirk_maloney
+  name: "Dirk Maloney"
+  genre: classic_rock
+  vocal: m
+  hometown: "Pittsburgh, Pennsylvania"
+  active: 1975-1985
+  style: "arena rock, crunchy guitars, synth pads, punchy drums, belting male vocal"
+  dj_note: "Milo says Dirk Maloney is a steel mill with a microphone."
+
+- id: a030_highway_sparrow
+  name: "Highway Sparrow"
+  genre: classic_rock
+  vocal: group
+  hometown: "Louisville, Kentucky"
+  active: 1976-1984
+  style: "melodic rock, bright electric guitars, steady bass, crisp drums, smooth male vocal with harmonies"
+  dj_note: "Milo says Highway Sparrow played the Louisville bars his older cousin wasn't allowed into."
+
+- id: a031_stonecutter
+  name: "Red Mountain Boogie"
+  genre: classic_rock
+  vocal: group
+  hometown: "Birmingham, Alabama"
+  active: 1971-1983
+  style: "heavy boogie rock, thick guitar riffs, rolling bass, loud drums, gritty male vocal"
+  dj_note: "Milo says Red Mountain Boogie sounds like a truck that's decided to be a band."
+
+- id: a032_gideon_flatt
+  name: "Gideon Flatt"
+  genre: classic_rock
+  vocal: m
+  hometown: "Indianapolis, Indiana"
+  active: 1977-1990
+  style: "guitar-driven rock, crunchy rhythm guitar, big drums, gritty male vocal, singalong chorus"
+  dj_note: "Milo says Gideon Flatt is the man to blame for his worst air guitar."
+
+- id: a033_mad_tuesday
+  name: "Mad Tuesday"
+  genre: classic_rock
+  vocal: group
+  hometown: "Chicago, Illinois"
+  active: 1966-1971
+  style: "garage rock, fuzz guitar, rattling tambourine, raw drums, shouted male group vocals"
+  dj_note: "Milo says Mad Tuesday made three singles and one very loud basement."
+
+- id: a034_lena_strickland
+  name: "Lena Strickland"
+  genre: classic_rock
+  vocal: f
+  hometown: "Atlanta, Georgia"
+  active: 1973-1986
+  style: "bluesy rock, slide guitar, organ, tight drums, powerful raspy female vocal"
+  dj_note: "Milo says Lena Strickland could out-sing anyone and still had time to wave at the crowd."
+
+- id: a035_the_ohio_fuse
+  name: "The Ohio Fuse"
+  genre: classic_rock
+  vocal: group
+  hometown: "Columbus, Ohio"
+  active: 1967-1975
+  style: "late-sixties rock, jangly guitar, combo organ, driving drums, harmonized group vocals"
+  dj_note: "Milo says the Ohio Fuse is the first record he ever bought with his own money."
+
+- id: a036_cobalt_mercy
+  name: "Cobalt Mercy"
+  genre: classic_rock
+  vocal: group
+  hometown: "Dallas, Texas"
+  active: 1980-1988
+  style: "hard rock, twin guitar harmonies, pounding drums, high soaring male vocal"
+  dj_note: "Milo says Cobalt Mercy is the sort of name you pick at fifteen, and he respects it."
+
+- id: a037_sundown_parade
+  name: "Sundown Parade"
+  genre: classic_rock
+  vocal: group
+  hometown: "Lexington, Kentucky"
+  active: 1969-1974
+  style: "folk rock, jangling twelve-string guitar, warm organ, loose drums, mellow harmonies"
+  dj_note: "Milo says Sundown Parade was only around for five years, but his mother remembers every one."
+
+- id: a038_rex_halvorsen
+  name: "Rex Halvorsen"
+  genre: classic_rock
+  vocal: m
+  hometown: "Minneapolis, Minnesota"
+  active: 1978-1989
+  style: "roots rock, rhythmic guitar, piano, solid drums, raspy male vocal"
+  dj_note: "Milo says Rex Halvorsen sings like his car just died and he's walking home."
+
+- id: a039_burnt_orange_sky
+  name: "Burnt Orange Sky"
+  genre: classic_rock
+  vocal: group
+  hometown: "Austin, Texas"
+  active: 1970-1976
+  style: "laid-back southern rock, slide guitar, electric piano, loose drums, easy male group vocal"
+  dj_note: "Milo says Burnt Orange Sky is perfect for the afternoon, with a glass of water and no hurry."
+
+- id: a040_wolf_hollow
+  name: "Wolf Hollow"
+  genre: classic_rock
+  vocal: group
+  hometown: "Frankfort, Kentucky"
+  active: 1982-1991
+  style: "heavy rock, razor-sharp guitar riffs, bass-heavy rhythm, double-kick drums, powerful male vocal"
+  dj_note: "Milo says Wolf Hollow is for when Big Doug is running well and he feels brave."
+
+- id: a041_marcus_kane_band
+  name: "Marty Kovac Band"
+  genre: classic_rock
+  vocal: m
+  hometown: "Detroit, Michigan"
+  active: 1979-1987
+  style: "gritty rock and roll, saxophone, driving guitars, bar-room piano, hoarse male vocal"
+  dj_note: "Milo says Marty Kovac sounds like a man who's been on the road since Tuesday."
+
+- id: a042_sheila_navarro
+  name: "Sheila Navarro"
+  genre: soft_rock
+  vocal: f
+  hometown: "San Diego, California"
+  active: 1976-1988
+  style: "smooth soft rock, electric piano, gentle acoustic guitar, light drums, silky female vocal"
+  dj_note: "Milo says Sheila Navarro is what a warm porch light sounds like."
+
+- id: a043_paul_delacroix
+  name: "Paul Delacroix"
+  genre: soft_rock
+  vocal: m
+  hometown: "New Orleans, Louisiana"
+  active: 1972-1984
+  style: "mellow soft rock, electric piano, soft saxophone, brushed drums, smooth male tenor vocal"
+  dj_note: "Milo says Paul Delacroix has the kind of voice that apologizes before it hits the high note."
+
+- id: a044_evening_harbor
+  name: "Evening Harbor"
+  genre: soft_rock
+  vocal: group
+  hometown: "Seattle, Washington"
+  active: 1975-1985
+  style: "lush soft rock, layered harmonies, acoustic guitar, warm strings, gentle drums"
+  dj_note: "Milo says Evening Harbor is for the hour when the light goes orange."
+
+- id: a045_lindsey_and_mark_aldridge
+  name: "Lindsey and Mark Aldridge"
+  genre: soft_rock
+  vocal: duet
+  hometown: "Phoenix, Arizona"
+  active: 1977-1986
+  style: "soft rock duet, acoustic piano, light guitar, easy drums, intertwined male and female vocals"
+  dj_note: "Milo says the Aldridges argued on one record and made up on the next."
+
+- id: a046_gentle_weather
+  name: "Gentle Weather"
+  genre: soft_rock
+  vocal: group
+  hometown: "Sacramento, California"
+  active: 1973-1980
+  style: "breezy soft rock, acoustic guitars, flute, soft bass, sweet harmony vocals"
+  dj_note: "Milo says Gentle Weather has never once raised its voice, and he finds that restful."
+
+- id: a047_tom_whitacre
+  name: "Tom Whitacre"
+  genre: soft_rock
+  vocal: m
+  hometown: "Louisville, Kentucky"
+  active: 1979-1991
+  style: "adult contemporary rock, clean electric guitar, piano, warm bass, smooth male vocal"
+  dj_note: "Milo says Tom Whitacre played the Louisville fair, and Milo's uncle shook his hand."
+
+- id: a048_annette_fairbanks
+  name: "Annette Fairbanks"
+  genre: soft_rock
+  vocal: f
+  hometown: "Denver, Colorado"
+  active: 1981-1993
+  style: "polished soft rock, glossy keyboards, soft guitar, gentle drum machine, clear female vocal"
+  dj_note: "Milo says Annette Fairbanks is his go-to when he needs to feel like everything is fine."
+
+- id: a049_silver_lake_drive
+  name: "Silver Lake Drive"
+  genre: soft_rock
+  vocal: group
+  hometown: "Madison, Wisconsin"
+  active: 1980-1989
+  style: "easy rock, shimmering electric guitar, synthesizer pad, soft drums, smooth male lead"
+  dj_note: "Milo says this one is great for late-night driving, and the driveway counts."
+
+- id: a050_carter_lowell
+  name: "Carter Lowell"
+  genre: soft_rock
+  vocal: m
+  hometown: "Savannah, Georgia"
+  active: 1970-1978
+  style: "singer-songwriter soft rock, fingerpicked acoustic guitar, soft strings, brushed drums, gentle baritone"
+  dj_note: "Milo says Carter Lowell wrote a song about his dog that made him cry in the booth."
+
+- id: a051_maple_street_social
+  name: "Maple Street Social"
+  genre: soft_rock
+  vocal: group
+  hometown: "Lexington, Kentucky"
+  active: 1985-1993
+  style: "bright soft rock, acoustic guitar, piano, light percussion, warm group harmonies"
+  dj_note: "Milo says Maple Street Social played one church picnic and he still says he was there."
+
+- id: a052_claire_dunmore
+  name: "Claire Dunmore"
+  genre: soft_rock
+  vocal: f
+  hometown: "Boston, Massachusetts"
+  active: 1975-1982
+  style: "tender soft rock ballad, piano, gentle strings, light drums, expressive female vocal"
+  dj_note: "Milo says Claire Dunmore has a sad song about a train that he plays only on rainy afternoons."
+
+- id: a053_neal_everett
+  name: "Neal Everett"
+  genre: soft_rock
+  vocal: m
+  hometown: "Santa Barbara, California"
+  active: 1988-1989
+  style: "sunny soft rock, bright acoustic guitar, light synth, bouncy drums, breezy male vocal"
+  dj_note: "Milo says Neal Everett had one great summer and one great song, and he'd take that."
+
+- id: a054_hollis_greer
+  name: "Hollis Greer"
+  genre: folk
+  vocal: m
+  hometown: "Berea, Kentucky"
+  active: 1962-1975
+  style: "appalachian folk, fingerpicked acoustic guitar, harmonica, no drums, weathered male vocal"
+  dj_note: "Milo says Hollis Greer sings like someone who's walked the whole county."
+
+- id: a055_wren_ashby
+  name: "Wren Ashby"
+  genre: folk
+  vocal: f
+  hometown: "Asheville, North Carolina"
+  active: 1968-1980
+  style: "acoustic folk, nylon guitar, soft fiddle, delicate female vocal, minimal percussion"
+  dj_note: "Milo says Wren Ashby has a voice like a window cracked open in spring."
+
+- id: a056_sparrow_hill_singers
+  name: "Sparrow Hill Singers"
+  genre: folk
+  vocal: group
+  hometown: "Berea, Kentucky"
+  active: 1960-1968
+  style: "traditional folk harmony, acoustic guitar, banjo, upright bass, unison group vocals"
+  dj_note: "Milo says the Sparrow Hill Singers sang in a barn, and he's convinced you can hear the cows."
+
+- id: a057_eli_montrose
+  name: "Eli Montrose"
+  genre: folk
+  vocal: m
+  hometown: "Boulder, Colorado"
+  active: 1970-1982
+  style: "singer-songwriter folk, steel-string guitar, harmonica, light fiddle, honest raspy male vocal"
+  dj_note: "Milo says Eli Montrose wrote a song about a mountain that made him want to go outside. Almost."
+
+- id: a058_margaret_quill
+  name: "Margaret Quill"
+  genre: folk
+  vocal: f
+  hometown: "Cambridge, Massachusetts"
+  active: 1964-1973
+  style: "early folk revival, acoustic guitar, dulcimer, pure clear female soprano vocal"
+  dj_note: "Milo says he's worn his Margaret Quill records down to a whisper."
+
+- id: a059_dell_and_josie_pardue
+  name: "Dell and Josie Pardue"
+  genre: folk
+  vocal: duet
+  hometown: "Corbin, Kentucky"
+  active: 1971-1985
+  style: "folk duet, acoustic guitar, mandolin, upright bass, warm close male and female harmony"
+  dj_note: "Milo says Dell and Josie ran a hardware store and a record on the side."
+
+- id: a060_barley_moon
+  name: "Barley Moon"
+  genre: folk
+  vocal: group
+  hometown: "Burlington, Vermont"
+  active: 1978-1988
+  style: "contemporary folk, acoustic guitars, hand drum, accordion, gentle group harmonies"
+  dj_note: "Milo says Barley Moon is perfect for peeling potatoes and thinking about nothing."
+
+- id: a061_amos_tenney
+  name: "Amos Tenney"
+  genre: folk
+  vocal: m
+  hometown: "Missoula, Montana"
+  active: 1957-1969
+  style: "early folk ballad, solo acoustic guitar, deep grainy male voice, sparse and quiet"
+  dj_note: "Milo says Amos Tenney is the only man he'll let be sadder than he is."
+
+- id: a062_sally_rudd
+  name: "Sally Rudd"
+  genre: folk
+  vocal: f
+  hometown: "Whitesburg, Kentucky"
+  active: 1974-1993
+  style: "mountain folk, banjo, acoustic guitar, fiddle, strong clear female vocal"
+  dj_note: "Milo says Sally Rudd could sing the whole hymnal from memory and still have breath for the crossword."
+
+- id: a063_tobias_finch
+  name: "Tobias Finch"
+  genre: folk
+  vocal: m
+  hometown: "Louisville, Kentucky"
+  active: 1985-1993
+  style: "modern folk, acoustic guitar, cello, light percussion, earnest male vocal"
+  dj_note: "Milo says Tobias Finch is a Louisville kid who made good, and he's proud of him."
+
+- id: a064_lantern_creek
+  name: "Lantern Creek"
+  genre: folk
+  vocal: group
+  hometown: "Fayetteville, Arkansas"
+  active: 1981-1990
+  style: "folk rock, acoustic guitars, mandolin, light snare, bright group harmony vocals"
+  dj_note: "Milo says Lantern Creek is the sound of a screen door and a long summer."
+
+- id: a065_opal_farnsworth
+  name: "Opal Farnsworth"
+  genre: folk
+  vocal: f
+  hometown: "Mountain View, Arkansas"
+  active: 1960-1966
+  style: "traditional ballads, solo autoharp, plain high female voice, no other instruments"
+  dj_note: "Milo says Opal Farnsworth made four records, and he'd read the liner notes to you if you asked nicely."
+
+- id: a066_neon_carousel
+  name: "Neon Carousel"
+  genre: pop80s
+  vocal: group
+  hometown: "Los Angeles, California"
+  active: 1983-1988
+  style: "upbeat synth-pop, sparkling keyboards, gated drums, funky bass, bright group vocals"
+  dj_note: "Milo says he owns this on cassette and on vinyl and he's not ashamed of either."
+
+- id: a067_dana_mercer
+  name: "Dana Mercer"
+  genre: pop80s
+  vocal: f
+  hometown: "Miami, Florida"
+  active: 1984-1991
+  style: "dance pop, glossy synthesizers, punchy drum machine, slap bass, confident female vocal"
+  dj_note: "Milo says Dana Mercer is for when he needs to move around a little and get blood moving."
+
+- id: a068_chip_valentine
+  name: "Chip Valentine"
+  genre: pop80s
+  vocal: m
+  hometown: "Orlando, Florida"
+  active: 1985-1990
+  style: "teen pop, shiny synthesizers, bouncy drum machine, sugary male vocal, big hooks"
+  dj_note: "Milo says Chip Valentine was on every bedroom wall when he was in school. Not his, he adds."
+
+- id: a069_glass_metro
+  name: "Glass Metro"
+  genre: pop80s
+  vocal: group
+  hometown: "Chicago, Illinois"
+  active: 1982-1987
+  style: "new-romantic synth-pop, cold synthesizers, arpeggios, electronic drums, smooth male vocal"
+  dj_note: "Milo says Glass Metro sounds like a train station at three in the morning, which is his favorite place."
+
+- id: a070_kimi_laurent
+  name: "Kimi Laurent"
+  genre: pop80s
+  vocal: f
+  hometown: "New York, New York"
+  active: 1986-1993
+  style: "dance pop, bright synths, snappy drums, backing vocals, playful female vocal"
+  dj_note: "Milo says Kimi Laurent was just getting started when the calendar stopped for everyone."
+
+- id: a071_rocket_summer_club
+  name: "Rocket Summer Club"
+  genre: pop80s
+  vocal: group
+  hometown: "San Jose, California"
+  active: 1984-1986
+  style: "bouncy one-hit synth-pop, sparkly keys, handclaps, drum machine, group chant chorus"
+  dj_note: "Milo says he's played Rocket Summer Club records into a hundred sunsets."
+
+- id: a072_brent_ashworth
+  name: "Brent Ashworth"
+  genre: pop80s
+  vocal: m
+  hometown: "Cincinnati, Ohio"
+  active: 1983-1992
+  style: "upbeat pop rock, synth hooks, electric guitar, big snare, clean male vocal"
+  dj_note: "Milo says Brent Ashworth's biggest hit had a key change he could hum in his sleep."
+
+- id: a073_jordan_and_vee
+  name: "Jordan and Vee"
+  genre: pop80s
+  vocal: duet
+  hometown: "Houston, Texas"
+  active: 1987-1991
+  style: "romantic pop duet, soft synths, drum machine, saxophone, smooth male and female vocals"
+  dj_note: "Milo says Jordan and Vee are sappy, and he plays them anyway, so there."
+
+- id: a074_crystal_avenue
+  name: "Crystal Avenue"
+  genre: pop80s
+  vocal: group
+  hometown: "Nashville, Tennessee"
+  active: 1985-1990
+  style: "polished pop, layered synthesizers, clean guitar, electronic drums, female group harmonies"
+  dj_note: "Milo says Crystal Avenue is what a mall sounded like on a good Saturday."
+
+- id: a075_mandy_kessler
+  name: "Mandy Kessler"
+  genre: pop80s
+  vocal: f
+  hometown: "Indianapolis, Indiana"
+  active: 1988-1993
+  style: "late-eighties pop, bright keyboards, programmed drums, bouncy bass, cheerful female vocal"
+  dj_note: "Milo says Mandy Kessler's last record has a song he plays when the sun's out."
+
+- id: a076_pastel_riot
+  name: "Pastel Riot"
+  genre: pop80s
+  vocal: group
+  hometown: "Louisville, Kentucky"
+  active: 1986-1990
+  style: "quirky synth-pop, chirpy keyboards, drum machine, jangly guitar, mixed group vocals"
+  dj_note: "Milo says Pastel Riot played his high school dance, and the sound system wasn't great."
+
+- id: a077_leon_whitfield
+  name: "Leon Whitfield"
+  genre: soul_rnb
+  vocal: m
+  hometown: "Memphis, Tennessee"
+  active: 1962-1976
+  style: "classic soul, punchy horns, tight rhythm section, organ, passionate male vocal"
+  dj_note: "Milo says Leon Whitfield is the reason his mother learned to dance in the kitchen."
+
+- id: a078_verna_lee_banks
+  name: "Verna Lee Banks"
+  genre: soul_rnb
+  vocal: f
+  hometown: "Detroit, Michigan"
+  active: 1965-1980
+  style: "sixties soul, tambourine, horns, strings, driving bass, powerful female vocal"
+  dj_note: "Milo says Verna Lee Banks has more soul in one breath than he has in his whole record collection."
+
+- id: a079_the_velvet_dials
+  name: "The Velvet Dials"
+  genre: soul_rnb
+  vocal: group
+  hometown: "Philadelphia, Pennsylvania"
+  active: 1966-1974
+  style: "smooth vocal soul, lush strings, mellow guitar, soft drums, silky male group harmony"
+  dj_note: "Milo says the Velvet Dials are on every slow-dance he never got to."
+
+- id: a080_curtis_hightower
+  name: "Curtis Hightower"
+  genre: soul_rnb
+  vocal: m
+  hometown: "Chicago, Illinois"
+  active: 1971-1985
+  style: "funky soul, wah guitar, clavinet, tight drums, falsetto and growl male vocals"
+  dj_note: "Milo says Curtis Hightower is why his bass line knowledge is entirely made up."
+
+- id: a081_bonnie_jean_foxworth
+  name: "Bonnie Jean Foxworth"
+  genre: soul_rnb
+  vocal: f
+  hometown: "Louisville, Kentucky"
+  active: 1972-1983
+  style: "gospel-tinged soul, organ, horns, steady drums, soaring female vocal"
+  dj_note: "Milo says Bonnie Jean Foxworth sang at his cousin's wedding, and the roof nearly lifted."
+
+- id: a082_sweet_harbor_revue
+  name: "Sweet Harbor Revue"
+  genre: soul_rnb
+  vocal: group
+  hometown: "Newark, New Jersey"
+  active: 1973-1981
+  style: "disco-tinged soul, strings, congas, bouncy bass, group vocals with falsetto lead"
+  dj_note: "Milo says he can't dance to Sweet Harbor Revue, but his ceiling fan sure tries."
+
+- id: a083_marcellus_odom
+  name: "Marcellus Odom"
+  genre: soul_rnb
+  vocal: m
+  hometown: "Atlanta, Georgia"
+  active: 1978-1990
+  style: "smooth rhythm and blues, electric piano, silky bass, drum machine, velvet male vocal"
+  dj_note: "Milo says Marcellus Odom could sell you a rain jacket in a drought."
+
+- id: a084_toni_rae_pickett
+  name: "Toni Rae Pickett"
+  genre: soul_rnb
+  vocal: f
+  hometown: "Baltimore, Maryland"
+  active: 1985-1993
+  style: "contemporary rhythm and blues, synth bass, programmed beat, lush keys, smooth female vocal"
+  dj_note: "Milo says Toni Rae Pickett was one of the last records the station got in."
+
+- id: a085_lamar_and_denise_pryor
+  name: "Lamar and Denise Pryor"
+  genre: soul_rnb
+  vocal: duet
+  hometown: "St. Louis, Missouri"
+  active: 1980-1988
+  style: "soul duet ballad, warm electric piano, soft strings, slow drums, intertwined male and female vocals"
+  dj_note: "Milo says Lamar and Denise Pryor ought to be the national anthem of slow dancing."
+
+- id: a086_deacon_rhodes
+  name: "Deacon Rhodes"
+  genre: soul_rnb
+  vocal: m
+  hometown: "Louisville, Kentucky"
+  active: 1960-1963
+  style: "early soul, saxophone, doo-wop backing vocals, simple drums, pleading male vocal"
+  dj_note: "Milo says a Louisville record store kept Deacon Rhodes singles behind the counter."
+
+- id: a087_paper_lanterns_burn
+  name: "Paper Lanterns Burn"
+  genre: alt_rock
+  vocal: group
+  hometown: "Athens, Georgia"
+  active: 1986-1992
+  style: "jangly alternative rock, chiming guitars, loose drums, mumbled male vocal, melodic bass"
+  dj_note: "Milo says Paper Lanterns Burn is the sound of his college radio station, which he loved."
+
+- id: a088_static_orchard
+  name: "Static Orchard"
+  genre: alt_rock
+  vocal: group
+  hometown: "Lexington, Kentucky"
+  active: 1987-1993
+  style: "noisy alternative rock, fuzzy guitar, melodic bass, crashing drums, raw male vocal"
+  dj_note: "Milo says Static Orchard played the Lexington clubs, and a friend of his has a poster."
+
+- id: a089_dim_hallway
+  name: "Dim Hallway"
+  genre: alt_rock
+  vocal: group
+  hometown: "Minneapolis, Minnesota"
+  active: 1984-1991
+  style: "moody indie rock, reverb guitar, steady drums, hushed male vocal, brooding bass"
+  dj_note: "Milo says Dim Hallway is perfect for a long wait with the lights down."
+
+- id: a090_nora_pike
+  name: "Nora Pike"
+  genre: alt_rock
+  vocal: f
+  hometown: "Olympia, Washington"
+  active: 1989-1993
+  style: "lo-fi alternative, distorted guitar, minimal drums, raw cracked female vocal"
+  dj_note: "Milo says Nora Pike recorded in a closet, and honestly, he gets it."
+
+- id: a091_fuzzbucket
+  name: "Fuzzbucket"
+  genre: alt_rock
+  vocal: group
+  hometown: "Louisville, Kentucky"
+  active: 1988-1992
+  style: "punky alternative rock, buzzing guitars, fast drums, shouted group vocals, scrappy energy"
+  dj_note: "Milo says Fuzzbucket is the loudest group he's ever played, and Static the cat disagrees."
+
+- id: a092_hollow_cassette
+  name: "Hollow Cassette"
+  genre: alt_rock
+  vocal: group
+  hometown: "Chapel Hill, North Carolina"
+  active: 1985-1990
+  style: "college rock, jangly guitars, steady bass, clean drums, earnest male vocal"
+  dj_note: "Milo says Hollow Cassette is a band for people who read the liner notes."
+
+- id: a093_the_third_shift
+  name: "The Third Shift"
+  genre: alt_rock
+  vocal: group
+  hometown: "Dayton, Ohio"
+  active: 1989-1993
+  style: "grunge-leaning alternative, heavy distorted guitar, thudding drums, growling male vocal"
+  dj_note: "Milo says The Third Shift is a name he understands, because it's his whole job."
+
+- id: a094_pale_antenna
+  name: "Pale Antenna"
+  genre: alt_rock
+  vocal: group
+  hometown: "Providence, Rhode Island"
+  active: 1986-1993
+  style: "dreamy alternative rock, shimmering guitars, soft drums, whispery female and male vocals"
+  dj_note: "Milo says Pale Antenna is the band he'd pick if the antenna was the band."
+
+- id: a095_concrete_violets
+  name: "Concrete Violets"
+  genre: alt_rock
+  vocal: group
+  hometown: "Pittsburgh, Pennsylvania"
+  active: 1988-1991
+  style: "dark alternative rock, chorused guitar, driving bass, tight drums, deadpan female vocal"
+  dj_note: "Milo says Concrete Violets sounds like a parking lot in love."
+
+- id: a096_jade_sorenson
+  name: "Jade Sorenson"
+  genre: alt_rock
+  vocal: f
+  hometown: "Portland, Oregon"
+  active: 1991-1993
+  style: "raw alternative rock, scratchy guitar, loud drums, powerful angry female vocal"
+  dj_note: "Milo says Jade Sorenson is for when he needs to yell at nobody."
+
+- id: a097_gravel_saint
+  name: "Gravel Saint"
+  genre: alt_rock
+  vocal: group
+  hometown: "Bowling Green, Kentucky"
+  active: 1990-1993
+  style: "gritty alternative rock, buzzy guitar, pounding bass, snarling male vocal, loud choruses"
+  dj_note: "Milo says Gravel Saint is local, and he played them first."
+
+- id: a098_ricky_dale_hanover
+  name: "Ricky Dale Hanover"
+  genre: heartland_rock
+  vocal: m
+  hometown: "Muncie, Indiana"
+  active: 1979-1991
+  style: "heartland rock, anthemic guitar, rolling piano, saxophone, hoarse sincere male vocal"
+  dj_note: "Milo says Ricky Dale Hanover sings about factories like they're old friends."
+
+- id: a099_steel_town_hearts
+  name: "Steel Town Hearts"
+  genre: heartland_rock
+  vocal: group
+  hometown: "Youngstown, Ohio"
+  active: 1981-1990
+  style: "working-class rock, ringing guitars, pounding drums, organ, earnest male group vocals"
+  dj_note: "Milo says Steel Town Hearts is a good one to hum while fixing a pipe."
+
+- id: a100_dakota_fenn
+  name: "Dakota Fenn"
+  genre: heartland_rock
+  vocal: m
+  hometown: "Fargo, North Dakota"
+  active: 1984-1993
+  style: "plainspoken heartland rock, acoustic strumming, harmonica, steady drums, raspy male vocal"
+  dj_note: "Milo says Dakota Fenn writes songs about cold places and he relates."
+
+- id: a101_maggie_delaney
+  name: "Maggie Delaney"
+  genre: heartland_rock
+  vocal: f
+  hometown: "Dubuque, Iowa"
+  active: 1983-1992
+  style: "female-led heartland rock, driving electric guitar, piano, big drums, tough warm vocal"
+  dj_note: "Milo says Maggie Delaney sings about small towns the way he'd like to talk about Irvington."
+
+- id: a102_prairie_fire_highway
+  name: "Prairie Fire Highway"
+  genre: heartland_rock
+  vocal: group
+  hometown: "Kansas City, Missouri"
+  active: 1977-1986
+  style: "big-sky rock, soaring guitars, piano, thundering drums, anthemic male group vocals"
+  dj_note: "Milo says Prairie Fire Highway makes him want to open all the windows, which he can't."
+
+- id: a103_jack_loomis_and_the_night_shift
+  name: "Jack Loomis and the Night Shift"
+  genre: heartland_rock
+  vocal: group
+  hometown: "Peoria, Illinois"
+  active: 1980-1989
+  style: "bar-band heartland rock, saxophone, bright guitar, driving drums, gruff male lead"
+  dj_note: "Milo says Jack Loomis is a night-shifter, same as him, so they're basically friends."
+
+- id: a104_corn_belt_revival
+  name: "Corn Belt Revival"
+  genre: heartland_rock
+  vocal: group
+  hometown: "Omaha, Nebraska"
+  active: 1982-1988
+  style: "roots rock, ringing guitars, organ, fiddle, rolling drums, shouted harmonies"
+  dj_note: "Milo says Corn Belt Revival is an honest name for an honest band."
+
+- id: a105_tommy_rourke
+  name: "Tommy Rourke"
+  genre: heartland_rock
+  vocal: m
+  hometown: "Scranton, Pennsylvania"
+  active: 1986-1989
+  style: "earnest heartland rock, acoustic and electric guitars, piano, steady drums, urgent male vocal"
+  dj_note: "Milo says Tommy Rourke had three good years and he loves every one of them."
+
+- id: a106_bluff_city_drive
+  name: "Bluff City Drive"
+  genre: heartland_rock
+  vocal: group
+  hometown: "Owensboro, Kentucky"
+  active: 1984-1993
+  style: "melodic heartland rock, jangling guitars, driving bass, big drums, warm group vocals"
+  dj_note: "Milo says Bluff City Drive is Kentucky, for real, and he'll fight anyone who says otherwise. Quietly."
+
+- id: a107_big_eddie_moss
+  name: "Big Eddie Moss"
+  genre: blues
+  vocal: m
+  hometown: "Clarksdale, Mississippi"
+  active: 1955-1972
+  style: "delta blues, slide guitar, stomping foot percussion, harmonica, deep gravelly male vocal"
+  dj_note: "Milo says Big Eddie Moss is the oldest voice in the building, and the loudest."
+
+- id: a108_mama_odessa_wray
+  name: "Mama Odessa Wray"
+  genre: blues
+  vocal: f
+  hometown: "Chicago, Illinois"
+  active: 1956-1978
+  style: "chicago blues, electric guitar, piano, shuffling drums, commanding female vocal"
+  dj_note: "Milo says Mama Odessa Wray would've told you to eat something and then ruined you with one note."
+
+- id: a109_slim_harlan_poole
+  name: "Slim Harlan Poole"
+  genre: blues
+  vocal: m
+  hometown: "Memphis, Tennessee"
+  active: 1957-1968
+  style: "raw electric blues, twangy guitar, upright bass, harmonica, dry laconic male vocal"
+  dj_note: "Milo says Slim Harlan Poole sounds like a man leaning on a doorframe."
+
+- id: a110_the_delta_salt_kings
+  name: "The Delta Salt Kings"
+  genre: blues
+  vocal: group
+  hometown: "Greenville, Mississippi"
+  active: 1963-1975
+  style: "juke joint blues, stomping rhythm, slide guitar, harmonica, gruff male group vocals"
+  dj_note: "Milo says the Delta Salt Kings is the only band he's played with the floor shaking."
+
+- id: a111_willie_lee_brandt
+  name: "Willie Lee Brandt"
+  genre: blues
+  vocal: m
+  hometown: "Houston, Texas"
+  active: 1960-1985
+  style: "texas blues, stinging electric guitar, horn section, rolling drums, soulful male vocal"
+  dj_note: "Milo says Willie Lee Brandt's guitar sounds like a door that doesn't want to close."
+
+- id: a112_gutbucket_jones
+  name: "Gutbucket Jones"
+  genre: blues
+  vocal: m
+  hometown: "Louisville, Kentucky"
+  active: 1959-1979
+  style: "rough barrelhouse blues, honky-tonk piano, bottleneck guitar, simple drums, rasping male vocal"
+  dj_note: "Milo says Gutbucket Jones is a real Louisville legend, and his mother won't hear otherwise."
+
+- id: a113_roxanne_teal
+  name: "Roxanne Teal"
+  genre: blues
+  vocal: f
+  hometown: "Austin, Texas"
+  active: 1980-1993
+  style: "modern blues rock, fiery electric guitar, organ, solid drums, smoky female vocal"
+  dj_note: "Milo says Roxanne Teal is the proof that a guitar can talk back."
+
+- id: a114_tin_roof_shuffle
+  name: "Tin Roof Shuffle"
+  genre: blues
+  vocal: group
+  hometown: "Baton Rouge, Louisiana"
+  active: 1975-1988
+  style: "swampy blues, boogie piano, slide guitar, shuffling drums, gruff male lead vocal"
+  dj_note: "Milo says Tin Roof Shuffle is rain on a metal roof set to music, and he'd know."
+
+- id: a115_jubal_frye
+  name: "Jubal Frye"
+  genre: blues
+  vocal: m
+  hometown: "Evansville, Indiana"
+  active: 1982-1990
+  style: "late-night blues, clean electric guitar, bass, slow drums, weary male vocal"
+  dj_note: "Milo says Jubal Frye is a three a.m. kind of voice, and he'd know."
+
+- id: a116_the_bell_creek_boys
+  name: "The Bell Creek Boys"
+  genre: bluegrass
+  vocal: group
+  hometown: "Hazard, Kentucky"
+  active: 1955-1970
+  style: "traditional bluegrass, fast banjo, mandolin, fiddle, upright bass, high lonesome harmony vocals"
+  dj_note: "Milo says the Bell Creek Boys are the fastest pickers he's ever heard and the saddest."
+
+- id: a117_roscoe_and_alma_teague
+  name: "Roscoe and Alma Teague"
+  genre: bluegrass
+  vocal: duet
+  hometown: "Pikeville, Kentucky"
+  active: 1958-1971
+  style: "bluegrass duet, banjo, flat-top guitar, fiddle, tight male and female harmony vocals"
+  dj_note: "Milo says Roscoe and Alma ran a feed store, and their records smell like it."
+
+- id: a118_laurel_fork_mountain_band
+  name: "Laurel Fork Mountain Band"
+  genre: bluegrass
+  vocal: group
+  hometown: "Morehead, Kentucky"
+  active: 1968-1980
+  style: "progressive bluegrass, banjo, mandolin, dobro, upright bass, smooth group harmonies"
+  dj_note: "Milo says the Laurel Fork Mountain Band is the one band his whole family agrees on."
+
+- id: a119_dwight_ellard
+  name: "Dwight Ellard"
+  genre: bluegrass
+  vocal: m
+  hometown: "Bluefield, West Virginia"
+  active: 1960-1983
+  style: "bluegrass, driving banjo, mandolin, fiddle, upright bass, high lonesome male vocal"
+  dj_note: "Milo says Dwight Ellard sings so high that Static the cat leaves the room."
+
+- id: a120_clinch_river_quartet
+  name: "Clinch River Quartet"
+  genre: bluegrass
+  vocal: group
+  hometown: "Norton, Virginia"
+  active: 1962-1975
+  style: "bluegrass gospel, tight a cappella harmonies, banjo, acoustic guitar, upright bass"
+  dj_note: "Milo says the Clinch River Quartet could sing the phone book in four parts."
+
+- id: a121_ivy_dean_mullins
+  name: "Ivy Dean Mullins"
+  genre: bluegrass
+  vocal: f
+  hometown: "Renfro Valley, Kentucky"
+  active: 1975-1990
+  style: "bluegrass, bright banjo, fiddle, mandolin, clear high female vocal"
+  dj_note: "Milo says Ivy Dean Mullins is a name that sounds like a creek, and the music does too."
+
+- id: a122_rocky_branch_express
+  name: "Rocky Branch Express"
+  genre: bluegrass
+  vocal: group
+  hometown: "Mount Vernon, Kentucky"
+  active: 1980-1993
+  style: "fast newgrass, banjo, mandolin, fiddle, upright bass, energetic group vocals"
+  dj_note: "Milo says Rocky Branch Express is so fast, the needle nearly flies off."
+
+- id: a123_hickory_bend_string_band
+  name: "Hickory Bend String Band"
+  genre: bluegrass
+  vocal: group
+  hometown: "Elkins, West Virginia"
+  active: 1984-1991
+  style: "old-time string band, clawhammer banjo, fiddle, guitar, stomping feet, group vocals"
+  dj_note: "Milo says the Hickory Bend String Band plays like they're sitting on his front porch."
+
+- id: a124_cold_harbor_switch
+  name: "Cold Harbor Switch"
+  genre: new_wave
+  vocal: group
+  hometown: "Cleveland, Ohio"
+  active: 1980-1985
+  style: "angular new wave, jittery guitar, synth stabs, tight drums, deadpan male vocal"
+  dj_note: "Milo says Cold Harbor Switch was the first new wave record that made his father leave the room."
+
+- id: a125_vera_lux
+  name: "Mara Vesper"
+  genre: new_wave
+  vocal: f
+  hometown: "New York, New York"
+  active: 1981-1986
+  style: "stylish new wave, pulsing synthesizer, drum machine, staccato guitar, cool female vocal"
+  dj_note: "Milo says Mara Vesper is the coolest name he's ever read aloud, so he practices it."
+
+- id: a126_the_parallel_aunts
+  name: "The Parallel Aunts"
+  genre: new_wave
+  vocal: group
+  hometown: "Chicago, Illinois"
+  active: 1979-1984
+  style: "quirky new wave, jerky guitar, wobbly keyboards, tight drums, nasal male group vocals"
+  dj_note: "Milo says The Parallel Aunts is a name that made him buy the record, and it's weird, so good."
+
+- id: a127_mirror_hotel
+  name: "Mirror Hotel"
+  genre: new_wave
+  vocal: group
+  hometown: "Los Angeles, California"
+  active: 1981-1987
+  style: "sleek new wave, shimmering synths, driving bass, crisp drums, detached male vocal"
+  dj_note: "Milo says Mirror Hotel is the song you hear while pretending to be in a movie."
+
+- id: a128_digital_zoo
+  name: "Digital Zoo"
+  genre: new_wave
+  vocal: group
+  hometown: "Columbus, Ohio"
+  active: 1982-1984
+  style: "robotic synth new wave, sequenced synthesizers, drum machine, playful vocoder-like group vocals"
+  dj_note: "Milo says Digital Zoo only existed two years, and he's played them on the old computer."
+
+- id: a129_lazlo_kerr
+  name: "Lazlo Kerr"
+  genre: new_wave
+  vocal: m
+  hometown: "Boston, Massachusetts"
+  active: 1980-1988
+  style: "dark new wave, deep synth bass, tight drums, chorused guitar, dramatic baritone vocal"
+  dj_note: "Milo says Lazlo Kerr sounds like he lives in a lighthouse and reads science fiction."
+
+- id: a130_angular_sunday
+  name: "Angular Sunday"
+  genre: new_wave
+  vocal: group
+  hometown: "Louisville, Kentucky"
+  active: 1983-1989
+  style: "jangly new wave, bright guitar, bubbling synth, danceable drums, earnest male vocal"
+  dj_note: "Milo says Angular Sunday was a local favorite, and he used to sneak into their shows."
+
+- id: a131_gloria_winslow
+  name: "Gloria Winslow"
+  genre: jazz_lounge
+  vocal: f
+  hometown: "Chicago, Illinois"
+  active: 1958-1980
+  style: "smoky jazz vocal, piano trio, upright bass, brushed drums, rich female alto"
+  dj_note: "Milo says Gloria Winslow is the voice you'd hear in a bar you'd never be brave enough to enter."
+
+- id: a132_the_harlan_beaumont_trio
+  name: "The Harlan Beaumont Trio"
+  genre: jazz_lounge
+  vocal: none
+  hometown: "Louisville, Kentucky"
+  active: 1957-1969
+  style: "cool jazz trio, piano, upright bass, brushed drums, relaxed instrumental"
+  dj_note: "Milo says The Harlan Beaumont Trio plays the kind of jazz that makes a room feel clean."
+
+- id: a133_dolores_quince
+  name: "Dolores Quince"
+  genre: jazz_lounge
+  vocal: f
+  hometown: "New Orleans, Louisiana"
+  active: 1962-1975
+  style: "torchy jazz vocal, muted trumpet, piano, upright bass, soft drums, warm female voice"
+  dj_note: "Milo says Dolores Quince is a song about a person who never called back, and he's okay."
+
+- id: a134_lucky_ferrante
+  name: "Lucky Ferrante"
+  genre: jazz_lounge
+  vocal: m
+  hometown: "Las Vegas, Nevada"
+  active: 1959-1972
+  style: "swinging lounge jazz, big band horns, walking bass, snappy drums, suave male vocal"
+  dj_note: "Milo says Lucky Ferrante dresses like he sounds, which is to say, extremely well."
+
+- id: a135_ellis_marchand
+  name: "Ellis Marchand"
+  genre: jazz_lounge
+  vocal: m
+  hometown: "New York, New York"
+  active: 1970-1985
+  style: "modern jazz vocal, electric piano, soft saxophone, bass, light drums, smoky male baritone"
+  dj_note: "Milo says Ellis Marchand is the guy to play when he's tired and wants to feel wise."
+
+- id: a136_sapphire_room_sextet
+  name: "Sapphire Room Sextet"
+  genre: jazz_lounge
+  vocal: none
+  hometown: "Kansas City, Missouri"
+  active: 1955-1962
+  style: "bebop-flavored jazz, saxophone, trumpet, piano, upright bass, drums, instrumental"
+  dj_note: "Milo says the Sapphire Room Sextet is the oldest jazz in the library, and he stores it flat."
+
+- id: a137_harmon_lake_orchestra
+  name: "Harmon Lake Orchestra"
+  genre: instrumental
+  vocal: none
+  hometown: "Cincinnati, Ohio"
+  active: 1963-1976
+  style: "easy listening orchestra, lush strings, soft brass, harp, gentle rhythm, instrumental"
+  dj_note: "Milo says Harmon Lake Orchestra is what elevators played in a happier time."
+
+- id: a138_cal_sutherland
+  name: "Cal Sutherland"
+  genre: instrumental
+  vocal: none
+  hometown: "Nashville, Tennessee"
+  active: 1960-1978
+  style: "instrumental country guitar, clean twangy electric lead, steel guitar, light drums, no vocals"
+  dj_note: "Milo says Cal Sutherland can play guitar so clean you could eat off it."
+
+- id: a139_starling_keys
+  name: "Starling Keys"
+  genre: instrumental
+  vocal: none
+  hometown: "Louisville, Kentucky"
+  active: 1980-1993
+  style: "ambient synth instrumental, slow warm pads, soft arpeggios, gentle pulse, no vocals"
+  dj_note: "Milo says Starling Keys is a Louisville group, and the quietest thing in the building."
+
+- id: a140_glen_ames_ensemble
+  name: "Glen Ames Ensemble"
+  genre: instrumental
+  vocal: none
+  hometown: "Cincinnati, Ohio"
+  active: 1965-1976
+  style: "easy-listening instrumental, vibraphone, soft guitar, upright bass, brushed drums, no vocals"
+  dj_note: "Milo says Glen Ames Ensemble was on the dentist's waiting room speaker, and he's fond of it."
+
+- id: a141_sandra_whitlock
+  name: "Sandra Whitlock"
+  genre: instrumental
+  vocal: none
+  hometown: "Lexington, Kentucky"
+  active: 1984-1993
+  style: "solo piano instrumental, gentle melodic piano, light reverb, no drums, peaceful and reflective"
+  dj_note: "Milo says Sandra Whitlock is a Lexington pianist, and he plays her when it's very quiet out."
+
+- id: a142_the_reverb_rangers
+  name: "The Reverb Rangers"
+  genre: instrumental
+  vocal: none
+  hometown: "San Diego, California"
+  active: 1962-1965
+  style: "surf guitar instrumental, twangy reverb lead, driving drums, bass, bright and fast, no vocals"
+  dj_note: "Milo says The Reverb Rangers is the closest he gets to a beach and he'll take it."
+
+- id: a143_zion_hill_harmonizers
+  name: "Shiloh Road Harmonizers"
+  genre: gospel
+  vocal: group
+  hometown: "Birmingham, Alabama"
+  active: 1955-1975
+  style: "traditional gospel quartet, tight male harmonies, clapping, light piano, soulful lead vocal"
+  dj_note: "Milo says the Shiloh Road Harmonizers have a song his grandmother hummed while cooking."
+
+- id: a144_sister_odell_barnett
+  name: "Sister Odell Barnett"
+  genre: gospel
+  vocal: f
+  hometown: "Memphis, Tennessee"
+  active: 1957-1982
+  style: "gospel, organ, tambourine, piano, strong church-choir backing, powerful female vocal"
+  dj_note: "Milo says Sister Odell Barnett can lift a roof, and a bad mood."
+
+- id: a145_reverend_amos_pettigrew
+  name: "Reverend Amos Pettigrew"
+  genre: gospel
+  vocal: m
+  hometown: "Louisville, Kentucky"
+  active: 1960-1979
+  style: "gospel preacher blues, piano, handclaps, choir, booming male vocal"
+  dj_note: "Milo says Reverend Pettigrew is a Louisville man, and his sermons run longer than the songs."
+
+- id: a146_jordan_road_singers
+  name: "Jordan Road Singers"
+  genre: gospel
+  vocal: group
+  hometown: "Lexington, Kentucky"
+  active: 1975-1990
+  style: "southern gospel choir, piano, organ, bass, warm mixed choir harmonies"
+  dj_note: "Milo says the Jordan Road Singers sound like a Sunday he wishes he'd gone to."
+
+- id: a147_faith_ann_corley
+  name: "Faith Ann Corley"
+  genre: gospel
+  vocal: f
+  hometown: "Nashville, Tennessee"
+  active: 1985-1993
+  style: "contemporary gospel, piano, light synth, soft drums, uplifting female vocal and choir"
+  dj_note: "Milo says Faith Ann Corley is one of the newest in the pile, and he's saving her."
+
+- id: a148_mc_quickstep_and_dj_brass
+  name: "MC Quickstep and DJ Brass"
+  genre: hiphop
+  vocal: duet
+  hometown: "Chicago, Illinois"
+  active: 1987-1991
+  style: "old-school hip hop, scratched turntables, snappy drum machine, funky bass, two rapped voices"
+  dj_note: "Milo says MC Quickstep and DJ Brass are older than his turntable and twice as cool."
+
+- id: a149_lady_ember
+  name: "Lady Ember"
+  genre: hiphop
+  vocal: f
+  hometown: "Atlanta, Georgia"
+  active: 1989-1993
+  style: "smooth hip hop, mellow samples, deep bass, crisp drums, confident female rap"
+  dj_note: "Milo says Lady Ember is the best new voice he got in, and the last."
+
+- id: a150_easy_mike_rollins
+  name: "Easy Mike Rollins"
+  genre: hiphop
+  vocal: m
+  hometown: "Lexington, Kentucky"
+  active: 1990-1991
+  style: "laid-back hip hop, jazzy samples, soft drum break, deep bass, relaxed male rap"
+  dj_note: "Milo says Easy Mike Rollins is a Lexington kid with a lot to say, and it's enough."
+
+- id: a151_bs
+  name: "BS"
+  genre: folk
+  vocal: m
+  hometown: "Muldraugh, Kentucky"
+  active: 1993-1993
+  style: "lo-fi home cassette recording, one acoustic guitar, tired gentle male voice, room hiss"
+  dj_note: "Milo says BS left one tape in the coffee can and no return address."
+
+- id: a152_hazel_brightwell
+  name: "Hazel Brightwell"
+  genre: country
+  vocal: f
+  hometown: "Pikeville, Kentucky"
+  active: 1958-1972
+  style: "honky-tonk country, weeping steel guitar, upright bass, brushed snare, high lonesome female vocal, mono 1950s feel"
+  dj_note: "Milo says Hazel Brightwell cut her records in one take and sounds like she's crying on the porch next door."
+
+- id: a153_orville_cantrell
+  name: "Orville Cantrell"
+  genre: country
+  vocal: m
+  hometown: "Paducah, Kentucky"
+  active: 1962-1978
+  style: "smooth Nashville-sound country, lush strings, background choir, soft piano, warm baritone male vocal"
+  dj_note: "Milo says Orville Cantrell was the velvet voice his dad played on Sunday drives."
+
+- id: a154_the_tater_hill_drifters
+  name: "The Tater Hill Drifters"
+  genre: country
+  vocal: group
+  hometown: "Bristol, Tennessee"
+  active: 1974-1985
+  style: "country rock, twangy telecaster, pedal steel, rolling drums, rowdy group harmonies"
+  dj_note: "Milo says the Tater Hill Drifters never met a truck stop jukebox they didn't improve."
+
+- id: a155_bobbi_sue_hargis
+  name: "Bobbi Sue Hargis"
+  genre: country
+  vocal: f
+  hometown: "Corbin, Kentucky"
+  active: 1979-1990
+  style: "1980s country pop, polished electric guitars, gentle synth pad, big drums, sassy female vocal"
+  dj_note: "Milo says Bobbi Sue Hargis sang like she was daring you to say it to her face."
+
+- id: a156_rufus_tackett
+  name: "Rufus Tackett"
+  genre: country
+  vocal: m
+  hometown: "Hazard, Kentucky"
+  active: 1984-1993
+  style: "neo-traditional country, fiddle, acoustic guitar, steel, shuffling drums, gravelly male vocal"
+  dj_note: "Milo says Rufus Tackett is the real mountain thing, and he wishes he'd gotten to hear more."
+
+- id: a157_dale_and_wynona_fisk
+  name: "Dale and Wynona Fisk"
+  genre: country
+  vocal: duet
+  hometown: "Owensboro, Kentucky"
+  active: 1966-1980
+  style: "country duet, close male and female harmony, acoustic guitar, dobro, light drums, 1970s warmth"
+  dj_note: "Milo says Dale and Wynona Fisk were married forty years and the records prove it."
+
+- id: a158_cheyenne_mabry
+  name: "Cheyenne Mabry"
+  genre: country
+  vocal: f
+  hometown: "Muncie, Indiana"
+  active: 1991-1993
+  style: "early-90s new country, bright acoustic strum, crisp electric lead, fiddle fills, powerful female vocal"
+  dj_note: "Milo says Cheyenne Mabry only had two singles out, and he's played both to death."
+
+- id: a159_lyle_stamper
+  name: "Lyle Stamper"
+  genre: country
+  vocal: m
+  hometown: "Knoxville, Tennessee"
+  active: 1968-1983
+  style: "countrypolitan, string section, piano, finger-snap rhythm, smooth crooning male vocal"
+  dj_note: "Milo says Lyle Stamper wore a tuxedo to a hog roast and nobody laughed."
+
+- id: a160_shady_grove_gamblers
+  name: "Shady Grove Gamblers"
+  genre: country
+  vocal: group
+  hometown: "Beckley, West Virginia"
+  active: 1981-1992
+  style: "honky-tonk country rock, boogie piano, twin guitars, driving shuffle, rough group vocals"
+  dj_note: "Milo says the Shady Grove Gamblers lost every bet except the one on the music."
+
+- id: a161_granite_ridge
+  name: "Granite Ridge"
+  genre: classic_rock
+  vocal: group
+  hometown: "Dayton, Ohio"
+  active: 1972-1980
+  style: "1970s hard rock, crunchy riffs, wailing lead guitar, thumping bass, high male screams, big drum fills"
+  dj_note: "Milo says Granite Ridge is what he blasts when he needs to feel brave."
+
+- id: a162_black_ash_highway
+  name: "Black Ash Highway"
+  genre: classic_rock
+  vocal: group
+  hometown: "Evansville, Indiana"
+  active: 1975-1984
+  style: "southern-tinged rock, dual slide guitars, organ, steady drums, gritty male vocal, long jam feel"
+  dj_note: "Milo says Black Ash Highway is a road trip you can listen to without moving."
+
+- id: a163_dennis_hollister
+  name: "Dennis Hollister"
+  genre: classic_rock
+  vocal: m
+  hometown: "Huntington, West Virginia"
+  active: 1976-1983
+  style: "1970s arena rock, layered guitars, soaring male tenor, rolling piano, big chorus"
+  dj_note: "Milo says Dennis Hollister had one stadium night and lived on it for the rest of his career."
+
+- id: a164_the_vinyl_wolves
+  name: "The Vinyl Wolves"
+  genre: classic_rock
+  vocal: group
+  hometown: "Cleveland, Ohio"
+  active: 1967-1974
+  style: "1960s garage psych rock, fuzz guitar, farfisa organ, tambourine, snarling male vocal, lo-fi reverb"
+  dj_note: "Milo says the Vinyl Wolves sound like a basement that learned to howl."
+
+- id: a165_sable_cross
+  name: "Sable Cross"
+  genre: classic_rock
+  vocal: f
+  hometown: "Memphis, Tennessee"
+  active: 1977-1986
+  style: "bluesy hard rock, raw electric guitar, hammond organ, thick drums, powerful smoky female vocal"
+  dj_note: "Milo says Sable Cross could shake a rafter loose with just her breath."
+
+- id: a166_brass_knuckle_choir
+  name: "Brass Knuckle Choir"
+  genre: classic_rock
+  vocal: group
+  hometown: "Lexington, Kentucky"
+  active: 1983-1991
+  style: "1980s hard rock, screaming lead guitar, pounding double-kick drums, gang vocals, glossy production"
+  dj_note: "Milo says Brass Knuckle Choir was the loudest thing in Lexington, and Lexington has horses."
+
+- id: a167_kerosene_saints
+  name: "Kerosene Saints"
+  genre: classic_rock
+  vocal: group
+  hometown: "Cincinnati, Ohio"
+  active: 1969-1977
+  style: "early 70s boogie rock, fat bass, bluesy guitar, honky piano, raspy male vocal"
+  dj_note: "Milo says the Kerosene Saints are fuel for a good Saturday."
+
+- id: a168_aubrey_lane
+  name: "Aubrey Lane"
+  genre: soft_rock
+  vocal: m
+  hometown: "Nashville, Tennessee"
+  active: 1975-1984
+  style: "1970s soft rock, fingerpicked guitar, warm electric piano, gentle strings, smooth male vocal"
+  dj_note: "Milo says Aubrey Lane is what a Sunday afternoon sounds like when it's being nice to you."
+
+- id: a169_carolyn_westbrook
+  name: "Carolyn Westbrook"
+  genre: soft_rock
+  vocal: f
+  hometown: "Louisville, Kentucky"
+  active: 1977-1988
+  style: "adult contemporary soft rock, soaring piano, light drums, sweeping strings, clear female vocal"
+  dj_note: "Milo says Carolyn Westbrook sang the songs everyone slow-danced to in the high school gym."
+
+- id: a170_moonlit_pines
+  name: "Moonlit Pines"
+  genre: soft_rock
+  vocal: group
+  hometown: "Indianapolis, Indiana"
+  active: 1980-1989
+  style: "mellow harmony pop-rock, acoustic guitars, soft sax, gentle bass, smooth group vocals, yacht-rock polish"
+  dj_note: "Milo says Moonlit Pines would make a pothole feel like a slow boat ride."
+
+- id: a171_dorian_and_june_wyatt
+  name: "Dorian and June Wyatt"
+  genre: soft_rock
+  vocal: duet
+  hometown: "Chattanooga, Tennessee"
+  active: 1973-1982
+  style: "easy duet soft rock, acoustic guitar, tasteful strings, brushed drums, sweet male and female harmony"
+  dj_note: "Milo says Dorian and June Wyatt are who he'd call to talk a sad man down."
+
+- id: a172_teddy_larkin
+  name: "Teddy Larkin"
+  genre: soft_rock
+  vocal: m
+  hometown: "Cincinnati, Ohio"
+  active: 1986-1993
+  style: "late-80s soft rock, glossy keyboards, saxophone fills, gentle drum machine and drums, earnest male tenor"
+  dj_note: "Milo says Teddy Larkin cried on the radio once and he's never been the same."
+
+- id: a173_hattie_combs
+  name: "Hattie Combs"
+  genre: folk
+  vocal: f
+  hometown: "Whitesburg, Kentucky"
+  active: 1963-1975
+  style: "Appalachian folk, solo banjo, unaccompanied ballad feel, clear unadorned female voice, mountain tone"
+  dj_note: "Milo says Hattie Combs sang songs her grandmother handed down, and some of them are older than the state."
+
+- id: a174_rowan_pell
+  name: "Rowan Pell"
+  genre: folk
+  vocal: m
+  hometown: "Berea, Kentucky"
+  active: 1967-1980
+  style: "1960s folk revival, fingerpicked acoustic guitar, harmonica, earnest male vocal, coffeehouse warmth"
+  dj_note: "Milo says Rowan Pell wrote songs for people who read the whole liner notes."
+
+- id: a175_two_rivers_ramblers
+  name: "Two Rivers Ramblers"
+  genre: folk
+  vocal: group
+  hometown: "Charleston, West Virginia"
+  active: 1990-1993
+  style: "modern folk, acoustic guitars, mandolin, upright bass, tight group harmonies, bright natural recording"
+  dj_note: "Milo says the Two Rivers Ramblers were just getting good when the lights went out."
+
+- id: a176_ada_and_silas_burkett
+  name: "Ada and Silas Burkett"
+  genre: folk
+  vocal: duet
+  hometown: "Asheville, North Carolina"
+  active: 1978-1990
+  style: "gentle folk duet, guitar, fiddle, light percussion, intertwined male and female voices, front porch feel"
+  dj_note: "Milo says Ada and Silas Burkett harmonize like two people who finish each other's coffee."
+
+- id: a177_fern_hollis
+  name: "Fern Hollis"
+  genre: folk
+  vocal: f
+  hometown: "Bloomington, Indiana"
+  active: 1989-1993
+  style: "intimate indie folk, soft acoustic guitar, cello, breathy female vocal, quiet bedroom production"
+  dj_note: "Milo says Fern Hollis recorded in a closet and it's the nicest thing he owns."
+
+- id: a178_nikki_vale
+  name: "Nikki Vale"
+  genre: pop80s
+  vocal: f
+  hometown: "Columbus, Ohio"
+  active: 1985-1991
+  style: "upbeat synth-pop, gated drums, punchy synth bass, sparkling keys, bright female vocal, big hook"
+  dj_note: "Milo says Nikki Vale is pure glitter and he refuses to feel guilty about it."
+
+- id: a179_chrome_parade
+  name: "Chrome Parade"
+  genre: pop80s
+  vocal: group
+  hometown: "Cincinnati, Ohio"
+  active: 1984-1990
+  style: "dance pop, slap bass synth, electronic drums, shiny synth stabs, group chant chorus"
+  dj_note: "Milo says Chrome Parade is a record you can wear."
+
+- id: a180_kyle_brandon
+  name: "Kyle Brandon"
+  genre: pop80s
+  vocal: m
+  hometown: "Louisville, Kentucky"
+  active: 1986-1992
+  style: "teen-idol pop, glossy synth pads, drum machine, sparkling guitar riff, smooth male vocal"
+  dj_note: "Milo says Kyle Brandon had posters on half the bedroom walls in Jefferson County."
+
+- id: a181_moxie_rae
+  name: "Moxie Rae"
+  genre: pop80s
+  vocal: f
+  hometown: "Nashville, Tennessee"
+  active: 1988-1993
+  style: "pop dance, hip drum machine, bright synth hooks, sassy female vocal, polished late-80s production"
+  dj_note: "Milo says Moxie Rae is trouble in a leather jacket, set to a four-on-the-floor beat."
+
+- id: a182_pleasure_cruise
+  name: "Pleasure Cruise"
+  genre: pop80s
+  vocal: group
+  hometown: "Miami, Florida"
+  active: 1986-1991
+  style: "latin-tinged synth pop, congas, shimmering synth, funky bass, breezy group vocals"
+  dj_note: "Milo says Pleasure Cruise sounds like a vacation he's never taken."
+
+- id: a183_clarence_dupree
+  name: "Clarence Dupree"
+  genre: soul_rnb
+  vocal: m
+  hometown: "Memphis, Tennessee"
+  active: 1961-1972
+  style: "1960s Memphis soul, punchy horn section, tight bass, organ, passionate male tenor, live-in-the-room feel"
+  dj_note: "Milo says Clarence Dupree sang like he'd stake his soul on every line, and he did."
+
+- id: a184_the_honeywell_sisters
+  name: "The Honeywell Sisters"
+  genre: soul_rnb
+  vocal: group
+  hometown: "Detroit, Michigan"
+  active: 1965-1971
+  style: "1960s girl-group soul, tambourine, handclaps, bright horns, sweet female harmonies, mono warmth"
+  dj_note: "Milo says the Honeywell Sisters could sweeten a bad Monday just by clearing their throats."
+
+- id: a185_tasha_monroe
+  name: "Tasha Monroe"
+  genre: soul_rnb
+  vocal: f
+  hometown: "Cincinnati, Ohio"
+  active: 1988-1993
+  style: "new jack swing, bouncy drum machine, synth bass, smooth female vocal, slick early 90s polish"
+  dj_note: "Milo says Tasha Monroe is on the rise, or was, and he's keeping her records warm."
+
+- id: a186_walter_and_ruthie_gaines
+  name: "Walter and Ruthie Gaines"
+  genre: soul_rnb
+  vocal: duet
+  hometown: "Louisville, Kentucky"
+  active: 1970-1981
+  style: "1970s soul duet, funky bass, wah guitar, string swells, conversational male and female vocals"
+  dj_note: "Milo says Walter and Ruthie Gaines argue so beautifully you'll want them to stay mad."
+
+- id: a187_gristmill
+  name: "Gristmill"
+  genre: alt_rock
+  vocal: group
+  hometown: "Athens, Ohio"
+  active: 1989-1993
+  style: "college alt rock, jangly distorted guitars, loud-quiet dynamics, shouted male vocal, rough lo-fi production"
+  dj_note: "Milo says Gristmill sounds like a basement show and he's thankful for every one of them."
+
+- id: a188_paper_hymnal
+  name: "Paper Hymnal"
+  genre: alt_rock
+  vocal: group
+  hometown: "Bloomington, Indiana"
+  active: 1990-1993
+  style: "fuzzy indie rock, detuned guitars, wandering bass, loose drums, mumbled male vocal"
+  dj_note: "Milo says Paper Hymnal has no idea what the song is about, and neither does he, and he loves it."
+
+- id: a189_nina_kowalczyk
+  name: "Nina Kowalczyk"
+  genre: alt_rock
+  vocal: f
+  hometown: "Chicago, Illinois"
+  active: 1991-1993
+  style: "angular alt rock, abrasive guitar, tight drums, snarling female vocal, raw dry recording"
+  dj_note: "Milo says Nina Kowalczyk sounds like she's mad at the whole world and honestly he gets it."
+
+- id: a190_bourbon_static
+  name: "Bourbon Static"
+  genre: alt_rock
+  vocal: group
+  hometown: "Louisville, Kentucky"
+  active: 1988-1993
+  style: "college-radio alt rock, chiming guitars, driving bass, melancholy male vocal, reverb-drenched"
+  dj_note: "Milo says Bourbon Static is the sound of a sad kid with a good record collection."
+
+- id: a191_rick_amundsen
+  name: "Rick Amundsen"
+  genre: heartland_rock
+  vocal: m
+  hometown: "Gary, Indiana"
+  active: 1982-1992
+  style: "heartland rock, driving drums, ringing guitar, saxophone solo, gravelly working-man male vocal"
+  dj_note: "Milo says Rick Amundsen sings about mill whistles like he's the one who blew them."
+
+- id: a192_blue_collar_sky
+  name: "Blue Collar Sky"
+  genre: heartland_rock
+  vocal: group
+  hometown: "Youngstown, Ohio"
+  active: 1984-1992
+  style: "anthemic heartland rock, piano, jangly guitar, steady drums, big group singalong"
+  dj_note: "Milo says Blue Collar Sky wrote the hymn for every guy who got laid off and kept showing up."
+
+- id: a193_tess_mcbride
+  name: "Tess McBride"
+  genre: heartland_rock
+  vocal: f
+  hometown: "Wheeling, West Virginia"
+  active: 1986-1993
+  style: "heartland rock, strummed guitars, harmonica, roots-rock drums, strong female vocal, small-town storytelling"
+  dj_note: "Milo says Tess McBride writes little stories and then sings them like they're prayers."
+
+- id: a194_last_call_mercantile
+  name: "Last Call Mercantile"
+  genre: heartland_rock
+  vocal: group
+  hometown: "Evansville, Indiana"
+  active: 1987-1993
+  style: "bar-band heartland rock, jangly guitars, organ, rolling bass, worn male vocal, late-night feel"
+  dj_note: "Milo says Last Call Mercantile is a band to hear at closing time, and he's right on schedule."
+
+- id: a195_blind_henry_tolbert
+  name: "Blind Henry Tolbert"
+  genre: blues
+  vocal: m
+  hometown: "Memphis, Tennessee"
+  active: 1955-1968
+  style: "acoustic delta blues, slide guitar, stomping foot, gravelly male vocal, crackling field recording"
+  dj_note: "Milo says Blind Henry Tolbert taught him to listen with his eyes shut."
+
+- id: a196_pearl_ann_sutter
+  name: "Pearl Ann Sutter"
+  genre: blues
+  vocal: f
+  hometown: "Chicago, Illinois"
+  active: 1958-1975
+  style: "Chicago electric blues, harmonica, shuffling drums, walking bass, big female blues belter"
+  dj_note: "Milo says Pearl Ann Sutter is the woman who proved a heartbreak can have swagger."
+
+- id: a197_juke_joint_marrow
+  name: "Juke Joint Marrow"
+  genre: blues
+  vocal: group
+  hometown: "Nashville, Tennessee"
+  active: 1980-1992
+  style: "electric blues, stinging guitar, barrelhouse piano, loose rhythm section, growly male vocal"
+  dj_note: "Milo says Juke Joint Marrow should only be played loud, with the windows down."
+
+- id: a198_lightnin_cleve_harbison
+  name: "Lightnin' Cleve Harbison"
+  genre: blues
+  vocal: m
+  hometown: "Louisville, Kentucky"
+  active: 1972-1991
+  style: "fiery blues, fast electric guitar, slapping bass, crisp drums, raspy male vocal"
+  dj_note: "Milo says Lightnin' Cleve Harbison plays guitar like his hands are on fire."
+
+- id: a199_cold_fountain
+  name: "Cold Fountain"
+  genre: new_wave
+  vocal: group
+  hometown: "Columbus, Ohio"
+  active: 1980-1986
+  style: "moody new wave, chorus guitar, driving synth bass, tight drum machine, deadpan male vocal"
+  dj_note: "Milo says Cold Fountain sounds like a pretty sad robot at a bus stop."
+
+- id: a200_marta_lindqvist
+  name: "Marta Lindqvist"
+  genre: new_wave
+  vocal: f
+  hometown: "Cleveland, Ohio"
+  active: 1981-1987
+  style: "quirky synth new wave, staccato keyboard, bouncy bass, brisk drums, cool female vocal"
+  dj_note: "Milo says Marta Lindqvist is the odd one in the collection and he's very proud of her."
+
+- id: a201_plastic_meridian
+  name: "Plastic Meridian"
+  genre: new_wave
+  vocal: group
+  hometown: "Louisville, Kentucky"
+  active: 1981-1985
+  style: "new wave pop, angular guitar, buzzing synth, electronic drums, nasal male vocal, jittery energy"
+  dj_note: "Milo says Plastic Meridian lasted four years and sounded like forty minutes of caffeine."
+
+- id: a202_slate_creek_boys
+  name: "Slate Creek Boys"
+  genre: bluegrass
+  vocal: group
+  hometown: "Hazard, Kentucky"
+  active: 1955-1970
+  style: "traditional bluegrass, fast banjo, fiddle, flat-pick guitar, upright bass, high lonesome male harmony"
+  dj_note: "Milo says the Slate Creek Boys played so fast the fiddle strings needed a warning label."
+
+- id: a203_opal_and_wiley_strunk
+  name: "Opal and Wiley Strunk"
+  genre: bluegrass
+  vocal: duet
+  hometown: "Bluefield, West Virginia"
+  active: 1960-1978
+  style: "bluegrass duet, mandolin, banjo, guitar, dobro, close high harmony between male and female"
+  dj_note: "Milo says Opal and Wiley Strunk put the whole county in two voices."
+
+- id: a204_big_sandy_pickers
+  name: "Big Sandy Pickers"
+  genre: bluegrass
+  vocal: group
+  hometown: "Prestonsburg, Kentucky"
+  active: 1985-1993
+  style: "progressive bluegrass, banjo, fiddle, mandolin, tight harmonies, bright modern recording"
+  dj_note: "Milo says the Big Sandy Pickers are young guys playing old songs like they're brand new."
+
+- id: a205_mavis_dupont
+  name: "Mavis Dupont"
+  genre: jazz_lounge
+  vocal: f
+  hometown: "New Orleans, Louisiana"
+  active: 1956-1970
+  style: "smoky lounge jazz, upright bass, brushed drums, muted trumpet, piano, smoky female torch vocal"
+  dj_note: "Milo says Mavis Dupont turns the radio into a lamp-lit bar for a few minutes."
+
+- id: a206_the_corner_table_quartet
+  name: "The Corner Table Quartet"
+  genre: jazz_lounge
+  vocal: none
+  hometown: "Chicago, Illinois"
+  active: 1959-1966
+  style: "instrumental cool jazz, vibraphone, upright bass, brushed drums, soft piano, late-night club feel"
+  dj_note: "Milo says the Corner Table Quartet is who he plays when the world needs to hush."
+
+- id: a207_reuben_ashcroft
+  name: "Reuben Ashcroft"
+  genre: instrumental
+  vocal: none
+  hometown: "Nashville, Tennessee"
+  active: 1978-1990
+  style: "instrumental fingerstyle acoustic guitar, light pedal steel, soft upright bass, warm studio ambience"
+  dj_note: "Milo says Reuben Ashcroft says more with his thumb than most singers do."
+
+- id: a208_the_starlight_drive_in_sound
+  name: "The Starlight Drive-In Sound"
+  genre: instrumental
+  vocal: none
+  hometown: "Lima, Ohio"
+  active: 1961-1966
+  style: "instrumental surf and twang, reverb-drenched electric guitar, driving drums, tremolo, 1960s feel"
+  dj_note: "Milo says the Starlight Drive-In Sound makes him want a car with fins."
+
+- id: a209_kid_cumberland
+  name: "Kid Cumberland"
+  genre: hiphop
+  vocal: m
+  hometown: "Louisville, Kentucky"
+  active: 1991-1993
+  style: "early-90s hip hop, funky bass loop, hard snare, scratched samples, young male rap"
+  dj_note: "Milo says Kid Cumberland is a kid with a chip on his shoulder and a Louisville drawl."
+
+- id: a210_tru_element
+  name: "Tru Element"
+  genre: hiphop
+  vocal: group
+  hometown: "Cleveland, Ohio"
+  active: 1989-1993
+  style: "hip hop crew, jazzy samples, heavy drum break, deep bass, tag-team group raps"
+  dj_note: "Milo says Tru Element would trade bars until the sun came up, and sometimes did."
+
+- id: a211_the_mount_zion_gleaners
+  name: "The Mount Zion Gleaners"
+  genre: gospel
+  vocal: group
+  hometown: "Lexington, Kentucky"
+  active: 1955-1971
+  style: "traditional gospel quartet, tight four-part male harmony, upright piano, handclaps, mono church recording"
+  dj_note: "Milo says the Mount Zion Gleaners could pull a prayer out of a stone."
+
+- id: a212_sister_lorraine_tibbs
+  name: "Sister Lorraine Tibbs"
+  genre: gospel
+  vocal: f
+  hometown: "Memphis, Tennessee"
+  active: 1975-1993
+  style: "gospel soul, hammond organ, tambourine, choir backing, soaring female vocal, joyful feel"
+  dj_note: "Milo says Sister Lorraine Tibbs is the best thing he can play on a bad morning."
+
+- id: a213_dee_dee_calhoun
+  name: "Dee Dee Calhoun"
+  genre: country
+  vocal: f
+  hometown: "Paducah, Kentucky"
+  active: 1990-1993
+  style: "early 1990s honky-tonk country, sassy uptempo, twangy telecaster, honky-tonk piano, fiddle, shuffle drums, sassy female vocal"
+  dj_note: "Milo says Dee Dee Calhoun sounds like a woman who has already packed his bag and found the porch light."
+
+- id: a214_rhonda_faye_whitlow
+  name: "Rhonda Faye Whitlow"
+  genre: country
+  vocal: f
+  hometown: "Chattanooga, Tennessee"
+  active: 1989-1993
+  style: "early 1990s country pop power ballads, piano, swelling strings, glossy guitar, powerful female vocal"
+  dj_note: "Milo says Rhonda Faye Whitlow can lift a chorus clear off the dashboard, and he does not mind at all."
+
+- id: a215_ginny_lou_hatcher
+  name: "Ginny Lou Hatcher"
+  genre: country
+  vocal: f
+  hometown: "Hazard, Kentucky"
+  active: 1988-1993
+  style: "early 1990s neo-traditional country, fiddle, pedal steel, acoustic guitar, upright bass, clear twangy female vocal"
+  dj_note: "Milo says Ginny Lou Hatcher sings like somebody who is kind to you and also means it."
+
+- id: a216_wade_ellison
+  name: "Wade Ellison"
+  genre: soul_rnb
+  vocal: m
+  hometown: "Macon, Georgia"
+  active: 1980-1991
+  style: "early 1980s smooth piano ballad, warm tender male vocal, soft strings, gentle electric piano"
+  dj_note: "Milo says Wade Ellison could talk a screen door into staying shut, and that he has sung every one of his songs in the shower."
+
+- id: a217_cole_prentiss
+  name: "Cole Prentiss"
+  genre: pop80s
+  vocal: m
+  hometown: "Evansville, Indiana"
+  active: 1981-1990
+  style: "mid-1980s moody synth ballad, atmospheric synth pads, drum machine, gated reverb drums, emotional male vocal"
+  dj_note: "Milo says Cole Prentiss started as a drummer, and you can tell, because the last chorus always arrives with a very large boom."
+
+- id: a218_jericho_satin
+  name: "Jericho Satin"
+  genre: soul_rnb
+  vocal: m
+  hometown: "Minneapolis, Minnesota"
+  active: 1979-1993
+  style: "1980s Minneapolis funk-rock, drum machine, chicken-scratch guitar, synth horn stabs, falsetto male vocal"
+  dj_note: "Milo says Jericho Satin has made more records than he has made good decisions, and that he would trade every one of his good decisions for a single guitar solo."
+
+- id: a219_the_cufflink_syndicate
+  name: "The Cufflink Syndicate"
+  genre: soul_rnb
+  vocal: group
+  hometown: "Minneapolis, Minnesota"
+  active: 1981-1990
+  style: "1980s Minneapolis synth-funk band, drum machine, synth stabs, slap bass, swaggering male frontman, group shouts"
+  dj_note: "Milo says The Cufflink Syndicate are the sharpest-dressed band in the library, and that he once ironed a shirt for an entire afternoon to feel worthy of them."
+
+- id: a220_tavia_sterling
+  name: "Tavia Sterling"
+  genre: pop80s
+  vocal: f
+  hometown: "Detroit, Michigan"
+  active: 1983-1993
+  style: "1980s dance-pop superstar, bold synths, punchy drum machine, funky bass, big hooks, confident female vocal"
+  dj_note: "Milo says Tavia Sterling reinvented herself four times in ten years, and that he once reinvented his haircut and it lasted one afternoon."
+
+- id: a221_the_payroll_horns
+  name: "The Payroll Horns"
+  genre: heartland_rock
+  vocal: group
+  hometown: "Toledo, Ohio"
+  active: 1980-1991
+  style: "1980s good-time bar-band pop-rock, punchy sax and horns, doo-wop harmonies, harmonica, warm everyman male lead"
+  dj_note: "Milo says The Payroll Horns are proudly square, and that he has never felt more represented by a horn section."
+
+- id: a222_sapphire_embassy
+  name: "Sapphire Embassy"
+  genre: new_wave
+  vocal: m
+  hometown: "Brighton, England"
+  active: 1981-1990
+  style: "1980s glamorous British new romantic band, slap bass, shimmering synths, angular guitar, dramatic male vocal"
+  dj_note: "Milo says Sapphire Embassy sing about yachts and mysterious strangers, and that the closest he has come is a canoe and a man named Gary."
+
+- id: a223_rory_whitlock
+  name: "Rory Whitlock"
+  genre: soul_rnb
+  vocal: m
+  hometown: "Philadelphia, Pennsylvania"
+  active: 1984-1993
+  style: "1980s blue-eyed soul pop, bright dance-pop early, later acoustic funk groove, smooth soulful male vocal"
+  dj_note: "Milo says Rory Whitlock went from jubilant sunshine pop to stubble and a leather jacket, and that Milo found both eras equally impossible to dance to."
+
+- id: a224_the_pale_umbrellas
+  name: "The Pale Umbrellas"
+  genre: alt_rock
+  vocal: m
+  hometown: "Providence, Rhode Island"
+  active: 1980-1992
+  style: "1980s gloomy-but-catchy post-punk, chorus-drenched guitars, prominent melodic bass, yearning slightly wailing male vocal, rain and longing"
+  dj_note: "Milo says The Pale Umbrellas are gloomy in a way that makes you feel better, and that he has cried at one of their choruses and then done the dishes."
+
+- id: a225_denny_z
+  name: "Denny Z"
+  genre: instrumental
+  vocal: none
+  hometown: "Dayton, Ohio"
+  active: 1985-1993
+  style: "late 1980s smooth jazz, breathy soprano saxophone lead, soft drum machine, electric piano, fretless bass"
+  dj_note: "Milo says Denny Z can hold one note longer than Milo can hold his breath, and that Milo has timed it and had to sit down."
+
+- id: a226_slugbark
+  name: "Slugbark"
+  genre: alt_rock
+  vocal: m
+  hometown: "Raymond, Washington"
+  active: 1987-1993
+  style: "early 1990s grunge, quiet clean verses, explosive distorted choruses, drop-tuned sludgy guitar, raspy screamed male vocal"
+  dj_note: "Milo says Slugbark is the newest record on the shelf, a three-piece from a Washington logging town, and that his younger cousin played them at Thanksgiving until he finally got it."

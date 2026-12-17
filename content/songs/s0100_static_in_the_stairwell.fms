@@ -1,0 +1,51 @@
+# static in the stairwell: batch C song
+id: s0100_static_in_the_stairwell
+title: Static in the Stairwell
+artist: a124_cold_harbor_switch
+year: 1982
+genre: new_wave
+mood: tense, wry
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, humor, work
+vocal: group
+source: library
+bpm: 138
+style: angular new wave, jittery clean guitar, sharp synth stabs, tight punchy drums, deadpan male vocal, nervy early 1980s production
+seed: 10001
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:46
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Seventh floor, the elevator's out
+lyrics: the light bulb flickers every third step
+lyrics: a radio is humming in apartment nine
+lyrics: and the whole place has gone to rest
+[section chorus]
+bars: 8
+lyrics: Static in the stairwell, static in my head
+lyrics: static in the stairwell, I should be in bed
+lyrics: every step I take is a little louder than before
+lyrics: static in the stairwell, knocking at my door
+[section verse2]
+bars: 8
+lyrics: A neighbor's cat is on the landing
+lyrics: looking at me like I'm late
+lyrics: the mailboxes are rattling
+lyrics: in a draft from the garden gate
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: I could take the fire exit
+lyrics: I could just stand still
+lyrics: I could count to nine hundred
+lyrics: and walk right up the hill
+[section outro]
+bars: 12

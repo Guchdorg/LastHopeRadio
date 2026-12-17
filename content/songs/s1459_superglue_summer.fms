@@ -1,0 +1,48 @@
+# superglue summer: batch B09
+id: s1459_superglue_summer
+title: Superglue Summer
+artist: a067_dana_mercer
+year: 1988
+genre: pop80s
+mood: upbeat, defiant
+energy: 5
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: love, friends, freedom
+vocal: f
+source: library
+bpm: 124
+style: dance pop, glossy synthesizers, punchy drum machine, slap bass, confident female vocal, late 80s
+seed: 54056
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:05
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Sunburned shoulders, borrowed car
+lyrics: Radio's up and we're going far
+lyrics: Ice cream melting down my wrist
+lyrics: Summer's got us in its fist
+[section chorus]
+bars: 8
+lyrics: Superglue summer, stick with me
+lyrics: Superglue summer, wild and free
+lyrics: Never gonna peel it off
+lyrics: Superglue summer, hold it tight
+[section verse2 < verse]
+lyrics: Beach towel flapping out the window
+lyrics: Sunglasses sliding down my nose
+lyrics: Gas station soda, laughing loud
+lyrics: Everyone dances where it goes
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: When the leaves begin to fall
+lyrics: We'll still have it all
+[section outro]
+bars: 8

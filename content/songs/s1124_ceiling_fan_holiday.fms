@@ -1,0 +1,50 @@
+# ceiling fan holiday: est 3:00
+id: s1124_ceiling_fan_holiday
+title: Ceiling Fan Holiday
+artist: a182_pleasure_cruise
+year: 1988
+genre: pop80s
+mood: upbeat, peaceful
+energy: 3
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: home, love, humor
+vocal: group
+source: library
+bpm: 112
+style: latin-tinged synth pop, congas, shimmering synth, funky bass, breezy group vocals, latin-tinged 1980s synth pop, congas, shimmering synth, funky bass, breezy group vocals, lazy tropical groove
+seed: 94790
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Ninety-eight degrees and the screen door's stuck
+lyrics: Lemonade pitcher and a little bad luck
+lyrics: Ceiling fan turning like a lazy hand
+lyrics: Pretend that we're dancing on a tropical sand
+[section chorus]
+bars: 8
+lyrics: Ceiling fan holiday, spinning slow
+lyrics: Take me to the islands, but we don't go
+lyrics: Ceiling fan holiday, in the shade
+lyrics: Living on a dream that the breeze has made
+[section verse2 < verse]
+lyrics: Popsicle melting down my wrist
+lyrics: Ice cube circling in the list
+lyrics: Rolled-up newspaper for a fan
+lyrics: Island paradise in a card table plan
+[section bridge]
+bars: 8
+lyrics: Palm trees painted on the wall
+lyrics: Radio playing a steel-drum call
+lyrics: We don't need a ticket, don't need a plane
+lyrics: Just a fan and the ceiling again
+[section solo]
+bars: 28
+[section outro]
+bars: 4

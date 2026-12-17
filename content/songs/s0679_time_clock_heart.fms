@@ -1,0 +1,49 @@
+# time clock heart: batch T
+id: s0679_time_clock_heart
+title: Time Clock Heart
+artist: a124_cold_harbor_switch
+year: 1983
+genre: new_wave
+mood: wry, tense
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, humor
+vocal: m
+bpm: 136
+seed: 70025
+source: library
+style: angular new wave, jittery guitar, synth stabs, tight drums, deadpan male vocal, 1983 production, nervous energy
+form: intro verse chorus verse2 chorus solo bridge chorus chorus chorus outro
+# est 2:49
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Seven fifty-nine, I'm running through the door
+lyrics: Card in the slot and I'm punctual once more
+lyrics: Cardboard in the rack with my name on the top
+lyrics: Little red numbers that never stop
+[section chorus]
+bars: 8
+lyrics: Tick, tick, time clock heart
+lyrics: Tick, tick, it's tearing me apart
+lyrics: Punch in, punch out, round and round
+lyrics: Time clock heart is the only sound
+[section verse2]
+bars: 8
+lyrics: Lunch is a square and a quarter of a cup
+lyrics: Foreman with a clipboard looking up
+lyrics: Count the minutes down till the whistle in the yard
+lyrics: Everything is measured and it's measured hard
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: I want a Saturday that never gets a number
+lyrics: I want a Sunday where nobody keeps the time
+[section outro]
+bars: 8

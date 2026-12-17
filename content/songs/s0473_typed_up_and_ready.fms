@@ -1,0 +1,57 @@
+# typed up and ready: batch O
+# est 2:49
+id: s0473_typed_up_and_ready
+title: Typed Up and Ready
+artist: a075_mandy_kessler
+year: 1990
+genre: pop80s
+mood: upbeat, hopeful
+energy: 4
+tod: morning
+weather: any
+season: any
+phase: any
+themes: work, hope, humor
+vocal: f
+source: library
+bpm: 102
+seed: 45420
+style: late-eighties dance pop, bright keyboards, programmed drums, bouncy bass, confident female vocal, 1990 radio gloss, clap beat
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: Hair is pinned, the blazer's pressed, the bus is at eight
+lyrics: Thirty-one applications and the interviews are late
+lyrics: I've got a folder in my hand and a resume in the sack
+lyrics: And a pair of borrowed heels that I'm not giving back
+
+[section chorus]
+bars: 8
+lyrics: I'm typed up and ready, I'm steady and ready
+lyrics: Somebody's gonna see what I've got
+lyrics: Typed up and ready, I'm steady and ready
+lyrics: Give me a chance, give me a shot
+
+[section verse2]
+bars: 8
+lyrics: Rejection comes in envelopes, a polite and little no
+lyrics: I pinned the first one on my wall to watch the pile grow
+lyrics: Number thirty-two is waiting in a lobby by a fern
+lyrics: And I'm smiling like it's nothing, and I'm ready for my turn
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: It only takes one yes
+lyrics: It only takes one door
+lyrics: One person who looks up and says
+lyrics: "Come in, we've been looking for you"
+
+[section outro]
+bars: 4

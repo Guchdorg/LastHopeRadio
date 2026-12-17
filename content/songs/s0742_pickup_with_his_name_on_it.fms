@@ -1,0 +1,48 @@
+id: s0742_pickup_with_his_name_on_it
+title: Pickup With His Name on It
+artist: a105_tommy_rourke
+year: 1988
+genre: heartland_rock
+mood: tender, hopeful
+energy: 4
+tod: day
+weather: any
+season: fall
+phase: any
+themes: family, memory
+vocal: m
+bpm: 118
+style: earnest heartland rock, acoustic and electric guitars, piano, driving drums, sincere raspy male vocal, late 80s, building and anthemic
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:59
+source: library
+seed: 82062
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Dad's got a pickup with his name on the door
+lyrics: the paint has faded, but the letters stay
+lyrics: a hundred thousand miles, and a few more
+lyrics: and a toolbox rattling in the back all day
+lyrics: sawdust on the floor mats, bits of hay
+lyrics: he handed me the key and looked away
+[section chorus]
+bars: 12
+lyrics: It's the pickup with his name on it
+lyrics: and he's handed me the key
+lyrics: when I turn the engine over
+lyrics: I can hear him talking to me
+[section verse2 < verse]
+lyrics: That old seat smell won't wash out of my clothes
+lyrics: there's a crack in the dash from his coffee cup
+lyrics: I roll the window down, let the evening in
+lyrics: the radio's on the station he chose
+lyrics: I'm driving him home on this evening road
+lyrics: and I'm carrying on, and I'm carrying the load
+[section solo]
+bars: 12
+[section outro]
+bars: 8
+

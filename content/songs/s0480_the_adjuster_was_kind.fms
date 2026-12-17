@@ -1,0 +1,57 @@
+# the adjuster was kind: batch O
+# est 2:50
+id: s0480_the_adjuster_was_kind
+title: The Adjuster Was Kind
+artist: a089_dim_hallway
+year: 1989
+genre: alt_rock
+mood: melancholy, tender
+energy: 2
+tod: day
+weather: any
+season: any
+phase: any
+themes: home, loss, rebuilding
+vocal: group
+source: library
+bpm: 90
+seed: 45427
+style: moody indie rock, reverb guitar, steady drums, hushed male vocal, brooding, 1980s, spare and slow-burning
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: The man from the insurance had a clipboard and a coat
+lyrics: He measured every blackened wall and wrote a little note
+lyrics: Said he's sorry for my loss, like he'd said it all before
+lyrics: And he had, but it was kind, and I could not ask for more
+
+[section chorus]
+bars: 8
+lyrics: The adjuster was kind
+lyrics: Wrote down all that I could not find
+lyrics: A photograph, a chair, a dress
+lyrics: The adjuster was kind, in all the mess
+
+[section verse2]
+bars: 8
+lyrics: I stood in the doorway where the front room used to be
+lyrics: Counting what was missing by the numbers on his sheet
+lyrics: Forty-one hundred for the couch and the clothes
+lyrics: Nothing for the sound of laughing in these halls
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: He shook my hand and drove away
+lyrics: I stood there in the ash
+lyrics: Holding a pen he'd left behind
+lyrics: And a number for what we had
+
+[section outro]
+bars: 4

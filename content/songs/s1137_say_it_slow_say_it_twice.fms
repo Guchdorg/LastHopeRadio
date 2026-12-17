@@ -1,0 +1,50 @@
+# say it slow, say it twice: est 2:52
+id: s1137_say_it_slow_say_it_twice
+title: Say It Slow, Say It Twice
+artist: a185_tasha_monroe
+year: 1991
+genre: soul_rnb
+mood: tender, upbeat
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, home
+vocal: f
+source: library
+bpm: 100
+style: new jack swing, bouncy drum machine, synth bass, smooth female vocal, slick early 90s polish, new jack swing, bouncy drum machine, synth bass, smooth female vocal, slick early 1990s polish, finger-snap groove
+seed: 84716
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Candles on the table and the radio low
+lyrics: You've got something on your mind, I know
+lyrics: Take your time, there's no rush at all
+lyrics: I'll be right here, I won't fall
+[section chorus]
+bars: 8
+lyrics: Say it slow, say it twice
+lyrics: Say it like it's paradise
+lyrics: Say it slow, say it right
+lyrics: I'll be listening all night
+[section verse2 < verse]
+lyrics: Your voice is a river in the dark
+lyrics: Every word is a tiny spark
+lyrics: I don't need the poems or the roses
+lyrics: Just the truth, the kind that closes
+[section bridge]
+bars: 8
+lyrics: Take your time, we've got a while
+lyrics: Love is a long and winding mile
+lyrics: Say it slow, say it twice
+lyrics: Say it, and I'll say it twice
+[section solo]
+bars: 16
+[section outro]
+bars: 4

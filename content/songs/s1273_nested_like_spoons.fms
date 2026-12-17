@@ -1,0 +1,50 @@
+# nested like spoons: batch B05
+id: s1273_nested_like_spoons
+title: Nested Like Spoons
+artist: a157_dale_and_wynona_fisk
+year: 1974
+genre: country
+mood: tender, hopeful
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: love, home, family
+vocal: duet
+source: library
+bpm: 100
+style: 1970s country duet, close male and female harmony, acoustic guitar, dobro, light drums, warm and conversational, easygoing
+seed: 70159
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section verse]
+bars: 8
+lyrics: He takes his coffee black and early
+lyrics: She takes hers with a little cream
+lyrics: Two spoons in the drawer, side by side
+lyrics: Like a couple in a dream
+[section chorus]
+bars: 8
+lyrics: Nested like spoons in the drawer
+lyrics: Close together, fit just right
+lyrics: Nested like spoons in the drawer
+lyrics: Every morning, every night
+[section verse2 < verse]
+lyrics: Some days we're loud, some days we're quiet
+lyrics: Some days we both forget the way
+lyrics: But I count the spoons in the morning
+lyrics: And I know we're okay
+[section bridge]
+bars: 8
+lyrics: When the fancy forks are gone
+lyrics: And the good plates have been sold
+lyrics: We'll have two spoons nested close
+lyrics: And a little cream to hold
+[section intro]
+bars: 4
+[section solo]
+bars: 20
+[section outro]
+bars: 4

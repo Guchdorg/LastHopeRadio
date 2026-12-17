@@ -1,0 +1,30 @@
+# reverb rodeo: batch B03
+id: s1223_reverb_rodeo
+title: Reverb Rodeo
+artist: a208_the_starlight_drive_in_sound
+year: 1964
+genre: instrumental
+mood: upbeat, defiant
+energy: 5
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: freedom, road
+vocal: none
+bpm: 152
+style: early 1960s instrumental surf and twang, reverb-drenched electric guitar, driving drums, tremolo picking, bright and fast, no vocals
+form: intro theme theme2 bridge theme outro
+# est 2:56
+source: library
+seed: 52447
+
+[section intro]
+bars: 4
+[section theme]
+bars: 32
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

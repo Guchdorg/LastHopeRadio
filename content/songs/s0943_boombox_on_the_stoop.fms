@@ -1,0 +1,44 @@
+# boombox on the stoop: batch Z
+id: s0943_boombox_on_the_stoop
+title: Boombox on the Stoop
+artist: a150_easy_mike_rollins
+year: 1991
+genre: hiphop
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: hot
+season: summer
+phase: any
+themes: friends, humor, small_town
+vocal: m
+bpm: 94
+style: laid-back hip hop, jazzy samples, soft drum break, deep bass, relaxed male rap, early 90s boom-bap hip hop, dusty drum break, deep bass, scratchy vinyl sample, relaxed male rap
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:04
+source: library
+seed: 82367
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Boombox on the stoop, the cord runs far
+lyrics: Cousin on the bass, I'm on the bar
+lyrics: Sunday evening, the stoop is hot
+lyrics: Fresh tape in and it hits the spot
+[section chorus]
+bars: 8
+lyrics: Boombox on the stoop, hear the drum
+lyrics: Everybody's here, everybody come
+lyrics: Boombox on the stoop, hear the drum
+lyrics: Neighbors on the block say "turn it on"
+[section verse2 < verse]
+lyrics: Mister Greene brings lemonade out
+lyrics: Says he's tired of hearing us shout
+lyrics: Then he nods his head in time
+lyrics: Good friends, good beat, summertime
+[section solo]
+bars: 24
+[section outro]
+bars: 4

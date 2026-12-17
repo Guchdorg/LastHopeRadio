@@ -1,0 +1,50 @@
+# four in the morning hallway: est 3:01 (181s)
+id: s0513_four_in_the_morning_hallway
+title: Four in the Morning Hallway
+artist: a048_annette_fairbanks
+year: 1988
+genre: soft_rock
+mood: tender, wry
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, night, small_town
+vocal: f
+source: library
+bpm: 90
+style: polished soft rock, glossy keyboards, soft guitar, gentle drum machine, clear female vocal, late-shift intimacy, late 80s production
+seed: 49915
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rubber soles on linoleum, the vending machine hum
+lyrics: Charts on the counter and a long night to come
+lyrics: I've been on my feet since the sun went down
+lyrics: Holding someone's hand in a sleeping town
+[section chorus]
+bars: 8
+lyrics: It's four in the morning in the hallway
+lyrics: Everybody's sleeping and I'm on my way
+lyrics: Down to room eleven, where the night-light's low
+lyrics: Somebody's afraid, and I'll go
+[section verse2]
+bars: 8
+lyrics: A man asks for water, then he asks me if it's true
+lyrics: That the morning always comes, and I say, Yes, it's due
+lyrics: He says his wife is waiting at a table by the sea
+lyrics: I say, Close your eyes and meet her, and he's free
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: Shift change at six and the janitor's waving through
+lyrics: Wash my face in the staff room and I'm turning in for two
+lyrics: But I'll carry the hallway out under the dawn
+lyrics: Where the whole world's breathing, and we're going on
+[section outro]
+bars: 4

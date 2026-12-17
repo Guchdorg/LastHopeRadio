@@ -1,0 +1,48 @@
+# thirty acres of rocks: batch B04
+id: s1228_thirty_acres_of_rocks
+title: Thirty Acres of Rocks
+artist: a156_rufus_tackett
+year: 1988
+genre: country
+mood: wry, hopeful
+energy: 3
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: work, family, home
+vocal: m
+source: library
+bpm: 96
+style: 1980s neo-traditional country, fiddle, acoustic guitar, steel, shuffling drums, gravelly male vocal, dry and honest
+seed: 80541
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Granddad bought the hillside for a song
+lyrics: Said the soil was thin but the view was long
+lyrics: Every spring the frost heaves up a stone
+lyrics: I stack it on the wall and call it home
+[section chorus]
+bars: 12
+lyrics: Thirty acres of rocks and one good spring
+lyrics: A mule, a mortgage and a mountain to sing
+lyrics: Thirty acres of rocks, and I'm still here
+lyrics: Raising up my children on the hill we hold dear
+[section verse2 < verse]
+lyrics: My boy asks why we never sold it off
+lyrics: I hand him a hat and a bucket and a cough
+lyrics: We carry stones until the sun gets high
+lyrics: He finds a purple one and holds it to the sky
+[section bridge]
+bars: 8
+lyrics: Nobody gets rich on a slope like this
+lyrics: But nobody's richer when the sun comes up
+lyrics: Over the fence line, over the sheds
+lyrics: Over the table, where the coffee's hot
+[section outro]
+bars: 8

@@ -1,0 +1,49 @@
+# hickory smoke almanac: batch B13
+id: s1613_hickory_smoke_almanac
+title: Hickory Smoke Almanac
+artist: a175_two_rivers_ramblers
+year: 1992
+genre: folk
+mood: peaceful, hopeful
+energy: 3
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: nature, home, memory
+vocal: group
+source: library
+bpm: 100
+style: modern 1990s folk, acoustic guitars, mandolin, upright bass, tight group harmonies, bright natural recording, easy strolling tempo
+seed: 41613
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: First frost on the pumpkin vine
+lyrics: Smoke curls from the chimney top
+lyrics: Granny says the woolly worms
+lyrics: Say it's cold, and it won't stop
+[section chorus]
+bars: 8
+lyrics: Read it in the hickory smoke
+lyrics: Read it in the morning dew
+lyrics: Everything the old ones knew
+lyrics: Is written in the blue
+[section verse2 < verse]
+lyrics: Geese go south in a long wedge
+lyrics: The creek sounds low and slow
+lyrics: Granddad checks the almanac
+lyrics: For the first of the snow
+[section solo]
+bars: 16
+[section verse3 < verse]
+lyrics: So stack the wood and fill the lamps
+lyrics: And mend the fence line well
+lyrics: The almanac is never wrong
+lyrics: Or so the old ones tell
+[section outro]
+bars: 4

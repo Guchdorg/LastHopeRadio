@@ -1,0 +1,48 @@
+# quiet basement static: batch B09
+id: s1460_quiet_basement_static
+title: Quiet Basement Static
+artist: a224_the_pale_umbrellas
+year: 1986
+genre: alt_rock
+mood: melancholy, tense
+energy: 3
+tod: night
+weather: fog
+season: fall
+phase: any
+themes: night, memory, home
+vocal: m
+source: library
+bpm: 110
+style: 1980s gloomy post-punk, chorus-drenched guitars, moody bass, steady drums, cool male vocal
+seed: 43588
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:03
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Down the stairs, the dryer hums
+lyrics: Furnace ticking in the wall
+lyrics: Radio found a ghost frequency
+lyrics: A voice that never calls
+[section chorus]
+bars: 8
+lyrics: Quiet basement static, hold my head
+lyrics: Quiet basement static, say what you said
+lyrics: Somewhere a signal is coming through
+lyrics: Quiet basement static, I'm listening too
+[section verse2 < verse]
+lyrics: Cobwebs hang like curtain lace
+lyrics: Old suitcase and a Christmas light
+lyrics: I tune in slowly, dial by hand
+lyrics: Waiting for company tonight
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Fog outside and fog within
+lyrics: Tell me where to begin
+[section outro]
+bars: 8

@@ -1,0 +1,47 @@
+# still the same old chair: est 3:30
+id: s0157_still_the_same_old_chair
+title: Still the Same Old Chair
+artist: a085_lamar_and_denise_pryor
+year: 1984
+genre: soul_rnb
+mood: tender, peaceful
+energy: 1
+tod: night, evening
+weather: any
+season: winter
+phase: any
+themes: love, home, family
+vocal: duet
+source: library
+bpm: 64
+style: 1980s soul duet ballad, warm electric piano, soft strings, slow drums, intertwined male and female vocals trading lines, intimate and tender
+seed: 15712
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Forty winters, honey, and the fire's still lit
+lyrics: And you're still in your corner, never giving it
+lyrics: Springs have creaked and the stuffing's worn thin
+lyrics: But I'll be the first to say I've come to fall in
+[section verse2 < verse]
+lyrics: I remember when we carried it up the stair
+lyrics: You laughed so hard it nearly broke in air
+lyrics: Now the grandkids climb on it like a boat at sea
+lyrics: And it's holding all our history
+[section chorus]
+bars: 8
+lyrics: Still the same old chair, still the same old you
+lyrics: Still the same old chair, and I'm still in love, it's true
+lyrics: Pull up close and warm your hands
+lyrics: Still the same old chair, still the same old plans
+[section bridge]
+bars: 8
+lyrics: Anywhere you go
+lyrics: I'll be there
+lyrics: In the evening glow
+lyrics: In that old, worn chair
+[section outro]
+bars: 4

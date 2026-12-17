@@ -1,0 +1,50 @@
+# lily at the laundromat: est 3:00
+id: s1128_lily_at_the_laundromat
+title: Lily at the Laundromat
+artist: a193_tess_mcbride
+year: 1990
+genre: heartland_rock
+mood: wry, hopeful
+energy: 3
+tod: day
+weather: rain
+season: fall
+phase: any
+themes: small_town, home, work
+vocal: f
+source: library
+bpm: 112
+style: heartland rock, strummed guitars, harmonica, roots-rock drums, strong female vocal, small-town storytelling, heartland rock storytelling, strummed guitars, harmonica, roots-rock drums, strong female vocal, steady walking beat, late 1980s feel
+seed: 8263
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Lily's got a basket on the twelfth of the month
+lyrics: Quarters in a sock and a little bit of hunch
+lyrics: Dryer number nine is the one that works
+lyrics: She watches the clothes spin, with a little smirk
+[section chorus]
+bars: 8
+lyrics: Lily at the laundromat, rain on the glass
+lyrics: Waiting for the spin cycle, letting it pass
+lyrics: Everybody's passing through
+lyrics: Washing out the old, hoping for the new
+[section verse2 < verse]
+lyrics: A trucker folds his flannels like a flag
+lyrics: Teenage couple's got a shared grocery bag
+lyrics: Lily knows their names and their troubles by heart
+lyrics: She's been here since the very start
+[section bridge]
+bars: 8
+lyrics: Someday she'll move to a house with a line
+lyrics: Hang the sheets in the sun and the pine
+lyrics: But for now it's the hum and the soap
+lyrics: And the little town that's her hope
+[section solo]
+bars: 28
+[section outro]
+bars: 4

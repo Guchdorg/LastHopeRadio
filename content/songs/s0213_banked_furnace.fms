@@ -1,0 +1,50 @@
+# banked furnace: est 3:19
+id: s0213_banked_furnace
+title: Banked Furnace
+artist: a099_steel_town_hearts
+year: 1986
+genre: heartland_rock
+mood: melancholy, defiant
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, loss, small_town
+vocal: group
+bpm: 106
+style: 1980s heartland rock, ringing guitars, big snare, pounding piano, driving bass, anthemic gang vocals, working-class storytelling
+seed: 18430
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+source: library
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: They banked the furnace down in the first week of May
+lyrics: said it was temporary, said it's just a delay
+lyrics: the whole town stood at the gates, lunch pails in hand
+lyrics: and a sky where the smoke used to stand
+[section chorus]
+bars: 8
+lyrics: It's a banked furnace, it ain't dead
+lyrics: there's a little red coal where the fire has bled
+lyrics: and as long as there's a man who remembers the flame
+lyrics: it'll burn again, it'll burn the same
+[section verse2]
+bars: 8
+lyrics: My brother sold his truck and my father sold his tools
+lyrics: the bank sent a letter full of rules
+lyrics: the diner closed in June, the barber moved away
+lyrics: and the sign on the gate said, back someday
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Somebody's got to stay, somebody's got to wait
+lyrics: somebody's got to keep the key to the gate
+lyrics: and I'll be here with my lunch pail and my coat
+lyrics: till the stack breathes out its first white smoke
+[section outro]
+bars: 8

@@ -1,0 +1,47 @@
+# moss grows north: est 2:51
+id: s0391_moss_grows_north
+title: Moss Grows North
+artist: a094_pale_antenna
+year: 1990
+genre: alt_rock
+mood: melancholy, peaceful
+energy: 2
+tod: night
+weather: fog
+season: any
+phase: any
+themes: nature, road, night
+vocal: f
+source: library
+bpm: 84
+style: dreamy alternative rock, shimmering guitars, soft drums, whispery female and male vocals, early 1990s, hazy reverb, slow and floating, spacious
+seed: 39122
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Lost off the trail in the beech and the fern
+lyrics: Dusk is coming down, and there's no stars to learn
+lyrics: My brother told me once that moss grows north
+lyrics: I'm trusting him tonight, and I'm setting forth
+[section chorus]
+bars: 8
+lyrics: Moss grows north, moss grows north
+lyrics: a green and quiet compass on the bark
+lyrics: moss grows north, moss grows north
+lyrics: that's all I know in the dark
+[section verse2 < verse]
+lyrics: But the moss grows all around the stump, I can't tell
+lyrics: and it's thick on the rocks and the root of the well
+lyrics: maybe every old truth turns out kind of soft
+lyrics: and it points all ways when you're lost
+[section solo]
+bars: 8
+[section bridge]
+bars: 4
+lyrics: A light through the trees, and a bark far away
+lyrics: and I follow the sound till the dawn of the day
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# quarters in a coffee can: batch B15
+id: s1684_quarters_in_a_coffee_can
+title: Quarters in a Coffee Can
+artist: a213_dee_dee_calhoun
+year: 1992
+genre: country
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: clear
+season: any
+phase: any
+themes: loss, night
+vocal: f
+bpm: 76
+style: slow country ballad, weeping pedal steel, soft brushed drums, intimate female vocal, early 1990s
+seed: 51788
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:09
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Quarters rattle in a coffee can
+lyrics: Dryer number nine turns slow
+lyrics: One of your shirts in my plastic bag
+lyrics: Still smells like cedar and snow
+[section chorus]
+bars: 8
+lyrics: Quarters in a coffee can
+lyrics: That's all the change I've got
+lyrics: Wash it clean and fold it neat
+lyrics: But I can't fold what I forgot
+[section verse2 < verse]
+lyrics: A stranger reads a magazine
+lyrics: The soap machine hums low
+lyrics: Midnight in the washroom light
+lyrics: Is the only place I go
+[section solo]
+bars: 4
+[section bridge]
+bars: 8
+lyrics: Spin, spin, spin it round
+lyrics: Maybe it will fade
+lyrics: Spin, spin, spin it round
+lyrics: The part that never stayed
+[section outro]
+bars: 4

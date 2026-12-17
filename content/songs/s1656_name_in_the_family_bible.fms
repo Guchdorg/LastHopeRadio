@@ -1,0 +1,48 @@
+# name in the family bible: batch B14
+id: s1656_name_in_the_family_bible
+title: Name in the Family Bible
+artist: a173_hattie_combs
+year: 1969
+genre: folk
+mood: melancholy, tender
+energy: 1
+tod: evening
+weather: snow
+season: winter
+phase: any
+themes: family, faith, memory
+vocal: f
+source: library
+bpm: 72
+style: Appalachian folk, solo banjo, unaccompanied ballad feel, clear unadorned female voice, mountain tone, very sparse and slow
+seed: 71742
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:20
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Open it on the kitchen table
+lyrics: Dust blows off the page
+lyrics: My name's in the grandmother's hand
+lyrics: Faded, blue, and sage
+[section chorus]
+bars: 8
+lyrics: Name in the family Bible
+lyrics: Written down in ink
+lyrics: Name in the family Bible
+lyrics: Saves me when I think
+[section verse2 < verse]
+lyrics: Born in a snow, it says
+lyrics: Seventeen below
+lyrics: The preacher came on a sled
+lyrics: Through drifts of heavy snow
+[section bridge]
+bars: 8
+lyrics: Lines of those who've gone before
+lyrics: Marry, birth, and pass
+lyrics: A little book of names
+lyrics: To hold when all else crashes
+[section outro]
+bars: 8

@@ -1,0 +1,48 @@
+# corner booth quarter note: batch B09
+id: s1475_corner_booth_quarter_note
+title: Corner Booth Quarter Note
+artist: a205_mavis_dupont
+year: 1963
+genre: jazz_lounge
+mood: tender, wry
+energy: 2
+tod: night
+weather: any
+season: fall
+phase: any
+themes: love, night, memory
+vocal: f
+source: library
+bpm: 78
+style: smoky lounge jazz, upright bass, brushed drums, muted trumpet, warm female vocal, 1960s, slow and late
+seed: 16764
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:04
+
+[section intro]
+bars: 4
+[section verse]
+bars: 4
+lyrics: Corner booth and a quarter note
+lyrics: Cigarette smoke curling slow
+lyrics: Every song they play tonight
+lyrics: Sounds like long ago
+[section chorus]
+bars: 4
+lyrics: Corner booth, quarter note
+lyrics: Hold me close and don't let go
+lyrics: Corner booth, quarter note
+lyrics: Let the lonely music flow
+[section verse2 < verse]
+lyrics: Waiter brings another round
+lyrics: Trumpet whispers down the hall
+lyrics: Candle wobbles in its glass
+lyrics: I hear you in it all
+[section solo]
+bars: 28
+[section bridge]
+bars: 4
+lyrics: Closing time is hours away
+lyrics: Nothing left to say
+[section outro]
+bars: 4

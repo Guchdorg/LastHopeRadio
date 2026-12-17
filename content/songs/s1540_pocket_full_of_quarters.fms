@@ -1,0 +1,49 @@
+# pocket full of quarters: batch B11
+id: s1540_pocket_full_of_quarters
+title: Pocket Full of Quarters
+artist: a066_neon_carousel
+year: 1985
+genre: pop80s
+mood: upbeat, wry
+energy: 5
+tod: evening
+weather: hot
+season: summer
+phase: any
+themes: friends, memory, humor
+vocal: group
+bpm: 132
+style: upbeat synth-pop, sparkling keyboards, gated drums, funky bass, bright group vocals, mid-1980s, bouncy and fast
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:55
+source: library
+seed: 72020
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pocket full of quarters, nowhere to be
+lyrics: Mall arcade is calling me
+lyrics: Neon lights and a blinking screen
+lyrics: Fastest fingers you've ever seen
+[section chorus]
+bars: 8
+lyrics: Pocket full of quarters, spin it round
+lyrics: Pocket full of quarters, hear the sound
+lyrics: Insert one coin and the world goes bright
+lyrics: Pocket full of quarters, Friday night
+[section verse2 < verse]
+lyrics: Highest score on the cabinet's name
+lyrics: Three initials, I'm in the hall of fame
+lyrics: Pizza crust and a cherry cola
+lyrics: Everybody's watching, I'm the one to follow
+[section verse3 < verse]
+lyrics: Mama's honking in the parking lot
+lyrics: Last quarter's gone, I gave it all
+lyrics: One more game is all I need
+lyrics: Pocket full of dreams, indeed
+[section solo]
+bars: 40
+[section outro]
+bars: 4

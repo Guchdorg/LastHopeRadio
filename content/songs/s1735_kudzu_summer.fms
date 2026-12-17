@@ -1,0 +1,48 @@
+# kudzu summer: batch B16
+id: s1735_kudzu_summer
+title: Kudzu Summer
+artist: a162_black_ash_highway
+year: 1980
+genre: classic_rock
+mood: peaceful, wry
+energy: 3
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: nature, memory, small_town
+vocal: group
+source: library
+bpm: 100
+style: laid-back southern rock, 1970s feel, dual slide guitars, organ, steady drums, gritty male vocal, long jam feel
+seed: 73899
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:53
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Vines are climbing up the telephone pole
+lyrics: Eating up the barn behind the shed
+lyrics: Heat is sitting heavy on the creek bed
+lyrics: Cicadas screaming in my head
+[section chorus]
+bars: 8
+lyrics: Kudzu summer, green and slow
+lyrics: Everything is growing, nothing will go
+lyrics: Kudzu summer, hanging low
+lyrics: Sweet tea sweating on the window
+[section verse2 < verse]
+lyrics: Grandpa says it came to hold the hill
+lyrics: Now it's holding on to everything
+lyrics: Cars get lost beneath the leaves
+lyrics: Mailboxes wearing green mink
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Let it climb and let it creep
+lyrics: Time slows down when the vines run deep
+[section outro]
+bars: 4

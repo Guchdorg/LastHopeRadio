@@ -1,0 +1,51 @@
+# lamp room radio: batch C song
+id: s0105_lamp_room_radio
+title: Lamp Room Radio
+artist: a129_lazlo_kerr
+year: 1986
+genre: new_wave
+mood: tense, tender
+energy: 2
+tod: night
+weather: storm, fog
+season: any
+phase: any
+themes: night, nature, memory
+vocal: m
+source: library
+bpm: 96
+style: dark new wave, deep brooding synth bass, tight slow drums, chorused guitar, dramatic baritone vocal, 1986 production, windswept and lonely
+seed: 10501
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: The lamp room hums on the top of the hill
+lyrics: the lens turns slow and gray
+lyrics: I've got a radio, a thermos, a book
+lyrics: and a thousand miles of bay
+[section chorus]
+bars: 8
+lyrics: Lamp room radio, talk to me
+lyrics: I'm up here by myself
+lyrics: lamp room radio, over the sea
+lyrics: turn me into someone else
+[section verse2]
+bars: 8
+lyrics: A ship goes by with its windows lit
+lyrics: a stranger on the deck
+lyrics: I wave and nobody waves back
+lyrics: and I take it as a check
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Somebody out there turns a dial
+lyrics: and finds me in the night
+lyrics: and for a minute I'm not alone
+lyrics: in this circle of light
+[section outro]
+bars: 8

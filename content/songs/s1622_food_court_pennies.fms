@@ -1,0 +1,49 @@
+# food court pennies: batch B13
+id: s1622_food_court_pennies
+title: Food Court Pennies
+artist: a074_crystal_avenue
+year: 1988
+genre: pop80s
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: any
+season: summer
+phase: any
+themes: friends, small_town, hope
+vocal: group
+source: library
+bpm: 116
+style: late 1980s polished pop, layered synthesizers, clean guitar, electronic drums, female group harmonies, shiny upbeat teenage-mall feel
+seed: 41622
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+# est 2:53
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Saturday we met the girls
+lyrics: By the pretzel stand
+lyrics: A penny in my pocket
+lyrics: And a wish in my hand
+[section chorus]
+bars: 8
+lyrics: Food court pennies
+lyrics: Tossed up in the light
+lyrics: Food court pennies
+lyrics: Come true by night
+[section verse2 < verse]
+lyrics: We tried on silly sunglasses
+lyrics: Laughed at every sign
+lyrics: Wish for something bigger
+lyrics: Cause the penny feels so fine
+[section solo]
+bars: 20
+[section verse3 < verse]
+lyrics: When the loudspeaker says closing
+lyrics: And the gates are rolling down
+lyrics: We'll toss the very last one
+lyrics: And wave goodbye to town
+[section outro]
+bars: 4

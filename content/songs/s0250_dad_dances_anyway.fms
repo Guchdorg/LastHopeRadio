@@ -1,0 +1,51 @@
+# dad dances anyway: est 2:58
+id: s0250_dad_dances_anyway
+title: Dad Dances Anyway
+artist: a072_brent_ashworth
+year: 1988
+genre: pop80s
+mood: upbeat, tender
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: family, love
+vocal: m
+bpm: 124
+seed: 33250
+source: library
+style: upbeat pop rock, synth hooks, electric guitar, big snare, catchy male vocal, 1980s, warm and celebratory
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:58
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: He's got two left feet and a tie that's coming loose
+lyrics: He's been rehearsing in the garage since August
+lyrics: The band begins a slow one and he takes my hand
+lyrics: He's shaking just a little, but he understands
+[section chorus]
+bars: 8
+lyrics: Dad dances anyway, dad dances anyway
+lyrics: Doesn't know the steps, but he's gonna have his say
+lyrics: Spinning me around, with a tear he can't hide
+lyrics: Dad dances anyway, with his little girl, with pride
+[section verse2]
+bars: 8
+lyrics: I was five years old when I stood upon his shoes
+lyrics: He walked me round the den floor with the radio on
+lyrics: Now I'm in white and he's in black, and the room is watching
+lyrics: And he's counting out the beat to himself, so softly
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Everybody's clapping and the lights are low and gold
+lyrics: He whispers, "You're worth more than anything I own"
+lyrics: I laugh and cry together, and we spin across the floor
+lyrics: Dad dances anyway, and I want one more
+[section outro]
+bars: 8

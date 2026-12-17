@@ -1,0 +1,15 @@
+id: j009_blues_porch
+title: Porch Blues
+genre: blues
+style: slow blues station ID, slide guitar, shuffle drums, gravelly male vocal, smoky and warm, short
+bpm: 76
+seed: 109
+phase: any
+form: intro tag
+
+[section intro]
+bars: 1
+[section tag]
+bars: 2
+lyrics: Last Hope Radio, one hundred point four,
+lyrics: if you can hear this, you're not alone

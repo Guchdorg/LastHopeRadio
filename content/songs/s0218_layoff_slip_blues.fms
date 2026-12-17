@@ -1,0 +1,50 @@
+# layoff slip blues: est 3:24
+id: s0218_layoff_slip_blues
+title: Layoff Slip Blues
+artist: a115_jubal_frye
+year: 1986
+genre: blues
+mood: melancholy, defiant
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, loss
+vocal: m
+bpm: 80
+style: 1980s electric blues, expressive guitar, steady shuffle drums, rolling bass, soulful organ, rough male vocal, slow burn
+seed: 18435
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Got a pink slip Friday with a handshake and a smile
+lyrics: said I did a good job for a good long while
+lyrics: said it wasn't personal, said it's just the times
+lyrics: and they gave me a box and a couple of dimes
+[section chorus]
+bars: 8
+lyrics: I got the layoff slip blues, I got nowhere to go
+lyrics: I got the layoff slip blues, and the whole world knows
+lyrics: tomorrow I'll be standing in line, hat in my hand
+lyrics: the layoff slip blues, nobody understands
+[section verse2]
+bars: 8
+lyrics: My wife says we'll be fine, and she takes a second shift
+lyrics: and I stand at the window while the good days drift
+lyrics: I fixed the leaky faucet and the porch step
+lyrics: and there's nothing left to fix but my regret
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: The whistle's gone quiet on the east side of town
+lyrics: and the men are in the tavern with their faces down
+lyrics: I've got two good hands and a stubborn kind of pride
+lyrics: and I'll be back at work on the other side
+[section outro]
+bars: 4

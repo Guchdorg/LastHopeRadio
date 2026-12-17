@@ -1,0 +1,50 @@
+# half a tank and a plan: est 2:58
+id: s1103_half_a_tank_and_a_plan
+title: Half a Tank and a Plan
+artist: a158_cheyenne_mabry
+year: 1992
+genre: country
+mood: upbeat, defiant
+energy: 4
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: road, freedom
+vocal: f
+source: library
+bpm: 118
+style: early-90s new country, bright acoustic strum, crisp electric lead, fiddle fills, powerful female vocal, early 1990s new country, bright acoustic strum, crisp electric lead, fiddle fills, driving drums, big sing-along chorus
+seed: 48612
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:58
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Tossed my apron on the diner floor
+lyrics: Said thanks for the pie but I'm out the door
+lyrics: Got a hundred dollars and a road atlas
+lyrics: And a tape in the deck that I know every bar
+[section chorus]
+bars: 8
+lyrics: Half a tank and a plan
+lyrics: Windows down, I'm in no one's hand
+lyrics: Don't know where but I know when
+lyrics: It's now, and I'm not turning back again
+[section verse2 < verse]
+lyrics: Past the water tower with my name on the side
+lyrics: Mama's on the porch and she's waving goodbye
+lyrics: I'll call from a phone booth when the sun goes low
+lyrics: Tell her I'm fine, and I'm letting it go
+[section bridge]
+bars: 8
+lyrics: Maybe it's Memphis, maybe it's the sea
+lyrics: Maybe it's just somewhere that isn't me
+lyrics: Gas needle's shaking, but I'm sure of this
+lyrics: Some things you chase, and some things you kiss
+[section solo]
+bars: 32
+[section outro]
+bars: 4

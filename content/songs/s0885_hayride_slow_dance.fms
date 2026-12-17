@@ -1,0 +1,44 @@
+# hayride slow dance: batch Y
+id: s0885_hayride_slow_dance
+title: Hayride Slow Dance
+artist: a073_jordan_and_vee
+year: 1989
+genre: pop80s
+mood: tender
+energy: 3
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: love, small_town
+vocal: duet
+bpm: 104
+style: romantic pop duet, soft synths, drum machine, saxophone, smooth male and female vocals, late 1980s romantic pop duet, soft synths, drum machine, saxophone, smooth male and female vocals
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:04
+source: library
+seed: 82309
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Wagon rolling through the dark
+lyrics: Blanket on the straw
+lyrics: Your hand slipped into mine
+lyrics: I'd never seen the stars before
+[section chorus]
+bars: 8
+lyrics: Hayride slow dance
+lyrics: Moonlight, maybe a chance
+lyrics: Hayride slow dance
+lyrics: Don't let go of the romance
+[section verse2 < verse]
+lyrics: Tractor humming on the road
+lyrics: Cider in a paper cup
+lyrics: You said let's get off here
+lyrics: So we walked the rest, held up
+[section solo]
+bars: 32
+[section outro]
+bars: 4

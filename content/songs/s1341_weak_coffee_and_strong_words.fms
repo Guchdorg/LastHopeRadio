@@ -1,0 +1,44 @@
+# weak coffee and strong words: batch B06
+id: s1341_weak_coffee_and_strong_words
+title: Weak Coffee and Strong Words
+artist: a196_pearl_ann_sutter
+year: 1971
+genre: blues
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: cold
+season: fall
+phase: any
+themes: love, night, loss
+vocal: f
+source: library
+bpm: 62
+style: slow Chicago electric blues, mournful harmonica, walking bass, brushed drums, big female blues voice, 1970s, smoky and low
+seed: 70195
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:21
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Diner's almost empty, it's three a.m.
+lyrics: Cup in front of me and I'm cold again
+lyrics: You said some things that you can't take back
+lyrics: Now the coffee's weak and the words are black
+[section chorus]
+bars: 8
+lyrics: Weak coffee and strong words
+lyrics: Strong words and weak coffee
+lyrics: I stir it round and I stir it slow
+lyrics: Wish I could stir you back to me
+[section verse2 < verse]
+lyrics: Sun's gonna rise on the windowsill
+lyrics: I'll pay my check, walk up the hill
+lyrics: Weak coffee, but I'm not through
+lyrics: Strong words, but I'll make it too
+[section solo]
+bars: 4
+[section outro]
+bars: 4

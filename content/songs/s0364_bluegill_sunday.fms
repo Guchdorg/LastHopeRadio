@@ -1,0 +1,48 @@
+# bluegill sunday: est 3:00
+id: s0364_bluegill_sunday
+title: Bluegill Sunday
+artist: a016_gentry_vance
+year: 1989
+genre: country
+mood: upbeat, peaceful
+energy: 3
+tod: morning, day
+weather: clear
+season: summer
+phase: any
+themes: nature, family, freedom
+vocal: m
+source: library
+bpm: 112
+style: late 1980s country, clean electric guitar, pedal steel, crisp drums, smooth male vocal, easygoing mid-tempo groove, sunny and relaxed
+seed: 36401
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Granddad's got a bait can and a jug of sweet tea
+lyrics: Two cane poles in the johnboat, one for him, one for me
+lyrics: We push off through the cattails, nice and slow
+lyrics: To the willow where the bluegills like to go
+[section chorus]
+bars: 8
+lyrics: It's a bluegill Sunday, no place we've got to be
+lyrics: A cork on the water and my granddad next to me
+lyrics: Dragonflies for company, the whole world holding still
+lyrics: On a bluegill Sunday, I'm nine years old, and always will
+[section verse2 < verse]
+lyrics: Church bells in the distance, a mile and more away
+lyrics: We've got our own sermon out here on the bay
+lyrics: The cork dips under quiet like a secret being told
+lyrics: And Granddad whispers, easy now, let it take hold
+[section solo]
+bars: 12
+[section verse3 < verse]
+lyrics: We string them on a willow branch and carry them uphill
+lyrics: Grandma's at the screen door with her apron and her skill
+lyrics: She says no supper's sweeter than the one the pond provides
+lyrics: And I sleep still rocking, the whole pond warm inside
+[section outro]
+bars: 4

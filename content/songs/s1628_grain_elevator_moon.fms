@@ -1,0 +1,49 @@
+# grain elevator moon: batch B13
+id: s1628_grain_elevator_moon
+title: Grain Elevator Moon
+artist: a192_blue_collar_sky
+year: 1989
+genre: heartland_rock
+mood: hopeful, peaceful
+energy: 4
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: small_town, home, nature
+vocal: group
+source: library
+bpm: 116
+style: late 1980s anthemic heartland rock, piano, jangly guitar, steady drums, big group singalong, warm harvest-evening glow
+seed: 41628
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+# est 2:53
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Harvest dust in the amber air
+lyrics: Combines slow across the land
+lyrics: The silo glows at the edge of town
+lyrics: Like a lighthouse in the sand
+[section chorus]
+bars: 8
+lyrics: Grain elevator moon
+lyrics: Hanging up above the town
+lyrics: Grain elevator moon
+lyrics: Never let me down
+[section verse2 < verse]
+lyrics: Truck bed full of golden corn
+lyrics: Dusk on the county line
+lyrics: Everybody's heading home
+lyrics: To a supper table fine
+[section solo]
+bars: 20
+[section verse3 < verse]
+lyrics: Someday I'll leave this place behind
+lyrics: But I'll still see that light
+lyrics: Shining on the flat horizon
+lyrics: At the edge of night
+[section outro]
+bars: 4

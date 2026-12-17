@@ -1,0 +1,48 @@
+# crossroads laundromat: batch B04
+id: s1238_crossroads_laundromat
+title: Crossroads Laundromat
+artist: a165_sable_cross
+year: 1981
+genre: classic_rock
+mood: melancholy, tender
+energy: 3
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: loss, memory, night
+vocal: f
+source: library
+bpm: 90
+style: bluesy hard rock, raw electric guitar, hammond organ, thick drums, powerful smoky female vocal, slow-burn blues rock
+seed: 51310
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:01
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Quarters on the folding table, two a.m.
+lyrics: Spin cycle's humming like a hymn
+lyrics: Your old shirt turns in the dryer glass
+lyrics: I swore I'd burn it, but it's got to pass
+[section chorus]
+bars: 12
+lyrics: Crossroads laundromat, the lights stay on
+lyrics: Wash the whole thing, it's still not gone
+lyrics: Crossroads laundromat, I stay a while
+lyrics: Warm clothes in my arms, and no more smile
+[section verse2 < verse]
+lyrics: Woman with a baby sleeps on the bench
+lyrics: Fluorescent buzz and a mop-bucket stench
+lyrics: Rain on the glass and a vending machine
+lyrics: Sells me one more thing I don't need
+[section bridge]
+bars: 8
+lyrics: Everything comes out clean
+lyrics: But nothing comes out the same
+lyrics: I fold your sleeves like a prayer
+lyrics: And I say your name, once, then I'm done
+[section outro]
+bars: 4

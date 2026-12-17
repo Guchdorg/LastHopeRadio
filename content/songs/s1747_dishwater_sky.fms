@@ -1,0 +1,48 @@
+# dishwater sky: batch B16
+id: s1747_dishwater_sky
+title: Dishwater Sky
+artist: a088_static_orchard
+year: 1991
+genre: alt_rock
+mood: tense, defiant
+energy: 4
+tod: day
+weather: rain
+season: fall
+phase: any
+themes: rain, small_town, loss
+vocal: group
+source: library
+bpm: 134
+style: noisy alternative rock, early 1990s, fuzzy guitar, melodic bass, crashing drums, raw male vocal
+seed: 31074
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:45
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sky is gray like dishwater
+lyrics: Gutters running over the lawn
+lyrics: Nothing's gonna change today
+lyrics: Same old song and I'm worn
+[section chorus]
+bars: 8
+lyrics: Dishwater sky, dishwater sky
+lyrics: Can't tell the morning from the night
+lyrics: Dishwater sky, dishwater sky
+lyrics: Wash me out of sight
+[section verse2 < verse]
+lyrics: Bus is late and the windows fog
+lyrics: Everybody's staring at their shoes
+lyrics: I got nothing left to say
+lyrics: Heard it all, got nothing to lose
+[section solo]
+bars: 36
+[section bridge]
+bars: 8
+lyrics: Pour it out, let it go
+lyrics: Maybe somewhere the sun will show
+[section outro]
+bars: 4

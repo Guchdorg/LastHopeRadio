@@ -1,0 +1,50 @@
+# jump up sunshine: batch AF tribute acts
+id: s1087_jump_up_sunshine
+title: Jump Up, Sunshine
+artist: a223_rory_whitlock
+year: 1984
+genre: soul_rnb
+mood: upbeat, hopeful
+energy: 5
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: love, hope
+vocal: m
+bpm: 130
+style: mid-1980s bright upbeat blue-eyed soul dance-pop, 1960s-flavored tambourine, jubilant horns, bouncy bass, smooth soulful male vocal, 1984
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
+source: library
+seed: 7920
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Wake up, baby
+lyrics: Sun is high
+lyrics: Hear the horns
+lyrics: Hear me cry
+[section chorus]
+bars: 8
+lyrics: Jump up, sunshine
+lyrics: Come on and shine
+lyrics: Jump up, sunshine
+lyrics: Say you'll be mine
+[section verse2 < verse]
+lyrics: Open the door
+lyrics: Take my hand
+lyrics: Dance on down
+lyrics: To the band
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Coffee's hot
+lyrics: Day is new
+lyrics: Every bird
+lyrics: Sings for you
+[section outro]
+bars: 4

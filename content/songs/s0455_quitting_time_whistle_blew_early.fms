@@ -1,0 +1,57 @@
+# quitting-time whistle blew early: batch O
+# est 3:00
+id: s0455_quitting_time_whistle_blew_early
+title: Quitting-Time Whistle Blew Early
+artist: a020_jimmy_ray_stallworth
+year: 1981
+genre: country
+mood: wry, defiant
+energy: 3
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: work, humor, hope
+vocal: m
+source: library
+bpm: 96
+seed: 45402
+style: country soul shuffle, warm electric piano, steel guitar, mid-tempo drums, husky male vocal, 1980s, wry swagger, horn stabs
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: Twenty-two years at the plant on Route Nine
+lyrics: Never missed a shift, never crossed the line
+lyrics: They called us to the cafeteria at half past two
+lyrics: Fella in a necktie said, "We're sorry, but we're through"
+
+[section chorus]
+bars: 8
+lyrics: The quitting whistle blew early today
+lyrics: Hung up my hard hat, walked my lunch pail away
+lyrics: Got a wife and a mortgage and a dog named Fred
+lyrics: And a whole lot of Friday inside my head
+
+[section verse2]
+bars: 8
+lyrics: Went down to the diner, bought the boys a round
+lyrics: Not a one of us could find a word or a sound
+lyrics: Then old Walter grinned and said, "Boys, here's my deal
+lyrics: I've wanted to fish on a Tuesday since twenty, for real"
+
+[section bridge]
+bars: 8
+lyrics: There'll be a Monday when somebody calls
+lyrics: There'll be a paycheck, there'll be a shift
+lyrics: But tonight I'm sitting on this tailgate with you
+lyrics: Watching the sun on a stack gone cold
+
+[section solo]
+bars: 8
+
+[section outro]
+bars: 4

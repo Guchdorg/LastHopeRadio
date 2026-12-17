@@ -1,0 +1,51 @@
+# last row of the bleachers: est 2:56
+id: s0239_last_row_of_the_bleachers
+title: Last Row of the Bleachers
+artist: a041_marcus_kane_band
+year: 1985
+genre: classic_rock
+mood: tender, hopeful
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: family, memory
+vocal: m
+bpm: 114
+seed: 31809
+source: library
+style: gritty rock and roll, saxophone, driving guitars, bar-room piano, rough warm male vocal, 1980s heartland-influenced, building and sentimental
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:56
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: He never said the words, he'd ask, "What time's the game?"
+lyrics: He never hugged me after, but he always knew my name
+lyrics: Worked a double shift on Fridays, came in his boots still
+lyrics: Took the last row of the bleachers, watched me from the hill
+[section chorus]
+bars: 8
+lyrics: Last row of the bleachers, there's my daddy in his cap
+lyrics: Not clapping, not shouting, just there on the map
+lyrics: I'd scan the stands from the field, find him every time
+lyrics: Last row of the bleachers, and the whole world was mine
+[section verse2]
+bars: 8
+lyrics: We lost the county playoffs by a point in overtime
+lyrics: I walked back to the parking lot, I wasn't feeling fine
+lyrics: He opened up the truck door and he handed me a drink
+lyrics: And he said, "I saw you hustle," and I didn't have to think
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Now I'm the one who's older and I coach the Little League
+lyrics: I find myself in bleachers, and I'm searching for a face
+lyrics: There's a boy who looks for me, and I give him a nod
+lyrics: And I hope he finds in me what I found up in the stands
+[section outro]
+bars: 8

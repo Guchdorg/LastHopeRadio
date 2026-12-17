@@ -1,0 +1,30 @@
+# morning fog over the ridge: batch V
+id: s0782_morning_fog_over_the_ridge
+title: Morning Fog Over the Ridge
+artist: a141_sandra_whitlock
+year: 1990
+genre: instrumental
+mood: peaceful, tender
+energy: 1
+tod: morning
+weather: fog
+season: any
+phase: any
+themes: nature, hope
+vocal: none
+bpm: 72
+style: solo piano instrumental, gentle melodic piano, light reverb, no drums, peaceful and reflective, early 1990s, slow and misty
+form: intro theme theme2 bridge theme outro
+# est 2:53
+source: library
+seed: 82206
+
+[section intro]
+bars: 4
+[section theme]
+bars: 12
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

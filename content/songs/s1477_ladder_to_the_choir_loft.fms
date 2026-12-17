@@ -1,0 +1,48 @@
+# ladder to the choir loft: batch B09
+id: s1477_ladder_to_the_choir_loft
+title: Ladder to the Choir Loft
+artist: a211_the_mount_zion_gleaners
+year: 1962
+genre: gospel
+mood: hopeful, peaceful
+energy: 3
+tod: morning
+weather: any
+season: spring
+phase: any
+themes: faith, hope, small_town
+vocal: group
+source: library
+bpm: 96
+style: traditional gospel quartet, tight four-part male harmony, upright piano, handclaps, 1960s, warm and sincere
+seed: 19614
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Ladder leaning to the choir loft
+lyrics: Every rung is worn and bright
+lyrics: Climb it slow with a hymnbook open
+lyrics: Meet the morning light
+[section chorus]
+bars: 8
+lyrics: Climb the ladder, climb the ladder
+lyrics: Sing it clear and sing it true
+lyrics: Climb the ladder, climb the ladder
+lyrics: There's a song waiting for you
+[section verse2 < verse]
+lyrics: Dust on the pipes and the hymnal glow
+lyrics: Sister Ruth already sings
+lyrics: Stained glass paints the pulpit amber
+lyrics: Lifting up the strings
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Every step is one more blessing
+lyrics: One more breath of grace
+[section outro]
+bars: 8

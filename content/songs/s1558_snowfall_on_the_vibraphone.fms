@@ -1,0 +1,31 @@
+# snowfall on the vibraphone: batch B11
+id: s1558_snowfall_on_the_vibraphone
+title: Snowfall on the Vibraphone
+artist: a206_the_corner_table_quartet
+year: 1963
+genre: jazz_lounge
+mood: peaceful, tender
+energy: 1
+tod: night
+weather: snow
+season: winter
+phase: any
+themes: night, home, memory
+vocal: none
+bpm: 72
+style: instrumental cool jazz, vibraphone, upright bass, brushed drums, soft piano, late-night club feel, 1960s, slow and hushed
+form: intro theme theme2 theme solo theme2 theme outro
+# est 3:07
+source: library
+seed: 72254
+
+[section intro]
+bars: 4
+[section theme]
+bars: 8
+[section theme2]
+bars: 8
+[section solo]
+bars: 4
+[section outro]
+bars: 8

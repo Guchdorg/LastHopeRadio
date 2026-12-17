@@ -1,0 +1,32 @@
+VERSION = 1,
+
+option LastHopeRadio.Frequency
+{
+    type = double, min = 88.0, max = 108.0, default = 100.4, page = LastHopeRadio,
+    translation = LastHopeRadio_Frequency,
+}
+option LastHopeRadio.TalkAmount
+{
+    type = enum, numValues = 3, default = 2, page = LastHopeRadio,
+    translation = LastHopeRadio_TalkAmount,
+}
+option LastHopeRadio.OvernightMode
+{
+    type = enum, numValues = 3, default = 1, page = LastHopeRadio,
+    translation = LastHopeRadio_OvernightMode,
+}
+option LastHopeRadio.SubtitleColor
+{
+    type = enum, numValues = 2, default = 1, page = LastHopeRadio,
+    translation = LastHopeRadio_SubtitleColor,
+}
+option LastHopeRadio.DuckGameMusic
+{
+    type = boolean, default = true, page = LastHopeRadio,
+    translation = LastHopeRadio_DuckGameMusic,
+}
+option LastHopeRadio.Debug
+{
+    type = boolean, default = false, page = LastHopeRadio,
+    translation = LastHopeRadio_Debug,
+}

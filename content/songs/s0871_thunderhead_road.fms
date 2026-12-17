@@ -1,0 +1,44 @@
+# thunderhead road: batch Y
+id: s0871_thunderhead_road
+title: Thunderhead Road
+artist: a001_rust_county_line
+year: 1986
+genre: classic_rock
+mood: defiant, tense
+energy: 5
+tod: evening
+weather: storm
+season: summer
+phase: any
+themes: nature, freedom
+vocal: m
+bpm: 140
+style: gritty bar-band hard rock, twin distorted guitars, driving drums, shout-along choruses, 1980s hard rock, twin distorted guitars, pounding drums, fast and gritty, gravel male vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:58
+source: library
+seed: 82295
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sky turned green over the bean field
+lyrics: Sirens down in town
+lyrics: Daddy herding us to the cellar
+lyrics: Lightning knocking the old oak down
+[section chorus]
+bars: 8
+lyrics: Thunderhead, roll in
+lyrics: Shake the walls and bring the wind
+lyrics: Thunderhead road, take me on
+lyrics: Till the storm and I are gone
+[section verse2 < verse]
+lyrics: Silence like a held-in breath
+lyrics: Then the hail came down
+lyrics: Morning broke on a broken fence
+lyrics: And we were still around
+[section solo]
+bars: 56
+[section outro]
+bars: 4

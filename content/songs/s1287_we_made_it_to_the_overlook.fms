@@ -1,0 +1,50 @@
+# we made it to the overlook: batch B05
+id: s1287_we_made_it_to_the_overlook
+title: We Made It to the Overlook
+artist: a171_dorian_and_june_wyatt
+year: 1978
+genre: soft_rock
+mood: hopeful, upbeat
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: hope, love, nature
+vocal: duet
+source: library
+bpm: 104
+style: easy duet soft rock, acoustic guitar, tasteful strings, brushed drums, sweet male and female harmony, bright morning feel, late 70s
+seed: 70677
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+
+[section verse]
+bars: 8
+lyrics: We left the car at the gravel bend
+lyrics: Packed a sandwich and a plan
+lyrics: Climbed past the creek and the old oak
+lyrics: Hand in hand, as we can
+[section chorus]
+bars: 8
+lyrics: We made it to the overlook
+lyrics: Look at all that morning blue
+lyrics: We made it to the overlook
+lyrics: Just me, just you
+[section verse2 < verse]
+lyrics: Valley's wearing mist like a scarf
+lyrics: Hawks are drawing slow wide rings
+lyrics: You said, remember when we doubted
+lyrics: Funny how the climb sings
+[section bridge]
+bars: 8
+lyrics: Whatever's waiting down below
+lyrics: Bills and bosses, dust and dirt
+lyrics: We'll carry the view in our pockets
+lyrics: It's the one thing that won't hurt
+[section intro]
+bars: 4
+[section solo]
+bars: 20
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# saturday night boots: batch X
+id: s0826_saturday_night_boots
+title: Saturday Night Boots
+artist: a018_silver_spur_express
+year: 1981
+genre: country
+mood: upbeat, defiant
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: small_town, friends
+vocal: group
+bpm: 132
+style: western country rock, driving drums, twangy electric guitar, fiddle, group vocals, driving western honky-tonk, fiddle and twangy guitar, early 1980s, stomping dance feel
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:01
+source: library
+seed: 82250
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pickup's washed and the shirt is pressed
+lyrics: Boots are shined, I'm at my best
+lyrics: Band's tuning up at the Legion hall
+lyrics: Everybody's coming, one and all
+[section chorus]
+bars: 8
+lyrics: Saturday night boots, tap the floor
+lyrics: Saturday night boots, one more
+lyrics: Spin her round till the lights go low
+lyrics: Saturday night boots, let's go
+[section verse2 < verse]
+lyrics: Fiddle's sawing and the dust flies up
+lyrics: Somebody's pouring a paper cup
+lyrics: Old Mr. Dawes cuts a rug with Pearl
+lyrics: Best two-step in the county's girl
+[section solo]
+bars: 52
+[section outro]
+bars: 4

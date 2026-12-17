@@ -1,0 +1,47 @@
+# take the lead, roy: est 2:57
+id: s0276_take_the_lead_roy
+title: Take the Lead, Roy
+artist: a008_birdie_and_roy_lyle
+year: 1975
+genre: country
+mood: tender, wry
+energy: 2
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, memory
+vocal: duet
+source: library
+bpm: 92
+style: country duet, acoustic guitar, dobro, soft drums, close male and female harmony vocals, 1970s country duet, gentle two-step, sweet fiddle, acoustic guitar, upright bass, call-and-response male and female harmony, easy swaying tempo
+seed: 10323
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: He still wears the tie from the day we wed
+lyrics: She still laughs at every joke he's said
+lyrics: The band plays slow at the grange hall
+lyrics: He holds out his hand and he's trembling, that's all
+[section chorus]
+bars: 8
+lyrics: Take the lead, Roy, I'll follow your feet
+lyrics: Fifty years of stepping on your toes and I'm still sweet
+lyrics: Take the lead, Mabel, I'll follow your eyes
+lyrics: Fifty years of finding out you're wise
+[section verse2 < verse]
+lyrics: The floor is full of kids with their whole lives to burn
+lyrics: We've got one slow song and it's ours in turn
+lyrics: His shoulder is a place that I know by heart
+lyrics: And he still counts the beat before we start
+[section bridge]
+bars: 4
+lyrics: One, two, three, and sway
+lyrics: That's the whole of the way
+[section intro]
+bars: 4
+[section solo]
+bars: 16
+[section outro]
+bars: 4

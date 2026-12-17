@@ -1,0 +1,49 @@
+# dance like a test pattern: batch N song
+# est 3:09
+id: s0446_dance_like_a_test_pattern
+title: Dance Like a Test Pattern
+artist: a124_cold_harbor_switch
+year: 1983
+genre: new_wave
+mood: wry, upbeat
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: humor, night, freedom
+vocal: group
+source: library
+bpm: 132
+style: angular early 80s new wave, jerky staccato guitar, pulsing synth bass, tight drum machine, cold keyboard stabs, deadpan male vocal, robotic dance feel
+seed: 44638
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 24
+lyrics: Stand in a row and don't move your head
+lyrics: the colors on the bars are all just red
+lyrics: a signal's coming in from a distant place
+lyrics: and I've got a stiff-legged, robot grace
+[section chorus]
+bars: 8
+lyrics: Dance like a test pattern, hold still, hold still
+lyrics: dance like a test pattern, it's a thrill
+lyrics: the screen is fuzzy, but the beat is clean
+lyrics: dance like a test pattern, and don't be seen
+[section verse2]
+bars: 24
+lyrics: Check your antenna, adjust your tone
+lyrics: a hum in the wall, you're not alone
+lyrics: the DJ's in the booth with a wiggling hand
+lyrics: we're all of us frequencies in the band
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Eleven o'clock and the picture fades
+lyrics: but we dance on in the stripes and shades
+[section outro]
+bars: 4

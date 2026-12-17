@@ -1,0 +1,30 @@
+# intermission stomp: batch B05
+id: s1306_intermission_stomp
+title: Intermission Stomp
+artist: a208_the_starlight_drive_in_sound
+year: 1963
+genre: instrumental
+mood: upbeat, wry
+energy: 5
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: night, freedom, friends
+vocal: none
+source: library
+bpm: 148
+style: instrumental surf and twang, reverb-drenched electric guitar, driving drums, tremolo, 1960s drive-in feel, fast and fun, no vocals
+seed: 71380
+form: intro theme theme2 theme solo theme2 outro
+# est 2:48
+
+[section intro]
+bars: 4
+[section theme]
+bars: 16
+[section theme2 < theme]
+[section solo]
+bars: 32
+[section outro]
+bars: 4

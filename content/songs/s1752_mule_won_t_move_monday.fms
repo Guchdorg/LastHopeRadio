@@ -1,0 +1,48 @@
+# mule won't move monday: batch B16
+id: s1752_mule_won_t_move_monday
+title: Mule Won't Move Monday
+artist: a110_the_delta_salt_kings
+year: 1969
+genre: blues
+mood: wry, defiant
+energy: 3
+tod: morning
+weather: any
+season: summer
+phase: any
+themes: work, humor, freedom
+vocal: group
+source: library
+bpm: 104
+style: stomping juke joint blues, late 1960s, slide guitar, harmonica, shuffle drums, gruff male group vocals
+seed: 98480
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:46
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Woke up Monday and the mule won't go
+lyrics: Standing in the yard, shaking his head
+lyrics: I pulled and I pushed, he held his ground
+lyrics: Maybe he knows what I should have said
+[section chorus]
+bars: 8
+lyrics: Mule won't move Monday
+lyrics: Mule won't move today
+lyrics: Mule won't move Monday
+lyrics: Neither will I, I say
+[section verse2 < verse]
+lyrics: Boss man hollered from the fence post
+lyrics: Said get that animal to the field
+lyrics: I told him the mule's got a union
+lyrics: And he's not about to yield
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Gonna sit right down in the shade
+lyrics: Pour some tea and watch the day
+[section outro]
+bars: 4

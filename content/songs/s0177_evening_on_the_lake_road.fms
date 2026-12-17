@@ -1,0 +1,29 @@
+# evening on the lake road: est 3:03
+id: s0177_evening_on_the_lake_road
+title: Evening on the Lake Road
+artist: a137_harmon_lake_orchestra
+year: 1970
+genre: instrumental
+mood: peaceful, tender
+energy: 2
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: road, nature
+vocal: none
+source: library
+bpm: 68
+style: easy listening orchestra, lush sweeping strings, soft brass, gentle harp glissandos, relaxed rhythm, warm 1970s instrumental, unhurried and romantic
+seed: 17733
+form: intro theme theme2 bridge theme outro
+
+[section intro]
+bars: 4
+[section theme]
+bars: 12
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

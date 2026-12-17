@@ -1,0 +1,51 @@
+# truck stop pie: batch L
+# est 2:58 (178s, 92 bars)
+id: s0319_truck_stop_pie
+title: Truck Stop Pie
+artist: a007_lonnie_gaither
+year: 1963
+genre: country
+mood: wry, upbeat
+energy: 3
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: road, humor, work
+vocal: m
+source: library
+bpm: 124
+style: early country shuffle, slap bass, twangy guitar, brushed snare, plainspoken baritone male vocal, cheerful and dry, 1960s honky-tonk warmth
+seed: 5100
+form: intro verse chorus verse2 chorus solo verse3 chorus solo outro
+
+[section intro]
+bars: 12
+[section verse]
+bars: 8
+lyrics: Nine o'clock at a truck stop, two hundred miles to go
+lyrics: Waitress calls me honey, and I think she means it, too
+lyrics: Chalkboard says there's cherry, but the cherry's gone
+lyrics: So it's lemon meringue and a stool by the door
+[section chorus]
+bars: 8
+lyrics: Truck stop pie, slice of the sky
+lyrics: A dollar and a quarter and a wink from Lorraine
+lyrics: Truck stop pie, I'll tell you why
+lyrics: A hundred miles goes easy on a slice of meringue
+[section verse2]
+bars: 8
+lyrics: Man beside me swears his brakes are shot on Cedar Hill
+lyrics: Another says his wife just left to join a choir
+lyrics: The jukebox plays a waltz and the whole room's gone still
+lyrics: The pie's got the sugar and the song's got the fire
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: Pay the tab and leave her something more than what I owe
+lyrics: She says drive safe now, sugar, and I tip my hat to that
+lyrics: Forty tons of lumber and a hundred miles of snow
+lyrics: And a slice in a napkin for the dog, who's asleep on the mat
+[section outro]
+bars: 8

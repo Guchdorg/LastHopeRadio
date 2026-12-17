@@ -1,0 +1,50 @@
+# twelve stools and a radio: batch B05
+id: s1296_twelve_stools_and_a_radio
+title: Twelve Stools and a Radio
+artist: a194_last_call_mercantile
+year: 1991
+genre: heartland_rock
+mood: wry, melancholy
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: friends, memory, small_town
+vocal: group
+source: library
+bpm: 116
+style: bar-band heartland rock, jangly guitars, organ, rolling bass, worn male vocal, late-night feel, driving and loose
+seed: 71010
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 3:02
+
+[section verse]
+bars: 8
+lyrics: Eleven past the hour of one
+lyrics: Bartender wipes the same spot twice
+lyrics: Old man in the corner booth
+lyrics: Tells the one about the ice
+[section chorus]
+bars: 8
+lyrics: Twelve stools and a radio
+lyrics: Nowhere else I'd rather go
+lyrics: Twelve stools and a radio
+lyrics: Everybody here I know
+[section verse2 < verse]
+lyrics: Jukebox needs a quarter
+lyrics: Neon's flickering low
+lyrics: Somebody's crying quietly
+lyrics: And everyone lets them go
+[section bridge]
+bars: 8
+lyrics: We'll close this place at two
+lyrics: And shake hands at the door
+lyrics: And meet again tomorrow
+lyrics: Same stools, and a little more
+[section intro]
+bars: 4
+[section solo]
+bars: 24
+[section outro]
+bars: 4

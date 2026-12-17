@@ -1,0 +1,47 @@
+# combine season: est 2:52 (172s)
+id: s0068_combine_season
+title: Combine Season
+artist: a104_corn_belt_revival
+year: 1987
+genre: heartland_rock
+mood: peaceful, hopeful
+energy: 3
+tod: day, evening
+weather: clear
+season: fall
+phase: any
+themes: work, nature, family
+vocal: group
+source: library
+bpm: 106
+style: roots rock, ringing guitars, organ, fiddle, rolling mid-tempo drums, warm group vocals, golden harvest feel, late 1980s production
+seed: 4308
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Dust in the headlights, all through the night
+lyrics: Neighbors lend the big machine, the corn is gold and white
+lyrics: Mama's bringing sandwiches down to the end of the row
+lyrics: Kids are asleep in the cab with a blanket and the glow
+[section verse2 < verse]
+lyrics: Everybody's working and nobody gets paid
+lyrics: Barn full of the harvest that the whole town made
+lyrics: Radio is playing something slow for the crew
+lyrics: And the stars come up to see what we can do
+[section chorus]
+bars: 8
+lyrics: It's combine season, bring it in
+lyrics: Everybody's family, everybody's kin
+lyrics: Gold in the field and the moon on the hill
+lyrics: Combine season, and we're working still
+[section bridge]
+bars: 4
+lyrics: Oh, bring it in, bring it home
+lyrics: No one has to do it alone
+[section solo]
+bars: 24
+[section intro]
+bars: 4
+[section outro]
+bars: 4

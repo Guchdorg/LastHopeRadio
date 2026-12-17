@@ -1,0 +1,52 @@
+# church picnic weather: batch C song
+id: s0081_church_picnic_weather
+title: Church Picnic Weather
+artist: a051_maple_street_social
+year: 1990
+genre: soft_rock
+mood: upbeat, hopeful
+energy: 3
+tod: day
+weather: clear, hot
+season: summer
+phase: any
+themes: friends, small_town, family
+vocal: group
+source: library
+bpm: 108
+style: bright soft rock, strummed acoustic guitar, piano, light percussion, warm group harmonies with handclaps, sunny 1990 sound
+seed: 8101
+form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
+# est 2:48
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mrs. Cooper brought her lemon pie
+lyrics: the deacon's got the grill
+lyrics: the kids have got a three-legged race
+lyrics: down at the bottom of the hill
+[section pre]
+bars: 4
+lyrics: There's a hush in the heat and a hum in the grass
+[section chorus]
+bars: 8
+lyrics: It's church picnic weather
+lyrics: everybody's out today
+lyrics: paper plates and potato salad
+lyrics: and nothing much to say
+[section verse2]
+bars: 8
+lyrics: Uncle Ray is telling jokes
+lyrics: that nobody's heard him tell
+lyrics: the baby's asleep on a quilt in the shade
+lyrics: and everyone's doing well
+[section solo]
+bars: 8
+[section bridge]
+bars: 4
+lyrics: If I could hold one afternoon
+lyrics: this is the one I'd keep
+[section outro]
+bars: 4

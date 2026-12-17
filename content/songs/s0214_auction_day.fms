@@ -1,0 +1,50 @@
+# auction day: est 3:00
+id: s0214_auction_day
+title: Auction Day
+artist: a100_dakota_fenn
+year: 1991
+genre: heartland_rock
+mood: melancholy, tender
+energy: 3
+tod: day
+weather: any
+season: fall
+phase: any
+themes: work, loss, family
+vocal: m
+bpm: 96
+style: early 90s heartland rock, acoustic strumming, slide guitar, steady snare, warm organ, weary gravelly male vocal, widescreen farm-country feel
+seed: 18431
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The auctioneer's got a chant like a bird that won't quit
+lyrics: and the neighbors in their hats, and the folding chairs, sit
+lyrics: there's a tractor in the yard with a number on its door
+lyrics: and my father's whole life on the barn floor
+[section chorus]
+bars: 8
+lyrics: Going once, going twice, sold to the man in the cap
+lyrics: there goes the combine and the harrow and the trap
+lyrics: and I'm standing by the fence with my hands in my coat
+lyrics: and it's all just numbers in a stranger's throat
+[section verse2]
+bars: 8
+lyrics: Old Mister Teague bought Dad's pocketknife for a dime
+lyrics: and he put it in my palm and said, it's your time
+lyrics: I never knew a stranger could be so kind
+lyrics: and I carry it still, in my mind
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: They can sell the iron and they can sell the land
+lyrics: but they can't sell the way he held my hand
+lyrics: they can't sell the morning, they can't sell the rain
+lyrics: and they can't sell the soil in the grain
+[section outro]
+bars: 8

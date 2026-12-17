@@ -1,0 +1,49 @@
+# nothing doing tonight: batch D song
+# est 2:57
+id: s0130_nothing_doing_tonight
+title: Nothing Doing Tonight
+artist: a109_slim_harlan_poole
+year: 1961
+genre: blues
+mood: wry, melancholy
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, humor, small_town
+vocal: m
+source: library
+bpm: 92
+style: raw electric blues, twangy guitar, upright bass, harmonica, dry laconic male vocal, lazy swing groove, 1960s
+seed: 4303
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pool hall's closed, the diner's got a sign
+lyrics: the only light in town is the one on the water tower
+lyrics: I tried the drugstore counter, I tried the bowling lane
+lyrics: nothing's open past a quarter after nine
+[section chorus]
+bars: 8
+lyrics: Nothing doing tonight, nothing doing tonight
+lyrics: just a man and a doorframe and a half a pack of smokes
+lyrics: nothing doing tonight, nothing doing tonight
+lyrics: well, I never thought that quiet could be so loud
+[section verse2]
+bars: 8
+lyrics: I'm leaning on a doorframe, watching headlights pass
+lyrics: a boy's walking his dog, and the dog is not impressed
+lyrics: the jukebox in the tavern's got a song I've heard too long
+lyrics: nothing doing here, so I'll just stand a spell
+[section solo]
+bars: 16
+[section bridge]
+bars: 4
+lyrics: Maybe tomorrow will bring a little more
+lyrics: or maybe I'll lean on the same old door
+[section outro]
+bars: 4

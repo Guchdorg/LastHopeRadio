@@ -1,0 +1,50 @@
+# overdrive at daybreak: batch AB
+id: s0991_overdrive_at_daybreak
+title: Overdrive at Daybreak
+artist: a161_granite_ridge
+year: 1978
+genre: classic_rock
+mood: defiant, upbeat
+energy: 5
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: road, freedom
+vocal: group
+bpm: 138
+style: 1970s hard rock, crunchy riffs, wailing lead guitar, thumping bass, high male screams, big drum fills, 1970s hard rock, crunchy riffs, wailing lead guitar, pounding drums, high male vocal, fast and driving
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:46
+source: library
+seed: 82415
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Wheels hum on the interstate
+lyrics: Sun comes up, I'm running late
+lyrics: Diesel roar and a cold wind
+lyrics: Pedal down, let the road begin
+[section chorus]
+bars: 8
+lyrics: Overdrive at daybreak
+lyrics: Mile after mile, no brake
+lyrics: Overdrive at daybreak
+lyrics: Nothing left to wait for
+[section verse2 < verse]
+lyrics: Truckers flash their lights hello
+lyrics: Mist is burning off the road
+lyrics: Radio is turned up loud
+lyrics: I'm leaving all my cares behind
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: One more hill, one more bend
+lyrics: The highway has no end
+lyrics: Hold the wheel and hold it tight
+lyrics: We're riding into the light
+[section outro]
+bars: 4

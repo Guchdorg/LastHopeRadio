@@ -1,0 +1,48 @@
+# cornbread over coals: batch B09
+id: s1441_cornbread_over_coals
+title: Cornbread Over Coals
+artist: a024_ora_mae_kincaid
+year: 1964
+genre: country
+mood: peaceful, tender
+energy: 2
+tod: evening
+weather: any
+season: winter
+phase: any
+themes: home, family, memory
+vocal: f
+source: library
+bpm: 78
+style: mountain country, acoustic guitar, fiddle, plain unadorned female voice, 1960s, slow waltz
+seed: 84039
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:04
+
+[section intro]
+bars: 4
+[section verse]
+bars: 4
+lyrics: Granny set the skillet in the ash
+lyrics: Lid heaped up with glowing red
+lyrics: Cornbread over coals tastes of smoke
+lyrics: And every winter that she'd led
+[section chorus]
+bars: 4
+lyrics: Cornbread over coals tonight
+lyrics: Gather round the hearth for me
+lyrics: Cornbread over coals, hold tight
+lyrics: To the ones we cannot see
+[section verse2 < verse]
+lyrics: Kettle singing in the corner
+lyrics: Quilt pulled up around my knees
+lyrics: The old clock counts the little hours
+lyrics: And the wind talks to the trees
+[section solo]
+bars: 28
+[section bridge]
+bars: 4
+lyrics: Flour on her apron
+lyrics: Light on her gray hair
+[section outro]
+bars: 4

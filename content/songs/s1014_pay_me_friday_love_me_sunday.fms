@@ -1,0 +1,50 @@
+# pay me friday, love me sunday: batch AB
+id: s1014_pay_me_friday_love_me_sunday
+title: Pay Me Friday, Love Me Sunday
+artist: a197_juke_joint_marrow
+year: 1987
+genre: blues
+mood: defiant, wry
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, love
+vocal: group
+bpm: 100
+style: electric blues, stinging guitar, barrelhouse piano, loose rhythm section, growly male vocal, electric blues, stinging guitar, barrelhouse piano, loose rhythm section, growly male vocal, 1980s shuffle
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:52
+source: library
+seed: 82438
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Five days on the loading dock
+lyrics: Back's bent like a bow
+lyrics: Boss man says, "Come back Monday"
+lyrics: I say, "I'm not sure I know"
+[section chorus]
+bars: 8
+lyrics: Pay me Friday, love me Sunday
+lyrics: Hold me Saturday night
+lyrics: Pay me Friday, love me Sunday
+lyrics: And Monday, we'll be alright
+[section verse2 < verse]
+lyrics: Landlord's knocking at the door
+lyrics: Gas man at the gate
+lyrics: I said, "Take it out of Friday"
+lyrics: And Friday's already late
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Money comes and money goes
+lyrics: Love is what you keep
+lyrics: I'll sing the blues on Saturday
+lyrics: And on Sunday, I sleep
+[section outro]
+bars: 4

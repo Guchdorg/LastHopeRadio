@@ -1,0 +1,45 @@
+# say it again, slower: est 2:48
+id: s0288_say_it_again_slower
+title: Say It Again, Slower
+artist: a052_claire_dunmore
+year: 1980
+genre: soft_rock
+mood: tender, hopeful
+energy: 2
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, hope
+vocal: f
+source: library
+bpm: 74
+style: tender soft rock ballad, piano, gentle strings, light drums, expressive female vocal, late 1970s soft rock ballad, gentle piano, warm strings, soft acoustic guitar, delicate drums, breathy sincere female vocal, spacious and intimate
+seed: 10767
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: You knelt down in the grass by the water tower
+lyrics: And your voice went shaky from the very first word
+lyrics: I heard something about a ring and a lifetime and a name
+lyrics: But my heart was too loud, so I asked for it again
+[section chorus]
+bars: 8
+lyrics: Say it again, slower, say it again
+lyrics: I want to hear every word, every little when
+lyrics: Say it again, slower, so I can say yes
+lyrics: I want to remember this moment, nothing less
+[section verse2 < verse]
+lyrics: The crickets all stopped and the moon held its breath
+lyrics: And a car on the highway sounded miles away
+lyrics: You said will you marry me, plain as a stone
+lyrics: And I said say it again, and I'll be your own
+[section bridge]
+bars: 4
+lyrics: It's only four words, and I've known them all along
+lyrics: But I never knew they could sound like a song
+[section intro]
+bars: 4
+[section outro]
+bars: 4

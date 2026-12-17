@@ -1,0 +1,48 @@
+# cufflink confidential: batch B09
+id: s1472_cufflink_confidential
+title: Cufflink Confidential
+artist: a219_the_cufflink_syndicate
+year: 1987
+genre: soul_rnb
+mood: upbeat, defiant
+energy: 5
+tod: night
+weather: any
+season: summer
+phase: any
+themes: night, love, humor
+vocal: group
+source: library
+bpm: 116
+style: 1980s Minneapolis synth-funk, drum machine, synth stabs, slap bass, falsetto accents, strutting groove
+seed: 98898
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Ironed shirt and a velvet tie
+lyrics: Walking down the avenue
+lyrics: Everybody's turning heads
+lyrics: Wondering who is who
+[section chorus]
+bars: 8
+lyrics: Cufflink confidential, shh shh shh
+lyrics: Cufflink confidential, can't be shy
+lyrics: Keep the secret, keep it low
+lyrics: Cufflink confidential, steal the show
+[section verse2 < verse]
+lyrics: Elevator hums a funky tune
+lyrics: Carpet swallows every step
+lyrics: Lipstick on a coffee cup
+lyrics: That's all the evidence we kept
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Brass buttons gleam, the sax comes in
+lyrics: Everybody's dancing in
+[section outro]
+bars: 8

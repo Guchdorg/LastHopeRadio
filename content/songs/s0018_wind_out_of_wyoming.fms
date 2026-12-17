@@ -1,0 +1,49 @@
+# wind out of wyoming: batch A
+id: s0018_wind_out_of_wyoming
+title: Wind Out of Wyoming
+artist: a018_silver_spur_express
+year: 1981
+genre: country
+mood: defiant, upbeat
+energy: 5
+tod: day
+weather: clear
+season: any
+phase: any
+themes: freedom, nature, road
+vocal: group
+bpm: 112
+seed: 18543
+source: library
+style: western country rock, driving drums, twangy electric guitar, fiddle, shout-along group vocals, late 70s early 80s big sky feel, galloping rhythm
+form: intro verse chorus verse2 chorus solo verse3 chorus solo chorus outro
+# est 2:51
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Saddle up the gelding, there's a cloud line in the west
+lyrics: a thousand miles of grassland and a heart that can't rest
+lyrics: the screen door's banging open and the dogs are wild
+lyrics: there's a wind out of Wyoming and it's calling like a child
+[section chorus]
+bars: 8
+lyrics: Wind out of Wyoming, blow me down the road
+lyrics: wind out of Wyoming, lift this heavy load
+lyrics: I was born for open country and I'm never gonna fence
+lyrics: wind out of Wyoming, take me hence
+[section verse2 < verse]
+lyrics: I rode through Nebraska with a ten gallon thirst
+lyrics: I slept under the stars and I never slept the worst
+lyrics: I met a girl in Casper who could rope a running steer
+lyrics: she said stay a while, cowboy, I said maybe, maybe next year
+[section solo]
+bars: 8
+[section verse3 < verse]
+lyrics: Now the sun is going down on a sky as wide as sin
+lyrics: a campfire and a coffee pot and a place to rest again
+lyrics: tomorrow there's a river and a mountain I should climb
+lyrics: there's a wind out of Wyoming, and I'm riding it in time
+[section outro]
+bars: 4

@@ -1,0 +1,49 @@
+# sweet tea on the rail: batch R
+id: s0602_sweet_tea_on_the_rail
+title: Sweet Tea on the Rail
+artist: a120_clinch_river_quartet
+year: 1968
+genre: bluegrass
+mood: peaceful, tender
+energy: 2
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: home, family, small_town
+vocal: group
+bpm: 104
+seed: 53944
+source: library
+style: bluegrass gospel, tight a cappella harmonies, banjo, acoustic guitar, upright bass, late 1960s, gentle porch sing
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:05
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Granny pours the tea in a Mason jar
+lyrics: Sets it on the rail where the breezes pass
+lyrics: Sun goes red on the barn so far
+lyrics: Frogs start talking down in the grass
+[section chorus]
+bars: 12
+lyrics: Sweet tea on the rail
+lyrics: Sweet tea on the rail
+lyrics: Sit a while and tell the tale
+lyrics: Sweet tea on the rail
+[section verse2]
+bars: 8
+lyrics: Granddad tunes up the old guitar
+lyrics: Cousins on the steps are shelling beans
+lyrics: Lightning bugs come out like stars
+lyrics: Sing along if you know what it means
+[section bridge]
+bars: 16
+lyrics: Slow down, slow down, the day's near through
+lyrics: There's another glass for you
+lyrics: Slow down, slow down, the stars are due
+lyrics: Sweet tea and the evening too
+[section outro]
+bars: 8

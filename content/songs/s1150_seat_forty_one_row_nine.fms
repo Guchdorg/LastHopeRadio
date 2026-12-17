@@ -1,0 +1,50 @@
+# seat forty-one, row nine: batch B02
+id: s1150_seat_forty_one_row_nine
+title: Seat Forty-One, Row Nine
+artist: a163_dennis_hollister
+year: 1979
+genre: classic_rock
+mood: melancholy, hopeful
+energy: 4
+tod: night
+weather: any
+season: summer
+phase: any
+themes: memory, night
+vocal: m
+source: library
+bpm: 120
+style: 1970s arena rock, layered guitars, soaring male tenor, rolling piano, big chorus, anthemic and nostalgic
+seed: 96050
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:48
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Lights went down and the crowd came alive
+lyrics: Lighters up like a field of stars
+lyrics: I was nineteen in the cheap seats
+lyrics: Hands up high on the bars
+[section chorus]
+bars: 8
+lyrics: Seat forty-one, row nine
+lyrics: The night belonged to me
+lyrics: Seat forty-one, row nine
+lyrics: Louder than I'd ever be
+[section verse2 < verse]
+lyrics: Ticket stub in my wallet now
+lyrics: Faded like a photograph
+lyrics: The band is gone, the arena's dark
+lyrics: But I still hear the laugh
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: One night is all it takes
+lyrics: To last a life
+lyrics: One night with the sound of a thousand voices
+lyrics: And the lights
+[section outro]
+bars: 4

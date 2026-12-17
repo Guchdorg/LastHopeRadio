@@ -1,0 +1,57 @@
+# weekend contractor: batch O
+# est 2:40
+id: s0474_weekend_contractor
+title: Weekend Contractor
+artist: a072_brent_ashworth
+year: 1986
+genre: pop80s
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: home, rebuilding, humor
+vocal: m
+source: library
+bpm: 108
+seed: 45421
+style: upbeat pop rock, synth hooks, electric guitar, big snare, clean male vocal, 1980s, bouncy and cheerful, handclaps
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: Storm took the shingles and the gutter and the gate
+lyrics: Roofer wants three thousand and the quote can't wait
+lyrics: So I bought a tape measure and a hammer for ten bucks
+lyrics: And I'm up on the ladder with my own bad luck
+
+[section chorus]
+bars: 8
+lyrics: I'm a weekend contractor, nail by nail
+lyrics: I'm a weekend contractor, I won't fail
+lyrics: Every board I'm laying got a story to tell
+lyrics: I'm a weekend contractor, and it's going well
+
+[section verse2]
+bars: 8
+lyrics: Neighbor from the corner leaned a ladder on the wall
+lyrics: Said, "You're holding that backwards, buddy, you'll fall"
+lyrics: Now we're both on the rooftop with a six-pack of pop
+lyrics: And we shingle till the sunset like a couple of pros
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: It's crooked on the left
+lyrics: It's a little bit wrong
+lyrics: But it keeps out the rain
+lyrics: And it's mine
+
+[section outro]
+bars: 4

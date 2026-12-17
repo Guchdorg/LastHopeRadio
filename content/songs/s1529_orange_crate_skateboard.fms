@@ -1,0 +1,49 @@
+# orange crate skateboard: batch B11
+id: s1529_orange_crate_skateboard
+title: Orange Crate Skateboard
+artist: a035_the_ohio_fuse
+year: 1969
+genre: classic_rock
+mood: upbeat, hopeful
+energy: 3
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: friends, memory, small_town
+vocal: group
+bpm: 120
+style: late-sixties rock, jangly guitar, combo organ, driving drums, harmonized group vocals, sunny and brisk
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:56
+source: library
+seed: 71877
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Nailed two wheels to an orange crate
+lyrics: Raced my cousin to the corner gate
+lyrics: Skinned both elbows and split my chin
+lyrics: Mama just laughed and said try again
+[section chorus]
+bars: 8
+lyrics: Orange crate skateboard, rolling free
+lyrics: Orange crate skateboard, follow me
+lyrics: Wheels are squealing, wind in my hair
+lyrics: Orange crate skateboard, going anywhere
+[section verse2 < verse]
+lyrics: Scraped my knee on the corner stone
+lyrics: Mama's calling from the telephone
+lyrics: Band-aid on and a grin so wide
+lyrics: Whole street watching me glide
+[section verse3 < verse]
+lyrics: Summer ends and the crate gets old
+lyrics: Wheels fall off, the story's told
+lyrics: Still I dream of that wooden flight
+lyrics: Rolling down in the evening light
+[section solo]
+bars: 32
+[section outro]
+bars: 4

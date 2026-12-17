@@ -1,0 +1,49 @@
+# clocktower honey: est 2:57 (177s)
+id: s0043_clocktower_honey
+title: Clocktower Honey
+artist: a028_velvet_hammer_union
+year: 1972
+genre: classic_rock
+mood: wry, tender
+energy: 3
+tod: night, evening
+weather: any
+season: summer
+phase: any
+themes: memory, night
+vocal: group
+source: library
+bpm: 108
+style: psychedelic hard rock, wah guitar, swirling organ, heavy drums, hazy group vocals, hypnotic mid-tempo groove, phased guitar solo, 1970s sound
+seed: 4105
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: The clock on the courthouse stopped at half past three
+lyrics: Moths wear the lamplight like a crown for me
+lyrics: Honey in the jar and the drip of the stars
+lyrics: Everybody's dreaming in their parked cars
+[section verse2 < verse]
+lyrics: Somebody painted the water tower green
+lyrics: Somebody's kissing in the back of the screen
+lyrics: Barefoot on the pavement and it's still warm tonight
+lyrics: Sweet as an hour that never will take flight
+[section chorus]
+bars: 8
+lyrics: Clocktower honey, run slow
+lyrics: Time is a river, let it go
+lyrics: Clocktower honey, drip and gleam
+lyrics: Nobody's waking from this dream
+[section bridge]
+bars: 8
+lyrics: Spinning, spinning, round the square
+lyrics: Hands in the air, hands in the air
+lyrics: Hold the hour and don't let go
+lyrics: Clocktower, clocktower, drip so slow
+[section solo]
+bars: 24
+[section intro]
+bars: 4
+[section outro]
+bars: 4

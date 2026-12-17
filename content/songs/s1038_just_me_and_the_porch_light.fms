@@ -1,0 +1,48 @@
+# just me and the porch light: batch AC
+id: s1038_just_me_and_the_porch_light
+title: Just Me and the Porch Light
+artist: a215_ginny_lou_hatcher
+year: 1992
+genre: country
+mood: tender, peaceful
+energy: 1
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: home, night
+vocal: f
+bpm: 64
+style: early 1990s neo-traditional country, fiddle, pedal steel, acoustic guitar, upright bass, clear twangy female vocal, slow tender neo-traditional ballad, fingerpicked acoustic guitar, soft steel, fiddle sighs, gentle vocal, 1990s
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:30
+source: library
+seed: 68266
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Crickets in the grass and the screen door sighs
+lyrics: A glass of sweet tea and the evening sky
+lyrics: I used to dread the quiet at the end of the day
+lyrics: Now I let it settle in and stay
+[section chorus]
+bars: 8
+lyrics: It's just me and the porch light
+lyrics: Shining soft against the night
+lyrics: I'm not lonely, I'm not blue
+lyrics: It's just me, and I like it, too
+[section verse2 < verse]
+lyrics: I know the stars by their names now
+lyrics: I know the creaks of the stairs somehow
+lyrics: I hum a song I used to hide
+lyrics: And nobody asks me why
+[section bridge]
+bars: 8
+lyrics: Somebody might come up the walk
+lyrics: Somebody kind who likes to talk
+lyrics: But if they don't, I'm still all right
+lyrics: Me and the old porch light
+[section outro]
+bars: 4

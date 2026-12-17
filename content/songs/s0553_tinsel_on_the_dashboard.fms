@@ -1,0 +1,45 @@
+# tinsel on the dashboard: batch Q
+id: s0553_tinsel_on_the_dashboard
+title: Tinsel on the Dashboard
+artist: a042_sheila_navarro
+year: 1983
+genre: soft_rock
+mood: tender, melancholy
+energy: 2
+tod: evening, night
+weather: cold
+season: winter
+phase: any
+themes: road, home, memory
+vocal: f
+bpm: 82
+seed: 43879
+source: library
+style: smooth soft rock, electric piano, gentle acoustic guitar, light drums, silky female vocal, wistful and warm, early 80s production
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:07
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Strand of silver tinsel on the dashboard of the truck
+lyrics: Driving home from Louisville with the heater turned up
+lyrics: The highway's long and empty and the radio is low
+lyrics: Two hundred miles of cold between me and the glow
+[section chorus]
+bars: 8
+lyrics: Tinsel on the dashboard, and it shines for me
+lyrics: Little bit of Christmas, riding along with me
+lyrics: Tinsel on the dashboard, point me home
+lyrics: I'm following the lights back to my own
+[section verse2]
+bars: 8
+lyrics: Gas station in Bardstown, coffee in a paper cup
+lyrics: The old man at the counter says the road is going to freeze
+lyrics: I tell him I'll be careful, I've got somebody waiting up
+lyrics: And a porch light that's been burning since the leaves
+[section solo]
+bars: 16
+[section outro]
+bars: 4

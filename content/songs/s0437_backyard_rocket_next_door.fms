@@ -1,0 +1,51 @@
+# backyard rocket next door: batch N song
+# est 3:03
+id: s0437_backyard_rocket_next_door
+title: Backyard Rocket Next Door
+artist: a095_concrete_violets
+year: 1990
+genre: alt_rock
+mood: hopeful, wry
+energy: 4
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: humor, hope, small_town
+vocal: group
+source: library
+bpm: 126
+style: dreamy early 90s alt rock, shimmering chorus guitars, fuzzed bursts, driving drums, breathy female vocal, swelling build-ups
+seed: 43729
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: The neighbor's building something with a pipe and some glue
+lyrics: he's got a tower in his yard that's growing, it's true
+lyrics: there's a countdown on a sign that he painted on the shed
+lyrics: and he told me on the fence, I'm not coming back, he said
+[section chorus]
+bars: 8
+lyrics: Backyard rocket, going nowhere, going all the way
+lyrics: backyard rocket, say a little prayer today
+lyrics: the neighbors all are standing
+lyrics: with their coffee and their kids
+lyrics: and we're counting backward, ten,
+lyrics: nine, eight, and then we're gone
+[section verse2]
+bars: 16
+lyrics: He's got a tank of something strange, a fuse about a mile
+lyrics: he's wearing his best suit and a really crooked smile
+lyrics: he says it's just a model but it's twice as big as me
+lyrics: and I've got a feeling that tonight we're going to see
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Three, two, one
+lyrics: a little smoke, a little sun
+[section outro]
+bars: 4

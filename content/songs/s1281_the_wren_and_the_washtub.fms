@@ -1,0 +1,50 @@
+# the wren and the washtub: batch B05
+id: s1281_the_wren_and_the_washtub
+title: The Wren and the Washtub
+artist: a173_hattie_combs
+year: 1969
+genre: folk
+mood: peaceful, tender
+energy: 1
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: nature, home, memory
+vocal: f
+source: library
+bpm: 72
+style: Appalachian folk ballad, solo banjo, unaccompanied ballad feel, clear unadorned female voice, mountain tone, slow and spare
+seed: 70455
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:20
+
+[section verse]
+bars: 8
+lyrics: A wren came down to the washtub rim
+lyrics: Shook her wings in the morning gray
+lyrics: She drank the dew that the night had left
+lyrics: And she sang the whole world a day
+[section chorus]
+bars: 8
+lyrics: Oh sing, little wren, on the washtub's edge
+lyrics: Sing for the clothes on the line
+lyrics: The morning is washed and the morning is wide
+lyrics: And everything's going to be fine
+[section verse2 < verse]
+lyrics: My mother hung the sheets out white
+lyrics: Pinned them tight with a wooden pin
+lyrics: The wren sat close and watched her work
+lyrics: Like a neighbor stopping in
+[section bridge]
+bars: 8
+lyrics: Years roll by like the creek in spring
+lyrics: And the washtub's a flowerpot now
+lyrics: But the wren comes back to the same old rim
+lyrics: And she sings us the old song somehow
+[section intro]
+bars: 4
+[section solo]
+bars: 4
+[section outro]
+bars: 4

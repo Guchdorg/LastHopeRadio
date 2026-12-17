@@ -1,0 +1,30 @@
+# gravel lane matinee: batch B15
+id: s1720_gravel_lane_matinee
+title: Gravel Lane Matinee
+artist: a140_glen_ames_ensemble
+year: 1970
+genre: instrumental
+mood: peaceful, hopeful
+energy: 2
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: nature, home
+vocal: none
+bpm: 96
+style: instrumental easy-listening orchestral pop, soft strings, warm flute, light brushed drums, gentle piano, relaxed and sunny, early 1970s, no vocals
+seed: 52040
+form: intro theme theme2 bridge theme outro
+# est 3:10
+source: library
+
+[section intro]
+bars: 4
+[section theme]
+bars: 12
+[section theme2 < theme]
+[section bridge]
+bars: 32
+[section outro]
+bars: 4

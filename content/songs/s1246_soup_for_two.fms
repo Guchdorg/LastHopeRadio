@@ -1,0 +1,44 @@
+# soup for two: batch B04
+id: s1246_soup_for_two
+title: Soup for Two
+artist: a171_dorian_and_june_wyatt
+year: 1979
+genre: soft_rock
+mood: tender, peaceful
+energy: 2
+tod: evening
+weather: snow
+season: winter
+phase: any
+themes: love, home
+vocal: duet
+source: library
+bpm: 80
+style: 1970s easy duet soft rock, acoustic guitar, tasteful strings, brushed drums, sweet male and female harmony, cozy winter feel
+seed: 8020
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Snow's piling up on the kitchen sill
+lyrics: You stir the pot and I stand still
+lyrics: Onions, barley and a bay leaf or two
+lyrics: Steam on the window and nothing to do
+[section chorus]
+bars: 8
+lyrics: Soup for two, soup for two
+lyrics: Bowls on the table and me and you
+lyrics: Soup for two, let it snow
+lyrics: Nowhere warmer that I know
+[section verse2 < verse]
+lyrics: Bread's gone stale but we'll dip it in
+lyrics: The radio crackles from the next room in
+lyrics: You tell me about your difficult day
+lyrics: I tell you it's fine, it's gonna be okay
+[section solo]
+bars: 8
+[section outro]
+bars: 8

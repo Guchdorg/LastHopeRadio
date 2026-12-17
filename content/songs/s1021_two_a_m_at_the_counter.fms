@@ -1,0 +1,48 @@
+# two a.m. at the counter: batch AB
+id: s1021_two_a_m_at_the_counter
+title: Two A.M. at the Counter
+artist: a205_mavis_dupont
+year: 1963
+genre: jazz_lounge
+mood: melancholy, tender
+energy: 1
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, love
+vocal: f
+bpm: 66
+style: smoky lounge jazz, upright bass, brushed drums, muted trumpet, piano, smoky female torch vocal, smoky lounge jazz, upright bass, brushed drums, muted trumpet, piano, smoky female torch vocal, 1960s, very slow
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:23
+source: library
+seed: 82445
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Stool by the register, steam on the glass
+lyrics: Silver coffee pot and a slow clock
+lyrics: A man in a raincoat is reading the paper
+lyrics: Nobody talks, and that's alright
+[section chorus]
+bars: 8
+lyrics: Two a.m. at the counter
+lyrics: Sugar, cream, and a quiet song
+lyrics: Two a.m. at the counter
+lyrics: Where the lonely all belong
+[section verse2 < verse]
+lyrics: Cook is scraping off the grill
+lyrics: Neon hums a low blue note
+lyrics: I'll take a slice of apple pie
+lyrics: And a little bit of hope
+[section bridge]
+bars: 8
+lyrics: Tomorrow's just a maybe
+lyrics: Tonight's a velvet thing
+lyrics: And somebody pours another cup
+lyrics: For the song I'm gonna sing
+[section outro]
+bars: 4

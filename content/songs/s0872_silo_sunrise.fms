@@ -1,0 +1,44 @@
+# silo sunrise: batch Y
+id: s0872_silo_sunrise
+title: Silo Sunrise
+artist: a028_velvet_hammer_union
+year: 1972
+genre: classic_rock
+mood: hopeful, peaceful
+energy: 3
+tod: morning
+weather: fog
+season: fall
+phase: any
+themes: nature, hope
+vocal: group
+bpm: 112
+style: psychedelic hard rock, wah guitar, swirling organ, heavy drums, group vocals, early 1970s psychedelic rock, wah guitar, swirling organ, hazy group harmonies, heavy but dreamy
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82296
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mist is rising off the stubble
+lyrics: Silver silo catching light
+lyrics: Crows are holding court on the fence line
+lyrics: Shaking off the night
+[section chorus]
+bars: 8
+lyrics: Silo sunrise, gold and slow
+lyrics: Pour it on the fields below
+lyrics: Silo sunrise, wake the land
+lyrics: Hold the morning in your hand
+[section verse2 < verse]
+lyrics: Tractor coughing in the barn
+lyrics: Coffee steaming in the cold
+lyrics: Every row is full of promise
+lyrics: Every fencepost turned to gold
+[section solo]
+bars: 36
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# starting over in bowling green: batch X
+id: s0829_starting_over_in_bowling_green
+title: Starting Over in Bowling Green
+artist: a023_painted_gate
+year: 1987
+genre: country
+mood: hopeful, upbeat
+energy: 4
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: hope, road
+vocal: group
+bpm: 118
+style: country rock, jangly guitars, pedal steel, solid drums, rough male lead with group harmony, country rock, bright jangly guitars, pedal steel, group harmony chorus, late 1980s, rolling and optimistic
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:58
+source: library
+seed: 82253
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Packed it all in a borrowed truck
+lyrics: Said goodbye to a streak of bad luck
+lyrics: Got a room and a job and a hat
+lyrics: Nothing wrong with starting out flat
+[section chorus]
+bars: 8
+lyrics: Starting over in Bowling Green
+lyrics: Cleanest slate I've ever seen
+lyrics: Nobody here knows my name
+lyrics: That's all right, I'll earn the same
+[section verse2 < verse]
+lyrics: Mornings I walk to the diner door
+lyrics: Coffee and eggs, and I want some more
+lyrics: The waitress says, you look okay
+lyrics: I say, I'm getting there today
+[section solo]
+bars: 40
+[section outro]
+bars: 4

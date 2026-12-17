@@ -1,0 +1,50 @@
+# daddy's garage floor: batch AB
+id: s0988_daddys_garage_floor
+title: Daddy's Garage Floor
+artist: a153_orville_cantrell
+year: 1971
+genre: country
+mood: tender, hopeful
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: family, memory, home
+vocal: m
+bpm: 100
+style: smooth Nashville-sound country, lush strings, background choir, soft piano, warm baritone male vocal, steady mid-tempo country, warm acoustic guitar, brushed snare, gentle pedal steel, early 1970s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:52
+source: library
+seed: 82412
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Oil spots on the concrete like a map
+lyrics: Where an old Ford sat for thirty years
+lyrics: He taught me how to gap a plug
+lyrics: And how to hold my tongue and tears
+[section chorus]
+bars: 8
+lyrics: I learned everything on Daddy's garage floor
+lyrics: How to fix what's broken, how to wait
+lyrics: Wrench in my hand and the radio on low
+lyrics: I learned everything on Daddy's garage floor
+[section verse2 < verse]
+lyrics: Coffee can of bolts on the workbench shelf
+lyrics: A calendar from a feed store, years behind
+lyrics: Some mornings I still slide under there
+lyrics: Just to feel him close behind
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Now the engine's mine to tune
+lyrics: And the garage door goes up
+lyrics: I can hear him say, "Easy, son"
+lyrics: Every time I turn the cup
+[section outro]
+bars: 4

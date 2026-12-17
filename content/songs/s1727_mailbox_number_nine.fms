@@ -1,0 +1,48 @@
+# mailbox number nine: batch B16
+id: s1727_mailbox_number_nine
+title: Mailbox Number Nine
+artist: a008_birdie_and_roy_lyle
+year: 1972
+genre: country
+mood: upbeat, tender
+energy: 3
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: family, small_town, home
+vocal: duet
+source: library
+bpm: 104
+style: easy mid-tempo, early 1970s country duet, dobro, acoustic guitar, close harmony
+seed: 38442
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:46
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: She walks out to the road at noon
+lyrics: Flag is up on number nine
+lyrics: Roy leaves her a note in the box
+lyrics: Signed with a heart and a line
+[section chorus]
+bars: 8
+lyrics: Mailbox number nine, standing tall
+lyrics: Dented but it's mine
+lyrics: Every letter from the road
+lyrics: Brings a smile to this old house
+[section verse2 < verse]
+lyrics: He says I found a dime today
+lyrics: She says I found a bird's nest
+lyrics: Little things they send each other
+lyrics: Sometimes the little things are best
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Bills come in, and the bills go out
+lyrics: But love's the only thing worth the route
+[section outro]
+bars: 4

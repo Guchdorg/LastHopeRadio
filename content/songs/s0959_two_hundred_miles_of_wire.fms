@@ -1,0 +1,44 @@
+# two hundred miles of wire: batch AA
+id: s0959_two_hundred_miles_of_wire
+title: Two Hundred Miles of Wire
+artist: a172_teddy_larkin
+year: 1991
+genre: soft_rock
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: clear
+season: winter
+phase: any
+themes: love, night, road
+vocal: m
+bpm: 80
+style: late-80s soft rock ballad, soft electric piano, saxophone, quiet drum machine, earnest
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82383
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Payphone buzzing in the hall
+lyrics: Quarters stacked up on the wall
+lyrics: I can hear your voice on the line
+lyrics: Somehow it feels like it's mine
+[section chorus]
+bars: 8
+lyrics: Two hundred miles of wire, two hundred miles of wire
+lyrics: I can feel you through the fire
+lyrics: Whisper low, the night is long
+lyrics: Two hundred miles of wire
+[section verse2 < verse]
+lyrics: Long distance rates are after ten
+lyrics: I'll call you tomorrow, then again
+lyrics: Say goodnight and I'll say it too
+lyrics: Till the line goes click, I'm with you
+[section solo]
+bars: 12
+[section outro]
+bars: 4

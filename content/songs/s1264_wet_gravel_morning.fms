@@ -1,0 +1,30 @@
+# wet gravel morning: batch B04
+id: s1264_wet_gravel_morning
+title: Wet Gravel Morning
+artist: a207_reuben_ashcroft
+year: 1985
+genre: instrumental
+mood: peaceful, tender
+energy: 1
+tod: morning
+weather: rain
+season: spring
+phase: any
+themes: nature, rain, home
+vocal: none
+source: library
+bpm: 72
+style: instrumental fingerstyle acoustic guitar, light pedal steel, soft upright bass, warm studio ambience, slow rainy-morning feel, 1980s
+seed: 78546
+form: intro theme theme2 bridge theme outro
+# est 3:07
+
+[section intro]
+bars: 4
+[section theme]
+bars: 12
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 8

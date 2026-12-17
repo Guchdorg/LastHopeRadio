@@ -1,0 +1,44 @@
+# borrowed bicycle: batch V
+id: s0770_borrowed_bicycle
+title: Borrowed Bicycle
+artist: a090_nora_pike
+year: 1991
+genre: alt_rock
+mood: hopeful, wry
+energy: 2
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: freedom, small_town
+vocal: f
+bpm: 96
+style: lo-fi alternative, distorted guitar, minimal drums, raw cracked female vocal, early 1990s, loose and sunny
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82194
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Took my neighbor's bike when he wasn't looking
+lyrics: Just to ride around, and see what's cooking
+lyrics: Chain's a little loose, and the seat's too high
+lyrics: I'm wobbling like a kite in the open sky
+[section chorus]
+bars: 8
+lyrics: Borrowed bicycle, take me far
+lyrics: Borrowed bicycle, under the star
+lyrics: I'll bring it back before it's dark
+lyrics: Borrowed bicycle, in the park
+[section verse2 < verse]
+lyrics: Down by the creek, I let the handlebars go
+lyrics: Sun on my shoulders and the grass below
+lyrics: Nobody knows where I've gone to ride
+lyrics: Borrowed bicycle, with the wind inside
+[section solo]
+bars: 24
+[section outro]
+bars: 4

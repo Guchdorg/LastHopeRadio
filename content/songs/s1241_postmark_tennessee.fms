@@ -1,0 +1,48 @@
+# postmark tennessee: batch B04
+id: s1241_postmark_tennessee
+title: Postmark Tennessee
+artist: a174_rowan_pell
+year: 1972
+genre: folk
+mood: hopeful, tender
+energy: 2
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: road, love, memory
+vocal: m
+source: library
+bpm: 96
+style: 1970s folk revival, fingerpicked acoustic guitar, harmonica, earnest male vocal, coffeehouse warmth, gentle walking tempo
+seed: 14419
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mailbox flag was up at half past ten
+lyrics: Found a letter in your curly pen
+lyrics: Postmark Tennessee, a stamp gone crooked
+lyrics: Smelling like pine smoke, folded and hooked
+[section chorus]
+bars: 12
+lyrics: Postmark Tennessee, say I'm coming
+lyrics: Postmark Tennessee, I hear you humming
+lyrics: Every line is a mile I haven't driven
+lyrics: Every word is a door left open
+[section verse2 < verse]
+lyrics: You wrote about a creek behind the barn
+lyrics: And a dog who's learned to wear a charm
+lyrics: I read it twice on the porch step cold
+lyrics: Then I packed a bag for the road
+[section bridge]
+bars: 8
+lyrics: I'll leave the dishes where they lie
+lyrics: I'll leave the hat and the hurry
+lyrics: I'll follow every little sign
+lyrics: Until your gate is in my eye
+[section outro]
+bars: 8

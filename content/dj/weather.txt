@@ -1,0 +1,132 @@
+# Last Hope Radio: weather (pilot / style reference)
+@weather_fog_01
+#: category=weather weather=fog
+Weather report, the Milo way.
+I looked out the window and I can't see the mailbox.
+That's fog. Thick fog.
+You can't see them, and they can't see you.
+That works both ways, so walk slow and listen hard.
+
+@weather_cold_01
+#: category=weather weather=cold,snow
+It is cold. Like, really cold.
+I'm wearing two sweaters and a blanket like a cape.
+Layers, everybody. Hats and gloves.
+And keep your feet dry. Wet socks will ruin your whole week.
+
+@weather_clear_01
+#: category=weather weather=clear days=3-
+Last Hope Radio weather department reporting.
+That's me, looking out a window.
+Sky's clear, not a cloud for miles.
+Good day for getting things done, quietly.
+Tonight there should be stars. I'll tell you if I see any.
+
+@weather_clear_02
+#: category=weather weather=clear tod=morning,day
+Weather check. It's clear and bright out there.
+No clouds, light breeze, a perfect picture of a day.
+It almost feels rude, honestly.
+Like the world forgot to change the script.
+Anyway, nice weather.
+Just remember sound carries on still days.
+
+@weather_rain_01
+#: category=weather weather=rain
+Weather report. It's raining.
+It's steady, it's gray, and it's not letting up.
+Good for the rain barrels, bad for the mood.
+Keep your feet dry and your spirits dry-ish.
+It's a good day to listen to the radio.
+
+@weather_rain_02
+#: category=weather weather=rain
+Update from the weather window. Still raining.
+The gutter is full and the parking lot looks like a lake.
+Rain covers a lot of noise, which is a small silver lining.
+Go slow if you must go out.
+Wet roads are slippery for you and for everyone else.
+
+@weather_storm_01
+#: category=weather weather=storm
+Weather alert, from the staff of one.
+It's a storm.
+A real one, with thunder and wind and everything.
+Stay away from windows. Stay away from tall trees.
+Stay in the middle of the house if you can.
+I'll keep the music going as long as the power holds.
+
+@weather_storm_02
+#: category=weather weather=storm
+The sky just cracked open out there.
+I counted two seconds between the flash and the boom.
+That's close. Too close for comfort.
+Unplug what you can. Sit tight.
+Storms always end, even if it doesn't feel like it.
+
+@weather_fog_02
+#: category=weather weather=fog
+Fog report. It's thick, it's low, and it's everywhere.
+I can see maybe the length of a car.
+Sound feels different in fog, softer and closer.
+So if you hear something, assume it's nearer than it seems.
+Stay put, if you can. It'll lift by noon. Probably.
+
+@weather_fog_03
+#: category=weather weather=fog tod=night,evening
+Fog is rolling in again.
+It's pale and cold, and it swallows the lights.
+Fellow indoor enthusiasts, this is a good night to stay in.
+The outside world has gone soft and blurry.
+Let it be blurry. We'll be warm in here.
+
+@weather_snow_01
+#: category=weather weather=snow
+Weather report. It's snowing.
+Big, slow flakes,
+coming down like they have all the time in the world.
+It's beautiful, I'll admit.
+But footprints in snow tell a story to anyone who wants to
+read them.
+So think before you walk, and keep your boots dry.
+
+@weather_snow_02
+#: category=weather weather=snow
+It snowed overnight, and Irvington looks like a postcard.
+A postcard from a place where nobody lives.
+The cold is real, though. The pipes are talking.
+Wear layers. Hat, gloves, scarf, two pairs of socks.
+Then do it again, because you'll want it.
+
+@weather_hot_01
+#: category=weather weather=hot
+It is hot. Hot in the way that makes the air feel thick.
+The heat is shimmering off the pavement from the roof.
+Drink more water than you think you need.
+Rest in the shade in the afternoon.
+And move slow. Nobody's racing in this.
+
+@weather_hot_02
+#: category=weather weather=hot season=summer
+Weather report. Hot, hot, hot.
+Even the cat is lying flat on the cool floor like a rug.
+The heat makes everyone slower and a little grumpy.
+Do your heavy work early or late.
+Midday, it's you and a glass of water. Take it easy.
+
+@weather_cold_02
+#: category=weather weather=cold
+It's cold today. Not painful yet, but getting there.
+My coffee goes cold before I finish a sentence.
+So, layers.
+Dry clothes, dry feet, something warm in your belly.
+Don't let yourself get chilled and then sit still.
+Move a little. Warm yourself up from the inside.
+
+@weather_cold_03
+#: category=weather weather=cold season=winter
+Cold front. The kind that sneaks in under the door.
+The frost is on the window glass in feathery patterns.
+It's pretty, and it's a warning.
+Get the warm things together before it gets worse.
+Blankets, hats, and a hot drink. That's the whole plan.

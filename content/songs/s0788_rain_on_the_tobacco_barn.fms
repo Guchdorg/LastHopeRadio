@@ -1,0 +1,44 @@
+# rain on the tobacco barn: batch W
+id: s0788_rain_on_the_tobacco_barn
+title: Rain on the Tobacco Barn
+artist: a019_nell_bramlett
+year: 1991
+genre: country
+mood: tender, peaceful
+energy: 1
+tod: evening
+weather: rain
+season: summer
+phase: any
+themes: rain, work, home
+vocal: f
+bpm: 80
+style: neo-traditional country, fiddle, acoustic guitar, steel guitar, bright earnest female vocal, slow and soft, early 1990s, gentle and warm
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82212
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hung the leaves in the barn today
+lyrics: Rows of gold on the rafters lay
+lyrics: Dad rolled the doors against the sky
+lyrics: And the first big drops came rolling by
+[section chorus]
+bars: 8
+lyrics: Rain on the tobacco barn
+lyrics: Soft as a song and slow as a yarn
+lyrics: We sit inside where it's warm and dry
+lyrics: Listening to the summer cry
+[section verse2 < verse]
+lyrics: Mama brings us tea in a jar
+lyrics: Granddad hums an old guitar
+lyrics: The smell of the leaf and the smell of rain
+lyrics: I'll carry that scent down any lane
+[section solo]
+bars: 12
+[section outro]
+bars: 4

@@ -1,0 +1,48 @@
+# autoharp inheritance: batch B09
+id: s1452_autoharp_inheritance
+title: Autoharp Inheritance
+artist: a065_opal_farnsworth
+year: 1963
+genre: folk
+mood: tender, melancholy
+energy: 1
+tod: evening
+weather: any
+season: winter
+phase: any
+themes: family, memory, home
+vocal: f
+source: library
+bpm: 68
+style: traditional ballad, solo autoharp, plain high female voice, 1960s, very slow and quiet
+seed: 96235
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:03
+
+[section intro]
+bars: 4
+[section verse]
+bars: 4
+lyrics: Grandma willed me a small black box
+lyrics: Strings gone dull with the years
+lyrics: Three missing keys and a bit of wax
+lyrics: And the smell of her cedar tears
+[section chorus]
+bars: 4
+lyrics: Autoharp, autoharp, hold my hand
+lyrics: Show me the song that she knew
+lyrics: Autoharp, autoharp, understand
+lyrics: I'm learning to play it for you
+[section verse2 < verse]
+lyrics: First chord rang like a loose screen door
+lyrics: Second one buzzed like a bee
+lyrics: Third came clean and I stopped to cry
+lyrics: It sounded just like her to me
+[section solo]
+bars: 20
+[section bridge]
+bars: 4
+lyrics: Some things are handed down in boxes
+lyrics: Some things are handed down in hum
+[section outro]
+bars: 4

@@ -1,0 +1,384 @@
+# Days 1-2, Milo the intern (still Hometown 100.4).
+
+@station_id_intern_01
+#: category=station_id days=1-2
+You're listening to Hometown one hundred point four.
+Your, um, hometown station. It says "variety."
+I'm just going to trust the card.
+
+@station_id_intern_02
+#: category=station_id days=1-2
+This is Hometown one hundred point four, Irvington.
+Sorry. I'm reading that off a card.
+But it's a nice card.
+
+@station_id_intern_03
+#: category=station_id days=1-2
+Hometown one hundred point four.
+Playing the hits, and also the, um, not hits.
+Whatever's in the crate, really.
+
+@station_id_intern_04
+#: category=station_id days=1-2
+That's Hometown one hundred point four.
+I'm Milo. I'm the intern.
+Please be patient. I'm learning where everything is.
+
+@station_id_intern_05
+#: category=station_id days=1-2 lead=yes
+Hometown one hundred point four.
+Wait, did I say the name already? I did. Good.
+Okay. Music.
+
+@station_id_intern_06
+#: category=station_id days=1-2
+You're tuned to Hometown one hundred point four.
+There's a slogan on the card, but it's coffee stained.
+So, um. Hometown. That's the slogan.
+
+@station_id_intern_07
+#: category=station_id days=1-2
+One hundred point four, Hometown, Irvington.
+That's the whole station name. I checked it twice.
+
+@station_id_intern_08
+#: category=station_id days=1-2
+Hometown one hundred point four.
+If you're hearing this, hi. Thank you.
+That's, um, all the card says. Thank you is mine.
+
+@greet_intern_morning_01
+#: category=greeting days=1-2 tod=morning
+Good morning. Um. This is Hometown one hundred point four.
+I'm Milo. I'm usually the guy who runs the tapes overnight.
+Hal usually does the morning. He is not here, so I'm doing it.
+I'll try to sound like a person who slept.
+
+@greet_intern_morning_02
+#: category=greeting days=1-2 tod=morning lead=yes
+Morning. It's, um, morning.
+The sun came up behind the water tower. I watched it.
+That's the only part of the show I'm sure about.
+Okay. Let's play something.
+
+@greet_intern_day_01
+#: category=greeting days=1-2 tod=day
+Afternoon, Irvington. This is Milo, at Hometown one hundred point four.
+I found a sandwich in the break room fridge.
+I'm not going to say how old it is.
+I'm going to say it was a good sandwich.
+
+@greet_intern_day_02
+#: category=greeting days=1-2 tod=day
+Hi. Hello. It's the middle of the day.
+There's usually a real host for this part.
+I'm sorry. You got me instead.
+I'll keep the records coming, and I won't talk much.
+
+@greet_intern_evening_01
+#: category=greeting days=1-2 tod=evening
+Evening, folks. Hometown one hundred point four.
+The light is going orange on the parking lot.
+I'm told that's called the golden hour.
+I'm also told I should have a better line than that.
+
+@greet_intern_night_01
+#: category=greeting days=1-2 tod=night
+Hi. It's late. This is Hometown one hundred point four.
+I know this shift. I used to do it with no one listening.
+It's kind of nice that you are.
+Let's keep it quiet.
+
+@signon_intern_01
+#: category=signon days=1-2 tod=morning lead=yes
+Good morning. This is Hometown one hundred point four, on the air.
+Um. We're on the air. I checked the little red light.
+It's red. That's good. Here's some music.
+
+@signon_intern_02
+#: category=signon days=1-2 tod=morning
+Okay. Hometown one hundred point four, signing on.
+I'm Milo Pratt. I don't normally do this part.
+But the person who does isn't here.
+So. Good morning. Let's go.
+
+@signon_intern_03
+#: category=signon days=1-2 tod=morning lead=yes
+Hometown one hundred point four is on the air.
+I'm going to say that again, because I like how it sounds.
+Hometown one hundred point four is on the air.
+Okay. I'm done. Music.
+
+@signoff_intern_01
+#: category=signoff_sleep days=1-2 tod=night
+I have to sleep a little. I'm sorry.
+The automation will play music while I'm out.
+I think I set it right. I set it twice.
+Lock your door. Good night from Hometown one hundred point four.
+
+@signoff_intern_02
+#: category=signoff_sleep days=1-2 tod=night
+I'm going to lie down for a bit.
+The tapes are loaded. The machine has a little light.
+If the light goes out, um, I don't know what that means.
+Good night. Keep it quiet. I'll be back.
+
+@signoff_intern_03
+#: category=signoff_sleep days=1-2 tod=night
+This is the part where I leave the station alone.
+That feels weird. It's never been alone before.
+It's got records, and a very old clock.
+Good night, everybody. Please stay tuned. Please stay safe.
+
+@intro_intern_01
+#: category=intro days=1-2
+Okay, this next one is on the sleeve as a, um, good one.
+That's the whole review. I trust the sleeve.
+
+@intro_intern_02
+#: category=intro days=1-2
+I'm going to read the sleeve, and then play it.
+It says "a real favorite." Okay. Here it is.
+
+@intro_intern_03
+#: category=intro days=1-2
+Sorry, I talked right up to the start of the song.
+I'll try to leave more room next time. Here you go.
+
+@intro_intern_04
+#: category=intro days=1-2
+This one is from the station library.
+It has a sticker that says "do not lose." I haven't.
+
+@intro_intern_05
+#: category=intro days=1-2
+Here's a song I picked because the cover is nice.
+It has a barn on it. I like barns.
+
+@intro_intern_06
+#: category=intro days=1-2
+Um, here's another record.
+I held it by the edges, the way they taught us.
+
+@intro_intern_07
+#: category=intro days=1-2
+This next one is for whoever's listening.
+I mean, I hope somebody is. Here's the song.
+
+@intro_intern_08
+#: category=intro days=1-2 match=slow
+I think this is a slow one. I'm going to find out with you.
+
+@intro_intern_09
+#: category=intro days=1-2
+Sorry, I was reading the label upside down.
+It's right side up now. Enjoy.
+
+@intro_intern_10
+#: category=intro days=1-2
+Here's something from the crate by the door.
+I didn't pick it fast. I picked it with care.
+
+@backsell_intern_01
+#: category=backsell days=1-2
+That was nice. I didn't touch anything, and it just played.
+That's the best part of this job.
+
+@backsell_intern_02
+#: category=backsell days=1-2
+That was a good one. I think. I liked it.
+I'm not the expert. I'm the intern.
+
+@backsell_intern_03
+#: category=backsell days=1-2
+Hope I got the start of that right. I think I did.
+Nobody yelled, so that's a yes.
+
+@backsell_intern_04
+#: category=backsell days=1-2
+That one is on the card as a classic.
+I'm not going to argue with the card.
+
+@backsell_intern_05
+#: category=backsell days=1-2
+That was a pretty song. I'd say more.
+But the next record is already staring at me.
+
+@backsell_intern_06
+#: category=backsell days=1-2
+Okay. That was the last one. Or the one before it.
+I lost count. Sorry. It was good.
+
+@tip_intern_01
+#: category=tip days=1-2
+I found a binder in the station manager's, um, in the hallway.
+It says "emergency procedures." I'm going to read the first page.
+It says stay inside. Lock your doors. Stay away from windows.
+So. That. Please do that.
+
+@tip_intern_02
+#: category=tip days=1-2
+The binder has a yellow sheet. It's from the county.
+I'm reading it as written. "Keep noise to a minimum."
+That one is easy for me. I've been very quiet.
+Except for, you know, the radio. Sorry.
+
+@tip_intern_03
+#: category=tip days=1-2
+This sheet says to fill your bathtub with water now.
+I did that this morning. I felt silly.
+Now I feel smart. That's a nice change.
+Fill the tub, folks, and fill any big pots.
+
+@tip_intern_04
+#: category=tip days=1-2
+The binder says to boil water for at least one full minute.
+A rolling boil. Not just the little bubbles.
+I wrote that on my hand. I'm telling you so I remember.
+One full minute.
+
+@tip_intern_05
+#: category=tip days=1-2
+It says here, "keep curtains drawn, and lights low at night."
+Um. That seems smart. I closed mine.
+It's very dim in here now. It's cozy, kind of.
+Close your curtains, okay?
+
+@tip_intern_06
+#: category=tip days=1-2
+Page four of the binder says, "do not go outside to investigate noises."
+Whoever wrote that never worked a night shift.
+But I'll follow it. Please follow it, too.
+Whatever it is, it'll still be there in the morning.
+
+@weather_intern_01
+#: category=weather days=1-2
+Okay. Here's the weather. The script says, "sunny and warm, a high of eighty-nine."
+Wait. That's dated last Tuesday.
+So that's not the weather. That's a memory.
+Let me look out the window instead.
+
+@weather_intern_02
+#: category=weather days=1-2 weather=clear,hot
+I'm looking at the sky through the window.
+It's blue. It's a big, clear blue, and no clouds.
+That's my forecast. Blue.
+I'll update you if it changes.
+
+@weather_intern_03
+#: category=weather days=1-2 weather=rain
+The weather script is no help, so I opened the window a crack.
+It's raining. I can hear it on the roof.
+That's today's forecast, folks. Rain.
+Keep your buckets out, and stay dry.
+
+@weather_intern_04
+#: category=weather days=1-2
+There's a weather machine in the corner that prints a report.
+It's printing the same page over and over.
+I turned it off. It was making me nervous.
+I'll stick to the window.
+
+@banter_intern_01
+#: category=banter days=1-2 lead=yes
+Sorry about the dead air a minute ago.
+I was looking for the fader that says "music."
+It turns out there are three that say "music."
+I picked one. Here we are.
+
+@banter_intern_02
+#: category=banter days=1-2
+There's a machine here that plays little tape cartridges.
+They call them carts. I know how they work.
+I just don't know which one I'm holding.
+This one says "Dairy Day." It's a no from me.
+
+@banter_intern_03
+#: category=banter days=1-2
+There's a door down the hall with the station manager's name on it.
+I'm not going to open it. I've decided.
+I'm just going to leave it shut and say hi when I walk by.
+Hi. Okay. Moving on.
+
+@banter_intern_04
+#: category=banter days=1-2 tod=morning
+I found the coffee. It was in the cabinet over the sink.
+It's in a can older than me, I think.
+I made it anyway. It tastes like a penny.
+But it's hot, and it's a thing to do with my hands.
+
+@banter_intern_05
+#: category=banter days=1-2
+Fun fact. I've been on the air live exactly twice.
+Both times, it was a lost dog.
+One of them was a beagle. We found him.
+I'm telling you this so you'll adjust your expectations.
+
+@banter_intern_06
+#: category=banter days=1-2
+I thought about turning the transmitter off, honestly.
+Just going home and sitting somewhere quiet.
+But somebody might be tuned in. Somebody might need a voice.
+So I'm going to stay on. Is that okay? I'm staying on.
+
+@banter_intern_07
+#: category=banter days=1-2 tod=night
+It's very still in the building tonight.
+A few of the people who work here aren't around anymore.
+I saw enough from the window. I'm not going to talk about it.
+I'm just going to say I'm here, and the music is on.
+
+@banter_intern_08
+#: category=banter days=1-2
+Sorry, I said "um" a lot just now.
+Somebody left a note by the board that says "don't say um."
+It's good advice. It's hard advice.
+Okay. Um. I'll work on it.
+
+@banter_intern_09
+#: category=banter days=1-2
+I just realized the microphone has a little foam hat on it.
+It's called a windscreen. I thought it was a sock.
+I've been talking to a sock this whole time.
+That explains a lot about how I sound.
+
+@banter_intern_10
+#: category=banter days=1-2 tod=evening,night
+There's a stack of letters from listeners on the desk.
+Mostly requests. A lady wants something by a man named Gene.
+I don't have the record, ma'am. I'm sorry.
+But I read your letter. I wanted you to know somebody did.
+
+@break_out_intern_01
+#: category=break_out days=1-2
+I'm going to step away for a minute.
+I need to check on the, um, the big machine out back.
+Here's some music. Don't go anywhere. I'll be right back.
+
+@break_out_intern_02
+#: category=break_out days=1-2
+I've got to find the bathroom key. Sorry.
+It's on a big green paddle. Somebody hid it.
+Please enjoy this record without me.
+
+@break_back_intern_01
+#: category=break_back days=1-2
+I'm back. Did I miss anything? Did the song end okay?
+I ran the whole way. Well, I walked fast.
+
+@break_back_intern_02
+#: category=break_back days=1-2
+Okay, I'm here. I'm back at the microphone.
+It was a very long walk down the hall. Anyway. Hi.
+
+@automation_intern_01
+#: category=automation_id days=1-2
+This is Hometown one hundred point four.
+I'm asleep right now, I think. I recorded this to say so.
+The music is automatic. Please don't worry about me.
+
+@automation_intern_02
+#: category=automation_id days=1-2
+Hometown one hundred point four, Irvington.
+This is a recording. I made it so there'd be a voice.
+The real me will be back soon. Sorry about the echo.

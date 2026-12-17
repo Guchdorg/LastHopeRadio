@@ -1,0 +1,54 @@
+# gym floor confetti: batch C song
+id: s0096_gym_floor_confetti
+title: Gym Floor Confetti
+artist: a076_pastel_riot
+year: 1988
+genre: pop80s
+mood: upbeat, wry
+energy: 5
+tod: evening
+weather: any
+season: any
+phase: any
+themes: friends, small_town, memory
+vocal: group
+source: library
+bpm: 136
+style: quirky synth-pop, chirpy keyboards, bouncy drum machine, jangly guitar, mixed group vocals with shouted gang chorus, 1988 school-dance energy
+seed: 9601
+form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
+# est 2:49
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Crepe paper hangs from the basketball hoop
+lyrics: the chaperone's checking his watch
+lyrics: the punch bowl's got a tiny leak
+lyrics: and the DJ's playing the same notch
+[section pre]
+bars: 4
+lyrics: Somebody's tie is on the floor
+[section chorus]
+bars: 8
+lyrics: Gym floor confetti, everybody's here
+lyrics: gym floor confetti, nothing much to fear
+lyrics: shoes in the corner, hands in the air
+lyrics: gym floor confetti, I'll find you there
+[section verse2]
+bars: 8
+lyrics: Bobby's in a rented suit
+lyrics: Kate is in green satin
+lyrics: the principal is dancing now
+lyrics: which is really not what's happening
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: When the lights come on and the music stops
+lyrics: we'll sweep it all away
+lyrics: but I'll remember glitter in your hair
+lyrics: for a long long day
+[section outro]
+bars: 8

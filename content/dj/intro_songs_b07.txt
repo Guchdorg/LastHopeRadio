@@ -1,0 +1,254 @@
+# Last Hope Radio: song intros, batch B07
+
+@intro_s1353_01
+#: category=intro for_song=s1353_casserole_number_nine
+Buck Tolliver and Casserole Number Nine.
+I have eaten a casserole like this once.
+I'm told I recovered nicely.
+
+@intro_s1354_01
+#: category=intro for_song=s1354_hay_barn_hymn
+Orville Cantrell, with Hay Barn Hymn.
+Slow strings and a choir and a swallow, probably.
+I wish my roof had acoustics like that.
+
+@intro_s1355_01
+#: category=intro for_song=s1355_laundromat_light
+Bobbi Sue Hargis, with Laundromat Light.
+Honestly, a laundromat at two a.m. is a small community.
+I would trust everyone there with my socks.
+
+@intro_s1356_01
+#: category=intro for_song=s1356_mule_skinner_s_daughter
+The Calloway Sisters, with Mule Skinner's Daughter.
+Three part harmony and a very stubborn heroine.
+I relate to the mule.
+
+@intro_s1357_01
+#: category=intro for_song=s1357_paper_boy_blues_for_mister_lyle
+Ora Mae Kincaid, singing Paper Boy Blues for Mister Lyle.
+It's a long title.
+It's also a very short sad story, which is the best kind.
+
+@intro_s1358_01
+#: category=intro for_song=s1358_dry_creek_dance
+Bobbi Sue Hargis and Dry Creek Dance.
+If you have borrowed boots, this is your song.
+Mine are two sizes too big, and I'm in love with them.
+
+@intro_s1359_01
+#: category=intro for_song=s1359_brass_hands_on_a_cold_door
+Brass Knuckle Choir, with Brass Hands on a Cold Door.
+This one has the volume dial turned on purpose.
+Please check your ceiling tiles.
+
+@intro_s1360_01
+#: category=intro for_song=s1360_saltwater_in_kentucky
+Burnt Orange Sky, with Saltwater in Kentucky.
+I've got a shell too.
+It says nothing, which, frankly, is also soothing.
+
+@intro_s1361_01
+#: category=intro for_song=s1361_hot_pursuit_of_nothing
+The Marty Kovac Band, with Hot Pursuit of Nothing.
+That is a goal I can work toward.
+I have already achieved the nothing part.
+
+@intro_s1362_01
+#: category=intro for_song=s1362_bottom_of_the_quarry
+Johnny Vandergriff, with Bottom of the Quarry.
+Do not swim in quarries, children.
+I did, once, and I would like to formally apologize to my mother.
+
+@intro_s1363_01
+#: category=intro for_song=s1363_the_purple_elevator
+Velvet Hammer Union, with The Purple Elevator.
+I have no notes.
+I have only questions, and the first is about the cat.
+
+@intro_s1364_01
+#: category=intro for_song=s1364_rust_belt_valentine
+Rust County Line, with Rust Belt Valentine.
+They put a heart on the dashboard.
+That's about as romantic as a Kentucky man gets, and I mean it kindly.
+
+@intro_s1365_01
+#: category=intro for_song=s1365_tin_roof_in_july
+Ada and Silas Burkett, with Tin Roof in July.
+You can almost hear it ticking.
+I'd trade a lot for a lemonade right now.
+
+@intro_s1366_01
+#: category=intro for_song=s1366_wool_socks_and_weather_reports
+Ada and Silas Burkett, singing Wool Socks and Weather Reports.
+Marriage advice from the farm report.
+I take notes.
+
+@intro_s1367_01
+#: category=intro for_song=s1367_ledger_book_lullaby
+Fern Hollis, with Ledger Book Lullaby.
+It's very quiet, so lean in.
+I'm told this is the best way to hear anything.
+
+@intro_s1368_01
+#: category=intro for_song=s1368_the_bus_station_chapel
+Fern Hollis, singing The Bus Station Chapel.
+I've never actually been in one.
+I'd like to think there's coffee.
+
+@intro_s1369_01
+#: category=intro for_song=s1369_two_seats_left_on_the_late_train
+Teddy Larkin, with Two Seats Left on the Late Train.
+I have never held a seat for anyone successfully.
+But I'd like to.
+
+@intro_s1370_01
+#: category=intro for_song=s1370_counting_boxcars_at_dusk
+Teddy Larkin, with Counting Boxcars at Dusk.
+I've counted boxcars.
+I lost track at about sixty, and I'm not ashamed.
+
+@intro_s1371_01
+#: category=intro for_song=s1371_garden_gate_left_open
+Dorian and June Wyatt, with Garden Gate Left Open.
+This is a song for people who forget to latch things.
+That's me.
+That's all of us.
+
+@intro_s1372_01
+#: category=intro for_song=s1372_paper_umbrella_weather
+Neal Everett, singing Paper Umbrella Weather.
+The umbrella in the title is paper, which tells you everything about the plan.
+Respect.
+
+@intro_s1373_01
+#: category=intro for_song=s1373_midnight_at_the_tanning_salon
+Moxie Rae, with Midnight at the Tanning Salon.
+I'm not sure what this song is about.
+I'm also not sure I need to be.
+
+@intro_s1374_01
+#: category=intro for_song=s1374_balloon_animals_of_ohio
+Moxie Rae, with Balloon Animals of Ohio.
+Balloon animals are an underrated art form.
+I once asked for a giraffe and received a sword.
+
+@intro_s1375_01
+#: category=intro for_song=s1375_glitter_and_gasoline
+Tavia Sterling, with Glitter and Gasoline.
+It's loud, it's shiny, and it's flammable in the best sense.
+Stand back from the speaker.
+
+@intro_s1376_01
+#: category=intro for_song=s1376_static_on_the_dial_of_my_heart
+Paper Hymnal, with Static on the Dial of My Heart.
+I know exactly what this is about.
+I have a radio and an unresolved emotional life.
+
+@intro_s1377_01
+#: category=intro for_song=s1377_bruise_colored_sunrise
+Jade Sorenson, with Bruise-Colored Sunrise.
+It's a good title.
+It's also a good description of how I look in the morning.
+
+@intro_s1378_01
+#: category=intro for_song=s1378_garage_sale_saint
+Gravel Saint, with Garage Sale Saint.
+This one is a little angry about furniture.
+I understand, because I've priced a lamp.
+
+@intro_s1379_01
+#: category=intro for_song=s1379_night_shift_doesn_t_have_a_name
+Last Call Mercantile, with Night Shift Doesn't Have a Name.
+I've done a night shift.
+It involved a lot of cereal and one very specific chair.
+
+@intro_s1380_01
+#: category=intro for_song=s1380_pay_phone_on_quarry_road
+Last Call Mercantile, with Pay Phone on Quarry Road.
+There's a certain kind of person who remembers a pay phone number.
+I am that person, and I am sorry.
+
+@intro_s1381_01
+#: category=intro for_song=s1381_seventeen_miles_of_tasseled_corn
+Tess McBride, with Seventeen Miles of Tasseled Corn.
+I've driven a stretch like that.
+I thought the corn was following me.
+
+@intro_s1382_01
+#: category=intro for_song=s1382_slow_mule_at_the_washout
+Pearl Ann Sutter, with Slow Mule at the Washout.
+There's a lot of wisdom in that mule.
+I'd like to be that stubborn about something.
+
+@intro_s1383_01
+#: category=intro for_song=s1383_rooster_alarm_clock_boogie
+The Delta Salt Kings, with Rooster Alarm Clock Boogie.
+I have no rooster.
+I have a smoke detector with strong opinions.
+
+@intro_s1384_01
+#: category=intro for_song=s1384_sixty_cents_a_bushel
+Opal and Wiley Strunk, with Sixty Cents a Bushel.
+That is a very fast song about a very slow job.
+I admire the contrast.
+
+@intro_s1385_01
+#: category=intro for_song=s1385_whippoorwill_on_the_fence_rail
+Opal and Wiley Strunk, with Whippoorwill on the Fence Rail.
+Close harmony and a bird in a cedar tree.
+This is how you spend an evening, if you can.
+
+@intro_s1386_01
+#: category=intro for_song=s1386_barn_dance_breakdown_at_midnight
+The Slate Creek Boys, with Barn Dance Breakdown at Midnight.
+Hold your coffee for this one.
+It's about to move.
+
+@intro_s1387_01
+#: category=intro for_song=s1387_zipper_fashion_show
+Marta Lindqvist, with Zipper Fashion Show.
+A song for people who respect a good closure.
+I zip my coat all the way up and I feel powerful.
+
+@intro_s1388_01
+#: category=intro for_song=s1388_sweet_potato_pie_philosophy
+Clarence Dupree, with Sweet Potato Pie Philosophy.
+I've found that the best philosophy is edible.
+This is a hard one to argue with.
+
+@intro_s1389_01
+#: category=intro for_song=s1389_elevator_music_for_two
+Walter and Ruthie Gaines, with Elevator Music for Two.
+They're talking to each other in a song.
+I've done that in an elevator, but with less success.
+
+@intro_s1390_01
+#: category=intro for_song=s1390_moonlit_cornflakes
+Denny Z, with Moonlit Cornflakes.
+There's no singing here, and no cereal, to be fair.
+Just a saxophone and a very long note.
+
+@intro_s1391_01
+#: category=intro for_song=s1391_weekend_sailboat_memo
+Denny Z, with Weekend Sailboat Memo.
+This is a saxophone song for people who own boats, or wish they did.
+I own an inflatable raft, so it's close.
+
+@intro_s1392_01
+#: category=intro for_song=s1392_cufflinks_in_a_coat_pocket
+Mavis Dupont, with Cufflinks in a Coat Pocket.
+Smoky, quiet, and a little sad.
+It's the best sort of lounge song, and I don't know why.
+
+@intro_s1393_01
+#: category=intro for_song=s1393_wash_day_jubilee
+Sister Lorraine Tibbs, with Wash Day Jubilee.
+Laundry as a spiritual practice.
+I'm in, and my socks agree.
+
+@intro_s1394_01
+#: category=intro for_song=s1394_dumpster_behind_the_record_store
+Tru Element, with Dumpster Behind the Record Store.
+This is crate digging with a very bold approach.
+I admire the commitment and not the smell.

@@ -1,0 +1,50 @@
+# paper moon parade: batch B03
+id: s1196_paper_moon_parade
+title: Paper Moon Parade
+artist: a164_the_vinyl_wolves
+year: 1968
+genre: classic_rock
+mood: upbeat, wry
+energy: 4
+tod: night
+weather: fog
+season: fall
+phase: any
+themes: freedom, night, humor
+vocal: group
+bpm: 126
+style: 1960s garage psych rock, fuzz guitar, farfisa organ, tambourine, snarling male vocal, swirling reverb, stomping beat
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:55
+source: library
+seed: 90288
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Paper moon in the window of the five-and-dime
+lyrics: We marched right in with our pockets full of lint
+lyrics: Cardboard crown and a plastic sword
+lyrics: Whole town's asleep, we're the ones who sent
+[section chorus]
+bars: 8
+lyrics: Paper moon parade, paper moon parade
+lyrics: Cut it out and wave it high
+lyrics: Paper moon parade, paper moon parade
+lyrics: Wear it on the fog tonight
+[section verse2 < verse]
+lyrics: Streetlight's buzzing like a hive of bees
+lyrics: Cat on the fence is conducting the band
+lyrics: We don't know where the parade's going
+lyrics: But we're sure it's on land
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Round and round the courthouse fountain
+lyrics: Dizzy as a spinning top
+lyrics: Somebody's grandma joined the line
+lyrics: And she won't stop
+[section outro]
+bars: 4

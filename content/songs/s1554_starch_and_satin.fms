@@ -1,0 +1,50 @@
+# starch and satin: batch B11
+id: s1554_starch_and_satin
+title: Starch and Satin
+artist: a219_the_cufflink_syndicate
+year: 1987
+genre: soul_rnb
+mood: upbeat, defiant
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, humor, night
+vocal: group
+bpm: 108
+style: 1980s Minneapolis synth-funk, drum machine, synth stabs, slap bass, swaggering male frontman, group shouts
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:58
+source: library
+seed: 72202
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pressed my collar, shined my shoe
+lyrics: Cologne on like the morning dew
+lyrics: Satin tie in a silver clip
+lyrics: Tonight I'm gonna take a trip
+[section chorus]
+bars: 8
+lyrics: Starch and satin, starch and satin
+lyrics: Walking in like I own the place
+lyrics: Starch and satin, starch and satin
+lyrics: Hit the floor with a smile
+[section verse2 < verse]
+lyrics: Door guy knows me, he waves me in
+lyrics: Mirror ball glitters on my chin
+lyrics: Band's on fire and the bass is deep
+lyrics: Everybody's moving, nobody sleeps
+[section bridge]
+bars: 8
+lyrics: Clap your hands and shout out loud
+lyrics: Everybody's feeling real proud
+lyrics: Starch and satin, keep it tight
+lyrics: We'll dance until the morning light
+[section solo]
+bars: 24
+[section outro]
+bars: 4

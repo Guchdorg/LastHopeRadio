@@ -1,0 +1,44 @@
+# supper on the church lawn: batch AA
+id: s0946_supper_on_the_church_lawn
+title: Supper on the Church Lawn
+artist: a154_the_tater_hill_drifters
+year: 1979
+genre: country
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: friends, small_town, faith
+vocal: group
+bpm: 118
+style: rowdy 1970s country rock, handclaps, twangy telecaster, singalong
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:58
+source: library
+seed: 82370
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Folding tables underneath the oak
+lyrics: Fried chicken platters and a lot of smoke
+lyrics: Miss Edna's pie is cooling on the rail
+lyrics: Every casserole has a tale
+[section chorus]
+bars: 8
+lyrics: Supper on the church lawn, bring a dish and bring a chair
+lyrics: Supper on the church lawn, everybody's welcome there
+lyrics: Sing it loud, pass it down
+lyrics: Best table in the town
+[section verse2 < verse]
+lyrics: Preacher says the blessing extra long
+lyrics: Kids are sneaking cobbler, going strong
+lyrics: Old Hank tunes a guitar by the fence
+lyrics: Nobody's counting, nobody's tense
+[section solo]
+bars: 40
+[section outro]
+bars: 4

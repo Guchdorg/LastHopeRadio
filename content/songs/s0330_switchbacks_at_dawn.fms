@@ -1,0 +1,51 @@
+# switchbacks at dawn: batch L
+# est 3:05 (185s, 68 bars)
+id: s0330_switchbacks_at_dawn
+title: Switchbacks at Dawn
+artist: a043_paul_delacroix
+year: 1979
+genre: soft_rock
+mood: peaceful, hopeful
+energy: 2
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: road, nature, home
+vocal: m
+source: library
+bpm: 88
+style: mellow soft rock, electric piano, soft saxophone, brushed drums, smooth male tenor vocal, easy rolling groove, warm 1970s studio
+seed: 5683
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Down the mountain in the gray before the sun comes through
+lyrics: Every turn a different valley, every bend a different view
+lyrics: Engine ticking, cooling, and the thermos still is warm
+lyrics: And the pines stand quiet, waiting for a storm
+[section chorus]
+bars: 8
+lyrics: Switchbacks at dawn, easy does it, slow
+lyrics: Switchbacks at dawn, and the whole world's below
+lyrics: I've been climbing all my life to see it from up here
+lyrics: Now I'm coming down to find you, and the way is clear
+[section verse2]
+bars: 8
+lyrics: A deer is at the guardrail, and she doesn't seem to mind
+lyrics: I stop to let her cross the road and leave my worries behind
+lyrics: A farmhouse in the hollow with a thread of morning smoke
+lyrics: Somebody's up already, and I wave, though no one spoke
+[section solo]
+bars: 8
+[section verse3]
+bars: 8
+lyrics: Hundred miles to Lexington, but I will take my time
+lyrics: Every turn I take is one more turn that's mine
+lyrics: When the mountain ends, there's a valley, then a town
+lyrics: And somebody who's glad to see me coming down
+[section outro]
+bars: 4

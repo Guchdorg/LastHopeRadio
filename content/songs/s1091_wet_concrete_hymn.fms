@@ -1,0 +1,50 @@
+# wet concrete hymn: batch AF tribute acts
+id: s1091_wet_concrete_hymn
+title: Wet Concrete Hymn
+artist: a224_the_pale_umbrellas
+year: 1981
+genre: alt_rock
+mood: melancholy, tense
+energy: 2
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: rain, night
+vocal: m
+bpm: 104
+style: early 1980s bleak atmospheric post-punk, chorus-drenched guitar, prominent melodic bass, sparse drums, yearning wailing male vocal, 1981
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+source: library
+seed: 7948
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Rain on the bridge
+lyrics: Rain on the line
+lyrics: Footsteps echo
+lyrics: Streetlamp shine
+[section chorus]
+bars: 8
+lyrics: Wet concrete hymn
+lyrics: Sing it to the grey
+lyrics: Wet concrete hymn
+lyrics: Carry me away
+[section verse2 < verse]
+lyrics: Steam on glass
+lyrics: Winter fades
+lyrics: Only rain
+lyrics: Still stays
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Window cold
+lyrics: Trains go by
+lyrics: No one calls
+lyrics: Neither do I
+[section outro]
+bars: 4

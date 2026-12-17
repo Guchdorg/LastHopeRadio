@@ -1,0 +1,51 @@
+# state line two-step: batch L
+# est 3:02 (182s, 88 bars)
+id: s0320_state_line_two_step
+title: State Line Two-Step
+artist: a014_dub_garrison
+year: 1974
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: road, freedom, love
+vocal: m
+source: library
+bpm: 116
+style: Texas-flavored country two-step, shuffle rhythm, fiddle and steel guitar trading licks, warm drawling male vocal, danceable and loose, 1970s dance hall
+seed: 5153
+form: intro verse chorus verse2 chorus solo verse3 chorus solo outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: A sign by the highway where Kentucky says goodbye
+lyrics: It says come back real soon, and I'm thinking I might
+lyrics: Got a girl on the far side and a truck that likes to fly
+lyrics: And a truck that likes to wander on a Saturday night
+[section chorus]
+bars: 8
+lyrics: Cross the state line two-step, one foot here, one foot there
+lyrics: Left foot in the old life, right foot in the air
+lyrics: Cross the state line two-step, back by Monday noon
+lyrics: If the radio holds out and the engine holds a tune
+[section verse2]
+bars: 8
+lyrics: She says the dance hall's open till the last boot's out
+lyrics: I say the band's still tuning and the fiddle's warming up
+lyrics: The pavement hums a rhythm that I'm feeling in my feet
+lyrics: And the tires take the lead, and we're moving to the beat
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: Welcome to the next one, it's the same sky, anyhow
+lyrics: Same old stars and same old moon, a different county seat
+lyrics: And I'm dancing down the center line, I'll show you how
+lyrics: Count it one, two, quick-quick, slow, and never miss a beat
+[section outro]
+bars: 8

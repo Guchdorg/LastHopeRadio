@@ -1,0 +1,50 @@
+# double shift dreams: est 3:06
+id: s0206_double_shift_dreams
+title: Double Shift Dreams
+artist: a072_brent_ashworth
+year: 1990
+genre: pop80s
+mood: wry, hopeful
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, love, night
+vocal: m
+bpm: 108
+style: 1980s synth pop ballad-ish groove, warm analog pads, gated drums, soft synth bass, sleek guitar, earnest male vocal, wistful and driving
+seed: 18423
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+source: library
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Sixteen hours on my feet and I'm fading by the hour
+lyrics: there's a vending machine glowing like a flower
+lyrics: I dream in the break room of a town by the sea
+lyrics: and a girl who says my name like it's easy
+[section chorus]
+bars: 8
+lyrics: Double shift dreams, I'm sleeping on my feet
+lyrics: I can see the sunrise from the loading street
+lyrics: double shift dreams, they carry me through
+lyrics: the work is for the day, but the dreams are for you
+[section verse2]
+bars: 8
+lyrics: There's a clock above the door that I swear is going slow
+lyrics: there's a mop and there's a bucket and a row
+lyrics: of lockers that all look the same
+lyrics: and I whisper to myself your name
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: When the last truck leaves and the bay doors close
+lyrics: I'll walk out in the dawn, and the whole town knows
+lyrics: that a man can work and a man can dream
+lyrics: and a man can be more than he seems
+[section outro]
+bars: 8

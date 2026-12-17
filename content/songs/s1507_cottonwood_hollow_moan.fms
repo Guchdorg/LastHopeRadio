@@ -1,0 +1,48 @@
+# cottonwood hollow moan: batch B10
+id: s1507_cottonwood_hollow_moan
+title: Cottonwood Hollow Moan
+artist: a195_blind_henry_tolbert
+year: 1961
+genre: blues
+mood: melancholy, tense
+energy: 2
+tod: night
+weather: any
+season: summer
+phase: any
+themes: loss, nature, night
+vocal: m
+source: library
+bpm: 76
+style: 1960s acoustic delta blues, slide guitar, stomping foot, gravelly male vocal, crackling field recording feel, slow
+seed: 13256
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Moon come up behind the trees
+lyrics: Cottonwood leaves are shaking
+lyrics: My woman's gone, took the mule
+lyrics: Left me here for breaking
+[section chorus]
+bars: 8
+lyrics: Oh, the cottonwood moan
+lyrics: Lord, the cottonwood moan
+lyrics: Wind is the only friend I've got
+lyrics: Hear that cottonwood moan
+[section verse2 < verse]
+lyrics: Hound dog howls down by the creek
+lyrics: Whippoorwill answers back
+lyrics: I got a bottle and a dime
+lyrics: And a mind that's running black
+[section bridge]
+bars: 8
+lyrics: Some say a bluesman's born that way
+lyrics: Some say he's made by pain
+lyrics: I say a man gets lonesome
+lyrics: Under every kind of rain
+[section outro]
+bars: 4

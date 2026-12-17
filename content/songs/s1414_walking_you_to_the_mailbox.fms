@@ -1,0 +1,50 @@
+# walking you to the mailbox: batch B08
+id: s1414_walking_you_to_the_mailbox
+title: Walking You to the Mailbox
+artist: a171_dorian_and_june_wyatt
+year: 1980
+genre: soft_rock
+mood: upbeat, tender
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: love, home, small_town
+vocal: duet
+source: library
+bpm: 90
+style: easy duet soft rock, acoustic guitar, tasteful strings, brushed drums, sweet male and female harmony, early 1980s, breezy and sweet
+seed: 50505
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:01
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Dew is on the gravel
+lyrics: Slippers on our feet
+lyrics: Hand in hand we wander
+lyrics: Down the quiet street
+[section chorus]
+bars: 8
+lyrics: Walking you to the mailbox
+lyrics: Nothing in it today
+lyrics: Walking you to the mailbox
+lyrics: It's the best part of the day
+[section verse2 < verse]
+lyrics: Birds are loud and cheerful
+lyrics: Neighbor waves his rake
+lyrics: Seventeen years we've been together
+lyrics: Still the walk is worth the ache
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Bills may come and go
+lyrics: Letters may or may not arrive
+lyrics: But this little morning stroll
+lyrics: Keeps the whole thing alive
+[section outro]
+bars: 8

@@ -1,0 +1,57 @@
+# severance handshake: batch O
+# est 2:46
+id: s0483_severance_handshake
+title: Severance Handshake
+artist: a099_steel_town_hearts
+year: 1986
+genre: heartland_rock
+mood: melancholy, defiant
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, family, small_town
+vocal: group
+source: library
+bpm: 104
+seed: 45430
+style: working-class rock, ringing guitars, pounding drums, organ, earnest group vocals, 1980s, steady build, anthemic chorus
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: Thirty-one years on the open hearth floor
+lyrics: Ten weeks of pay and a hand at the door
+lyrics: My boy plays the drums in the garage out back
+lyrics: And I'm standing at the gate with my lunchbox and a sack
+
+[section chorus]
+bars: 8
+lyrics: Shake my hand, shake my hand
+lyrics: It's a small thing to give a man
+lyrics: Ten weeks and a handshake, that's all I get
+lyrics: For all of the sweat and all of the debt
+
+[section verse2]
+bars: 8
+lyrics: Brothers on the corner with their collars turned up
+lyrics: Looking at the mill like a place that went wrong
+lyrics: Nobody's talking, we all know the score
+lyrics: Gonna buy a round and pretend we don't care no more
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: Tomorrow's a long road
+lyrics: Tomorrow's a long road
+lyrics: But we walk it together
+lyrics: Heads up, shoulder to shoulder
+
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# lamp trimmed and burning: batch B10
+id: s1518_lamp_trimmed_and_burning
+title: Lamp Trimmed and Burning
+artist: a211_the_mount_zion_gleaners
+year: 1964
+genre: gospel
+mood: hopeful, upbeat
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: faith, hope
+vocal: group
+source: library
+bpm: 100
+style: 1960s traditional gospel quartet, tight four-part male harmony, upright piano, handclaps, mono church recording, steady and joyful
+seed: 21283
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Keep your lamp trimmed and burning
+lyrics: Keep your shoes laced and tight
+lyrics: The morning's coming over the hill
+lyrics: And it's coming with the light
+[section chorus]
+bars: 8
+lyrics: Lamp trimmed and burning
+lyrics: Hallelujah, hallelujah
+lyrics: Lamp trimmed and burning
+lyrics: Keep it shining bright
+[section verse2 < verse]
+lyrics: Brother, don't you stumble
+lyrics: Sister, don't you fall
+lyrics: The road is long and winding
+lyrics: But the Lord is over all
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: When the night is dark and cold
+lyrics: Don't you lose your way
+lyrics: There's a candle in the window
+lyrics: Waiting for the day
+[section outro]
+bars: 8

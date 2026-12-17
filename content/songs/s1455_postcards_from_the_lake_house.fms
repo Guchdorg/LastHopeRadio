@@ -1,0 +1,48 @@
+# postcards from the lake house: batch B09
+id: s1455_postcards_from_the_lake_house
+title: Postcards from the Lake House
+artist: a049_silver_lake_drive
+year: 1984
+genre: soft_rock
+mood: peaceful, tender
+energy: 2
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: nature, memory, love
+vocal: group
+source: library
+bpm: 92
+style: easy 1980s rock, shimmering electric guitar, synthesizer pad, soft drums, smooth group vocals
+seed: 62470
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:07
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Dock boards warm beneath my feet
+lyrics: Bottle of tea going sweet
+lyrics: Postcards stacked in a wicker chair
+lyrics: Messages from everywhere
+[section chorus]
+bars: 8
+lyrics: Postcards from the lake house
+lyrics: Wish you were here and wish I'd stay
+lyrics: Postcards from the lake house
+lyrics: Time just floats away
+[section verse2 < verse]
+lyrics: Dragonflies on the water lines
+lyrics: Radio plays from a neighbor's boat
+lyrics: Somebody's laughing down the shore
+lyrics: Letting the afternoon float
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Write it down before it fades
+lyrics: Pin it to the sunny day
+[section outro]
+bars: 4

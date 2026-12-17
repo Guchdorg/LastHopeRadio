@@ -1,0 +1,44 @@
+# fiddle case full of letters: batch B12
+id: s1592_fiddle_case_full_of_letters
+title: Fiddle Case Full of Letters
+artist: a122_rocky_branch_express
+year: 1991
+genre: bluegrass
+mood: tender, hopeful
+energy: 3
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: love, memory, family
+vocal: group
+source: library
+bpm: 126
+style: fast newgrass, banjo, mandolin, fiddle, upright bass, energetic group harmonies, early 1990s, driving
+seed: 7188
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:55
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Grandpa's fiddle case sat in the loft
+lyrics: I opened the clasp one night
+lyrics: Under the velvet where the rosin was
+lyrics: Sixty letters tied in twine
+[section chorus]
+bars: 8
+lyrics: Fiddle case full of letters
+lyrics: Hold me closer, hold me better
+lyrics: Every word an old tune played
+lyrics: Fiddle case full of letters
+[section verse2 < verse]
+lyrics: He wrote her from the army camp
+lyrics: She wrote him from the farm
+lyrics: Between the lines there's a waltz
+lyrics: I play it softly now
+[section solo]
+bars: 36
+[section outro]
+bars: 8

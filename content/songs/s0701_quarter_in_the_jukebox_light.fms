@@ -1,0 +1,49 @@
+# quarter in the jukebox light: batch T
+id: s0701_quarter_in_the_jukebox_light
+title: Quarter in the Jukebox Light
+artist: a076_pastel_riot
+year: 1988
+genre: pop80s
+mood: upbeat, tender
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, friends, night
+vocal: group
+bpm: 120
+seed: 70047
+source: library
+style: quirky synth-pop, chirpy keyboards, drum machine, jangly guitar, mixed group vocals, 1988 production, sparkling and sweet
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:56
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Diner on the corner and the night is warm
+lyrics: Checkerboard tiles and a neon storm
+lyrics: You drop in a quarter and you pick a tune
+lyrics: We're dancing at the counter to the light of the moon
+[section chorus]
+bars: 8
+lyrics: Quarter in the jukebox light, shining on your face
+lyrics: Quarter in the jukebox light, we're in this place
+lyrics: One more song and we'll be on our way
+lyrics: Quarter in the jukebox light, let it play
+[section verse2]
+bars: 8
+lyrics: Waitress with a pencil humming harmony
+lyrics: Cook with a spatula keeping the key
+lyrics: Windows in the rain with a pink flamingo glow
+lyrics: We don't need to hurry, we've got nowhere to go
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Spin, spin, the record turns
+lyrics: The little red light just burns and burns
+[section outro]
+bars: 8

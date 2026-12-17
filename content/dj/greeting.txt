@@ -1,0 +1,126 @@
+# Last Hope Radio: greetings (pilot / style reference)
+@greet_day_clear_01
+#: category=greeting tod=day weather=clear,hot
+Afternoon, Knox County. It's bright out there.
+I can see the heat coming off the parking lot from the roof.
+Stay in the shade, drink water, and move slow.
+Nobody wins a race in this weather.
+
+@greet_evening_01
+#: category=greeting tod=evening
+Evening, fellow indoor enthusiasts.
+This is the part of the day I like best.
+The light goes orange, the street goes quiet.
+Curtains closed, candles low. Let's keep each other company.
+
+@greet_night_01
+#: category=greeting tod=night
+If you're hearing this, you're up late too.
+Hi. It's Milo. I can't sleep either.
+Let's put on something soft and keep the volume down.
+
+@greet_morning_clear_01
+#: category=greeting tod=morning weather=clear days=3-
+Good morning, fellow indoor enthusiasts.
+The sky is that pale blue that only shows up early.
+I watched the sun climb over the water tower.
+It's a good one out there. Quiet, too.
+Pour yourself something warm and let's start slow.
+Last Hope Radio, one hundred point four, is open for the day.
+
+@greet_morning_fog_01
+#: category=greeting tod=morning weather=fog
+Morning.
+If you can see anything, you're doing better than me.
+The fog is sitting on Irvington like a wet blanket.
+I can't see the end of the parking lot.
+So this is a stay-in-and-sip-something kind of morning.
+Let's keep the music low and the curtains shut.
+
+@greet_morning_cold_01
+#: category=greeting tod=morning weather=cold,snow
+Morning, everybody. It's Milo.
+My breath is showing up inside the control room.
+That's not a great sign for the heating situation.
+I'm in two sweaters and fingerless gloves.
+It's a very fashionable look. Nobody's here to judge.
+Stay warm out there. Or in there. Wherever you are.
+
+@greet_morning_hot_01
+#: category=greeting tod=morning weather=hot
+Good morning, and it's already hot.
+It's barely past breakfast and the window is warm to the
+touch.
+That's a Kentucky summer for you.
+Drink some water before you do anything else.
+I'll wait. Go on. Then we'll start the show.
+
+@greet_day_rain_01
+#: category=greeting tod=day weather=rain
+Afternoon, Knox County. It's raining again.
+The gutter is making that drip, drip, drip sound.
+I've started to find it relaxing, which worries me a little.
+Pots out, lids off, and stay dry.
+We've got a long gray afternoon,
+and some good records to fill it.
+
+@greet_day_storm_01
+#: category=greeting tod=day weather=storm
+Afternoon, folks. It is not a nice afternoon.
+That's thunder, and it's close enough to rattle the shelves.
+I've got the transmitter on a surge strip and a prayer.
+If the signal goes fuzzy, I'm not gone.
+It's just the weather.
+Stay in. Stay low. We'll ride this one out together.
+
+@greet_day_generic_01
+#: category=greeting tod=day days=3-
+Afternoon, fellow indoor enthusiasts.
+You're tuned to Last Hope Radio, one hundred point four.
+The staff is me and a cat who ignores me.
+The weather department is a window.
+But the records are good, and we're open all day.
+So stay a while.
+
+@greet_evening_rain_01
+#: category=greeting tod=evening weather=rain
+Evening. Listen, you can hear it on the roof.
+That steady rain is my favorite sound right now.
+It covers everything else out there.
+So tonight we can be a little less afraid of the quiet.
+Light a candle, if you've got one, and settle in.
+
+@greet_evening_clear_01
+#: category=greeting tod=evening weather=clear
+Evening, everybody. The sky is doing something nice tonight.
+It's all orange and pink behind the trees.
+I went up and watched it for ten minutes.
+It felt like the old days, almost.
+Close the curtains soon, but take a second to look first.
+
+@greet_night_storm_01
+#: category=greeting tod=night weather=storm lead=yes
+If you're awake, that thunder is not just you.
+It's Milo,
+and I'm sitting in the dark with the transmitter humming.
+Storms are loud, but loud means they can't hear much else.
+So let's all stay quiet and wait it out.
+I've got a soft record cued. Hang on.
+
+@greet_night_fog_01
+#: category=greeting tod=night weather=fog lead=yes
+Hello, night people. It's Milo.
+The fog is so thick the streetlights look like they're
+underwater.
+Not that they're on. I just remember how they looked.
+It's a strange, soft kind of night.
+Let's play something slow and keep the volume down.
+
+@greet_generic_01
+#: category=greeting
+Hello again, fellow indoor enthusiasts.
+It's Milo. I'm still here, and so are you.
+That's a pretty good start to anything.
+Let me find the next record.
+I've got plenty of music and not a lot of anywhere else to
+be.

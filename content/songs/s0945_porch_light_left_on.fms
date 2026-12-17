@@ -1,0 +1,44 @@
+# porch light left on: batch AA
+id: s0945_porch_light_left_on
+title: Porch Light Left On
+artist: a152_hazel_brightwell
+year: 1964
+genre: country
+mood: tender, hopeful
+energy: 2
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: home, love, small_town
+vocal: f
+bpm: 78
+style: slow waltz-time honky-tonk, 1960s, weeping steel, tender
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:04
+source: library
+seed: 82369
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mama never locked the kitchen door
+lyrics: Said a porch light's a promise, nothing more
+lyrics: Moths come round to keep it company
+lyrics: Somebody's always walking home to me
+[section chorus]
+bars: 8
+lyrics: Porch light left on, porch light left on
+lyrics: I'll be there before the night is gone
+lyrics: Set the kettle low and the chair out front
+lyrics: Porch light left on, for you
+[section verse2 < verse]
+lyrics: Old Mister Pruitt sits across the lane
+lyrics: Waves a flashlight when he hears my train
+lyrics: Gravel crunching under tired feet
+lyrics: A lit-up window makes a long road sweet
+[section solo]
+bars: 12
+[section outro]
+bars: 4

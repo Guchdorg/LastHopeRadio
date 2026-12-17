@@ -1,0 +1,44 @@
+# faces on the fridge door: batch X
+id: s0851_faces_on_the_fridge_door
+title: Faces on the Fridge Door
+artist: a087_paper_lanterns_burn
+year: 1989
+genre: alt_rock
+mood: tender, wry
+energy: 2
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: memory, family
+vocal: group
+bpm: 100
+style: jangly alternative rock, chiming guitars, loose drums, mumbled male vocal, melodic bass, jangly alternative rock, chiming guitars, loose drums, mumbled male vocal, melodic bass, late 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82275
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Magnets hold a dozen frames
+lyrics: Birthday cakes and middle names
+lyrics: Uncle Lou in the old canoe
+lyrics: Cousin Jean in a ball gown too
+[section chorus]
+bars: 8
+lyrics: Faces on the fridge door
+lyrics: Smiling in a row
+lyrics: Faces on the fridge door
+lyrics: Some I used to know
+[section verse2 < verse]
+lyrics: Left one corner for a snap
+lyrics: Of the baby in Dad's lap
+lyrics: Grease and fingerprints below
+lyrics: I'd never take them down, you know
+[section solo]
+bars: 28
+[section outro]
+bars: 4

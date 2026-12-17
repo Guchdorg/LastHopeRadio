@@ -1,0 +1,31 @@
+id: s0718_homecoming_waltz
+title: Homecoming Waltz
+artist: a137_harmon_lake_orchestra
+year: 1968
+genre: instrumental
+mood: tender, hopeful
+energy: 2
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: home, family
+vocal: none
+bpm: 90
+meter: 3
+style: easy listening orchestra waltz, lush sweeping strings, warm French horn, harp, gentle piano, romantic and unhurried, 1960s instrumental
+form: intro theme theme2 bridge theme outro
+# est 2:56
+source: library
+seed: 80790
+
+[section intro]
+bars: 8
+[section theme]
+bars: 20
+[section theme2 < theme]
+[section bridge]
+bars: 12
+[section outro]
+bars: 8
+

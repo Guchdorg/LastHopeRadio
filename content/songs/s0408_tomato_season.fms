@@ -1,0 +1,75 @@
+# tomato season: est 3:03
+id: s0408_tomato_season
+title: Tomato Season
+artist: a150_easy_mike_rollins
+year: 1991
+genre: hiphop
+mood: upbeat, wry
+energy: 3
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: nature, small_town, humor
+vocal: m
+source: library
+bpm: 94
+style: laid-back hip hop, jazzy samples, soft drum break, deep bass, relaxed male rap, 1991, boom-bap with a sunny loop, clean and playful, catchy sung hook
+seed: 40839
+form: intro verse hook verse2 hook verse3 hook outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: It's August in the city but the block is looking green
+lyrics: Vacant lot behind the church where I've been working clean
+lyrics: Mister Al brought the rakes and the bags of manure
+lyrics: and the neighborhood showed up like a soldier for the cure
+lyrics: Tomato cages made of coat hangers and wire
+lyrics: little kids with watering cans and a mission to inspire
+lyrics: I got beefsteaks, cherries, Romas by the row
+lyrics: and the whole community is watching how they grow
+lyrics: Miss Dolores brings the basil and she's cooking up the sauce
+lyrics: nobody on this street is acting like a boss
+lyrics: sweaty in the sunshine with a bandana on my head
+lyrics: a salt-and-pepper sandwich is the finest way to be fed
+lyrics: Weeds are in the corner but I'm pulling every one
+lyrics: little green bombs of flavor in the middle of the sun
+lyrics: and the same old lot that was a trash heap yesterday
+lyrics: Is the heart of the block, where all the kids play
+[section verse2 < verse]
+lyrics: Hornworm on the vine, fat and green and slow
+lyrics: Ricky found it, yelled, yo yo yo, look what we got
+lyrics: Put him in a jar like a monster at the zoo
+lyrics: He's the most famous bug on Fourth and Preston, too
+lyrics: Blossom end rot, yeah, you gotta water deep
+lyrics: Little tips from Mister Al are the secrets that we keep
+lyrics: One a day for the neighbors, that's the rule of the lot
+lyrics: And the stand on Saturday is selling what we've got
+lyrics: Seventy-five cents a pound, and a quarter for a smile
+lyrics: Lady with a stroller buys a bag and stays a while
+lyrics: Old man from the corner says it tastes like Tennessee
+lyrics: Says a tomato never lies, it's got honesty
+lyrics: Salt it on the sidewalk, bite it like an apple
+lyrics: Juice runs down your elbow, and the whole block's grinning
+lyrics: Kids line up with quarters, there's a line out to the street
+lyrics: Nothing beats a summer tomato, nothing beats the heat
+[section verse3]
+bars: 8
+lyrics: Frost is on the forecast and the vines are turning black
+lyrics: So we pick the green ones, wrap them, stack them in a sack
+lyrics: Mister Al says wait a week and they'll blush behind the door
+lyrics: next year we'll plant double, and then double it some more
+lyrics: One more for my mother and one more for the lot
+lyrics: wipe it on my shirt and take a bite, it's piping hot
+lyrics: I'm a gardener from the city, and I'm proud to say it plain
+lyrics: see you in the summer when it's tomato time again
+[section hook]
+bars: 8
+lyrics: Tomato season, tomato season
+lyrics: red on the vine and there's no better reason
+lyrics: tomato season, tomato season
+lyrics: grow it with your neighbors and you'll never need a reason
+[section outro]
+bars: 4

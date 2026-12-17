@@ -1,0 +1,50 @@
+# six months, no tears: batch AC
+id: s1040_six_months_no_tears
+title: Six Months, No Tears
+artist: a019_nell_bramlett
+year: 1992
+genre: country
+mood: defiant, upbeat
+energy: 3
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: love, hope
+vocal: f
+bpm: 112
+style: early 1990s neo-traditional country, fiddle, acoustic guitar, steel guitar, bright earnest female vocal, bright mid-tempo neo-traditional country, fiddle, acoustic guitar, steel, earnest female vocal, 1990s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:51
+source: library
+seed: 68280
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I counted the days on the kitchen wall
+lyrics: I thought by now I would've felt it all
+lyrics: But the garden's in and the dog's grown fat
+lyrics: And I haven't missed you, how about that
+[section chorus]
+bars: 8
+lyrics: Six months, no tears
+lyrics: Six months of clear and sunny years
+lyrics: I thought I'd break, I thought I'd fall
+lyrics: Six months, and I'm having a ball
+[section verse2 < verse]
+lyrics: Your sister called to say you're sad
+lyrics: I said that's a shame, and I'm a little glad
+lyrics: I kept the porch and I kept the cat
+lyrics: And I never looked back, and that's that
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: I won't be mean, I won't be cold
+lyrics: I just won't miss what I don't hold
+lyrics: So send your love to someone new
+lyrics: Because I'm done, and I'm through
+[section outro]
+bars: 4

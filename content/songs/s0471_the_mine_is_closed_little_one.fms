@@ -1,0 +1,55 @@
+# the mine is closed, little one: batch O
+# est 2:54
+id: s0471_the_mine_is_closed_little_one
+title: The Mine Is Closed, Little One
+artist: a061_amos_tenney
+year: 1963
+genre: folk
+mood: tender, melancholy
+energy: 1
+tod: night
+weather: any
+season: winter
+phase: any
+themes: family, work, loss
+vocal: m
+source: library
+bpm: 66
+seed: 45418
+meter: 3
+style: early folk ballad, solo acoustic guitar, deep grainy male voice, sparse, 1960s lullaby waltz, slow three-quarter time
+form: intro verse chorus verse2 chorus verse3 chorus chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: Hush now, little darling, hear the wind in the pines
+lyrics: The tipple's gone quiet, and the shift won't be signed
+lyrics: Your daddy's at the table with his hands on his knees
+lyrics: Looking out the window at the empty sky and trees
+
+[section chorus]
+bars: 8
+lyrics: The mine is closed, little one
+lyrics: Sleep till the morning comes
+lyrics: There's always the hills, and there's always the sun
+lyrics: The mine is closed, little one
+
+[section verse2]
+bars: 8
+lyrics: Your granddad coughed his life out in the seam
+lyrics: Daddy took his place when he was just sixteen
+lyrics: Now there's no more whistle and no more coal in the car
+lyrics: But there's bread on the table, and we know who we are
+
+[section verse3]
+bars: 8
+lyrics: Maybe you will go off to where the cities grow
+lyrics: Learn a different trade that your daddy didn't know
+lyrics: But when you hear the creek, and the pine, and the stone
+lyrics: You'll remember where you come from, and you'll be home
+
+[section outro]
+bars: 4

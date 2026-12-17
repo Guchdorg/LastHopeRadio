@@ -1,0 +1,50 @@
+# last coin in the jukebox: batch B03
+id: s1191_last_coin_in_the_jukebox
+title: Last Coin in the Jukebox
+artist: a160_shady_grove_gamblers
+year: 1986
+genre: country
+mood: upbeat, wry
+energy: 5
+tod: night
+weather: any
+season: any
+phase: any
+themes: friends, humor, night
+vocal: group
+bpm: 138
+style: 1980s honky-tonk country rock, boogie piano, twin guitars, driving shuffle, rough group vocals, barroom stomp
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 3:00
+source: library
+seed: 61854
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Last quarter in my pocket and a thirst in my throat
+lyrics: Picked a song for the lonely, picked a song for the broke
+lyrics: Neon says it's closing but the band don't care
+lyrics: One more spin and we'll all be there
+[section chorus]
+bars: 8
+lyrics: Drop a coin in the jukebox, tap your boot
+lyrics: Drop a coin in the jukebox, play the one that's cute
+lyrics: Drop a coin in the jukebox, I'll pay the price
+lyrics: Drop a quarter, play it twice
+[section verse2 < verse]
+lyrics: Waitress swatting flies with a rolled-up bill
+lyrics: Cowboy dancing with a broom, what a thrill
+lyrics: Pool shark's short a stick, he's using the cue
+lyrics: Somebody's mom in the back booth too
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Come on, everybody, holler it back
+lyrics: Every song's a good song till the needle goes crack
+lyrics: Come on, one more, don't let the floor go quiet
+lyrics: Bring it back around, one more tune
+[section outro]
+bars: 4

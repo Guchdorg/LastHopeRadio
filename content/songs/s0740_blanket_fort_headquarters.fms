@@ -1,0 +1,50 @@
+id: s0740_blanket_fort_headquarters
+title: Blanket Fort Headquarters
+artist: a076_pastel_riot
+year: 1988
+genre: pop80s
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: rain
+season: any
+phase: any
+themes: family, humor
+vocal: group
+bpm: 124
+style: quirky synth-pop, chirpy keyboards, drum machine, jangly guitar, playful group vocals with handclaps, late 80s, bouncy and fun
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:58
+source: library
+seed: 81956
+
+[section intro]
+bars: 8
+[section verse]
+bars: 16
+lyrics: Rain on the roof, nothing on the screen
+lyrics: we built a fort out of quilts and chairs
+lyrics: a flashlight, a cracker, and a map
+lyrics: and a sign that says, no big sisters upstairs
+lyrics: pillows on the floor for a throne
+lyrics: we're the kings, and we're not alone
+[section chorus]
+bars: 12
+lyrics: Blanket fort headquarters, we're in charge today
+lyrics: blanket fort headquarters, password's apple pie
+lyrics: no one gets in, but you can sneak your way
+lyrics: blanket fort headquarters, you and I
+[section verse2 < verse]
+lyrics: Pillows for the walls, and a bear on guard
+lyrics: the dog's been promoted, he's a general
+lyrics: Mom knocks on the blanket door
+lyrics: slips us sandwiches and more
+lyrics: she says it's the best fort in the county
+lyrics: we say, we know, now pay the bounty
+[section bridge]
+bars: 8
+lyrics: Rain, rain, stay as long as you please
+lyrics: we've got all we need beneath these sheets
+[section outro]
+bars: 8
+

@@ -1,0 +1,44 @@
+# learner's permit summer: batch B04
+id: s1230_learners_permit_summer
+title: Learner's Permit Summer
+artist: a158_cheyenne_mabry
+year: 1992
+genre: country
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: road, freedom, memory
+vocal: f
+source: library
+bpm: 126
+style: early 1990s new country, bright acoustic strum, crisp electric lead, fiddle fills, powerful female vocal, sunny and driving
+seed: 65207
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:03
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Daddy's hand was gripping the dash
+lyrics: I took the gravel turn too fast
+lyrics: He said, easy now, we got all day
+lyrics: I said, I'm sixteen, I'm on my way
+[section chorus]
+bars: 12
+lyrics: Learner's permit summer, windows down
+lyrics: Ten and two around the whole town
+lyrics: Learner's permit summer, hear me roar
+lyrics: Daddy pressing on a brake that's not there
+[section verse2 < verse]
+lyrics: Stalled it twice at the one stop light
+lyrics: Mrs. Dillard waved, I waved right
+lyrics: Radio loud and the corn waist high
+lyrics: He started laughing, and so did I
+[section solo]
+bars: 32
+[section outro]
+bars: 8

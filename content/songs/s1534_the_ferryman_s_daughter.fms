@@ -1,0 +1,50 @@
+# the ferryman's daughter: batch B11
+id: s1534_the_ferryman_s_daughter
+title: The Ferryman's Daughter
+artist: a065_opal_farnsworth
+year: 1963
+genre: folk
+mood: melancholy, tender
+energy: 1
+tod: evening
+weather: fog
+season: fall
+phase: any
+themes: river, loss, memory
+vocal: f
+bpm: 72
+style: traditional ballad, solo autoharp, plain high female voice, bare and unhurried, early 1960s
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 3:20
+source: library
+seed: 71942
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The ferryman's daughter stood on the shore
+lyrics: Watching the lantern go over once more
+lyrics: River was wide and the fog hung deep
+lyrics: And the boat she wanted did not creep
+[section chorus]
+bars: 8
+lyrics: Row, row, across the brown water
+lyrics: Bring him home to the ferryman's daughter
+lyrics: Row, row, before the day is done
+lyrics: Bring him home to the ferryman's daughter
+[section verse2 < verse]
+lyrics: Seven years the lantern burned bright
+lyrics: She kept it filled through the long night
+lyrics: Every stranger who stepped from the boat
+lyrics: Was never the man in the corduroy coat
+[section bridge]
+bars: 8
+lyrics: Now she's gray and the ferry is still
+lyrics: The landing has rotted below the hill
+lyrics: A lamp in the window is burning yet
+lyrics: For the one who's out there, don't forget
+[section solo]
+bars: 4
+[section outro]
+bars: 4

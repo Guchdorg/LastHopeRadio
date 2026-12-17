@@ -1,0 +1,50 @@
+# strong enough to wait: batch A
+id: s0026_strong_enough_to_wait
+title: Strong Enough to Wait
+artist: a013_marlene_cobb
+year: 1992
+genre: country
+mood: hopeful, defiant
+energy: 4
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: love, hope, home
+vocal: f
+bpm: 92
+seed: 26321
+source: library
+style: polished country pop power ballad, glossy electric guitars, piano, big drums building, powerful female vocal, early 1990s, soaring chorus
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 3:07
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The train goes by at midnight and I'm standing at the gate
+lyrics: the lantern in my hand is swinging gently in the cold
+lyrics: they call me a fool for counting days that won't come back
+lyrics: but I've been waiting longer than I'm old
+[section chorus]
+bars: 8
+lyrics: I'm strong enough to wait, I'm strong enough to stay
+lyrics: I'll keep the porch light burning till you find your way
+lyrics: the road may take you far, but the road will bring you home
+lyrics: I'm strong enough to wait, and I'm not alone
+[section verse2 < verse]
+lyrics: I've set the table twice a day for every day you're gone
+lyrics: I've kept your coat upon its hook and brushed away the dust
+lyrics: I've learned to hear the whistle and not break at the sound
+lyrics: and I've learned that patience is a kind of trust
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: They don't say waiting takes more strength than leaving
+lyrics: you stand there in the doorway and your knees begin to shake
+lyrics: but every sunrise tells me I'm a day closer to you
+lyrics: and I'll never let the hope break
+[section outro]
+bars: 4

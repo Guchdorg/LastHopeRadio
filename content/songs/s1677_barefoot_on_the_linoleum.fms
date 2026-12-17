@@ -1,0 +1,50 @@
+# barefoot on the linoleum: batch B14
+id: s1677_barefoot_on_the_linoleum
+title: Barefoot on the Linoleum
+artist: a223_rory_whitlock
+year: 1990
+genre: soul_rnb
+mood: upbeat, tender
+energy: 3
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: home, love, memory
+vocal: m
+source: library
+bpm: 100
+style: 1990s acoustic funk groove, smooth soulful male vocal, nylon guitar, light percussion, warm bass, easygoing
+seed: 72855
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Kitchen floor is cool and bright
+lyrics: Coffee in the pot
+lyrics: Sunbeam on the yellow tile
+lyrics: And the whole day's on the dot
+[section chorus]
+bars: 8
+lyrics: Barefoot on the linoleum
+lyrics: Dancing with my love
+lyrics: Barefoot on the linoleum
+lyrics: Blessings from above
+[section verse2 < verse]
+lyrics: Radio is on the sill
+lyrics: Toast is turning brown
+lyrics: You twirl me round the table leg
+lyrics: And we slide across the town
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Let the world run late today
+lyrics: We've got all the time
+lyrics: A little rhythm in our toes
+lyrics: And a morning made of rhyme
+[section outro]
+bars: 8

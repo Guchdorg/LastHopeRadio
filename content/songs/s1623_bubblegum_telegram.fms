@@ -1,0 +1,49 @@
+# bubblegum telegram: batch B13
+id: s1623_bubblegum_telegram
+title: Bubblegum Telegram
+artist: a076_pastel_riot
+year: 1989
+genre: pop80s
+mood: upbeat, wry
+energy: 4
+tod: morning
+weather: any
+season: spring
+phase: any
+themes: humor, love, friends
+vocal: group
+source: library
+bpm: 124
+style: late 1980s quirky synth-pop, chirpy keyboards, drum machine, jangly guitar, mixed group vocals, bouncy and cartoonish, bright and sugary
+seed: 41623
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+# est 2:50
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pink balloon and a purple note
+lyrics: Delivered by a bike
+lyrics: Stop, drop, and read it out
+lyrics: You will surely like
+[section chorus]
+bars: 8
+lyrics: Bubblegum telegram
+lyrics: Stuck on the radio
+lyrics: Bubblegum telegram
+lyrics: Pop it and away we go
+[section verse2 < verse]
+lyrics: Sticky fingers, sticky grin
+lyrics: Glitter in the sun
+lyrics: Everybody's chewing
+lyrics: And it's all just fun
+[section solo]
+bars: 24
+[section verse3 < verse]
+lyrics: Stick it to the wall tonight
+lyrics: With a heart-shaped pin
+lyrics: Chew it till the morning light
+lyrics: And never let it thin
+[section outro]
+bars: 4

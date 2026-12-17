@@ -1,0 +1,31 @@
+id: s0634_rain_on_the_lilac_trellis
+title: Rain on the Lilac Trellis
+artist: a132_the_harlan_beaumont_trio
+year: 1961
+genre: jazz_lounge
+mood: peaceful, tender
+energy: 1
+tod: evening, night
+weather: rain
+season: spring
+phase: any
+themes: rain, night
+vocal: none
+source: library
+bpm: 68
+seed: 60010
+meter: 3
+style: cool jazz trio waltz, soft piano, upright bass, brushed drums, relaxed 1960s late-night instrumental, rainy and tender
+form: intro theme solo theme2 outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section theme]
+bars: 20
+[section solo]
+bars: 12
+[section theme2]
+bars: 20
+[section outro]
+bars: 8

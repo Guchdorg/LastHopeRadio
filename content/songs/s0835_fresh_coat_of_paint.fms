@@ -1,0 +1,44 @@
+# fresh coat of paint: batch X
+id: s0835_fresh_coat_of_paint
+title: Fresh Coat of Paint
+artist: a038_rex_halvorsen
+year: 1984
+genre: classic_rock
+mood: hopeful, upbeat
+energy: 4
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: rebuilding, hope
+vocal: m
+bpm: 122
+style: roots rock, rhythmic guitar, piano, solid drums, raspy male vocal, roots rock, rhythmic guitar, rolling piano, solid drums, raspy male vocal, mid 1980s, sunny
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82259
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sold the couch and the dusty chair
+lyrics: Took a ladder and a can of air
+lyrics: Scraped the old walls clean and gray
+lyrics: Told the past it could go away
+[section chorus]
+bars: 8
+lyrics: Fresh coat of paint on the door
+lyrics: I don't live here anymore
+lyrics: Not the man I used to be
+lyrics: Fresh coat, it looks like me
+[section verse2 < verse]
+lyrics: Yellow in the kitchen, blue out back
+lyrics: Painted over every crack
+lyrics: Neighbor said, it's looking fine
+lyrics: I said, I'm working on the sign
+[section solo]
+bars: 44
+[section outro]
+bars: 4

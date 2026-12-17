@@ -1,0 +1,50 @@
+# find the north star: est 2:57 (177s)
+id: s0514_find_the_north_star
+title: Find the North Star
+artist: a057_eli_montrose
+year: 1977
+genre: folk
+mood: hopeful, peaceful
+energy: 2
+tod: night, evening
+weather: clear
+season: any
+phase: any
+themes: night, road, freedom
+vocal: m
+source: library
+bpm: 92
+style: singer-songwriter folk, steel-string guitar, harmonica, light fiddle, honest raspy male vocal, easy walking tempo, 1970s
+seed: 49916
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: My granddad taught me when I was nine years old
+lyrics: Find the Dipper's bowl, and the two stars that point
+lyrics: Draw a line up the sky about five times that span
+lyrics: To the one that never wanders, the steadiest in the land
+[section chorus]
+bars: 8
+lyrics: Find the north star, it's not so far
+lyrics: It's not the brightest, but it's where you are
+lyrics: Everything wheels around it slow
+lyrics: Find the north star, and you'll know where to go
+[section verse2]
+bars: 8
+lyrics: I've been lost on a county road without a map or a sign
+lyrics: I've been lost on a Sunday with the church bells too far
+lyrics: But I looked up and there it was, a small and steady spark
+lyrics: Holding the whole wheel of the sky in the dark
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: Someday I'll teach it to a boy of my own
+lyrics: Hand on his shoulder, the two of us alone
+lyrics: Say, Son, if you're ever far from the town
+lyrics: Find the little one that doesn't turn around
+[section outro]
+bars: 4

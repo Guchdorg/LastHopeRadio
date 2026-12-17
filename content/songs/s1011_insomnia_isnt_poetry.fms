@@ -1,0 +1,50 @@
+# insomnia isn't poetry: batch AB
+id: s1011_insomnia_isnt_poetry
+title: Insomnia Isn't Poetry
+artist: a189_nina_kowalczyk
+year: 1992
+genre: alt_rock
+mood: wry, tense
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, humor
+vocal: f
+bpm: 112
+style: angular alt rock, abrasive guitar, tight drums, snarling female vocal, raw dry recording, angular alt rock, abrasive guitar, tight drums, snarling female vocal, raw dry recording, early 1990s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+source: library
+seed: 82435
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Three a.m., staring at the fan
+lyrics: Counting every crack on the wall
+lyrics: Told myself it's art, it's deep
+lyrics: It's just my brain on a call
+[section chorus]
+bars: 8
+lyrics: Insomnia isn't poetry
+lyrics: It's a lamp and a stack of mail
+lyrics: Insomnia isn't poetry
+lyrics: It's a clock that cannot fail
+[section verse2 < verse]
+lyrics: I tried warm milk, I tried a book
+lyrics: I tried to count to ten thousand
+lyrics: Even the radio's gone quiet
+lyrics: Except the one that doesn't stop
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Maybe I'll write it down
+lyrics: Maybe I'll watch the sun
+lyrics: Maybe I'll never sleep again
+lyrics: Maybe that's the one
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# open road, open window: batch AC
+id: s1042_open_road_open_window
+title: Open Road, Open Window
+artist: a019_nell_bramlett
+year: 1993
+genre: country
+mood: upbeat, hopeful
+energy: 4
+tod: morning, day
+weather: clear
+season: summer
+phase: any
+themes: road, freedom
+vocal: f
+bpm: 134
+style: early 1990s neo-traditional country, fiddle, acoustic guitar, steel guitar, bright earnest female vocal, driving country two-step, bright fiddle, steel, crisp drums, joyful vocal, 1990s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:52
+source: library
+seed: 68294
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Packed a lunch and a map and a hat
+lyrics: Left a note, and that was that
+lyrics: The sun came up on Highway Nine
+lyrics: And I was singing, feeling fine
+[section chorus]
+bars: 8
+lyrics: Open road, open window
+lyrics: Wind in my hair and I'm letting it go
+lyrics: Nobody waiting, nobody to blame
+lyrics: Open road, and I'll find my own name
+[section verse2 < verse]
+lyrics: I stopped for pie in a little town
+lyrics: The waitress said stay, but I said nope, not now
+lyrics: I've got a hundred miles still to ride
+lyrics: And a whole wide world on my side
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Not running from, but running to
+lyrics: A little bit of sky that's blue
+lyrics: I've got a thermos and a song
+lyrics: And the day is long, and I'm strong
+[section outro]
+bars: 4

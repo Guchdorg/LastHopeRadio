@@ -1,0 +1,250 @@
+# Last Hope Radio: song intros, batch B01
+
+@intro_s1101_01
+#: category=intro for_song=s1101_forty_feet_of_tobacco_twine
+Rufus Tackett, with Forty Feet of Tobacco Twine.
+I tried to hang tobacco once. I lasted about eleven minutes.
+Rufus knows how it's done.
+
+@intro_s1102_01
+#: category=intro for_song=s1102_counting_jars_in_the_cellar
+Dale and Wynona Fisk are about to count some jars.
+The song is called Counting Jars in the Cellar.
+Honest question: do I own enough jars? I do not.
+
+@intro_s1103_01
+#: category=intro for_song=s1103_half_a_tank_and_a_plan
+This is Half a Tank and a Plan, from Cheyenne Mabry.
+She only had two singles, so this is half her catalog.
+I've counted. I do love math.
+
+@intro_s1104_01
+#: category=intro for_song=s1104_radiator_hose_romance
+The Shady Grove Gamblers have a love story for us.
+It involves a radiator hose. Please don't ask me how.
+This is Radiator Hose Romance.
+
+@intro_s1105_01
+#: category=intro for_song=s1105_slow_dancing_in_the_feed_store
+A tuxedo would be overdressed for a feed store.
+Lyle Stamper wore one anyway.
+Here is Slow Dancing in the Feed Store.
+
+@intro_s1106_01
+#: category=intro for_song=s1106_seventeen_cents_and_a_stamp
+Hazel Brightwell cut this one in a single take.
+It's called Seventeen Cents and a Stamp.
+I still lick the stamps. Don't tell the other stamps.
+
+@intro_s1107_01
+#: category=intro for_song=s1107_fried_pie_friday
+The Tater Hill Drifters, and a truck stop pie lady.
+This is Fried Pie Friday.
+Fair warning. It will make you hungry. It made me hungry.
+
+@intro_s1108_01
+#: category=intro for_song=s1108_hold_that_last_chord_up
+Dennis Hollister had one big stadium night.
+He turned it into a whole song. Can't blame him.
+Hold That Last Chord Up.
+
+@intro_s1109_01
+#: category=intro for_song=s1109_boogie_in_a_borrowed_shirt
+The Kerosene Saints are fuel for a good time.
+This is Boogie in a Borrowed Shirt.
+I own exactly one good shirt. It's not available.
+
+@intro_s1110_01
+#: category=intro for_song=s1110_quarry_whistle_at_six
+Granite Ridge is what I put on when I need to feel brave.
+This is Quarry Whistle.
+Put your hard hat on. Mine is a colander.
+
+@intro_s1111_01
+#: category=intro for_song=s1111_kudzu_on_the_fenceline
+Black Ash Highway is a road trip without the moving.
+This one's called Kudzu on the Fenceline.
+If you've fought a vine, you know how this ends.
+
+@intro_s1112_01
+#: category=intro for_song=s1112_fuzzbox_summer
+The Vinyl Wolves sound like a basement that learned to howl.
+Fuzzbox Summer. Please turn it down for the neighbors.
+Never mind. Turn it up.
+
+@intro_s1113_01
+#: category=intro for_song=s1113_hammer_and_honey
+Sable Cross could shake a rafter loose.
+This is Hammer and Honey.
+Somebody please hand me a hammer. For safety.
+
+@intro_s1114_01
+#: category=intro for_song=s1114_shuck_the_corn_by_candlelight
+Hattie Combs sang songs that are older than the state.
+This one is Shuck the Corn by Candlelight.
+Please keep your own corn out of the studio.
+
+@intro_s1115_01
+#: category=intro for_song=s1115_the_surveyors_daughter
+Rowan Pell wrote for people who read the liner notes.
+Here's The Surveyor's Daughter.
+I got lost on my own street once. This hits home.
+
+@intro_s1116_01
+#: category=intro for_song=s1116_where_two_waters_meet
+The Two Rivers Ramblers were just getting good.
+This is Where Two Waters Meet.
+I have a map of my own two rivers. It's crayon.
+
+@intro_s1117_01
+#: category=intro for_song=s1117_closet_full_of_coats
+Fern Hollis recorded in a closet. Appropriately.
+This one is Closet Full of Coats.
+Bring a blanket. Maybe two.
+
+@intro_s1118_01
+#: category=intro for_song=s1118_folding_your_shirts
+Aubrey Lane is what an easy afternoon sounds like.
+Folding Your Shirts. I fold mine in thirds. It's a whole thing.
+Here we go.
+
+@intro_s1119_01
+#: category=intro for_song=s1119_lantern_on_the_dock
+Moonlit Pines could make a pothole feel like a boat ride.
+This is Lantern on the Dock.
+I'd like a lake. I'd settle for a puddle.
+
+@intro_s1120_01
+#: category=intro for_song=s1120_crepe_paper_moon
+Carolyn Westbrook sang the songs everyone slow danced to.
+This is Crepe Paper Moon.
+I sat this one out. I sat most of them out.
+
+@intro_s1121_01
+#: category=intro for_song=s1121_cord_around_my_finger
+Nikki Vale is pure glitter and refuses to feel guilty.
+Cord Around My Finger. Do you remember long phone cords?
+Mine reached the bathroom. Don't ask.
+
+@intro_s1122_01
+#: category=intro for_song=s1122_roller_rink_rendezvous
+Chrome Parade is a record you can wear.
+This is Roller Rink Rendezvous.
+I fall a lot at roller rinks. I fall with style.
+
+@intro_s1123_01
+#: category=intro for_song=s1123_seventeen_thirty_two_eleven
+Kyle Brandon had posters on half the bedroom walls.
+This is Seventeen, Thirty-Two, Eleven.
+I can still open my high school locker. Please don't test me.
+
+@intro_s1124_01
+#: category=intro for_song=s1124_ceiling_fan_holiday
+Pleasure Cruise sounds like a vacation I've never taken.
+Ceiling Fan Holiday. My ceiling fan wobbles. It's a rumba.
+Here it is.
+
+@intro_s1125_01
+#: category=intro for_song=s1125_cashier_number_four
+Nina Kowalczyk sounds mad at the whole world.
+Honestly, I get it. This is Cashier Number Four.
+Have your coupons ready.
+
+@intro_s1126_01
+#: category=intro for_song=s1126_mixtape_for_the_wrong_address
+Bourbon Static sounds like a sad kid with great records.
+Mixtape for the Wrong Address. I've made this exact tape.
+Side A and side B.
+
+@intro_s1127_01
+#: category=intro for_song=s1127_basement_show_wet_floor
+Gristmill sounds like a basement show.
+I'm thankful for every one of them.
+This is Basement Show, Wet Floor.
+
+@intro_s1128_01
+#: category=intro for_song=s1128_lily_at_the_laundromat
+Tess McBride writes small stories, sings them like prayers.
+This is Lily at the Laundromat.
+I know Lily. We have the same dryer.
+
+@intro_s1129_01
+#: category=intro for_song=s1129_counting_the_till
+Last Call Mercantile is a band for closing time.
+This is Counting the Till.
+Right on schedule.
+
+@intro_s1130_01
+#: category=intro for_song=s1130_dish_pit_shuffle
+Juke Joint Marrow should only be played loud.
+This is Dish Pit Shuffle.
+I salute every dishwasher everywhere.
+
+@intro_s1131_01
+#: category=intro for_song=s1131_fast_fingers_slow_money
+Lightnin Cleve Harbison plays like his hands are on fire.
+Fast Fingers, Slow Money. Relatable on both counts.
+Hold on.
+
+@intro_s1132_01
+#: category=intro for_song=s1132_heartbreak_wears_good_shoes
+Pearl Ann Sutter proved a heartbreak can have swagger.
+This is Heartbreak Wears Good Shoes.
+Dress up. Do the whole thing.
+
+@intro_s1133_01
+#: category=intro for_song=s1133_hay_mow_breakdown
+The Slate Creek Boys played so fast the fiddle had a warning.
+This is Hay Mow Breakdown. Hold on to your hat.
+Mine blew off in the second bar.
+
+@intro_s1134_01
+#: category=intro for_song=s1134_grandpas_tuning_fork
+The Big Sandy Pickers are young guys playing old songs.
+This is Grandpa's Tuning Fork.
+I should find my own. I have a kazoo.
+
+@intro_s1135_01
+#: category=intro for_song=s1135_transfer_at_fifth_and_nowhere
+Cold Fountain sounds like a sad robot at a bus stop.
+This is Transfer at Fifth and Nowhere.
+I mean that kindly.
+
+@intro_s1136_01
+#: category=intro for_song=s1136_digital_watch_panic
+Plastic Meridian lasted four years. It sounded like caffeine.
+This is Digital Watch Panic.
+I set four alarms. I woke up for none of them.
+
+@intro_s1137_01
+#: category=intro for_song=s1137_say_it_slow_say_it_twice
+Tasha Monroe is on the rise, or was.
+I'm keeping her records warm.
+Say It Slow, Say It Twice.
+
+@intro_s1138_01
+#: category=intro for_song=s1138_thumbpick_lullaby
+Reuben Ashcroft says more with a thumb than most singers.
+This is Thumbpick Lullaby. Tuck yourself in.
+
+@intro_s1139_01
+#: category=intro for_song=s1139_concession_stand_stomp
+The Starlight Drive-In Sound makes me want a car with fins.
+Concession Stand Stomp. Grab a popcorn.
+
+@intro_s1140_01
+#: category=intro for_song=s1140_table_nine_no_reservation
+The Corner Table Quartet is what I play to hush the world.
+Table Nine, No Reservation. Take the corner chair.
+
+@intro_s1141_01
+#: category=intro for_song=s1141_leave_the_gate_unlatched
+The Mount Zion Gleaners could pull a prayer out of a stone.
+This is Leave the Gate Unlatched.
+I've left my own door open. For the cat.
+
+@intro_s1142_01
+#: category=intro for_song=s1142_corner_store_cipher
+Kid Cumberland has a chip on his shoulder and a drawl.
+This is Corner Store Cipher.
+Hold the line.

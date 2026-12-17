@@ -1,0 +1,50 @@
+# swapping mules in pikeville: batch B10
+id: s1481_swapping_mules_in_pikeville
+title: Swapping Mules in Pikeville
+artist: a015_the_lonesome_pike_ramblers
+year: 1959
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: humor, small_town, work
+vocal: group
+source: library
+bpm: 128
+style: 1950s early country string band, fiddle, upright bass, acoustic guitar, raw male group vocals, fast and rowdy
+seed: 79225
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Court day come to Pikeville town
+lyrics: Every man brought something to sell
+lyrics: I brought a mule named Hezekiah
+lyrics: He'd kick you if you rang the bell
+[section chorus]
+bars: 8
+lyrics: Swapping mules in Pikeville
+lyrics: Trade you two for one
+lyrics: Swapping mules in Pikeville
+lyrics: Don't look at his teeth, son
+[section verse2 < verse]
+lyrics: A fellow in a clean white hat
+lyrics: Offered fifty dollars cash
+lyrics: Hezekiah ate the hat
+lyrics: And the man ran off in a flash
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Hee-haw, hee-haw, hear him bray
+lyrics: That mule's got more sense than me
+lyrics: I led him home at close of day
+lyrics: Cheaper than a lawyer's fee
+[section outro]
+bars: 4

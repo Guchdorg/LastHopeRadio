@@ -1,0 +1,48 @@
+# gravel lullaby: batch B09
+id: s1442_gravel_lullaby
+title: Gravel Lullaby
+artist: a152_hazel_brightwell
+year: 1962
+genre: country
+mood: tender, melancholy
+energy: 2
+tod: night
+weather: any
+season: summer
+phase: any
+themes: home, road, love
+vocal: f
+source: library
+bpm: 72
+style: honky-tonk country ballad, weeping steel guitar, upright bass, brushed drums, 1960s, slow waltz
+seed: 1604
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:06
+
+[section intro]
+bars: 4
+[section verse]
+bars: 4
+lyrics: Tires on the gravel hum along
+lyrics: Radio's turned down real low
+lyrics: He says go to sleep, I'm driving
+lyrics: He's the only one I know
+[section chorus]
+bars: 4
+lyrics: Gravel lullaby, gravel lullaby
+lyrics: Carry me till the morning light
+lyrics: Gravel lullaby, gravel lullaby
+lyrics: Wake me when we're home tonight
+[section verse2 < verse]
+lyrics: Streetlamps slide across the ceiling
+lyrics: Crickets answer from the ditch
+lyrics: I was small when we first rode this
+lyrics: Now I know how much it's worth
+[section solo]
+bars: 24
+[section bridge]
+bars: 4
+lyrics: One hand on the wheel, one on mine
+lyrics: Miles don't count when you're warm
+[section outro]
+bars: 4

@@ -1,0 +1,48 @@
+# mandolin in the mud room: batch B09
+id: s1468_mandolin_in_the_mud_room
+title: Mandolin in the Mud Room
+artist: a116_the_bell_creek_boys
+year: 1964
+genre: bluegrass
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: rain
+season: spring
+phase: any
+themes: home, friends, family
+vocal: group
+source: library
+bpm: 136
+style: traditional bluegrass, fast banjo, mandolin, fiddle, upright bass, high lonesome harmonies, 1960s
+seed: 91760
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:03
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Boots by the door and rain on the roof
+lyrics: Mandolin hangs from a nail
+lyrics: Neighbors stop in for a little tune
+lyrics: Biscuits baking in the pan
+[section chorus]
+bars: 8
+lyrics: Mandolin in the mud room, pick it
+lyrics: Mandolin in the mud room, kick it
+lyrics: Rain keeps falling, we keep playing
+lyrics: Mandolin in the mud room, stay in
+[section verse2 < verse]
+lyrics: Granddad's fiddle cracked last fall
+lyrics: Still plays sweet with a little glue
+lyrics: Everyone claps in the muddy light
+lyrics: Singing the whole night through
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Wring your coat out by the stove
+lyrics: Join the music, share the love
+[section outro]
+bars: 8

@@ -1,0 +1,50 @@
+# answering machine tape: batch B15
+id: s1704_answering_machine_tape
+title: Answering Machine Tape
+artist: a074_crystal_avenue
+year: 1988
+genre: pop80s
+mood: wry, upbeat
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, humor
+vocal: group
+bpm: 118
+style: glossy late 80s dance-pop, pulsing synth, snapping drum machine, bright vocal hooks, sparkling production
+seed: 51928
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:07
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Beep and I'm out of breath
+lyrics: You said call me back tonight
+lyrics: Four messages and I'm a mess
+lyrics: Rewinding every line
+[section chorus]
+bars: 12
+lyrics: Answering machine tape, say it again
+lyrics: Answering machine tape, are we more than friends
+lyrics: Rewind and rewind and play
+lyrics: Answering machine tape, it made my day
+[section verse2 < verse]
+lyrics: Your voice is crackling on the reel
+lyrics: Your laugh is something fine
+lyrics: The little red light blinks to heal
+lyrics: The silence in this mind
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Press play, press play
+lyrics: Hear it one more time
+lyrics: Press play, press play
+lyrics: You are always mine
+[section outro]
+bars: 4

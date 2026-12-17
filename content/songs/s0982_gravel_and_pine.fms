@@ -1,0 +1,30 @@
+# gravel and pine: batch AA
+id: s0982_gravel_and_pine
+title: Gravel and Pine
+artist: a208_the_starlight_drive_in_sound
+year: 1964
+genre: instrumental
+mood: peaceful, hopeful
+energy: 3
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: road, nature
+vocal: none
+bpm: 118
+style: instrumental surf and twang, reverb-drenched electric guitar, driving drums, tremolo, 1960s feel, no vocals
+form: intro theme theme2 bridge theme outro
+# est 2:59
+source: library
+seed: 82406
+
+[section intro]
+bars: 4
+[section theme]
+bars: 24
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

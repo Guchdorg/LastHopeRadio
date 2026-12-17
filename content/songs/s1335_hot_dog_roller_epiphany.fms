@@ -1,0 +1,48 @@
+# hot dog roller epiphany: batch B06
+id: s1335_hot_dog_roller_epiphany
+title: Hot Dog Roller Epiphany
+artist: a188_paper_hymnal
+year: 1993
+genre: alt_rock
+mood: wry, hopeful
+energy: 3
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: humor, night, road
+vocal: group
+source: library
+bpm: 120
+style: fuzzy indie rock, detuned guitars, wandering bass, loose drums, mumbled male vocal, 1993, quirky and bright
+seed: 91783
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:56
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Two a.m. at a corner store
+lyrics: Hot dogs turning by the door
+lyrics: A guy in a cap reads a paperback
+lyrics: He looks at me like I've lost the track
+[section chorus]
+bars: 8
+lyrics: Hot dog roller, round and round
+lyrics: Everything I need is found
+lyrics: Hot dog roller, can you see
+lyrics: All the little things that are meant to be
+[section verse2 < verse]
+lyrics: The fluorescent light has a kind of hum
+lyrics: Counting out the change on my thumb
+lyrics: Mustard on my sleeve, a streak of gold
+lyrics: I'm thirty years young and I'm feeling old
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Spin, spin, spin, little sausage in the glass
+lyrics: Time keeps going and the moments pass
+[section outro]
+bars: 4

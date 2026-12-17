@@ -1,0 +1,50 @@
+# shuck the corn by candlelight: est 3:09
+id: s1114_shuck_the_corn_by_candlelight
+title: Shuck the Corn by Candlelight
+artist: a173_hattie_combs
+year: 1968
+genre: folk
+mood: peaceful, tender
+energy: 2
+tod: evening
+weather: cold
+season: fall
+phase: any
+themes: family, memory, home
+vocal: f
+source: library
+bpm: 76
+style: Appalachian folk, solo banjo, unaccompanied ballad feel, clear unadorned female voice, mountain tone, unaccompanied ballad feel, solo clawhammer banjo, clear plain female voice, mountain tone, 1960s field recording
+seed: 52790
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 3:09
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Grandma lit a candle in the kitchen door
+lyrics: We sat on the floor with the corn heaped o'er
+lyrics: Husk by husk the golden ears came free
+lyrics: Silk on my fingers and a tale on her knee
+[section chorus]
+bars: 8
+lyrics: Shuck the corn by candlelight
+lyrics: Sing the old songs through the night
+lyrics: Every ear a year gone by
+lyrics: Shuck the corn, and don't ask why
+[section verse2 < verse]
+lyrics: She sang of a river that ran to the sea
+lyrics: Of a girl who waited on a hickory tree
+lyrics: My brother fell asleep in the cornhusk pile
+lyrics: And Grandma hummed on a little while
+[section bridge]
+bars: 8
+lyrics: Now the candle's out and the house is still
+lyrics: But I hear the husks on the windowsill
+lyrics: Somewhere a girl is singing there
+lyrics: Husk by husk, a prayer
+[section solo]
+bars: 4
+[section outro]
+bars: 4

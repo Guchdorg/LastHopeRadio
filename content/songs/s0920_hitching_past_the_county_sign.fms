@@ -1,0 +1,44 @@
+# hitching past the county sign: batch Z
+id: s0920_hitching_past_the_county_sign
+title: Hitching Past the County Sign
+artist: a056_sparrow_hill_singers
+year: 1964
+genre: folk
+mood: hopeful, wry
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: road, freedom
+vocal: group
+bpm: 104
+style: traditional folk harmony, acoustic guitar, banjo, upright bass, unison group vocals, early 1960s folk revival, banjo, acoustic guitar, upright bass, bright group harmony vocals
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:05
+source: library
+seed: 82344
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I've got a thumb and a harmonica
+lyrics: And a sandwich in my sack
+lyrics: There's a county sign behind me
+lyrics: That I won't be looking back
+[section chorus]
+bars: 8
+lyrics: Hitching past the county sign
+lyrics: Where the road runs wide
+lyrics: Hitching past the county sign
+lyrics: With the world as my guide
+[section verse2 < verse]
+lyrics: A farmer gave me half a ride
+lyrics: Then a lady in a Ford
+lyrics: Said honey, go and find yourself
+lyrics: And she waved me toward the door
+[section solo]
+bars: 32
+[section outro]
+bars: 4

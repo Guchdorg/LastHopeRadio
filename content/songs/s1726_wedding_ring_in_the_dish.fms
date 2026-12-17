@@ -1,0 +1,48 @@
+# wedding ring in the dish: batch B16
+id: s1726_wedding_ring_in_the_dish
+title: Wedding Ring in the Dish
+artist: a011_sue_ellen_overby
+year: 1977
+genre: country
+mood: melancholy, tender
+energy: 1
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: loss, home, memory
+vocal: f
+source: library
+bpm: 80
+style: slow country ballad feel, 1970s, weeping steel guitar, piano, soft brushed drums, aching female vocal
+seed: 82673
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:12
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Ring sits in the soap dish by the sink
+lyrics: Where you left it before you went away
+lyrics: Rain taps the window like a question
+lyrics: I never know quite what to say
+[section chorus]
+bars: 8
+lyrics: Wedding ring in the dish
+lyrics: Waiting for your hand
+lyrics: I keep the kitchen light on low
+lyrics: Wedding ring in the dish
+[section verse2 < verse]
+lyrics: Your coffee cup is still on the shelf
+lyrics: Your coat hangs by the kitchen door
+lyrics: I wash around it every Saturday
+lyrics: Like you might be back for more
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Some folks keep a photograph
+lyrics: I keep a ring that shines in the dark
+[section outro]
+bars: 4

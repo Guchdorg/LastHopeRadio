@@ -1,0 +1,47 @@
+# walking home from the garage: est 2:50 (170s)
+id: s0055_walking_home_from_the_garage
+title: Walking Home from the Garage
+artist: a038_rex_halvorsen
+year: 1984
+genre: classic_rock
+mood: wry, melancholy
+energy: 3
+tod: day, evening
+weather: any
+season: fall
+phase: any
+themes: road, humor, work
+vocal: m
+source: library
+bpm: 96
+style: roots rock, rhythmic guitar, piano, solid mid-tempo drums, raspy male vocal, dry weary delivery, harmonica fill, 1980s sound
+seed: 4209
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Mechanic says it's the transmission, three hundred or worse
+lyrics: Said it with a smile like it was an inside curse
+lyrics: Leaves are coming down on the Route Nine shoulder
+lyrics: And I'm one more year, one more mile older
+[section verse2 < verse]
+lyrics: Passed a girl on a bicycle, waved me a hello
+lyrics: A dog on a porch lifted one lazy brow
+lyrics: My shoes are worn clean through at the bottom of the heel
+lyrics: And I swear this is the best I've felt in years
+[section chorus]
+bars: 8
+lyrics: Walking home from the garage, thumbs in my belt
+lyrics: Walking home from the garage, thinking how it felt
+lyrics: Racing down the highway like the road was mine
+lyrics: Now I'm taking Route Nine one step at a time
+[section bridge]
+bars: 4
+lyrics: It's a long way home
+lyrics: But I don't have to be alone
+[section solo]
+bars: 16
+[section intro]
+bars: 4
+[section outro]
+bars: 4

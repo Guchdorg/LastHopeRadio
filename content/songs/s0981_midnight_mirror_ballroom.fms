@@ -1,0 +1,44 @@
+# midnight mirror ballroom: batch AA
+id: s0981_midnight_mirror_ballroom
+title: Midnight Mirror Ballroom
+artist: a205_mavis_dupont
+year: 1963
+genre: jazz_lounge
+mood: tender, wry
+energy: 2
+tod: night
+weather: clear
+season: winter
+phase: any
+themes: night, love, memory
+vocal: f
+bpm: 74
+style: smoky lounge jazz, upright bass, brushed drums, muted trumpet, piano, smoky female torch vocal, 1960s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:01
+source: library
+seed: 82405
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mirror ball spins in the empty hall
+lyrics: One last waltz and a quiet call
+lyrics: Your hand is warm and the lights are low
+lyrics: Take me where the soft winds blow
+[section chorus]
+bars: 8
+lyrics: Midnight mirror ballroom, dance with me
+lyrics: Midnight mirror ballroom, one more spree
+lyrics: A hundred diamonds on the floor
+lyrics: Midnight mirror ballroom, one more
+[section verse2 < verse]
+lyrics: The bandleader's yawning, the trumpet is shy
+lyrics: The waiter's polishing the glass nearby
+lyrics: Whisper a story of long ago
+lyrics: Whisper it low
+[section solo]
+bars: 8
+[section outro]
+bars: 4

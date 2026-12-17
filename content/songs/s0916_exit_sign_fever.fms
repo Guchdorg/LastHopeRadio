@@ -1,0 +1,44 @@
+# exit sign fever: batch Z
+id: s0916_exit_sign_fever
+title: Exit Sign Fever
+artist: a038_rex_halvorsen
+year: 1986
+genre: classic_rock
+mood: defiant, hopeful
+energy: 4
+tod: morning
+weather: clear
+season: any
+phase: any
+themes: road, freedom
+vocal: m
+bpm: 126
+style: roots rock, rhythmic guitar, piano, solid drums, raspy male vocal, polished mid 80s rock, chiming guitars, big snare, synth pad, strong male vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:03
+source: library
+seed: 82340
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Every exit sign I pass
+lyrics: Feels like it's calling me
+lyrics: Pick a name I can't pronounce
+lyrics: And drive there fast and free
+[section chorus]
+bars: 8
+lyrics: Exit sign fever
+lyrics: Can't sit still today
+lyrics: Exit sign fever
+lyrics: Just point me away
+[section verse2 < verse]
+lyrics: My boss said stay till Friday
+lyrics: My girl said stay for good
+lyrics: I'm throwing out the schedule
+lyrics: And I'm leaving like I should
+[section solo]
+bars: 48
+[section outro]
+bars: 4

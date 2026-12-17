@@ -1,0 +1,47 @@
+# skating rink slow song: est 3:00
+id: s0293_skating_rink_slow_song
+title: Skating Rink Slow Song
+artist: a068_chip_valentine
+year: 1987
+genre: pop80s
+mood: upbeat, tender
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, memory
+vocal: m
+source: library
+bpm: 112
+style: teen pop, shiny synthesizers, bouncy drum machine, sugary male vocal, big hooks, 1980s synth pop, glittery synthesizer arpeggios, gated drums, warm analog bass, bright male vocal, glossy production, romantic and bouncy
+seed: 10952
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: The mirror ball turns and the lights go pink
+lyrics: Couples only skate now, that's the rule, I think
+lyrics: I'm standing by the wall in my rented shoes
+lyrics: Till you roll up beside me, and I've got nothing to lose
+[section chorus]
+bars: 8
+lyrics: It's the slow song, it's the slow song
+lyrics: You take my hand and we roll along
+lyrics: It's the slow song, don't let go
+lyrics: We're just two wheels in the glow
+[section verse2 < verse]
+lyrics: I fall on the turn and you catch me, that's right
+lyrics: We laugh so hard we nearly lose the light
+lyrics: The DJ says couples only, and I want to stay
+lyrics: Just one more lap, and one more day
+[section bridge]
+bars: 8
+lyrics: Round and round, the floor's a sea
+lyrics: Nobody's looking, just you and me
+[section intro]
+bars: 8
+[section solo]
+bars: 20
+[section outro]
+bars: 8

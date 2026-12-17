@@ -1,0 +1,50 @@
+# leave the gate unlatched: est 2:52
+id: s1141_leave_the_gate_unlatched
+title: Leave the Gate Unlatched
+artist: a211_the_mount_zion_gleaners
+year: 1962
+genre: gospel
+mood: hopeful, tender
+energy: 3
+tod: morning
+weather: any
+season: any
+phase: any
+themes: faith, home, hope
+vocal: group
+source: library
+bpm: 100
+style: traditional gospel quartet, tight four-part male harmony, upright piano, handclaps, mono church recording, traditional gospel quartet, tight four-part male harmony, upright piano, handclaps, mono 1960s church recording, call and response
+seed: 27220
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mama said leave the gate unlatched
+lyrics: For the ones who come home late
+lyrics: There's a lamp in the window and a plate on the shelf
+lyrics: Come on in, you needn't ask yourself
+[section chorus]
+bars: 8
+lyrics: Leave the gate unlatched, leave it open wide
+lyrics: The Lord's own children are coming inside
+lyrics: Leave the gate unlatched, light the lamp
+lyrics: The weary will find their way, and camp
+[section verse2 < verse]
+lyrics: Some have wandered far from the road
+lyrics: Carrying a heavy and a weary load
+lyrics: But there's a table set and the bread is warm
+lyrics: And a hand to hold in the storm
+[section bridge]
+bars: 8
+lyrics: Oh the door is open, the door is wide
+lyrics: Come and sit by the fireside
+lyrics: No questions asked, no price to pay
+lyrics: Welcome home, welcome home today
+[section solo]
+bars: 16
+[section outro]
+bars: 4

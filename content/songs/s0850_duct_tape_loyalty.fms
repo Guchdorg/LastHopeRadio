@@ -1,0 +1,44 @@
+# duct tape loyalty: batch X
+id: s0850_duct_tape_loyalty
+title: Duct Tape Loyalty
+artist: a097_gravel_saint
+year: 1992
+genre: alt_rock
+mood: defiant, wry
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: friends, road
+vocal: group
+bpm: 136
+style: gritty alternative rock, buzzy guitar, pounding bass, snarling male vocal, loud choruses, gritty alternative rock, buzzy guitar, pounding bass, snarling male vocal, loud choruses, early 1990s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:56
+source: library
+seed: 82274
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Van's got a hole in the floor
+lyrics: Bandmate's asleep by the door
+lyrics: Held together by a dream
+lyrics: And a roll of tape, it seems
+[section chorus]
+bars: 8
+lyrics: Duct tape loyalty
+lyrics: You and me, we
+lyrics: Stick through thick and thin
+lyrics: Duct tape, let's begin
+[section verse2 < verse]
+lyrics: Nobody got paid a dime
+lyrics: We played anyway, every time
+lyrics: When the engine coughed and died
+lyrics: You were right there by my side
+[section solo]
+bars: 52
+[section outro]
+bars: 4

@@ -1,0 +1,269 @@
+# Last Hope Radio: intros for song batch Y
+
+@intro_s0865_01
+#: category=intro for_song=s0865_hay_down_before_the_rain
+Callie Marsh has the hay in before the rain.
+Hay Down Before the Rain.
+I would help, but I'd mostly sneeze.
+
+@intro_s0866_01
+#: category=intro for_song=s0866_whistle_at_the_crossroads_store
+The Prewitt Brothers, with Whistle at the Crossroads Store.
+Every small town has a train it counts out loud.
+Ours was a mail truck, but I counted anyway.
+
+@intro_s0867_01
+#: category=intro for_song=s0867_rufus_holds_the_porch
+The Lonesome Pike Ramblers sing Rufus Holds the Porch.
+A song about a dog who commits to one spot.
+Honestly, a role model.
+
+@intro_s0868_01
+#: category=intro for_song=s0868_letting_go_at_the_gate
+Faye Ledbetter and Tom Oakes.
+Letting Go at the Gate.
+Bring tissues, or at least a clean sleeve.
+
+@intro_s0869_01
+#: category=intro for_song=s0869_flood_mark_on_the_barn_door
+Jimmy Ray Stallworth.
+Flood Mark on the Barn Door.
+Everyone in Kentucky knows where the river has been.
+
+@intro_s0870_01
+#: category=intro for_song=s0870_freight_yard_saturday
+Silver Spur Express with Freight Yard Saturday.
+It's about a rail yard on payday.
+I've been to worse parties, and I've thrown them.
+
+@intro_s0871_01
+#: category=intro for_song=s0871_thunderhead_road
+Rust County Line, with Thunderhead Road.
+If you hear sirens in this one, it's the record.
+Probably.
+
+@intro_s0872_01
+#: category=intro for_song=s0872_silo_sunrise
+Velvet Hammer Union and Silo Sunrise.
+Psychedelic rock about a grain silo.
+The seventies were a very specific time.
+
+@intro_s0873_01
+#: category=intro for_song=s0873_tomcat_on_the_fence_post
+Mad Tuesday.
+Tomcat on the Fence Post.
+A raw garage band and a very loud cat.
+I respect the commitment.
+
+@intro_s0874_01
+#: category=intro for_song=s0874_depot_clock_stopped_at_four
+Rex Halvorsen, with Depot Clock Stopped at Four.
+I have a clock like that.
+It's a wall clock, and the battery is just dead.
+
+@intro_s0875_01
+#: category=intro for_song=s0875_the_long_signal_home
+Tin Cathedral, with The Long Signal Home.
+Seven minutes of prog, they say, but I trimmed it.
+You're welcome.
+Mostly.
+
+@intro_s0876_01
+#: category=intro for_song=s0876_cornshock_boogie
+Red Mountain Boogie, with Cornshock Boogie.
+A corn shock is a stack of cornstalks.
+Now you can sound smart at the next hayride.
+
+@intro_s0877_01
+#: category=intro for_song=s0877_october_porch_light
+Sheila Navarro, with October Porch Light.
+A song about leaving the porch light on.
+I do that too.
+For moths, mostly.
+
+@intro_s0878_01
+#: category=intro for_song=s0878_apples_on_the_ground
+Carter Lowell.
+Apples on the Ground.
+It's a gentle one, so maybe have a seat and eat something nearby.
+
+@intro_s0879_01
+#: category=intro for_song=s0879_rain_on_the_depot_roof
+Lindsey and Mark Aldridge, with Rain on the Depot Roof.
+A duet for two people and one tin roof.
+Very acoustic, very soggy.
+
+@intro_s0880_01
+#: category=intro for_song=s0880_the_dog_who_met_every_train
+Amos Tenney.
+The Dog Who Met Every Train.
+It's a true kind of story.
+I will not be taking questions.
+
+@intro_s0881_01
+#: category=intro for_song=s0881_husking_bee_in_the_loft
+Opal Farnsworth sings Husking Bee in the Loft.
+Husking is how you spend a Saturday when there's no television.
+And Saturday was always Saturday.
+
+@intro_s0882_01
+#: category=intro for_song=s0882_waters_over_the_low_bridge
+The Sparrow Hill Singers.
+Waters Over the Low Bridge.
+I'd hate to be the guy who has to drive across.
+So I'm staying right here.
+
+@intro_s0883_01
+#: category=intro for_song=s0883_postcards_from_the_midnight_express
+June Halloway, with Postcards from the Midnight Express.
+A synth-pop song about writing home from a train.
+I miss postcards.
+Nobody argues on them.
+
+@intro_s0884_01
+#: category=intro for_song=s0884_scarecrow_disco
+Rocket Summer Club.
+Scarecrow Disco.
+I realize it's a farm novelty song.
+It's also a banger.
+Both can be true.
+
+@intro_s0885_01
+#: category=intro for_song=s0885_hayride_slow_dance
+Jordan and Vee.
+Hayride Slow Dance.
+A synth-pop duet on a wagon.
+Mind the straw.
+It gets everywhere.
+
+@intro_s0886_01
+#: category=intro for_song=s0886_let_her_go_slow
+Curtis Hightower, with Let Her Go Slow.
+One of the gentlest breakup songs I know.
+It's okay to feel things.
+Quietly.
+With a fan on.
+
+@intro_s0887_01
+#: category=intro for_song=s0887_depot_girl
+Bonnie Jean Foxworth.
+Depot Girl.
+Big horns, a ticket window and a lot of attitude.
+This is the one for your morning coffee.
+
+@intro_s0888_01
+#: category=intro for_song=s0888_sweet_potato_sunday
+The Velvet Dials with Sweet Potato Sunday.
+A song that is mostly about gravy.
+I support that.
+Loudly.
+
+@intro_s0889_01
+#: category=intro for_song=s0889_flood_plain
+Static Orchard, with Flood Plain.
+Guitars like a river rising.
+I like it loud, but I check the gutters first.
+
+@intro_s0890_01
+#: category=intro for_song=s0890_stray_dog_summer
+Hollow Cassette.
+Stray Dog Summer.
+If a stray follows you home, feed him.
+That's not the song, that's just me.
+
+@intro_s0891_01
+#: category=intro for_song=s0891_fog_on_the_freight_line
+Concrete Violets, with Fog on the Freight Line.
+Moody and gray, like the first coffee of the day.
+Whoa, sorry.
+That's most of the days.
+
+@intro_s0892_01
+#: category=intro for_song=s0892_dry_spell_blues
+Tin Roof Shuffle, with Dry Spell Blues.
+It's a hot, dusty song about waiting for rain.
+Hold that thought.
+I have a pot out.
+
+@intro_s0893_01
+#: category=intro for_song=s0893_depot_bench_blues
+Mama Odessa Wray.
+Depot Bench Blues.
+A long wait, a cold bench and a voice I would follow anywhere.
+
+@intro_s0894_01
+#: category=intro for_song=s0894_levee_wont_hold_till_morning
+Gutbucket Jones, with Levee Won't Hold Till Morning.
+A tense blues about a river.
+Check your sandbags, folks.
+Mine are decorative.
+
+@intro_s0895_01
+#: category=intro for_song=s0895_auction_day_on_miller_road
+Corn Belt Revival, with Auction Day on Miller Road.
+A hard one, about a farm sale.
+The neighbors in this song are the best part.
+
+@intro_s0896_01
+#: category=intro for_song=s0896_last_light_at_the_grain_elevator
+Bluff City Drive and Last Light at the Grain Elevator.
+Tall, white and holding everything for the winter.
+It's my favorite kind of building.
+
+@intro_s0897_01
+#: category=intro for_song=s0897_signal_tower_romance
+Cold Harbor Switch, with Signal Tower Romance.
+Cold synths, warm hearts, and a man in a railroad tower.
+I'm not sure who wins.
+
+@intro_s0898_01
+#: category=intro for_song=s0898_barometer_falling
+Mirror Hotel.
+Barometer Falling.
+I own a barometer.
+It mostly just says change.
+Which, fair.
+
+@intro_s0899_01
+#: category=intro for_song=s0899_fox_in_the_henhouse_breakdown
+Hickory Bend String Band, with Fox in the Henhouse Breakdown.
+It is fast and the fox does not win.
+Hold on to your hat.
+
+@intro_s0900_01
+#: category=intro for_song=s0900_dove_at_the_kitchen_window
+The Clinch River Quartet.
+Dove at the Kitchen Window.
+Mountain harmonies, early morning.
+Pour a coffee.
+This one deserves your attention.
+
+@intro_s0901_01
+#: category=intro for_song=s0901_night_freight_waltz
+Sapphire Room Sextet, with Night Freight Waltz.
+No words, just a saxophone riding the rails.
+Let it carry you for a bit.
+
+@intro_s0902_01
+#: category=intro for_song=s0902_frost_on_the_fence_rail
+Starling Keys.
+Frost on the Fence Rail.
+A quiet instrumental with no words.
+Good for coffee and for watching breath turn to cloud.
+
+@intro_s0903_01
+#: category=intro for_song=s0903_back_forty_flow
+Lady Ember.
+Back Forty Flow.
+Hip hop from a farm.
+Look, rhymes grow where you plant them.
+Sorry.
+I'll leave.
+
+@intro_s0904_01
+#: category=intro for_song=s0904_last_row_of_the_harvest
+Sister Odell Barnett.
+Last Row of the Harvest.
+A song of thanks for the work being done.
+Listen with your whole heart.
+I'll try.

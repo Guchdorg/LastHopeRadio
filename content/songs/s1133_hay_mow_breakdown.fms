@@ -1,0 +1,50 @@
+# hay mow breakdown: est 2:52
+id: s1133_hay_mow_breakdown
+title: Hay Mow Breakdown
+artist: a202_slate_creek_boys
+year: 1962
+genre: bluegrass
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: work, friends, humor
+vocal: group
+source: library
+bpm: 128
+style: traditional bluegrass, fast banjo, fiddle, flat-pick guitar, upright bass, high lonesome male harmony, traditional bluegrass breakdown, very fast banjo, fiddle, flat-pick guitar, upright bass, high lonesome male harmony, 1960s mono
+seed: 81895
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Up in the hay mow, under the beam
+lyrics: Fiddle's in the straw, and the banjo's a dream
+lyrics: Uncle Roy's picking and I'm tapping my toe
+lyrics: Dust in the sunlight and a hundred bales to go
+[section chorus]
+bars: 8
+lyrics: Hay mow breakdown, pick it up quick
+lyrics: Hay mow breakdown, do the trick
+lyrics: Hay mow breakdown, hear it ring
+lyrics: Everything is better when you sing
+[section verse2 < verse]
+lyrics: Cousins in the rafters, aunt on the stair
+lyrics: Somebody's dancing with a pitchfork there
+lyrics: The cows are listening from the barn below
+lyrics: They're keeping time, nice and slow
+[section bridge]
+bars: 8
+lyrics: Spin it around and watch it fly
+lyrics: Banjo's burning in the summer sky
+lyrics: Don't stop picking till the stars come out
+lyrics: That's what this breakdown's about
+[section solo]
+bars: 36
+[section outro]
+bars: 4

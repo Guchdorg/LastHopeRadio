@@ -1,0 +1,56 @@
+id: s0643_write_me_back_by_planting_time
+title: Write Me Back by Planting Time
+artist: a117_roscoe_and_alma_teague
+year: 1963
+genre: bluegrass
+mood: tender, hopeful
+energy: 3
+tod: any
+weather: any
+season: spring
+phase: any
+themes: love, memory
+vocal: duet
+source: library
+bpm: 118
+seed: 60019
+style: bluegrass duet, banjo, flat-top guitar, fiddle, tight male and female harmonies, 1960s, bright waltzing folk feel
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:58
+
+[section intro]
+bars: 12
+[section verse]
+bars: 12
+lyrics: He: I wrote you in the winter
+lyrics: when the creek was frozen through
+lyrics: She: I got it in the snowdrift
+lyrics: it was soaked but I could read
+lyrics: He: I said I was a fool
+lyrics: I said I'd never have a clue
+lyrics: She: So I took the pen
+lyrics: and wrote what you would need
+[section chorus]
+bars: 8
+lyrics: Write me back by planting time
+lyrics: Say you'll come when the corn is in line
+lyrics: Write me back by planting time
+lyrics: And I'll leave the porch
+lyrics: light burning for a sign
+[section verse2 < verse]
+lyrics: She: Now the redbud's out
+lyrics: I've plowed the garden plot
+lyrics: He: I've packed my bag and put
+lyrics: your letter in my coat
+lyrics: She: I won't ask you questions
+lyrics: I won't ask you what
+lyrics: He: I'll be there by Saturday
+lyrics: if the old truck holds afloat
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: One more mile, one more bend
+lyrics: Home's the place the roads all end
+[section outro]
+bars: 8

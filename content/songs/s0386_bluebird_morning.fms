@@ -1,0 +1,53 @@
+# bluebird morning: est 2:58
+id: s0386_bluebird_morning
+title: Bluebird Morning
+artist: a075_mandy_kessler
+year: 1991
+genre: pop80s
+mood: upbeat, tender
+energy: 4
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: nature, love, hope
+vocal: f
+source: library
+bpm: 118
+style: late-eighties pop, bright keyboards, programmed drums, bouncy bass, cheerful female vocal, early 1990s sheen, sunny and bouncy, sweet chorus
+seed: 38617
+form: intro verse prechorus chorus verse2 prechorus chorus bridge solo chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: There's a box on a fencepost that my father built last year
+lyrics: and a pair of little visitors have moved in, loud and clear
+lyrics: flash of blue, flash of rust, they're hauling twigs and hay
+lyrics: building up a family on the first of April day
+[section prechorus]
+bars: 4
+lyrics: Watch them, watch them, watch them go
+lyrics: it's the kind of happiness that you can't help but know
+[section chorus]
+bars: 8
+lyrics: Bluebird morning, bluebird morning
+lyrics: sing me something, sing me something sweet
+lyrics: bluebird morning, bluebird morning
+lyrics: the whole wide world is at my feet
+[section verse2 < verse]
+lyrics: Five pale eggs of sky are lying in a cup of grass
+lyrics: and I tiptoe by in sneakers so the parents let me pass
+lyrics: I'm waiting for the hatching and I'm counting up the days
+lyrics: In the golden light of morning, through a sparkling haze
+[section bridge]
+bars: 8
+lyrics: Everything is nesting, everything is new
+lyrics: I'm learning from the bluebird what a heart's supposed to do
+lyrics: build it in a small place, fill it up with care
+lyrics: and sing about it daily to the early morning air
+[section outro]
+bars: 8
+[section solo]
+bars: 16

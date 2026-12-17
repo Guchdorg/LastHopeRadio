@@ -1,0 +1,54 @@
+# wise enough to wait: batch D song
+# est 2:51
+id: s0144_wise_enough_to_wait
+title: Wise Enough to Wait
+artist: a135_ellis_marchand
+year: 1978
+genre: jazz_lounge
+mood: peaceful, hopeful
+energy: 2
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: memory, hope, night
+vocal: m
+source: library
+bpm: 84
+style: modern jazz vocal, electric piano, soft saxophone, bass, light drums, smoky male baritone, relaxed late-night groove, late 1970s
+seed: 4406
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I used to think that wisdom was a thing you got with gray
+lyrics: a library of answers and a pair of reading glasses
+lyrics: now I think it's mostly knowing
+lyrics: when to leave the phone alone
+lyrics: and when to let the good things take their time
+[section chorus]
+bars: 8
+lyrics: I'm wise enough to wait, wise enough to wait
+lyrics: the best things come to those who let them find the door
+lyrics: the moon is in no hurry, and the tide is always late
+lyrics: I'm wise enough to wait, wise enough to wait
+[section verse2]
+bars: 8
+lyrics: I've watched the seasons turn enough
+lyrics: to trust the next one's coming
+lyrics: I've lost a few I loved and I
+lyrics: have learned to hold them light
+lyrics: there's no hurry in the evening,
+lyrics: and there's music in the air
+lyrics: and I'm wise enough to wait
+[section solo]
+bars: 8
+[section bridge]
+bars: 4
+lyrics: Some nights you pour the whiskey,
+lyrics: some nights you pour the tea
+lyrics: and either way, the morning comes for me
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# little sparrow lullaby: batch Z
+id: s0918_little_sparrow_lullaby
+title: Little Sparrow Lullaby
+artist: a050_carter_lowell
+year: 1975
+genre: soft_rock
+mood: tender, peaceful
+energy: 1
+tod: night
+weather: any
+season: any
+phase: any
+themes: family, home
+vocal: m
+bpm: 70
+style: singer-songwriter soft rock, fingerpicked acoustic guitar, soft strings, brushed drums, gentle baritone, gentle 1970s soft rock lullaby, nylon guitar, soft piano, brushed drums, warm hushed male vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:12
+source: library
+seed: 82342
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Little sparrow, close your eyes
+lyrics: The wind has gone to rest
+lyrics: Mama's got the blanket warm
+lyrics: Tucked beneath your chest
+[section chorus]
+bars: 8
+lyrics: Sleep now, little sparrow
+lyrics: Dream of morning sky
+lyrics: Sleep now, little sparrow
+lyrics: Daddy's watching by
+[section verse2 < verse]
+lyrics: Your small hand holds my finger
+lyrics: Like it's holding on to home
+lyrics: I'll sing this song a hundred times
+lyrics: So you won't feel alone
+[section solo]
+bars: 8
+[section outro]
+bars: 4

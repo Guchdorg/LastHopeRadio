@@ -1,0 +1,31 @@
+# eleven-forty trolley: batch B13
+id: s1639_eleven_forty_trolley
+title: Eleven-Forty Trolley
+artist: a132_the_harlan_beaumont_trio
+year: 1962
+genre: jazz_lounge
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: rain
+season: winter
+phase: any
+themes: night, home, memory
+vocal: none
+source: library
+bpm: 88
+style: early 1960s cool jazz piano trio, upright bass, brushed drums, relaxed instrumental, slow and late-night, rainy city feel, no vocals
+seed: 41639
+form: intro theme theme2 bridge theme outro
+# est 2:54
+
+[section intro]
+bars: 4
+[section theme]
+bars: 16
+[section theme2 < theme]
+
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

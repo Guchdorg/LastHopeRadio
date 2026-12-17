@@ -1,0 +1,16 @@
+id: j023_dial_country
+title: Dial Fiddle
+genre: country
+style: polished country radio station jingle, smooth mixed vocal group harmony, fiddle lick, steel guitar swell, clean telecaster, professional jingle package, station ID
+bpm: 116
+seed: 303
+phase: any
+subtitle: 100.4
+form: intro tag
+
+[section intro]
+bars: 1
+[section tag]
+bars: 3
+lyrics: One hundred point four,
+lyrics: one hundred point four

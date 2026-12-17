@@ -1,0 +1,48 @@
+# tambourine telegram: batch B09
+id: s1473_tambourine_telegram
+title: Tambourine Telegram
+artist: a184_the_honeywell_sisters
+year: 1967
+genre: soul_rnb
+mood: upbeat, hopeful
+energy: 4
+tod: morning
+weather: any
+season: spring
+phase: any
+themes: love, hope, friends
+vocal: group
+source: library
+bpm: 124
+style: 1960s girl-group soul, tambourine, handclaps, bright horns, tight sisterly harmonies, sunny
+seed: 38837
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:05
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Telegram came on a Tuesday morning
+lyrics: Three little words on the page
+lyrics: Said he's coming home on the afternoon train
+lyrics: Time to put the kettle on
+[section chorus]
+bars: 8
+lyrics: Tambourine telegram, shake it loud
+lyrics: Tambourine telegram, hear the crowd
+lyrics: He's coming home, he's coming home
+lyrics: Tambourine telegram, don't you moan
+[section verse2 < verse]
+lyrics: Curlers out and a brand new dress
+lyrics: Mama's baking pie again
+lyrics: All the neighbors start to gather
+lyrics: Waiting for the whistle then
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Clap your hands, the train is near
+lyrics: Clap your hands, he's here
+[section outro]
+bars: 8

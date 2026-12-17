@@ -1,0 +1,55 @@
+id: s0663_swept_the_porch_for_nobody
+title: Swept the Porch for Nobody
+artist: a087_paper_lanterns_burn
+year: 1990
+genre: alt_rock
+mood: melancholy, hopeful
+energy: 3
+tod: evening, night
+weather: any
+season: spring
+phase: any
+themes: home, memory, loss
+vocal: group
+source: library
+bpm: 108
+seed: 60039
+style: jangly alternative rock, chiming guitars, loose drums, mumbled earnest group vocals, early 1990s college radio, wistful and shimmering
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: I swept the porch this
+lyrics: morning for nobody at all
+lyrics: I put out the two chairs
+lyrics: in case somebody came
+lyrics: The pollen's on the rail
+lyrics: and the screen door has a small
+lyrics: Tear that I've been meaning
+lyrics: to repair, the same
+[section chorus]
+bars: 8
+lyrics: Swept the porch for nobody
+lyrics: Set the table just in case
+lyrics: Swept the porch for nobody
+lyrics: Keeping a light on in the place
+[section verse2 < verse]
+lyrics: The mailman's been and gone
+lyrics: and the bills are on the shelf
+lyrics: No one's called the number
+lyrics: since the winter turned to mud
+lyrics: I wave at the empty road
+lyrics: I talk out loud to myself
+lyrics: And I'm waiting for a stranger
+lyrics: or a friend or a flood
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Sit down, sit down, there's tea
+lyrics: Stay a while with me
+[section outro]
+bars: 8

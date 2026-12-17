@@ -1,0 +1,50 @@
+# leave the corners: batch B03
+id: s1225_leave_the_corners
+title: Leave the Corners
+artist: a211_the_mount_zion_gleaners
+year: 1966
+genre: gospel
+mood: hopeful, tender
+energy: 3
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: faith, work, friends
+vocal: group
+bpm: 96
+style: 1960s traditional gospel quartet, tight four-part male harmony, upright piano, handclaps, warm bass voice, gentle rolling groove
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+source: library
+seed: 75008
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: When you reap the field in the autumn light
+lyrics: Don't cut it to the edge
+lyrics: Leave the corners for the stranger
+lyrics: Leave the corners for the hedge
+[section chorus]
+bars: 8
+lyrics: Leave the corners, leave the corners
+lyrics: Somebody's coming, somebody's near
+lyrics: Leave the corners, leave the corners
+lyrics: There's enough for all, my dear
+[section verse2 < verse]
+lyrics: Widow with a basket in the early gray
+lyrics: Orphan with a hungry look
+lyrics: Gather what the harvest has left behind
+lyrics: And bless the one who took
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: The Lord's own bread comes in a hundred forms
+lyrics: Some of it's left on purpose
+lyrics: If your hands are full, then open them wide
+lyrics: And thank him for the surplus
+[section outro]
+bars: 4

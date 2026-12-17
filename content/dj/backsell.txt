@@ -1,0 +1,121 @@
+# Last Hope Radio: backsells
+
+@backsell_dance_01
+#: category=backsell match=fast
+That was a good one. I danced.
+Badly.
+The cat watched. Judgment was silent.
+
+@backsell_again_02
+#: category=backsell
+That one makes me want to drive with the windows down.
+Someday, right?
+Someday.
+
+@backsell_quiet_03
+#: category=backsell tod=night match=slow
+That one got quiet at the end.
+I like it quiet at this hour.
+Just you, me and the hum.
+
+@backsell_hum_04
+#: category=backsell
+I caught myself humming that.
+Then I caught myself humming it wrong.
+Anyway. Good record.
+
+@backsell_rain_05
+#: category=backsell weather=rain
+That went nicely with the rain.
+I didn't plan it.
+Okay, I planned it a little.
+
+@backsell_morning_06
+#: category=backsell tod=morning
+That's a good way to start a morning.
+Coffee, music, and one working lightbulb.
+Life's good.
+
+@backsell_fog_07
+#: category=backsell weather=fog
+Fog and that song.
+I could look at nothing all day.
+Fine by me.
+
+@backsell_storm_08
+#: category=backsell weather=storm days=3-
+Did you hear the thunder under that one?
+Free percussion.
+Last Hope Radio, with live effects.
+
+@backsell_thanks_09
+#: category=backsell
+Thanks for listening to that.
+It's nice having company.
+Even if you're only a signal.
+
+@backsell_evening_10
+#: category=backsell tod=evening
+That's the sound of the sun going down.
+I can see it from the roof.
+Orange, then gone.
+
+@backsell_snow_11
+#: category=backsell weather=snow
+Snow outside, a good song inside.
+My toes disagree about the inside part.
+Worth it.
+
+@backsell_wow_12
+#: category=backsell
+Well. That's a record.
+They don't make them like that.
+They don't make them at all now.
+
+@backsell_heat_13
+#: category=backsell weather=hot match=slow
+That was a slow one for a hot afternoon.
+I'm melting a little.
+Keep your water close.
+
+@backsell_night_14
+#: category=backsell tod=night
+That one sounds best after midnight.
+Which is when it is.
+Funny how that works.
+
+@backsell_stack_15
+#: category=backsell
+I'm putting that one back in the stack.
+Gently.
+It's earned it.
+
+@backsell_cold_16
+#: category=backsell weather=cold
+I wrapped up warm for that one.
+Both blankets.
+Do not tell the cat.
+
+@backsell_replay_17
+#: category=backsell days=3-
+I'd play that one twice if I could.
+But there are so many more.
+Last Hope Radio, one hundred point four.
+
+@backsell_lazy_18
+#: category=backsell tod=day
+Afternoon songs are the best songs.
+Nobody's in a hurry.
+Especially not me.
+
+@backsell_clear_19
+#: category=backsell weather=clear
+Clear skies and a good record.
+I can't ask for more.
+Well. A sandwich. But not much.
+
+@backsell_sigh_20
+#: category=backsell
+That was a good sigh of a song.
+I needed that.
+Maybe you did too.

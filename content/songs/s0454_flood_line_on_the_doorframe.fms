@@ -1,0 +1,58 @@
+# flood line on the doorframe: batch O
+# est 3:13
+id: s0454_flood_line_on_the_doorframe
+title: Flood Line on the Doorframe
+artist: a004_darlene_tuckett
+year: 1978
+genre: country
+mood: tender, hopeful
+energy: 2
+tod: evening
+weather: any
+season: spring
+phase: any
+themes: home, family, rebuilding
+vocal: f
+source: library
+bpm: 82
+seed: 45401
+meter: 3
+style: classic country waltz ballad, weeping pedal steel, soft brushed drums, upright bass, warm female vocal, 1970s Nashville feel, slow three-quarter time
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 12
+lyrics: Daddy notched our heights each birthday on the pantry frame
+lyrics: Little pencil lines climbing up to show how tall we stood
+lyrics: Then March came down the holler and the creek forgot its bed
+lyrics: And left a muddy ribbon past my little brother's head
+
+[section chorus]
+bars: 12
+lyrics: Mark it with a pencil, write the date beside it plain
+lyrics: We'll measure what the water took and measure what remains
+lyrics: The river reached the doorframe but it never reached the sky
+lyrics: Mark it with a pencil, and we'll grow past it by and by
+
+[section verse2]
+bars: 12
+lyrics: Mama scrubbed the floors until her knuckles split and bled
+lyrics: The neighbors shoveled mud out and they hauled the ruin away
+lyrics: The wedding pictures warped and curled above the iron bed
+lyrics: But the yard was full of people, and they stayed the day
+
+[section solo]
+bars: 8
+
+[section verse3]
+bars: 12
+lyrics: Now the walls are dry and yellow, paint on every stain
+lyrics: Except one little pencil mark that Daddy wouldn't hide
+lyrics: Beside the line he wrote a date in letters bold and plain
+lyrics: "We were here, and so was the river. Still here"
+
+[section outro]
+bars: 4

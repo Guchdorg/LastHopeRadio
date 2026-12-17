@@ -1,0 +1,50 @@
+# grain elevator choir: batch B14
+id: s1668_grain_elevator_choir
+title: Grain Elevator Choir
+artist: a192_blue_collar_sky
+year: 1989
+genre: heartland_rock
+mood: hopeful, defiant
+energy: 4
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: small_town, work, home
+vocal: group
+source: library
+bpm: 118
+style: late 1980s anthemic heartland rock, piano, jangly guitar, steady drums, big group singalong vocals, wide open and proud
+seed: 72378
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:58
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Harvest dust on the evening air
+lyrics: Trucks line up to weigh
+lyrics: The elevator's shining tall
+lyrics: Like a steeple for the day
+[section chorus]
+bars: 8
+lyrics: Grain elevator choir, sing it high
+lyrics: Every bushel is a prayer
+lyrics: Grain elevator choir, light the sky
+lyrics: We've got something to share
+[section verse2 < verse]
+lyrics: Kids climb on the tailgate
+lyrics: Farmers swap their news
+lyrics: Coffee at the co-op counter
+lyrics: Worn out work boots and shoes
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Rain or drought, we all hold on
+lyrics: This town is stitched together
+lyrics: By the stubborn love of land
+lyrics: And a handshake in the weather
+[section outro]
+bars: 8

@@ -1,0 +1,47 @@
+# rest stop philosophy: batch L
+# est 2:52 (172s, 76 bars)
+id: s0345_rest_stop_philosophy
+title: Rest Stop Philosophy
+artist: a089_dim_hallway
+year: 1989
+genre: alt_rock
+mood: melancholy, wry
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: road, night, memory
+vocal: group
+source: library
+bpm: 106
+style: moody indie rock, reverb guitar, steady drums, hushed male vocal, brooding bass, sparse and nocturnal, late 80s
+seed: 6478
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 16
+[section verse]
+bars: 8
+lyrics: Rest stop at three in the morning, I'm the only car
+lyrics: The soda machine is buzzing and it's selling nothing good
+lyrics: There's a map on the wall with a red dot saying where we are
+lyrics: And I'm thinking that I'm lost in a way I never would
+[section chorus]
+bars: 8
+lyrics: Rest stop, rest stop, where does anybody go
+lyrics: Rest stop, rest stop, nowhere that I know
+lyrics: We're all just waiting for the light to come around
+lyrics: Rest stop, rest stop, sitting on the ground
+[section verse2]
+bars: 8
+lyrics: A trucker with a thermos is staring at his shoes
+lyrics: A family's in a minivan and asleep in a row
+lyrics: I read the posted warnings and the Kentucky rules
+lyrics: And I wonder where they're going, and I'll never know
+[section bridge]
+bars: 4
+lyrics: Somebody left a sweater on the picnic table
+lyrics: Somebody left a sandwich in the grass
+[section outro]
+bars: 16

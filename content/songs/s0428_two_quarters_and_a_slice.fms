@@ -1,0 +1,52 @@
+# two quarters and a slice: batch N song
+# est 3:06
+id: s0428_two_quarters_and_a_slice
+title: Two Quarters and a Slice
+artist: a068_chip_valentine
+year: 1988
+genre: pop80s
+mood: upbeat, tender
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, humor, friends
+vocal: m
+source: library
+bpm: 124
+style: bright late-80s pop, punchy synth bass, gated snare, sparkling keyboard hooks, chorus guitar, energetic male lead with layered backing vocals
+seed: 42820
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 24
+lyrics: Friday at the arcade, I've got two quarters in my hand
+lyrics: she's in the corner playing like she's got a master plan
+lyrics: I watch her beat the high score and I forget my name
+lyrics: I've got no moves, I've got no lines, but I'm in the game
+[section chorus]
+bars: 8
+lyrics: Two quarters and a slice, that's all I've got tonight
+lyrics: a pocketful of nerve and a hopeful appetite
+lyrics: two quarters and a slice, I'll buy it for the two of us
+lyrics: and if she says it's not too much,
+lyrics: I'll know it's love, no fuss
+[section verse2]
+bars: 24
+lyrics: She turns around, she's got a
+lyrics: smile that cracks the neon light
+lyrics: she says, you play the second one,
+lyrics: I'll watch you lose the fight
+lyrics: I put my coin in, shaking, and I lose in thirty seconds flat
+lyrics: she laughs, and says, it's all right, I like you for that
+[section bridge]
+bars: 8
+lyrics: The jukebox plays a slow one now
+lyrics: the cheese is stretching everywhere
+lyrics: we're sitting on the curb outside
+lyrics: and nobody's keeping score
+[section outro]
+bars: 4

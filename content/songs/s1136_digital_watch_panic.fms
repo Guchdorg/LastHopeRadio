@@ -1,0 +1,50 @@
+# digital watch panic: est 2:57
+id: s1136_digital_watch_panic
+title: Digital Watch Panic
+artist: a201_plastic_meridian
+year: 1983
+genre: new_wave
+mood: upbeat, wry
+energy: 5
+tod: morning
+weather: any
+season: any
+phase: any
+themes: humor, work
+vocal: group
+source: library
+bpm: 146
+style: new wave pop, angular guitar, buzzing synth, electronic drums, nasal male vocal, jittery energy, jittery new wave pop, angular guitar, buzzing synth, electronic drums, nasal male vocal, caffeine-fueled energy, early 1980s
+seed: 4530
+form: intro verse chorus verse2 chorus bridge solo chorus chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Beep beep beep, it's half past six
+lyrics: Digital numbers in a hurry fix
+lyrics: Late for the bus and my shoes are gone
+lyrics: Tie's in a knot and the day is on
+[section chorus]
+bars: 8
+lyrics: Digital watch panic
+lyrics: Seconds in a manic
+lyrics: Digital watch panic
+lyrics: Run, run, run, I'm late
+[section verse2 < verse]
+lyrics: Alarm goes off in my left ear
+lyrics: Alarm goes off in my right, and near
+lyrics: Toast is burning and the cat's on the floor
+lyrics: Is it nine or is it more
+[section bridge]
+bars: 8
+lyrics: Time is a number on a little gray screen
+lyrics: It never stops, it's fast and mean
+lyrics: I take off the watch and throw it in the sea
+lyrics: Now the time is only me
+[section solo]
+bars: 44
+[section outro]
+bars: 4

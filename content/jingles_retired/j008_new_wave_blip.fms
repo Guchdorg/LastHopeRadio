@@ -1,0 +1,15 @@
+id: j008_new_wave_blip
+title: New Wave Blip
+genre: new_wave
+style: new wave radio jingle, angular guitar, pulsing synth bass, drum machine, cool deadpan vocal, quirky and tight, station ID
+bpm: 132
+seed: 108
+phase: any
+form: intro tag
+
+[section intro]
+bars: 1
+[section tag]
+bars: 3
+lyrics: Last Hope Radio,
+lyrics: one hundred point four, still here

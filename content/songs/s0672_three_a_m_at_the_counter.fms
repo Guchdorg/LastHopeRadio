@@ -1,0 +1,51 @@
+# three a.m. at the counter: batch T
+id: s0672_three_a_m_at_the_counter
+title: Three A.M. at the Counter
+artist: a131_gloria_winslow
+year: 1968
+genre: jazz_lounge
+mood: melancholy, wry
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, memory, small_town
+vocal: f
+bpm: 72
+seed: 70018
+source: library
+style: smoky jazz vocal, piano trio, upright bass, brushed drums, rich female alto, late 1960s, slow torch ballad, after-hours feel
+form: intro verse chorus verse2 chorus solo verse3 outro
+# est 3:06
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The neon fizzes and the coffee's gone black
+lyrics: The waitress hums a tune from a long time back
+lyrics: A cabbie in the corner stirs his cup of tea
+lyrics: And the clock on the wall has got no pity for me
+[section chorus]
+bars: 8
+lyrics: Three A.M. at the counter, one more cup of the night
+lyrics: Three A.M. at the counter, in a flat yellow light
+lyrics: Everybody here is waiting on a morning to begin
+lyrics: Three A.M. at the counter, and the door's let in the wind
+[section verse2]
+bars: 8
+lyrics: There's a nurse in a white shoe with her coat half on
+lyrics: A printer still stained from the day that's gone
+lyrics: A pie in the case that nobody's tried
+lyrics: And a dime in the jukebox that slipped inside
+[section solo]
+bars: 8
+[section verse3]
+bars: 8
+lyrics: Dawn's a thin line on the edge of the street
+lyrics: The bread truck's rumbling with a warm wheat heat
+lyrics: So I leave a tip for the girl at the till
+lyrics: And I walk to the corner and wait there still
+[section outro]
+bars: 4

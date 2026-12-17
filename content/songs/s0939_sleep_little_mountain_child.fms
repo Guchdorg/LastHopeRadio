@@ -1,0 +1,44 @@
+# sleep, little mountain child: batch Z
+id: s0939_sleep_little_mountain_child
+title: Sleep, Little Mountain Child
+artist: a117_roscoe_and_alma_teague
+year: 1963
+genre: bluegrass
+mood: peaceful, tender
+energy: 1
+tod: night
+weather: any
+season: any
+phase: any
+themes: family, nature, home
+vocal: duet
+bpm: 76
+style: bluegrass duet, banjo, flat-top guitar, fiddle, tight male and female harmony vocals, gentle bluegrass lullaby, soft banjo roll, fiddle, upright bass, tender duet harmonies, early 1960s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:09
+source: library
+seed: 82363
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sleep, little mountain child
+lyrics: The hollow's dark and still
+lyrics: The whippoorwill is calling
+lyrics: From the old pine hill
+[section chorus]
+bars: 8
+lyrics: Sleep now, sleep now
+lyrics: The stars are on the creek
+lyrics: Sleep now, sleep now
+lyrics: Not a sound to speak
+[section verse2 < verse]
+lyrics: Your granddaddy's fiddle
+lyrics: Hangs upon the wall
+lyrics: Dream of dancing music
+lyrics: And no one's hurt at all
+[section solo]
+bars: 12
+[section outro]
+bars: 4

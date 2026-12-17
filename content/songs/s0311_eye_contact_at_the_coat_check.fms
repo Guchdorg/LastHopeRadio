@@ -1,0 +1,47 @@
+# eye contact at the coat check: est 3:01
+id: s0311_eye_contact_at_the_coat_check
+title: Eye Contact at the Coat Check
+artist: a127_mirror_hotel
+year: 1984
+genre: new_wave
+mood: wry, upbeat
+energy: 4
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: love, humor
+vocal: group
+source: library
+bpm: 132
+style: sleek new wave, shimmering synths, driving bass, crisp drums, detached male vocal, 1980s new wave, jittery angular guitar, pulsing synthesizers, tight drum machine, quirky detached male vocal with nervous energy, danceable
+seed: 11618
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: You handed your coat to the girl with the tag
+lyrics: I handed mine, and I started to lag
+lyrics: We locked eyes for a second, then we both looked away
+lyrics: Numbers on paper, and nothing to say
+[section chorus]
+bars: 8
+lyrics: Eye contact at the coat check
+lyrics: Eye contact, I'm a wreck
+lyrics: Eye contact at the coat check
+lyrics: Eye contact, what the heck
+[section verse2 < verse]
+lyrics: The music was too loud and the floor was too small
+lyrics: You said something clever, but I missed it all
+lyrics: I nodded and I smiled like a man with a clue
+lyrics: And I wondered what to do
+[section bridge]
+bars: 8
+lyrics: Ticket number twenty-two
+lyrics: Is it me, or is it you
+[section intro]
+bars: 8
+[section solo]
+bars: 36
+[section outro]
+bars: 8

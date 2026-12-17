@@ -1,0 +1,51 @@
+# moon over the cornshocks: est 3:00 (180s)
+id: s0517_moon_over_the_cornshocks
+title: Moon Over the Cornshocks
+artist: a060_barley_moon
+year: 1984
+genre: folk
+mood: peaceful, tender
+energy: 2
+tod: night, evening
+weather: clear
+season: fall
+phase: any
+themes: nature, night, family
+vocal: group
+source: library
+bpm: 84
+meter: 3
+style: contemporary folk waltz, acoustic guitars, hand drum, accordion, gentle group harmonies, harvest-time warmth, 1980s
+seed: 49919
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The corn is cut and standing in its tents
+lyrics: Like a village of old women, gray and bent
+lyrics: The wagon's done, the horses stamp and sigh
+lyrics: And the moon comes up like a pie in the sky
+[section chorus]
+bars: 8
+lyrics: Moon over the cornshocks, round and slow
+lyrics: Tell the old field what it already knows
+lyrics: That the work is done and the barn is full
+lyrics: And the autumn night is soft as wool
+[section verse2]
+bars: 8
+lyrics: Granddad rolled a cigarette that he never lit
+lyrics: Sat on the fender and he thought a bit
+lyrics: Said, Seventy harvests under this same moon
+lyrics: And I've never seen it hurry, and it's never been too soon
+[section solo]
+bars: 28
+[section verse3]
+bars: 8
+lyrics: The children chase the shadows round the shocks
+lyrics: Hiding from each other in the rows of stalks
+lyrics: And I think, Let them run till they fall in the dew
+lyrics: While the moon keeps its count of me and you
+[section outro]
+bars: 4

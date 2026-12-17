@@ -1,0 +1,43 @@
+# december in the window: batch Q
+id: s0580_december_in_the_window
+title: December in the Window
+artist: a131_gloria_winslow
+year: 1972
+genre: jazz_lounge
+mood: tender, melancholy
+energy: 2
+tod: evening, night
+weather: snow
+season: winter
+phase: any
+themes: home, memory, love
+vocal: f
+bpm: 66
+seed: 44095
+source: library
+style: smoky jazz vocal, piano trio, upright bass, brushed drums, rich female alto, slow ballad, 1970s
+form: intro verse chorus verse2 chorus chorus outro
+# est 3:09
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: December's in the window and the frost is on the pane
+lyrics: A single bulb is shining on the street
+lyrics: I'm thinking of the winters that we walked through
+lyrics: And the way you used to hum along to the beat
+[section chorus]
+bars: 8
+lyrics: December in the window, I'm remembering you
+lyrics: December in the window, and the snow is falling too
+lyrics: December in the window, a small and lonely light
+lyrics: December in the window, goodnight
+[section verse2]
+bars: 8
+lyrics: The mantel clock is ticking, and the cat is on my lap
+lyrics: A radio is playing something soft and slow
+lyrics: I've got a little whiskey and a woolen blanket cap
+lyrics: And the way that you would kiss me when it snowed
+[section outro]
+bars: 8

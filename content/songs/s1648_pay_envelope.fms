@@ -1,0 +1,50 @@
+# pay envelope: batch B14
+id: s1648_pay_envelope
+title: Pay Envelope
+artist: a038_rex_halvorsen
+year: 1983
+genre: classic_rock
+mood: defiant, upbeat
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, small_town, freedom
+vocal: m
+source: library
+bpm: 128
+style: early 1980s roots rock, rhythmic guitar, rolling piano, solid drums, raspy male vocal, steady and punchy
+seed: 71318
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Whistle blows at five o'clock
+lyrics: Time clock punches shut
+lyrics: I carry home a paper sack
+lyrics: And a hole where my hope was cut
+[section chorus]
+bars: 8
+lyrics: Pay envelope, pay envelope
+lyrics: Thin as a slice of ham
+lyrics: Pay envelope, pay envelope
+lyrics: Hold on, here I am
+[section verse2 < verse]
+lyrics: Foreman says there's overtime
+lyrics: Wife says supper's cold
+lyrics: I fold the money in my shoe
+lyrics: Where the good luck gets old
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: One day I'll own the shop
+lyrics: And hang the clock outside
+lyrics: Let the whistle blow for no one
+lyrics: And let the river ride
+[section outro]
+bars: 8

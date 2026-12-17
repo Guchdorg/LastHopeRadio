@@ -1,0 +1,50 @@
+# thrift store cardigan: batch B15
+id: s1706_thrift_store_cardigan
+title: Thrift Store Cardigan
+artist: a091_fuzzbucket
+year: 1990
+genre: alt_rock
+mood: wry, defiant
+energy: 4
+tod: day
+weather: any
+season: fall
+phase: any
+themes: humor, small_town
+vocal: group
+bpm: 138
+style: scruffy early 90s alt-rock, fuzzy guitars, loose punchy drums, shouted slacker vocals, lo-fi energy
+seed: 51942
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:07
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Dollar fifty for the sleeve
+lyrics: Somebody's grandpa wore it first
+lyrics: Smells like cedar, smells like leave
+lyrics: It's the worst, it's the best, it's cursed
+[section chorus]
+bars: 12
+lyrics: Thrift store cardigan, I'm warm
+lyrics: Thrift store cardigan, I'm wild
+lyrics: Thrift store cardigan, my uniform
+lyrics: Thrift store cardigan, a rumpled child
+[section verse2 < verse]
+lyrics: Button's missing on the cuff
+lyrics: Pocket full of lint
+lyrics: It's a little bit too rough
+lyrics: But it has a hint
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Don't care, don't care
+lyrics: What the neighbors say
+lyrics: Don't care, don't care
+lyrics: It's my kind of day
+[section outro]
+bars: 4

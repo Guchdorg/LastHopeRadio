@@ -1,0 +1,44 @@
+# heat lightning blues: batch V
+id: s0773_heat_lightning_blues
+title: Heat Lightning Blues
+artist: a113_roxanne_teal
+year: 1988
+genre: blues
+mood: tense, defiant
+energy: 4
+tod: night
+weather: storm
+season: summer
+phase: any
+themes: night, nature
+vocal: f
+bpm: 104
+style: modern blues rock, fiery electric guitar, organ, solid drums, smoky female vocal, late 1980s, sweaty and electric
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:05
+source: library
+seed: 82197
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hot as a skillet and there's no wind at all
+lyrics: Heat lightning flashing like a faraway call
+lyrics: Porch swing creaking, and the dogs won't sleep
+lyrics: I'm sitting in the dark with a secret to keep
+[section chorus]
+bars: 8
+lyrics: I've got the heat lightning blues
+lyrics: Nothing left to win or lose
+lyrics: Flash in the sky, but no rain
+lyrics: Heat lightning blues, and the pain
+[section verse2 < verse]
+lyrics: Fireflies are blinking in the field of rye
+lyrics: Every flash is telling me goodbye
+lyrics: Promised I'd forget you when the weather turned
+lyrics: But the heat lightning keeps the old fire burned
+[section solo]
+bars: 32
+[section outro]
+bars: 4

@@ -1,0 +1,59 @@
+# mama's recipe: est 3:05
+id: s0173_mamas_recipe
+title: Mama's Recipe
+artist: a149_lady_ember
+year: 1991
+genre: hiphop
+mood: tender, hopeful
+energy: 3
+tod: day, evening
+weather: any
+season: fall
+phase: any
+themes: family, home, memory
+vocal: f
+source: library
+bpm: 88
+style: 1991 smooth hip hop, mellow soulful sample loop, deep warm bass, crisp boom bap drums, confident female rap with clear flow, sung soulful hook
+seed: 17329
+form: intro verse hook verse2 hook break hook outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Index card in her handwriting, stained with a thumb
+lyrics: flour on the corner like a snowfall drum
+lyrics: first line says a pinch, second says a cup
+lyrics: she never wrote the secret, said you'll figure it up
+lyrics: Kitchen at six with the radio on
+lyrics: gospel on the dial and the light of the dawn
+lyrics: I'd stand on a stool just to see in the bowl
+lyrics: she'd say stir with your heart, kid, and stir with your soul
+lyrics: Cornbread in the skillet, greens on the stove
+lyrics: all the aunties gathering like a chorus in the cove
+lyrics: no one left the table till the plates were clean
+lyrics: that's the only kind of church I ever really seen
+[section verse2 < verse]
+lyrics: Now I'm in my own place with a pot and a pan
+lyrics: trying to bring the taste back, doing what I can
+lyrics: it comes out close, but it's missing something small
+lyrics: then I hear her laugh, and I remember it all
+lyrics: The secret was the time that she took with me
+lyrics: not the butter, not the salt, not the sugar, you see
+lyrics: it's the hand on my shoulder and the song in the air
+lyrics: it's the way she said grace, and the love in the prayer
+lyrics: So I call up my cousin and I call up my friend
+lyrics: set a long wooden table with no start and no end
+lyrics: and I cook what she taught, and I pass down the plate
+lyrics: from the old to the young, it's never too late
+[section hook]
+bars: 8
+lyrics: Mama's recipe, stir it slow
+lyrics: Mama's recipe, let it grow
+lyrics: a little bit of love and a whole lot of time
+lyrics: Mama's recipe, the taste is mine
+[section break]
+bars: 12
+[section outro]
+bars: 4

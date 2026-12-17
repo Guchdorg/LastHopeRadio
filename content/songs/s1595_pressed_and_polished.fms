@@ -1,0 +1,44 @@
+# pressed and polished: batch B12
+id: s1595_pressed_and_polished
+title: Pressed and Polished
+artist: a219_the_cufflink_syndicate
+year: 1986
+genre: soul_rnb
+mood: upbeat, wry
+energy: 4
+tod: night
+weather: any
+season: summer
+phase: any
+themes: night, love, humor
+vocal: group
+source: library
+bpm: 110
+style: 1980s Minneapolis synth-funk band, drum machine, synth stabs, slap bass, swaggering male frontman, group shouts
+seed: 30945
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:54
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pressed my shirt at half past eight
+lyrics: Starch so sharp it cuts the air
+lyrics: Satin tie and patent shoes
+lyrics: Nobody's got my style
+[section chorus]
+bars: 8
+lyrics: Pressed and polished, step on in
+lyrics: Pressed and polished, watch me spin
+lyrics: Every crease is a promise
+lyrics: Pressed and polished, let's begin
+[section verse2 < verse]
+lyrics: The mirror knows I'm looking good
+lyrics: The band says take it slow
+lyrics: I slide across the sticky floor
+lyrics: And the whole room says oh
+[section solo]
+bars: 32
+[section outro]
+bars: 4

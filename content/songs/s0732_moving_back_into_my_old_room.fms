@@ -1,0 +1,44 @@
+id: s0732_moving_back_into_my_old_room
+title: Moving Back Into My Old Room
+artist: a010_ray_don_whitlow
+year: 1982
+genre: country
+mood: wry, melancholy
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: home, humor
+vocal: m
+bpm: 88
+style: outlaw country, gravelly baritone vocal, twin acoustic guitars, harmonica, brushed drums, late 70s feel, rueful and wry
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:05
+source: library
+seed: 81532
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I'm thirty-two, and Mama's made my bed
+lyrics: the same old quilt I had when I was nine
+lyrics: meatloaf's on the stove, she says, sit down
+lyrics: and she's not asking why I'm back in town
+[section chorus]
+bars: 12
+lyrics: Moving back in my old room, just a while
+lyrics: a duffel and a dog, and a tired smile
+lyrics: Mama set a plate, she knew I'd come
+lyrics: moving back in my old room, I'm home
+[section verse2 < verse]
+lyrics: Dad says nothing, hands me a wrench
+lyrics: we fix the leaky sink in the heat
+lyrics: he says, son, a man can lose his way
+lyrics: claps my shoulder, and we sit to eat
+[section solo]
+bars: 8
+[section outro]
+bars: 4
+

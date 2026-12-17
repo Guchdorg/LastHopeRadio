@@ -1,0 +1,47 @@
+# alibi number nine: est 2:54 (174s)
+id: s0047_alibi_number_nine
+title: Alibi Number Nine
+artist: a032_gideon_flatt
+year: 1980
+genre: classic_rock
+mood: upbeat, wry
+energy: 4
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: humor, love
+vocal: m
+source: library
+bpm: 132
+style: guitar-driven rock, crunchy rhythm guitar, big drums, gritty male vocal, singalong chorus, cheeky handclaps, upbeat shuffle, 1980s sound
+seed: 4201
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Told her I was working late, but my shift was done by nine
+lyrics: Said the truck broke down, but I never left the line
+lyrics: She's got a nose like a bloodhound and a mind like a trap
+lyrics: There's a pie in the kitchen and it's headed for my lap
+[section verse2 < verse]
+lyrics: First I said I ran out of gas, then I said the road was shut
+lyrics: Then I blamed my brother Earl for the way my story goes
+lyrics: Number seven was the dog, number eight was the rain
+lyrics: Now I'm standing on the porch with a bouquet and a prayer
+[section chorus]
+bars: 8
+lyrics: Alibi number nine, it's the best I've got
+lyrics: Alibi number nine, and she knows it's not
+lyrics: She's laughing in the doorway with her arms crossed tight
+lyrics: Alibi number nine, and I'm home tonight
+[section bridge]
+bars: 4
+lyrics: So I'll tell the truth at last
+lyrics: Sorry that I'm home so fast
+[section solo]
+bars: 44
+[section intro]
+bars: 4
+[section outro]
+bars: 4

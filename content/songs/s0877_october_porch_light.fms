@@ -1,0 +1,44 @@
+# october porch light: batch Y
+id: s0877_october_porch_light
+title: October Porch Light
+artist: a042_sheila_navarro
+year: 1982
+genre: soft_rock
+mood: tender, peaceful
+energy: 2
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: home, memory, love
+vocal: f
+bpm: 84
+style: smooth soft rock, electric piano, gentle acoustic guitar, light drums, silky female vocal, early 1980s smooth soft rock, electric piano, gentle acoustic guitar, light brushed drums, warm female vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82301
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Leaves are piling by the steps
+lyrics: A sweater on the rail
+lyrics: Pumpkins on the porch and a moth
+lyrics: Circling the yellow light, so pale
+[section chorus]
+bars: 8
+lyrics: Leave the porch light on
+lyrics: October's coming home
+lyrics: Leave the porch light on
+lyrics: So I don't walk alone
+[section verse2 < verse]
+lyrics: Cider on the stove again
+lyrics: Window glowing gold
+lyrics: Somebody's walking up the lane
+lyrics: Somebody I used to hold
+[section solo]
+bars: 16
+[section outro]
+bars: 4

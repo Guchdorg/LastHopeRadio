@@ -1,0 +1,47 @@
+id: s0710_stoop_steps_and_spaghetti
+title: Stoop Steps and Spaghetti
+artist: a003_the_mason_street_crew
+year: 1991
+genre: hiphop
+mood: upbeat, tender
+energy: 3
+tod: evening
+weather: any
+season: summer
+phase: any
+themes: family, memory
+vocal: group
+bpm: 92
+style: boom-bap hip hop, dusty drum break, warm bass, soulful sample loop, relaxed confident group raps, early 90s production, clean and friendly
+form: intro verse chorus verse2 chorus verse3 chorus outro
+# est 2:57
+source: library
+seed: 80366
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Grandma's on the third floor stirring the pot
+lyrics: sauce on the burner, the whole block hot
+lyrics: I'm on the stoop with my cousins in a row
+lyrics: waiting on the window for the word to go
+[section chorus]
+bars: 12
+lyrics: Stoop steps and spaghetti, Sunday never gets old
+lyrics: a warm bowl waiting on the cold
+lyrics: everybody's got a seat, nobody's alone
+lyrics: stoop steps and spaghetti, that's home
+[section verse2 < verse]
+lyrics: Uncle brings his records, stacks them by the door
+lyrics: little sister's dancing on the kitchen floor
+lyrics: Mama says, set a plate on the rail
+lyrics: for the neighbor who'll be by without fail
+[section verse3 < verse]
+lyrics: Now I'm grown with a place across town
+lyrics: but I catch that sauce when the wind comes down
+lyrics: I climb the steps with a loaf in my hand
+lyrics: she's in the window, like she planned
+[section outro]
+bars: 4
+

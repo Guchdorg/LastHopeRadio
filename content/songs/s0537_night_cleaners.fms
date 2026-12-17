@@ -1,0 +1,50 @@
+# night cleaners: est 2:58 (179s)
+id: s0537_night_cleaners
+title: Night Cleaners
+artist: a127_mirror_hotel
+year: 1985
+genre: new_wave
+mood: melancholy, tender
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, work, small_town
+vocal: group
+source: library
+bpm: 118
+style: sleek new wave, shimmering synths, driving bass, crisp drums, detached male vocal, cool and nocturnal, mid 80s
+seed: 49939
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: They come when we leave, with their buckets and their carts
+lyrics: They know all our secrets by the notes in our hearts
+lyrics: They empty out the wastebins of the day we've lived through
+lyrics: They polish all the surfaces, and they're gone by the dew
+[section chorus]
+bars: 8
+lyrics: Night cleaners, night cleaners
+lyrics: Wiping off the day, wiping off the day
+lyrics: Night cleaners, night cleaners
+lyrics: They leave it shining, and they slip away
+[section verse2]
+bars: 8
+lyrics: Maria knows the boss's desk by the photographs and gum
+lyrics: Ray hums a song about a place that he's from
+lyrics: They never meet the people whose offices they keep
+lyrics: But they know them all by what they toss, and what they keep
+[section solo]
+bars: 28
+[section verse3]
+bars: 8
+lyrics: At dawn the first commuter turns the key in the door
+lyrics: Everything is spotless and he doesn't know what for
+lyrics: And across the empty lot, a bus pulls out slow
+lyrics: With the ones who made the morning, and nobody will know
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# gravel dust girl: batch B03
+id: s1189_gravel_dust_girl
+title: Gravel Dust Girl
+artist: a158_cheyenne_mabry
+year: 1992
+genre: country
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: small_town, freedom
+vocal: f
+bpm: 118
+style: early 1990s new country, bright acoustic strum, crisp electric lead, fiddle fills, clear spirited female vocal, big singalong chorus
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:58
+source: library
+seed: 66876
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Windows down on a washboard road
+lyrics: Dust behind me like a flag
+lyrics: Radio turned up to the last good song
+lyrics: Left the county fair in the dust and the rag
+[section chorus]
+bars: 8
+lyrics: I'm a gravel dust girl, I'm a county road swirl
+lyrics: Everything I own's in the back of this truck
+lyrics: I'm a gravel dust girl, watch me go and twirl
+lyrics: Say a prayer for the tires, wish me luck
+[section verse2 < verse]
+lyrics: Mama waved from the garden gate
+lyrics: Daddy said drive slow, I said I will
+lyrics: Fifteen miles to the nearest light
+lyrics: And I'm already missing that hill
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Somewhere past the river and the rail line
+lyrics: There's a town I haven't seen
+lyrics: I'll send a card, I'll call at noon
+lyrics: I'm just getting out while it's June
+[section outro]
+bars: 4

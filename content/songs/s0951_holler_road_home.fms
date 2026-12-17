@@ -1,0 +1,44 @@
+# holler road home: batch AA
+id: s0951_holler_road_home
+title: Holler Road Home
+artist: a162_black_ash_highway
+year: 1977
+genre: classic_rock
+mood: defiant, hopeful
+energy: 4
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: road, home, memory
+vocal: group
+bpm: 118
+style: 1970s hard rock, crunchy riffs, wailing lead guitar, big drum fills, high male vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:58
+source: library
+seed: 82375
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Coal dust on my daddy's hands
+lyrics: Crooked road through the Cumberland
+lyrics: Seven curves and a mountain stream
+lyrics: Mama's light is a yellow gleam
+[section chorus]
+bars: 8
+lyrics: Take me down the holler road home
+lyrics: Where the hills lean in, I'm not alone
+lyrics: Wheels on gravel, wind in my hair
+lyrics: Holler road home, I'm almost there
+[section verse2 < verse]
+lyrics: Pick-up rattles on the old bridge planks
+lyrics: Whip-poor-will sings in the leaning banks
+lyrics: Chimney smoke in the evening sky
+lyrics: Home's a place you can't ride by
+[section solo]
+bars: 40
+[section outro]
+bars: 4

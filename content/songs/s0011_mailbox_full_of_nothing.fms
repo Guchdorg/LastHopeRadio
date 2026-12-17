@@ -1,0 +1,50 @@
+# mailbox full of nothing: batch A
+id: s0011_mailbox_full_of_nothing
+title: Mailbox Full of Nothing
+artist: a011_sue_ellen_overby
+year: 1976
+genre: country
+mood: melancholy, tender
+energy: 1
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: loss, home
+vocal: f
+bpm: 62
+seed: 11866
+meter: 3
+source: library
+style: country heartbreak ballad, weeping steel guitar, sad piano, soft slow drums, aching female vocal, 1970s Nashville strings, very slow waltz
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:05
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I walk down to the mailbox every day at half past three
+lyrics: the gravel's gone to powder where I've worn it with my feet
+lyrics: there's a bill from the electric and a flyer for a sale
+lyrics: and a space inside the box the shape of you
+[section chorus]
+bars: 8
+lyrics: A mailbox full of nothing, a heart full of you
+lyrics: I still lift the little flag, I don't know what to do
+lyrics: the postman tips his hat and he looks away from me
+lyrics: a mailbox full of nothing, and a long, long day to go
+[section verse2 < verse]
+lyrics: The ink on your last letter has been fading for a year
+lyrics: I've folded it so many times it's soft as cotton cloth
+lyrics: I know it word for word, but I take it out and read
+lyrics: just to see your handwriting leaning to the left
+[section solo]
+bars: 8
+[section verse3 < verse]
+lyrics: Someday there'll be an envelope with something in your hand
+lyrics: and I'll sit down on the step and I won't open it for hours
+lyrics: I'll hold it to the sunlight and I'll know you're alive
+lyrics: and that's all the news I'll ever need from you
+[section outro]
+bars: 4

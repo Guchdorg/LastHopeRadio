@@ -1,0 +1,50 @@
+# inventory man: est 2:40
+id: s0222_inventory_man
+title: Inventory Man
+artist: a129_lazlo_kerr
+year: 1987
+genre: new_wave
+mood: wry, melancholy
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, night, humor
+vocal: m
+bpm: 120
+style: mid 80s synth new wave, stark drum machine, icy analog synth lines, clean chorused guitar, cool detached male vocal, minimal and catchy
+seed: 18439
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+source: library
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Counting the boxes in the back of the store
+lyrics: twelve hundred widgets and a thousand more
+lyrics: I tick every number on a clipboard sheet
+lyrics: and I whistle a tune with no repeat
+[section chorus]
+bars: 8
+lyrics: I'm the inventory man, I count what's left
+lyrics: the missing, the damaged, the signed-for, the theft
+lyrics: nine, ten, eleven, and I lose my place
+lyrics: I'm the inventory man, with a tired face
+[section verse2]
+bars: 8
+lyrics: Shelf thirty-one has a ghost in the tin
+lyrics: a broken-down bicycle bell and a pin
+lyrics: I count it, I log it, I seal it up neat
+lyrics: and the numbers go home on my feet
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Somebody's got to know what we've got
+lyrics: somebody's got to count it, like it or not
+lyrics: and at the end of the night when the tally is done
+lyrics: I add up myself, and I'm one
+[section outro]
+bars: 8

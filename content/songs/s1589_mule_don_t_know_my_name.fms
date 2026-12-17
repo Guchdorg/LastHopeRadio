@@ -1,0 +1,44 @@
+# mule don't know my name: batch B12
+id: s1589_mule_don_t_know_my_name
+title: Mule Don't Know My Name
+artist: a195_blind_henry_tolbert
+year: 1961
+genre: blues
+mood: melancholy, wry
+energy: 2
+tod: morning
+weather: hot
+season: summer
+phase: any
+themes: work, humor, home
+vocal: m
+source: library
+bpm: 78
+style: acoustic delta blues, slide guitar, stomping foot, gravelly male vocal, 1950s field recording feel, sparse
+seed: 83430
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Plowing the back forty in the heat
+lyrics: Mule just stares and flicks his ear
+lyrics: I've fed him every morning for ten years
+lyrics: Mule don't know my name
+[section chorus]
+bars: 8
+lyrics: Mule don't know my name
+lyrics: Mule don't know my name
+lyrics: Tell him I'm the one with the oats
+lyrics: Mule don't know my name
+[section verse2 < verse]
+lyrics: My wife called me from the kitchen door
+lyrics: I said hush, I'm in a quarrel
+lyrics: The mule looked up and brayed one time
+lyrics: I took it as a yes
+[section solo]
+bars: 8
+[section outro]
+bars: 4

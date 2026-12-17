@@ -1,0 +1,44 @@
+# last bus out of louisville: batch W
+id: s0821_last_bus_out_of_louisville
+title: Last Bus Out of Louisville
+artist: a133_dolores_quince
+year: 1968
+genre: jazz_lounge
+mood: melancholy, tender
+energy: 1
+tod: night
+weather: clear
+season: any
+phase: any
+themes: road, night, memory
+vocal: f
+bpm: 70
+style: torchy jazz vocal, muted trumpet, piano, upright bass, soft brushed drums, warm female voice, slow and smoky, late 1960s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:12
+source: library
+seed: 82245
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The last bus leaves at half past one
+lyrics: Streetlights fade and the day is done
+lyrics: I held your hand at the terminal door
+lyrics: And promised I'd call, but I'm not sure
+[section chorus]
+bars: 8
+lyrics: Last bus out of Louisville
+lyrics: Take me where the night is still
+lyrics: Last bus out of Louisville
+lyrics: I'm leaving, but I will
+[section verse2 < verse]
+lyrics: Window glass and a quiet ride
+lyrics: City lights fall far behind
+lyrics: Somewhere the highway meets the dawn
+lyrics: I'll still be humming this song
+[section solo]
+bars: 8
+[section outro]
+bars: 4

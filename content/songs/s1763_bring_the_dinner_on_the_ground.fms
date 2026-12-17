@@ -1,0 +1,48 @@
+# bring the dinner on the ground: batch B16
+id: s1763_bring_the_dinner_on_the_ground
+title: Bring the Dinner on the Ground
+artist: a145_reverend_amos_pettigrew
+year: 1972
+genre: gospel
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: faith, family, friends
+vocal: m
+source: library
+bpm: 108
+style: gospel preacher blues, 1970s, piano, handclaps, choir, booming male vocal, joyful
+seed: 55630
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:49
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: After the sermon, spread the cloth
+lyrics: Underneath the oak tree
+lyrics: Casseroles and fried chicken
+lyrics: Come on, everybody, come and see
+[section chorus]
+bars: 8
+lyrics: Bring the dinner on the ground
+lyrics: Lay it down and pass it round
+lyrics: Bring the dinner on the ground
+lyrics: Praise the Lord and eat it down
+[section verse2 < verse]
+lyrics: Sister Mary's brought her pies
+lyrics: Brother Jim's got a pot of beans
+lyrics: Children running through the clover
+lyrics: Elders sit upon the green
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Fill your plate and fill your soul
+lyrics: There's enough to go around
+[section outro]
+bars: 4

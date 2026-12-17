@@ -1,0 +1,31 @@
+# whittling by the creek: batch B11
+id: s1556_whittling_by_the_creek
+title: Whittling by the Creek
+artist: a207_reuben_ashcroft
+year: 1984
+genre: instrumental
+mood: peaceful, tender
+energy: 1
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: nature, memory
+vocal: none
+bpm: 80
+style: instrumental fingerstyle acoustic guitar, light pedal steel, soft upright bass, warm studio ambience, 1980s, gentle and unhurried
+form: intro theme theme2 theme solo theme2 theme outro
+# est 3:00
+source: library
+seed: 72228
+
+[section intro]
+bars: 4
+[section theme]
+bars: 8
+[section theme2]
+bars: 8
+[section solo]
+bars: 8
+[section outro]
+bars: 8

@@ -1,0 +1,44 @@
+# thirteen-dollar fuzzbox: batch B04
+id: s1237_thirteen_dollar_fuzzbox
+title: Thirteen-Dollar Fuzzbox
+artist: a164_the_vinyl_wolves
+year: 1968
+genre: classic_rock
+mood: defiant, wry
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: humor, freedom
+vocal: group
+source: library
+bpm: 126
+style: 1960s garage psych rock, fuzz guitar, farfisa organ, tambourine, snarling male vocal, lo-fi reverb, mono recording
+seed: 45118
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:03
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Saved up lawn-mowing money all fall
+lyrics: Bought it from a guy at the Elks Hall
+lyrics: Thirteen dollars and a broken switch
+lyrics: Sounds like a wasp in a ditch
+[section chorus]
+bars: 12
+lyrics: Fuzzbox, fuzzbox, turn it on
+lyrics: Fuzzbox, fuzzbox, mom is gone
+lyrics: Fuzzbox, fuzzbox, thirteen bucks
+lyrics: Makes the whole garage go bonkers
+[section verse2 < verse]
+lyrics: Neighbors called it a public disgrace
+lyrics: Dog hid under the Plymouth's base
+lyrics: Drummer used his sister's cookie tins
+lyrics: We never sounded better, and that's a sin
+[section solo]
+bars: 32
+[section outro]
+bars: 8

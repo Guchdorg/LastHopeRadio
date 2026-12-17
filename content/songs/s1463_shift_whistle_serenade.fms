@@ -1,0 +1,48 @@
+# shift whistle serenade: batch B09
+id: s1463_shift_whistle_serenade
+title: Shift Whistle Serenade
+artist: a191_rick_amundsen
+year: 1987
+genre: heartland_rock
+mood: upbeat, hopeful
+energy: 4
+tod: morning
+weather: any
+season: fall
+phase: any
+themes: work, small_town, hope
+vocal: m
+source: library
+bpm: 134
+style: heartland rock, driving drums, ringing guitar, saxophone solo, warm gravelly male vocal, 1980s
+seed: 11173
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:06
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Shift whistle at the mill at six
+lyrics: Boots ring out on the steel
+lyrics: Steam curls up in the cold gray light
+lyrics: Punching in, we're real
+[section chorus]
+bars: 8
+lyrics: Shift whistle serenade, loud and bright
+lyrics: Shift whistle serenade, morning light
+lyrics: Every man and woman on the line
+lyrics: Sings along to the clocking time
+[section verse2 < verse]
+lyrics: Sparks fly off the welder's mask
+lyrics: Coffee cups pass hand to hand
+lyrics: Somebody's cussing at the lathe
+lyrics: Somebody's got a plan
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Eight hours isn't forever
+lyrics: But we'll make it sound that way
+[section outro]
+bars: 8

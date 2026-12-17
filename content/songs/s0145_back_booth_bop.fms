@@ -1,0 +1,31 @@
+# back booth bop: batch D song
+# est 3:12
+id: s0145_back_booth_bop
+title: Back Booth Bop
+artist: a136_sapphire_room_sextet
+year: 1959
+genre: jazz_lounge
+mood: upbeat, tense
+energy: 5
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, friends
+vocal: none
+source: library
+bpm: 150
+style: bebop-flavored jazz, saxophone, trumpet, piano, upright bass, drums, fast instrumental, hard swinging, late 1950s, no vocals
+seed: 4407
+form: intro theme theme theme2 solo theme2 theme theme outro
+
+[section intro]
+bars: 4
+[section theme]
+bars: 16
+[section theme2]
+bars: 16
+[section solo]
+bars: 16
+[section outro]
+bars: 4

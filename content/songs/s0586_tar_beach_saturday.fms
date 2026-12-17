@@ -1,0 +1,49 @@
+# tar beach saturday: batch R
+id: s0586_tar_beach_saturday
+title: Tar Beach Saturday
+artist: a003_the_mason_street_crew
+year: 1990
+genre: hiphop
+mood: upbeat, tender
+energy: 3
+tod: evening, night
+weather: clear
+season: summer
+phase: any
+themes: friends, home, night
+vocal: group
+bpm: 94
+seed: 52472
+source: library
+style: boom-bap hip hop, dusty drum breaks, warm bass, confident group raps, early 1990s production, laid-back rooftop cookout vibe
+form: intro verse chorus verse2 chorus verse3 chorus outro
+# est 3:04
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Up the fire stairs with a bag of charcoal
+lyrics: Grill on the gravel by the water tower
+lyrics: Pop brings a cooler and a folding chair
+lyrics: We got the whole skyline for an hour
+[section chorus]
+bars: 12
+lyrics: Tar beach Saturday, rooftop high
+lyrics: Smoke in the air and the stars close by
+lyrics: Tar beach Saturday, don't come down
+lyrics: Best seat in the house is the top of the town
+[section verse2]
+bars: 8
+lyrics: Uncle on the radio, turning the dial
+lyrics: Cousins in the corner with a game of cards
+lyrics: Ribs on the fire and a long slow smile
+lyrics: Whole neighborhood glowing in the yards
+[section verse3]
+bars: 8
+lyrics: Planes blink low over the river road
+lyrics: Somebody's baby sleeps on a coat
+lyrics: Last of the lemonade, last of the load
+lyrics: Hold this night, it's a good one, note
+[section outro]
+bars: 8

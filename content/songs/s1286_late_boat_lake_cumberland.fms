@@ -1,0 +1,50 @@
+# late boat, lake cumberland: batch B05
+id: s1286_late_boat_lake_cumberland
+title: Late Boat, Lake Cumberland
+artist: a170_moonlit_pines
+year: 1985
+genre: soft_rock
+mood: peaceful, tender
+energy: 3
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: love, nature, river
+vocal: group
+source: library
+bpm: 100
+style: mellow harmony pop-rock, acoustic guitars, soft sax, gentle bass, smooth group vocals, yacht-rock polish, warm summer night, 1985 production
+seed: 70640
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section verse]
+bars: 8
+lyrics: Dock lights smeared on the water
+lyrics: Engine humming low
+lyrics: Hand in hand on the cooler lid
+lyrics: Watching the stars below
+[section chorus]
+bars: 8
+lyrics: Late boat, Lake Cumberland
+lyrics: Moon is in the wake
+lyrics: Late boat, Lake Cumberland
+lyrics: Take it slow, there's no mistake
+[section verse2 < verse]
+lyrics: Crickets sing from the shoreline
+lyrics: Bullfrogs call it a night
+lyrics: We cut the motor, let it drift
+lyrics: Under that silver light
+[section bridge]
+bars: 8
+lyrics: Somewhere there's a morning
+lyrics: And a job that wants me back
+lyrics: But the water doesn't care
+lyrics: It just rocks the cabin black
+[section intro]
+bars: 4
+[section solo]
+bars: 20
+[section outro]
+bars: 4

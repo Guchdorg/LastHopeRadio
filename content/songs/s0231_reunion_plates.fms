@@ -1,0 +1,51 @@
+# reunion plates: est 2:54
+id: s0231_reunion_plates
+title: Reunion Plates
+artist: a012_the_prewitt_brothers
+year: 1966
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: any
+season: summer
+phase: any
+themes: family, humor
+vocal: group
+bpm: 132
+seed: 30761
+source: library
+style: vintage country harmony, acoustic guitars, upright bass, light snare, bright upbeat tempo, tight close male harmonies, 1960s, handclaps, picnic feel
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:54
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Aunt Pearl brought the deviled eggs, Uncle Roy brought none
+lyrics: Cousin Bobby's late again, he's always the last one
+lyrics: Seventeen folding chairs under the pavilion tin
+lyrics: And everybody's talking, and nobody lets the next one in
+[section chorus]
+bars: 8
+lyrics: Fill your plate, fill your plate, meet a cousin not yet met
+lyrics: Fill your plate, fill your plate, hear the story told again
+lyrics: Same old noses, same old stories, we're all a little strange
+lyrics: But we show up every August and we never will change
+[section verse2]
+bars: 8
+lyrics: Granny's in the lawn chair telling who looks like who
+lyrics: That nose is Uncle Harold's, and that chin belongs to you
+lyrics: The kids are in the creek where they're not supposed to be
+lyrics: The preacher's on his second plate, then his third, you see
+[section solo]
+bars: 32
+[section verse3]
+bars: 8
+lyrics: Now the sun is getting lower and the shade begins to stretch
+lyrics: Somebody's got a guitar and somebody's got a sketch
+lyrics: Of the family tree they're drawing on a paper plate
+lyrics: Every branch has got a name, and it's getting kind of late
+[section outro]
+bars: 8

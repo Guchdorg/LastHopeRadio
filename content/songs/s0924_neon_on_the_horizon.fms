@@ -1,0 +1,44 @@
+# neon on the horizon: batch Z
+id: s0924_neon_on_the_horizon
+title: Neon on the Horizon
+artist: a074_crystal_avenue
+year: 1988
+genre: pop80s
+mood: hopeful, upbeat
+energy: 4
+tod: night
+weather: clear
+season: any
+phase: any
+themes: night, freedom, road
+vocal: group
+bpm: 118
+style: polished pop, layered synthesizers, clean guitar, electronic drums, female group harmonies, glossy late 80s pop, shimmering synth, gated drums, bright backing vocals, big chorus
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:07
+source: library
+seed: 82348
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Driving down the old county road
+lyrics: Dashboard glowing blue
+lyrics: There's a halo up ahead
+lyrics: Pink and gold and new
+[section chorus]
+bars: 8
+lyrics: Neon on the horizon
+lyrics: Calling out my name
+lyrics: Neon on the horizon
+lyrics: Nothing is the same
+[section verse2 < verse]
+lyrics: I can see the towers rise
+lyrics: Past the soybean fields
+lyrics: Every light's a window
+lyrics: Into somewhere that's real
+[section solo]
+bars: 44
+[section outro]
+bars: 4

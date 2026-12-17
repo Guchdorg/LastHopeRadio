@@ -1,0 +1,50 @@
+# daddy's wrench on the wall: batch AB
+id: s1016_daddys_wrench_on_the_wall
+title: Daddy's Wrench on the Wall
+artist: a193_tess_mcbride
+year: 1990
+genre: heartland_rock
+mood: tender, wry
+energy: 3
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: family, memory, work
+vocal: f
+bpm: 112
+style: heartland rock, strummed guitars, harmonica, roots-rock drums, strong female vocal, small-town storytelling, heartland rock, strummed guitars, harmonica, roots-rock drums, strong female vocal, small-town storytelling, 1990
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+source: library
+seed: 82440
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Shop is closed, the sign is turned
+lyrics: The pegboard's full of every tool
+lyrics: One wrench still hangs on a nail
+lyrics: Where my father stood the longest
+[section chorus]
+bars: 8
+lyrics: Daddy's wrench on the wall
+lyrics: Nobody dares to move it
+lyrics: Daddy's wrench on the wall
+lyrics: Nobody dares to use it
+[section verse2 < verse]
+lyrics: Customers still ask for him
+lyrics: I say he's out of town
+lyrics: They nod, they leave their keys
+lyrics: And I turn the lights down
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Maybe someday I'll pick it up
+lyrics: Maybe I'll fix the Ford
+lyrics: But for now it's holding up his place
+lyrics: And that's what it's for
+[section outro]
+bars: 4

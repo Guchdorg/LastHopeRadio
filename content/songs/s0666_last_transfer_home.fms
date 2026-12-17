@@ -1,0 +1,62 @@
+# last transfer home: batch T
+id: s0666_last_transfer_home
+title: Last Transfer Home
+artist: a148_mc_quickstep_and_dj_brass
+year: 1989
+genre: hiphop
+mood: wry, tender
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: road, night, small_town
+vocal: duet
+bpm: 96
+seed: 70012
+source: library
+style: old-school hip hop, scratched turntables, snappy drum machine, funky bass, two rapped voices trading lines, late 80s production, clean
+form: intro verse hook verse2 hook verse3 hook outro
+# est 3:20
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: Quickstep on the mic, midnight at Fourth and Chestnut
+lyrics: Waiting on the Number Nine, and the Number Nine is stubborn
+lyrics: Green light buzzing on the shelter overhead
+lyrics: Yesterday's newspaper is the blanket for my head
+lyrics: Driver's got a thermos and a radio low
+lyrics: Tells me hang on, kid, it's only three stops to go
+lyrics: Coins in my hand, got a transfer in my shoe
+lyrics: Brass, put the needle down, I'm gonna ride it through
+[section hook]
+bars: 8
+lyrics: Last transfer home, last transfer home
+lyrics: Rolling through the city with the lights all alone
+lyrics: Last transfer home, last transfer home
+lyrics: One more stop and I'm back on my own
+[section verse2]
+bars: 16
+lyrics: DJ Brass on the wheels with a ticket for the ride
+lyrics: Sleepy nurse in the window with her shoes untied
+lyrics: A man in a suit with a trumpet in a case
+lyrics: Plays one note soft and a smile on his face
+lyrics: Over the river, past the sign that's spelling red
+lyrics: Neon says the coffee's hot and the pie is fresh
+lyrics: Not tonight, not me, I'm just a kid with a pass
+lyrics: Watching all the stoplights ripple on the glass
+[section verse3]
+bars: 16
+lyrics: Hiss of the brakes and the doors fold back
+lyrics: Cold air rushing in like a late-night snack
+lyrics: Walk the last block with my hands in my coat
+lyrics: Humming the hook as a little street note
+lyrics: Porch light on at the end of the street
+lyrics: Somebody's waiting, so I pick up my feet
+lyrics: That's the whole tale, no cape and no crown
+lyrics: Just the last transfer home to my side of town
+[section outro]
+bars: 4
+lyrics: Last transfer home, Brass, take it down

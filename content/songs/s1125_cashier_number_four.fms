@@ -1,0 +1,50 @@
+# cashier number four: est 2:53
+id: s1125_cashier_number_four
+title: Cashier Number Four
+artist: a189_nina_kowalczyk
+year: 1992
+genre: alt_rock
+mood: defiant, wry
+energy: 5
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, freedom
+vocal: f
+source: library
+bpm: 138
+style: angular alt rock, abrasive guitar, tight drums, snarling female vocal, raw dry recording, early 1990s angular alt rock, abrasive guitar, tight drums, snarling female vocal, raw dry recording, loud-quiet dynamics
+seed: 29447
+form: intro verse chorus verse2 chorus bridge solo chorus chorus outro
+# est 2:53
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Beep beep beep, forty-nine ninety-nine
+lyrics: Smile for the customer, stand in line
+lyrics: Name tag crooked, feet in pain
+lyrics: Eight more hours of the same refrain
+[section chorus]
+bars: 8
+lyrics: I'm cashier number four
+lyrics: I'm not coming back for more
+lyrics: Count it up, count it down
+lyrics: I'm walking out of this town
+[section verse2 < verse]
+lyrics: Manager's got a clipboard grin
+lyrics: Says you're doing great, now do it again
+lyrics: I stack the coupons in a little stack
+lyrics: And dream about never coming back
+[section bridge]
+bars: 8
+lyrics: Lane light's blinking, bagger's gone
+lyrics: I hear a radio down the lawn
+lyrics: Take off the apron, leave it there
+lyrics: Say I'm free, I'm in the air
+[section solo]
+bars: 36
+[section outro]
+bars: 4

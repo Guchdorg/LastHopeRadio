@@ -1,0 +1,47 @@
+# screen door summer: est 2:50 (170s)
+id: s0061_screen_door_summer
+title: Screen Door Summer
+artist: a098_ricky_dale_hanover
+year: 1985
+genre: heartland_rock
+mood: upbeat, tender
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: small_town, love, memory
+vocal: m
+source: library
+bpm: 124
+style: heartland rock, anthemic ringing guitar, rolling piano, saxophone, hearty male vocal, driving mid-tempo beat, big singalong chorus, mid 1980s production
+seed: 4301
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Screen door slapping, Mama calling us in
+lyrics: Supper on the table and the fireflies begin
+lyrics: Brother on the roof in a baseball cap
+lyrics: Sixteen years old and the whole town on the map
+[section verse2 < verse]
+lyrics: Down by the diner, a girl with a ribbon in her hair
+lyrics: Slow dancing in the gravel to a jukebox in the air
+lyrics: Pickup in the shadows and a cherry soda to share
+lyrics: Nothing in the world I'd trade for anywhere
+[section chorus]
+bars: 8
+lyrics: Screen door summer, take me back
+lyrics: To the gravel and the moon and the old railroad track
+lyrics: Screen door summer, where we all began
+lyrics: When everybody's mother had a name and a plan
+[section bridge]
+bars: 4
+lyrics: Hear the cicadas tune the night
+lyrics: Everything's right, everything's right
+[section solo]
+bars: 36
+[section intro]
+bars: 4
+[section outro]
+bars: 4

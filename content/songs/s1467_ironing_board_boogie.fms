@@ -1,0 +1,48 @@
+# ironing board boogie: batch B09
+id: s1467_ironing_board_boogie
+title: Ironing Board Boogie
+artist: a198_lightnin_cleve_harbison
+year: 1983
+genre: blues
+mood: upbeat, wry
+energy: 5
+tod: day
+weather: any
+season: spring
+phase: any
+themes: humor, home, work
+vocal: m
+source: library
+bpm: 150
+style: fiery electric blues shuffle, fast guitar, slapping bass, crisp drums, playful male vocal, 1980s
+seed: 52524
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:59
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Wife left a note on the ironing board
+lyrics: Said hit it when you get home
+lyrics: I pressed my pants and a pair of socks
+lyrics: Now the whole house smells like home
+[section chorus]
+bars: 8
+lyrics: Ironing board boogie, steam it up
+lyrics: Ironing board boogie, fill my cup
+lyrics: Press that pleat and shake that shirt
+lyrics: Ironing board boogie, it don't hurt
+[section verse2 < verse]
+lyrics: Starch cloud rises in the light
+lyrics: Collar's crisp as a fresh snow
+lyrics: My hips are moving with the rhythm
+lyrics: Out the door I go
+[section solo]
+bars: 48
+[section bridge]
+bars: 8
+lyrics: Hot iron, hot guitar
+lyrics: Hot night, I'm a star
+[section outro]
+bars: 8

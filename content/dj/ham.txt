@@ -1,0 +1,82 @@
+# Last Hope Radio: ham contacts (pilot / style reference)
+@ham_ohio_01
+#: category=ham arc=ohio step=1 once=yes
+I talked to a guy in Ohio last night on the shortwave.
+He calls himself Buckeye Bill. He has a farm and goats.
+He says the goats don't care about any of this.
+Honestly? Goals.
+
+@ham_ohio_02
+#: category=ham arc=ohio step=2 once=yes
+Buckeye Bill came back on the shortwave last night.
+He's got a wind-up radio and a lot of opinions about goats.
+He told me one of them figured out how to open the gate.
+Now the goat opens it every morning, just to look around.
+Then it goes right back in.
+I think that goat has a plan.
+
+@ham_ohio_03
+#: category=ham arc=ohio step=3 once=yes
+Talked to Bill again.
+He sounds a little tired.
+He's been up late with a lantern, mending a fence.
+He says the farm is the quietest he's ever heard it.
+Then he laughed and said, "Except for the goats."
+We traded call signs and I wrote his on the wall by the
+radio.
+
+@ham_ohio_04
+#: category=ham arc=ohio step=4 once=yes
+Bill was on the air for a few minutes tonight.
+The signal was thin, all hiss and crackle,
+with his voice floating through.
+He said he was going to be out in the barn for a few days.
+He told me to keep the dial warm, and keep my chin up.
+I said I would.
+I'm trying.
+I'm trying to.
+
+@ham_ohio_05
+#: category=ham arc=ohio step=5 once=yes
+I've been calling for Bill every night this week.
+Nothing yet.
+Just that long, soft hiss, like wind in a field.
+I like to think he's out in the barn with the goats.
+Maybe his radio battery died.
+Maybe he's fixing a fence.
+I'll leave the frequency open anyway.
+The light stays on, Bill.
+
+@ham_standalone_01
+#: category=ham tod=night
+Picked up a voice from somewhere south,
+very late last night.
+A woman, reading the numbers from a crossword puzzle out
+loud.
+Just counting down the clues to nobody.
+I counted along with her,
+and for ten minutes we were doing a puzzle together.
+Then the signal faded.
+Good company, whoever you were.
+
+@ham_standalone_02
+#: category=ham
+A man on the shortwave said he's holed up in a grain
+elevator.
+He didn't say where.
+He says the view is excellent.
+I asked how the food was.
+He said, "Corn."
+That was the whole report.
+I laughed for a full minute.
+Nice to know somebody out there still has a sense of humor.
+
+@ham_standalone_03
+#: category=ham weather=storm
+Storms are murder on the shortwave.
+All I got tonight was crackle.
+But somewhere under the static, I think I heard singing.
+Maybe a hymn, maybe a lullaby,
+maybe the lightning being weird.
+I turned the dial a hair left and it was gone.
+Whoever you are, I hope you were warm and dry.

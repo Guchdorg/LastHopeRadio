@@ -1,0 +1,50 @@
+# rust belt payday: batch AB
+id: s0992_rust_belt_payday
+title: Rust Belt Payday
+artist: a161_granite_ridge
+year: 1979
+genre: classic_rock
+mood: defiant, wry
+energy: 4
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: work, small_town
+vocal: group
+bpm: 120
+style: 1970s hard rock, crunchy riffs, wailing lead guitar, thumping bass, high male screams, big drum fills, 1970s hard rock, heavy blues riffs, thumping bass, gritty male shout vocal, big drum fills, factory-town swagger
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:56
+source: library
+seed: 82416
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Whistle blows at half past four
+lyrics: Boys line up at the pay window door
+lyrics: Forty hours of dust and heat
+lyrics: Fold it up, it's all I've got
+[section chorus]
+bars: 8
+lyrics: Rust belt payday, gone by Sunday
+lyrics: Rust belt payday, hey, hey, hey
+lyrics: Sweat and steel and a little to spend
+lyrics: Rust belt payday, we live for it
+[section verse2 < verse]
+lyrics: Down at the tavern, the jukebox plays
+lyrics: Old Joe's buying, he's had his days
+lyrics: Foreman's shaking every hand
+lyrics: Nobody knows what next week brings
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Foundry glows against the night
+lyrics: Smoke goes up in the amber light
+lyrics: We built this town with our own two hands
+lyrics: And we'll be here when the whistle ends
+[section outro]
+bars: 4

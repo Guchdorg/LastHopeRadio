@@ -1,0 +1,48 @@
+# slow down, sunday: batch AE funk
+id: s1071_slow_down_sunday
+title: Slow Down, Sunday
+artist: a218_jericho_satin
+year: 1993
+genre: soul_rnb
+mood: tender, peaceful
+energy: 2
+tod: night, morning
+weather: any
+season: any
+phase: any
+themes: love, home
+vocal: m
+bpm: 64
+style: early 1990s smooth falsetto slow jam, warm electric piano, soft bass, brushed drum machine, silky falsetto male vocal, gentle guitar licks, 1993
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:22
+source: library
+seed: 61017
+
+[section intro]
+bars: 2
+[section verse]
+bars: 8
+lyrics: Porch is warm with light
+lyrics: Coffee's on the sill
+lyrics: Nowhere that we have to be
+lyrics: So let's sit here still
+[section chorus]
+bars: 8
+lyrics: Slow down, Sunday
+lyrics: Take your sweet time
+lyrics: Slow down, Sunday
+lyrics: Be here, be mine
+[section verse2 < verse]
+lyrics: Records on the floor
+lyrics: Curtains drawn halfway
+lyrics: Let the whole world wait
+lyrics: We have all of today
+[section bridge]
+bars: 8
+lyrics: Every hour is gold
+lyrics: When it's spent with you
+lyrics: Let the clock go slow
+lyrics: I don't mind it too
+[section outro]
+bars: 4

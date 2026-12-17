@@ -1,0 +1,48 @@
+# thirty cents a dozen: batch B03
+id: s1185_thirty_cents_a_dozen
+title: Thirty Cents a Dozen
+artist: a152_hazel_brightwell
+year: 1963
+genre: country
+mood: tender, melancholy
+energy: 2
+tod: morning
+weather: any
+season: spring
+phase: any
+themes: family, memory
+vocal: f
+bpm: 78
+style: 1960s honky-tonk country ballad, weeping steel guitar, upright bass, brushed snare, high lonesome female vocal, slow waltz-like sway
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:52
+source: library
+seed: 63678
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mama sold the eggs at the end of the lane
+lyrics: A coffee can of nickels by the kitchen door
+lyrics: Hens in the yard and a hand-lettered sign
+lyrics: Bought my school shoes and a little bit more
+[section chorus]
+bars: 8
+lyrics: Thirty cents a dozen, a dime for the bread
+lyrics: Mama did the sums all in her head
+lyrics: Thirty cents a dozen, and we never went without
+lyrics: Not a day she told us what she did without
+[section verse2 < verse]
+lyrics: Daddy fixed the coop with a rusty plow blade
+lyrics: Mama wore his old coat when the wind turned thin
+lyrics: Now I've got a table and a checkbook of my own
+lyrics: I still count the pennies when the night comes in
+[section bridge]
+bars: 8
+lyrics: Some folks measure love in diamonds
+lyrics: Some in words they say
+lyrics: Mine was measured out in cartons
+lyrics: On a stand beside the gravel way
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# well water blues: batch B02
+id: s1174_well_water_blues
+title: Well Water Blues
+artist: a195_blind_henry_tolbert
+year: 1961
+genre: blues
+mood: melancholy, tender
+energy: 2
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: nature, home, loss
+vocal: m
+source: library
+bpm: 72
+style: acoustic delta blues, slide guitar, stomping foot, gravelly male vocal, crackling field recording, 1950s, slow and hot
+seed: 96218
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:53
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Well's gone dry in the middle of June
+lyrics: Bucket's coming up with dust
+lyrics: Mama's crying in the kitchen door
+lyrics: Say the Lord is slow to bless
+[section chorus]
+bars: 8
+lyrics: I got the well water blues
+lyrics: Down in the dry, dry ground
+lyrics: I got the well water blues
+lyrics: Lord, I can't hear a sound
+[section verse2 < verse]
+lyrics: Dowser came with a hazel stick
+lyrics: Walked it back and forth
+lyrics: He said, son, you dig a little deeper
+lyrics: There's water to the north
+[section solo]
+bars: 4
+[section outro]
+bars: 4

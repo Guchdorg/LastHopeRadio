@@ -1,0 +1,49 @@
+# gym floor squeak: batch Q
+id: s0573_gym_floor_squeak
+title: Gym Floor Squeak
+artist: a003_the_mason_street_crew
+year: 1991
+genre: hiphop
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: cold
+season: winter
+phase: any
+themes: small_town, friends
+vocal: group
+bpm: 94
+seed: 44039
+source: library
+style: boom-bap hip hop, dusty drum breaks, warm bass, confident group raps, clean lyrics, crisp snare, early 90s
+form: intro verse chorus verse2 chorus verse3 chorus outro
+# est 2:43
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Friday night, the gym is lit
+lyrics: Sneakers squeak and the crowd gets lit
+lyrics: Coach is yelling, point guard's quick
+lyrics: Pass the ball, now make it stick
+[section chorus]
+bars: 8
+lyrics: Squeak, squeak, on the gym floor
+lyrics: Squeak, squeak, hear the crowd roar
+lyrics: Squeak, squeak, one more score
+lyrics: Friday night, we want more
+[section verse2]
+bars: 8
+lyrics: Cheerleaders chant and the band plays loud
+lyrics: Mother in the third row, she's proud
+lyrics: Little brother on the bench with a towel
+lyrics: Dreaming of the day he'll make the crowd howl
+[section verse3]
+bars: 8
+lyrics: Fourth quarter, down by two
+lyrics: Number twelve with the shot, he's through
+lyrics: Swish, the buzzer, and the place goes wild
+lyrics: Everybody's hugging like a happy child
+[section outro]
+bars: 8

@@ -1,0 +1,50 @@
+# forty feet of tobacco twine: est 3:00
+id: s1101_forty_feet_of_tobacco_twine
+title: Forty Feet of Tobacco Twine
+artist: a156_rufus_tackett
+year: 1988
+genre: country
+mood: tender, hopeful
+energy: 3
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: work, family
+vocal: m
+source: library
+bpm: 96
+style: neo-traditional country, fiddle, acoustic guitar, steel, shuffling drums, gravelly male vocal, mid-tempo shuffle, fiddle intro, steady strum, late 1980s mountain country, warm and weathered
+seed: 47953
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Daddy strung the twine from the barn's high beam
+lyrics: I climbed the tier poles, nine years old, it seemed
+lyrics: Every leaf we hung was a dollar yet to come
+lyrics: Hands as sticky as the sap and the sun
+[section chorus]
+bars: 8
+lyrics: Forty feet of tobacco twine
+lyrics: Hung a whole year on a single line
+lyrics: If the weather's kind, we'll be fine
+lyrics: Forty feet of tobacco twine
+[section verse2 < verse]
+lyrics: Mama sent out lemonade in a mason jar
+lyrics: Uncle Roy told a story and he took it too far
+lyrics: Swallows in the rafters watched us stack the rows
+lyrics: Nobody asked what the auction would pay
+[section bridge]
+bars: 8
+lyrics: Some day the barn will lean and the roof will sag
+lyrics: I'll still hear daddy whistle over the bag
+lyrics: Not the money, not the pay
+lyrics: Just the long green hang of a summer day
+[section solo]
+bars: 16
+[section outro]
+bars: 4

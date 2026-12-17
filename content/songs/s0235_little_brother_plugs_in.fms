@@ -1,0 +1,51 @@
+# little brother plugs in: est 2:55
+id: s0235_little_brother_plugs_in
+title: Little Brother Plugs In
+artist: a025_copperhead_mile
+year: 1980
+genre: classic_rock
+mood: upbeat, defiant
+energy: 5
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: family, freedom
+vocal: group
+bpm: 126
+seed: 31285
+source: library
+style: swaggering southern rock, twin lead guitars, organ, pounding drums, gritty group vocals, late 1970s boogie, big stomping groove
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Big brother had a guitar locked up in his room
+lyrics: Little brother crept in on a Saturday afternoon
+lyrics: Three chords and a cheap amp from a pawnshop down the line
+lyrics: Sounded like a mule in a storm, but man, it sounded fine
+[section chorus]
+bars: 8
+lyrics: Turn it up, little brother, let the whole street hear
+lyrics: You're not half as good as me, but you're twice as sincere
+lyrics: Rattle every window, shake the dust down off the wall
+lyrics: Plug in, little brother, and play it loud for all
+[section verse2]
+bars: 8
+lyrics: He got the riffs from records and he got the rest from me
+lyrics: I showed him how to bend a string and how to hold the beat
+lyrics: Mama yelled the fuse would blow, and Daddy yelled it twice
+lyrics: Then I caught the old man tapping on the steering wheel
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Someday he'll pass me on a stage with a double-neck guitar
+lyrics: And I'll be at the back with my arms crossed, grinning proud
+lyrics: I'll say I taught him everything, he'll say I did not
+lyrics: But he'll look back and wink at me, and that's enough for me
+[section outro]
+bars: 8

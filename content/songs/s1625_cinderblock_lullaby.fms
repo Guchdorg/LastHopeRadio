@@ -1,0 +1,50 @@
+# cinderblock lullaby: batch B13
+id: s1625_cinderblock_lullaby
+title: Cinderblock Lullaby
+artist: a097_gravel_saint
+year: 1992
+genre: alt_rock
+mood: melancholy, tense
+energy: 4
+tod: night
+weather: fog
+season: fall
+phase: any
+themes: night, loss, small_town
+vocal: group
+source: library
+bpm: 110
+style: early 1990s gritty alternative rock, buzzy guitar, pounding bass, snarling male vocal, loud choruses, quiet moody verses, bleak
+seed: 41625
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:54
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Streetlight hums in the empty lot
+lyrics: Walls are gray and thin
+lyrics: A dog howls out in the dark
+lyrics: Wanting to come in
+[section chorus]
+bars: 8
+lyrics: Cinderblock lullaby
+lyrics: Cold against my back
+lyrics: Cinderblock lullaby
+lyrics: Sing me through the black
+[section verse2 < verse]
+lyrics: Sirens down on Third and Main
+lyrics: Fading in the fog
+lyrics: I count the cracks across the ceiling
+lyrics: Like a slow-turning log
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Somebody else is sleepless too
+lyrics: In the room next door
+lyrics: We tap out a little rhythm
+lyrics: On the wall and the floor
+[section outro]
+bars: 4

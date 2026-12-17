@@ -1,0 +1,48 @@
+# lunch bucket at midnight: est 2:55 (175s)
+id: s0528_lunch_bucket_at_midnight
+title: Lunch Bucket at Midnight
+artist: a099_steel_town_hearts
+year: 1986
+genre: heartland_rock
+mood: defiant, hopeful
+energy: 4
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: work, night, family
+vocal: group
+source: library
+bpm: 126
+style: working-class rock, ringing guitars, pounding drums, organ, earnest male group vocals, anthemic mid-tempo, mid 80s heartland production
+seed: 49930
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: She packed my lunch bucket at a quarter to ten
+lyrics: Meatloaf sandwich and a note that said, Come home
+lyrics: Kissed me at the door in the blue of the night
+lyrics: And she stood there waving till I was out of sight
+[section chorus]
+bars: 8
+lyrics: Lunch bucket at midnight, steel mill glow
+lyrics: Lunch bucket at midnight, and I'm good to go
+lyrics: Make it through the furnace, make it through the dark
+lyrics: Lunch bucket at midnight, home with the morning's spark
+[section verse2]
+bars: 8
+lyrics: Eight hours in the heat with the sparks all around
+lyrics: Big Eddie on the crane, never makes a sound
+lyrics: The whistle blows at six and I climb into the day
+lyrics: With a soot-black face and a bone-deep ache, okay
+[section solo]
+bars: 40
+[section bridge]
+bars: 4
+lyrics: Somebody's got to keep the fire
+lyrics: Somebody's got to keep the wire
+[section outro]
+bars: 4

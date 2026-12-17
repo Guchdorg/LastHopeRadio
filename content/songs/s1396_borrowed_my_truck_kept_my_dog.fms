@@ -1,0 +1,50 @@
+# borrowed my truck, kept my dog: batch B08
+id: s1396_borrowed_my_truck_kept_my_dog
+title: Borrowed My Truck, Kept My Dog
+artist: a022_buck_tolliver
+year: 1982
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: humor, friends, road
+vocal: m
+source: library
+bpm: 132
+style: bouncy novelty country, banjo, honky-tonk piano, shuffle drums, cheerful male vocal, early 1980s, fast and playful
+seed: 23725
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Cousin Virgil borrowed my truck
+lyrics: Said he'd be back by three
+lyrics: Now it's Thursday, no truck in sight
+lyrics: But my dog sends postcards to me
+[section chorus]
+bars: 8
+lyrics: He borrowed my truck and kept my dog
+lyrics: Left me a note on the door
+lyrics: He borrowed my truck and kept my dog
+lyrics: Now who's gonna ride in the store
+[section verse2 < verse]
+lyrics: Spotted them both at the county line
+lyrics: Window rolled halfway down
+lyrics: The hound was wearing sunglasses
+lyrics: Driving through Bardstown, grinning wide
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: I'm not mad about the pickup
+lyrics: Tires were bald and weak
+lyrics: But that dog knew every secret
+lyrics: I never dared to speak
+[section outro]
+bars: 8

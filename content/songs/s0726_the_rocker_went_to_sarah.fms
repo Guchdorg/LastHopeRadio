@@ -1,0 +1,46 @@
+id: s0726_the_rocker_went_to_sarah
+title: The Rocker Went to Sarah
+artist: a060_barley_moon
+year: 1984
+genre: folk
+mood: tender, wry
+energy: 2
+tod: evening
+weather: any
+season: any
+phase: any
+themes: family, memory
+vocal: group
+bpm: 92
+style: contemporary folk, acoustic guitars, hand drum, accordion, warm group harmony vocals, early 80s, gentle and conversational
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:57
+source: library
+seed: 81214
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: When Grandma died we feared a fight
+lyrics: over china, silver, and land
+lyrics: but we sat with coffee in the kitchen light
+lyrics: and we split it all with gentle hands
+[section chorus]
+bars: 12
+lyrics: The rocker went to Sarah, the clock to Jim
+lyrics: the quilt to the baby, the Bible to me
+lyrics: no one took a penny, we each took a limb
+lyrics: of a tree that's still growing, can't you see
+[section verse2 < verse]
+lyrics: I thought we'd drift, but we gather each year
+lyrics: in her old kitchen, the chair creaking slow
+lyrics: Sarah rocks the babies, rocking them near
+lyrics: and the whole house hums with a song we know
+[section bridge]
+bars: 8
+lyrics: You don't hold on to things
+lyrics: you hold on to the ones who hold the things
+[section outro]
+bars: 4
+

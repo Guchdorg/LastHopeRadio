@@ -1,0 +1,50 @@
+# clocking in at six: batch AB
+id: s1015_clocking_in_at_six
+title: Clocking In at Six
+artist: a191_rick_amundsen
+year: 1985
+genre: heartland_rock
+mood: upbeat, defiant
+energy: 4
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: work, small_town, home
+vocal: m
+bpm: 126
+style: heartland rock, driving drums, ringing guitar, saxophone solo, gravelly working-man male vocal, heartland rock, driving drums, ringing guitar, saxophone solo, gravelly working-man male vocal, 1980s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+source: library
+seed: 82439
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Frost on the windshield, a thermos of black
+lyrics: Mill gate opens at the crack
+lyrics: Bootsteps ringing on the iron stair
+lyrics: Whole town's breathing the same cold air
+[section chorus]
+bars: 8
+lyrics: Clocking in at six
+lyrics: Sun's just a rumor
+lyrics: Clocking in at six
+lyrics: We keep this town alive
+[section verse2 < verse]
+lyrics: Mama made the sandwiches
+lyrics: Kids are still asleep
+lyrics: Every check a promise made
+lyrics: Every day a leap
+[section solo]
+bars: 36
+[section bridge]
+bars: 8
+lyrics: Smoke goes up like a prayer
+lyrics: Steel goes out like a song
+lyrics: We don't ask for much
+lyrics: Just a place to belong
+[section outro]
+bars: 4

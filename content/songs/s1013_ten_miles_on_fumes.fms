@@ -1,0 +1,50 @@
+# ten miles on fumes: batch AB
+id: s1013_ten_miles_on_fumes
+title: Ten Miles on Fumes
+artist: a195_blind_henry_tolbert
+year: 1966
+genre: blues
+mood: wry, hopeful
+energy: 3
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: road, humor
+vocal: m
+bpm: 84
+style: acoustic delta blues, slide guitar, stomping foot, gravelly male vocal, crackling field recording, acoustic delta blues, slide guitar, stomping foot, gravelly male vocal, 1960s, shuffling mid tempo
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+source: library
+seed: 82437
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Needle's on the empty line
+lyrics: Station's ten miles up
+lyrics: I coasted down the hill all night
+lyrics: And talked to my old truck
+[section chorus]
+bars: 8
+lyrics: Ten miles on fumes
+lyrics: Praying all the way
+lyrics: Ten miles on fumes
+lyrics: Lord, give me one more day
+[section verse2 < verse]
+lyrics: Wind is at my back for once
+lyrics: A rooster says good morning
+lyrics: Gas man's sleeping on his porch
+lyrics: And I'm out of warning
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Don't look down, don't look back
+lyrics: The motor's got a dream
+lyrics: Ten more miles of faith and rust
+lyrics: And a stubborn little steam
+[section outro]
+bars: 4

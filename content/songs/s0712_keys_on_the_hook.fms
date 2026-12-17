@@ -1,0 +1,47 @@
+id: s0712_keys_on_the_hook
+title: Keys on the Hook
+artist: a149_lady_ember
+year: 1991
+genre: hiphop
+mood: tender, hopeful
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: home, memory
+vocal: f
+bpm: 86
+style: smooth hip hop, mellow jazzy samples, deep warm bass, crisp laid-back drums, confident soft female rap with sung hook, early 90s production
+form: intro verse chorus verse2 chorus verse3 chorus outro
+# est 3:10
+source: library
+seed: 80472
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Drove all night to my mama's street
+lyrics: porch light's on, so I know she's up
+lyrics: she don't ask where I've been, says come in
+lyrics: soup on the stove and a chipped old cup
+[section chorus]
+bars: 12
+lyrics: Keys on the hook, my name's still on the wall
+lyrics: keys on the hook, she kept a light for me
+lyrics: whatever the road did, whatever I lost
+lyrics: keys on the hook, I'm home, I'm free
+[section verse2 < verse]
+lyrics: The posters in my room are still up
+lyrics: a shoebox of tapes under the bed
+lyrics: she knocks twice soft, says, you hungry, girl
+lyrics: we eat, and nothing needs to be said
+[section verse3 < verse]
+lyrics: In the morning she's humming at the sink
+lyrics: I take a towel and dry beside her
+lyrics: stay till the weather clears, she says
+lyrics: and I say, Ma, I might stay longer
+[section outro]
+bars: 4
+

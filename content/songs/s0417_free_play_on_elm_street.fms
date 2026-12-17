@@ -1,0 +1,46 @@
+# free play on elm street: batch N song
+# est 2:49
+id: s0417_free_play_on_elm_street
+title: Free Play on Elm Street
+artist: a036_cobalt_mercy
+year: 1984
+genre: classic_rock
+mood: upbeat, defiant
+energy: 5
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: humor, friends, freedom
+vocal: group
+source: library
+bpm: 148
+style: early 80s arena hard rock, big crunching guitars, gated drums, synth stabs, soaring male lead with gang vocals, pinball-machine energy
+seed: 41709
+form: intro verse chorus verse2 chorus solo chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 24
+lyrics: Quarter on the glass, the lights go wild
+lyrics: Mickey's got the flippers like a child
+lyrics: the bumper's ringing and the score is climbing
+lyrics: somebody's mom is out there timing
+[section chorus]
+bars: 8
+lyrics: Free play on Elm Street
+lyrics: three balls and a dream
+lyrics: we're gonna shake that table
+lyrics: till the tilt light starts screaming
+lyrics: free play, free play on Elm Street
+[section verse2]
+bars: 24
+lyrics: Wizard in a jacket with a patch on his sleeve
+lyrics: he's got three more extra balls and no reason to leave
+lyrics: the owner says closing, he says one more try
+lyrics: and the whole bar is cheering as the last ball goes high
+[section solo]
+bars: 16
+[section outro]
+bars: 4

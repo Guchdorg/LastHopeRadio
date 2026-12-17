@@ -1,0 +1,52 @@
+# Last Hope Radio: station IDs (pilot / style reference)
+@id_01
+#: category=station_id days=3-
+You're listening to Last Hope Radio, one hundred point four.
+Still here. Still talking.
+
+@id_02
+#: category=station_id days=3-
+One hundred point four, Last Hope Radio.
+Broadcasting from Irvington, on fuel and stubbornness.
+
+@id_03
+#: category=station_id days=3-
+This is Last Hope Radio, one hundred point four.
+Last hope is a lot of pressure.
+Let's call it a pretty good hope.
+
+@id_04
+#: category=station_id days=3-
+Last Hope Radio, one hundred point four.
+Keep it low, keep it locked, keep it here.
+
+@id_05
+#: category=station_id days=3-
+You're tuned to one hundred point four, Last Hope Radio.
+The only station left that takes requests.
+Not that I can hear them.
+
+@id_06
+#: category=station_id days=3-
+Last Hope Radio, broadcasting from Irvington.
+On diesel and stubbornness. One hundred point four.
+
+@id_07
+#: category=station_id days=3-
+This is Milo on Last Hope Radio, one hundred point four.
+Still here. Still talking. Thanks for listening.
+
+@id_08
+#: category=station_id days=3-
+One hundred point four. Last Hope Radio.
+Staff of two, if you count the cat.
+
+@id_09
+#: category=station_id days=3-
+Last Hope Radio, one hundred point four, Irvington.
+Fellow indoor enthusiasts, you're in the right place.
+
+@id_10
+#: category=station_id days=3-
+That's Last Hope Radio, one hundred point four.
+Music for people who are staying in.

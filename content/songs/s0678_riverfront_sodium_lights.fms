@@ -1,0 +1,31 @@
+# riverfront sodium lights: batch T
+id: s0678_riverfront_sodium_lights
+title: Riverfront Sodium Lights
+artist: a139_starling_keys
+year: 1989
+genre: instrumental
+mood: peaceful, melancholy
+energy: 1
+tod: night
+weather: fog
+season: any
+phase: any
+themes: night, river, memory
+vocal: none
+bpm: 78
+seed: 70024
+source: library
+style: ambient synth instrumental, slow warm pads, soft arpeggios, gentle pulse, late 80s production, foggy riverfront at night, no vocals
+form: intro theme theme2 bridge theme outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section theme]
+bars: 16
+[section theme2]
+bars: 8
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

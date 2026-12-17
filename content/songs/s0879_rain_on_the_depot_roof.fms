@@ -1,0 +1,44 @@
+# rain on the depot roof: batch Y
+id: s0879_rain_on_the_depot_roof
+title: Rain on the Depot Roof
+artist: a045_lindsey_and_mark_aldridge
+year: 1980
+genre: soft_rock
+mood: tender
+energy: 2
+tod: night
+weather: rain
+season: any
+phase: any
+themes: love, rain, small_town
+vocal: duet
+bpm: 80
+style: soft rock duet, acoustic piano, light guitar, easy drums, intertwined male and female vocals, late 1970s soft rock duet, acoustic piano, light guitar, easy brushed drums, intertwined harmonies
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82303
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: We waited on the platform when the rain began
+lyrics: Under a tin roof, hand in hand
+lyrics: Nobody was coming, nobody would go
+lyrics: Just us and the sound, soft and slow
+[section chorus]
+bars: 8
+lyrics: Rain on the depot roof
+lyrics: Rain is all the proof
+lyrics: That we were here together
+lyrics: In the middle of the weather
+[section verse2 < verse]
+lyrics: Station lights were flickering low
+lyrics: The last train had already gone
+lyrics: You said we'll stay until the morning
+lyrics: So we stayed until the dawn
+[section solo]
+bars: 12
+[section outro]
+bars: 4

@@ -1,0 +1,49 @@
+# mixtape for the bus ride: est 3:00
+id: s0165_mixtape_for_the_bus_ride
+title: Mixtape for the Bus Ride
+artist: a092_hollow_cassette
+year: 1988
+genre: alt_rock
+mood: hopeful, wry
+energy: 4
+tod: morning
+weather: any
+season: fall
+phase: any
+themes: friends, memory, road
+vocal: group
+source: library
+bpm: 122
+style: late 80s college rock, jangly guitars, steady melodic bass, clean snappy drums, earnest male vocal, bright and energetic, sing-along hook
+seed: 16521
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: I taped it on the floor with the radio on low
+lyrics: waiting for the DJ to stop talking so I can go
+lyrics: side A is for the morning and side B is for the night
+lyrics: I wrote the song list down in a nervous, crooked hand
+[section verse2 < verse]
+lyrics: Back seat of the bus with the window fogged white
+lyrics: headphones on, one ear for the street
+lyrics: you passed me a folded note and I read it with a grin
+lyrics: it said play the third song twice, that's where we begin
+[section chorus]
+bars: 8
+lyrics: This one's for the bus ride, this one's for the way
+lyrics: this one's for the people we'll be meeting someday
+lyrics: press rewind, play it again
+lyrics: a mixtape is how I say I'm your friend
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Hiss between the songs
+lyrics: that's the sound of us
+lyrics: hiss between the songs
+lyrics: and I'm glad you're on the bus
+[section outro]
+bars: 12

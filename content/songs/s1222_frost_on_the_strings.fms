@@ -1,0 +1,30 @@
+# frost on the strings: batch B03
+id: s1222_frost_on_the_strings
+title: Frost on the Strings
+artist: a207_reuben_ashcroft
+year: 1984
+genre: instrumental
+mood: peaceful, tender
+energy: 1
+tod: morning
+weather: cold
+season: winter
+phase: any
+themes: nature, home
+vocal: none
+bpm: 76
+style: 1980s instrumental fingerstyle acoustic guitar, light pedal steel, soft upright bass, slow, warm and quiet, no vocals
+form: intro theme theme2 bridge theme outro
+# est 2:44
+source: library
+seed: 36932
+
+[section intro]
+bars: 4
+[section theme]
+bars: 12
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

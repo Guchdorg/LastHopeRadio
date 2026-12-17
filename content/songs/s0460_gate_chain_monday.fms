@@ -1,0 +1,60 @@
+# gate chain monday: batch O
+# est 2:50
+id: s0460_gate_chain_monday
+title: Gate Chain Monday
+artist: a025_copperhead_mile
+year: 1979
+genre: classic_rock
+mood: defiant, tense
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, small_town, hope
+vocal: group
+source: library
+bpm: 90
+seed: 45407
+style: swaggering southern rock, twin lead guitars, organ, pounding drums, rough group vocals, 1970s, slow heavy groove, big chorus
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: Rolled in at six with my thermos and my boots
+lyrics: Found a chain across the gate and a man in a suit
+lyrics: Half the town was standing in the gray
+lyrics: Reading a notice that the mill's gone away
+
+[section chorus]
+bars: 8
+lyrics: Gate chain Monday, gate chain Monday
+lyrics: Nothing left to punch but the clock
+lyrics: Gate chain Monday, gate chain Monday
+lyrics: We're still here when the whistle stops
+
+[section verse2]
+bars: 8
+lyrics: Thirty years of sparks and the roar of the line
+lyrics: Now the only sound's a crow on the cooling stack
+lyrics: Ray's got a boy about to start the school
+lyrics: And a hand that don't know where to go but back
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: They can lock the gate
+lyrics: But they can't lock the hands
+lyrics: We built every beam in this town
+lyrics: With these hands
+
+[section chorus]
+bars: 8
+
+[section outro]
+bars: 4

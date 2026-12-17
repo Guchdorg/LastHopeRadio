@@ -1,0 +1,52 @@
+# carry me to the landing: batch D song
+# est 3:00
+id: s0123_carry_me_to_the_landing
+title: Carry Me to the Landing
+artist: a143_zion_hill_harmonizers
+year: 1961
+genre: gospel
+mood: hopeful, peaceful
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: faith, river, hope
+vocal: group
+source: library
+bpm: 96
+style: traditional gospel quartet, tight male harmonies, clapping, light piano, soulful lead vocal, call and response, 1960s
+seed: 4201
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I've been a long time walking on the old dirt road
+lyrics: I've carried more than my share of a heavy load
+lyrics: but the river's up ahead, I can see the shining water
+lyrics: and somebody's calling, calling me by name
+[section chorus]
+bars: 8
+lyrics: Carry me, carry me, carry me to the landing
+lyrics: carry me, carry me, over to the other side
+lyrics: oh, I'm tired, but I'm not afraid
+lyrics: carry me to the landing, where the water's wide
+[section verse2]
+bars: 8
+lyrics: My mother crossed before me, and my daddy's on the shore
+lyrics: there's a lantern on the landing,
+lyrics: and they've left the door ajar
+lyrics: I'll lay my burdens down by the water's edge
+lyrics: and the ferryman will carry me the rest
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Don't you cry for me
+lyrics: we'll be waiting on the bank
+lyrics: don't you cry for me
+lyrics: sing a little song and rest
+[section outro]
+bars: 4

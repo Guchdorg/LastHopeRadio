@@ -1,0 +1,44 @@
+# postcard from somewhere sunny: batch V
+id: s0758_postcard_from_somewhere_sunny
+title: Postcard From Somewhere Sunny
+artist: a048_annette_fairbanks
+year: 1991
+genre: soft_rock
+mood: hopeful, upbeat
+energy: 3
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: road, hope, friends
+vocal: f
+bpm: 104
+style: polished soft rock, glossy keyboards, soft guitar, gentle drum machine, clear female vocal, early 1990s, breezy and warm
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:05
+source: library
+seed: 82182
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Got a postcard on the fridge with a palm tree in the sand
+lyrics: Penned in loopy handwriting from a friend's far-off hand
+lyrics: Wish you were here, it says, the water's blue and clear
+lyrics: I've got laundry and a Tuesday, but I'm glad you're there
+[section chorus]
+bars: 8
+lyrics: Postcard from somewhere sunny, tell me all you see
+lyrics: Postcard from somewhere sunny, thinking of me
+lyrics: Someday I'll pack a bag and I'll follow where you've gone
+lyrics: Postcard from somewhere sunny, carry on
+[section verse2 < verse]
+lyrics: I tack it up beside the calendar and the bills
+lyrics: Every time I read it, it gives me little thrills
+lyrics: There's a bigger world out there beyond the county line
+lyrics: And somewhere in it, there's a sunny time
+[section solo]
+bars: 32
+[section outro]
+bars: 4

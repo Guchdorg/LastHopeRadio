@@ -1,0 +1,44 @@
+# levee won't hold till morning: batch Y
+id: s0894_levee_wont_hold_till_morning
+title: Levee Won't Hold Till Morning
+artist: a112_gutbucket_jones
+year: 1970
+genre: blues
+mood: tense
+energy: 4
+tod: night
+weather: storm
+season: spring
+phase: any
+themes: river, rain, night
+vocal: m
+bpm: 104
+style: rough barrelhouse blues, honky-tonk piano, bottleneck guitar, simple drums, rasping male vocal, 1970s electric blues, stinging guitar, driving shuffle, harmonica, gravelly male vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:04
+source: library
+seed: 82318
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Water's at the top of the sandbags
+lyrics: Radio says a foot more by dawn
+lyrics: Mama's packed the Bible and a blanket
+lyrics: And we all are moving on
+[section chorus]
+bars: 8
+lyrics: Levee won't hold till morning
+lyrics: Levee won't hold till light
+lyrics: Levee won't hold till morning
+lyrics: Lord, it's gonna be a long night
+[section verse2 < verse]
+lyrics: Neighbors pull the boats up to the road
+lyrics: Lanterns swing in the gale
+lyrics: Preacher's praying with the water
+lyrics: Rising up beyond the rail
+[section solo]
+bars: 32
+[section outro]
+bars: 4

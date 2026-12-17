@@ -1,0 +1,48 @@
+# hanging burley: batch Q
+id: s0546_hanging_burley
+title: Hanging Burley
+artist: a015_the_lonesome_pike_ramblers
+year: 1959
+genre: country
+mood: wry, peaceful
+energy: 3
+tod: day, evening
+weather: clear
+season: fall
+phase: any
+themes: work, family, small_town
+vocal: group
+bpm: 112
+seed: 43823
+source: library
+style: early country string band, fiddle, upright bass, acoustic guitar, raw male group vocals, bouncy two-beat feel, 1950s, field recording warmth
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Cut it in September, spear it on the stick
+lyrics: Hang it in the rafters while the days go thick
+lyrics: Daddy's up the tier with the little ones below
+lyrics: Passing up the sticks in the amber light's glow
+[section chorus]
+bars: 16
+lyrics: Hang that burley, let it cure
+lyrics: Let the barn smell sweet and low
+lyrics: Hang that burley, let it cure
+lyrics: Till the first frost comes to show
+[section verse2]
+bars: 8
+lyrics: Sun goes down on the barn door wide
+lyrics: Smoke from the damper and the coffee inside
+lyrics: Neighbors come to help and we'll help them too
+lyrics: That's the way of the leaf and the way we do
+[section bridge]
+bars: 8
+lyrics: Come the December, it's soft to the hand
+lyrics: Money for the winter and a note to be paid
+lyrics: Hang it in the rafters, it's the best we planned
+[section outro]
+bars: 8

@@ -1,0 +1,50 @@
+# leave a little at the edges: batch B02
+id: s1183_leave_a_little_at_the_edges
+title: Leave a Little at the Edges
+artist: a211_the_mount_zion_gleaners
+year: 1964
+genre: gospel
+mood: hopeful, peaceful
+energy: 3
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: faith, nature, hope
+vocal: group
+source: library
+bpm: 86
+style: traditional gospel quartet, tight four-part male harmony, upright piano, handclaps, mono church recording, 1960s, warm and swaying
+seed: 96281
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:58
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: When you reap the field in autumn
+lyrics: Don't you take it all
+lyrics: Leave a little at the edges
+lyrics: For the ones who call
+[section chorus]
+bars: 8
+lyrics: Leave a little at the edges
+lyrics: Leave a little there
+lyrics: Leave a little at the edges
+lyrics: There's enough to share
+[section verse2 < verse]
+lyrics: Widow with a basket
+lyrics: Stranger on the road
+lyrics: The Lord remembers every sheaf
+lyrics: And every one you owed
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: There's always one more hungry
+lyrics: Always one more hand
+lyrics: Leave a little at the edges
+lyrics: And you'll understand
+[section outro]
+bars: 4

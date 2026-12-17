@@ -1,0 +1,44 @@
+# cornshock boogie: batch Y
+id: s0876_cornshock_boogie
+title: Cornshock Boogie
+artist: a031_stonecutter
+year: 1977
+genre: classic_rock
+mood: upbeat
+energy: 4
+tod: day
+weather: clear
+season: fall
+phase: any
+themes: humor, friends, work
+vocal: group
+bpm: 126
+style: heavy boogie rock, thick guitar riffs, rolling bass, loud drums, gritty male vocal, 1970s boogie rock, thick guitar riffs, rolling bass, loud shuffle drums, gritty group vocal, party feel
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82300
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Cut the corn and stack it tight
+lyrics: Tie it up and stand it right
+lyrics: Hay-wagon dance on Saturday night
+lyrics: Fiddle's sawing, feet take flight
+[section chorus]
+bars: 8
+lyrics: Do the cornshock boogie
+lyrics: Do it with a stomp
+lyrics: Do the cornshock boogie
+lyrics: Till the lantern's low
+[section verse2 < verse]
+lyrics: Girls in gingham, boys in boots
+lyrics: Dust is rising from our roots
+lyrics: Old man's fiddle's burning hot
+lyrics: Dance it all or dance it not
+[section solo]
+bars: 48
+[section outro]
+bars: 4

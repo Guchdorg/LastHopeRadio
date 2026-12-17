@@ -1,0 +1,51 @@
+# summer stoop serenade: batch R
+id: s0617_summer_stoop_serenade
+title: Summer Stoop Serenade
+artist: a078_verna_lee_banks
+year: 1968
+genre: soul_rnb
+mood: upbeat, tender
+energy: 4
+tod: evening, night
+weather: hot
+season: summer
+phase: any
+themes: small_town, love, friends
+vocal: f
+bpm: 120
+seed: 50764
+source: library
+style: sixties soul, tambourine, horns, strings, driving bass, powerful female vocal, late 1960s, city stoop party
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:04
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sitting on the stoop and the street is loud
+lyrics: Neighbors on the steps in a long hot row
+lyrics: Hearing the radio and a Sunday crowd
+lyrics: Everybody swaying, nice and slow
+[section chorus]
+bars: 12
+lyrics: Serenade me on the stoop tonight
+lyrics: Serenade me by the streetlight
+lyrics: Serenade me, the night is long
+lyrics: Serenade me with a summer song
+[section verse2]
+bars: 8
+lyrics: Boys on the corner with a harmony
+lyrics: Mama at the window with a pitcher of tea
+lyrics: Kids chase a ball through the hydrant spray
+lyrics: Sing it out, sing it all the way
+[section solo]
+bars: 16
+[section bridge]
+bars: 16
+lyrics: Don't need a ticket, don't need a stage
+lyrics: The block's got a beat, the block's got a sound
+lyrics: Sing it loud, sing it right
+lyrics: Down on the pavement tonight
+[section outro]
+bars: 4

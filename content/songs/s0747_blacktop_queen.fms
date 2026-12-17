@@ -1,0 +1,48 @@
+# blacktop queen: batch V
+id: s0747_blacktop_queen
+title: Blacktop Queen
+artist: a013_marlene_cobb
+year: 1989
+genre: country
+mood: defiant, upbeat
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: road, freedom
+vocal: f
+bpm: 132
+style: polished country pop, glossy electric guitars, piano, big drums, powerful female vocal, late 80s production, driving and proud
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:55
+source: library
+seed: 82171
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Left the beauty parlor with my hair up high
+lyrics: Pearl-white pickup and a bright red sky
+lyrics: Mama says a lady needs a plan, and I said, I've got one
+lyrics: It's a full tank of gas and a road that's never done
+[section chorus]
+bars: 8
+lyrics: I'm the blacktop queen of the county line
+lyrics: Got the windows down and the radio on time
+lyrics: Nobody's gonna tell me where my wheels should go
+lyrics: I'm the blacktop queen, and I'm ready to roll
+[section verse2 < verse]
+lyrics: Boys at the filling station tip their caps and stare
+lyrics: I wave with my left hand, and I don't have a care
+lyrics: There's a town up ahead I've never seen before
+lyrics: And I'm gonna pull in and I'm gonna want more
+[section bridge]
+bars: 8
+lyrics: Hey, hey, let the engine sing
+lyrics: Hey, hey, let the freedom ring
+[section solo]
+bars: 40
+[section outro]
+bars: 4

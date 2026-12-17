@@ -1,0 +1,16 @@
+id: j026_dial_weather
+title: Dial Weather
+genre: pop80s
+style: bright radio station weather jingle, cheerful stacked vocal group, sparkling synth arpeggio, brass hits, professional jingle package, station ID
+bpm: 120
+seed: 306
+phase: any
+subtitle: 100.4
+form: intro tag
+
+[section intro]
+bars: 1
+[section tag]
+bars: 3
+lyrics: Weather on
+lyrics: one hundred point four

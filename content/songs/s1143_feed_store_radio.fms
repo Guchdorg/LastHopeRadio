@@ -1,0 +1,44 @@
+# feed store radio: batch B02
+id: s1143_feed_store_radio
+title: Feed Store Radio
+artist: a154_the_tater_hill_drifters
+year: 1979
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: work, small_town, humor
+vocal: group
+source: library
+bpm: 118
+style: 1970s country rock, twangy telecaster, pedal steel, rolling drums, rowdy group harmonies, bouncy and cheerful
+seed: 96001
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:50
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Bag of laying mash on my shoulder
+lyrics: Dial stuck on a fiddle tune
+lyrics: Old Mr. Haskell tells the same joke
+lyrics: Every Friday afternoon
+[section chorus]
+bars: 8
+lyrics: Turn it up at the feed store radio
+lyrics: Sacks of oats and a steady glow
+lyrics: Weather and the hog report
+lyrics: Feed store radio, nothing's short
+[section verse2 < verse]
+lyrics: Cats on the counter, dust in the light
+lyrics: Somebody's selling a good used plow
+lyrics: The man on the air says it's ninety-four
+lyrics: We all nod like we're hearing it now
+[section solo]
+bars: 36
+[section outro]
+bars: 4

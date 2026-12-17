@@ -1,0 +1,49 @@
+# rental car sunrise: batch L
+# est 2:59 (179s, 88 bars)
+id: s0357_rental_car_sunrise
+title: Rental Car Sunrise
+artist: a127_mirror_hotel
+year: 1985
+genre: new_wave
+mood: hopeful, peaceful
+energy: 3
+tod: morning
+weather: clear
+season: any
+phase: any
+themes: road, freedom, hope
+vocal: group
+source: library
+bpm: 118
+style: sleek new wave, shimmering synths, driving bass, crisp drums, detached male vocal, cool and widescreen, mid-80s
+seed: 7114
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 16
+[section verse]
+bars: 8
+lyrics: Shiny little sedan with a smell of plastic new
+lyrics: Seat adjusted twice and the mirror set just so
+lyrics: Nobody knows my name in the town I'm passing through
+lyrics: Nothing in the glove box but a map and a place to go
+[section chorus]
+bars: 8
+lyrics: Rental car sunrise, orange on the glass
+lyrics: Rental car sunrise, watching it pass
+lyrics: Not my car, not my road, not my time or place
+lyrics: Rental car sunrise, on my face
+[section verse2]
+bars: 8
+lyrics: A gas station attendant gives a wave from the pump
+lyrics: A billboard says the next exit has a motel and a view
+lyrics: I turn the dial slowly, and the static starts to hum
+lyrics: And I'm on the open road with the sun and the moon
+[section solo]
+bars: 16
+[section bridge]
+bars: 4
+lyrics: Return it by Monday, return it by noon
+lyrics: Nothing here is mine, but all of it is, soon
+[section outro]
+bars: 12

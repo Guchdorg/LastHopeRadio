@@ -1,0 +1,49 @@
+# pay me in daylight: batch T
+id: s0690_pay_me_in_daylight
+title: Pay Me in Daylight
+artist: a086_deacon_rhodes
+year: 1962
+genre: soul_rnb
+mood: defiant, hopeful
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, hope
+vocal: m
+bpm: 96
+seed: 70036
+source: library
+style: early soul, saxophone, doo-wop backing vocals, simple drums, pleading male vocal, early 1960s, slow-swinging 12/8 feel
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:50
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Ten hours in the dark where the sun don't go
+lyrics: Ten hours in the dark, and my back is low
+lyrics: Boss man says "Son, be grateful for the pay"
+lyrics: But I'd trade it all for a single day
+[section chorus]
+bars: 8
+lyrics: Pay me in daylight, pay me in the sun
+lyrics: Pay me in daylight when the work is done
+lyrics: Let me see the whole town in the light
+lyrics: Pay me in daylight, make it right
+[section verse2]
+bars: 8
+lyrics: Brother on the loading dock is dreaming of the grass
+lyrics: Sister at the laundry sees the hours pass
+lyrics: Moon is for the lovers, sun is for the man
+lyrics: Pay me in daylight, if you can
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: One of these days, I'll walk out the door
+lyrics: And I'll never be underground anymore
+[section outro]
+bars: 4

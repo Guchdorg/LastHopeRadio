@@ -1,0 +1,48 @@
+# big dipper over the parking lot: est 3:00 (180s)
+id: s0529_big_dipper_over_the_parking_lot
+title: Big Dipper Over the Parking Lot
+artist: a102_prairie_fire_highway
+year: 1983
+genre: heartland_rock
+mood: hopeful, tender
+energy: 4
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: night, small_town, friends
+vocal: group
+source: library
+bpm: 128
+style: big-sky rock, soaring guitars, piano, thundering drums, anthemic male group vocals, widescreen and warm, early 80s
+seed: 49931
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Friday night at the hardware store lot
+lyrics: We've got six cars parked in a circle and not a lot
+lyrics: To do but sit on the hoods with a six-pack of pop
+lyrics: And watch the stars come out over the shop
+[section chorus]
+bars: 8
+lyrics: The Big Dipper's over the parking lot
+lyrics: It's pouring out light on the little we've got
+lyrics: We're young and we're broke and we're right where we are
+lyrics: The Big Dipper's over the parking lot, and it's ours
+[section verse2]
+bars: 8
+lyrics: Tommy's got a guitar with a string missing, though
+lyrics: Beth's got a story about a girl she used to know
+lyrics: We've got the radio loud, but we keep it down low
+lyrics: Because the night is a church, and the stars are the show
+[section solo]
+bars: 44
+[section bridge]
+bars: 4
+lyrics: Some of us will leave, and some of us will stay
+lyrics: But the Dipper's in the sky, and it points the way
+[section outro]
+bars: 4

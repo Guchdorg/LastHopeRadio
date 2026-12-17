@@ -1,0 +1,54 @@
+# tuesday night dance lessons: batch N song
+# est 3:09
+id: s0420_tuesday_night_dance_lessons
+title: Tuesday Night Dance Lessons
+artist: a044_evening_harbor
+year: 1979
+genre: soft_rock
+mood: tender, wry
+energy: 2
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, humor, friends
+vocal: group
+source: library
+bpm: 76
+meter: 3
+style: gentle 1970s soft rock waltz, acoustic guitar, warm electric piano, light strings, brushed drums, smooth male and female harmonies, tender and playful
+seed: 42012
+form: intro verse chorus verse2 chorus bridge verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: The instructor says, count it one-two-three
+lyrics: I count it, but you're stepping on me
+lyrics: there's a mirror on the wall that tells the whole sad story
+lyrics: two left feet, but we're not sorry
+[section chorus]
+bars: 8
+lyrics: One-two-three, one-two-three
+lyrics: you hold me like a question, and I hold you like a key
+lyrics: we'll learn it by the spring
+lyrics: or we'll fall down laughing at the thing
+[section verse2]
+bars: 12
+lyrics: The teacher's name is Madame Lou
+lyrics: she's taught it since nineteen fifty-two
+lyrics: she taps her cane and rolls her eyes
+lyrics: says, you two are hopeless, then she smiles
+[section bridge]
+bars: 8
+lyrics: And somewhere in the second week
+lyrics: you stopped counting out loud, and so did I
+[section verse3]
+bars: 12
+lyrics: Now the floor is quiet and the lights go low
+lyrics: the others all have gone home
+lyrics: and I'm not sure who's leading now
+lyrics: but we're still turning round somehow
+[section outro]
+bars: 4

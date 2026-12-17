@@ -1,0 +1,50 @@
+# crepe paper moon: est 3:25
+id: s1120_crepe_paper_moon
+title: Crepe Paper Moon
+artist: a169_carolyn_westbrook
+year: 1984
+genre: soft_rock
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: any
+season: spring
+phase: any
+themes: memory, love, small_town
+vocal: f
+source: library
+bpm: 70
+style: adult contemporary soft rock, soaring piano, light drums, sweeping strings, clear female vocal, adult contemporary soft rock slow dance ballad, soaring piano, light drums, sweeping strings, clear female vocal, 1980s polish
+seed: 68660
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 3:25
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: They hung a crepe paper moon in the gym
+lyrics: The floor was waxed and the lights were dim
+lyrics: You asked me to dance with your hand on my back
+lyrics: And the band played slow, and the sky was black
+[section chorus]
+bars: 8
+lyrics: Crepe paper moon, hang up high
+lyrics: Don't let the night go by
+lyrics: Crepe paper moon, hold me near
+lyrics: Everything good is right here
+[section verse2 < verse]
+lyrics: Your corsage was crushed and my shoes were new
+lyrics: The chaperone smiled like she knew
+lyrics: We never said much, we just swayed in time
+lyrics: Like the song was a story, and it was mine
+[section bridge]
+bars: 8
+lyrics: The streamers are down and the gym is bare
+lyrics: But I still smell the roses in the air
+lyrics: You went to the city, I stayed behind
+lyrics: But you live in a corner of my mind
+[section solo]
+bars: 4
+[section outro]
+bars: 4

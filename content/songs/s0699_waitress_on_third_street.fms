@@ -1,0 +1,49 @@
+# waitress on third street: batch T
+id: s0699_waitress_on_third_street
+title: Waitress on Third Street
+artist: a034_lena_strickland
+year: 1980
+genre: classic_rock
+mood: tender, defiant
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: small_town, night, work
+vocal: f
+bpm: 112
+seed: 70045
+source: library
+style: bluesy rock, slide guitar, organ, tight drums, powerful raspy female vocal, 1980 production, gritty and warm
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:51
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Pencil in her hair and a tray on her arm
+lyrics: Name tag crooked but she's got her charm
+lyrics: Eleven at night and the grill's still hot
+lyrics: Knows every order and she knows what you've got
+[section chorus]
+bars: 8
+lyrics: She's the waitress on Third Street, working all night
+lyrics: She's the waitress on Third Street, keeping lights bright
+lyrics: Pours a cup of kindness for the lost and the late
+lyrics: She's the waitress on Third Street, don't make her wait
+[section verse2]
+bars: 8
+lyrics: Truckers call her angel, college boys call her sis
+lyrics: Cops all tip her with a wink and a kiss
+lyrics: She's got dreams in a drawer and a map on the wall
+lyrics: But she's here tonight and she's giving it all
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Someday she'll leave on a Greyhound bus
+lyrics: Till then, you're in good hands with us
+[section outro]
+bars: 8

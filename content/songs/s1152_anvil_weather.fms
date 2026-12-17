@@ -1,0 +1,44 @@
+# anvil weather: batch B02
+id: s1152_anvil_weather
+title: Anvil Weather
+artist: a161_granite_ridge
+year: 1977
+genre: classic_rock
+mood: defiant, tense
+energy: 5
+tod: day
+weather: storm
+season: summer
+phase: any
+themes: work, nature
+vocal: group
+source: library
+bpm: 138
+style: 1970s hard rock, crunchy riffs, wailing lead guitar, thumping bass, high male screams, big drum fills, thunderous and fast
+seed: 96064
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:53
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sky goes black as a blacksmith's door
+lyrics: Thunder on the ridge
+lyrics: Hammer in my fist, I'm ready
+lyrics: Steel and fire and a bridge
+[section chorus]
+bars: 8
+lyrics: Anvil weather, anvil weather
+lyrics: Strike it while it's hot
+lyrics: Anvil weather, anvil weather
+lyrics: Give it all you've got
+[section verse2 < verse]
+lyrics: Sparks fly off the cloud tonight
+lyrics: Rain comes down like nails
+lyrics: Every roof is ringing out
+lyrics: And no one's going to fail
+[section solo]
+bars: 52
+[section outro]
+bars: 4

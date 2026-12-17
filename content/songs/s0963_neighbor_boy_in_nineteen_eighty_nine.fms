@@ -1,0 +1,44 @@
+# neighbor boy in nineteen eighty-nine: batch AA
+id: s0963_neighbor_boy_in_nineteen_eighty_nine
+title: Neighbor Boy in Nineteen Eighty-Nine
+artist: a178_nikki_vale
+year: 1989
+genre: pop80s
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: love, small_town, humor
+vocal: f
+bpm: 122
+style: upbeat synth-pop, gated drums, punchy synth bass, sparkling keys, bright female vocal, big hook
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 82387
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The boy next door has a motorbike
+lyrics: Waves at me, which I really like
+lyrics: I'm on the porch with my radio
+lyrics: He passes by real slow
+[section chorus]
+bars: 8
+lyrics: Neighbor boy, neighbor boy
+lyrics: Make my summer full of joy
+lyrics: I see you cruising down the street
+lyrics: Neighbor boy, you're so sweet
+[section verse2 < verse]
+lyrics: He washes his car every Saturday
+lyrics: I water my plants a different way
+lyrics: We trade a smile across the lawn
+lyrics: Wish he'd stay till dawn
+[section solo]
+bars: 44
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# mister fix-it on fifth street: batch W
+id: s0808_mister_fix_it_on_fifth_street
+title: Mister Fix-It on Fifth Street
+artist: a085_lamar_and_denise_pryor
+year: 1986
+genre: soul_rnb
+mood: wry, tender
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: humor, small_town, love
+vocal: duet
+bpm: 104
+style: soul duet ballad, warm electric piano, soft strings, easy drums, intertwined male and female vocals, playful groove, mid 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:05
+source: library
+seed: 82232
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: He fixes every screen door in town
+lyrics: Leaky faucet, wobbly crown
+lyrics: Never charges more than a smile
+lyrics: Everyone says he's worth the while
+[section chorus]
+bars: 8
+lyrics: Mister Fix-It on Fifth Street
+lyrics: Can you fix a heart as sweet?
+lyrics: Mister Fix-It, toolbox in hand
+lyrics: Tell me you understand
+[section verse2 < verse]
+lyrics: She calls him up on a Tuesday noon
+lyrics: Says, my heart's out of tune
+lyrics: He comes with a wrench and a sheepish grin
+lyrics: And that's how the repairs begin
+[section solo]
+bars: 32
+[section outro]
+bars: 4

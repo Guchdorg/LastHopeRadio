@@ -1,0 +1,50 @@
+# woodstove morning: batch A
+id: s0024_woodstove_morning
+title: Woodstove Morning
+artist: a024_ora_mae_kincaid
+year: 1964
+genre: country
+mood: peaceful, tender
+energy: 1
+tod: morning
+weather: cold
+season: winter
+phase: any
+themes: home, family, memory
+vocal: f
+bpm: 70
+seed: 24109
+meter: 3
+source: library
+style: mountain country waltz, fingerpicked acoustic guitar, soft fiddle, plain unadorned female vocal, sparse percussion, 1960s, whispered intimacy
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:44
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The window's got a frost fern and the kettle's started up
+lyrics: I stir the ash with a poker and I blow the coal awake
+lyrics: my father's boots are by the door and mother's apron's gone
+lyrics: and it's morning in the house, and it's the same
+[section chorus]
+bars: 8
+lyrics: Oh, the stove is ticking warm, the biscuits are on the pan
+lyrics: the world outside is white, and I don't have to leave
+lyrics: I've got a quilt, a cup of coffee, and my mother's chair
+lyrics: and nobody expects me, and the day is mine
+[section verse2 < verse]
+lyrics: There's a cardinal in the hedge like a drop of red on snow
+lyrics: he's waiting for the crumbs that I will scatter on the sill
+lyrics: I tell him all my secrets and he cocks his head to hear
+lyrics: and he never tells a soul, and neither will I
+[section solo]
+bars: 8
+[section verse3 < verse]
+lyrics: The chimney's breathing slowly and the hours aren't a race
+lyrics: the cat is on the rug, and the radio is low
+lyrics: I don't need any more than this, a simple winter day
+lyrics: a stove, a window, and a heart that's slow
+[section outro]
+bars: 4

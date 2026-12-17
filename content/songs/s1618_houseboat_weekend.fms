@@ -1,0 +1,49 @@
+# houseboat weekend: batch B13
+id: s1618_houseboat_weekend
+title: Houseboat Weekend
+artist: a044_evening_harbor
+year: 1980
+genre: soft_rock
+mood: upbeat, peaceful
+energy: 3
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: friends, nature, freedom
+vocal: group
+source: library
+bpm: 96
+style: 1980 lush soft rock, layered harmonies, acoustic guitar, warm strings, gentle drums, breezy lake-day feel, mid-tempo
+seed: 41618
+form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+# est 3:20
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Pulled out from the marina
+lyrics: At the first light on the bay
+lyrics: Tied up in a quiet cove
+lyrics: With the whole wide world away
+[section chorus]
+bars: 8
+lyrics: Houseboat weekend, drifting slow
+lyrics: Sunburn on my nose
+lyrics: Houseboat weekend, drifting slow
+lyrics: Anywhere the water goes
+[section verse2 < verse]
+lyrics: Dad's got the fishing line out
+lyrics: Mom is reading in the shade
+lyrics: We splash around the ladder
+lyrics: In the sparkle that we made
+[section solo]
+bars: 16
+[section verse3 < verse]
+lyrics: When the evening paints the water
+lyrics: In a copper, fading gleam
+lyrics: We'll sit out on the bow deck
+lyrics: And we'll hum a gentle theme
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# vending machine philosophy: est 2:55
+id: s0212_vending_machine_philosophy
+title: Vending Machine Philosophy
+artist: a094_pale_antenna
+year: 1992
+genre: alt_rock
+mood: wry, melancholy
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, humor, friends
+vocal: group
+bpm: 104
+style: early 90s indie alt rock, shimmering reverb guitars, melodic bass line, steady drums, understated group vocals, thoughtful and quirky
+seed: 18429
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+source: library
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Dollar bill's too crumpled, the machine spits it back
+lyrics: I smooth it on my knee and I hold the line
+lyrics: there's a girl from accounting with a quarter and a look
+lyrics: and we both stare at the pretzels, and the clock
+[section chorus]
+bars: 8
+lyrics: It's vending machine philosophy
+lyrics: what you want is stuck on the hook, don't you see
+lyrics: you push the button twice and you hope for the drop
+lyrics: and sometimes it falls, and sometimes it stops
+[section verse2]
+bars: 8
+lyrics: Dennis from shipping has a theory about snacks
+lyrics: the best is in the back, the worst is in the stacks
+lyrics: there's a lesson in the coil that holds on tight
+lyrics: if you shake it you might win, or lose the fight
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: She slid a quarter in my palm and she walked away
+lyrics: and I ate my pretzel slowly at the end of the day
+lyrics: and I thought about the button and the hook and the fall
+lyrics: and how little we need after all
+[section outro]
+bars: 8

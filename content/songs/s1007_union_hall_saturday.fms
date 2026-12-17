@@ -1,0 +1,50 @@
+# union hall saturday: batch AB
+id: s1007_union_hall_saturday
+title: Union Hall Saturday
+artist: a183_clarence_dupree
+year: 1969
+genre: soul_rnb
+mood: upbeat, defiant
+energy: 4
+tod: day
+weather: any
+season: summer
+phase: any
+themes: work, friends, small_town
+vocal: m
+bpm: 108
+style: 1960s Memphis soul, punchy horn section, tight bass, organ, passionate male tenor, live-in-the-room feel, 1960s soul, punchy horns, tight bass, organ, handclaps, passionate male vocal, danceable groove
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
+source: library
+seed: 82431
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hall is packed with working folk
+lyrics: Pipefitters and the glass house crew
+lyrics: Band on stage and the floor shakes
+lyrics: Sunday gets the blues
+[section chorus]
+bars: 8
+lyrics: Union hall Saturday
+lyrics: Come on, shake it down
+lyrics: Union hall Saturday
+lyrics: Best dance in town
+[section verse2 < verse]
+lyrics: Steelworkers in their Sunday best
+lyrics: Ladies with a bright lipstick
+lyrics: Fiddle, horns and a hand drum
+lyrics: Everybody's laughing quick
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: We earned this night, we earned it clean
+lyrics: With every shift and every dream
+lyrics: Hold your partner, hold on tight
+lyrics: The week was long, tonight's alright
+[section outro]
+bars: 4

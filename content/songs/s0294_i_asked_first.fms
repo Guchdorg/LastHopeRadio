@@ -1,0 +1,47 @@
+# i asked first: est 3:00
+id: s0294_i_asked_first
+title: I Asked First
+artist: a070_kimi_laurent
+year: 1990
+genre: pop80s
+mood: upbeat, defiant
+energy: 5
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: love, humor
+vocal: f
+source: library
+bpm: 122
+style: dance pop, bright synths, snappy drums, backing vocals, playful female vocal, early 1990s dance pop, punchy synth bass, snappy drum machine, bright keyboards, confident female vocal, hand claps, crisp and catchy
+seed: 10989
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Everybody says the boy should make the call
+lyrics: Everybody says just wait by the wall
+lyrics: I've been waiting since the fall
+lyrics: So I figured I'd ask, after all
+[section chorus]
+bars: 8
+lyrics: I asked first, I asked first
+lyrics: Walked up and said it, unrehearsed
+lyrics: I asked first, do you want to go
+lyrics: To the movies, or the mall, or the show
+[section verse2 < verse]
+lyrics: You blushed and you stammered and you stared at your shoe
+lyrics: Then you said yes, and you meant it, too
+lyrics: The best things happen when you don't sit still
+lyrics: So I'm taking a chance, and I will
+[section bridge]
+bars: 8
+lyrics: Seven seconds of courage is all it takes
+lyrics: Then a whole life of whatever it makes
+[section intro]
+bars: 8
+[section solo]
+bars: 28
+[section outro]
+bars: 8

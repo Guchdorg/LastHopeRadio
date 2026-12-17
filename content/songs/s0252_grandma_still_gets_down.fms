@@ -1,0 +1,51 @@
+# grandma still gets down: est 2:57
+id: s0252_grandma_still_gets_down
+title: Grandma Still Gets Down
+artist: a080_curtis_hightower
+year: 1979
+genre: soul_rnb
+mood: upbeat, wry
+energy: 5
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: family, humor
+vocal: m
+bpm: 108
+seed: 33512
+source: library
+style: funky soul, wah guitar, clavinet, tight drums, falsetto and chest-voice male vocal, 1970s, slap bass groove, party feel
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Sixty-eight years old with a flowered dress
+lyrics: Got a sixty-eight Sunday that she won't confess
+lyrics: She heard the record spinning and she kicked off her shoes
+lyrics: Grandma's on the floor and she's got nothing to lose
+[section chorus]
+bars: 8
+lyrics: Grandma still gets down, yeah, Grandma still gets down
+lyrics: She's the baddest woman in the whole town
+lyrics: Shake it, Grandma, shake it, won't you take a spin
+lyrics: Grandma still gets down, and she's about to win
+[section verse2]
+bars: 8
+lyrics: She told me about Saturday nights in nineteen-forty-three
+lyrics: The dance hall in the city and the boy who danced with she
+lyrics: She showed me the old shuffle and a step I'd never seen
+lyrics: She's got more moves than the whole cheerleading team
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Hold on, hold on, let me catch my breath
+lyrics: Grandma's gonna dance me, gonna dance me to death
+lyrics: Everybody's clapping and she's loving every bit
+lyrics: She said "Now you try it, baby, and don't you quit"
+[section outro]
+bars: 8

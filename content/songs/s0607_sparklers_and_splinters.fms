@@ -1,0 +1,49 @@
+# sparklers and splinters: batch R
+id: s0607_sparklers_and_splinters
+title: Sparklers and Splinters
+artist: a091_fuzzbucket
+year: 1991
+genre: alt_rock
+mood: upbeat, defiant
+energy: 5
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: friends, humor, freedom
+vocal: group
+bpm: 158
+seed: 59265
+source: library
+style: punky alternative rock, buzzing guitars, fast drums, shouted group vocals, scrappy energy, 1991, short and loud
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:50
+
+[section intro]
+bars: 8
+[section verse]
+bars: 16
+lyrics: Dock on the lake and a bag of sparklers
+lyrics: Fourth of July in a stolen boat
+lyrics: Burn your name in the air with a flare
+lyrics: Splinters in my feet and a hole in my coat
+[section chorus]
+bars: 16
+lyrics: Sparklers and splinters
+lyrics: Hey, hey, hey
+lyrics: Sparklers and splinters
+lyrics: Gone by the end of the day
+[section verse2]
+bars: 16
+lyrics: Fireworks crackle over the water
+lyrics: Somebody's dad yells to turn it down
+lyrics: We run through smoke like we ought to
+lyrics: Best night of the year in this town
+[section bridge]
+bars: 16
+lyrics: One, two, three, four
+lyrics: Light it up and spin
+lyrics: Burn out and want more
+lyrics: Never mind where we've been
+[section outro]
+bars: 8

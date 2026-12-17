@@ -1,0 +1,51 @@
+# walk on till evening: batch D song
+# est 3:01
+id: s0125_walk_on_till_evening
+title: Walk On Till Evening
+artist: a145_reverend_amos_pettigrew
+year: 1971
+genre: gospel
+mood: peaceful, hopeful
+energy: 2
+tod: day, evening
+weather: any
+season: any
+phase: any
+themes: faith, road, work
+vocal: m
+source: library
+bpm: 90
+style: gospel preacher blues, piano, handclaps, choir, booming male vocal, slow rolling sway, sermon-like phrasing, early 1970s
+seed: 4203
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The sun is high on the field and the work has just begun
+lyrics: there's a mile of rows ahead of me,
+lyrics: and a mile that's gone behind
+lyrics: I'm not asking for an easy hour,
+lyrics: and I'm not asking for a crown
+lyrics: I'm just asking for the strength to keep my place in line
+[section chorus]
+bars: 8
+lyrics: Walk on, walk on, walk on till evening
+lyrics: the rest will come when the work is done
+lyrics: walk on, walk on, walk on till evening
+lyrics: there's a cool wind waiting when the day is won
+[section verse2]
+bars: 8
+lyrics: The brother at my elbow's got a bad back and a song
+lyrics: the sister down the row's got a baby on her hip
+lyrics: we don't have much to carry, but we carry it together
+lyrics: and we lift each other up with every step
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: And if you stumble, friend, don't lie there in the dust
+lyrics: somebody's gonna pick you up
+[section outro]
+bars: 8

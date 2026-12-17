@@ -1,0 +1,208 @@
+-- Last Hope Radio station: runs in SP and on a dedicated server (never on an MP client).
+-- Registers the 100.4 channel, drives the scheduler, and tells clients what is "on air".
+-- Audio itself plays on the clients (Lua can't seek, so songs air as consecutive ~30 s segments).
+require "LastHopeRadio/SRS_Config"
+require "LastHopeRadio/SRS_Catalog"
+require "LastHopeRadio/SRS_Scheduler"
+require "LastHopeRadio/SRS_Context"
+
+if isClient() then return end
+
+SRS_Station = SRS_Station or {}
+local S = SRS_Station
+local C = SRS_Config
+local log, dlog = C.log, C.dlog
+
+C.now()   -- starts the pause-aware clock
+
+local FREQ = C.frequency()
+local UUID, EMRG_UUID = C.UUID, C.EMRG_UUID
+
+-- ---------------------------------------------------------------- 1. channel registration
+-- Vanilla's emergency channel picks a random frequency in 88000..108000 and would sometimes land on ours.
+-- Narrow its range to the larger side that excludes our frequency (100400 -> {88000, 100200}).
+if DynamicRadio and DynamicRadio.channels then
+    local found = false
+    for _, c in ipairs(DynamicRadio.channels) do
+        if c.uuid == EMRG_UUID and type(c.freq) == "table" then
+            local lo, hi = c.freq[1], c.freq[2]
+            if FREQ >= lo - 200 and FREQ <= hi + 200 then
+                if FREQ - 200 - lo >= hi - (FREQ + 200) then c.freq = {lo, FREQ - 200}
+                else c.freq = {FREQ + 200, hi} end
+                log("narrowed emergency channel range to " .. c.freq[1] .. ".." .. c.freq[2])
+            end
+        end
+        if c.uuid == UUID then found = true end
+    end
+    if not found then
+        table.insert(DynamicRadio.channels, {
+            name = "Last Hope Radio", freq = FREQ, category = "Radio",
+            uuid = UUID, register = true,
+        })
+        log("registered channel at " .. FREQ .. " (sandbox " .. tostring(C.sv().Frequency) .. ")")
+    end
+else
+    log("ERROR: DynamicRadio.channels not found")
+end
+
+if Events.OnLoadRadioScripts then
+    Events.OnLoadRadioScripts.Add(function()
+        local ok, err = pcall(function()
+            local e, s = DynamicRadio.cache[EMRG_UUID], DynamicRadio.cache[UUID]
+            dlog("emergency freq=" .. tostring(e and e:GetFrequency()) .. " station freq=" .. tostring(s and s:GetFrequency()))
+            if e and s and e:GetFrequency() == s:GetFrequency() then
+                log("WARNING: emergency channel collided with our frequency (old save?). Last Hope Radio will be dropped.")
+            end
+        end)
+        if not ok then dlog("collision check error: " .. tostring(err)) end
+    end)
+end
+
+-- ---------------------------------------------------------------- 2. state
+S.seq = 0
+S.ready = false
+S.unit = nil        -- scheduler unit {id, kind, ms, reason}
+S.clip = nil        -- catalog clip for song/dj
+S.seg = 0           -- 1-based segment index (songs), 0 otherwise
+S.segMs = 0         -- duration of the current segment/unit
+S.startClock = 0    -- C.now() at which the current segment/unit started (carries overshoot, so no drift)
+local lastPoll, lastCheck = 0, 0
+
+local function init()
+    local ok, err = pcall(function()
+        S.md = ModData.getOrCreate(C.MODULE)       -- persisted with the save
+        S.md.sched = S.md.sched or {}
+        S.sched = SRS_Scheduler.new(SRS_Catalog, S.md.sched)
+    end)
+    if not ok then log("ERROR init: " .. tostring(err)); return false end
+    S.ready = true
+    log("station ready, frequency " .. FREQ)
+    return true
+end
+
+function S.snapshot()
+    if S.seq == 0 then return nil end
+    local freq = FREQ
+    pcall(function()   -- an old save may carry a different frequency than the sandbox (DynamicRadio persists it)
+        local ch = DynamicRadio.cache[UUID]
+        if ch then freq = ch:GetFrequency() end
+    end)
+    return {seq = S.seq, id = S.unit.id, kind = S.unit.kind, seg = S.seg, ms = S.segMs, freq = freq,
+            elapsedMs = math.max(0, C.now() - S.startClock)}
+end
+
+local function broadcast(args)
+    if isServer() then
+        local ok, err = pcall(sendServerCommand, C.MODULE, "now", args)
+        if not ok then log("sendServerCommand error: " .. tostring(err)) end
+    elseif SRS_Player and SRS_Player.onNow then
+        SRS_Player.onNow(args)    -- SP: same VM, call the client handler directly
+    end
+end
+
+-- ---------------------------------------------------------------- 3. unit selection
+local function silence(ms, why)
+    return {id = nil, kind = "silence", ms = ms or 60000, reason = why or "silence"}
+end
+
+local function pickNext()
+    local ok, unit = pcall(function() return S.sched:next(SRS_Context.build(S.md)) end)
+    if not ok then
+        log("ERROR scheduler: " .. tostring(unit))
+        return silence(10000, "scheduler error")
+    end
+    if type(unit) ~= "table" then return silence(10000, "no unit") end
+    if unit.kind == "silence" then
+        unit.ms = unit.ms or 60000
+        return unit
+    end
+    local clip = unit.id and SRS_Catalog.clips[unit.id]
+    if not clip or clip.kind ~= unit.kind then
+        log("ERROR unknown clip " .. tostring(unit.id))
+        return silence(10000, "unknown clip")
+    end
+    return unit
+end
+
+local function beginUnit()
+    S.unit = pickNext()
+    S.clip = S.unit.id and SRS_Catalog.clips[S.unit.id] or nil
+    S.seg = 0
+    if S.unit.kind == "song" then
+        S.seg = 1
+        S.segMs = S.clip.segments[1].ms
+    elseif S.unit.kind == "dj" or S.unit.kind == "jingle" then
+        S.segMs = S.clip.ms + (S.unit.padMs or 0)   -- padMs: short pause before the next DJ clip
+    else
+        S.segMs = S.unit.ms
+    end
+end
+
+local function announce()
+    S.seq = S.seq + 1
+    local a = S.snapshot()
+    dlog("seq=" .. S.seq .. " kind=" .. tostring(S.unit.kind) .. " id=" .. tostring(S.unit.id) ..
+         " seg=" .. S.seg .. (S.clip and S.clip.segments and ("/" .. #S.clip.segments) or "") ..
+         " ms=" .. S.segMs .. " reason=" .. tostring(S.unit.reason))
+    broadcast(a)
+end
+
+local function advance(t)
+    -- carry the overshoot so segment boundaries do not drift; if we fell far behind (hitch) restart from now
+    S.startClock = S.startClock + S.segMs
+    if t - S.startClock > 2000 then S.startClock = t end
+    if S.unit.kind == "song" and S.seg < #S.clip.segments then
+        S.seg = S.seg + 1
+        S.segMs = S.clip.segments[S.seg].ms
+    else
+        beginUnit()
+    end
+    announce()
+end
+
+-- debug: skip to the next scheduler unit
+function S.skip()
+    if S.seq == 0 then return end
+    if S.unit.kind == "song" then S.seg = #S.clip.segments end
+    advance(C.now())
+end
+
+local function onTick()
+    local t = C.now()
+    if not S.ready then
+        if not (getGameTime and getGameTime() and getClimateManager and getClimateManager()) then return end
+        if not init() then return end
+    end
+    if t - lastPoll >= 5000 then
+        lastPoll = t
+        pcall(SRS_Context.poll, S.md)
+    end
+    if t - lastCheck < 50 then return end
+    lastCheck = t
+    if S.seq == 0 then
+        beginUnit()
+        S.startClock = t
+        announce()
+    elseif t - S.startClock >= S.segMs then
+        advance(t)
+    end
+end
+Events.OnTick.Add(onTick)
+
+Events.OnClientCommand.Add(function(module, command, player, args)
+    if module ~= C.MODULE then return end
+    if command == "sync" then
+        local snap = S.snapshot()
+        dlog("sync requested")
+        if not snap then return end
+        if isServer() then
+            pcall(sendServerCommand, player, C.MODULE, "now", snap)
+        elseif SRS_Player and SRS_Player.onNow then
+            SRS_Player.onNow(snap)
+        end
+    elseif command == "skip" and C.debug() then
+        S.skip()
+    end
+end)
+
+log("station loaded (isServer=" .. tostring(isServer()) .. ")")

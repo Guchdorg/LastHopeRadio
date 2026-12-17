@@ -1,0 +1,44 @@
+# fried bologna blues: batch B04
+id: s1256_fried_bologna_blues
+title: Fried Bologna Blues
+artist: a197_juke_joint_marrow
+year: 1984
+genre: blues
+mood: wry, upbeat
+energy: 3
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: humor, home, work
+vocal: group
+source: library
+bpm: 110
+style: electric blues, stinging guitar, barrelhouse piano, loose rhythm section, growly male vocal, shuffle groove, 1980s
+seed: 88574
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:03
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Payday's Friday, it's only Tuesday
+lyrics: Pantry's empty but the skillet's ready
+lyrics: One slice of bologna and a heel of bread
+lyrics: Curl it in the pan and it'll feed my head
+[section chorus]
+bars: 8
+lyrics: Oh, I got the fried bologna blues
+lyrics: Grease on my fingers and holes in my shoes
+lyrics: Fried bologna blues, don't you cry
+lyrics: I'll have a pickle by and by
+[section verse2 < verse]
+lyrics: My landlord's knocking, and I'm not home
+lyrics: Got a mustard packet and a Mason jar of cold
+lyrics: Neighbor says it smells like a carnival
+lyrics: I say it's the only supper I can afford
+[section solo]
+bars: 32
+[section outro]
+bars: 8

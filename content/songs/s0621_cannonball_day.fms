@@ -1,0 +1,49 @@
+# cannonball day: batch R
+id: s0621_cannonball_day
+title: Cannonball Day
+artist: a071_rocket_summer_club
+year: 1985
+genre: pop80s
+mood: upbeat, wry
+energy: 5
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: friends, humor
+vocal: group
+bpm: 126
+seed: 56868
+source: library
+style: bouncy one-hit synth-pop, sparkly keys, handclaps, drum machine, group chant chorus, mid 1980s, silly pool party
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:03
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: High dive tower and the line is long
+lyrics: Whistle from the guard and a bouncy board
+lyrics: Everybody's yelling the same old song
+lyrics: Tuck your knees up and let it pour
+[section chorus]
+bars: 16
+lyrics: Cannonball, cannonball, hey
+lyrics: It's a cannonball day
+lyrics: Cannonball, cannonball, hey
+lyrics: Splash it all away
+[section verse2]
+bars: 8
+lyrics: Towels on the fence in a rainbow row
+lyrics: Snack bar fries and a cherry cola
+lyrics: Lifeguard's chair and the sun's aglow
+lyrics: Nobody leaves till the closing hour
+[section bridge]
+bars: 16
+lyrics: One, two, three, jump
+lyrics: Down we go, down we go
+lyrics: One, two, three, bump
+lyrics: Make a wave, make it grow
+[section outro]
+bars: 8

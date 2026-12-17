@@ -1,0 +1,48 @@
+# basement birthday: est 3:08
+id: s0163_basement_birthday
+title: Basement Birthday
+artist: a090_nora_pike
+year: 1992
+genre: alt_rock
+mood: wry, hopeful
+energy: 3
+tod: evening
+weather: any
+season: winter
+phase: any
+themes: friends, humor, memory
+vocal: f
+source: library
+bpm: 112
+style: early 90s lo-fi alternative rock, distorted guitar, minimal drums, raw cracked female vocal, scrappy bedroom-recording feel, sing-along chorus
+seed: 16319
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Folding chairs and a cake from the gas station shelf
+lyrics: seven candles that I lit myself
+lyrics: Dave brought the sparklers, Jenny brought her cat
+lyrics: nobody's quite sure what we're doing, but that's that
+[section verse2 < verse]
+lyrics: Christmas lights on the pipes and a boom box on the floor
+lyrics: someone's got a guitar with a string or two more
+lyrics: we sing out of tune and we sing way too long
+lyrics: and nobody in the room thinks that it's wrong
+[section chorus]
+bars: 8
+lyrics: It's a basement birthday, and you're all here
+lyrics: it's a basement birthday, give me a cheer
+lyrics: no one's got money, no one's got style
+lyrics: but we're here for a while, we're here for a while
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Make a wish and blow it out
+lyrics: I don't need to say it out loud
+lyrics: everything I wanted is already in the crowd
+[section outro]
+bars: 8

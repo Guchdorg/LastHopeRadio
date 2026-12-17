@@ -1,0 +1,55 @@
+# storm cellar chorus: batch O
+# est 3:12
+id: s0497_storm_cellar_chorus
+title: Storm Cellar Chorus
+artist: a146_jordan_road_singers
+year: 1983
+genre: gospel
+mood: hopeful, peaceful
+energy: 3
+tod: night
+weather: storm
+season: any
+phase: any
+themes: faith, family, hope
+vocal: group
+source: library
+bpm: 90
+seed: 45444
+style: southern gospel choir, piano, organ, bass, warm mixed choir harmonies, 1980s, steady rising feel, handclaps
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: When the sky went dark and the wind began to cry
+lyrics: We gathered in the cellar with a prayer and a pie
+lyrics: Mama held the baby, and Daddy held the door
+lyrics: And we sang the songs we always sang before
+
+[section chorus]
+bars: 8
+lyrics: Sing in the storm, sing in the storm
+lyrics: The Lord is with us, safe and warm
+lyrics: The wind may roar and the thunder may crack
+lyrics: But He's got His hand on our back
+
+[section verse2]
+bars: 8
+lyrics: There's a lantern and a Bible and a blanket on the floor
+lyrics: And a cousin reads the Psalms at the cellar door
+lyrics: And the thunder moves along, and the wind lets go its sound
+lyrics: And we crawl up in the morning and we look around
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: The house may fall, the roof may go
+lyrics: But the love we've got, no wind can blow
+
+[section outro]
+bars: 4

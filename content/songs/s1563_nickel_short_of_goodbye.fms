@@ -1,0 +1,44 @@
+# nickel short of goodbye: batch B12
+id: s1563_nickel_short_of_goodbye
+title: Nickel Short of Goodbye
+artist: a152_hazel_brightwell
+year: 1967
+genre: country
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: rain
+season: winter
+phase: any
+themes: love, loss, night
+vocal: f
+source: library
+bpm: 84
+style: honky-tonk country, weeping steel guitar, upright bass, brushed snare, sad female vocal, slow shuffle, 1960s
+seed: 77534
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:51
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The jukebox wants a nickel more
+lyrics: I'm down to lint and one old key
+lyrics: Your song is waiting in the stack
+lyrics: I can't afford to hear it play
+[section chorus]
+bars: 8
+lyrics: I'm a nickel short of goodbye
+lyrics: One more dime and I could cry
+lyrics: In a song that you used to like
+lyrics: Beneath the neon in the rain
+[section verse2 < verse]
+lyrics: The barmaid wipes the counter slow
+lyrics: She knows the face and knows the name
+lyrics: She says go home, it's closing time
+lyrics: But home is where you left your coat
+[section solo]
+bars: 12
+[section outro]
+bars: 4

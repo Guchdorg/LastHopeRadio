@@ -1,0 +1,51 @@
+# last pick on the blacktop: batch N song
+# est 2:54
+id: s0453_last_pick_on_the_blacktop
+title: Last Pick on the Blacktop
+artist: a150_easy_mike_rollins
+year: 1991
+genre: hiphop
+mood: wry, hopeful
+energy: 3
+tod: day
+weather: any
+season: summer
+phase: any
+themes: friends, humor, hope
+vocal: m
+source: library
+bpm: 94
+style: early 90s boom-bap hip hop, dusty drum break, deep bass, jazzy sampled piano loop, relaxed confident male rap, clean lyrics
+seed: 45345
+form: intro verse chorus verse2 chorus verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Yo, it's July, the court is hot, the chain-link's all I see
+lyrics: two captains pick their teams, and nobody's picking me
+lyrics: I tie my shoes tight, I bounce the ball once
+lyrics: they said I was too short, they said I'd be a dunce
+[section chorus]
+bars: 8
+lyrics: Last pick on the blacktop, but I'm still on the court
+lyrics: last pick on the blacktop, ain't no time to quit short
+lyrics: you can see me at the free throw line, I'm calm and cool
+lyrics: last pick on the blacktop, but I'm nobody's fool
+[section verse2]
+bars: 12
+lyrics: First play, I stole the ball and I went the whole way down
+lyrics: the crowd was shocked, the captain had a frown
+lyrics: I hit a jumper from the corner, and then I hit another
+lyrics: and now they want me on the squad,
+lyrics: but I said I'd think it over
+[section verse3]
+bars: 12
+lyrics: Next week I'm picking last again, by choice, you see
+lyrics: the kid who's picked the last remembers where he used to be
+lyrics: so I'll throw it to the newbie who's standing by the fence
+lyrics: and show him that it's all heart,
+lyrics: and it makes the whole thing sense
+[section outro]
+bars: 4

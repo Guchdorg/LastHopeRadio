@@ -1,0 +1,44 @@
+# fast hands slow rent: batch B02
+id: s1173_fast_hands_slow_rent
+title: Fast Hands Slow Rent
+artist: a198_lightnin_cleve_harbison
+year: 1980
+genre: blues
+mood: defiant, wry
+energy: 5
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, humor
+vocal: m
+source: library
+bpm: 138
+style: fiery blues, fast electric guitar, slapping bass, crisp drums, raspy male vocal, blazing shuffle, early 1980s
+seed: 96211
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:53
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Fingers fly across the neck
+lyrics: Landlord's at the door
+lyrics: I tell him I'll pay Friday
+lyrics: He says that's what I swore
+[section chorus]
+bars: 8
+lyrics: Fast hands, slow rent
+lyrics: Fast hands, slow rent
+lyrics: Playing like a house on fire
+lyrics: But the money's all been spent
+[section verse2 < verse]
+lyrics: Pawned the amp last winter
+lyrics: Got it back by spring
+lyrics: Landlord likes the music
+lyrics: But he wants a different thing
+[section solo]
+bars: 52
+[section outro]
+bars: 4

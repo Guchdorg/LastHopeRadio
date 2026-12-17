@@ -1,0 +1,47 @@
+# last bus to paducah: est 2:50 (170s)
+id: s0059_last_bus_to_paducah
+title: Last Bus to Paducah
+artist: a041_marcus_kane_band
+year: 1983
+genre: classic_rock
+mood: wry, hopeful
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: road, love, night
+vocal: m
+source: library
+bpm: 118
+style: gritty rock and roll, saxophone, driving guitars, bar-room piano, swinging mid-tempo drums, raspy male vocal, honking sax solo, early 1980s sound
+seed: 4213
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Station clock says midnight and the coffee's gone cold
+lyrics: Ticket in my pocket and a story to be told
+lyrics: She's in Paducah waiting with a porch light on
+lyrics: And I'm the only passenger from here until the dawn
+[section verse2 < verse]
+lyrics: Driver's got a sandwich and a radio on low
+lyrics: Streetlight on the window as the miles go slow
+lyrics: Cornfields in the dark and the stars are on the glass
+lyrics: And I'm counting every mile like a minute that I pass
+[section chorus]
+bars: 8
+lyrics: Last bus to Paducah, don't you leave without me
+lyrics: Last bus to Paducah, it's the only place to be
+lyrics: Hold the door, hold the door, I'm running down the street
+lyrics: Last bus to Paducah, and a promise I'll keep
+[section bridge]
+bars: 4
+lyrics: Saxophone is crying with the wheels
+lyrics: Tell me, tell me how it feels
+[section solo]
+bars: 32
+[section intro]
+bars: 4
+[section outro]
+bars: 4

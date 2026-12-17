@@ -1,0 +1,50 @@
+# ferry at low water: batch B14
+id: s1654_ferry_at_low_water
+title: Ferry at Low Water
+artist: a175_two_rivers_ramblers
+year: 1992
+genre: folk
+mood: peaceful, tender
+energy: 3
+tod: morning
+weather: fog
+season: spring
+phase: any
+themes: river, home, memory
+vocal: group
+source: library
+bpm: 104
+style: modern folk, acoustic guitars, mandolin, upright bass, tight group harmonies, bright natural recording, gentle mid-tempo
+seed: 71636
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:04
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Fog sits thick on the Ohio
+lyrics: Bell rings from the bank
+lyrics: The ferry waits for water
+lyrics: Mud's too thick to flank
+[section chorus]
+bars: 8
+lyrics: Ferry at low water, take me home
+lyrics: Cross the river, cross alone
+lyrics: Ferry at low water, slow and wide
+lyrics: Carry me to the other side
+[section verse2 < verse]
+lyrics: Captain lights a pipe and smiles
+lyrics: Says the river keeps its time
+lyrics: We load up one old pickup truck
+lyrics: And a boy with a hymn to rhyme
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Some day they'll build a bridge
+lyrics: High above the flow
+lyrics: But I'll remember the ferry bell
+lyrics: And the way it tolled so low
+[section outro]
+bars: 8

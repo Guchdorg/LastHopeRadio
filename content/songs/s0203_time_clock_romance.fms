@@ -1,0 +1,50 @@
+# time clock romance: est 2:56
+id: s0203_time_clock_romance
+title: Time Clock Romance
+artist: a066_neon_carousel
+year: 1986
+genre: pop80s
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, love, humor
+vocal: group
+bpm: 120
+style: 1980s synth pop, bright analog synth hook, punchy drum machine, slap bass, shiny guitar stabs, catchy group vocals, handclaps
+seed: 18420
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+source: library
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: I punch in at eight and you punch in at nine
+lyrics: we cross by the coffee and we pass the time line
+lyrics: you smile at the photocopier and I smile at the floor
+lyrics: and neither one says what we came here for
+[section chorus]
+bars: 8
+lyrics: It's a time clock romance, ring ring, clock in
+lyrics: I'm counting every minute till the day begins
+lyrics: it's a time clock romance, ring ring, clock out
+lyrics: I wouldn't know what it was about
+[section verse2]
+bars: 8
+lyrics: There's a note on the bulletin board in a hand I know
+lyrics: it says, lunch at noon, if you'd like to go
+lyrics: I wrote back, yes, and I pinned it up in pen
+lyrics: and I've been watching the clock since quarter to ten
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Oh, we don't have much, we've got a little time
+lyrics: a half hour for a sandwich and a rhyme
+lyrics: if the boss comes by we'll look away
+lyrics: and we'll do it all again the next day
+[section outro]
+bars: 8

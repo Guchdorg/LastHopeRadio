@@ -1,0 +1,18 @@
+id: j014_hometown_morning
+title: Hometown Mornings
+genre: pop80s
+style: upbeat bright morning show radio jingle, clear confident lead singer with a sunny vocal group answering, sparkling synth bells, brass stabs, energetic drums, professional jingle package, station ID
+bpm: 128
+seed: 222
+phase: any
+era: hometown
+subtitle: Hometown 100.4
+pick: j014_hometown_morning.flac 3.80-13.40
+form: intro tag
+
+[section intro]
+bars: 1
+[section tag]
+bars: 4
+lyrics: Good morning, Hometown,
+lyrics: one hundred point four

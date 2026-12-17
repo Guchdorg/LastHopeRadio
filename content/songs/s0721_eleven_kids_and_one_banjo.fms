@@ -1,0 +1,48 @@
+id: s0721_eleven_kids_and_one_banjo
+title: Eleven Kids and One Banjo
+artist: a123_hickory_bend_string_band
+year: 1988
+genre: bluegrass
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: family, humor
+vocal: group
+bpm: 128
+style: old-time string band, clawhammer banjo, fiddle, guitar, stomping foot percussion, group vocal with harmony, lively and rowdy, bluegrass porch
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:52
+source: library
+seed: 80949
+
+[section intro]
+bars: 8
+[section verse]
+bars: 12
+lyrics: Pa had a banjo with four good strings
+lyrics: every one of us could pick, none could sing
+lyrics: we shared the beds, the shoes, the overalls
+lyrics: Ma kept time on the kettle when music called
+lyrics: eleven of us on the porch at night
+lyrics: picking till the stars came out bright
+[section chorus]
+bars: 12
+lyrics: Eleven kids, one banjo, pass it down
+lyrics: never in tune, but always on time
+lyrics: eleven kids, one banjo, all around
+lyrics: pick it, and pass it down the line
+[section verse2 < verse]
+lyrics: Sister played it slow, Brother played it fast
+lyrics: little Tom just plinked it with a spoon
+lyrics: neighbors leaned their rakes on the fence post
+lyrics: and stayed to hear us till the moon
+lyrics: Ma would hum the tune she'd always known
+lyrics: and we picked it all the way home
+[section solo]
+bars: 16
+[section outro]
+bars: 8
+

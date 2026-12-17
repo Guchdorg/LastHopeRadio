@@ -1,0 +1,51 @@
+# whistle don't blow for me: batch T
+id: s0684_whistle_dont_blow_for_me
+title: Whistle Don't Blow for Me
+artist: a110_the_delta_salt_kings
+year: 1969
+genre: blues
+mood: defiant, tense
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, river, freedom
+vocal: group
+bpm: 88
+seed: 70030
+source: library
+style: juke joint blues, stomping rhythm, slide guitar, harmonica, gruff male group vocals, late 1960s, loose and dirty
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:05
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mill whistle moaning down by the river bend
+lyrics: Mill whistle moaning, says the day's got to end
+lyrics: Boys on the levee with their lunches in a sack
+lyrics: Hands full of splinters and an ache in the back
+[section chorus]
+bars: 8
+lyrics: Whistle don't blow for me, I'm going to the Friday band
+lyrics: Whistle don't blow for me, I've got a guitar in my hand
+lyrics: Blow for the foreman, blow for the load
+lyrics: Whistle don't blow for me, I'm on the road
+[section verse2]
+bars: 8
+lyrics: Barge on the water with a lantern on the bow
+lyrics: Old man's praying that it makes it through
+lyrics: Dollar in the jar and a shot in the glass
+lyrics: Sunday morning's coming and it's coming fast
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: River keeps rolling, doesn't care for the clock
+lyrics: Neither does the stranger with the old tin box
+lyrics: Pick it up slow and let it carry on
+lyrics: Whistle blows for somebody, and I'm gone
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+id: s0709_home_by_the_dinner_bell
+title: Home by the Dinner Bell
+artist: a146_jordan_road_singers
+year: 1982
+genre: gospel
+mood: upbeat, hopeful
+energy: 4
+tod: day, evening
+weather: any
+season: summer
+phase: any
+themes: home, faith, family
+vocal: group
+bpm: 112
+style: upbeat southern gospel choir, bright piano, hammond organ, bass, clapping, warm mixed voices, joyful call and response, late 70s feel
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:00
+source: library
+seed: 80313
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: The dinner bell rings, we leave the creek
+lyrics: barefoot on the gravel, hungry and fast
+lyrics: Grandma's got a table loaded for a week
+lyrics: the whole wide family comes in at last
+[section chorus]
+bars: 12
+lyrics: We're coming home by the dinner bell
+lyrics: wash your hands, there's a seat for you
+lyrics: home by the dinner bell, all is well
+lyrics: home by the dinner bell, come on through
+[section verse2 < verse]
+lyrics: Uncle Jess tells the same tale every year
+lyrics: and the cousins know right where he'll pause
+lyrics: Auntie hums a hymn and pours the tea clear
+lyrics: and the sunset spills like honey on the porch
+[section solo]
+bars: 16
+[section outro]
+bars: 8
+

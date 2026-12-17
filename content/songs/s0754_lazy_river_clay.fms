@@ -1,0 +1,44 @@
+# lazy river clay: batch V
+id: s0754_lazy_river_clay
+title: Lazy River Clay
+artist: a039_burnt_orange_sky
+year: 1973
+genre: classic_rock
+mood: peaceful, wry
+energy: 2
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: river, nature
+vocal: group
+bpm: 84
+style: laid-back southern rock, slide guitar, electric piano, loose drums, easy male group vocal, early 1970s, hazy and warm
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:03
+source: library
+seed: 82178
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Red clay bank where the water's slow
+lyrics: Put your feet in and let the day go
+lyrics: Mosquito hawks hang in the afternoon heat
+lyrics: A turtle on a log with no place to be
+[section chorus]
+bars: 8
+lyrics: Lazy river clay, take me down
+lyrics: Lazy river clay, past the town
+lyrics: We'll float till the sun gets low
+lyrics: Lazy river clay, nice and slow
+[section verse2 < verse]
+lyrics: Tied an inner tube to a rusty bell
+lyrics: Drifting by a barn that we know so well
+lyrics: Somebody's radio is playing on the shore
+lyrics: And I don't want a thing in the world, nothing more
+[section solo]
+bars: 16
+[section outro]
+bars: 4

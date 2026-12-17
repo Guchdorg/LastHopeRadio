@@ -1,0 +1,57 @@
+# sell the herd, keep the dog: batch O
+# est 3:07
+id: s0458_sell_the_herd_keep_the_dog
+title: Sell the Herd, Keep the Dog
+artist: a017_faye_ledbetter_and_tom_oakes
+year: 1982
+genre: country
+mood: melancholy, hopeful
+energy: 2
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: home, work, hope
+vocal: duet
+source: library
+bpm: 82
+seed: 45405
+style: country duet ballad, acoustic guitar, soft piano, gentle steel guitar, male and female vocals trading verses, harmonies on chorus, 1980s warm production
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: The auctioneer's chant is a lonesome sound
+lyrics: When it's all you built going round
+lyrics: Eighty head of Hereford, and the bank won't wait for more
+lyrics: We'll sell what we must and keep what we're for
+
+[section chorus]
+bars: 8
+lyrics: Sell the herd, but keep the dog
+lyrics: Keep the quilt and the iron skillet
+lyrics: Sell the herd, we'll still have us
+lyrics: And the rain that's bound to come yet
+
+[section verse2]
+bars: 8
+lyrics: There's a job in Frankfort in a building made of glass
+lyrics: I never thought I'd wear a tie, but I guess I'll let it pass
+lyrics: We can come back weekends, see the pasture and the hill
+lyrics: And I'll keep the gate oiled, honey, in case we ever will
+
+[section bridge]
+bars: 8
+lyrics: It's not the land that makes a home
+lyrics: It's who you're standing next to
+lyrics: And I've been standing next to you
+lyrics: Since the day I said I do
+
+[section solo]
+bars: 8
+
+[section outro]
+bars: 4

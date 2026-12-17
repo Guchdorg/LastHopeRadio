@@ -1,0 +1,48 @@
+# crossword in pen: batch B06
+id: s1327_crossword_in_pen
+title: Crossword in Pen
+artist: a172_teddy_larkin
+year: 1989
+genre: soft_rock
+mood: hopeful, tender
+energy: 3
+tod: evening
+weather: clear
+season: spring
+phase: any
+themes: love, home, hope
+vocal: m
+source: library
+bpm: 92
+style: late-80s soft rock, glossy keyboards, saxophone fills, gentle drum machine and drums, earnest male tenor, warm and bright
+seed: 58192
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: You do the crossword in pen on the couch
+lyrics: I do mine in pencil and a worried slouch
+lyrics: Seven letters down, a word for a start
+lyrics: You write it in quick, straight from your heart
+[section chorus]
+bars: 8
+lyrics: You do it in pen, I in doubt
+lyrics: You fill every blank without a pout
+lyrics: Teach me to trust what I can't erase
+lyrics: Crossword in pen, a smile on your face
+[section verse2 < verse]
+lyrics: The coffee's gone cold and the morning is slow
+lyrics: Eight across, eight across, we don't know
+lyrics: You check the clue and you tap the eraser
+lyrics: Then you laugh like a lover or chaser
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Maybe love is a little bit of guessing
+lyrics: And a little bit of ink without messing
+[section outro]
+bars: 4

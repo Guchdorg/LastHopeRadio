@@ -1,0 +1,50 @@
+# quarry whistle at six: est 2:53
+id: s1110_quarry_whistle_at_six
+title: Quarry Whistle at Six
+artist: a161_granite_ridge
+year: 1978
+genre: classic_rock
+mood: defiant, tense
+energy: 5
+tod: morning
+weather: any
+season: any
+phase: any
+themes: work, freedom, small_town
+vocal: group
+source: library
+bpm: 138
+style: 1970s hard rock, crunchy riffs, wailing lead guitar, thumping bass, high male screams, big drum fills, 1970s hard rock, crunchy riffs, wailing lead guitar, thumping bass, high male screams, pounding drum fills
+seed: 20588
+form: intro verse chorus verse2 chorus bridge solo chorus chorus outro
+# est 2:53
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Six o'clock whistle, shakes the glass
+lyrics: Dust in my boots and a lunch pail past
+lyrics: Limestone hills where my daddy bled
+lyrics: Hammer on the rock and a thought in my head
+[section chorus]
+bars: 8
+lyrics: Quarry whistle, blow it loud
+lyrics: Break the rock and break the crowd
+lyrics: Quarry whistle, hear it ring
+lyrics: We'll be here for everything
+[section verse2 < verse]
+lyrics: Foreman says the vein is running thin
+lyrics: Wife says come home, let the day begin
+lyrics: I count my fingers and I count my pay
+lyrics: Still there, still ready, still okay
+[section bridge]
+bars: 8
+lyrics: Rock don't care who's strong or kind
+lyrics: It just waits for the next in line
+lyrics: So I swing, I swing till the sun goes red
+lyrics: And I go home, and I go to bed
+[section solo]
+bars: 36
+[section outro]
+bars: 4

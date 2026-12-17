@@ -1,0 +1,44 @@
+# neither of us will blink: batch Z
+id: s0908_neither_of_us_will_blink
+title: Neither of Us Will Blink
+artist: a017_faye_ledbetter_and_tom_oakes
+year: 1980
+genre: country
+mood: wry, upbeat
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, humor, home
+vocal: duet
+bpm: 100
+style: country duet ballad, acoustic guitar, piano, soft steel guitar, male and female harmony, country duet, steady mid-tempo, steel guitar, piano, playful call and answer vocals, 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82332
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: You left your boots by the door
+lyrics: I moved them to the shed
+lyrics: You said you'd never wear them again
+lyrics: I said fine, instead
+[section chorus]
+bars: 8
+lyrics: Neither of us will blink
+lyrics: Neither of us will bend
+lyrics: Two stubborn hearts in a kitchen
+lyrics: And the coffee won't mend
+[section verse2 < verse]
+lyrics: You put the radio on loud
+lyrics: I turned it down to hear
+lyrics: Your foot tapped to the chorus
+lyrics: So we're both still here
+[section solo]
+bars: 28
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# strut like you mean it: batch AE funk
+id: s1074_strut_like_you_mean_it
+title: Strut Like You Mean It
+artist: a219_the_cufflink_syndicate
+year: 1987
+genre: soul_rnb
+mood: upbeat, hopeful
+energy: 4
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: friends, freedom
+vocal: group
+bpm: 116
+style: late 1980s synth-funk party band, drum machine, bright synth stabs, synth bass, chicken-scratch guitar, confident male frontman with group backing vocals, 1987
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:45
+source: library
+seed: 61020
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Walk in slow
+lyrics: Chin up high
+lyrics: Own the room
+lyrics: Wink an eye
+[section chorus]
+bars: 8
+lyrics: Strut like you mean it
+lyrics: Mean it, mean it, yeah
+lyrics: Strut like you mean it
+lyrics: Own the street tonight
+[section verse2 < verse]
+lyrics: Heels go click
+lyrics: Boots go thud
+lyrics: Everybody's
+lyrics: In the mood
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Shoulders back
+lyrics: Smile real wide
+lyrics: Nobody's watching
+lyrics: So take pride
+[section outro]
+bars: 4

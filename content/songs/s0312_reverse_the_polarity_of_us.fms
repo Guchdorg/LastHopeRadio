@@ -1,0 +1,47 @@
+# reverse the polarity of us: est 3:00
+id: s0312_reverse_the_polarity_of_us
+title: Reverse the Polarity of Us
+artist: a130_angular_sunday
+year: 1987
+genre: new_wave
+mood: melancholy, wry
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, loss
+vocal: group
+source: library
+bpm: 128
+style: jangly new wave, bright guitar, bubbling synth, danceable drums, earnest male vocal, late 1980s new wave, cold arpeggiated synthesizers, crisp drum machine, melodic bass, deadpan male vocal, brittle and danceable
+seed: 11655
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: We used to be positive, then we were negative
+lyrics: Now we're a circuit with no live wire
+lyrics: I tried to be the current, you tried to be the ground
+lyrics: We tripped the breaker, and the lights went out
+[section chorus]
+bars: 8
+lyrics: Reverse the polarity of us
+lyrics: Flip the switch without a fuss
+lyrics: Reverse the polarity, make it right
+lyrics: Let the current run through tonight
+[section verse2 < verse]
+lyrics: The meter's running down and the fuse is going blue
+lyrics: I've got a soldering iron and a manual for two
+lyrics: But there's no repair for what we broke by hand
+lyrics: Nobody ever tells you how to understand
+[section bridge]
+bars: 8
+lyrics: Ohm, ohm, I can't take the strain
+lyrics: Let's blow the fuse and start again
+[section intro]
+bars: 8
+[section solo]
+bars: 32
+[section outro]
+bars: 8

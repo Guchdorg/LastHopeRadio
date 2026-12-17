@@ -1,0 +1,46 @@
+# constellation names: est 2:44 (164s)
+id: s0511_constellation_names
+title: Constellation Names
+artist: a044_evening_harbor
+year: 1980
+genre: soft_rock
+mood: tender, hopeful
+energy: 2
+tod: night, evening
+weather: clear
+season: summer
+phase: any
+themes: night, love, family
+vocal: group
+source: library
+bpm: 76
+style: lush soft rock, layered harmonies, acoustic guitar, warm strings, gentle drums, tender and wistful, early 80s
+seed: 49913
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: You pointed up at nothing and you gave it a name
+lyrics: The Crooked Spoon, the Sleeping Dog, the Late Train
+lyrics: You were six years old on a blanket in the grass
+lyrics: And I never had the heart to say they're really made of gas
+[section chorus]
+bars: 8
+lyrics: Teach me the constellation names
+lyrics: The ones that you make up
+lyrics: Every star's a place for you to say
+lyrics: That we were here, that we looked up
+[section verse2]
+bars: 8
+lyrics: Now you're taller than the fence, and you can drive a car
+lyrics: There's a map of real ones that your teacher gave you, too
+lyrics: But tonight you're on the blanket with a flashlight in hand
+lyrics: Finding all the old ones, and I think you understand
+[section bridge]
+bars: 4
+lyrics: Some were named by the Greeks
+lyrics: Some were named by you, this week
+[section outro]
+bars: 4

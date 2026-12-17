@@ -1,0 +1,47 @@
+# whose turn to drive: est 3:00
+id: s0290_whose_turn_to_drive
+title: Whose Turn to Drive
+artist: a059_dell_and_josie_pardue
+year: 1980
+genre: folk
+mood: upbeat, wry
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: love, humor, road
+vocal: duet
+source: library
+bpm: 112
+style: folk duet, acoustic guitar, mandolin, upright bass, warm close male and female harmony, late 1970s folk duet, strummed acoustic guitars, banjo, mandolin, upright bass, playful male and female voices trading verses, brisk and laughing
+seed: 10841
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Thirty summers married and we still can't agree
+lyrics: On which way is Frankfort or what's for tea
+lyrics: I say take the bypass, you say take the old road
+lyrics: And the map in the glove box is a tangled-up load
+[section chorus]
+bars: 8
+lyrics: Whose turn to drive, whose turn to steer
+lyrics: Whose turn to say we're lost, my dear
+lyrics: We've been going the wrong way for thirty years
+lyrics: And it's been the best ride of our years
+[section verse2 < verse]
+lyrics: You like the radio loud and I like it low
+lyrics: I like to stop and look, you like to go
+lyrics: You pack too many sandwiches, I forget the maps
+lyrics: And we wind up in a creek bed, taking naps
+[section bridge]
+bars: 8
+lyrics: Pull over, pull over, there's a field with a view
+lyrics: Doesn't matter where we're going, so long as it's you
+[section intro]
+bars: 8
+[section solo]
+bars: 20
+[section outro]
+bars: 8

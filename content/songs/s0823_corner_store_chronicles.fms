@@ -1,0 +1,52 @@
+# corner store chronicles: batch W
+id: s0823_corner_store_chronicles
+title: Corner Store Chronicles
+artist: a003_the_mason_street_crew
+year: 1991
+genre: hiphop
+mood: upbeat, wry
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: small_town, humor, friends
+vocal: group
+bpm: 92
+style: boom-bap hip hop, dusty drum breaks, warm bass, confident group raps, laid-back groove, early 1990s, playful and warm
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:08
+source: library
+seed: 82247
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Bell rings on the glass door
+lyrics: Soda pop on the cold floor
+lyrics: Old man Sam counts the change
+lyrics: Says the prices are strange
+lyrics: Lottery tickets, penny candy
+lyrics: Gossip on the counter, handy
+lyrics: Everybody knows your name
+lyrics: Every day is just the same
+[section chorus]
+bars: 8
+lyrics: Corner store, corner store
+lyrics: Chronicles of the neighborhood
+lyrics: Corner store, corner store
+lyrics: Everything is understood
+[section verse2 < verse]
+lyrics: Kids with a nickel and a dream
+lyrics: Rolling out with a sugar stream
+lyrics: Ladies pick up bread and milk
+lyrics: Talking soft as silk
+lyrics: Corner store keeps the news alive
+lyrics: Up on the shelf, we all survive
+lyrics: Hear the bell ring, come on in
+lyrics: Where the chronicles begin
+[section solo]
+bars: 24
+[section outro]
+bars: 4

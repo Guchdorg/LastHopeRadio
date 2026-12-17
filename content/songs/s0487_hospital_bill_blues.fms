@@ -1,0 +1,57 @@
+# hospital bill blues: batch O
+# est 3:02
+id: s0487_hospital_bill_blues
+title: Hospital Bill Blues
+artist: a113_roxanne_teal
+year: 1988
+genre: blues
+mood: wry, melancholy
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, family, humor
+vocal: f
+source: library
+bpm: 84
+seed: 45434
+style: modern blues rock, fiery electric guitar, organ, solid drums, smoky female vocal, 1980s, slow burning groove
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: Mama had an operation, now she's dancing in the hall
+lyrics: Cost me fifteen thousand dollars, and that ain't even all
+lyrics: I get an envelope each morning with a number in a box
+lyrics: And a woman on the phone with a voice like cheap locks
+
+[section chorus]
+bars: 8
+lyrics: I got the hospital bill blues, every single day
+lyrics: A little more I owe them than I'll ever pay
+lyrics: I got the hospital bill blues, but here's the thing
+lyrics: I'd pay it all again to hear Mama sing
+
+[section verse2]
+bars: 8
+lyrics: They send a nicer letter when the first one doesn't work
+lyrics: Then another with a warning in a font that makes me jerk
+lyrics: I'll pay it ten dollars at a time, and I'll pay till gray
+lyrics: And I'll tell you what, she's worth it, every day
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: You can put a price on a heart
+lyrics: But you can't put one on the love
+lyrics: Send me another statement, fine
+lyrics: I'll pay it, and I'll rise above
+
+[section outro]
+bars: 4

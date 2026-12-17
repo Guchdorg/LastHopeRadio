@@ -1,0 +1,50 @@
+# second shift hum: batch AB
+id: s1009_second_shift_hum
+title: Second Shift Hum
+artist: a187_gristmill
+year: 1991
+genre: alt_rock
+mood: defiant, tense
+energy: 4
+tod: night
+weather: any
+season: fall
+phase: any
+themes: work, night
+vocal: group
+bpm: 132
+style: college alt rock, jangly distorted guitars, loud-quiet dynamics, shouted male vocal, rough lo-fi production, college alt rock, jangly distorted guitars, loud-quiet dynamics, shouted male vocal, rough lo-fi production, early 1990s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:54
+source: library
+seed: 82433
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Conveyor belt, conveyor belt
+lyrics: Same bolt, same bolt
+lyrics: Fluorescent buzz, a dead clock
+lyrics: I punch in, I punch out
+[section chorus]
+bars: 8
+lyrics: Second shift hum
+lyrics: I can hear it in my sleep
+lyrics: Second shift hum
+lyrics: It follows me home
+[section verse2 < verse]
+lyrics: Break room, vending machine
+lyrics: Someone's got a joke
+lyrics: Foreman checks his watch again
+lyrics: Nobody speaks
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: I'm not a number
+lyrics: I'm not a part
+lyrics: I'm a guy with a guitar
+lyrics: And a quiet heart
+[section outro]
+bars: 4

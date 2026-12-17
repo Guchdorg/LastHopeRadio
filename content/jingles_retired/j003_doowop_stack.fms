@@ -1,0 +1,13 @@
+id: j003_doowop_stack
+title: Doo-Wop Stack
+genre: soul_rnb
+style: a cappella doo-wop vocal group, close four-part harmony, bass voice walking line, finger snaps only, no instruments, station jingle
+bpm: 96
+seed: 103
+phase: any
+form: tag
+
+[section tag]
+bars: 3
+lyrics: Sha-la-la, Last Hope Radio,
+lyrics: one hundred point four, oh-oh

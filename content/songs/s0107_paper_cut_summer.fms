@@ -1,0 +1,52 @@
+# paper cut summer: batch C song
+id: s0107_paper_cut_summer
+title: Paper Cut Summer
+artist: a125_vera_lux
+year: 1985
+genre: new_wave
+mood: wry, defiant
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: freedom, love, memory
+vocal: f
+source: library
+bpm: 126
+style: cool new wave, pulsing synthesizers, tight drum machine, jagged guitar stabs, deadpan female vocal, 1985 chic minimalism
+seed: 10701
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:55
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: The heat comes up off the sidewalk
+lyrics: the magazines are curling
+lyrics: on every windowsill
+lyrics: I've got a lemon in my glass
+lyrics: and all the time to kill
+[section chorus]
+bars: 8
+lyrics: Paper cut summer, a little pain
+lyrics: paper cut summer, I'll do it again
+lyrics: the sun is on the fire escape
+lyrics: paper cut summer, nowhere to escape
+[section verse2]
+bars: 8
+lyrics: Subway grates are breathing hot
+lyrics: the fan's on its last spin
+lyrics: I got a postcard from a friend
+lyrics: who says the shore is thin
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: We swore we'd be so cool this year
+lyrics: we swore we'd stay apart
+lyrics: now I'm sitting on the roof
+lyrics: with a ticking heart
+[section outro]
+bars: 12

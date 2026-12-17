@@ -1,0 +1,48 @@
+# moonshine mercy blues: batch B09
+id: s1466_moonshine_mercy_blues
+title: Moonshine Mercy Blues
+artist: a195_blind_henry_tolbert
+year: 1961
+genre: blues
+mood: melancholy, wry
+energy: 2
+tod: night
+weather: any
+season: winter
+phase: any
+themes: night, loss, humor
+vocal: m
+source: library
+bpm: 74
+style: acoustic delta blues, slide guitar, stomping foot, gravelly male vocal, 1950s field-recording sound, slow
+seed: 44724
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:01
+
+[section intro]
+bars: 4
+[section verse]
+bars: 4
+lyrics: Went down to the cellar for a jar
+lyrics: The jar was gone, the cellar bare
+lyrics: Somebody's been down in my cellar
+lyrics: Left a footprint and a cigar
+[section chorus]
+bars: 4
+lyrics: Mercy, mercy, moonshine mercy
+lyrics: Where did my good time go
+lyrics: Mercy, mercy, moonshine mercy
+lyrics: Lord, I miss you so
+[section verse2 < verse]
+lyrics: Wife says it was the preacher
+lyrics: Preacher says it was the wife
+lyrics: I'm standing in the dark and sighing
+lyrics: Counting up the troubles of my life
+[section solo]
+bars: 24
+[section bridge]
+bars: 4
+lyrics: Hush, little jar, I'll find you
+lyrics: Hush, I'll find you in the spring
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# two cups on the windowsill: batch B08
+id: s1408_two_cups_on_the_windowsill
+title: Two Cups on the Windowsill
+artist: a176_ada_and_silas_burkett
+year: 1986
+genre: folk
+mood: hopeful, tender
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: love, home, hope
+vocal: duet
+source: library
+bpm: 100
+style: gentle folk duet, guitar, fiddle, light percussion, intertwined male and female voices, mid 1980s, bright morning feel
+seed: 59762
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Light comes in around the curtain
+lyrics: Kettle's whistling soft and low
+lyrics: Two cups on the windowsill
+lyrics: Steam in a golden glow
+[section chorus]
+bars: 8
+lyrics: Two cups on the windowsill
+lyrics: One for you and one for me
+lyrics: Two cups on the windowsill
+lyrics: Morning's all we need
+[section verse2 < verse]
+lyrics: Robin's building in the gutter
+lyrics: Twigs and bits of string
+lyrics: We could take a lesson
+lyrics: From a nest and a spring
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Some days you hold the worry
+lyrics: Some days you hold the cup
+lyrics: But if we both are holding
+lyrics: The day lifts us up
+[section outro]
+bars: 8

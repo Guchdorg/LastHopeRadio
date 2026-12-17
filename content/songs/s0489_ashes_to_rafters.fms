@@ -1,0 +1,57 @@
+# ashes to rafters: batch O
+# est 3:00
+id: s0489_ashes_to_rafters
+title: Ashes to Rafters
+artist: a119_dwight_ellard
+year: 1968
+genre: bluegrass
+mood: upbeat, defiant
+energy: 5
+tod: day
+weather: any
+season: any
+phase: any
+themes: work, rebuilding, friends
+vocal: m
+source: library
+bpm: 128
+seed: 45436
+style: bluegrass, driving banjo, mandolin, fiddle, upright bass, high lonesome male vocal, 1960s, fast breakdown tempo
+form: intro verse chorus verse2 chorus banjo bridge chorus chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: The barn burned down on a Saturday night
+lyrics: Flames went up like a signal light
+lyrics: The hay and the harness, the plow and the seed
+lyrics: Everything gone but the mule and the creed
+
+[section chorus]
+bars: 12
+lyrics: Ashes to rafters, rafters to roof
+lyrics: Neighbors with hammers are the only proof
+lyrics: We'll raise it again before the winter sets in
+lyrics: Ashes to rafters, we'll build it again
+
+[section verse2]
+bars: 8
+lyrics: Brothers on the ladders and the sisters on the tray
+lyrics: Singing to the hammer, nailing down the day
+lyrics: By sunset there's a frame and a floor to stand on
+lyrics: And a whole lot of people who've been singing till the dawn
+
+[section banjo]
+bars: 16
+
+[section bridge]
+bars: 8
+lyrics: There's nothing quite so fine
+lyrics: As a roof that's yours and mine
+lyrics: Raised by friends in the evening light
+lyrics: And a barn that's built just right
+
+[section outro]
+bars: 4

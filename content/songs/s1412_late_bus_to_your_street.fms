@@ -1,0 +1,50 @@
+# late bus to your street: batch B08
+id: s1412_late_bus_to_your_street
+title: Late Bus to Your Street
+artist: a172_teddy_larkin
+year: 1991
+genre: soft_rock
+mood: tender, hopeful
+energy: 2
+tod: night
+weather: rain
+season: spring
+phase: any
+themes: love, road, night
+vocal: m
+source: library
+bpm: 88
+style: late-80s soft rock, glossy keyboards, saxophone fills, gentle drum machine and drums, earnest male tenor, early 1990s, mellow and rainy
+seed: 42834
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:05
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Last bus leaves at half past eleven
+lyrics: Wipers keeping steady time
+lyrics: Driver hums along with the engine
+lyrics: Windows full of rain and lime
+[section chorus]
+bars: 8
+lyrics: Late bus to your street
+lyrics: Riding through the rain
+lyrics: Late bus to your street
+lyrics: I'd do it all again
+[section verse2 < verse]
+lyrics: Transfer in my coat pocket
+lyrics: Folded twice and warm
+lyrics: Every stop's a small hello
+lyrics: Before I find your storm
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: You'll be up with the porch lamp
+lyrics: Pretending not to wait
+lyrics: I'll step off in the puddles
+lyrics: Never, ever running late
+[section outro]
+bars: 8

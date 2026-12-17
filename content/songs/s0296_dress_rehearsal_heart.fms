@@ -1,0 +1,47 @@
+# dress rehearsal heart: est 2:57
+id: s0296_dress_rehearsal_heart
+title: Dress Rehearsal Heart
+artist: a075_mandy_kessler
+year: 1991
+genre: pop80s
+mood: melancholy, tender
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, loss
+vocal: f
+source: library
+bpm: 108
+style: late-eighties pop, bright keyboards, programmed drums, bouncy bass, cheerful female vocal, early 1990s pop ballad, glossy synth pads, steady electronic drums, soft bass, emotive female vocal, lush reverb, wistful and polished
+seed: 11063
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: We practiced every line for months inside my head
+lyrics: The way you'd say you loved me, and the things I'd said
+lyrics: I thought it was the real thing, I thought we'd begun
+lyrics: But it was only rehearsal, and now it's done
+[section chorus]
+bars: 8
+lyrics: It was a dress rehearsal heart
+lyrics: We never got to the part
+lyrics: Where it's real, where it's true
+lyrics: Where I'm me, and you're you
+[section verse2 < verse]
+lyrics: Now I'm standing in the wings as the curtain comes down
+lyrics: And the other actor's smiling, and he's leaving town
+lyrics: I still know all my lines, and I still know my place
+lyrics: But there's nobody left to say them to, in this space
+[section bridge]
+bars: 8
+lyrics: Maybe next time I'll get it right
+lyrics: When the stage is real, and the lights are bright
+[section intro]
+bars: 8
+[section solo]
+bars: 16
+[section outro]
+bars: 8

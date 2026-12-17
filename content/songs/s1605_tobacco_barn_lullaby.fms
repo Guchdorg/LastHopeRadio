@@ -1,0 +1,49 @@
+# tobacco barn lullaby: batch B13
+id: s1605_tobacco_barn_lullaby
+title: Tobacco Barn Lullaby
+artist: a215_ginny_lou_hatcher
+year: 1990
+genre: country
+mood: tender, peaceful
+energy: 2
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: family, home, memory
+vocal: f
+source: library
+bpm: 84
+style: early 1990s neo-traditional country, fiddle, pedal steel, acoustic guitar, upright bass, clear twangy female vocal, gentle slow tempo
+seed: 41605
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:14
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The leaves hang gold in rafters high
+lyrics: Where granddaddy sang low
+lyrics: He rocked me in the dusty light
+lyrics: When the evening winds would blow
+[section chorus]
+bars: 8
+lyrics: Hush now, little one, hush now
+lyrics: The barn is warm and the dark is kind
+lyrics: Hush now, little one, hush now
+lyrics: The crickets keep the time
+[section verse2 < verse]
+lyrics: Fireflies in the open door
+lyrics: Mama humming from the yard
+lyrics: A mason jar of sweet tea
+lyrics: And the sleep that comes so hard
+[section solo]
+bars: 12
+[section verse3 < verse]
+lyrics: Now I sing it to my own
+lyrics: In a house across the town
+lyrics: And the barn's still in my chest
+lyrics: Where the August light comes down
+[section outro]
+bars: 4

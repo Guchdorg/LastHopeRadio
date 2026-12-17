@@ -1,0 +1,50 @@
+# lava lamp sermon: batch B15
+id: s1693_lava_lamp_sermon
+title: Lava Lamp Sermon
+artist: a028_velvet_hammer_union
+year: 1971
+genre: classic_rock
+mood: wry, upbeat
+energy: 3
+tod: night
+weather: any
+season: winter
+phase: any
+themes: humor, friends
+vocal: group
+bpm: 110
+style: groovy early 1970s rock, fuzzy guitar, Hammond organ, loose drums, cheeky group vocals
+seed: 51851
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:03
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Preacher in the lava lamp
+lyrics: Says the world is round and slow
+lyrics: Wax is climbing, green and damp
+lyrics: Where the cosmic breezes blow
+[section chorus]
+bars: 8
+lyrics: Lava lamp sermon, tell it true
+lyrics: Lava lamp sermon, I'll follow you
+lyrics: Rise up slowly, melt and sway
+lyrics: Lava lamp sermon all the way
+[section verse2 < verse]
+lyrics: Shag rug under our bare feet
+lyrics: Incense in the air
+lyrics: Somebody's brother brought a beat
+lyrics: And nobody's got a care
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Up and down, up and down
+lyrics: Wobbling in the light
+lyrics: Up and down, up and down
+lyrics: Mellow all night
+[section outro]
+bars: 4

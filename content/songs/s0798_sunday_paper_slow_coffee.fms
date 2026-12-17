@@ -1,0 +1,44 @@
+# sunday paper, slow coffee: batch W
+id: s0798_sunday_paper_slow_coffee
+title: Sunday Paper, Slow Coffee
+artist: a048_annette_fairbanks
+year: 1990
+genre: soft_rock
+mood: peaceful, tender
+energy: 2
+tod: morning
+weather: clear
+season: any
+phase: any
+themes: home, small_town
+vocal: f
+bpm: 88
+style: polished soft rock, glossy keyboards, soft guitar, gentle drum machine, clear female vocal, relaxed, early 1990s, soft and bright
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:05
+source: library
+seed: 82222
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sunlight on the kitchen floor
+lyrics: Newspaper at the screen door
+lyrics: Kettle hums its morning tune
+lyrics: The whole house wakes up soon
+[section chorus]
+bars: 8
+lyrics: Sunday paper, slow coffee
+lyrics: Nothing to do, nowhere to be
+lyrics: Turn the page and take your time
+lyrics: Sunday paper, slow and fine
+[section verse2 < verse]
+lyrics: Crossword half done at the table
+lyrics: Do it with a pen if you're able
+lyrics: Church bells ring across the town
+lyrics: Nobody here is rushing down
+[section solo]
+bars: 20
+[section outro]
+bars: 4

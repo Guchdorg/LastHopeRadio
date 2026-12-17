@@ -1,0 +1,51 @@
+# great-granddad's fiddle case: est 2:44
+id: s0264_great_granddads_fiddle_case
+title: Great-Granddad's Fiddle Case
+artist: a118_laurel_fork_mountain_band
+year: 1974
+genre: bluegrass
+mood: upbeat, tender
+energy: 5
+tod: day
+weather: any
+season: any
+phase: any
+themes: family, memory
+vocal: group
+bpm: 152
+seed: 35084
+source: library
+style: progressive bluegrass, banjo, mandolin, dobro, upright bass, group harmonies, 1970s, fast and joyful with a gospel lilt
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:44
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: There's a fiddle case in the attic that nobody can open
+lyrics: The latches are rusted, but the leather's still good
+lyrics: Inside there's a bow and a Bible and some strings
+lyrics: And a fiddle that's been sleeping since before the war
+[section chorus]
+bars: 8
+lyrics: Oh, play it, play it, let it ring through the hills
+lyrics: Four generations' worth of reels and cold-weather chills
+lyrics: Great-granddad's fiddle case is open at last
+lyrics: And the tune comes pouring out from the past
+[section verse2]
+bars: 8
+lyrics: My daddy was a picker, and his daddy was one too
+lyrics: And his daddy played at dances when the corn was new
+lyrics: Every one of them has left a mark upon the neck
+lyrics: A scratch, a stain, a thumbprint, I trace them one by one
+[section solo]
+bars: 32
+[section verse3]
+bars: 8
+lyrics: Now my girl is seven and she's sawing at the strings
+lyrics: Making noise like cats and roosters and all those things
+lyrics: But there's a good note in there, and the old man would grin
+lyrics: Four generations later, and the tune's about to begin
+[section outro]
+bars: 16

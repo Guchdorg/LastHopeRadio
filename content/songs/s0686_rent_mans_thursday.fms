@@ -1,0 +1,51 @@
+# rent man's thursday: batch T
+id: s0686_rent_mans_thursday
+title: Rent Man's Thursday
+artist: a112_gutbucket_jones
+year: 1967
+genre: blues
+mood: wry, defiant
+energy: 3
+tod: day
+weather: any
+season: any
+phase: any
+themes: humor, work
+vocal: m
+bpm: 100
+seed: 70032
+source: library
+style: rough barrelhouse blues, honky-tonk piano, bottleneck guitar, simple drums, rasping male vocal, 1960s, loose and rowdy shuffle
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:52
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Rent man comes on a Thursday, got his hat and his book
+lyrics: Rent man comes on Thursday, you can see him from the nook
+lyrics: I'm hiding in the closet with a broom and a cat
+lyrics: He knocks three times and says, "I know you're in there"
+[section chorus]
+bars: 8
+lyrics: Thursday, Thursday, you're the worst day of the week
+lyrics: Thursday, Thursday, I can hardly speak
+lyrics: I'll pay you on Friday when the money comes in
+lyrics: Thursday, Thursday, let me grin
+[section verse2]
+bars: 8
+lyrics: He's got a little mustache and a little brown suit
+lyrics: He's got a way of talking that's polite but not cute
+lyrics: I'll tell him that I'm sick and I'll tell him that I'm broke
+lyrics: He tips his hat and says it's not a joke
+[section solo]
+bars: 12
+[section verse3]
+bars: 8
+lyrics: Friday morning comes and I'm standing at the gate
+lyrics: With an envelope that's only a little bit late
+lyrics: Rent man smiles and I smile too
+lyrics: Blues is a funny thing, ain't it, boo?
+[section outro]
+bars: 4

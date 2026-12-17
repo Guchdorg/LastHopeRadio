@@ -1,0 +1,44 @@
+# kitchen table preacher: batch B13
+id: s1606_kitchen_table_preacher
+title: Kitchen Table Preacher
+artist: a006_callie_marsh
+year: 1984
+genre: country
+mood: hopeful, tender
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: family, faith, home
+vocal: f
+source: library
+bpm: 92
+style: 1980s smooth country pop, acoustic guitar, pedal steel, gentle strings, sweet clear female vocal, warm mid-tempo groove
+seed: 41606
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:57
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mama read the Good Book through
+lyrics: With her coffee growing cold
+lyrics: She never raised her voice at all
+lyrics: But we did what we were told
+[section chorus]
+bars: 8
+lyrics: She's the preacher at our kitchen table
+lyrics: Sermon in the morning sun
+lyrics: She's the preacher at our kitchen table
+lyrics: And the sermon's never done
+[section verse2 < verse]
+lyrics: Say grace and pass the biscuits
+lyrics: Mind your manners, wash your hands
+lyrics: Love is just a plain old plate
+lyrics: That someone understands
+[section solo]
+bars: 20
+[section outro]
+bars: 4

@@ -1,0 +1,261 @@
+# Last Hope Radio: intros for song batch X
+
+@intro_s0825_01
+#: category=intro for_song=s0825_two_chairs_on_the_porch
+Dub Garrison sings about two chairs on a porch.
+Two Chairs on the Porch.
+I have one chair and a very patient houseplant.
+
+@intro_s0826_01
+#: category=intro for_song=s0826_saturday_night_boots
+Silver Spur Express, with Saturday Night Boots.
+I own exactly one pair of boots.
+They're for rain and for sad walks.
+Dancing is theoretical.
+
+@intro_s0827_01
+#: category=intro for_song=s0827_hymn_book_in_the_glove_box
+Jimmy Ray Stallworth, with Hymn Book in the Glove Box.
+Faith and doubt, riding together.
+Honestly, that's most of us.
+
+@intro_s0828_01
+#: category=intro for_song=s0828_photograph_in_the_hymnal
+The Calloway Sisters, with Photograph in the Hymnal.
+My aunt could sing every part of this one.
+Often during dinner.
+Nobody minded.
+
+@intro_s0829_01
+#: category=intro for_song=s0829_starting_over_in_bowling_green
+Painted Gate sings Starting Over in Bowling Green.
+A fresh start, a borrowed truck, and a hat.
+That is a complete plan.
+I respect it.
+
+@intro_s0830_01
+#: category=intro for_song=s0830_porch_light_till_three power=off
+Ora Mae Kincaid, with Porch Light Till Three.
+Leaving a light on for someone is a whole song.
+I do it with the generator.
+Don't tell Big Doug.
+
+@intro_s0831_01
+#: category=intro for_song=s0831_last_song_at_the_legion_hall
+Tin Cathedral, with Last Song at the Legion Hall.
+Every town has one hall that smells like floor wax.
+Mine had a punch bowl and a lot of hope.
+
+@intro_s0832_01
+#: category=intro for_song=s0832_never_left_your_side
+Gideon Flatt sings Never Left Your Side.
+Loyalty with a loud guitar.
+Which is the best kind.
+Please, no air guitar. I'm talking to myself.
+
+@intro_s0833_01
+#: category=intro for_song=s0833_doubting_thomas_road
+The Ohio Fuse, with Doubting Thomas Road.
+That's a rock song about wanting proof.
+I am sympathetic.
+I also want proof of a working antenna.
+
+@intro_s0834_01
+#: category=intro for_song=s0834_photo_booth_strip
+Cobalt Mercy sings about a Photo Booth Strip.
+Four frames, three goofy faces and one real one.
+Honestly, that's a fair summary of anybody's year.
+
+@intro_s0835_01
+#: category=intro for_song=s0835_fresh_coat_of_paint
+Rex Halvorsen, with Fresh Coat of Paint.
+New start, old house, ladder borrowed from a neighbor.
+There is a lot of hope in a roller and a tray.
+
+@intro_s0836_01
+#: category=intro for_song=s0836_kitchen_light_after_midnight
+Burnt Orange Sky, with Kitchen Light After Midnight.
+This is a song for being up too late in a kitchen.
+I know it well.
+I have a very good fridge hum.
+
+@intro_s0837_01
+#: category=intro for_song=s0837_old_yearbook_weather
+Neal Everett sings Old Yearbook Weather.
+Signing a yearbook is the first time we ask a friend to remember us.
+Good luck, Sarah. You were right.
+
+@intro_s0838_01
+#: category=intro for_song=s0838_sunday_morning_clean_slate
+Silver Lake Drive, with Sunday Morning Clean Slate.
+It's a little song about not carrying yesterday around.
+Which I could stand to practice.
+
+@intro_s0839_01
+#: category=intro for_song=s0839_saved_you_a_seat
+Maple Street Social, with Saved You a Seat.
+That's a song about a cafeteria, but really about loyalty.
+Somebody saved me a seat once.
+I still think about it.
+
+@intro_s0840_01
+#: category=intro for_song=s0840_candle_in_the_back_pew
+Opal Farnsworth, with Candle in the Back Pew.
+One voice, one autoharp, and a lot of quiet.
+Take a moment if you need one.
+I'll wait.
+
+@intro_s0841_01
+#: category=intro for_song=s0841_shoebox_full_of_summers
+Margaret Quill sings Shoebox Full of Summers.
+There's one of these in every house.
+Mine has a photo of me with a haircut I made myself.
+
+@intro_s0842_01
+#: category=intro for_song=s0842_walk_with_me_to_the_gate
+Hollis Greer, with Walk With Me to the Gate.
+It's a song about walking a friend to the end of the road.
+I'd like to think I'd do that.
+I'd bring a jacket.
+
+@intro_s0843_01
+#: category=intro for_song=s0843_saturday_starts_at_eight
+Jordan and Vee sing Saturday Starts at Eight.
+Hairspray, a car radio, and the whole weekend ahead.
+I'd like to say I was there.
+I was home, dubbing carts.
+
+@intro_s0844_01
+#: category=intro for_song=s0844_polaroid_summer
+Crystal Avenue, with Polaroid Summer.
+A picture that develops while you wait.
+It's patience in a white frame.
+I need more of that.
+
+@intro_s0845_01
+#: category=intro for_song=s0845_brand_new_monday
+Neon Carousel sings Brand New Monday.
+Burnt toast, cold shower, hopeful anyway.
+That is the bravest breakfast I know.
+
+@intro_s0846_01
+#: category=intro for_song=s0846_you_stayed_when_the_lights_went_low
+Verna Lee Banks, with You Stayed When the Lights Went Low.
+Somebody lights a candle and stays.
+That's the whole song.
+That's the whole thing, really.
+
+@intro_s0847_01
+#: category=intro for_song=s0847_floor_wax_and_fine_shoes
+Sweet Harbor Revue, with Floor Wax and Fine Shoes.
+There is a secret science to waxing a dance floor.
+I have not mastered it.
+I've mastered falling.
+
+@intro_s0848_01
+#: category=intro for_song=s0848_slow_dance_on_the_linoleum
+Lamar and Denise Pryor, with Slow Dance on the Linoleum.
+Rain, a radio, and a kitchen floor.
+I'm told that's all you need.
+I'm taking notes.
+
+@intro_s0849_01
+#: category=intro for_song=s0849_faith_is_a_flickering_thing
+Jade Sorenson sings Faith Is a Flickering Thing.
+Doubt and belief in the same loud guitar.
+Flickering is better than off.
+I know about flickering.
+
+@intro_s0850_01
+#: category=intro for_song=s0850_duct_tape_loyalty
+Gravel Saint, with Duct Tape Loyalty.
+A song about friends held together by a roll of tape.
+Honestly, that is also my transmitter.
+
+@intro_s0851_01
+#: category=intro for_song=s0851_faces_on_the_fridge_door
+Paper Lanterns Burn, with Faces on the Fridge Door.
+Every refrigerator is a small museum.
+Mine has a takeout menu and a faded cousin.
+
+@intro_s0852_01
+#: category=intro for_song=s0852_lord_im_not_so_sure_tonight
+Slim Harlan Poole, with Lord, I'm Not So Sure Tonight.
+Honest blues about faith and a rainy night.
+It's allowed to ask questions in here.
+I do it hourly.
+
+@intro_s0853_01
+#: category=intro for_song=s0853_friday_night_fish_fry_stomp
+The Delta Salt Kings, with Friday Night Fish Fry Stomp.
+Fish, hush puppies, and a shaking floor.
+That's a very good Friday.
+I'd bring the tartar sauce.
+
+@intro_s0854_01
+#: category=intro for_song=s0854_a_friend_like_you_is_hard_to_find
+Gutbucket Jones, with A Friend Like You Is Hard to Find.
+A blues song about the person who shows up with stew.
+Be the person with the stew.
+
+@intro_s0855_01
+#: category=intro for_song=s0855_the_saturday_shift_is_over
+Jack Loomis and the Night Shift, with The Saturday Shift Is Over.
+Work ends, the night begins, and nobody has to be anywhere.
+I'm a night shifter. I'm on shift now.
+
+@intro_s0856_01
+#: category=intro for_song=s0856_sunrise_on_the_new_plow
+Corn Belt Revival, with Sunrise on the New Plow.
+The first furrow of a new season.
+There's an awful lot of hope in turned soil.
+
+@intro_s0857_01
+#: category=intro for_song=s0857_strobe_and_shadow
+Digital Zoo, with Strobe and Shadow.
+Midnight, a synthesizer and a flickering light.
+My dance moves look great in strobe.
+You can't see them.
+
+@intro_s0858_01
+#: category=intro for_song=s0858_glow_of_the_late_show
+Angular Sunday, with Glow of the Late Show.
+A song for being awake while the television hums.
+I'm the radio version of that.
+Welcome to the glow.
+
+@intro_s0859_01
+#: category=intro for_song=s0859_faithful_as_the_creek_is_long
+The Clinch River Quartet, with Faithful as the Creek Is Long.
+Four voices, a banjo, and a promise.
+That's a good amount of loyalty for under three minutes.
+
+@intro_s0860_01
+#: category=intro for_song=s0860_barn_dance_by_lantern_light
+The Laurel Fork Mountain Band, with Barn Dance by Lantern Light.
+Hay bales, mandolins and a swinging partner.
+I would be the one holding the lantern.
+
+@intro_s0861_01
+#: category=intro for_song=s0861_last_table_at_closing
+Lucky Ferrante, with Last Table at Closing.
+A lounge singer, a bartender, and one last drink.
+This is the music of someone who stayed until the lights went out.
+
+@intro_s0862_01
+#: category=intro for_song=s0862_saturday_night_cruise
+The Reverb Rangers, with Saturday Night Cruise.
+No words, just reverb and a long road past the drive-in.
+Roll the windows down. Metaphorically.
+
+@intro_s0863_01
+#: category=intro for_song=s0863_day_one_crew
+Lady Ember, with Day One Crew.
+That's what it sounds like when friends outlast everything.
+Anybody who sticks around that long gets my respect.
+
+@intro_s0864_01
+#: category=intro for_song=s0864_show_me_a_sign
+Faith Ann Corley, with Show Me a Sign.
+A morning prayer with a question mark.
+The sun came up, which I'll count as a yes.

@@ -1,0 +1,54 @@
+# stay up past midnight: est 2:47 (168s)
+id: s0518_stay_up_past_midnight
+title: Stay Up Past Midnight
+artist: a068_chip_valentine
+year: 1987
+genre: pop80s
+mood: upbeat, wry
+energy: 4
+tod: evening, night
+weather: any
+season: summer
+phase: any
+themes: friends, night, freedom
+vocal: m
+source: library
+bpm: 126
+style: teen pop, shiny synthesizers, bouncy drum machine, sugary male vocal, big hooks, sparkling and cheerful, mid 80s production
+seed: 49920
+form: intro verse chorus verse2 chorus solo verse3 chorus bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mom says nine o'clock, but it's the middle of July
+lyrics: There's a million fireflies and a big old sky
+lyrics: We've got a bag of chips and a radio on low
+lyrics: And nobody's saying it's time to go
+[section chorus]
+bars: 8
+lyrics: Let's stay up past midnight
+lyrics: Where everything's a little more all right
+lyrics: Nobody's the boss of the stars tonight
+lyrics: Let's stay up past midnight
+[section verse2]
+bars: 8
+lyrics: Jimmy's got a tent and the tent's got a hole
+lyrics: We're telling ghost stories with a flashlight, bold
+lyrics: Lisa knows a legend about the lake out back
+lyrics: Says there's a light that follows you down the track
+[section solo]
+bars: 20
+[section verse3]
+bars: 8
+lyrics: Danny's fast asleep with a marshmallow stick
+lyrics: Lisa's telling secrets and they're coming thick
+lyrics: We swear we'll remember every second of the night
+lyrics: And the stars say, Sure, kids, you'll be all right
+[section bridge]
+bars: 4
+lyrics: One more story, one more song
+lyrics: One more hour, it won't be long
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# wash me in the morning light: batch B08
+id: s1435_wash_me_in_the_morning_light
+title: Wash Me in the Morning Light
+artist: a212_sister_lorraine_tibbs
+year: 1983
+genre: gospel
+mood: hopeful, upbeat
+energy: 4
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: faith, hope, home
+vocal: f
+source: library
+bpm: 100
+style: gospel soul, hammond organ, tambourine, choir backing, soaring female vocal, joyful feel, 1980s, clapping and bright
+seed: 48359
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: I've carried every heavy load
+lyrics: Down a long and weary road
+lyrics: But the sun is coming up now
+lyrics: Pouring over everything we own
+[section chorus]
+bars: 8
+lyrics: Wash me in the morning light
+lyrics: Wash me, make me clean
+lyrics: Wash me in the morning light
+lyrics: Wash me, make me new
+[section verse2 < verse]
+lyrics: Birds are singing in the pines
+lyrics: Choir shaking out the signs
+lyrics: All my troubles in the river
+lyrics: Floating down and gone
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Hallelujah, hallelujah, sing it out
+lyrics: Morning's here again today
+lyrics: Every night has an ending
+lyrics: And a new day starts to begin
+[section outro]
+bars: 8

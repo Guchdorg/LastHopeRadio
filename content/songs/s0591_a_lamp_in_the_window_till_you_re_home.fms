@@ -1,0 +1,49 @@
+# a lamp in the window till you're home: batch R
+id: s0591_a_lamp_in_the_window_till_you_re_home
+title: A Lamp in the Window Till You're Home
+artist: a147_faith_ann_corley
+year: 1990
+genre: gospel
+mood: tender, hopeful
+energy: 2
+tod: night
+weather: any
+season: summer
+phase: any
+themes: home, faith, family
+vocal: f
+bpm: 72
+seed: 51543
+source: library
+style: contemporary gospel ballad, piano, light synth, soft drums, uplifting female vocal and choir, late 80s early 90s production
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:07
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Fireflies are rising off the edge of the lawn
+lyrics: Crickets in the ditch keep a steady time
+lyrics: The screen door's latched but the latch is not drawn
+lyrics: I set the kitchen table, I'm in no hurry to climb
+[section chorus]
+bars: 8
+lyrics: I'll leave a lamp in the window till you're home
+lyrics: I'll leave a lamp in the window, you're not alone
+lyrics: Whatever road you travel, however long
+lyrics: The lamp is burning, and my prayer is strong
+[section verse2]
+bars: 8
+lyrics: Mama used to do it when the trucks were late
+lyrics: Dad would read the Psalms by the yellow bulb
+lyrics: She said a light in the window is a way to wait
+lyrics: And a prayer in the dark is a quiet hub
+[section bridge]
+bars: 8
+lyrics: If the night comes heavy and the miles seem wide
+lyrics: Look for a small gold glow past the hill
+lyrics: Faith is a lamp on the other side
+lyrics: And I'll be here, I'll be here still
+[section outro]
+bars: 4

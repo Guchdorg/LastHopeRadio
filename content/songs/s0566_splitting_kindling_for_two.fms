@@ -1,0 +1,45 @@
+# splitting kindling for two: batch Q
+id: s0566_splitting_kindling_for_two
+title: Splitting Kindling for Two
+artist: a117_roscoe_and_alma_teague
+year: 1965
+genre: bluegrass
+mood: tender, upbeat
+energy: 3
+tod: morning
+weather: cold
+season: winter
+phase: any
+themes: love, home, work
+vocal: duet
+bpm: 118
+seed: 43983
+source: library
+style: bluegrass duet, banjo, flat-top guitar, fiddle, tight male and female harmony vocals, warm and cheerful, 1960s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:58
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: He splits the kindling in the morning light
+lyrics: She fills the kettle and she stirs the fire bright
+lyrics: One for the stove and one for the stove again
+lyrics: Two of us at work and the day's begun
+[section chorus]
+bars: 16
+lyrics: Splitting kindling for two, kindling for two
+lyrics: Warming up the house for me and you
+lyrics: Splitting kindling for two, kindling for two
+lyrics: Cold won't have a thing on what we do
+[section verse2]
+bars: 8
+lyrics: Frost is on the barnyard and the hens are late to lay
+lyrics: He brings the eggs in, she gives him coffee black
+lyrics: We never said much about it, we just knew the day
+lyrics: Was made for splitting kindling and for coming back
+[section solo]
+bars: 16
+[section outro]
+bars: 4

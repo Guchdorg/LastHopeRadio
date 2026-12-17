@@ -1,0 +1,211 @@
+# Last Hope Radio: intros for song batch AB
+
+@intro_s0985_01
+#: category=intro for_song=s0985_eleven_cents_short_of_home
+Orville Cantrell, with Eleven Cents Short of Home.
+A truck stop pay phone, a stranger's dime, and a long way to go.
+I have been exactly that short before.
+
+@intro_s0986_01
+#: category=intro for_song=s0986_coffee_till_the_sun_comes_round
+Lyle Stamper pours Coffee Till the Sun Comes Round.
+If you are up this late, I made a pot. Well, a small one.
+Pretend we are at the counter together.
+
+@intro_s0987_01
+#: category=intro for_song=s0987_paycheck_in_the_mailbox_friday
+Bobbi Sue Hargis has Paycheck in the Mailbox Friday.
+It is not Friday, I think. But the song does not mind.
+Spend something small on yourself today.
+
+@intro_s0988_01
+#: category=intro for_song=s0988_daddys_garage_floor
+Orville Cantrell sings Daddy's Garage Floor.
+Anybody who learned something under a car will get this one.
+Mine was a lawn mower. It did not go well.
+
+@intro_s0989_01
+#: category=intro for_song=s0989_the_blue_plate_after_midnight
+Bobbi Sue Hargis, with The Blue Plate After Midnight.
+A diner song, which means a coffee song, which means a good song.
+Somebody please refill me.
+
+@intro_s0990_01
+#: category=intro for_song=s0990_forgive_me_like_the_rain
+Dale and Wynona Fisk, with Forgive Me Like the Rain.
+Married forty years and they still sang about saying sorry.
+That is the secret, I think.
+
+@intro_s0991_01
+#: category=intro for_song=s0991_overdrive_at_daybreak
+Granite Ridge floors it with Overdrive at Daybreak.
+Turn it up and drive somewhere. Or just stay in the driveway and pretend.
+
+@intro_s0992_01
+#: category=intro for_song=s0992_rust_belt_payday
+Granite Ridge, with Rust Belt Payday.
+Factory towns run on Fridays, and this is the sound of one starting.
+
+@intro_s0993_01
+#: category=intro for_song=s0993_neon_puddles_on_fourth_street
+Dennis Hollister walks Neon Puddles on Fourth Street.
+A rainy city, a lot of lights, and one tenor who understands.
+
+@intro_s0994_01
+#: category=intro for_song=s0994_come_back_and_try_me_again
+Sable Cross, with Come Back and Try Me Again.
+Second chances are a hard sell. She sells it anyway.
+
+@intro_s0995_01
+#: category=intro for_song=s0995_bring_the_old_wreck_back
+Sable Cross, with Bring the Old Wreck Back.
+Every garage has a car that is going to run next summer.
+Ours says that every summer.
+
+@intro_s0996_01
+#: category=intro for_song=s0996_midnight_shift_whistle
+Kerosene Saints, with Midnight Shift Whistle.
+This is for everyone working while the rest of the town sleeps.
+Hello. I am also up.
+
+@intro_s0997_01
+#: category=intro for_song=s0997_i_forgive_you_in_the_morning
+Carolyn Westbrook sings I Forgive You in the Morning.
+Everything looks softer at breakfast. That is just science.
+
+@intro_s0998_01
+#: category=intro for_song=s0998_highway_radio_lullaby
+Carolyn Westbrook, with Highway Radio Lullaby.
+For anyone driving home late with a small sleeping person in the back.
+
+@intro_s0999_01
+#: category=intro for_song=s0999_another_go_at_sunday
+Dorian and June Wyatt, with Another Go at Sunday.
+The nicest thing about a week is that it keeps giving you another one.
+
+@intro_s1000_01
+#: category=intro for_song=s1000_the_six_oclock_whistle
+Hattie Combs sings The Six O'Clock Whistle.
+Every mill town has a sound it never forgets. This is that sound, with a banjo.
+
+@intro_s1001_01
+#: category=intro for_song=s1001_window_seat_to_lexington
+The Two Rivers Ramblers, with Window Seat to Lexington.
+A bus, a window, and a kind stranger with a sandwich. That is a whole song.
+
+@intro_s1002_01
+#: category=intro for_song=s1002_kitchen_light_at_four
+Fern Hollis, with Kitchen Light at Four.
+If your kitchen light is on right now, you are in good company.
+I am in mine. Hello.
+
+@intro_s1003_01
+#: category=intro for_song=s1003_neon_taxi_wet_street
+Chrome Parade, with Neon Taxi, Wet Street.
+It is raining on a city, there are lights, and there is a synthesizer. Nothing else is needed.
+
+@intro_s1004_01
+#: category=intro for_song=s1004_cash_it_and_dance
+Moxie Rae, with Cash It and Dance.
+A paycheck is just a permission slip for Friday night. She uses hers right away.
+
+@intro_s1005_01
+#: category=intro for_song=s1005_take_back_the_last_goodbye
+Moxie Rae, with Take Back the Last Goodbye.
+Saying sorry takes about two seconds. Getting up the nerve takes years.
+
+@intro_s1006_01
+#: category=intro for_song=s1006_forgive_me_monday_morning
+Clarence Dupree, with Forgive Me, Monday Morning.
+Everybody needs a Monday that lets them try again.
+
+@intro_s1007_01
+#: category=intro for_song=s1007_union_hall_saturday
+Clarence Dupree, with Union Hall Saturday.
+Pretend the folding chairs are pushed against the wall, and dance.
+
+@intro_s1008_01
+#: category=intro for_song=s1008_booth_in_the_back_two_a_m
+Tasha Monroe, with Booth in the Back, Two A.M.
+A slow jam for people who have nowhere else to be at two in the morning.
+
+@intro_s1009_01
+#: category=intro for_song=s1009_second_shift_hum
+Gristmill, with Second Shift Hum.
+The fluorescent lights at a factory have a note. Gristmill found it.
+
+@intro_s1010_01
+#: category=intro for_song=s1010_muffler_hanging_by_a_wire
+Gristmill, with Muffler Hanging by a Wire.
+If your car is held together by a coat hanger, this is your anthem.
+
+@intro_s1011_01
+#: category=intro for_song=s1011_insomnia_isnt_poetry
+Nina Kowalczyk, with Insomnia Isn't Poetry.
+She is right. I have tried to make it poetry. It was mostly just tired.
+
+@intro_s1012_01
+#: category=intro for_song=s1012_rainy_night_in_a_rail_town
+Blind Henry Tolbert, with Rainy Night in a Rail Town.
+Close your eyes for this one. That is how he taught me to listen.
+
+@intro_s1013_01
+#: category=intro for_song=s1013_ten_miles_on_fumes
+Blind Henry Tolbert, with Ten Miles on Fumes.
+Everyone has coasted into a gas station on faith. Henry wrote the song.
+
+@intro_s1014_01
+#: category=intro for_song=s1014_pay_me_friday_love_me_sunday
+Juke Joint Marrow, with Pay Me Friday, Love Me Sunday.
+That is a full weekly schedule, and honestly a good one.
+
+@intro_s1015_01
+#: category=intro for_song=s1015_clocking_in_at_six
+Rick Amundsen, with Clocking In at Six.
+Somewhere a whistle is blowing and a thermos is open. This is that morning.
+
+@intro_s1016_01
+#: category=intro for_song=s1016_daddys_wrench_on_the_wall
+Tess McBride, with Daddy's Wrench on the Wall.
+Some tools you leave where they hang. She knows which one.
+
+@intro_s1017_01
+#: category=intro for_song=s1017_rain_falls_on_chrome_boulevard
+Cold Fountain, with Rain Falls on Chrome Boulevard.
+A very pretty sad robot at a bus stop. I said it before and I stand by it.
+
+@intro_s1018_01
+#: category=intro for_song=s1018_twenty_four_hour_diner_clock
+Plastic Meridian, with Twenty-Four Hour Diner Clock.
+Forty minutes of caffeine, as I like to say. This one is about four.
+
+@intro_s1019_01
+#: category=intro for_song=s1019_pardon_me_sweet_darlin
+Opal and Wiley Strunk, with Pardon Me, Sweet Darlin'.
+Forgiveness is better with a mandolin. I did not make that rule, but I follow it.
+
+@intro_s1020_01
+#: category=intro for_song=s1020_truck_stop_breakdown
+Opal and Wiley Strunk, with Truck Stop Breakdown.
+A breakdown at a truck stop. I have questions, but the banjo has answers.
+
+@intro_s1021_01
+#: category=intro for_song=s1021_two_a_m_at_the_counter
+Mavis Dupont, with Two A.M. at the Counter.
+Lower the lights. Pour something warm. This one is for the insomniacs.
+
+@intro_s1022_01
+#: category=intro for_song=s1022_sunday_oil_change
+Reuben Ashcroft plays Sunday Oil Change.
+No words, just a guitar, a creeper board and a quiet driveway.
+It sounds like a clean dipstick.
+
+@intro_s1023_01
+#: category=intro for_song=s1023_third_shift_stories
+Kid Cumberland, with Third Shift Stories.
+He is a kid with a chip on his shoulder and a night job. It works.
+
+@intro_s1024_01
+#: category=intro for_song=s1024_another_morning_another_mercy
+The Mount Zion Gleaners, with Another Morning, Another Mercy.
+This one will pull a prayer out of a stone. I have seen it.

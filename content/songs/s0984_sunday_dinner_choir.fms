@@ -1,0 +1,44 @@
+# sunday dinner choir: batch AA
+id: s0984_sunday_dinner_choir
+title: Sunday Dinner Choir
+artist: a212_sister_lorraine_tibbs
+year: 1986
+genre: gospel
+mood: upbeat, hopeful
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: faith, family, home
+vocal: f
+bpm: 100
+style: gospel soul, hammond organ, tambourine, choir backing, soaring female vocal, joyful
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82408
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: After church we crowd the kitchen floor
+lyrics: Mama's got the table and a little bit more
+lyrics: Greens and cornbread, a blessing said
+lyrics: Thank the Lord for the bread
+[section chorus]
+bars: 8
+lyrics: Sunday dinner choir, sing it out
+lyrics: Sunday dinner choir, shout and shout
+lyrics: Pass the platter, pass the praise
+lyrics: Sunday dinner choir, all our days
+[section verse2 < verse]
+lyrics: Cousin's got a trumpet, Auntie's got a hymn
+lyrics: Uncle tells the jokes with a grin
+lyrics: When the cake comes round and the glasses clink
+lyrics: We all agree what to think
+[section solo]
+bars: 28
+[section outro]
+bars: 4

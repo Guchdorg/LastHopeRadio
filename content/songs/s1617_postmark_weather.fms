@@ -1,0 +1,49 @@
+# postmark weather: batch B13
+id: s1617_postmark_weather
+title: Postmark Weather
+artist: a042_sheila_navarro
+year: 1981
+genre: soft_rock
+mood: tender, hopeful
+energy: 2
+tod: evening
+weather: clear
+season: spring
+phase: any
+themes: love, memory, home
+vocal: f
+source: library
+bpm: 88
+style: early 1980s smooth soft rock, electric piano, gentle acoustic guitar, light drums, silky female vocal, warm and unhurried
+seed: 41617
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:05
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Your handwriting leans a little east
+lyrics: Like a wind has pushed it through
+lyrics: The stamp is torn, the corner's creased
+lyrics: But the ink is fresh and true
+[section chorus]
+bars: 8
+lyrics: There's rain in your postmark
+lyrics: Sunshine in the lines
+lyrics: There's rain in your postmark
+lyrics: And I read it a hundred times
+[section verse2 < verse]
+lyrics: You say the creek is rising
+lyrics: And the mare has had her foal
+lyrics: You say you miss my laughter
+lyrics: And I keep it in my soul
+[section solo]
+bars: 12
+[section verse3 < verse]
+lyrics: I'll write you back tomorrow
+lyrics: Though I'll beat the letter there
+lyrics: And it will smell of lilacs
+lyrics: And a bit of my own hair
+[section outro]
+bars: 4

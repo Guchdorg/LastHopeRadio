@@ -1,0 +1,49 @@
+# sleeper cab sundown: batch R
+id: s0614_sleeper_cab_sundown
+title: Sleeper Cab Sundown
+artist: a111_willie_lee_brandt
+year: 1977
+genre: blues
+mood: melancholy, tender
+energy: 2
+tod: evening, night
+weather: clear
+season: summer
+phase: any
+themes: road, work, loss
+vocal: m
+bpm: 78
+seed: 56500
+source: library
+style: texas blues, stinging electric guitar, horn section, rolling drums, soulful male vocal, 1970s, slow and weary
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:05
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Parked at a rest stop with the engine ticking down
+lyrics: Sun slides under the edge of the interstate
+lyrics: Four hundred miles from my side of town
+lyrics: And a letter in my pocket that I read too late
+[section chorus]
+bars: 8
+lyrics: Sleeper cab sundown, lonesome and wide
+lyrics: Sleeper cab sundown, the road is my bride
+lyrics: Sleeper cab sundown, I close my eyes
+lyrics: And I hear you humming in the sky
+[section verse2]
+bars: 8
+lyrics: Cicadas in the trees by the picnic table
+lyrics: A rig next to me with its running lights on
+lyrics: I cook a can of beans if I'm able
+lyrics: And I tell myself the worry will be gone
+[section bridge]
+bars: 12
+lyrics: Dream of a kitchen and the porch swing creak
+lyrics: Dream of the dog by the garden gate
+lyrics: Wake in the dark with the dash lights weak
+lyrics: And I roll on out, it's never too late
+[section outro]
+bars: 4

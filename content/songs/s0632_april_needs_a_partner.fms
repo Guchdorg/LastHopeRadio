@@ -1,0 +1,50 @@
+id: s0632_april_needs_a_partner
+title: April Needs a Partner
+artist: a131_gloria_winslow
+year: 1966
+genre: jazz_lounge
+mood: tender, wry
+energy: 2
+tod: evening, night
+weather: any
+season: spring
+phase: any
+themes: love, night
+vocal: f
+source: library
+bpm: 84
+seed: 60008
+style: smoky jazz vocal, piano trio, upright bass, brushed drums, relaxed 1960s supper-club ballad swing, intimate female voice
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: The trees are in their party clothes
+lyrics: the sidewalk's soaked in rain
+lyrics: The streetlamps wear a halo
+lyrics: and the puddles hold the moon
+lyrics: I've been humming little
+lyrics: love songs to a window pane
+lyrics: Waiting for a stranger who will join me soon
+[section chorus]
+bars: 8
+lyrics: April needs a partner, April needs a hand
+lyrics: A little rain is lovely if you've got a man
+lyrics: April needs a partner, April needs a tune
+lyrics: Will you dance me down
+lyrics: the street beneath the moon
+[section verse2 < verse]
+lyrics: I'll wear the dress with violets
+lyrics: I'll wear my one good shoe
+lyrics: You bring the umbrella
+lyrics: and I'll bring the song
+lyrics: We'll walk the long way home where
+lyrics: the lilacs just came through
+lyrics: And pretend we've known each other all along
+[section solo]
+bars: 12
+[section outro]
+bars: 4

@@ -1,0 +1,58 @@
+id: s0628_new_mercy_at_the_window
+title: New Mercy at the Window
+artist: a147_faith_ann_corley
+year: 1991
+genre: gospel
+mood: hopeful, tender
+energy: 3
+tod: morning
+weather: any
+season: spring
+phase: any
+themes: faith, hope
+vocal: f
+source: library
+bpm: 88
+seed: 60004
+style: contemporary gospel, warm piano, light synth pads, soft drums, uplifting female vocal, early 1990s, building to a lifted chorus
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:16
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: I woke before the sunrise
+lyrics: with a weight upon my chest
+lyrics: The words I said last evening
+lyrics: still were ringing in the room
+lyrics: Then the light came through the curtain
+lyrics: and it found me where I rest
+lyrics: And it painted every corner
+lyrics: with a gold I couldn't assume
+[section chorus]
+bars: 12
+lyrics: New mercy at the window
+lyrics: new mercy on the floor
+lyrics: Every morning brings it freshly to my door
+lyrics: I don't have to earn
+lyrics: it, I just open up the blinds
+lyrics: New mercy at the window
+lyrics: and a heart that's changed its mind
+[section verse2 < verse]
+lyrics: I called my sister Tuesday
+lyrics: we hadn't spoken in a year
+lyrics: She cried before I finished
+lyrics: and I did the same
+lyrics: Some things don't get fixed
+lyrics: by explaining who's to blame
+lyrics: You just say I'm sorry and you
+lyrics: hold the line right there
+[section bridge]
+bars: 8
+lyrics: Seventy times seven
+lyrics: that's the math I'm learning now
+lyrics: Seventy times seven
+lyrics: and the sun comes up somehow
+[section outro]
+bars: 4

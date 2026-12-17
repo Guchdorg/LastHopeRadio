@@ -1,0 +1,49 @@
+# moonlight at the roller rink: batch R
+id: s0616_moonlight_at_the_roller_rink
+title: Moonlight at the Roller Rink
+artist: a086_deacon_rhodes
+year: 1962
+genre: soul_rnb
+mood: tender, upbeat
+energy: 3
+tod: evening, night
+weather: clear
+season: summer
+phase: any
+themes: love, friends, small_town
+vocal: m
+bpm: 112
+seed: 53623
+source: library
+style: early soul, saxophone, doo-wop backing vocals, simple drums, pleading male vocal, early 1960s, bouncy rink dance
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Skates on the floor and the lights turn low
+lyrics: Organ plays a waltz that goes round and round
+lyrics: You take my hand, and we start to go
+lyrics: Up in the rafters there's a spinning mirror sound
+[section chorus]
+bars: 12
+lyrics: Moonlight at the roller rink
+lyrics: Take my hand and don't you blink
+lyrics: Moonlight at the roller rink
+lyrics: Round and round, that's what I think
+[section verse2]
+bars: 8
+lyrics: Kids on the rail with a paper cup of pop
+lyrics: Girls in the corner with their skirts in bloom
+lyrics: Last song comes and I don't want it to stop
+lyrics: The night feels warm in the dancing room
+[section bridge]
+bars: 16
+lyrics: Whoa-oh, wheels are singing
+lyrics: Whoa-oh, bells are ringing
+lyrics: Hold me close, I'm only just beginning
+lyrics: Whoa-oh, to be spinning
+[section outro]
+bars: 8

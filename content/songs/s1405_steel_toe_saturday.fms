@@ -1,0 +1,50 @@
+# steel toe saturday: batch B08
+id: s1405_steel_toe_saturday
+title: Steel Toe Saturday
+artist: a166_brass_knuckle_choir
+year: 1985
+genre: classic_rock
+mood: defiant, upbeat
+energy: 5
+tod: evening
+weather: any
+season: any
+phase: any
+themes: work, freedom, friends
+vocal: group
+source: library
+bpm: 140
+style: 1980s hard rock, screaming lead guitar, pounding double-kick drums, gang vocals, glossy production, fast and loud
+seed: 81881
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:45
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Punched the clock for the last time
+lyrics: Dust still in my hair
+lyrics: Paycheck in my back pocket
+lyrics: Heading anywhere but here
+[section chorus]
+bars: 8
+lyrics: Steel toe Saturday night
+lyrics: Stomp it out loud
+lyrics: Steel toe Saturday night
+lyrics: Raise it to the crowd
+[section verse2 < verse]
+lyrics: Boys at the loading dock
+lyrics: Pass the cold ones round
+lyrics: Whistle for the weekend
+lyrics: Shake the whole town
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Monday can wait in the dark
+lyrics: Tonight we own the street
+lyrics: Every boot a drumbeat
+lyrics: Every heart a heat
+[section outro]
+bars: 8

@@ -1,0 +1,50 @@
+# boy next door don't know: batch B10
+id: s1514_boy_next_door_dont_know
+title: Boy Next Door Don't Know
+artist: a184_the_honeywell_sisters
+year: 1968
+genre: soul_rnb
+mood: hopeful, upbeat
+energy: 3
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: love, small_town
+vocal: group
+source: library
+bpm: 118
+style: 1960s girl-group soul, tambourine, handclaps, bright horns, sweet female harmonies, mono warmth, bouncy
+seed: 37108
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:59
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: He mows the lawn in the afternoon
+lyrics: Shirt off, whistling a song
+lyrics: I'm at the window with my book
+lyrics: Hoping he'll come along
+[section chorus]
+bars: 8
+lyrics: The boy next door don't know
+lyrics: Oh, he don't know I'm here
+lyrics: The boy next door don't know
+lyrics: He don't know, I'm near
+[section verse2 < verse]
+lyrics: I bake him cookies on the sly
+lyrics: Leave them on his step
+lyrics: He thinks it's the neighbor's cat
+lyrics: Who's got such a talent yet
+[section solo]
+bars: 32
+[section bridge]
+bars: 8
+lyrics: Tomorrow I will wave hello
+lyrics: Tomorrow I'll be bold
+lyrics: Tomorrow I'll tell him the truth
+lyrics: Before the summer's old
+[section outro]
+bars: 4

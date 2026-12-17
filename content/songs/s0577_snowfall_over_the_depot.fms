@@ -1,0 +1,31 @@
+# snowfall over the depot: batch Q
+id: s0577_snowfall_over_the_depot
+title: Snowfall Over the Depot
+artist: a132_the_harlan_beaumont_trio
+year: 1964
+genre: jazz_lounge
+mood: peaceful, melancholy
+energy: 1
+tod: night
+weather: snow
+season: winter
+phase: any
+themes: night, memory, small_town
+vocal: none
+bpm: 70
+seed: 44071
+source: library
+style: cool jazz trio, piano, upright bass, brushed drums, relaxed instrumental, slow and hushed, snowy night feel, early 1960s, no vocals
+form: intro theme theme2 theme bridge theme2 theme outro
+# est 3:12
+
+[section intro]
+bars: 4
+[section theme]
+bars: 8
+[section theme2]
+bars: 8
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

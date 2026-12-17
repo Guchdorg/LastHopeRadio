@@ -1,0 +1,43 @@
+# two seats left on the late train: est 3:15
+id: s1369_two_seats_left_on_the_late_train
+title: Two Seats Left on the Late Train
+artist: a172_teddy_larkin
+year: 1990
+genre: soft_rock
+mood: tender, hopeful
+energy: 3
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: love, road, night
+vocal: m
+source: library
+bpm: 98
+style: late-80s soft rock, glossy keyboards, saxophone fills, gentle drum machine and drums, earnest male tenor, late-80s soft rock, glossy keyboards, saxophone fills, gentle drum machine, warm male vocal
+seed: 24462
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I saved you a seat by the window pane
+lyrics: Held my coat down like it's something to gain
+lyrics: Station lights blur as the doors slide shut
+lyrics: Who knew a train could be this much
+[section chorus]
+bars: 8
+lyrics: Two seats left on the late train home
+lyrics: I'd say I'm sorry, but I'm not alone
+lyrics: Two seats left and one of them's yours
+lyrics: Come and sit while the whole world roars
+[section verse2 < verse]
+lyrics: Conductor tips his hat as he goes
+lyrics: Past the sleeping child and the folded clothes
+lyrics: We pass a river and a one-lit street
+lyrics: I'm sure this is where we're meant to meet
+[section solo]
+bars: 32
+[section outro]
+bars: 4

@@ -1,0 +1,50 @@
+# forgive me like the rain: batch AB
+id: s0990_forgive_me_like_the_rain
+title: Forgive Me Like the Rain
+artist: a157_dale_and_wynona_fisk
+year: 1974
+genre: country
+mood: tender, hopeful
+energy: 2
+tod: evening
+weather: rain
+season: spring
+phase: any
+themes: love, rain, home
+vocal: duet
+bpm: 80
+style: country duet, close male and female harmony, acoustic guitar, dobro, light drums, 1970s warmth, slow country duet, close harmony, soft dobro, brushed drums, warm acoustic guitar, 1970s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+source: library
+seed: 82414
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I said some things I can't take back
+lyrics: Words went flying like a hailstorm hits
+lyrics: You stood there quiet, the dishes stacked
+lyrics: And the kitchen clock was keeping time
+[section chorus]
+bars: 8
+lyrics: Forgive me like the rain forgives the dust
+lyrics: Slow and soft and then it's gone
+lyrics: Forgive me like the rain forgives the dust
+lyrics: And let the porch light stay on
+[section verse2 < verse]
+lyrics: I walked the fence row half the night
+lyrics: Turned the whole thing over twice
+lyrics: A man learns more from a muddy field
+lyrics: Than from any good advice
+[section solo]
+bars: 4
+[section bridge]
+bars: 8
+lyrics: Come on in, the coffee's hot
+lyrics: Let's not hold a grudge
+lyrics: Thunder rolls and thunder fades
+lyrics: But love's too old to budge
+[section outro]
+bars: 4

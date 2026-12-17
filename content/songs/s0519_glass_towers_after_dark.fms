@@ -1,0 +1,48 @@
+# glass towers after dark: est 3:00 (180s)
+id: s0519_glass_towers_after_dark
+title: Glass Towers After Dark
+artist: a069_glass_metro
+year: 1985
+genre: pop80s
+mood: tense, melancholy
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, work, memory
+vocal: group
+source: library
+bpm: 112
+style: new-romantic synth-pop, cold synthesizers, pulsing arpeggios, electronic drums, smooth male vocal, sleek and nocturnal, mid 80s
+seed: 49921
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Elevators idle on the thirty-second floor
+lyrics: The cleaners wheel their carts down the corridor
+lyrics: A thousand empty desks with the screens turned gray
+lyrics: And the city's got its jewels on, a million miles away
+[section chorus]
+bars: 8
+lyrics: Glass towers after dark, a mirror for the moon
+lyrics: Glass towers after dark, humming a secret tune
+lyrics: Everyone has gone, but the building holds its breath
+lyrics: Glass towers after dark, and I'm the only one awake
+[section verse2]
+bars: 8
+lyrics: Forty floors of silence and a single square of gold
+lyrics: Someone's working late on a deal that's growing old
+lyrics: I stand on the plaza with the fountain turned off
+lyrics: Counting all the windows till the sky turns soft
+[section solo]
+bars: 28
+[section bridge]
+bars: 4
+lyrics: Nobody's coming up
+lyrics: Nobody's coming down
+[section outro]
+bars: 4

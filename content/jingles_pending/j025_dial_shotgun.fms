@@ -1,0 +1,13 @@
+id: j025_dial_shotgun
+title: Dial Shotgun
+genre: soft_rock
+style: very short punchy radio station ID shotgun jingle, big bright vocal group shout in harmony, brass and drum hit, professional jingle package, station ID
+bpm: 120
+seed: 305
+phase: any
+subtitle: 100.4
+form: tag
+
+[section tag]
+bars: 3
+lyrics: One-oh-oh point four!

@@ -1,0 +1,44 @@
+# mile marker sixty: batch V
+id: s0752_mile_marker_sixty
+title: Mile Marker Sixty
+artist: a030_highway_sparrow
+year: 1980
+genre: classic_rock
+mood: hopeful, upbeat
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: road, hope
+vocal: group
+bpm: 118
+style: melodic rock, bright electric guitars, steady bass, crisp drums, smooth male vocal with harmonies, late 1970s, sunny and open
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:59
+source: library
+seed: 82176
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sun's coming up on the Western Kentucky plain
+lyrics: Green hills rolling like a slow refrain
+lyrics: Coffee in a paper cup and a map on my knee
+lyrics: Got a feeling that the day's gonna be good to me
+[section chorus]
+bars: 8
+lyrics: Mile marker sixty, I'm halfway there
+lyrics: Mile marker sixty and a breeze in my hair
+lyrics: Everything behind me is a rumor and a song
+lyrics: Mile marker sixty, and I'm rolling on
+[section verse2 < verse]
+lyrics: Hawk on a fence post, cows in a row
+lyrics: Radio's playing something warm and slow
+lyrics: Pulled off to stretch by a field full of corn
+lyrics: Felt like the first day I was born
+[section solo]
+bars: 40
+[section outro]
+bars: 4

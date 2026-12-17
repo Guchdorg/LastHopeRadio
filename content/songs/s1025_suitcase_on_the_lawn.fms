@@ -1,0 +1,50 @@
+# suitcase on the lawn: batch AC
+id: s1025_suitcase_on_the_lawn
+title: Suitcase on the Lawn
+artist: a213_dee_dee_calhoun
+year: 1991
+genre: country
+mood: defiant, wry
+energy: 4
+tod: morning, day
+weather: clear
+season: summer
+phase: any
+themes: humor, love
+vocal: f
+bpm: 132
+style: early 1990s honky-tonk country, sassy uptempo, twangy telecaster, honky-tonk piano, fiddle, shuffle drums, sassy female vocal, driving honky-tonk shuffle, fiddle and piano, cheeky delivery, 1990s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+source: library
+seed: 68175
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: You said you'd be working late again
+lyrics: I found the lipstick on your collar, friend
+lyrics: So I packed your shirts and your fishing gear
+lyrics: And I set it all out where the neighbors cheer
+[section chorus]
+bars: 8
+lyrics: Your suitcase is sitting on the lawn
+lyrics: Your boots are in the birdbath, and you're gone
+lyrics: Take your radio, take your hat
+lyrics: I'm done with you, and that is that
+[section verse2 < verse]
+lyrics: I never raised my voice, I never swore
+lyrics: I just opened up the closet and the door
+lyrics: Your mama's number's on the kitchen wall
+lyrics: Go on and give her a call
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Mister, the sun is shining down
+lyrics: And I'm the prettiest girl in town
+lyrics: You can knock, but I won't be home
+lyrics: I'm out dancing on my own
+[section outro]
+bars: 4

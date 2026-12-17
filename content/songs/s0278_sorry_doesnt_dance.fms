@@ -1,0 +1,48 @@
+# sorry doesn't dance: est 2:58
+id: s0278_sorry_doesnt_dance
+title: Sorry Doesn't Dance
+artist: a007_lonnie_gaither
+year: 1962
+genre: country
+mood: wry, melancholy
+energy: 3
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, loss
+vocal: m
+source: library
+bpm: 118
+style: early country, slap bass, twangy guitar, brushed snare, plainspoken baritone male vocal, 1960s honky-tonk country, weeping steel guitar, twangy electric guitar, brushed shuffle drums, upright bass, rueful male vocal with a slight crack
+seed: 10397
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section verse]
+bars: 8
+lyrics: I saw you at the Moose Lodge with a stranger on your arm
+lyrics: I held my hat and told myself there's no harm
+lyrics: I practiced what I'd say in the truck all the way
+lyrics: Then my mouth went dry and I had nothing to say
+[section chorus]
+bars: 8
+lyrics: Sorry doesn't dance, it just stands against the wall
+lyrics: Sorry doesn't dance, it doesn't help at all
+lyrics: I can say it, I can mean it, I can say it twice
+lyrics: But sorry doesn't dance, and you're in someone's arms
+[section verse2 < verse]
+lyrics: The fiddler plays your waltz and I wish he would not
+lyrics: I'd trade my truck and my watch for the chance I lost
+lyrics: The stranger spins you easy, and he's good, I can tell
+lyrics: And I'm just a fool who said goodbye too well
+[section verse3 < verse]
+lyrics: So I'll set my glass down and I'll head for the door
+lyrics: I've been wrong before but I've never been this sore
+lyrics: If you ever want a man who'll learn to dance
+lyrics: I'll take lessons, honey, for a second chance
+[section solo]
+bars: 24
+[section intro]
+bars: 8
+[section outro]
+bars: 8

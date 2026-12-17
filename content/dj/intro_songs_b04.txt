@@ -1,0 +1,253 @@
+# Last Hope Radio: song intros, batch B04
+
+@intro_s1227_01
+#: category=intro for_song=s1227_bait_shop_radio
+The Tater Hill Drifters, with Bait Shop Radio.
+I once bought crickets and named one.
+It did not help the fishing.
+
+@intro_s1228_01
+#: category=intro for_song=s1228_thirty_acres_of_rocks
+Rufus Tackett, singing Thirty Acres of Rocks.
+This one is for anybody who ever tried to garden in clay.
+My tomatoes and I have an understanding.
+
+@intro_s1229_01
+#: category=intro for_song=s1229_two_spoons_in_the_drawer
+Dale and Wynona Fisk, with Two Spoons in the Drawer.
+I have one spoon in my drawer right now.
+It's fine. It's a very good spoon.
+
+@intro_s1230_01
+#: category=intro for_song=s1230_learners_permit_summer
+Cheyenne Mabry, with Learner's Permit Summer.
+I failed my driving test the first time.
+I will not say why. A mailbox was involved.
+
+@intro_s1231_01
+#: category=intro for_song=s1231_tuxedo_rental
+Lyle Stamper in a borrowed suit, with Tuxedo Rental.
+It is a sad song, but he sounds so sharp.
+I have never once looked that good in sorrow.
+
+@intro_s1232_01
+#: category=intro for_song=s1232_pool_table_tilt
+The Shady Grove Gamblers, with Pool Table Tilt.
+I'm told the table at the corner place leans.
+I can neither confirm nor deny that I'm very good at it.
+
+@intro_s1233_01
+#: category=intro for_song=s1233_ticket_stub_kingdom
+Dennis Hollister, with Ticket Stub Kingdom.
+I keep my ticket stubs in a cigar box.
+It's a very small kingdom, but the borders are secure.
+
+@intro_s1234_01
+#: category=intro for_song=s1234_rooster_hour_boogie
+The Kerosene Saints, with Rooster Hour Boogie.
+Roosters have terrible timing, but this band takes the hint.
+I am a night person. The rooster and I do not speak.
+
+@intro_s1235_01
+#: category=intro for_song=s1235_quarry_whistle
+Granite Ridge, with Quarry Whistle.
+It is loud, and it is meant to be loud.
+Somebody turn the volume up, but not past where Static the cat leaves the room.
+
+@intro_s1236_01
+#: category=intro for_song=s1236_kudzu_overpass
+Black Ash Highway, with Kudzu Overpass.
+Kudzu grows a foot a day, I'm told.
+It outpaces my entire career, honestly.
+
+@intro_s1237_01
+#: category=intro for_song=s1237_thirteen_dollar_fuzzbox
+The Vinyl Wolves, with Thirteen-Dollar Fuzzbox.
+Garage bands used what they could afford.
+My first amplifier was a shoebox and optimism.
+
+@intro_s1238_01
+#: category=intro for_song=s1238_crossroads_laundromat
+Sable Cross, with Crossroads Laundromat.
+Two in the morning, fluorescent lights, warm shirts.
+Honestly, it's the most peaceful room in any town.
+
+@intro_s1239_01
+#: category=intro for_song=s1239_shop_class_thunder
+Brass Knuckle Choir, with Shop Class Thunder.
+This one's for everybody who built something dangerous out of spare parts.
+I built a radio. It went better.
+
+@intro_s1240_01
+#: category=intro for_song=s1240_the_quilt_frame_song
+Hattie Combs, with The Quilt Frame Song.
+Just a voice and a banjo, and a lot of patience.
+I tried to sew a button once. It's still on.
+
+@intro_s1241_01
+#: category=intro for_song=s1241_postmark_tennessee
+Rowan Pell, with Postmark Tennessee.
+I love a real letter in a real mailbox.
+Mine mostly come from the electric company, but I read them anyway.
+
+@intro_s1242_01
+#: category=intro for_song=s1242_ferry_landing_hello
+Two Rivers Ramblers, with Ferry Landing Hello.
+It's a happy song about a boat that mostly stays on schedule.
+I respect any machine with a schedule.
+
+@intro_s1243_01
+#: category=intro for_song=s1243_borrowed_umbrella
+Aubrey Lane, with Borrowed Umbrella.
+I owe three people umbrellas, and a fourth a casserole dish.
+I think about it more than I should.
+
+@intro_s1244_01
+#: category=intro for_song=s1244_marina_after_closing
+Moonlit Pines, with Marina After Closing.
+A quiet dock, a warm night and a saxophone.
+Somebody ought to bottle this and sell it.
+
+@intro_s1245_01
+#: category=intro for_song=s1245_packing_tape_heart
+Carolyn Westbrook, with Packing Tape Heart.
+It's a gentle one about starting over in a smaller room.
+I know a thing or two about smaller rooms.
+
+@intro_s1246_01
+#: category=intro for_song=s1246_soup_for_two
+Dorian and June Wyatt, with Soup for Two.
+This is the coziest song I own.
+Please put a pot on while it plays.
+
+@intro_s1247_01
+#: category=intro for_song=s1247_mall_fountain_wish
+Nikki Vale, with Mall Fountain Wish.
+Everybody threw a penny in the mall fountain, and nobody admitted it.
+I threw nickels. Go big.
+
+@intro_s1248_01
+#: category=intro for_song=s1248_roller_rink_rewind
+Chrome Parade, with Roller Rink Rewind.
+I fell down at every rink in Nelson County.
+This song is much better at staying upright than I am.
+
+@intro_s1249_01
+#: category=intro for_song=s1249_gym_locker_numbers
+Kyle Brandon, with Gym Locker Numbers.
+I never remembered mine, and I was a straight-A student.
+Someone's cousin used to pick it for me.
+
+@intro_s1250_01
+#: category=intro for_song=s1250_ceiling_fan_island
+Pleasure Cruise, with Ceiling Fan Island.
+My fan has one speed, which is thinking about it.
+Close your eyes and pretend it's a tropical breeze.
+
+@intro_s1251_01
+#: category=intro for_song=s1251_paper_cut_weather
+Nina Kowalczyk, with Paper Cut Weather.
+It's a loud one, so brace the cat.
+Sometimes a song is just permission to be annoyed.
+
+@intro_s1252_01
+#: category=intro for_song=s1252_dial_tone_cathedral
+Bourbon Static, with Dial Tone Cathedral.
+Pay phones had a particular loneliness.
+I still know the number to the one outside the old gas station.
+
+@intro_s1253_01
+#: category=intro for_song=s1253_third_shift_thermos
+Rick Amundsen, with Third Shift Thermos.
+I work nights. I understand the thermos.
+Mine says World's Okayest Technician, and that's fair.
+
+@intro_s1254_01
+#: category=intro for_song=s1254_union_hall_piano
+Blue Collar Sky, with Union Hall Piano.
+A bunch of people around an old piano is my favorite kind of radio.
+I'm a little jealous, honestly.
+
+@intro_s1255_01
+#: category=intro for_song=s1255_fairground_after_the_fair
+Tess McBride, with Fairground After the Fair.
+I love the hour after everyone leaves.
+The dust is gold, and the sweeping is optional.
+
+@intro_s1256_01
+#: category=intro for_song=s1256_fried_bologna_blues
+Juke Joint Marrow, with Fried Bologna Blues.
+I have eaten that exact supper, with enthusiasm.
+There's no shame in a good bologna.
+
+@intro_s1257_01
+#: category=intro for_song=s1257_fast_fingers_slow_rent
+Lightnin' Cleve Harbison, with Fast Fingers Slow Rent.
+Musicians and rent have never gotten along.
+I relate more than I'd like to admit.
+
+@intro_s1258_01
+#: category=intro for_song=s1258_well_water_memory
+Blind Henry Tolbert, with Well Water Memory.
+It's a quiet slide guitar and a cold bucket.
+Some memories taste like iron and mint.
+
+@intro_s1259_01
+#: category=intro for_song=s1259_mule_wont_cross
+The Slate Creek Boys, with Mule Won't Cross.
+A fast banjo and a stubborn animal.
+I am on the mule's side, on principle.
+
+@intro_s1260_01
+#: category=intro for_song=s1260_lamplight_in_the_hollow
+Big Sandy Pickers, with Lamplight in the Hollow.
+A lamp in a window is a good thing to sing about.
+I leave one on every night. Habit.
+
+@intro_s1261_01
+#: category=intro for_song=s1261_break_room_hum
+Cold Fountain, with Break Room Hum.
+The sound of a building at three in the morning.
+I know it well. It hums in B flat.
+
+@intro_s1262_01
+#: category=intro for_song=s1262_photocopy_valentine
+Plastic Meridian, with Photocopy Valentine.
+Everybody who worked in an office knows about the copier.
+Mine ate my homework once. Allegedly.
+
+@intro_s1263_01
+#: category=intro for_song=s1263_ironing_board_dancefloor
+Tasha Monroe, with Ironing Board Dancefloor.
+I iron one shirt a week and call it a victory.
+Let's all dance around the board, carefully.
+
+@intro_s1264_01
+#: category=intro for_song=s1264_wet_gravel_morning
+Reuben Ashcroft, with Wet Gravel Morning.
+No words, just a guitar and a driveway after rain.
+Make a cup of something warm and let it play.
+
+@intro_s1265_01
+#: category=intro for_song=s1265_concession_stand_twist
+The Starlight Drive-In Sound, with Concession Stand Twist.
+Reverb guitars and popcorn, the way nature intended.
+I would pay good money for a drive-in right now.
+
+@intro_s1266_01
+#: category=intro for_song=s1266_last_streetcar_home
+The Corner Table Quartet, with Last Streetcar Home.
+Vibraphone and fog, and the last ride of the night.
+Take your time. Nobody's going anywhere.
+
+@intro_s1267_01
+#: category=intro for_song=s1267_carry_me_over_the_creek
+The Mount Zion Gleaners, with Carry Me Over the Creek.
+Four voices, one piano and a whole lot of faith.
+It's good for the soul, and good for the ears.
+
+@intro_s1268_01
+#: category=intro for_song=s1268_bus_pass_poetry
+Kid Cumberland, with Bus Pass Poetry.
+He wrote rhymes on the city bus.
+I wrote mine on the back of a cassette sleeve.

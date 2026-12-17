@@ -1,0 +1,50 @@
+# keys to a smaller house: batch B11
+id: s1536_keys_to_a_smaller_house
+title: Keys to a Smaller House
+artist: a047_tom_whitacre
+year: 1987
+genre: soft_rock
+mood: melancholy, hopeful
+energy: 2
+tod: evening
+weather: any
+season: any
+phase: any
+themes: home, memory, rebuilding
+vocal: m
+bpm: 84
+style: adult contemporary rock, clean electric guitar, piano, warm bass, smooth male vocal, late 1980s
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 3:03
+source: library
+seed: 71968
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Packed the dishes in a pile of news
+lyrics: Stacked the boxes by the old front door
+lyrics: Kids are grown and the hall is wide
+lyrics: Empty rooms where they used to roar
+[section chorus]
+bars: 8
+lyrics: Here's the keys to a smaller house
+lyrics: Fewer stairs and a quieter sound
+lyrics: Here's the keys to a smaller house
+lyrics: And a place to start again
+[section verse2 < verse]
+lyrics: The tape on the doorframe marks their height
+lyrics: We left the pencil lines on the wall
+lyrics: She found a cassette in a shoebox once
+lyrics: Our whole life sung in the hall
+[section bridge]
+bars: 8
+lyrics: I'll plant tomatoes where the sun comes in
+lyrics: She'll hang the curtains the color of dawn
+lyrics: We'll learn a new door, a different light
+lyrics: And the old one will still carry on
+[section solo]
+bars: 8
+[section outro]
+bars: 4

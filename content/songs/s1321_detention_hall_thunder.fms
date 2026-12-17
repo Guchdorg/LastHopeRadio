@@ -1,0 +1,44 @@
+# detention hall thunder: batch B06
+id: s1321_detention_hall_thunder
+title: Detention Hall Thunder
+artist: a166_brass_knuckle_choir
+year: 1986
+genre: classic_rock
+mood: defiant, upbeat
+energy: 5
+tod: day
+weather: storm
+season: fall
+phase: any
+themes: friends, freedom, humor
+vocal: group
+source: library
+bpm: 148
+style: 1980s hard rock, screaming lead guitar, pounding double-kick drums, gang vocals, glossy production, fast and loud
+seed: 96942
+form: intro verse chorus solo verse2 chorus solo chorus chorus outro
+# est 3:02
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Clock on the wall won't move
+lyrics: Chalk dust, stuck in the groove
+lyrics: Pencil tapping a drumbeat
+lyrics: Whole school's under my feet
+[section chorus]
+bars: 8
+lyrics: Detention hall thunder
+lyrics: Break the rules, break the room
+lyrics: Detention hall thunder
+lyrics: Ring that bell, we're coming through
+[section solo]
+bars: 28
+[section verse2 < verse]
+lyrics: Gym teacher's got a whistle
+lyrics: Thunder rolls like a missile
+lyrics: Lightning in the window
+lyrics: Let the whole hall go
+[section outro]
+bars: 4

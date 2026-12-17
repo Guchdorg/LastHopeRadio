@@ -1,0 +1,47 @@
+# departures board: batch L
+# est 3:03 (183s, 64 bars)
+id: s0331_departures_board
+title: Departures Board
+artist: a048_annette_fairbanks
+year: 1989
+genre: soft_rock
+mood: melancholy, tender
+energy: 2
+tod: any
+weather: any
+season: any
+phase: any
+themes: road, love, loss
+vocal: f
+source: library
+bpm: 84
+style: polished soft rock, glossy keyboards, soft guitar, gentle drum machine, clear female vocal, wistful and spacious, late 80s production
+seed: 5736
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 12
+[section verse]
+bars: 8
+lyrics: The names upon the board are flipping, one by one by one
+lyrics: Cities spinning past me like a deck of cards
+lyrics: A ticket in my pocket for a place I've never been
+lyrics: And a carry-on of everything I couldn't leave behind
+[section chorus]
+bars: 8
+lyrics: Read me the departures board, tell me where to go
+lyrics: Gate by gate, and name by name, the places that I know
+lyrics: Everyone is leaving, and nobody's coming home
+lyrics: Read me the departures board, and I'll let you know
+[section verse2]
+bars: 8
+lyrics: A man in a gray suit is kissing his daughter's head
+lyrics: A soldier with a duffel is asleep against the wall
+lyrics: Someone's grandmother is waving with a hanky in her hand
+lyrics: And I'm wondering if anyone is waiting there at all
+[section bridge]
+bars: 4
+lyrics: Last call for the boarding, last call for the rest
+lyrics: Last call for the ones who never said it best
+[section outro]
+bars: 8

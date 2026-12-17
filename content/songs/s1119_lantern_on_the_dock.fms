@@ -1,0 +1,50 @@
+# lantern on the dock: est 3:00
+id: s1119_lantern_on_the_dock
+title: Lantern on the Dock
+artist: a170_moonlit_pines
+year: 1985
+genre: soft_rock
+mood: peaceful, hopeful
+energy: 3
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: river, nature, love
+vocal: group
+source: library
+bpm: 96
+style: mellow harmony pop-rock, acoustic guitars, soft sax, gentle bass, smooth group vocals, yacht-rock polish, mellow 1980s yacht-rock polish, acoustic guitars, soft saxophone, gentle bass, smooth group harmonies, easy sway
+seed: 52439
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 3:00
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mosquitoes drum the screen and the lake lies flat
+lyrics: Somebody hung a lantern, and that is that
+lyrics: Your feet in the water, mine in the boat
+lyrics: Everything slow, and I'm learning to float
+[section chorus]
+bars: 8
+lyrics: Lantern on the dock, shine for the night
+lyrics: Lantern on the dock, keep us in sight
+lyrics: Slow boat drifting, nobody to meet
+lyrics: Lantern on the dock, everything's sweet
+[section verse2 < verse]
+lyrics: Crickets are tuning up behind the trees
+lyrics: Somebody's radio drifts on the breeze
+lyrics: Your hand finds mine in the cooling air
+lyrics: And the stars come out like we don't care
+[section bridge]
+bars: 8
+lyrics: If the day was heavy, let it all go
+lyrics: The lake is wide, the current slow
+lyrics: Whatever tomorrow wants to send
+lyrics: We've got a lantern at the end
+[section solo]
+bars: 16
+[section outro]
+bars: 4

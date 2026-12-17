@@ -1,0 +1,50 @@
+# plant it anyway: batch A
+id: s0029_plant_it_anyway
+title: Plant It Anyway
+artist: a019_nell_bramlett
+year: 1992
+genre: country
+mood: hopeful, upbeat
+energy: 3
+tod: morning, day
+weather: any
+season: spring
+phase: any
+themes: rebuilding, hope, nature
+vocal: f
+bpm: 100
+seed: 29654
+source: library
+style: neo-traditional country, bright fiddle, acoustic guitar, steel guitar, brisk steady drums, bright earnest female vocal, early 1990s, sunny and determined
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:52
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The frost came back in April and it got my tomato vines
+lyrics: the hail knocked down the peonies in a single afternoon
+lyrics: the creek came over its banks and it took the garden fence
+lyrics: but I'm out there with the hoe at noon
+[section chorus]
+bars: 8
+lyrics: Plant it anyway, plant it anyway
+lyrics: you can't tell the season by the sky today
+lyrics: the soil's still a promise and the seed's a little prayer
+lyrics: plant it anyway, and trust that it's there
+[section verse2 < verse]
+lyrics: My granny lost a harvest, then another, then a third
+lyrics: and she planted every spring like she'd never lost a thing
+lyrics: she said the ground remembers who it is that loved it best
+lyrics: and it pays you back in time, with a ring
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Maybe no one's coming to taste the first sweet bean
+lyrics: maybe I'm just working for myself and for the crows
+lyrics: but a row of little green is a row of little proof
+lyrics: that the heart still knows the way that it grows
+[section outro]
+bars: 4

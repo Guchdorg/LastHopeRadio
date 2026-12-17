@@ -1,0 +1,47 @@
+# where the creek bends: est 3:02 (182s)
+id: s0054_where_the_creek_bends
+title: Where the Creek Bends
+artist: a037_sundown_parade
+year: 1971
+genre: classic_rock
+mood: peaceful, tender
+energy: 2
+tod: day, evening
+weather: clear
+season: spring
+phase: any
+themes: river, nature, memory
+vocal: group
+source: library
+bpm: 84
+style: folk rock, jangling twelve-string guitar, warm organ, loose slow drums, mellow harmonies, gentle acoustic lilt, early 1970s sound, wistful
+seed: 5208
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+
+[section verse]
+bars: 8
+lyrics: There's a place where the creek bends in the pasture grass
+lyrics: Where the water slows to listen to the afternoon pass
+lyrics: Willows hold their branches like a mother's hands
+lyrics: And the minnows make a cloud above the sandy lands
+[section verse2 < verse]
+lyrics: We used to skip the stones and let the whole day drift
+lyrics: Little sister's lifting up a tadpole for a gift
+lyrics: Mother called us home but the sun was in the trees
+lyrics: And we stayed and watched the world just float with ease
+[section chorus]
+bars: 8
+lyrics: Where the creek bends, I'll be waiting there
+lyrics: With a tin cup, with a daisy in my hair
+lyrics: Where the creek bends, I'll meet you in the sun
+lyrics: Where the creek bends, the whole day's just begun
+[section bridge]
+bars: 8
+lyrics: Years go by like water, never gone but never the same
+lyrics: I'll always know your name
+[section solo]
+bars: 8
+[section intro]
+bars: 4
+[section outro]
+bars: 4

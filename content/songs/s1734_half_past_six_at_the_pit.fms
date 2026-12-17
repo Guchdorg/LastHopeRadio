@@ -1,0 +1,48 @@
+# half past six at the pit: batch B16
+id: s1734_half_past_six_at_the_pit
+title: Half Past Six at the Pit
+artist: a161_granite_ridge
+year: 1977
+genre: classic_rock
+mood: defiant, upbeat
+energy: 5
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: work, small_town, freedom
+vocal: group
+source: library
+bpm: 138
+style: 1970s hard rock, crunchy riffs, wailing lead guitar, thumping bass, big drum fills, shouted chorus
+seed: 67929
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:47
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Whistle blows at half past six
+lyrics: Limestone dust is in the air
+lyrics: Boots are laced and the lunch is packed
+lyrics: Daylight's breaking over everywhere
+[section chorus]
+bars: 8
+lyrics: Blow that whistle, shake the stone
+lyrics: Every man is on his own
+lyrics: Blow that whistle, shake the ground
+lyrics: We're the ones who cut it down
+[section verse2 < verse]
+lyrics: Dynamite and a gravel road
+lyrics: Hands as rough as the rock they split
+lyrics: Pay is small but the pride is big
+lyrics: We don't know how to quit
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Dust on the dashboard, dust on the lung
+lyrics: Every day the same old song
+[section outro]
+bars: 4

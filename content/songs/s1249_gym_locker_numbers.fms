@@ -1,0 +1,44 @@
+# gym locker numbers: batch B04
+id: s1249_gym_locker_numbers
+title: Gym Locker Numbers
+artist: a180_kyle_brandon
+year: 1989
+genre: pop80s
+mood: hopeful, tender
+energy: 3
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: love, hope
+vocal: m
+source: library
+bpm: 112
+style: teen-idol pop, glossy synth pads, drum machine, sparkling guitar riff, smooth male vocal, late-80s shiny polish
+seed: 63201
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:09
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Seventeen, thirty-two, nine
+lyrics: That's the numbers, that's the sign
+lyrics: Hers is just across the hall
+lyrics: I memorized it, that's all
+[section chorus]
+bars: 8
+lyrics: Gym locker numbers, turn it right
+lyrics: Gym locker numbers, left, and light
+lyrics: I've got the numbers but not the nerve
+lyrics: Gym locker numbers, what I deserve
+[section verse2 < verse]
+lyrics: Passing notes in a folded star
+lyrics: Heartbeat louder than the guitar
+lyrics: She says hi, I say um
+lyrics: Another bell, another day done
+[section solo]
+bars: 32
+[section outro]
+bars: 8

@@ -1,0 +1,47 @@
+# two cups on the counter: est 2:55
+id: s0155_two_cups_on_the_counter
+title: Two Cups on the Counter
+artist: a083_marcellus_odom
+year: 1984
+genre: soul_rnb
+mood: tender, hopeful
+energy: 2
+tod: morning, night
+weather: any
+season: any
+phase: any
+themes: love, home, memory
+vocal: m
+source: library
+bpm: 82
+style: 1980s smooth rhythm and blues, glassy electric piano, round silky bass, gentle drum machine, soft synth pad, velvet male vocal, late-night mood
+seed: 15510
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: I set out two cups like I always do
+lyrics: one with the chip and one that's new
+lyrics: the coffee's on and the sun is slow
+lyrics: some habits are hard to let go
+[section verse2 < verse]
+lyrics: The newspaper's folded to the crossword page
+lyrics: I'm left with an empty seat and a quiet stage
+lyrics: but I talk to the window like you're in the chair
+lyrics: and the steam makes a shape like your hair
+[section chorus]
+bars: 8
+lyrics: Two cups on the counter, one for me
+lyrics: one for you in case you come back for tea
+lyrics: two cups on the counter, here I stay
+lyrics: warming up the morning your way
+[section bridge]
+bars: 8
+lyrics: Maybe I'm foolish, maybe I'm true
+lyrics: maybe the kitchen's just waiting on you
+lyrics: if you walk in the door, if you're coming back through
+lyrics: there's a cup that's still warm and a heart that's too
+[section outro]
+bars: 4

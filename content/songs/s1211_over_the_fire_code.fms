@@ -1,0 +1,50 @@
+# over the fire code: batch B03
+id: s1211_over_the_fire_code
+title: Over the Fire Code
+artist: a187_gristmill
+year: 1992
+genre: alt_rock
+mood: defiant, upbeat
+energy: 5
+tod: night
+weather: any
+season: spring
+phase: any
+themes: friends, freedom, night
+vocal: group
+bpm: 144
+style: early 1990s college alt rock, jangly distorted guitars, loud-quiet dynamics, shouted male vocal, fast raw basement energy
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 3:00
+source: library
+seed: 73897
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Eighty kids in a room for forty
+lyrics: Sweat on the ceiling, water on the floor
+lyrics: Nobody's leaving, nobody's checking
+lyrics: Amp's on fire, we want more
+[section chorus]
+bars: 8
+lyrics: Over the fire code, over the line
+lyrics: Over the fire code, one more time
+lyrics: Over the fire code, over the top
+lyrics: Over the fire code, don't stop
+[section verse2 < verse]
+lyrics: Drummer's got a bloody knuckle
+lyrics: Singer's got a lost tooth
+lyrics: Somebody's cousin brought a pizza
+lyrics: Somebody's mother is in the booth
+[section solo]
+bars: 44
+[section bridge]
+bars: 8
+lyrics: Quiet now, quiet, hear the hum
+lyrics: Hear the ring in the ears
+lyrics: Quiet now, quiet, here it comes
+lyrics: Everybody cheers
+[section outro]
+bars: 4

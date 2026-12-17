@@ -1,0 +1,49 @@
+# bus route in the snow: batch Q
+id: s0575_bus_route_in_the_snow
+title: Bus Route in the Snow
+artist: a148_mc_quickstep_and_dj_brass
+year: 1989
+genre: hiphop
+mood: upbeat, hopeful
+energy: 4
+tod: morning
+weather: snow
+season: winter
+phase: any
+themes: small_town, friends, road
+vocal: duet
+bpm: 98
+seed: 44055
+source: library
+style: old-school hip hop, scratched turntables, snappy drum machine, funky bass, two rapped voices trading lines, clean lyrics, late 80s
+form: intro verse chorus verse2 chorus verse3 chorus outro
+# est 3:15
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mister Dale drives the yellow bus
+lyrics: Down the county road with a little less fuss
+lyrics: Chains on the tires and the heater's loud
+lyrics: Forty kids singing and a happy crowd
+[section chorus]
+bars: 16
+lyrics: Bus route in the snow, we're going slow
+lyrics: Bus route in the snow, how it goes
+lyrics: Pick up Tommy, pick up Sue
+lyrics: Bus route in the snow, I'm with you
+[section verse2]
+bars: 8
+lyrics: Wipers going, windows fogged
+lyrics: Somebody's lunchbox got dropped
+lyrics: Frozen creek by the bend in the road
+lyrics: Mister Dale, he knows the code
+[section verse3]
+bars: 8
+lyrics: Last stop's school with the flag outside
+lyrics: Everybody's out, no one's left behind
+lyrics: Mister Dale says "have a good day"
+lyrics: Snow keeps falling, we're on our way
+[section outro]
+bars: 4

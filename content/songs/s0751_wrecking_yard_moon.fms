@@ -1,0 +1,48 @@
+# wrecking yard moon: batch V
+id: s0751_wrecking_yard_moon
+title: Wrecking Yard Moon
+artist: a026_johnny_vandergriff
+year: 1974
+genre: classic_rock
+mood: defiant, tense
+energy: 5
+tod: night
+weather: clear
+season: any
+phase: any
+themes: night, freedom, road
+vocal: m
+bpm: 138
+style: blues-based hard rock, fuzzy guitar riffs, thumping bass, big drums, wailing male vocal, 1970s, raw and loud
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:47
+source: library
+seed: 82175
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Fenders stacked up like a mountain range
+lyrics: Chrome and rust and a lonesome change
+lyrics: Climb on a hood with a bottle of pop
+lyrics: Moon's coming up, and it ain't gonna stop
+[section chorus]
+bars: 8
+lyrics: Wrecking yard moon, shine on me
+lyrics: Wrecking yard moon, set me free
+lyrics: Everything's broke but it still looks fine
+lyrics: Wrecking yard moon, you're all mine
+[section verse2 < verse]
+lyrics: I found a steering wheel and I gave it a spin
+lyrics: Dreaming of the road that I might begin
+lyrics: Dogs bark at the gate but they know my name
+lyrics: Wrecking yard moon, burn without shame
+[section bridge]
+bars: 8
+lyrics: Oh, break it down, break it down
+lyrics: Pull me out of this town
+[section solo]
+bars: 40
+[section outro]
+bars: 4

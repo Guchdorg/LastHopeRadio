@@ -1,0 +1,50 @@
+# weathervane heart: batch B10
+id: s1489_weathervane_heart
+title: Weathervane Heart
+artist: a036_cobalt_mercy
+year: 1985
+genre: classic_rock
+mood: defiant, tense
+energy: 5
+tod: night
+weather: storm
+season: summer
+phase: any
+themes: love, night
+vocal: group
+source: library
+bpm: 140
+style: 1980s hard rock, twin guitar harmonies, pounding drums, high soaring male vocal, anthemic, fast and fierce
+seed: 57221
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:58
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Black clouds stacking over the ridge
+lyrics: Wind is tearing the barn door
+lyrics: I'm standing out on the hill alone
+lyrics: Daring the sky for more
+[section chorus]
+bars: 8
+lyrics: Weathervane heart
+lyrics: Come and strike me down
+lyrics: Weathervane heart
+lyrics: I won't back down
+[section verse2 < verse]
+lyrics: Thunder shakes the window glass
+lyrics: Every dog is hiding low
+lyrics: She's gone, and I don't care
+lyrics: If the storm lets me go
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Flash of white and then the dark
+lyrics: Smell of copper in the air
+lyrics: I'm still standing, I'm still here
+lyrics: Nothing left to spare
+[section outro]
+bars: 8

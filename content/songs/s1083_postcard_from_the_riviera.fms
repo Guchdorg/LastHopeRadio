@@ -1,0 +1,50 @@
+# postcard from the riviera: batch AF tribute acts
+id: s1083_postcard_from_the_riviera
+title: Postcard from the Riviera
+artist: a222_sapphire_embassy
+year: 1982
+genre: new_wave
+mood: wry, upbeat
+energy: 4
+tod: evening
+weather: clear
+season: summer
+phase: any
+themes: road, night
+vocal: m
+bpm: 126
+style: early 1980s glamorous British new romantic, slap bass, shimmering synths, angular guitar, dramatic baritone male vocal, 1982
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
+source: library
+seed: 7892
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: White sand
+lyrics: Silver spoon
+lyrics: Yacht in the bay
+lyrics: Under the moon
+[section chorus]
+bars: 8
+lyrics: Postcard from the Riviera
+lyrics: Wish you were here
+lyrics: Postcard from the Riviera
+lyrics: Pour another, dear
+[section verse2 < verse]
+lyrics: Palm trees sway
+lyrics: Sails go gold
+lyrics: I'm in love
+lyrics: With being bold
+[section solo]
+bars: 36
+[section bridge]
+bars: 8
+lyrics: Waiters bow
+lyrics: Fountains sing
+lyrics: I tip the band
+lyrics: And everything
+[section outro]
+bars: 4

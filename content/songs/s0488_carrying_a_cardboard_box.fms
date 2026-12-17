@@ -1,0 +1,57 @@
+# carrying a cardboard box: batch O
+# est 3:16
+id: s0488_carrying_a_cardboard_box
+title: Carrying a Cardboard Box
+artist: a115_jubal_frye
+year: 1986
+genre: blues
+mood: melancholy, wry
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: work, loss, night
+vocal: m
+source: library
+bpm: 78
+seed: 45435
+style: late-night blues, clean electric guitar, bass, slow drums, weary male vocal, 1980s, spare and mournful
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+
+[section verse]
+bars: 8
+lyrics: Pictures of the kids and a coffee cup with a chip
+lyrics: A stapler and a calendar, a fern about to slip
+lyrics: Everything I had at that desk fits in the box
+lyrics: And I'm walking through the lobby past the clocks
+
+[section chorus]
+bars: 8
+lyrics: I'm carrying a cardboard box
+lyrics: Through the lobby and the lot
+lyrics: Carrying a cardboard box
+lyrics: Everything that I have got
+
+[section verse2]
+bars: 8
+lyrics: The security guard nodded, and he looked away
+lyrics: He's got a box someday too, maybe, but not today
+lyrics: The elevator doors close on a life I used to know
+lyrics: And I'm standing on the sidewalk with no place to go
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: It's a very small thing
+lyrics: That a man can carry
+lyrics: Twenty years of Tuesdays
+lyrics: And a name tag too
+
+[section outro]
+bars: 4

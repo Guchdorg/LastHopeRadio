@@ -1,0 +1,247 @@
+# Last Hope Radio: song intros, batch B10
+
+@intro_s1478_01
+#: category=intro for_song=s1478_co_op_wall_calendar
+Painted Gate, with Co-op Wall Calendar.
+Ask me what day it is and I'll check the wall.
+This song would be in better shape than my calendar.
+
+@intro_s1479_01
+#: category=intro for_song=s1479_burley_barn_two_step
+Wade Pruitt and the Dry Fork Boys, with Burley Barn Two-Step.
+Fiddle first, feet second.
+I have two left feet, so I'll just listen.
+
+@intro_s1480_01
+#: category=intro for_song=s1480_bottom_of_the_coffee_can
+Dub Garrison, and Bottom of the Coffee Can.
+I found a button in my own can once.
+Nobody knows where it goes. I keep it anyway.
+
+@intro_s1481_01
+#: category=intro for_song=s1481_swapping_mules_in_pikeville
+The Lonesome Pike Ramblers, with Swapping Mules in Pikeville.
+Nineteen fifty-nine, and a mule steals the show.
+I respect the mule's negotiating.
+
+@intro_s1482_01
+#: category=intro for_song=s1482_quilt_for_the_cold_months
+Ora Mae Kincaid, with Quilt for the Cold Months.
+Grab a blanket first.
+I'm serious. This one works better wrapped up.
+
+@intro_s1483_01
+#: category=intro for_song=s1483_a_nickel_short_of_goodbye
+Hazel Brightwell, with A Nickel Short of Goodbye.
+Seen in the wild: a pay phone, a purse, and a long rainy night.
+Bring tissues. Mine are already out.
+
+@intro_s1484_01
+#: category=intro for_song=s1484_gravel_truck_thunder
+Red Mountain Boogie, and Gravel Truck Thunder.
+Volume up. The neighbors can suffer.
+I don't have neighbors anymore, so go higher.
+
+@intro_s1485_01
+#: category=intro for_song=s1485_pawnshop_six_string
+Gideon Flatt, with Pawnshop Six-String.
+Somebody's heartbreak, now somebody's chorus.
+That's the best kind of recycling.
+
+@intro_s1486_01
+#: category=intro for_song=s1486_cellar_door_fuzz
+Mad Tuesday, with Cellar Door Fuzz.
+Recorded, I'm told, in an actual cellar.
+You can hear the damp. In a good way.
+
+@intro_s1487_01
+#: category=intro for_song=s1487_slide_down_to_louisville
+Lena Strickland, with Slide Down to Louisville.
+A wet road, a slide guitar, and a decision.
+I'd take the decision, honestly.
+
+@intro_s1488_01
+#: category=intro for_song=s1488_paper_sun_machine
+The Ohio Fuse, with Paper Sun Machine.
+Sixties jangle, scissors-and-tape optimism.
+I tried this on my wall. Mine looks like a cheese.
+
+@intro_s1489_01
+#: category=intro for_song=s1489_weathervane_heart
+Cobalt Mercy, with Weathervane Heart.
+Twin guitars, big thunder, bad idea to stand outside.
+Stay in. Listen from the couch.
+
+@intro_s1490_01
+#: category=intro for_song=s1490_seed_catalog_valentine
+Dell and Josie Pardue, with Seed Catalog Valentine.
+Love, in the form of mailed tomatoes.
+I'd accept this gift, no questions asked.
+
+@intro_s1491_01
+#: category=intro for_song=s1491_the_ferry_at_dusk
+Barley Moon, with The Ferry at Dusk.
+Foggy river, one slow boat.
+I would ride this ferry forever.
+
+@intro_s1492_01
+#: category=intro for_song=s1492_weathermans_wrong_again
+Lantern Creek, with Weatherman's Wrong Again.
+Grandpa's knee is still the best forecast around.
+I trust the knee over the satellite.
+
+@intro_s1493_01
+#: category=intro for_song=s1493_sparrow_in_the_stovepipe
+Opal Farnsworth, with Sparrow in the Stovepipe.
+Just a voice and an autoharp.
+The whole room goes quiet. Even me.
+
+@intro_s1494_01
+#: category=intro for_song=s1494_window_seat_daydream
+Gentle Weather, with Window Seat Daydream.
+Flute, acoustic guitar, and a long bus ride.
+Lean your head against something. You'll see.
+
+@intro_s1495_01
+#: category=intro for_song=s1495_letter_i_never_mailed
+Tom Whitacre, with Letter I Never Mailed.
+We all have one of these in a drawer.
+Mine is mostly grocery lists, honestly.
+
+@intro_s1496_01
+#: category=intro for_song=s1496_dimmer_switch_evening
+Silver Lake Drive, with Dimmer Switch Evening.
+A song about turning the lights down low.
+I miss dimmer switches. I miss all switches.
+
+@intro_s1497_01
+#: category=intro for_song=s1497_crosswalk_kind_of_love
+Maple Street Social, with Crosswalk Kind of Love.
+Two strangers, one corner, a whole lot of coffee.
+I'm rooting for them. I'm always rooting.
+
+@intro_s1498_01
+#: category=intro for_song=s1498_food_court_wishes
+June Halloway, with Food Court Wishes.
+Pure eighties, fountain included.
+I have a pocket full of pennies. No fountain left.
+
+@intro_s1499_01
+#: category=intro for_song=s1499_pay_phone_heartbeat
+Neon Carousel, with Pay Phone Heartbeat.
+Seven digits and a pocket full of nerves.
+I still remember three of your numbers. Don't ask.
+
+@intro_s1500_01
+#: category=intro for_song=s1500_mirror_ball_monday
+Dana Mercer, with Mirror Ball Monday.
+Shiny, loud, and unapologetic.
+Everyone needs a night like this.
+
+@intro_s1501_01
+#: category=intro for_song=s1501_gutters_full_of_maybe
+The Pale Umbrellas, with Gutters Full of Maybe.
+Damp guitars, damper feelings.
+Perfect weather to stay in and sulk.
+
+@intro_s1502_01
+#: category=intro for_song=s1502_basement_carpet_years
+Slugbark, with Basement Carpet Years.
+Quiet verses, then the whole cellar caves in.
+Please, no mosh pits near the generator.
+
+@intro_s1503_01
+#: category=intro for_song=s1503_thrift_store_overcoat
+Paper Lanterns Burn, with Thrift Store Overcoat.
+Scruffy, jangly, and a little bit moth-eaten.
+My kind of fashion advice.
+
+@intro_s1504_01
+#: category=intro for_song=s1504_shift_whistle_sundown
+Rick Amundsen, with Shift Whistle Sundown.
+Saxophone, steel mill, and a sunset.
+Somebody punch me out. I'm done with today.
+
+@intro_s1505_01
+#: category=intro for_song=s1505_overtime_doo_wop
+The Payroll Horns, with Overtime Doo-Wop.
+Warehouse harmonies and a sax that clocks in early.
+I'd happily work overtime for this band.
+
+@intro_s1506_01
+#: category=intro for_song=s1506_tractor_tire_cathedral
+Ricky Dale Hanover, with Tractor Tire Cathedral.
+Sunrise, cornfield, and a hoarse, honest voice.
+It makes me want to plant something.
+
+@intro_s1507_01
+#: category=intro for_song=s1507_cottonwood_hollow_moan
+Blind Henry Tolbert, with Cottonwood Hollow Moan.
+A slide guitar, a stomping foot, and the dark.
+Lights down for this one.
+
+@intro_s1508_01
+#: category=intro for_song=s1508_quick_hands_late_rent
+Lightnin' Cleve Harbison, with Quick Hands Late Rent.
+Fastest hands in Kentucky, slowest rent in the county.
+I relate to the rent part, and nothing else.
+
+@intro_s1509_01
+#: category=intro for_song=s1509_hog_killing_weather
+The Bell Creek Boys, with Hog-Killing Weather.
+Banjo first, chores second.
+Not a vegetarian anthem, but it's honest.
+
+@intro_s1510_01
+#: category=intro for_song=s1510_letters_by_lantern
+Roscoe and Alma Teague, with Letters by Lantern.
+A duet about waiting, and writing, and waiting.
+I still save mail. Old habit.
+
+@intro_s1511_01
+#: category=intro for_song=s1511_velvet_rope_telegram
+Sapphire Embassy, with Velvet Rope Telegram.
+Dark glamour, dramatic synths, an anonymous note.
+I'd open the telegram. Obviously.
+
+@intro_s1512_01
+#: category=intro for_song=s1512_static_in_my_cereal
+Plastic Meridian, with Static in My Cereal.
+Jittery synths and a breakfast crisis.
+I'd eat that cereal. I'm not proud.
+
+@intro_s1513_01
+#: category=intro for_song=s1513_two_piece_suit_confession
+The Cufflink Syndicate, with Two-Piece Suit Confession.
+Funk, swagger, and one guy who cannot dance.
+He and I have a lot in common.
+
+@intro_s1514_01
+#: category=intro for_song=s1514_boy_next_door_dont_know
+The Honeywell Sisters, with Boy Next Door Don't Know.
+Handclaps, harmonies, and a plate of cookies.
+Honeywell Sisters, ladies and gentlemen. Sweet as pie.
+
+@intro_s1515_01
+#: category=intro for_song=s1515_creekbed_afternoon
+Reuben Ashcroft, with Creekbed Afternoon.
+No words. Just a guitar and a slow creek.
+Take your shoes off for this one.
+
+@intro_s1516_01
+#: category=intro for_song=s1516_brass_rail_sunrise
+The Sapphire Room Sextet, with Brass Rail Sunrise.
+The band that plays until the sun gets jealous.
+Fast, bright, and out of breath. Like me.
+
+@intro_s1517_01
+#: category=intro for_song=s1517_vibraphone_in_the_rain
+The Corner Table Quartet, with Vibraphone in the Rain.
+Late night, raindrops, and soft mallets.
+Perfect for staring at a window.
+
+@intro_s1518_01
+#: category=intro for_song=s1518_lamp_trimmed_and_burning
+The Mount Zion Gleaners, with Lamp Trimmed and Burning.
+Four voices, one piano, a roomful of handclaps.
+Amen from the control room.

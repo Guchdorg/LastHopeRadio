@@ -1,0 +1,44 @@
+# van full of amplifiers: batch B06
+id: s1319_van_full_of_amplifiers
+title: Van Full of Amplifiers
+artist: a041_marcus_kane_band
+year: 1982
+genre: classic_rock
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: road, friends, work
+vocal: m
+source: library
+bpm: 138
+style: gritty rock and roll, saxophone, driving guitars, bar-room piano, hoarse male vocal, early 1980s, road-weary and fun
+seed: 38497
+form: intro verse chorus solo verse2 chorus solo chorus chorus outro
+# est 3:01
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Seven guys, one van, bad left tire
+lyrics: Sleeping on the speakers by the fire
+lyrics: Cold fries for dinner, hot coffee for lunch
+lyrics: Playing for the cover and a free-drink bunch
+[section chorus]
+bars: 8
+lyrics: We're a van full of amplifiers
+lyrics: Rolling into town like a rusty choir
+lyrics: Turn it up loud, turn it up right
+lyrics: Van full of amplifiers, one more night
+[section solo]
+bars: 24
+[section verse2 < verse]
+lyrics: Drummer's got a girl in every county line
+lyrics: Bass player's busy writing home on his spine
+lyrics: The sax guy's snoring on a pile of cord
+lyrics: We unload at the lodge hall door
+[section outro]
+bars: 4

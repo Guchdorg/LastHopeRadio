@@ -1,0 +1,50 @@
+# escalator daydream: batch B15
+id: s1716_escalator_daydream
+title: Escalator Daydream
+artist: a128_digital_zoo
+year: 1983
+genre: new_wave
+mood: wry, upbeat
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: humor, small_town
+vocal: group
+bpm: 134
+style: jittery early 80s new wave, angular synth, staccato guitar, tight drum machine, deadpan group vocals
+seed: 52012
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:06
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: Up and down the department store
+lyrics: Ceiling tiles go by
+lyrics: Mannequins stare at the floor
+lyrics: I wave and say goodbye
+[section chorus]
+bars: 12
+lyrics: Escalator daydream, up we go
+lyrics: Escalator daydream, to and fro
+lyrics: Steel stairs moving, we don't move
+lyrics: Escalator daydream, in the groove
+[section verse2 < verse]
+lyrics: Perfume counter, shoe display
+lyrics: Elevator music hums
+lyrics: Nobody has much to say
+lyrics: The conveyor never comes
+[section solo]
+bars: 28
+[section bridge]
+bars: 8
+lyrics: Step, step, step
+lyrics: Hold the rail
+lyrics: Step, step, step
+lyrics: Ride it to the end of the mall
+[section outro]
+bars: 4

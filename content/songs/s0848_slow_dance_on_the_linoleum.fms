@@ -1,0 +1,44 @@
+# slow dance on the linoleum: batch X
+id: s0848_slow_dance_on_the_linoleum
+title: Slow Dance on the Linoleum
+artist: a085_lamar_and_denise_pryor
+year: 1984
+genre: soul_rnb
+mood: tender, peaceful
+energy: 2
+tod: night
+weather: rain
+season: fall
+phase: any
+themes: love, home
+vocal: duet
+bpm: 68
+style: soul duet ballad, warm electric piano, soft strings, slow drums, intertwined male and female vocals, soul duet ballad, warm electric piano, soft strings, slow drums, intertwined male and female vocals, mid 1980s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:03
+source: library
+seed: 82272
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Dishes done and the lights turned low
+lyrics: The radio hums, soft and slow
+lyrics: You take my hand on the linoleum floor
+lyrics: We don't need anything more
+[section chorus]
+bars: 8
+lyrics: Slow dance in the kitchen
+lyrics: Rain on the glass
+lyrics: Slow dance in the kitchen
+lyrics: Let the hour pass
+[section verse2 < verse]
+lyrics: Barefoot, swaying, no one to see
+lyrics: Just the stove clock and you and me
+lyrics: Sixteen years and still it's true
+lyrics: I'd rather be here with you
+[section solo]
+bars: 4
+[section outro]
+bars: 4

@@ -1,0 +1,48 @@
+# union hall piano: batch B04
+id: s1254_union_hall_piano
+title: Union Hall Piano
+artist: a192_blue_collar_sky
+year: 1989
+genre: heartland_rock
+mood: hopeful, upbeat
+energy: 4
+tod: evening
+weather: any
+season: spring
+phase: any
+themes: work, friends, hope
+vocal: group
+source: library
+bpm: 104
+style: anthemic heartland rock, piano, jangly guitar, steady drums, big group singalong, warm late-80s production
+seed: 98201
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:05
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Out of tune and chipped in the corner
+lyrics: Somebody's grandfather played it once
+lyrics: Union hall piano, keys gone yellow
+lyrics: Still the only one in town that'll sing
+[section chorus]
+bars: 16
+lyrics: Hit the keys, hit them hard
+lyrics: We don't have much but we've got this yard
+lyrics: Union hall piano, sing along
+lyrics: We'll still be here when the lights go on
+[section verse2 < verse]
+lyrics: They bring the casseroles and the folding chairs
+lyrics: The foreman cries and nobody stares
+lyrics: Someone hammers out a chorus we all know
+lyrics: A hundred voices rise and glow
+[section bridge]
+bars: 8
+lyrics: They can shut the doors, they can lock the gate
+lyrics: They can't take the song, and it's not too late
+lyrics: Raise a hand, raise a glass
+lyrics: We remember who we are
+[section outro]
+bars: 4

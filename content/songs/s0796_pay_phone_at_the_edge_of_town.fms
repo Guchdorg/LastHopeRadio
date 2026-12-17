@@ -1,0 +1,44 @@
+# pay phone at the edge of town: batch W
+id: s0796_pay_phone_at_the_edge_of_town
+title: Pay Phone at the Edge of Town
+artist: a034_lena_strickland
+year: 1980
+genre: classic_rock
+mood: melancholy, tender
+energy: 3
+tod: night
+weather: rain
+season: any
+phase: any
+themes: road, love, small_town
+vocal: f
+bpm: 108
+style: bluesy rock, slide guitar, organ, tight drums, powerful raspy female vocal, slow burning groove, early 1980s, lonely and soulful
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:07
+source: library
+seed: 82220
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Quarters in my pocket, rain on the glass
+lyrics: Pay phone buzzing by the gas
+lyrics: Dial your number, hang it up
+lyrics: Staring at the empty cup
+[section chorus]
+bars: 8
+lyrics: Pay phone at the edge of town
+lyrics: Ringing nobody, ringing down
+lyrics: I'll wait here till the morning light
+lyrics: Pay phone on a rainy night
+[section verse2 < verse]
+lyrics: Truck goes by and the neon hums
+lyrics: Maybe tonight the phone just comes
+lyrics: Maybe a voice on the other end
+lyrics: Says, I'm coming, I'm yours, my friend
+[section solo]
+bars: 36
+[section outro]
+bars: 4

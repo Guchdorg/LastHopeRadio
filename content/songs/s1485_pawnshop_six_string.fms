@@ -1,0 +1,50 @@
+# pawnshop six-string: batch B10
+id: s1485_pawnshop_six_string
+title: Pawnshop Six-String
+artist: a032_gideon_flatt
+year: 1984
+genre: classic_rock
+mood: wry, hopeful
+energy: 4
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: memory, freedom
+vocal: m
+source: library
+bpm: 124
+style: 1980s guitar-driven rock, crunchy rhythm guitar, big drums, gritty male vocal, singalong chorus, upbeat
+seed: 20477
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:06
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Saw it in the window glass
+lyrics: Scratched up, strings all rust
+lyrics: Forty bucks and a handshake deal
+lyrics: Pawn man said, take it, trust
+[section chorus]
+bars: 8
+lyrics: Pawnshop six-string
+lyrics: Somebody's broken dream
+lyrics: Pawnshop six-string
+lyrics: Play it loud and clean
+[section verse2 < verse]
+lyrics: Who held it on a Friday night
+lyrics: Who sold it for the rent
+lyrics: There's a cigarette burn on the neck
+lyrics: Every scar says where it went
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: I'll write a song on borrowed wood
+lyrics: Give it back its voice
+lyrics: Some things aren't lost for good
+lyrics: They're just waiting for a choice
+[section outro]
+bars: 4

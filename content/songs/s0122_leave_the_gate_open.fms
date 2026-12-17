@@ -1,0 +1,50 @@
+# leave the gate open: batch D song
+# est 2:51
+id: s0122_leave_the_gate_open
+title: Leave the Gate Open
+artist: a054_hollis_greer
+year: 1972
+genre: folk
+mood: hopeful, tender
+energy: 2
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: home, family, hope
+vocal: m
+source: library
+bpm: 84
+style: appalachian folk, fingerpicked acoustic guitar, harmonica, no drums, weathered male vocal, slow patient rolling feel, early 1970s
+seed: 4114
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: My boy went off at seventeen with a duffel and a grin
+lyrics: said he'd write when he was settled,
+lyrics: and he did a time or two
+lyrics: the fields grew up in thistle and the barn is leaning in
+lyrics: but I've kept the gate unlatched all the same
+[section chorus]
+bars: 8
+lyrics: Leave the gate open, leave the gate open
+lyrics: there's a path through the clover to the door
+lyrics: a man might walk a thousand miles to somewhere
+lyrics: he can't be sure is still his home anymore
+[section verse2]
+bars: 8
+lyrics: The neighbors say I'm foolish and the minister says wait
+lyrics: the dog still goes down to the road at supper time
+lyrics: I oil the hinge in April, and I paint the post in June
+lyrics: in case it's him, in case it's him
+[section solo]
+bars: 8
+[section bridge]
+bars: 4
+lyrics: The moon comes up above the hill
+lyrics: and the road is waiting, and it's still
+[section outro]
+bars: 4

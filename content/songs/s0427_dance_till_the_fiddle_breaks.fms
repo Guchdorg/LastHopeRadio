@@ -1,0 +1,54 @@
+# dance till the fiddle breaks: batch N song
+# est 3:05
+id: s0427_dance_till_the_fiddle_breaks
+title: Dance Till the Fiddle Breaks
+artist: a064_lantern_creek
+year: 1986
+genre: folk
+mood: upbeat, hopeful
+energy: 5
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: friends, humor, small_town
+vocal: group
+source: library
+bpm: 156
+style: lively contra-dance folk, driving fiddle, flat-picked acoustic guitar, mandolin, stomping feet and foot-tapped percussion, warm group vocals, 1980s
+seed: 42719
+form: intro verse chorus verse2 chorus solo verse3 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: Swing your partner, swing her round
+lyrics: set your feet down on the ground
+lyrics: the caller's got a hat and a grin
+lyrics: and the hall is filling up with din
+[section chorus]
+bars: 8
+lyrics: Dance till the fiddle breaks, dance till the floor gives way
+lyrics: dance till the neighbors say, go home, it's the break of day
+lyrics: dance till the string goes snap,
+lyrics: and then we'll dance on without
+lyrics: dance till the fiddle breaks, and then we'll all shout
+[section verse2]
+bars: 16
+lyrics: Allemande left, and do-si-do
+lyrics: everybody knows the way to go
+lyrics: Granny's in the middle with a cane
+lyrics: and she's the fastest in the lane
+[section solo]
+bars: 16
+[section verse3]
+bars: 16
+lyrics: The fiddler's got a blister and
+lyrics: a bow that's starting to fray
+lyrics: the guitar's got a string gone and the banjo's gone astray
+lyrics: but nobody's going home till the lamplight turns to gray
+lyrics: we'll dance till the fiddle breaks,
+lyrics: and then we'll dance away
+[section outro]
+bars: 4

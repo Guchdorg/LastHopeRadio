@@ -1,0 +1,48 @@
+# cave mouth breathing: est 2:53
+id: s0380_cave_mouth_breathing
+title: Cave Mouth Breathing
+artist: a057_eli_montrose
+year: 1977
+genre: folk
+mood: wry, peaceful
+energy: 2
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: nature, memory, friends
+vocal: m
+source: library
+bpm: 94
+style: singer-songwriter folk, steel-string guitar, harmonica, light fiddle, honest raspy male vocal, 1970s, laid-back and echoing, loose strum
+seed: 38011
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Ninety-five outside, we were sweating through our shirts
+lyrics: Then a cold breath on my ankles, like a ghost without a name
+lyrics: Down a pasture sinkhole where the limestone steps go down
+lyrics: The cave mouth kept on breathing like a creature, tame
+[section chorus]
+bars: 8
+lyrics: Cave mouth breathing, fifty-four degrees
+lyrics: cool as a cellar, quiet as a prayer
+lyrics: cave mouth breathing, in and out with the seasons
+lyrics: we all come down to the dark to get some air
+[section verse2 < verse]
+lyrics: Bobby had a flashlight and I had a bag of bread
+lyrics: We crawled to where the ceiling dripped and cold salt shone
+lyrics: A salamander white as milk was watching from the ledge
+lyrics: And Bobby said, well, here's a place that's all our own
+[section solo]
+bars: 12
+[section verse3 < verse]
+lyrics: In winter steam comes pouring from that hole by the fence
+lyrics: And the cattle gather round to warm their noses there
+lyrics: Bobby moved to Dayton, but I never moved from here
+lyrics: I still can hear that dripping, the music of the air
+[section outro]
+bars: 4

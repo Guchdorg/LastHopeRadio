@@ -1,0 +1,62 @@
+# dryer number six: batch T
+id: s0668_dryer_number_six
+title: Dryer Number Six
+artist: a150_easy_mike_rollins
+year: 1991
+genre: hiphop
+mood: wry, peaceful
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, humor, small_town
+vocal: m
+bpm: 88
+seed: 70014
+source: library
+style: laid-back hip hop, jazzy samples, soft drum break, deep bass, relaxed male rap, early 90s production, lazy and thoughtful, clean
+form: intro verse hook verse2 hook verse3 hook outro
+# est 3:16
+
+[section intro]
+bars: 2
+[section verse]
+bars: 16
+lyrics: Ten o'clock on a Tuesday in the washateria glow
+lyrics: Quarters in a paper cup and a basket full of clothes
+lyrics: Spin cycle thinking while the white load turns
+lyrics: Sock goes missing every time, that's the lesson learned
+lyrics: Plastic chair with a crack in the middle of the seat
+lyrics: Magazine from last year and a candy for a treat
+lyrics: Mike's got a notebook and a pencil nub
+lyrics: Writing out a rhyme in the hum of the tub
+[section hook]
+bars: 8
+lyrics: Round and round, that's the laundromat way
+lyrics: Round and round, wash the whole day
+lyrics: Soap and water and a little bit of time
+lyrics: Round and round, till it's all fine
+[section verse2]
+bars: 16
+lyrics: Lady with a laundry cart is folding in a line
+lyrics: Fella in a uniform is humming something fine
+lyrics: Dryer number six eats a quarter every five
+lyrics: Nobody complains, everybody's alive
+lyrics: Hot clothes fresh like a loaf from the oven
+lyrics: Warm against my chest like a letter from a cousin
+lyrics: Ain't no big mystery, ain't no secret door
+lyrics: Clean shirt in the morning and I'm good for some more
+[section verse3]
+bars: 12
+lyrics: Midnight comes slow and the lights are buzzing low
+lyrics: Door chime rings, who's the last to go
+lyrics: Sleeping bus driver on the bench with his hat
+lyrics: Folds his own pants and he's proud of that
+lyrics: Mike's philosophy is a simple thing
+lyrics: Take your time, let the cycle swing
+lyrics: Sort your colors and your dreams the same
+lyrics: Tomorrow's a new load, no one's to blame
+[section outro]
+bars: 2
+lyrics: Round and round, Mike's gonna fold

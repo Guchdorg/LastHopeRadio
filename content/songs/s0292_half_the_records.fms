@@ -1,0 +1,47 @@
+# half the records: est 3:05
+id: s0292_half_the_records
+title: Half the Records
+artist: a063_tobias_finch
+year: 1990
+genre: folk
+mood: melancholy, wry
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: love, loss
+vocal: m
+source: library
+bpm: 88
+style: folk, acoustic guitar, cello, light percussion, earnest male vocal, early 1990s folk, fingerpicked acoustic guitar, quiet cello, soft brush drums, close hushed male vocal, rueful and understated
+seed: 10915
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: We sat on the floor with a pile of old vinyl
+lyrics: Dividing it up, it was easy and final
+lyrics: You took the one we danced to in the dark
+lyrics: I took the one we played in the park
+[section chorus]
+bars: 8
+lyrics: Half the records, half the shelf
+lyrics: Half the stories that I tell myself
+lyrics: Half the songs, and the other half's gone
+lyrics: And I can't tell which half I'm playing on
+[section verse2 < verse]
+lyrics: We argued over duplicates, which one of us should keep
+lyrics: You said you'd always liked the one that makes me weep
+lyrics: I said take it, and you smiled in a way that I knew
+lyrics: Was the last of the kindness between us two
+[section bridge]
+bars: 4
+lyrics: The needle finds the groove, and the room fills with sound
+lyrics: Half a song is better than none, I've found
+[section intro]
+bars: 4
+[section solo]
+bars: 16
+[section outro]
+bars: 4

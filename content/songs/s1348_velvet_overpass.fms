@@ -1,0 +1,30 @@
+# velvet overpass: batch B06
+id: s1348_velvet_overpass
+title: Velvet Overpass
+artist: a225_denny_z
+year: 1989
+genre: instrumental
+mood: peaceful, tender
+energy: 2
+tod: night
+weather: clear
+season: fall
+phase: any
+themes: night, road, memory
+vocal: none
+source: library
+bpm: 84
+style: late 1980s smooth jazz, breathy soprano saxophone lead, soft drum machine, electric piano, fretless bass, warm and slow
+seed: 48384
+form: intro theme theme2 bridge theme outro
+# est 3:03
+
+[section intro]
+bars: 4
+[section theme]
+bars: 16
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

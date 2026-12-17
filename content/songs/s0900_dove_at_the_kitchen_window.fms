@@ -1,0 +1,44 @@
+# dove at the kitchen window: batch Y
+id: s0900_dove_at_the_kitchen_window
+title: Dove at the Kitchen Window
+artist: a120_clinch_river_quartet
+year: 1968
+genre: bluegrass
+mood: tender, melancholy
+energy: 2
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: memory, home, loss
+vocal: group
+bpm: 84
+style: bluegrass gospel, tight a cappella harmonies, banjo, acoustic guitar, upright bass, 1960s mountain bluegrass, tenor harmonies, mandolin, soft fiddle, gentle guitar, plaintive group vocal
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:02
+source: library
+seed: 82324
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: A mourning dove at my window
+lyrics: Calls the way she used to call
+lyrics: Soft and low before the sunrise
+lyrics: Over every kitchen wall
+[section chorus]
+bars: 8
+lyrics: Dove at the kitchen window
+lyrics: Singing what I can't say
+lyrics: Dove at the kitchen window
+lyrics: Coo me through the day
+[section verse2 < verse]
+lyrics: Her apron's on the nail still
+lyrics: Her coffee cup in the rack
+lyrics: I'd give the farm to hear her
+lyrics: Coming up the back
+[section solo]
+bars: 16
+[section outro]
+bars: 4

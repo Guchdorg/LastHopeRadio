@@ -1,0 +1,47 @@
+# creek water clear: est 3:00
+id: s0389_creek_water_clear
+title: Creek Water Clear
+artist: a082_sweet_harbor_revue
+year: 1978
+genre: soul_rnb
+mood: upbeat, hopeful
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: nature, river, friends
+vocal: group
+source: library
+bpm: 112
+style: disco-tinged soul, strings, congas, bouncy bass, group vocals with falsetto lead, 1970s, sunny dance groove, shimmering hi-hat
+seed: 38920
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Kick off your shoes, put your feet in the stream
+lyrics: crawdads scatter, and the minnows gleam
+lyrics: heat on the pavement but it can't find us here
+lyrics: under the sycamores, creek water clear
+[section chorus]
+bars: 8
+lyrics: Creek water clear, creek water clear
+lyrics: wash it all away, we got nothing to fear
+lyrics: pull me in, take me down, dance around
+lyrics: creek water clear, creek water clear
+[section verse2 < verse]
+lyrics: Cousin Jimmy's got a rope that swings across the pool
+lyrics: Auntie's got a picnic and a jug of lemonade, cool
+lyrics: everybody's laughing as they splash from head to toe
+lyrics: and the whole wide afternoon is moving nice and slow
+[section solo]
+bars: 16
+[section bridge]
+bars: 4
+lyrics: Sunlight on the ripples, shimmer, shimmer, shine
+lyrics: rocks beneath my toes like a smooth and ancient line
+[section outro]
+bars: 8

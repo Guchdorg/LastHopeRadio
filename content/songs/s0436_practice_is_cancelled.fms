@@ -1,0 +1,49 @@
+# practice is cancelled: batch N song
+# est 2:55
+id: s0436_practice_is_cancelled
+title: Practice Is Cancelled
+artist: a093_the_third_shift
+year: 1991
+genre: alt_rock
+mood: wry, melancholy
+energy: 3
+tod: evening, night
+weather: any
+season: any
+phase: any
+themes: friends, humor, small_town
+vocal: group
+source: library
+bpm: 110
+style: jangly early 90s alt rock, clean-and-crunch guitars, loose drums, droning bass, dry half-sung male vocal, garage rehearsal mood
+seed: 43628
+form: intro verse chorus verse2 chorus bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 20
+lyrics: Drummer's got a cold, bass player's got a date
+lyrics: the singer lost his voice, and the amp is running late
+lyrics: we've got a garage, we've got a couch,
+lyrics: we've got a lot of chips
+lyrics: and the neighbors' dog is howling
+lyrics: to the song that never slips
+[section chorus]
+bars: 8
+lyrics: Practice is cancelled, the garage is a mess
+lyrics: practice is cancelled, we'll try again, I guess
+lyrics: nobody's mad, nobody's sore
+lyrics: we'll start for real next week, for sure
+[section verse2]
+bars: 20
+lyrics: We've got four chords and a dream of a tour
+lyrics: we've got a van with a broken door
+lyrics: we've got a name and a poster, too
+lyrics: but we've got a Tuesday, and nothing to do
+[section bridge]
+bars: 8
+lyrics: Still, somebody brings a six-pack, somebody brings a plan
+lyrics: and we tune up anyway, and we play as best we can
+[section outro]
+bars: 4

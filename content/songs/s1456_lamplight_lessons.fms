@@ -1,0 +1,48 @@
+# lamplight lessons: batch B09
+id: s1456_lamplight_lessons
+title: Lamplight Lessons
+artist: a051_maple_street_social
+year: 1991
+genre: soft_rock
+mood: hopeful, tender
+energy: 3
+tod: evening
+weather: any
+season: fall
+phase: any
+themes: family, home, hope
+vocal: group
+source: library
+bpm: 96
+style: bright early-90s soft rock, acoustic guitar, piano, light percussion, warm group vocals
+seed: 40068
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Homework spread on the kitchen table
+lyrics: Pencil's down to a nub
+lyrics: Mother hums at the stove behind me
+lyrics: Father's checking the sub
+[section chorus]
+bars: 8
+lyrics: Lamplight lessons, learn them slow
+lyrics: Lamplight lessons, watch me grow
+lyrics: Every sum is a little light
+lyrics: Lamplight lessons, glowing bright
+[section verse2 < verse]
+lyrics: Maps unrolled across the floor
+lyrics: Geometry on a napkin square
+lyrics: Everything I ever learned began
+lyrics: In the pool of light right there
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Turn the page, the night is young
+lyrics: Everything we know is sung
+[section outro]
+bars: 8

@@ -1,0 +1,29 @@
+# night flight over the bluegrass: est 3:03 (183s)
+id: s0540_night_flight_over_the_bluegrass
+title: Night Flight Over the Bluegrass
+artist: a137_harmon_lake_orchestra
+year: 1971
+genre: instrumental
+mood: peaceful, hopeful
+energy: 2
+tod: night
+weather: clear
+season: any
+phase: any
+themes: night, nature, freedom
+vocal: none
+source: library
+bpm: 76
+style: easy listening orchestral instrumental, lush sweeping strings, soft brass, harp glissandos, gentle rhythm section, floating night-flight feel, 1970s, no vocals
+seed: 49942
+form: intro theme theme2 bridge theme outro
+
+[section intro]
+bars: 4
+[section theme]
+bars: 14
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

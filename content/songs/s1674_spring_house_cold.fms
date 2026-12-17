@@ -1,0 +1,50 @@
+# spring house cold: batch B14
+id: s1674_spring_house_cold
+title: Spring House Cold
+artist: a121_ivy_dean_mullins
+year: 1982
+genre: bluegrass
+mood: tender, hopeful
+energy: 3
+tod: morning
+weather: clear
+season: spring
+phase: any
+themes: nature, family, memory
+vocal: f
+source: library
+bpm: 104
+style: 1980s bluegrass, bright banjo, fiddle, mandolin, clear high female vocal, mid-tempo and sweet
+seed: 72696
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:04
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Down the path beside the beech
+lyrics: Past the moss and fern
+lyrics: Stone house over bubbling spring
+lyrics: Where the butter used to churn
+[section chorus]
+bars: 8
+lyrics: Spring house cold, spring house cold
+lyrics: Cool as a mountain stream
+lyrics: Spring house cold, spring house cold
+lyrics: Keeps the summer dream
+[section verse2 < verse]
+lyrics: Milk crocks sitting in the flow
+lyrics: Wet stone on my feet
+lyrics: Granny's calling from the hill
+lyrics: Time to come and eat
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: I've drunk from fancy fountains
+lyrics: In a dozen towns I've known
+lyrics: But nothing tastes as sweet as that
+lyrics: Cold water from the stone
+[section outro]
+bars: 8

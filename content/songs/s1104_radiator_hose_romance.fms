@@ -1,0 +1,50 @@
+# radiator hose romance: est 2:59
+id: s1104_radiator_hose_romance
+title: Radiator Hose Romance
+artist: a160_shady_grove_gamblers
+year: 1987
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: hot
+season: summer
+phase: any
+themes: love, humor, road
+vocal: group
+source: library
+bpm: 134
+style: honky-tonk country rock, boogie piano, twin guitars, driving shuffle, rough group vocals, fast honky-tonk shuffle, boogie piano, twin guitars, rowdy group vocals, 1980s bar-room party feel
+seed: 29349
+form: intro verse chorus verse2 chorus bridge solo chorus chorus outro
+# est 2:59
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: She had a hood up on the county line
+lyrics: Steam was a-rolling like a locomotive sign
+lyrics: I said ma'am I'm no mechanic but I'll try
+lyrics: She said honey, you can start with the sky
+[section chorus]
+bars: 8
+lyrics: Radiator hose romance
+lyrics: Fixed her car and I took a chance
+lyrics: Hot as a skillet, sweet as a peach
+lyrics: Radiator hose romance
+[section verse2 < verse]
+lyrics: Used my belt and a coat hanger too
+lyrics: She used her smile and a sip of sweet brew
+lyrics: Two hours later it was running like new
+lyrics: She said follow me home, I'll feed you
+[section bridge]
+bars: 8
+lyrics: Now every Sunday on her mother's lawn
+lyrics: I'm still the man with the hose, long gone
+lyrics: Mama says we're a perfect pair
+lyrics: She's got steam, and I'm the repair
+[section solo]
+bars: 36
+[section outro]
+bars: 4

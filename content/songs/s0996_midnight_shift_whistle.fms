@@ -1,0 +1,50 @@
+# midnight shift whistle: batch AB
+id: s0996_midnight_shift_whistle
+title: Midnight Shift Whistle
+artist: a167_kerosene_saints
+year: 1973
+genre: classic_rock
+mood: defiant, upbeat
+energy: 5
+tod: night
+weather: any
+season: fall
+phase: any
+themes: work, night
+vocal: group
+bpm: 132
+style: early 70s boogie rock, fat bass, bluesy guitar, honky piano, raspy male vocal, early 70s boogie rock, fat bass, raunchy bluesy guitar, honky piano, raspy male vocal, fast shuffle
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:54
+source: library
+seed: 82420
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Midnight whistle, time to go
+lyrics: Lunch pail, boots, and a radio
+lyrics: Clock in, punch in, lights on bright
+lyrics: Steel don't sleep and neither do I
+[section chorus]
+bars: 8
+lyrics: Midnight shift whistle, blow
+lyrics: Midnight shift whistle, go
+lyrics: We keep the furnace burning
+lyrics: While the whole town sleeps below
+[section verse2 < verse]
+lyrics: Coffee black and bread and cheese
+lyrics: Roar of the press and a pocket breeze
+lyrics: Sun comes up and I walk home
+lyrics: Kids are waking, I'm alone
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Round and round the wheel goes
+lyrics: Sparks fly up, the whistle blows
+lyrics: Dawn is coming, hold on tight
+lyrics: Punch the clock and say goodnight
+[section outro]
+bars: 4

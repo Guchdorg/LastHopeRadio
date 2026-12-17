@@ -1,0 +1,50 @@
+# ice cooler cipher: batch B15
+id: s1723_ice_cooler_cipher
+title: Ice Cooler Cipher
+artist: a210_tru_element
+year: 1991
+genre: hiphop
+mood: defiant, upbeat
+energy: 4
+tod: evening
+weather: hot
+season: summer
+phase: any
+themes: small_town, friends
+vocal: group
+bpm: 94
+style: boom-bap hip hop, dusty drum break, deep bass, scratchy samples, confident group rhymes, early 90s
+seed: 52061
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:03
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Soda cold and the screen door slams
+lyrics: Counter man hums a tune
+lyrics: We trade our rhymes and our plans
+lyrics: Under a pale moon
+[section chorus]
+bars: 8
+lyrics: Ice cooler cipher, line it up
+lyrics: Ice cooler cipher, fill the cup
+lyrics: Rhymes on the step, beats in the street
+lyrics: Ice cooler cipher, we can't be beat
+[section verse2 < verse]
+lyrics: Penny candy and a bag of ice
+lyrics: Quarters for the box
+lyrics: Everybody's rhymes are nice
+lyrics: Everybody talks
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Pass the mic, pass the mic
+lyrics: Next one up
+lyrics: Pass the mic, pass the mic
+lyrics: Fill my cup
+[section outro]
+bars: 4

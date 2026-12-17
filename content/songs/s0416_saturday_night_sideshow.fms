@@ -1,0 +1,51 @@
+# saturday night sideshow: batch N song
+# est 3:00
+id: s0416_saturday_night_sideshow
+title: Saturday Night Sideshow
+artist: a033_mad_tuesday
+year: 1968
+genre: classic_rock
+mood: wry, upbeat
+energy: 4
+tod: night
+weather: any
+season: any
+phase: any
+themes: humor, nature, freedom
+vocal: group
+source: library
+bpm: 128
+style: 1960s garage psychedelic rock, fuzz guitar, wheezing farfisa organ, tambourine, pounding drums, snarling male group vocals, carnival feel
+seed: 41608
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 20
+lyrics: Step right up, the barker said
+lyrics: he had a top hat on his head
+lyrics: he said the bearded lady sings
+lyrics: and the strongman bends the fiddle strings
+[section chorus]
+bars: 8
+lyrics: Step inside, step inside
+lyrics: a quarter buys the mystery
+lyrics: Saturday night at the sideshow
+lyrics: where nothing's what it seems to be
+[section verse2]
+bars: 20
+lyrics: The fortune teller read my palm
+lyrics: said you'll marry in the spring, no harm
+lyrics: I asked her how she knew so well
+lyrics: she said, son, I tell that to everyone, can't tell
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Round and round the carousel
+lyrics: the music box plays its spell
+lyrics: somebody's cotton candy melts
+lyrics: a dollar buys what nobody felt
+[section outro]
+bars: 4

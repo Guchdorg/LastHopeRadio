@@ -1,0 +1,48 @@
+# tuxedo rental: batch B04
+id: s1231_tuxedo_rental
+title: Tuxedo Rental
+artist: a159_lyle_stamper
+year: 1976
+genre: country
+mood: melancholy, wry
+energy: 2
+tod: night
+weather: rain
+season: spring
+phase: any
+themes: love, loss, night
+vocal: m
+source: library
+bpm: 78
+style: 1970s countrypolitan, string section, piano, finger-snap rhythm, smooth crooning male vocal, late-night torch feel
+seed: 25161
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:05
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: I rented a tux for a quarter to six
+lyrics: Black tie, white rose, and a lot of nerves
+lyrics: She said yes to another man in May
+lyrics: And I still had the receipt in my vest
+[section chorus]
+bars: 8
+lyrics: Tuxedo rental, due back by noon
+lyrics: A borrowed suit and a borrowed tune
+lyrics: Tuxedo rental, I'm all dressed up
+lyrics: With nowhere to go and an empty cup
+[section verse2 < verse]
+lyrics: The clerk down at Harlan's didn't ask me why
+lyrics: I was fitted for a night that passed me by
+lyrics: So I walked in the rain past the chapel door
+lyrics: In a jacket made for a better man's chore
+[section bridge]
+bars: 8
+lyrics: They'll charge me extra for the stain
+lyrics: Where I held my breath and held the rain
+lyrics: Somebody else will wear it well
+lyrics: Somebody who's got a story to tell
+[section outro]
+bars: 8

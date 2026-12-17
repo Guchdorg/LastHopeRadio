@@ -1,0 +1,48 @@
+# garden hose summer: batch B16
+id: s1744_garden_hose_summer
+title: Garden Hose Summer
+artist: a071_rocket_summer_club
+year: 1985
+genre: pop80s
+mood: upbeat, hopeful
+energy: 5
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: friends, humor, freedom
+vocal: group
+source: library
+bpm: 140
+style: bouncy synth-pop, mid 1980s, sparkly keys, handclaps, drum machine, group chant chorus
+seed: 15806
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:45
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hose is out on the front lawn
+lyrics: Everybody's barefoot on the grass
+lyrics: Chasing round the maple tree
+lyrics: Summer's going too fast
+[section chorus]
+bars: 8
+lyrics: Sprinkler season, hey hey hey
+lyrics: Run on through and splash away
+lyrics: Sprinkler season, hey hey hey
+lyrics: Cool me down on a hot day
+[section verse2 < verse]
+lyrics: Mama yells to dry the floor
+lyrics: Little sister hides inside the bush
+lyrics: Water's flying in the sun
+lyrics: Rainbow in a silver rush
+[section solo]
+bars: 40
+[section bridge]
+bars: 8
+lyrics: Clap, clap, splash, splash
+lyrics: Summer won't last forever now
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# lawn chair weather: batch W
+id: s0811_lawn_chair_weather
+title: Lawn Chair Weather
+artist: a091_fuzzbucket
+year: 1990
+genre: alt_rock
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: clear
+season: summer
+phase: any
+themes: humor, friends, small_town
+vocal: group
+bpm: 140
+style: punky alternative rock, buzzing guitars, fast drums, shouted group vocals, scrappy energy, short bursts, early 1990s, silly and loud
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:05
+source: library
+seed: 82235
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Sun is out, the grass is high
+lyrics: Hose goes by and the burgers fry
+lyrics: Neighbors shouting over the fence
+lyrics: Chairs are out, it makes sense
+[section chorus]
+bars: 8
+lyrics: Lawn chair weather
+lyrics: Lawn chair weather
+lyrics: Sit right down
+lyrics: Lawn chair weather
+[section verse2 < verse]
+lyrics: Cooler's cold and the dog is slow
+lyrics: Nowhere to be and nowhere to go
+lyrics: Aluminum creak and a plastic cup
+lyrics: Let the afternoon fill us up
+[section solo]
+bars: 60
+[section outro]
+bars: 4

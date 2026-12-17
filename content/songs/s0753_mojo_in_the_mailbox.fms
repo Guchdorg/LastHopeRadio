@@ -1,0 +1,44 @@
+# mojo in the mailbox: batch V
+id: s0753_mojo_in_the_mailbox
+title: Mojo in the Mailbox
+artist: a034_lena_strickland
+year: 1979
+genre: classic_rock
+mood: wry, upbeat
+energy: 4
+tod: day
+weather: any
+season: any
+phase: any
+themes: humor, small_town
+vocal: f
+bpm: 126
+style: bluesy rock, slide guitar, organ, tight drums, powerful raspy female vocal, 1970s, sassy and swaggering
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:48
+source: library
+seed: 82177
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Got a letter from my cousin, it said, don't you fret
+lyrics: There's a little cloth bag that you ain't seen yet
+lyrics: In the mailbox out front, with a red ribbon tied
+lyrics: Said it brings good luck or at least some pride
+[section chorus]
+bars: 8
+lyrics: There's a mojo in the mailbox, what does it do
+lyrics: There's a mojo in the mailbox, it's looking at you
+lyrics: Maybe it's a charm, maybe it's a joke
+lyrics: But the bills stopped coming, and my luck just woke
+[section verse2 < verse]
+lyrics: Postman says he's never seen a thing like that
+lyrics: He tips his little hat and he gives a funny pat
+lyrics: I'm keeping it right there on the post till the sun goes low
+lyrics: It's the best-looking mojo in this part of town
+[section solo]
+bars: 40
+[section outro]
+bars: 4

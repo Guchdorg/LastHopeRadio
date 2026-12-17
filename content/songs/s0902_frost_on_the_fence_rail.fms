@@ -1,0 +1,30 @@
+# frost on the fence rail: batch Y
+id: s0902_frost_on_the_fence_rail
+title: Frost on the Fence Rail
+artist: a139_starling_keys
+year: 1991
+genre: instrumental
+mood: peaceful
+energy: 2
+tod: morning
+weather: cold
+season: fall
+phase: any
+themes: nature
+vocal: none
+bpm: 76
+style: early 1990s new age instrumental, gentle piano, warm synth pads, soft strings, spacious and calm, no vocals
+form: intro theme theme2 bridge theme outro
+# est 3:22
+source: library
+seed: 82326
+
+[section intro]
+bars: 4
+[section theme]
+bars: 16
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

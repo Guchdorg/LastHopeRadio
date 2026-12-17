@@ -1,0 +1,43 @@
+# wash day jubilee: est 2:51
+id: s1393_wash_day_jubilee
+title: Wash Day Jubilee
+artist: a212_sister_lorraine_tibbs
+year: 1988
+genre: gospel
+mood: hopeful, upbeat
+energy: 4
+tod: morning
+weather: clear
+season: summer
+phase: any
+themes: faith, home, family
+vocal: f
+source: library
+bpm: 112
+style: gospel soul, hammond organ, tambourine, choir backing, soaring female vocal, joyful feel, gospel soul, hammond organ, tambourine, choir backing, soaring female vocal, joyful
+seed: 19646
+form: intro verse chorus verse2 chorus solo chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Hang the sheets on a long clothesline
+lyrics: Sun is shining and the day is fine
+lyrics: Hallelujah, the water's clear
+lyrics: Blessed are the folks who gather here
+[section chorus]
+bars: 8
+lyrics: It's wash day jubilee
+lyrics: Hang it up and set it free
+lyrics: Oh, wash day jubilee
+lyrics: Glory to the Lord for me
+[section verse2 < verse]
+lyrics: Sister's singing at the washing tub
+lyrics: Brother's carrying the suds, rub-a-dub
+lyrics: Every wrinkle's smoothed out clean
+lyrics: Every stain is washed unseen
+[section solo]
+bars: 32
+[section outro]
+bars: 4

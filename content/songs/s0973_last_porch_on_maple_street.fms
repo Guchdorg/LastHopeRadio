@@ -1,0 +1,48 @@
+# last porch on maple street: batch AA
+id: s0973_last_porch_on_maple_street
+title: Last Porch on Maple Street
+artist: a194_last_call_mercantile
+year: 1992
+genre: heartland_rock
+mood: melancholy, hopeful
+energy: 3
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: home, memory, small_town
+vocal: group
+bpm: 108
+style: bar-band heartland rock, jangly guitars, organ, rolling bass, worn male vocal, late-night
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
+source: library
+seed: 82397
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Maple Street's got a hundred leaves
+lyrics: Falling on the porches and the eaves
+lyrics: One by one the lamps come on
+lyrics: Another summer's gone
+[section chorus]
+bars: 8
+lyrics: Last porch on Maple Street, last porch on Maple Street
+lyrics: I'll sit awhile before the dark gets deep
+lyrics: Whoever's coming, come on in
+lyrics: Last porch on Maple Street
+[section verse2 < verse]
+lyrics: Mr. Davis waves from his chair
+lyrics: Little Joey's going up the stair
+lyrics: Old guitar on the porch rail
+lyrics: Nobody's gone, nobody's frail
+[section solo]
+bars: 24
+[section bridge]
+bars: 8
+lyrics: Say goodnight, say it soft
+lyrics: Say it again for the porch light off
+[section outro]
+bars: 4

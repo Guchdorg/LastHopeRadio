@@ -1,0 +1,44 @@
+# map of the county line: batch V
+id: s0760_map_of_the_county_line
+title: Map of the County Line
+artist: a057_eli_montrose
+year: 1976
+genre: folk
+mood: peaceful, hopeful
+energy: 2
+tod: morning
+weather: clear
+season: fall
+phase: any
+themes: road, memory, nature
+vocal: m
+bpm: 94
+style: singer-songwriter folk, steel-string guitar, harmonica, light fiddle, honest raspy male vocal, 1970s, easy and clear
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:04
+source: library
+seed: 82184
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Spread an old map on the hood of my car
+lyrics: Every little creek and every little star
+lyrics: My granddad drew it with a pencil stub
+lyrics: Where the corn grows tall and the church bells hum
+[section chorus]
+bars: 8
+lyrics: I've got a map of the county line
+lyrics: Every road and every pine
+lyrics: It doesn't show where I'll end up
+lyrics: Just the places I've been, and the dust in my cup
+[section verse2 < verse]
+lyrics: There's a spot marked with an X by the old mill pond
+lyrics: Where he said he'd found something beyond
+lyrics: I drive out and I find a flat stone
+lyrics: And I sit there a while, but I'm not alone
+[section solo]
+bars: 24
+[section outro]
+bars: 4

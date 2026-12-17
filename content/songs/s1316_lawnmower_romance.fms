@@ -1,0 +1,44 @@
+# lawnmower romance: batch B06
+id: s1316_lawnmower_romance
+title: Lawnmower Romance
+artist: a022_buck_tolliver
+year: 1981
+genre: country
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: hot
+season: summer
+phase: any
+themes: humor, love, small_town
+vocal: m
+source: library
+bpm: 132
+style: bouncy novelty country, banjo, honky-tonk piano, shuffle drums, cheerful male vocal, 1980s, comic and fast
+seed: 11504
+form: intro verse chorus solo verse2 chorus solo chorus chorus outro
+# est 2:55
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mowed her mama's yard in the August heat
+lyrics: Wore my best shirt, grass on my feet
+lyrics: She brought me lemonade on a tray
+lyrics: Now I'm mowing in circles all day
+[section chorus]
+bars: 8
+lyrics: It's a lawnmower romance, round and round
+lyrics: I cut the same patch of the same ground
+lyrics: She waves from the window, I wave back
+lyrics: Lawnmower romance, I'm off the track
+[section solo]
+bars: 20
+[section verse2 < verse]
+lyrics: Mowed her initials in the clover
+lyrics: Mowed them twice and mowed them over
+lyrics: Her daddy's on the deck with a shotgun grin
+lyrics: Says son, the lawn's looking mighty thin
+[section outro]
+bars: 4

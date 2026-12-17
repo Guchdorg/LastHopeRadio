@@ -1,0 +1,44 @@
+# whittlin' on the depot bench: batch B12
+id: s1591_whittlin_on_the_depot_bench
+title: Whittlin' on the Depot Bench
+artist: a204_big_sandy_pickers
+year: 1989
+genre: bluegrass
+mood: upbeat, wry
+energy: 4
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: friends, small_town, humor
+vocal: group
+source: library
+bpm: 132
+style: progressive bluegrass, banjo, fiddle, mandolin, tight harmonies, bright group vocals, late 1980s, brisk
+seed: 99268
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 2:54
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Old men sit at the depot bench
+lyrics: Knives and sticks and idle hands
+lyrics: Train's been late since 'fifty-nine
+lyrics: Nobody minds a bit
+[section chorus]
+bars: 8
+lyrics: Whittlin' on the depot bench
+lyrics: Chips fly like the years
+lyrics: Whittlin' on the depot bench
+lyrics: We'll be here till it clears
+[section verse2 < verse]
+lyrics: One carves a duck, one a spoon
+lyrics: One just whistles at the sky
+lyrics: They argue about the weather
+lyrics: And who is old enough to talk
+[section solo]
+bars: 40
+[section outro]
+bars: 8

@@ -1,0 +1,50 @@
+# water tower promise: batch B13
+id: s1629_water_tower_promise
+title: Water Tower Promise
+artist: a102_prairie_fire_highway
+year: 1983
+genre: heartland_rock
+mood: hopeful, tender
+energy: 4
+tod: night
+weather: clear
+season: summer
+phase: any
+themes: love, small_town, hope
+vocal: group
+source: library
+bpm: 108
+style: early 1980s big-sky heartland rock, soaring guitars, piano, thundering drums, anthemic male group vocals, wide-open summer-night feel
+seed: 41629
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 3:06
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Climbed the ladder in the dark
+lyrics: With a can of paint
+lyrics: Spelled out both our names
+lyrics: Where the stars begin to faint
+[section chorus]
+bars: 8
+lyrics: Water tower promise
+lyrics: Standing tall and clear
+lyrics: Water tower promise
+lyrics: We'll be here next year
+[section verse2 < verse]
+lyrics: Cicadas in the cornfield
+lyrics: Radio in the truck
+lyrics: A kiss beneath the catwalk
+lyrics: And a little bit of luck
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Everybody leaves this town
+lyrics: That's what they all say
+lyrics: But the paint will stay up high
+lyrics: Till the end of every day
+[section outro]
+bars: 4

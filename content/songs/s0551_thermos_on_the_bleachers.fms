@@ -1,0 +1,47 @@
+# thermos on the bleachers: batch Q
+id: s0551_thermos_on_the_bleachers
+title: Thermos on the Bleachers
+artist: a051_maple_street_social
+year: 1989
+genre: soft_rock
+mood: tender, hopeful
+energy: 2
+tod: evening
+weather: cold
+season: winter
+phase: any
+themes: small_town, family, memory
+vocal: group
+bpm: 88
+seed: 43863
+source: library
+style: bright soft rock, acoustic guitar, piano, light percussion, warm group harmonies, gentle singalong, late 80s production
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:54
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: Dad brings the thermos and a plaid wool blanket
+lyrics: Mom brings the program with the roster on the front
+lyrics: We climb to the top row where the whole gym looks small
+lyrics: And the cheerleaders are spelling out my name
+[section chorus]
+bars: 8
+lyrics: Hot cocoa on the bleachers
+lyrics: A hundred voices raising up the roof
+lyrics: Hot cocoa on the bleachers
+lyrics: Winter never felt so warm to me
+[section verse2]
+bars: 8
+lyrics: Old Mr. Bell is running the clock again
+lyrics: The band plays the one song they know all the way
+lyrics: My brother's at the free throw line and every breath is held
+lyrics: Then it swishes through and the whole gym gives a yell
+[section bridge]
+bars: 8
+lyrics: Years go by and the faces change
+lyrics: But the thermos always passes down the row
+[section outro]
+bars: 8

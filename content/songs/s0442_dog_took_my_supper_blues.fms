@@ -1,0 +1,55 @@
+# dog took my supper blues: batch N song
+# est 3:09
+id: s0442_dog_took_my_supper_blues
+title: Dog Took My Supper Blues
+artist: a112_gutbucket_jones
+year: 1968
+genre: blues
+mood: wry, upbeat
+energy: 3
+tod: evening
+weather: any
+season: any
+phase: any
+themes: humor, home, nature
+vocal: m
+source: library
+bpm: 112
+style: rough Delta-style electric blues shuffle, growling slide guitar, stomping drums, upright bass, harmonica, gravelly male vocal, 1960s
+seed: 44234
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 16
+lyrics: I got a pork chop on a plate and I turned to say grace
+lyrics: the hound dog had it down his
+lyrics: throat before I'd seen his face
+lyrics: I chased him round the yard and I chased him round the tree
+lyrics: and he looked up at me smiling,
+lyrics: like I'd done him a favor, see
+[section chorus]
+bars: 8
+lyrics: Got the dog took my supper blues
+lyrics: oh, I'm hungry, and he's got no shoes
+lyrics: he's lying by the fire, and he's snoring in my chair
+lyrics: and I'm standing in the doorway,
+lyrics: with my empty hands in the air
+[section verse2]
+bars: 16
+lyrics: My woman said, well, I told you so
+lyrics: she said, you spoiled that dog, and now you know
+lyrics: she gave me beans and a piece of bread
+lyrics: and she patted that old hound on the head
+[section solo]
+bars: 8
+[section verse3]
+bars: 16
+lyrics: Now every night I eat my meal with one eye on the floor
+lyrics: there's a shadow under the table
+lyrics: and it's whispering for more
+lyrics: but I'll tell you, brother, that dog and me
+lyrics: we're closer than we've ever been, you see
+[section outro]
+bars: 4

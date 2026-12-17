@@ -1,0 +1,49 @@
+# party line sweetheart: batch B11
+id: s1555_party_line_sweetheart
+title: Party Line Sweetheart
+artist: a184_the_honeywell_sisters
+year: 1967
+genre: soul_rnb
+mood: upbeat, wry
+energy: 3
+tod: day
+weather: any
+season: spring
+phase: any
+themes: love, humor, small_town
+vocal: group
+bpm: 116
+style: 1960s girl-group soul, tambourine, handclaps, bright horns, sweet female harmonies, mono warmth, bouncy
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:02
+source: library
+seed: 72215
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Lift the receiver, who's on the line
+lyrics: Mrs. Abbott says, it's half past nine
+lyrics: Click, click, I know you're listening
+lyrics: Somebody's grinning, somebody's whispering
+[section chorus]
+bars: 8
+lyrics: Party line sweetheart, hang up and say
+lyrics: Party line sweetheart, go away
+lyrics: I'm talking to my boy tonight
+lyrics: Party line sweetheart, hold on tight
+[section verse2 < verse]
+lyrics: He says meet me at the fountain, three
+lyrics: I say hush, the whole town can see
+lyrics: Static crackles and the lines go thin
+lyrics: Everybody's on, let the fun begin
+[section verse3 < verse]
+lyrics: Now we're sweethearts, married in June
+lyrics: Party line gossip, a happy tune
+lyrics: Neighbors dancing at the church lawn do
+lyrics: Thank you, Mrs. Abbott, we love you
+[section solo]
+bars: 32
+[section outro]
+bars: 4

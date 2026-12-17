@@ -1,0 +1,50 @@
+# the last set of the night: est 3:00 (180s)
+id: s0538_the_last_set_of_the_night
+title: The Last Set of the Night
+artist: a133_dolores_quince
+year: 1968
+genre: jazz_lounge
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: any
+season: any
+phase: any
+themes: night, love, memory
+vocal: f
+source: library
+bpm: 80
+style: torchy jazz vocal, muted trumpet, piano, upright bass, soft brushed drums, warm smoky female voice, slow and intimate, 1960s lounge
+seed: 49940
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: The bartender's wiping down the same old glass
+lyrics: The last few couples dancing slow to the sound of the brass
+lyrics: I've been singing since nine and my voice has gone to velvet
+lyrics: And I'm saving up one more for the one I haven't met yet
+[section chorus]
+bars: 8
+lyrics: This is the last set of the night
+lyrics: Let the room go dim and the smoke take flight
+lyrics: If you've got a heart, bring it here
+lyrics: This is the last set, and the end is near
+[section verse2]
+bars: 8
+lyrics: The piano man's eyes are closed, he's playing from the past
+lyrics: Every note's a memory, and every note will last
+lyrics: The trumpet's got a mute and he's whispering to the moon
+lyrics: I'm singing to the corner where you used to sit, too soon
+[section solo]
+bars: 4
+[section verse3]
+bars: 8
+lyrics: Now the chairs go up on the tables, the sax goes in its case
+lyrics: There's a little bit of morning on the window's face
+lyrics: Thank you, thank you kindly, you've been a lovely crowd
+lyrics: I'll be back tomorrow, singing soft, not loud
+[section outro]
+bars: 4

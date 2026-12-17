@@ -1,0 +1,50 @@
+# mule kicked my alarm clock: batch B03
+id: s1214_mule_kicked_my_alarm_clock
+title: Mule Kicked My Alarm Clock
+artist: a197_juke_joint_marrow
+year: 1986
+genre: blues
+mood: wry, upbeat
+energy: 4
+tod: morning
+weather: any
+season: any
+phase: any
+themes: humor, work
+vocal: group
+bpm: 112
+style: 1980s electric blues, stinging guitar, barrelhouse piano, loose rhythm section, growly male vocal, shuffling groove
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 3:00
+source: library
+seed: 90634
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Woke up this morning, the rooster was late
+lyrics: Alarm clock's in pieces on the barn room floor
+lyrics: Mule looked at me like I owed him a debt
+lyrics: Said I'm done with the early shift, no more
+[section chorus]
+bars: 8
+lyrics: Mule kicked my alarm clock, mule kicked my alarm clock
+lyrics: Now I'm late for the job and I don't know why
+lyrics: Mule kicked my alarm clock, mule kicked it hard
+lyrics: Gonna sleep till the sun's in the sky
+[section verse2 < verse]
+lyrics: Boss man's yelling on the telephone line
+lyrics: Wife says I'd better explain
+lyrics: I said, honey, it's a mule with an opinion
+lyrics: Standing out there in the rain
+[section solo]
+bars: 20
+[section bridge]
+bars: 8
+lyrics: Ain't that the way it goes
+lyrics: Nobody listens to a mule
+lyrics: He's got more sense than the lot of us
+lyrics: Standing there looking cool
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# well water memory: batch B04
+id: s1258_well_water_memory
+title: Well Water Memory
+artist: a195_blind_henry_tolbert
+year: 1961
+genre: blues
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: hot
+season: summer
+phase: any
+themes: loss, memory, home
+vocal: m
+source: library
+bpm: 76
+style: acoustic delta blues, slide guitar, stomping foot, gravelly male vocal, crackling field recording, slow and haunting
+seed: 36903
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:09
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Mama lowered the bucket on a rope
+lyrics: Cold water, cold as hope
+lyrics: I can taste it, I can taste it still
+lyrics: Sweet and iron at the bottom of the hill
+[section chorus]
+bars: 8
+lyrics: Well water memory, deep and cold
+lyrics: Well water memory, never old
+lyrics: Well water memory, take me down
+lyrics: Where the bucket meets the ground
+[section verse2 < verse]
+lyrics: She hummed a song I never learned
+lyrics: Sun on her apron as she turned
+lyrics: Now the well is dry and the house is gone
+lyrics: But I still hear her singing on
+[section solo]
+bars: 8
+[section outro]
+bars: 8

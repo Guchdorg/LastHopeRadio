@@ -1,0 +1,49 @@
+# seedtime and harvest: est 3:00
+id: s0407_seedtime_and_harvest
+title: Seedtime and Harvest
+artist: a145_reverend_amos_pettigrew
+year: 1972
+genre: gospel
+mood: hopeful, defiant
+energy: 4
+tod: morning, day
+weather: any
+season: fall
+phase: months
+themes: faith, nature, hope
+vocal: m
+source: library
+bpm: 112
+style: gospel preacher blues, piano, handclaps, choir, booming male vocal, 1970s, call and response, rolling church groove, joyful and rousing
+seed: 40738
+form: intro verse chorus verse2 chorus solo bridge chorus chorus chorus outro
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: While earth remains, seedtime and harvest shall not cease
+lyrics: it was written in the morning, long before the days of peace
+lyrics: you plant it in the sorrow, and you hoe it in the heat
+lyrics: But the Lord will bring the increase, and the table's sweet
+[section chorus]
+bars: 8
+lyrics: Seedtime and harvest, seedtime and harvest
+lyrics: they will not cease, they will not cease
+lyrics: seedtime and harvest, summer and winter
+lyrics: and the Lord will give us peace
+[section verse2 < verse]
+lyrics: Mama put the seeds into the furrow with a prayer
+lyrics: she said, I can't make it rain, but I can put them there
+lyrics: The Lord who feeds the sparrow will remember what she sowed
+lyrics: And the green came up at sunrise on the lonesome road
+[section solo]
+bars: 12
+[section bridge]
+bars: 8
+lyrics: Cold and heat, and day and night, they shall not cease
+lyrics: every winter has a spring, and every storm a peace
+lyrics: Weeping in the sowing, you'll be singing in the sheaves
+lyrics: yes, you'll be singing, singing, singing in the sheaves
+[section outro]
+bars: 4

@@ -1,0 +1,44 @@
+# punching in: batch W
+id: s0803_punching_in
+title: Punching In
+artist: a075_mandy_kessler
+year: 1991
+genre: pop80s
+mood: upbeat, hopeful
+energy: 4
+tod: morning
+weather: clear
+season: any
+phase: any
+themes: work, hope, freedom
+vocal: f
+bpm: 120
+style: late-eighties pop, bright keyboards, programmed drums, bouncy bass, cheerful female vocal, bouncy and shiny, early 1990s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:04
+source: library
+seed: 82227
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Alarm clock sings at seven
+lyrics: Shower, toast and I'm in heaven
+lyrics: Bus is late, I'll catch the next
+lyrics: Dreaming big, no time for text
+[section chorus]
+bars: 8
+lyrics: Punching in, punching in
+lyrics: Gonna start the day and win
+lyrics: Coffee cup and a brand new smile
+lyrics: Punching in, it's worth the while
+[section verse2 < verse]
+lyrics: Boss says hello and I say hey
+lyrics: Gonna make it count today
+lyrics: Every card is a little brave
+lyrics: Every day is mine to save
+[section solo]
+bars: 44
+[section outro]
+bars: 4

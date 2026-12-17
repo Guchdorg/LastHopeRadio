@@ -1,0 +1,44 @@
+# saved you a seat: batch X
+id: s0839_saved_you_a_seat
+title: Saved You a Seat
+artist: a051_maple_street_social
+year: 1990
+genre: soft_rock
+mood: upbeat, tender
+energy: 3
+tod: day
+weather: clear
+season: spring
+phase: any
+themes: friends, small_town
+vocal: group
+bpm: 110
+style: bright soft rock, acoustic guitar, piano, light percussion, warm group harmonies, bright soft rock, acoustic guitar, piano, light percussion, warm group harmonies, early 1990s
+form: intro verse chorus verse2 chorus solo chorus outro
+# est 3:03
+source: library
+seed: 82263
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Lunch bell rings and the room goes loud
+lyrics: You come in, lost in the crowd
+lyrics: I wave a hand like I've seen a ghost
+lyrics: The friend I like the most
+[section chorus]
+bars: 8
+lyrics: I saved you a seat
+lyrics: Right here by me
+lyrics: I saved you a seat
+lyrics: It's where you should be
+[section verse2 < verse]
+lyrics: All the years since that school hall
+lyrics: You've been there when I call
+lyrics: Kitchen table, bus stop bench
+lyrics: Still a seat, and you are it
+[section solo]
+bars: 36
+[section outro]
+bars: 4

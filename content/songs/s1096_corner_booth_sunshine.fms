@@ -1,0 +1,29 @@
+# corner booth sunshine: est 2:36
+id: s1096_corner_booth_sunshine
+title: Corner Booth Sunshine
+artist: a225_denny_z
+year: 1992
+genre: instrumental
+mood: upbeat, peaceful
+energy: 2
+tod: day
+weather: clear
+season: any
+phase: any
+themes: friends, small_town
+vocal: none
+source: library
+bpm: 80
+style: early 1990s sunny smooth jazz groove, bright soprano saxophone lead, light drum machine, electric piano, fretless bass, no vocals
+seed: 25952
+form: intro theme theme2 bridge theme outro
+
+[section intro]
+bars: 4
+[section theme]
+bars: 12
+[section theme2 < theme]
+[section bridge]
+bars: 8
+[section outro]
+bars: 4

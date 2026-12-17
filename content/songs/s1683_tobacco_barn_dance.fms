@@ -1,0 +1,50 @@
+# tobacco barn dance: batch B15
+id: s1683_tobacco_barn_dance
+title: Tobacco Barn Dance
+artist: a160_shady_grove_gamblers
+year: 1986
+genre: country
+mood: upbeat, hopeful
+energy: 4
+tod: evening
+weather: clear
+season: fall
+phase: any
+themes: small_town, friends
+vocal: group
+bpm: 120
+style: honky-tonk country dance tune, fast fiddle, twangy guitar, stomping drums, rowdy male lead with group shouts, mid 1980s
+seed: 51781
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:04
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 12
+lyrics: The burley's hung and the loft is bare
+lyrics: Fiddler's tuning by the door
+lyrics: Lanterns swinging in the autumn air
+lyrics: Dust is rising off the floor
+[section chorus]
+bars: 12
+lyrics: Tobacco barn dance tonight
+lyrics: Stamp the floorboards, hold on tight
+lyrics: Boots are dusty and the moon is high
+lyrics: Dance till the rooster says goodbye
+[section verse2 < verse]
+lyrics: Nell's in her yellow cotton dress
+lyrics: Hank is combing down his hair
+lyrics: Her daddy watches, he won't guess
+lyrics: The cousins are clapping everywhere
+[section solo]
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Swing her left and swing her right
+lyrics: Dust is rising in the light
+lyrics: Swing her left and swing her right
+lyrics: Nobody's going home tonight
+[section outro]
+bars: 4

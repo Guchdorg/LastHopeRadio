@@ -1,0 +1,52 @@
+# little sister's wedding day: est 2:38
+id: s0265_little_sisters_wedding_day
+title: Little Sister's Wedding Day
+artist: a119_dwight_ellard
+year: 1970
+genre: bluegrass
+mood: tender, upbeat
+energy: 3
+tod: day
+weather: any
+season: spring
+phase: any
+themes: family, love
+vocal: m
+bpm: 118
+seed: 35215
+meter: 3
+source: library
+style: bluegrass waltz, banjo, mandolin, fiddle, upright bass, high lonesome male vocal, 1960s, bright and bittersweet
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:38
+
+[section intro]
+bars: 8
+[section verse]
+bars: 8
+lyrics: She's standing in the church door in her mother's veil
+lyrics: Eyes as bright as morning, and a smile that cannot fail
+lyrics: I taught her how to ride a horse, I taught her how to fight
+lyrics: Now I'm walking her down the aisle in the morning light
+[section chorus]
+bars: 8
+lyrics: Little sister's wedding day, little sister's wedding day
+lyrics: I'm giving her away, though I'd rather she would stay
+lyrics: She's got a ring and a promise and a man who's kind and true
+lyrics: Little sister's wedding day, and I'm losing her to you
+[section verse2]
+bars: 8
+lyrics: I remember when she followed me through the creek and wood
+lyrics: Tagging at my heels because she thought that I was good
+lyrics: Now she's walking toward a stranger with her hand held out
+lyrics: And I'm the one who's tagging, and I can't stop my doubt
+[section solo]
+bars: 32
+[section verse3]
+bars: 8
+lyrics: When the fiddle starts to playing and the dancing gets going
+lyrics: I'll be in the corner with a tear that's slowly flowing
+lyrics: I'll hug her and I'll say what I should've said before
+lyrics: That a brother's heart is bigger than a church door
+[section outro]
+bars: 16

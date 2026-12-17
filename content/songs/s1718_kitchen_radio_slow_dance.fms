@@ -1,0 +1,50 @@
+# kitchen radio slow dance: batch B15
+id: s1718_kitchen_radio_slow_dance
+title: Kitchen Radio Slow Dance
+artist: a186_walter_and_ruthie_gaines
+year: 1976
+genre: soul_rnb
+mood: tender, upbeat
+energy: 2
+tod: evening
+weather: clear
+season: any
+phase: any
+themes: love, home
+vocal: duet
+bpm: 76
+style: warm 1970s soul duet, electric piano, soft horns, slow groove drums, smooth male and female vocals
+seed: 52026
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:09
+source: library
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Dishes soaking in the sink
+lyrics: Radio on the counter plays
+lyrics: Walter reaches for the pink
+lyrics: Of my apron, sways
+[section chorus]
+bars: 8
+lyrics: Kitchen radio slow dance
+lyrics: Take my hand, give us a chance
+lyrics: Kitchen radio slow dance
+lyrics: Linoleum romance
+[section verse2 < verse]
+lyrics: Kids are doing homework in the den
+lyrics: The oven door is warm
+lyrics: We've been married nine and ten
+lyrics: And still I feel the charm
+[section solo]
+bars: 4
+[section bridge]
+bars: 8
+lyrics: Turn it up, turn it up
+lyrics: Don't you dare stop
+lyrics: Turn it up, turn it up
+lyrics: I won't let you drop
+[section outro]
+bars: 4

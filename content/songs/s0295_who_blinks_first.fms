@@ -1,0 +1,47 @@
+# who blinks first: est 2:58
+id: s0295_who_blinks_first
+title: Who Blinks First
+artist: a073_jordan_and_vee
+year: 1989
+genre: pop80s
+mood: upbeat, wry
+energy: 4
+tod: evening
+weather: any
+season: any
+phase: any
+themes: love, humor
+vocal: duet
+source: library
+bpm: 124
+style: romantic pop duet, soft synths, drum machine, saxophone, smooth male and female vocals, late 1980s dance pop duet, sparkly synth hooks, tight drum machine, funky bass, male and female voices playfully trading lines, bright and flirty
+seed: 11026
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+
+[section verse]
+bars: 8
+lyrics: Across the crowded floor, I've been counting your looks
+lyrics: You've been checking me over like a stack of books
+lyrics: I'll look away if you will, I'll look back if you won't
+lyrics: Somebody's gonna cave, and I swear it won't be me
+[section chorus]
+bars: 8
+lyrics: Who blinks first, who blinks first
+lyrics: Who makes the move, who says it first
+lyrics: Who blinks first, who says hello
+lyrics: I'm counting down from three, here we go
+[section verse2 < verse]
+lyrics: Your friends are laughing, and my friends are too
+lyrics: I'm pretending I've got something to do
+lyrics: I fix my sleeve and I check the time
+lyrics: Then I take a breath, and I cross the line
+[section bridge]
+bars: 8
+lyrics: One, two, three
+lyrics: Hi, you and me
+[section intro]
+bars: 8
+[section solo]
+bars: 28
+[section outro]
+bars: 8

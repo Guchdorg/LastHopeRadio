@@ -1,0 +1,50 @@
+# the ferry at dusk: batch B10
+id: s1491_the_ferry_at_dusk
+title: The Ferry at Dusk
+artist: a060_barley_moon
+year: 1983
+genre: folk
+mood: peaceful, melancholy
+energy: 2
+tod: evening
+weather: fog
+season: fall
+phase: any
+themes: river, memory, home
+vocal: group
+source: library
+bpm: 84
+style: 1980s contemporary folk, acoustic guitars, soft hand drum, accordion, gentle group harmonies, slow and flowing
+seed: 84978
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:03
+
+[section intro]
+bars: 4
+[section verse]
+bars: 8
+lyrics: Cable creaks across the water
+lyrics: Lantern swinging at the bow
+lyrics: Last car on and last one off
+lyrics: Fog is rolling in, rolling slow
+[section chorus]
+bars: 8
+lyrics: Carry me across the river
+lyrics: Carry me before the night
+lyrics: Carry me across the river
+lyrics: To the other side of light
+[section verse2 < verse]
+lyrics: Old Ben's pole is worn and smooth
+lyrics: He's been poling forty years
+lyrics: Never once a harsh word said
+lyrics: Just a nod and a thousand tears
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: When the bridge was built downstream
+lyrics: They said the ferry's done
+lyrics: But he keeps on running it
+lyrics: For anyone who wants to come
+[section outro]
+bars: 4
