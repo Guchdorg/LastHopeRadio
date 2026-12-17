@@ -13,6 +13,11 @@
   ~88 hours of original music &nbsp;·&nbsp; ~12 hours of DJ &nbsp;·&nbsp; 1,700+ songs &nbsp;·&nbsp; 200+ fictional artists &nbsp;·&nbsp; free forever
 </p>
 
+<p align="center">
+  <a href="https://youtu.be/JIbcwznqX7Q"><img src="https://img.youtube.com/vi/JIbcwznqX7Q/hqdefault.jpg" alt="Watch the Last Hope Radio trailer on YouTube" width="480"></a><br>
+  <a href="https://youtu.be/JIbcwznqX7Q"><b>▶ Watch the trailer (30 s)</b></a>
+</p>
+
 ---
 
 > **AI disclosure, up front.** This mod is **100% AI-generated**. Every song, lyric, voice, jingle, script and line of

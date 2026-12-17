@@ -1,6 +1,9 @@
 version=1
 title=Last Hope Radio (100.4 FM)
 description=[h1]Last Hope Radio, 100.4 FM[/h1]
+description=[previewyoutube=JIbcwznqX7Q;full][/previewyoutube]
+description=[url=https://youtu.be/JIbcwznqX7Q]Watch the trailer on YouTube[/url]
+description=
 description=[b]Please read before subscribing: this mod is 100% AI-generated.[/b]
 description=Every song, lyric, voice, jingle and line of script in Last Hope Radio was made with AI tools (ACE-Step for music, Breeze TTS 2 for voices, Claude for writing and code), directed and hand-curated by one person. Without AI this mod would never have existed: there is no way I could have produced 1,700 songs and 100 hours of radio otherwise. If AI-generated content isn't for you, I completely understand, and please feel free to pass on this one. All artists and songs are fictional, and no real artist's work or real person's voice was copied.
 description=
