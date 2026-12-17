@@ -91,6 +91,7 @@ Then tune any radio or car stereo to **100.4 FM**.
 | Overnight mode | What happens while Milo sleeps: automation tape, dead air, or a mix |
 | Subtitle colour | White or amber for the DJ's on-screen lines |
 | Duck game music | Fades the game's own soundtrack down while you can hear the station |
+| Add radio preset | Adds a "Last Hope Radio" preset to every radio and car stereo you open (once; delete it and it stays gone) |
 | Debug | Logs what the station is doing and why |
 
 ## Using the audio

@@ -30,3 +30,8 @@ option LastHopeRadio.Debug
     type = boolean, default = false, page = LastHopeRadio,
     translation = LastHopeRadio_Debug,
 }
+option LastHopeRadio.AddRadioPreset
+{
+    type = boolean, default = true, page = LastHopeRadio,
+    translation = LastHopeRadio_AddRadioPreset,
+}

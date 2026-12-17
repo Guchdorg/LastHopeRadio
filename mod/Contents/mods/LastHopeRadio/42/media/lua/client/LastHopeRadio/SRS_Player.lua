@@ -31,6 +31,7 @@ local FREQ = nil   -- resolved lazily: station-announced frequency, else sandbox
 local function freq()
     return (P.cur and P.cur.freq) or FREQ or C.frequency()
 end
+P.freq = freq
 
 -- ---------------------------------------------------------------- station state
 local cur = nil   -- {seq, id, kind, seg, ms, freq, elapsed0, recv}

@@ -18,6 +18,8 @@
     "Sandbox_LastHopeRadio_SubtitleColor_option2": "Amber",
     "Sandbox_LastHopeRadio_DuckGameMusic": "Duck game music",
     "Sandbox_LastHopeRadio_DuckGameMusic_tooltip": "Fades the game's own soundtrack down while you can hear the station, and back up afterwards. Client-side; does not change your saved music volume.",
+    "Sandbox_LastHopeRadio_AddRadioPreset": "Add radio preset",
+    "Sandbox_LastHopeRadio_AddRadioPreset_tooltip": "Adds a \"Last Hope Radio\" preset to every radio and car stereo when you open its controls, so you can tune in from the preset list. Added once; if you delete it, it stays deleted.",
     "Sandbox_LastHopeRadio_Debug": "Debug logging and hotkeys",
     "Sandbox_LastHopeRadio_Debug_tooltip": "Writes [LHR] lines to the console log and enables Shift+F7 (status) and Shift+F9 (skip)."
 }
