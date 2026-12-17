@@ -287,6 +287,8 @@ def render(scn, samples, out=None, anim=None, start=1, end=1, frame=1):
     scn.cycles.samples = samples
     scn.cycles.use_denoising = True
     scn.cycles.volume_step_rate = 4
+    scn.cycles.transparent_max_bounces = 128
+    scn.cycles.max_bounces = 16
     scn.render.resolution_x, scn.render.resolution_y = 1920, 804
     scn.render.fps = 30
     scn.view_settings.view_transform = "AgX"

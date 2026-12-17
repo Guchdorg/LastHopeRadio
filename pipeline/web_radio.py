@@ -957,9 +957,9 @@ p{opacity:.8;line-height:1.5}a{color:#f5b446}</style></head><body><div class="wr
 <h1>Last Hope Radio · trailer preview</h1>
 <p>Placeholder frames mark where your gameplay clips go. Drop clips into <code>promo/footage/</code> as shot1 … shot6 and the next render cuts them in.
 <a href="/">radio</a> · <a href="/voices">voices</a></p>
-<video controls preload="metadata" src="/trailer/trailer_preview.mp4"></video>
+<video id="tv" controls preload="metadata"></video><script>document.getElementById("tv").src="/trailer/trailer_final.mp4?"+Date.now()</script>
 <h2>STILLS</h2><div class="g" id="g"></div></div>
-<script>const n=['studio3d','dial','shot1','shot2','shot3','shot4','shot5','shot6','end'];
+<script>const n=['static3d','horde','car3d','studio3d','dial','shot1','shot2','shot3','shot4','shot5','shot6','end'];
 document.getElementById('g').innerHTML=n.map(x=>`<a href="/trailer/still_${x}.jpg"><img src="/trailer/still_${x}.jpg?${Date.now()}"></a><div>${x}</div>`).join('')</script>
 </body></html>"""
 

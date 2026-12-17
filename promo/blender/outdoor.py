@@ -17,6 +17,7 @@ import bpy  # noqa: E402
 from bl_common import (TEX, args, box, camera, cyl, emission_strength, light, link, mat, move, plane, rain,  # noqa: E402
                        iter_fcurves, render, reset, smooth_keys, sphere, torus, use, wet_ground, wood, world)
 
+HERE_TEX = TEX
 arg = args()
 SHOT = arg("--shot", "street")
 OUT = arg("--out", f"out/{SHOT}.png")
@@ -51,7 +52,7 @@ def attach(objs, parent):
 
 # ===========================================================================================================
 if SHOT == "street":
-    world(scn, (0.003, 0.004, 0.008), haze=0.045)
+    world(scn, (0.003, 0.004, 0.008), haze=0.06)
     road = wet_ground("asphalt")
     plane("road", (40, 40), (0, 0, 0), road)
     M_CURB = mat("curb", (0.18, 0.18, 0.17), rough=0.8)
@@ -80,11 +81,13 @@ if SHOT == "street":
         box(f"door{i}", (0.9, 0.05, 2.0), (x, y - d_ / 2 - 0.02, 1.0), M_BLACK)
     # street lamp: pole + head + spot into the haze
     M_POLE = mat("pole", (0.1, 0.1, 0.1), rough=0.4, metal=0.8)
-    cyl("lamp_pole", 0.08, 6.0, (1.0, 4.4, 3.0), M_POLE)
-    box("lamp_arm", (0.08, 1.4, 0.08), (1.0, 3.75, 5.95), M_POLE)
     M_LAMP = mat("lamp_head", (1, 0.8, 0.5), emit=(1.0, 0.65, 0.3), strength=40)
-    box("lamp_head", (0.35, 0.55, 0.12), (1.0, 3.1, 5.88), M_LAMP)
-    light("lamp_spot", "SPOT", (1.0, 3.1, 5.75), 2200, (1.0, 0.62, 0.3), size=0.25, spot=(math.radians(75), 0.45))
+    for li, (lx, en) in enumerate(((-9.0, 1800), (-3.5, 2600), (1.5, 2000))):   # lamps behind the walkers
+        cyl(f"lamp_pole{li}", 0.08, 6.0, (lx, 6.6, 3.0), M_POLE)
+        box(f"lamp_arm{li}", (0.08, 1.4, 0.08), (lx, 5.95, 5.95), M_POLE)
+        box(f"lamp_head{li}", (0.35, 0.55, 0.12), (lx, 5.3, 5.88), M_LAMP)
+        light(f"lamp_spot{li}", "SPOT", (lx, 5.3, 5.75), en, (1.0, 0.62, 0.3), size=0.25,
+              spot=(math.radians(80), 0.5))
     # cold moonlight from behind, so the figure reads as a silhouette with a rim
     light("moon", "AREA", (-6, 18, 12), 900, (0.45, 0.6, 1.0), rot=(math.radians(-120), 0, math.radians(15)), size=6)
     # a parked, dead car
@@ -94,44 +97,73 @@ if SHOT == "street":
     for wx in (-6.1, -3.5):
         for wy in (2.2, 3.8):
             cyl("tire", 0.33, 0.22, (wx, wy, 0.33), M_BLACK, rot=(math.radians(90), 0, 0))
-    # the figure: shuffling, one leg dragging, arms low; walks toward the lamp's pool of light
-    M_FIG = mat("fig", (0.05, 0.045, 0.045), rough=0.8)
-    hips = link(bpy.data.objects.new("hips", None))
-    hips.location = (-2.6, 2.6, 0.95)
-    torso = box("torso", (0.32, 0.22, 0.6), (-2.6, 2.6, 1.3), M_FIG, bevel=0.08)
-    head = sphere("head", 0.11, (-2.6, 2.58, 1.72), M_FIG, scale=(0.9, 1, 1.1))
-    attach([torso, head], hips)
-    limbs = {}
-    for nm, px, pz, ln, r_ in (("legL", -0.09, 0.95, 0.9, 0.065), ("legR", 0.09, 0.95, 0.9, 0.065),
-                               ("armL", -0.21, 1.55, 0.7, 0.05), ("armR", 0.21, 1.55, 0.7, 0.05)):
-        piv = rig_part(nm, hips, (-2.6 + px, 2.6, pz))
-        seg = cyl(nm + "_m", r_, ln, (-2.6 + px, 2.6, pz - ln / 2), M_FIG)
-        attach([seg], piv)
-        limbs[nm] = piv
-    hips.rotation_euler = (0, 0, math.radians(-90))     # facing +x, across the street
+    # the horde: black silhouette cards (CC0 walk-cycle sprites, see tex/zombie_walk/SOURCE.md)
     N = 90
-    for f in range(1, N + 1):
-        t = f / 30.0
-        ph = t * 2 * math.pi * 0.7
-        hips.location = (-2.6 + 0.45 * t, 2.6, 0.95 + 0.03 * abs(math.sin(ph)))
-        hips.rotation_euler = (math.radians(4 + 3 * math.sin(ph)), math.radians(8), math.radians(-90 + 6 * math.sin(ph / 2)))
-        hips.keyframe_insert("location", frame=f)
-        hips.rotation_euler.x = math.radians(10)          # hunched forward
-        hips.keyframe_insert("rotation_euler", frame=f)
-        limbs["legL"].rotation_euler = (math.radians(22 * math.sin(ph)), 0, 0)
-        limbs["legR"].rotation_euler = (math.radians(-10 * math.sin(ph) - 6), 0, math.radians(4))   # the dragging leg
-        limbs["armL"].rotation_euler = (math.radians(-25 + 6 * math.sin(ph + 1)), 0, math.radians(-6))
-        limbs["armR"].rotation_euler = (math.radians(-10 + 4 * math.sin(ph)), 0, math.radians(8))
-        for lb in limbs.values():
-            lb.keyframe_insert("rotation_euler", frame=f)
-    rain(260, (-6, 5), (-2, 7), (0, 7), M_RAIN, N, speed=12, length=(0.15, 0.3))
-    # camera: from a second-floor window across the street, slow drift; window frame soft in the foreground
-    M_FRAME = mat("frame", (0.5, 0.48, 0.44), rough=0.6)
-    co, look = camera((-9.5, -4.5, 3.2), (0.2, 3.0, 1.2), lens=45, fstop=2.8, focus=(-2.0, 2.6, 1.2))
+    ZW = HERE_TEX / "zombie_walk"
+    seq = bpy.data.images.load(str(ZW / "w_0001.png"))
+    seq.source = "SEQUENCE"
+    NF = len(list(ZW.glob("w_*.png")))
+    CARD_H = 3.0                       # figure is ~1.6 m tall inside a 3.0 m card
+    FEET = 0.80                        # card centre sits this far above the feet
+    rng = random.Random(4)
+
+    def zombie(i, x, y, scale, speed, flip=False):
+        m = bpy.data.materials.new(f"zmb{i}")
+        m.use_nodes = True
+        m.blend_method = "HASHED" if hasattr(m, "blend_method") else None
+        nt = m.node_tree
+        for n_ in list(nt.nodes):
+            nt.nodes.remove(n_)
+        tx = nt.nodes.new("ShaderNodeTexImage")
+        tx.image = seq
+        iu = tx.image_user
+        iu.frame_duration = NF
+        iu.frame_start = 1
+        iu.frame_offset = rng.randrange(NF - N - 2)      # stay inside the sequence for the whole shot
+        iu.use_cyclic = False
+        iu.use_auto_refresh = True
+        tx.interpolation = "Linear"
+        bs = nt.nodes.new("ShaderNodeBsdfDiffuse")
+        bs.inputs["Color"].default_value = (0.004, 0.004, 0.005, 1)
+        tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+        mx = nt.nodes.new("ShaderNodeMixShader")
+        out = nt.nodes.new("ShaderNodeOutputMaterial")
+        nt.links.new(tx.outputs["Alpha"], mx.inputs["Fac"])
+        nt.links.new(tr.outputs[0], mx.inputs[1])
+        nt.links.new(bs.outputs[0], mx.inputs[2])
+        nt.links.new(mx.outputs[0], out.inputs["Surface"])
+        h = CARD_H * scale
+        card = plane(f"zombie{i}", (h * 4 / 3 * (-1 if flip else 1), h), (x, y, FEET * scale), m,
+                     rot=(math.radians(90), 0, 0))
+        card.visible_shadow = True
+        d = -1 if flip else 1
+        card.keyframe_insert("location", frame=1)
+        card.location.x = x + d * speed * (N - 1) / 30
+        card.keyframe_insert("location", frame=N)
+        for fc in iter_fcurves(card):
+            for k in fc.keyframe_points:
+                k.interpolation = "LINEAR"
+        return card
+
+    # a loose horde coming down the street toward the light, plus one close, out-of-focus walker
+    i = 0
+    for row_y, cnt in ((1.2, 6), (2.6, 7), (4.6, 5), (6.4, 4)):
+        for k in range(cnt):
+            zombie(i, rng.uniform(-11, 3.5), row_y + rng.uniform(-0.5, 0.5), rng.uniform(0.92, 1.08),
+                   rng.uniform(0.25, 0.45), flip=rng.random() < 0.12)
+            i += 1
+    zombie(i, -3.4, -2.2, 1.0, 0.4)
+    rain(260, (-8, 5), (-4, 7), (0, 7), M_RAIN, N, speed=12, length=(0.15, 0.3))
+    # camera: across the street at head height, slow pan following the walkers
+    co, look = camera((-4.5, -8.5, 1.9), (-2.5, 3.0, 1.2), lens=35, fstop=2.8, focus=(-1.5, 2.6, 1.2))
     co.keyframe_insert("location", frame=1)
-    co.location = (-9.0, -4.7, 3.1)
+    look.keyframe_insert("location", frame=1)
+    co.location = (-2.9, -8.5, 1.85)
+    look.location = (-0.6, 3.0, 1.2)
     co.keyframe_insert("location", frame=N)
+    look.keyframe_insert("location", frame=N)
     smooth_keys(co)
+    smooth_keys(look)
 
 # ===========================================================================================================
 elif SHOT == "doug":
@@ -223,50 +255,47 @@ elif SHOT == "doug":
 
 # ===========================================================================================================
 elif SHOT == "car":
+    # CC0 "Red SUV - PSX Car" by som_natalino (https://som-natalino.itch.io/red-suv), interior version
     world(scn, (0.002, 0.003, 0.006), haze=0.012)
     N = 111
-    M_DASH = mat("dash", (0.03, 0.03, 0.032), rough=0.6, bump=(120, 0.08))
-    box("dash", (1.9, 0.6, 0.18), (0, 0.5, 0.92), M_DASH, rot=(math.radians(-8), 0, 0), bevel=0.05)
-    box("dash_face", (1.9, 0.08, 0.32), (0, 0.24, 0.76), M_DASH, bevel=0.03)
-    box("console", (0.42, 0.5, 0.5), (0.0, 0.05, 0.45), M_DASH, bevel=0.04)
-    # car radio: small dial using the same texture, needle on 100.4
+    bpy.ops.import_scene.gltf(filepath=str(HERE_TEX.parent / "assets" / "car" / "src" / "suvinterior.glb"))
+    car = link(bpy.data.objects.new("car_root", None))
+    for o in list(bpy.context.selected_objects):
+        if o.parent is None:
+            o.parent = car
+    car.rotation_euler = (0, 0, math.radians(180))      # model faces -Y; our road runs +Y
+    car.scale = (1.4, 1.4, 1.4)
+    M_WIND = mat("windshield", (0.8, 0.85, 0.9), rough=0.08, transmission=1.0, ior=1.33, bump=(30, 0.7, 0.2))
+    for m_ in bpy.data.materials:
+        if m_.node_tree:
+            for n_ in m_.node_tree.nodes:
+                if n_.type == "TEX_IMAGE":
+                    n_.interpolation = "Linear"     # soften the pixel-art textures a little
+    for o in bpy.data.objects:
+        if o.type == "MESH":
+            for slot in o.material_slots:
+                if slot.material and slot.material.name.startswith("Windows"):
+                    slot.material = M_WIND
+    # the radio, fitted into the centre slot of the dash (faces the cabin, tilted up 27 degrees)
     M_RDIAL = mat("rdial", rough=0.3, tex=TEX / "dial.png", emit=True, strength=1.6)
-    box("radio_bezel", (0.3, 0.02, 0.09), (0, 0.198, 0.74), M_BLACK, bevel=0.005)
-    plane("radio_dial", (0.2, 0.04), (0, 0.186, 0.745), M_RDIAL, rot=(math.radians(90), 0, 0))
-    dx = -0.1 + 0.2 * (110 + (2048 - 220) * (100.4 - 88) / 20) / 2048
-    box("radio_needle", (0.002, 0.001, 0.034), (dx, 0.184, 0.745), mat("rneedle", (1, 0.1, 0.03), emit=(1, 0.1, 0.03),
-                                                                       strength=4), bevel=0)
+    rot = (math.radians(63), 0, 0)
+    nrm = (0, -0.89, 0.45)
+    c0 = (0.05, 0.681, 1.051)
+
+    def on_dash(off, d=0.0):
+        return (c0[0] + off, c0[1] + nrm[1] * d, c0[2] + nrm[2] * d)
+    box("radio_bezel", (0.27, 0.085, 0.012), on_dash(0, 0.004), M_BLACK, rot=rot, bevel=0.004)
+    plane("radio_dial", (0.19, 0.038), on_dash(0, 0.011), M_RDIAL, rot=rot)
+    dx = -0.095 + 0.19 * (110 + (2048 - 220) * (100.4 - 88) / 20) / 2048
+    box("radio_needle", (0.002, 0.03, 0.001), on_dash(dx, 0.012),
+        mat("rneedle", (1, 0.1, 0.03), emit=(1, 0.1, 0.03), strength=4), rot=rot, bevel=0)
     M_CHROME = mat("chrome", (0.8, 0.8, 0.82), rough=0.15, metal=1.0)
-    for kx in (-0.13, 0.13):
-        cyl("rknob", 0.014, 0.02, (kx, 0.18, 0.745), M_CHROME, rot=(math.radians(90), 0, 0))
-    light("radio_glow", "AREA", (0, 0.12, 0.76), 2.0, (1.0, 0.7, 0.35), rot=(math.radians(-90), 0, 0), size=0.2, camera=False)
-    light("dash_fill", "AREA", (0.2, 0.4, 1.7), 18, (0.5, 0.6, 0.9), size=1.2, camera=False)
-    # gauges, green
-    M_GAUGE = mat("gauge", (0, 0, 0), emit=(0.25, 1.0, 0.45), strength=4)
-    for gx in (-0.62, -0.38):
-        cyl("gauge", 0.09, 0.01, (gx, 0.2, 0.86), M_GAUGE, rot=(math.radians(90), 0, 0))
-        cyl("gauge_hood", 0.1, 0.06, (gx, 0.18, 0.86), M_DASH, rot=(math.radians(90), 0, 0))
-    torus("wheel", 0.19, 0.02, (-0.5, -0.05, 0.82), mat("wheel", (0.02, 0.02, 0.02), rough=0.4),
-          rot=(math.radians(70), 0, 0))
-    # windshield with rain bump, frame pillars
-    M_WIND = mat("windshield", (0.8, 0.85, 0.9), rough=0.1, transmission=1.0, ior=1.33, bump=(30, 0.7, 0.2))
-    plane("windshield", (2.0, 0.9), (0, 0.95, 1.35), M_WIND, rot=(math.radians(55), 0, 0))
-    box("pillarL", (0.06, 0.06, 1.0), (-1.0, 0.95, 1.35), M_DASH, rot=(math.radians(-35), 0, 0))
-    box("pillarR", (0.06, 0.06, 1.0), (1.0, 0.95, 1.35), M_DASH, rot=(math.radians(-35), 0, 0))
-    box("roof", (2.1, 0.8, 0.05), (0, 0.9, 1.75), M_DASH)
-    # wiper sweeping across the glass
-    wpiv = link(bpy.data.objects.new("wiper_piv", None))      # lies in the glass plane
-    wpiv.location = (0.4, 0.62, 1.04)
-    wpiv.rotation_euler = (math.radians(55), 0, 0)
-    wspin = link(bpy.data.objects.new("wiper_spin", None))
-    wspin.parent = wpiv
-    wip = box("wiper", (0.85, 0.014, 0.014), (-0.43, 0, 0.01), M_BLACK, bevel=0)
-    wip.parent = wspin
-    for f, a in [(1, 0), (14, -160), (28, 0), (52, 0), (66, -160), (80, 0), (104, 0), (111, -70)]:
-        wspin.rotation_euler = (0, 0, math.radians(a))
-        wspin.keyframe_insert("rotation_euler", frame=f)
-    wpiv = wspin
-    smooth_keys(wpiv)
+    for kx in (-0.115, 0.115):
+        cyl("rknob", 0.013, 0.02, on_dash(kx, 0.014), M_CHROME, rot=rot)
+    light("radio_glow", "AREA", on_dash(0, 0.08), 1.5, (1.0, 0.7, 0.35), rot=(math.radians(-117), 0, 0), size=0.2,
+          camera=False)
+    light("gauge_glow", "POINT", (-0.46, 0.62, 1.1), 0.6, (1.0, 0.55, 0.2), size=0.05, camera=False)
+    light("dash_fill", "AREA", (0.0, 0.2, 1.9), 14, (0.5, 0.6, 0.9), size=1.0, camera=False)
     # the road outside: lane dashes and roadside lamps rushing past
     road = wet_ground("road")
     plane("road", (14, 200), (0, 90, 0), road)
@@ -274,7 +303,7 @@ elif SHOT == "car":
     dashes = [box(f"dash{i}", (0.12, 2.0, 0.01), (-0.9, 4 + i * 8, 0.01), M_LINE, bevel=0) for i in range(12)]
     M_SLAMP = mat("slamp", (1, 0.8, 0.5), emit=(1.0, 0.6, 0.25), strength=50)
     lamps = [sphere(f"slamp{i}", 0.25, (4.0, 10 + i * 30, 5.5), M_SLAMP) for i in range(4)]
-    light("headlights", "SPOT", (0, 2.2, 0.7), 6000, (1.0, 0.92, 0.8), rot=(math.radians(80), 0, 0), size=0.3,
+    light("headlights", "SPOT", (0, 3.0, 0.8), 9000, (1.0, 0.92, 0.8), rot=(math.radians(80), 0, 0), size=0.3,
           spot=(math.radians(50), 0.6), camera=False)
     speed = 0.6      # m/frame (~65 km/h)
     for f in range(1, N + 1):
@@ -291,9 +320,9 @@ elif SHOT == "car":
     # moonlit sky glow on the horizon
     plane("sky", (200, 40), (0, 120, 10), mat("skyglow", (0, 0, 0), emit=(0.05, 0.08, 0.16), strength=2.0),
           rot=(math.radians(90), 0, 0))
-    co, look = camera((0.42, -0.75, 1.22), (-0.05, 1.2, 0.75), lens=22, fstop=2.2, focus=(0, 0.19, 0.745))
+    co, look = camera((0.32, -0.8, 1.38), (0.0, 2.0, 0.92), lens=24, fstop=2.4, focus=(0.05, 0.69, 1.06))
     co.keyframe_insert("location", frame=1)
-    co.location = (0.36, -0.6, 1.2)
+    co.location = (0.26, -0.68, 1.36)
     co.keyframe_insert("location", frame=N)
     smooth_keys(co)
 

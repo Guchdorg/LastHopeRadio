@@ -25,6 +25,8 @@ SAMPLES = arg("--samples", 160, int)
 FRAME = arg("--frame", 1, int)
 ANIM = arg("--anim", None)
 SHOT = arg("--shot", "wide")
+CAT_YAW = arg("--catyaw", 0.0, float)
+CAT_DX = arg("--catdx", 0.195, float)
 START, END = arg("--start", 1, int), arg("--end", 120, int)
 random.seed(11)
 
@@ -351,42 +353,175 @@ ol.energy = 12
 ol.color = (1, 0.1, 0.05)
 link(bpy.data.objects.new("onair_l", ol)).location = (-1.45, 1.05, 1.78)
 
-# Static the cat, asleep in a loaf on top of the warm receiver
+# Static the cat, asleep in a loaf on top of the warm receiver.
+# Built from metaballs so the body, haunches, chest, paws and tail melt into one soft shape, then given fur.
 cx, cy, cz = rx + 0.03, ry + 0.01, rz + 0.2
-sphere("cat_body", 0.1, (cx, cy, cz + 0.07), M_CAT, scale=(1.55, 1.0, 0.78))
-head_parts = [sphere("cat_head", 0.068, (cx - 0.15, cy - 0.03, cz + 0.105), M_CAT, scale=(1.05, 1.0, 0.92))]
+M_FUR = bpy.data.materials.new("cat_fur")
+M_FUR.use_nodes = True
+_nt = M_FUR.node_tree
+_b = _nt.nodes["Principled BSDF"]
+_b.inputs["Roughness"].default_value = 0.85
+_b.inputs["Sheen Weight"].default_value = 1.0
+_b.inputs["Sheen Roughness"].default_value = 0.35
+_wv = _nt.nodes.new("ShaderNodeTexWave")            # soft grey tabby bands across the body
+_wv.inputs["Scale"].default_value = 5.0
+_wv.inputs["Distortion"].default_value = 14.0
+_wv.inputs["Detail"].default_value = 3.0
+_cr = _nt.nodes.new("ShaderNodeValToRGB")
+_cr.color_ramp.elements[0].color = (0.22, 0.22, 0.23, 1)
+_cr.color_ramp.elements[1].color = (0.36, 0.36, 0.37, 1)
+_cr.color_ramp.elements[0].position = 0.35
+_nt.links.new(_wv.outputs["Fac"], _cr.inputs["Fac"])
+_nt.links.new(_cr.outputs["Color"], _b.inputs["Base Color"])
+_nz = _nt.nodes.new("ShaderNodeTexNoise")          # fine fur grain
+_nz.inputs["Scale"].default_value = 900
+_bp = _nt.nodes.new("ShaderNodeBump")
+_bp.inputs["Strength"].default_value = 0.25
+_nt.links.new(_nz.outputs["Fac"], _bp.inputs["Height"])
+_nt.links.new(_bp.outputs["Normal"], _b.inputs["Normal"])
+M_CAT = M_FUR
+
+
+def metacat(name, elems, threshold=0.6):
+    mb = bpy.data.metaballs.new(name)
+    mb.resolution = 0.004
+    mb.render_resolution = 0.003
+    mb.threshold = threshold
+    for (kind, loc, r, size, rot) in elems:
+        e = mb.elements.new()
+        e.type = kind
+        e.co = loc
+        e.radius = r
+        if kind == "ELLIPSOID":
+            e.size_x, e.size_y, e.size_z = size
+        if rot:
+            from mathutils import Euler
+            e.rotation = Euler(rot).to_quaternion()
+    o = link(bpy.data.objects.new(name, mb))
+    bpy.context.view_layer.objects.active = o
+    for ob in bpy.context.selected_objects:
+        ob.select_set(False)
+    o.select_set(True)
+    bpy.ops.object.convert(target="MESH")
+    o = bpy.context.active_object
+    o.name = name
+    bpy.ops.object.shade_smooth()
+    o.data.materials.append(M_FUR)
+    return o
+
+
+E = "ELLIPSOID"
+B = "BALL"
+body_el = [
+    (E, (0.01, 0, 0.068), 0.15, (0.82, 0.55, 0.47), None),      # main loaf
+    (B, (0.07, -0.045, 0.06), 0.07, None, None),                # haunches
+    (B, (0.07, 0.045, 0.06), 0.07, None, None),
+    (E, (-0.06, 0, 0.066), 0.07, (0.8, 0.95, 0.85), None),      # chest / shoulders
+    (E, (-0.115, -0.03, 0.02), 0.034, (1.3, 0.6, 0.5), None),   # tucked front paws
+    (E, (-0.115, 0.03, 0.02), 0.034, (1.3, 0.6, 0.5), None),
+]
+# tail: wraps from the rear around the near side to the front paws (dense, so it reads as one smooth tail)
+for k in range(40):
+    t = k / 39
+    ang = math.radians(-10 - 205 * t)
+    body_el.append((B, (0.0 + 0.135 * math.cos(ang), 0.0 + 0.105 * math.sin(ang), 0.024 - 0.004 * t),
+                    0.03 - 0.006 * t, None, None))
+body = metacat("cat_body", body_el)
+body.location = (cx, cy, cz)
+
+hx, hy, hz = cx - 0.155, cy - 0.025, cz + 0.098
+head_el = [
+    (E, (0, 0, 0), 0.075, (0.9, 1.05, 0.85), None),            # skull
+    (B, (-0.02, -0.03, -0.02), 0.04, None, None),              # cheeks
+    (B, (-0.025, 0.03, -0.02), 0.042, None, None),
+    (E, (-0.05, 0, -0.026), 0.022, (0.9, 1.3, 0.75), None),     # short muzzle
+]
+head = metacat("cat_head", head_el, threshold=0.55)
+head.location = (hx, hy, hz)
+head_parts = [head]
+M_NOSE = mat("cat_nose", (0.35, 0.18, 0.18), rough=0.4)
+head_parts.append(sphere("cat_nose", 0.006, (hx - 0.07, hy, hz - 0.014), M_NOSE, scale=(0.6, 1.2, 0.6)))
+M_EAR_IN = mat("cat_ear_in", (0.3, 0.2, 0.2), rough=0.7)
 M_EYE = mat("cat_eye_open", (0.4, 0.5, 0.1), rough=0.2, emit=(0.75, 0.85, 0.25), strength=0.0)
 eyes = []
-for s in (-1, 1):
-    bpy.ops.mesh.primitive_cone_add(radius1=0.026, radius2=0.002, depth=0.05, vertices=12,
-                                    location=(cx - 0.155, cy - 0.03 + s * 0.035, cz + 0.17),
-                                    rotation=(math.radians(s * -12), math.radians(-8), 0))
+for s_ in (-1, 1):
+    # ears: thin, slightly cupped triangles leaning out
+    bpy.ops.mesh.primitive_cone_add(radius1=0.025, radius2=0.002, depth=0.036, vertices=48,
+                                    location=(hx + 0.012, hy + s_ * 0.036, hz + 0.058),
+                                    rotation=(math.radians(s_ * -22), math.radians(12), 0))
     e = bpy.context.active_object
-    e.data.materials.append(M_CAT_DARK)
+    e.scale = (0.3, 1.0, 1.0)
+    bpy.ops.object.shade_smooth()
+    e.data.materials.append(M_FUR)
     move(e)
     head_parts.append(e)
-    ey = sphere(f"cat_eye{s}", 0.009, (cx - 0.207, cy - 0.03 + s * 0.026, cz + 0.115), M_EYE, scale=(0.4, 1.5, 0.25))
+    ey = sphere(f"cat_eye{s_}", 0.0065, (hx - 0.061, hy + s_ * 0.026, hz + 0.006), M_EYE, scale=(0.35, 1.4, 0.2))
     head_parts.append(ey)
     eyes.append(ey)
 pivot = link(bpy.data.objects.new("cat_head_pivot", None))
-pivot.location = (cx - 0.09, cy - 0.03, cz + 0.07)
+pivot.location = (cx - 0.1, cy - 0.025, cz + 0.07)
 bpy.context.view_layer.update()
 for hp in head_parts:
     hp.parent = pivot
     hp.matrix_parent_inverse = pivot.matrix_world.inverted()
-# tail curled around the front
-bpy.ops.curve.primitive_bezier_circle_add(radius=0.12, location=(cx - 0.02, cy - 0.02, cz + 0.02))
-tail = bpy.context.active_object
-tail.data.bevel_depth = 0.018
-tail.data.bevel_resolution = 4
-tail.scale = (1.3, 0.85, 1)
-tail.data.materials.append(M_CAT_DARK)
-bpy.ops.object.convert(target="MESH")
-bm = tail.data
-for v in bm.vertices:
-    if v.co.y > 0.02:
-        v.co.z += 0.5
-move(tail)
+
+# short fur on the body and head (hair particles); skipped quietly if this Blender lacks them
+M_HAIR = bpy.data.materials.new("cat_hair")
+M_HAIR.use_nodes = True
+_hn = M_HAIR.node_tree
+for n_ in list(_hn.nodes):
+    if n_.type != "OUTPUT_MATERIAL":
+        _hn.nodes.remove(n_)
+_hb = _hn.nodes.new("ShaderNodeBsdfHairPrincipled")
+_hb.parametrization = "MELANIN"
+for _k, _v in (("Melanin", 0.55), ("Melanin Redness", 0.05), ("Roughness", 0.4)):
+    if _k in _hb.inputs:
+        _hb.inputs[_k].default_value = _v
+_hn.links.new(_hb.outputs[0], _hn.nodes["Material Output"].inputs["Surface"])
+import os
+for o_, cnt in (((body, 60000), (head, 18000)) if os.environ.get("CAT_FUR") else ()):
+    try:
+        o_.data.materials.append(M_HAIR)
+        mod = o_.modifiers.new("fur", "PARTICLE_SYSTEM")
+        ps = mod.particle_system.settings
+        ps.type = "HAIR"
+        ps.count = cnt
+        ps.hair_length = 0.011
+        ps.material = 2
+        ps.child_type = "NONE"
+        ps.use_advanced_hair = False
+        ps.normal_factor = 1.0
+        ps.factor_random = 0.3
+        ps.brownian_factor = 0.0
+        ps.root_radius = 0.0012
+        ps.tip_radius = 0.0
+        ps.radius_scale = 0.35
+        ps.display_step = 3
+        ps.render_step = 3
+    except Exception as ex:      # noqa: BLE001
+        print("fur skipped:", ex)
+tail = body
+
+# Prefer the textured sleeping-tabby model if it is present (assets/cat/static_cat.blend, made with Meshy AI).
+CAT_ASSET = HERE / "assets" / "cat" / "static_cat.blend"
+cat_model = None
+if CAT_ASSET.exists():
+    for ob in [body] + head_parts:
+        bpy.data.objects.remove(ob, do_unlink=True)
+    head_parts, eyes = [], []
+    with bpy.data.libraries.load(str(CAT_ASSET), link=False) as (src, dst):
+        dst.objects = [n for n in src.objects if n == "Mesh_0"]
+    cat_model = dst.objects[0]
+    cat_model.name = "static_cat"
+    link(cat_model)
+    k = 0.43 / 1.855                        # about 43 cm nose to tail, curled
+    cat_model.scale = (k, k, k)
+    cat_model.rotation_euler = (0, 0, 0)
+    # centred on the receiver; see below
+    face_y = ry - 0.14
+    # body underside (~9.3 cm below the model centre) rests on the top; the front paws (model y < -0.11,
+    # ~11 cm down) sit past the front edge, so they hang just below the top in front of the dial
+    cat_model.location = (rx + CAT_DX, face_y + 0.086, rz + 0.2 + 0.041)     # belly sunk ~5 cm into the top so he reads as lying on it
 
 # ---- world: dark with a little haze ------------------------------------------------------------------------
 w = bpy.data.worlds.new("night")
@@ -510,8 +645,25 @@ elif SHOT == "storm":     # lightning, then the power goes: only the dial keeps 
     for idb in (flash, sl, ol, M_BULB.node_tree, M_ONAIR.node_tree, M_VU.node_tree, M_OUT.node_tree):
         constant(idb)
 elif SHOT == "cat":       # Static wakes: lifts his head, eyes open
-    set_cam((cx - 1.0, cy - 1.05, cz + 0.2), (cx - 0.9, cy - 0.95, cz + 0.18), (cx - 0.05, cy, cz + 0.02),
-            55, 2.4, (cx - 0.16, cy - 0.03, cz + 0.11), 84)
+    if cat_model:
+        set_cam((cx - 0.8, cy - 1.5, cz + 0.07), (cx - 0.7, cy - 1.35, cz + 0.07), (cx + 0.12, cy - 0.05, cz + 0.0),
+                50, 2.8, (cx + 0.1, cy - 0.17, cz + 0.05), 84)
+        cf = bpy.data.lights.new("cat_side_fill", "AREA")
+        cf.energy = 1.2
+        cf.size = 0.5
+        cf.color = (1.0, 0.75, 0.5)
+        cfo = link(bpy.data.objects.new("cat_side_fill", cf))
+        cfo.location = (cx + 0.7, cy - 0.6, cz + 0.25)
+        cfo.rotation_euler = (math.radians(70), 0, math.radians(50))
+        cfo.visible_camera = False
+        for f in range(1, 85, 3):          # slow breathing
+            b_ = 1 + 0.012 * math.sin(f / 30 * 2 * math.pi / 2.6)
+            k0 = cat_model.scale[0]
+            cat_model.delta_scale = (1, 1 + 0.5 * (b_ - 1), b_)
+            cat_model.keyframe_insert("delta_scale", frame=f)
+    else:
+        set_cam((cx - 1.0, cy - 1.05, cz + 0.2), (cx - 0.9, cy - 0.95, cz + 0.18), (cx - 0.05, cy, cz + 0.02),
+                55, 2.4, (cx - 0.16, cy - 0.03, cz + 0.11), 84)
     fl = bpy.data.lights.new("cat_fill", "AREA")
     fl.energy = 0.8
     fl.size = 0.4
@@ -531,7 +683,7 @@ elif SHOT == "cat":       # Static wakes: lifts his head, eyes open
             ey.scale = (0.4, 1.5, sz)
             ey.keyframe_insert("scale", frame=f)
     e = emis(M_EYE)
-    kv(e, 1, 0.0); kv(e, 42, 0.0); kv(e, 50, 2.5)
+    kv(e, 1, 0.0); kv(e, 42, 0.0); kv(e, 50, 0.3)
 
 # ---- render settings ---------------------------------------------------------------------------------------
 scn.render.engine = "CYCLES"

@@ -5,7 +5,7 @@ Footage: put clips in promo/footage/ named shot1.* .. shot6.* (mp4/mkv/webm/mov)
 labelled placeholder, so the edit, timing and sound can be reviewed before any footage exists.
 Per-shot trim: optional promo/footage/trims.json {"shot1": 3.5, ...} = seconds into the clip to start from.
 
-usage: python make_trailer.py [--stills] [--no-video]
+usage: python make_trailer.py [--stills] [--no-video] [--footage DIR] [--out DIR] [--credits TEXT]
 """
 import argparse
 import json
@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parents[2]
 PROMO = ROOT / "promo"
 OUT = PROMO / "trailer" / "out"
 FOOT = PROMO / "footage"
+CREDITS_3D = "3D: Blender  ·  street: Kling AI  ·  cat model: Meshy AI  ·  car: som_natalino (CC0)"
 W, H, FPS, SR = 1920, 1080, 30, 48000
 BAR = 138                                   # letterbox bars for a 2.39:1 picture
 BOLD = "/usr/share/fonts/dejavu/DejaVuSans-Bold.ttf"
@@ -95,7 +96,7 @@ def make_audio(path):
     # duck under the voice (smoothed voice envelope)
     env = np.abs(vo).max(axis=1)
     k = int(0.25 * SR)
-    env = np.convolve(env, np.ones(k) / k, mode="same")
+    env = moving_average_same(env, k)
     env = np.clip(env / (env.max() + 1e-9) * 3, 0, 1)
     gain = 0.30 * (1 - 0.55 * env)
     fade_in = np.clip((t - 0.3) / 1.0, 0, 1)
@@ -123,6 +124,15 @@ def make_audio(path):
         mix *= 0.98 / peak
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", str(path)],
                    input=mix.astype(np.float32).tobytes(), check=True)
+
+
+def moving_average_same(x, k):
+    """np.convolve(x, np.ones(k) / k, mode="same") via a cumulative sum (the direct form is O(n*k), minutes long)."""
+    p = np.concatenate([np.zeros(k - 1), x.astype(np.float64), np.zeros(k - 1)])
+    cs = np.concatenate([[0.0], np.cumsum(p)])
+    full = cs[k:] - cs[:-k]
+    s = (k - 1) // 2
+    return (full[s:s + len(x)] / k).astype(np.float32)
 
 
 def read_audio_filtered(path, n):
@@ -248,6 +258,8 @@ def end_card(t):
     d.text((W / 2, 650), "Free on the Steam Workshop", font=F(BOLD, 44), fill=(220, 226, 240, A), anchor="mm")
     d.text((W / 2, 800), "100% AI-generated  ·  music: ACE-Step  ·  voices: Breeze TTS 2  ·  writing: Claude",
            font=F(REG, 28), fill=(130, 140, 160, A), anchor="mm")
+    d.text((W / 2, 845), CREDITS_3D,
+           font=F(REG, 24), fill=(115, 124, 142, A), anchor="mm")
     out = img.convert("RGBA")
     out.alpha_composite(layer.filter(ImageFilter.GaussianBlur(14)))
     out.alpha_composite(layer)
@@ -372,5 +384,11 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--stills", action="store_true", help="only write one still per shot")
     ap.add_argument("--no-video", action="store_true")
+    ap.add_argument("--footage", type=Path, help="footage folder (default promo/footage)")
+    ap.add_argument("--out", type=Path, help="output folder (default promo/trailer/out)")
+    ap.add_argument("--credits", help="replace the end card's 3D credits line")
     a = ap.parse_args()
+    FOOT = a.footage.resolve() if a.footage else FOOT
+    OUT = a.out.resolve() if a.out else OUT
+    CREDITS_3D = a.credits or CREDITS_3D
     render(stills_only=a.stills, video=not a.no_video)

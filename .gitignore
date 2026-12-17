@@ -44,3 +44,5 @@ promo/trailer/out/
 *.mp4
 *.mkv
 *.blend1
+promo/blender/assets/
+promo/kling/
