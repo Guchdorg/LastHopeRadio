@@ -22,7 +22,6 @@ local CAR_POLL_MS = 2000
 -- window part id -> weight in the openness score (0 sealed .. 1 fully open to the air)
 local CAR_WINDOWS = {Windshield = 0.35, WindshieldRear = 0.35, WindowFrontLeft = 0.15, WindowFrontRight = 0.15,
                      WindowMiddleLeft = 0.15, WindowMiddleRight = 0.15, WindowRearLeft = 0.15, WindowRearRight = 0.15}
-local TIER_SEALED_BELOW, TIER_MID_BELOW = 0.25, 0.6   -- score thresholds: "_car" / "_carmid" / "" (normal sound)
 local CAR_OUTSIDE_VOL = 0.45   -- stereo level when no local player is inside the car
 local CAR_RAMP_MS = 300
 local SIGNAL_HOLD_MS = 6000  -- keep the talk placeholder this long after our last doReceiveSignal
@@ -227,7 +226,6 @@ local function stopAllOn(rec, why)
     rec.clipId = nil
     rec.carF = nil
     rec.carPoll = nil
-    rec.tier = nil
     rec.carT = nil
     rec.zero = nil
     rec.wasPlaying = nil
@@ -373,12 +371,8 @@ local function pollCar(dd, rec, t)
     rec.carPoll = t
     local ok, score = pcall(carOpenness, dd)
     if not ok then score = 0 end
-    local tier = (score < TIER_SEALED_BELOW) and "_car" or ((score < TIER_MID_BELOW) and "_carmid" or "")
-    if rec.score ~= score or rec.wantTier ~= tier then
-        dlog(string.format("car windows score=%.2f tier=%s (playing tier=%s)", score, tier == "" and "open" or tier,
-             tostring(rec.tier == "" and "open" or rec.tier)))
-    end
-    rec.score, rec.wantTier = score, tier
+    if rec.score ~= score then dlog(string.format("car windows score=%.2f", score)) end
+    rec.score = score
 end
 
 local function startUnitOn(dd, rec, em, t, joining)
@@ -398,14 +392,9 @@ local function startUnitOn(dd, rec, em, t, joining)
         rec.lineIdx = idx
     end
     if not name then log("no sound for unit id=" .. tostring(cur.id) .. " seg=" .. tostring(cur.seg)); return end
-    -- vehicle stereos use the "_car" twin (same audio, steeper near-field rolloff, see pipeline/build_catalog.py).
-    -- Chosen per device, never switched mid-segment (that would restart the audio).
+    -- vehicle stereos play the normal sound; the window score only sets the volume heard outside the car.
     if rec.car == nil then rec.car = (flag(dd, "isVehicleDevice") == true) end
-    if rec.car then
-        pollCar(dd, rec, t)
-        rec.tier = rec.wantTier or "_car"   -- tier only changes here, at a segment/unit start
-        name = name .. rec.tier
-    end
+    if rec.car then pollCar(dd, rec, t) end
     rec.handle = playOn(em, name, deviceSquare(dd))
     rec.wasPlaying = nil
     dlog("start " .. name .. " handle=" .. tostring(rec.handle) .. " seq=" .. tostring(cur.seq) ..
