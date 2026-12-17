@@ -46,6 +46,20 @@ function C.sleepMode()
     return "automation"
 end
 
+-- TrueMusicShare (percent of song picks from the player's True Music packs; 0 = off) -> 0..1
+function C.trueMusicShare()
+    local v = tonumber(sv().TrueMusicShare)
+    if not v then return 0.30 end
+    return math.max(0, math.min(100, v)) / 100
+end
+
+-- TrueMusicVolume (percent): the gain on True Music songs, which are mastered louder than our clips -> 0.1..1
+function C.trueMusicGain()
+    local v = tonumber(sv().TrueMusicVolume)
+    if not v then return 0.40 end
+    return math.max(10, math.min(100, v)) / 100
+end
+
 -- SubtitleColor enum (1 White, 2 Amber) -> r,g,b 0..255 (AddDeviceText uses the int overload; SayRadio wants /255)
 function C.subtitleColor()
     local v = tonumber(sv().SubtitleColor) or 1

@@ -1,10 +1,12 @@
 -- Last Hope Radio station: runs in SP and on a dedicated server (never on an MP client).
 -- Registers the 100.4 channel, drives the scheduler, and tells clients what is "on air".
--- Audio itself plays on the clients (Lua can't seek, so songs air as consecutive ~30 s segments).
+-- Audio itself plays on the clients (Lua can't seek, so our songs air as consecutive ~30 s segments).
+-- Optional True Music songs (SRS_Music) are mixed in as whole-file songs: one unit as long as the file.
 require "LastHopeRadio/SRS_Config"
 require "LastHopeRadio/SRS_Catalog"
 require "LastHopeRadio/SRS_Scheduler"
 require "LastHopeRadio/SRS_Context"
+require "LastHopeRadio/SRS_Music"
 
 if isClient() then return end
 
@@ -70,11 +72,34 @@ local lastPoll, lastCheck = 0, 0
 local INIT_RETRY_MS = 10000
 local nextInit = 0   -- after a failed init, wait before retrying so an error cannot flood the log every tick
 
+-- What the station may air: SRS_Catalog as it is, or (only with True Music songs installed and a share above 0) a catalog
+-- with those songs added. They have no segments and no intros of their own, so the scheduler gives them the generic ones.
+-- Also counts the songs for the status line the players see once (S.ownN, S.tmN, S.tmPct).
+local function stationCatalog()
+    local own = 0
+    for _, c in pairs(SRS_Catalog.clips) do if c.kind == "song" then own = own + 1 end end
+    S.ownN = own
+    local share = C.trueMusicShare()
+    local clips = {}
+    for id, c in pairs(SRS_Catalog.clips) do clips[id] = c end
+    local n = SRS_Music.addSongs(clips)              -- looked for even at share 0, so the status can say they were found
+    if n == 0 then return SRS_Catalog end
+    S.tmN, S.tmPct = n, math.floor(share * 100 + 0.5)
+    if share <= 0 then
+        log("True Music: " .. n .. " songs found, mix off (share 0)")
+        return SRS_Catalog
+    end
+    local cat = setmetatable({ clips = clips, trueMusicShare = share, songMs = SRS_Music.lengthMs }, {__index = SRS_Catalog})
+    log("True Music mixed in: share " .. S.tmPct .. "%")
+    return cat
+end
+
 local function init()
     local ok, err = pcall(function()
         S.md = ModData.getOrCreate(C.MODULE)       -- persisted with the save
         S.md.sched = S.md.sched or {}
-        S.sched = SRS_Scheduler.new(SRS_Catalog, S.md.sched)
+        S.catalog = stationCatalog()
+        S.sched = SRS_Scheduler.new(S.catalog, S.md.sched)
     end)
     if not ok then log("ERROR init: " .. tostring(err)); return false end
     S.ready = true
@@ -89,7 +114,10 @@ function S.snapshot()
         local ch = DynamicRadio.cache[UUID]
         if ch then freq = ch:GetFrequency() end
     end)
+    local whole = S.unit.kind == "song" and S.clip and not S.clip.segments
     return {seq = S.seq, id = S.unit.id, kind = S.unit.kind, seg = S.seg, ms = S.segMs, freq = freq,
+            whole = whole or nil, title = whole and S.clip.tags and S.clip.tags.title or nil,
+            ownN = S.ownN, tmN = S.tmN, tmPct = S.tmPct,
             elapsedMs = math.max(0, C.now() - S.startClock)}
 end
 
@@ -118,7 +146,7 @@ local function pickNext()
         unit.ms = unit.ms or 60000
         return unit
     end
-    local clip = unit.id and SRS_Catalog.clips[unit.id]
+    local clip = unit.id and S.catalog.clips[unit.id]
     if not clip or clip.kind ~= unit.kind then
         log("ERROR unknown clip " .. tostring(unit.id))
         return silence(10000, "unknown clip")
@@ -128,11 +156,11 @@ end
 
 local function beginUnit()
     S.unit = pickNext()
-    S.clip = S.unit.id and SRS_Catalog.clips[S.unit.id] or nil
+    S.clip = S.unit.id and S.catalog.clips[S.unit.id] or nil
     S.seg = 0
     if S.unit.kind == "song" then
         S.seg = 1
-        S.segMs = S.clip.segments[1].ms
+        S.segMs = S.clip.segments and S.clip.segments[1].ms or S.unit.ms   -- True Music: the whole file
     elseif S.unit.kind == "dj" or S.unit.kind == "jingle" then
         S.segMs = S.clip.ms + (S.unit.padMs or 0)   -- padMs: short pause before the next DJ clip
     else
@@ -153,7 +181,7 @@ local function advance(t)
     -- carry the overshoot so segment boundaries do not drift; if we fell far behind (hitch) restart from now
     S.startClock = S.startClock + S.segMs
     if t - S.startClock > 2000 then S.startClock = t end
-    if S.unit.kind == "song" and S.seg < #S.clip.segments then
+    if S.unit.kind == "song" and S.clip.segments and S.seg < #S.clip.segments then
         S.seg = S.seg + 1
         S.segMs = S.clip.segments[S.seg].ms
     else
@@ -165,7 +193,7 @@ end
 -- debug: skip to the next scheduler unit
 function S.skip()
     if S.seq == 0 then return end
-    if S.unit.kind == "song" then S.seg = #S.clip.segments end
+    if S.unit.kind == "song" and S.clip.segments then S.seg = #S.clip.segments end
     advance(C.now())
 end
 

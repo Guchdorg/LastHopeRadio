@@ -5,6 +5,12 @@
 --
 --   local S = SRS_Scheduler.new(SRS_Catalog, state)
 --   local unit = S:next(ctx)   -- { id, kind = "song" | "dj" | "jingle" | "silence", ms, reason }
+--
+-- Optional True Music songs (see server/SRS_Music.lua): clips with tags.source == "truemusic" and no segments. They carry no
+-- other tags, so a rule whose tag is missing is skipped. The catalog may also give
+--   catalog.trueMusicShare  0..1: chance a song pick is drawn from the True Music pool (rolled only if that pool is non-empty)
+--   catalog.songMs(clip)    the length of a song that has no `ms` yet (called when it is first picked), or nil to drop it
+-- Without such clips nothing here changes: no extra random number is drawn and every pick is as before.
 
 SRS_Scheduler = {}
 SRS_Scheduler.__index = SRS_Scheduler
@@ -254,12 +260,15 @@ end
 
 -- Sorted index of the catalog: song list, DJ pools by category, intro/follower/event lookups, arc steps.
 local function buildIndex(catalog)
-    local idx = { songs = {}, jingles = {}, byCat = {}, forSong = {}, afterOf = {}, byEvent = {}, arcSteps = {}, share = nil }
+    local idx = { songs = {}, tmSongs = {}, tm = {}, jingles = {}, byCat = {}, forSong = {}, afterOf = {}, byEvent = {}, arcSteps = {}, share = nil }
     local arcSeen = {}
     for _, id in ipairs(sortedKeys(catalog.clips)) do
         local c = catalog.clips[id]
         local tags = c.tags or {}
-        if c.kind == "song" then
+        if c.kind == "song" and tags.source == "truemusic" then
+            idx.tmSongs[#idx.tmSongs + 1] = c
+            idx.tm[c.id] = true
+        elseif c.kind == "song" then
             idx.songs[#idx.songs + 1] = c
         elseif c.kind == "jingle" then
             idx.jingles[#idx.jingles + 1] = c
@@ -297,6 +306,7 @@ local function buildIndex(catalog)
         idx.arcSteps[arc] = steps
     end
     idx.share = catalog.genreShare or CFG.genreShare
+    idx.tmN = #idx.tmSongs      -- at build time: tells whether any True Music song exists at all
     return idx
 end
 
@@ -537,10 +547,22 @@ local SONG_LEVELS = {
     { 0.0, false, false, false, false },
 }
 
-local function pickSong(S, auto)
-    local st, v, songs = S.state, S.view, S.idx.songs
+-- The True Music pool is small and may be one artist: no relaxation may ever trade away "not the last song", and the
+-- artist rule goes before the no-repeat window.
+local TM_LEVELS = {
+    { 1.0, false, true, true, false },
+    { 1.0, false, false, true, false },
+    { 1.0, false, false, false, true },
+    { 0.5, false, false, false, true },
+    { 0.0, false, false, false, true },
+    { 0.0, false, false, false, false },
+}
+
+local function pickSong(S, auto, songs, levels)
+    local st, v = S.state, S.view
     local n = #songs
     if n == 0 then return nil end
+    local isTM = levels == TM_LEVELS
     local hist = st.songHist
     local fullWindow = math.floor(CFG.noRepeatFrac * n)
     local lastId = hist[#hist]
@@ -560,19 +582,27 @@ local function pickSong(S, auto)
     local lastE = st.lastEnergy
 
     local cands = {}
-    for _, lv in ipairs(SONG_LEVELS) do
+    for _, lv in ipairs(levels) do
         local recent = {}
         local win = math.floor(fullWindow * lv[1])
-        for i = math.max(1, #hist - win + 1), #hist do recent[hist[i]] = true end
+        if S.idx.tmN == 0 then
+            for i = math.max(1, #hist - win + 1), #hist do recent[hist[i]] = true end
+        else    -- the window counts only this pool's songs
+            local left = win
+            for i = #hist, 1, -1 do
+                if left <= 0 then break end
+                if (S.idx.tm[hist[i]] == true) == isTM then recent[hist[i]] = true; left = left - 1 end
+            end
+        end
         cands = {}
         for i = 1, n do
             local c = songs[i]
             local tags = c.tags or {}
             local ok = not (tags.source == "tape" and v.day < CFG.tapeMinDay)
             if ok and win > 0 and recent[c.id] then ok = false end
-            if ok and lv[2] and lastE and math.abs((tags.energy or 3) - lastE) > CFG.energyJump then ok = false end
+            if ok and lv[2] and lastE and tags.energy and math.abs(tags.energy - lastE) > CFG.energyJump then ok = false end
             if ok and lv[3] and runGenre and tags.genre == runGenre then ok = false end
-            if ok and lv[4] and artists[tags.artist] then ok = false end
+            if ok and lv[4] and tags.artist and artists[tags.artist] then ok = false end
             if ok and lv[5] and c.id == lastId then ok = false end
             if ok then cands[#cands + 1] = c end
         end
@@ -592,13 +622,18 @@ local function pickSong(S, auto)
         w = w * fitFactor(matchSet(tags.weather, v.weather), CFG.fit.weather)
         w = w * fitFactor(matchVal(tags.season, v.season), CFG.fit.season)
         w = w * fitFactor(matchVal(tags.phase, v.phase), CFG.fit.phase)
-        local e = tags.energy or 3
-        w = w * math.exp(-((e - target) ^ 2) / 2)
-        if lastE and math.abs(e - lastE) == CFG.energyJump then w = w * CFG.energyJumpPenalty end
-        local share = S.idx.share[tags.genre] or CFG.unknownGenreShare
-        local recentShare = share
-        if total > 0 then recentShare = (counts[tags.genre] or 0) / total end
-        w = w * clamp(math.sqrt(share / math.max(recentShare, 0.01)), CFG.genreClampLo, CFG.genreClampHi)
+        local e = tags.energy
+        if e == nil and not isTM then e = 3 end
+        if e then
+            w = w * math.exp(-((e - target) ^ 2) / 2)
+            if lastE and math.abs(e - lastE) == CFG.energyJump then w = w * CFG.energyJumpPenalty end
+        end
+        if not isTM then
+            local share = S.idx.share[tags.genre] or CFG.unknownGenreShare
+            local recentShare = share
+            if total > 0 then recentShare = (counts[tags.genre] or 0) / total end
+            w = w * clamp(math.sqrt(share / math.max(recentShare, 0.01)), CFG.genreClampLo, CFG.genreClampHi)
+        end
         w = w / (1 + CFG.noveltyK * (st.playCount[c.id] or 0))
         items[#items + 1] = { c = c, w = w }
     end
@@ -606,15 +641,35 @@ local function pickSong(S, auto)
     return it and it.c
 end
 
+-- The next song: from the True Music pool with probability catalog.trueMusicShare (the roll is only made when that pool has
+-- songs), else from our own; the other pool if the chosen one is empty.
 local function pushSong(S, auto, label)
-    local song = pickSong(S, auto)
     local q = S.state.queue
-    if not song then
-        q[#q + 1] = { kind = "silence", ms = CFG.silenceMs, reason = "no song available" }
-        return nil
+    local idx, songMs = S.idx, S.catalog.songMs
+    local song, ms
+    while true do
+        local first, second = idx.songs, idx.tmSongs
+        local share = tonumber(S.catalog.trueMusicShare) or 0
+        if #idx.tmSongs > 0 and share > 0 and rand(S) < share then first, second = idx.tmSongs, idx.songs end
+        if #idx.tmSongs > 0 and share > 0 then
+            song = pickSong(S, auto, first, first == idx.tmSongs and TM_LEVELS or SONG_LEVELS)
+            if not song and #second > 0 then
+                song = pickSong(S, auto, second, second == idx.tmSongs and TM_LEVELS or SONG_LEVELS)
+            end
+        else
+            song = pickSong(S, auto, idx.songs, SONG_LEVELS)
+        end
+        if not song then
+            q[#q + 1] = { kind = "silence", ms = CFG.silenceMs, reason = "no song available" }
+            return nil
+        end
+        ms = song.ms
+        if not ms and songMs then ms = songMs(song) end
+        if ms then break end
+        if idx.tm[song.id] then removeValue(idx.tmSongs, song) else removeValue(idx.songs, song) end   -- unusable file: forget it
     end
     local tags = song.tags or {}
-    q[#q + 1] = { id = song.id, kind = "song", ms = song.ms,
+    q[#q + 1] = { id = song.id, kind = "song", ms = ms,
                   reason = label .. " " .. tostring(tags.genre) .. " e" .. tostring(tags.energy) }
     return song
 end
@@ -1204,11 +1259,13 @@ local function commit(S, u)
     if u.kind == "song" then
         local c = S.catalog.clips[u.id]
         local tags = c.tags or {}
-        ringPush(st.songHist, u.id, math.max(1, math.floor(CFG.noRepeatFrac * #S.idx.songs)))
+        local cap = math.floor(CFG.noRepeatFrac * #S.idx.songs)
+        if S.idx.tmN > 0 then cap = cap + math.floor(CFG.noRepeatFrac * #S.idx.tmSongs) end
+        ringPush(st.songHist, u.id, math.max(1, cap))
         ringPush(st.artistHist, tags.artist, CFG.otherHistCap)
         ringPush(st.genreHist, tags.genre, CFG.genreHistCap)
         st.playCount[u.id] = (st.playCount[u.id] or 0) + 1
-        st.lastEnergy = tags.energy or 3
+        if S.idx.tm[u.id] then st.lastEnergy = nil else st.lastEnergy = tags.energy or 3 end
         if st.mode == "awake" then
             st.songsSinceBreak = st.songsSinceBreak + 1
         elseif st.mode == "asleep" then
@@ -1252,9 +1309,31 @@ end
 ---------------------------------------------------------------------------------------------------
 -- Public API
 ---------------------------------------------------------------------------------------------------
+-- A save can name clips that are gone (a removed True Music pack, an older version of the mod): forget them.
+local function dropUnknown(catalog, st)
+    for _, k in ipairs({ "songHist", "djHist", "jingleHist" }) do
+        local keep = {}
+        for _, id in ipairs(st[k]) do
+            if catalog.clips[id] then keep[#keep + 1] = id end
+        end
+        st[k] = keep
+    end
+    local queue, count = {}, {}
+    for _, u in ipairs(st.queue) do
+        if not u.id or catalog.clips[u.id] then queue[#queue + 1] = u end
+    end
+    for id, n in pairs(st.playCount) do
+        if catalog.clips[id] then count[id] = n end
+    end
+    st.queue, st.playCount = queue, count
+end
+
+SRS_Scheduler.sort = mergeSort
+
 function SRS_Scheduler.new(catalog, state)
     state = state or {}
     fillState(state)
+    dropUnknown(catalog, state)
     local S = setmetatable({ catalog = catalog, state = state, idx = buildIndex(catalog) }, SRS_Scheduler)
     return S
 end

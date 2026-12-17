@@ -19,6 +19,9 @@ local MAX_REARM_LOGS = 20
 local SYNC_RETRY_MS = 3000
 local JOIN_TOL = C.SEGMENT_JOIN_TOL_MS
 local CAR_POLL_MS = 2000
+local LATE_SONG_MIN_MS = 20000   -- tuning in mid-way through a whole-file song plays it only if at least this much of its slot is left
+local LATE_FADE_MS = 2500        -- such a song is cut off by the next unit, so it fades out over this long
+local NOTE_EVERY_MS = 6000       -- whole-file song: a note-only subtitle this often after the title
 -- window part id -> weight in the openness score (0 sealed .. 1 fully open to the air)
 local CAR_WINDOWS = {Windshield = 0.35, WindshieldRear = 0.35, WindowFrontLeft = 0.15, WindowFrontRight = 0.15,
                      WindowMiddleLeft = 0.15, WindowMiddleRight = 0.15, WindowRearLeft = 0.15, WindowRearRight = 0.15}
@@ -33,13 +36,13 @@ end
 P.freq = freq
 
 -- ---------------------------------------------------------------- station state
-local cur = nil   -- {seq, id, kind, seg, ms, freq, elapsed0, recv}
+local cur = nil   -- {seq, id, kind, seg, ms, freq, title, whole, elapsed0, recv}
 P.cur = nil
 
 function P.onNow(args)
     if not args or not args.seq then return end
     cur = {seq = args.seq, id = args.id, kind = args.kind or "silence", seg = args.seg or 0, ms = args.ms or 0,
-           freq = args.freq, elapsed0 = args.elapsedMs or 0, recv = C.now()}
+           freq = args.freq, title = args.title, whole = args.whole, ownN = args.ownN, tmN = args.tmN, tmPct = args.tmPct, elapsed0 = args.elapsedMs or 0, recv = C.now()}
     P.cur = cur
     dlog("now seq=" .. tostring(cur.seq) .. " kind=" .. cur.kind .. " id=" .. tostring(cur.id) ..
          " seg=" .. cur.seg .. " elapsed=" .. cur.elapsed0)
@@ -50,15 +53,26 @@ local function elapsed()
     return cur.elapsed0 + (C.now() - cur.recv)
 end
 
--- sound script name for the current unit
+-- sound script name and subtitle lines of the current unit. A whole-file song (True Music) is not in SRS_Catalog: the station
+-- sends its title, its id is its sound name, and its lines are the title, then a music note every few seconds.
 local function soundFor(u)
+    if u.kind == "song" and u.whole then
+        local lines = {{ms = 500, text = "[img=music] " .. tostring(u.title or "") .. " [img=music]"}}
+        for ms = 500 + NOTE_EVERY_MS, (u.ms or 0) - 3000, NOTE_EVERY_MS do lines[#lines + 1] = {ms = ms, text = "[img=music]"} end
+        return u.id, lines
+    end
     local clip = u.id and SRS_Catalog.clips[u.id]
     if not clip then return nil end
     if u.kind == "song" then
         local g = clip.segments and clip.segments[u.seg]
-        return g and g.sound
+        return g and g.sound, clip.lines
     end
-    return clip.sound
+    return clip.sound, clip.lines
+end
+
+-- a whole-file song whose sound this client does not have (a True Music pack the server has and we lack): treated as silence
+local function unplayable(u)
+    return u.kind == "song" and u.whole and not (GameSounds and GameSounds.isKnownSound(u.id))
 end
 
 -- song-relative start (ms) of segment `seg`
@@ -224,6 +238,8 @@ local function stopAllOn(rec, why)
     rec.waiting = false
     rec.lineIdx = nil
     rec.clipId = nil
+    rec.lines = nil
+    rec.late = nil
     rec.carF = nil
     rec.carPoll = nil
     rec.carT = nil
@@ -331,9 +347,8 @@ end
 
 -- Lines are song-relative (or clip-relative for DJ). Position = segment offset + time since OUR audio started.
 local function tickSubtitles(dd, rec, t)
-    if not rec.handle or rec.handle == 0 or not rec.clip or not rec.audioStart then return end
-    local lines = rec.clip.lines
-    if not lines then return end
+    if not rec.handle or rec.handle == 0 or not rec.lines or not rec.audioStart then return end
+    local lines = rec.lines
     local pos = rec.segOff + (t - rec.audioStart)
     local idx = rec.lineIdx or 1
     local due = nil
@@ -378,16 +393,16 @@ end
 local function startUnitOn(dd, rec, em, t, joining)
     stopHandle(rec, "handle")
     local clip = cur.id and SRS_Catalog.clips[cur.id]
-    local name = soundFor(cur)
-    rec.clip = clip
-    rec.segOff = clip and segOffset(clip, cur.seg) or 0
+    local name, lines = soundFor(cur)
+    rec.lines = lines
+    rec.segOff = (clip and not cur.whole) and segOffset(clip, cur.seg) or 0
     rec.audioStart = t
+    rec.late = joining and cur.whole and elapsed() > JOIN_TOL or nil
     local newClip = (rec.clipId ~= cur.id) or (cur.seg or 0) <= 1
     rec.clipId = cur.id
     if joining or newClip or not rec.lineIdx then
         -- skip lines whose time has already passed at join
         local idx = 1
-        local lines = clip and clip.lines
         while lines and lines[idx] and lines[idx].ms < rec.segOff do idx = idx + 1 end
         rec.lineIdx = idx
     end
@@ -414,6 +429,27 @@ local function playerInVehicleOf(dd)
     return inside
 end
 
+-- Lua cannot start a song in the middle. A radio tuned in mid-way through a whole-file song plays it from the top until the
+-- station moves on, unless little of the slot is left, or another radio already plays it (two copies out of step sound awful).
+-- Segmented songs (ours) never do this: they wait for the next segment.
+local function canJoinSong(rec)
+    if not cur.whole or cur.kind ~= "song" or (cur.ms or 0) - elapsed() < LATE_SONG_MIN_MS then return false end
+    for _, other in pairs(records) do
+        if other ~= rec and other.seq == cur.seq and other.handle and other.handle ~= 0 then return false end
+    end
+    return true
+end
+
+local statusShown = false
+
+-- "[Last Hope Radio: 1759 songs]", plus the True Music songs and their share when any are installed
+local function statusText()
+    local own = tostring(cur.ownN)
+    if not cur.tmN then return getText("UI_LastHopeRadio_Status", own) end
+    if (cur.tmPct or 0) <= 0 then return getText("UI_LastHopeRadio_StatusTMOff", own, tostring(cur.tmN)) end
+    return getText("UI_LastHopeRadio_StatusTM", own, tostring(cur.tmN), tostring(cur.tmPct))
+end
+
 local function stepDevice(dd, em)
     local rec = records[dd]
     if not rec then rec = {}; records[dd] = rec end
@@ -422,7 +458,7 @@ local function stepDevice(dd, em)
     rec.activeTick = true
     if not cur then return end
     local t = C.now()
-    local silent = (cur.kind == "silence")
+    local silent = (cur.kind == "silence") or unplayable(cur)
     local needPlay, joining = false, false
 
     if rec.seq == nil then
@@ -450,6 +486,10 @@ local function stepDevice(dd, em)
         end
     end
 
+    if rec.waiting and not silent and canJoinSong(rec) then
+        rec.waiting = false; needPlay = true; joining = true
+    end
+
     if silent or rec.waiting then
         -- let the real static play: no placeholders, nothing of ours
         stopHandle(rec, "handle")
@@ -463,7 +503,8 @@ local function stepDevice(dd, em)
             dropPlaceholders(rec)
             rec.sigT = nil
         end
-        rec.clip = nil
+        rec.lines = nil
+        rec.late = nil
         rec.clipId = nil
         return
     end
@@ -471,7 +512,14 @@ local function stepDevice(dd, em)
     local fresh = not rec.armed
     rec.armed = true
     pcall(keepPlaceholders, dd, rec, em, t, fresh)
-    if needPlay then startUnitOn(dd, rec, em, t, joining) end
+    if needPlay then
+        startUnitOn(dd, rec, em, t, joining)
+        -- once per session, the first time the station is heard: the song count, and the True Music mix if any
+        if cur.ownN and not statusShown then
+            statusShown = true
+            showLine(dd, statusText())
+        end
+    end
 
     if rec.handle and rec.handle ~= 0 then
         local playing = isPlaying(em, rec.handle) and true or false
@@ -480,6 +528,10 @@ local function stepDevice(dd, em)
             rec.wasPlaying = playing
         end
         local vol = dd:getDeviceVolume()
+        if cur.whole then
+            vol = vol * C.trueMusicGain()    -- True Music is mastered much louder than our clips
+            if rec.late then vol = vol * math.max(0, math.min(1, ((cur.ms or 0) - elapsed()) / LATE_FADE_MS)) end
+        end
         if rec.car then
             -- quieter when nobody is inside the car; ramp ~0.3 s so getting in/out does not click
             pollCar(dd, rec, t)
@@ -633,13 +685,26 @@ local function onTick()
     for dd, rec in pairs(records) do
         if not rec.activeTick and (rec.handle or rec.phStat or rec.phTalk or rec.seq) then stopAllOn(rec, "gone") end
     end
-    local ok, err = pcall(duckStep, p, t)
+end
+Events.OnTick.Add(onTick)
+
+-- True Music Radio sets the game's music volume itself on every tick. Registering the duck on OnGameStart puts it after
+-- TMR's tick, so ours holds. Harmless without TMR. (Registered once, however often a game is started.)
+local duckRegistered = false
+local function duckTick()
+    local p = getPlayer()
+    if not p then return end
+    local ok, err = pcall(duckStep, p, C.now())
     if not ok then
         duckRestore("error")
         if not duck.errLogged then duck.errLogged = true; log("duck error, music restored: " .. tostring(err)) end
     end
 end
-Events.OnTick.Add(onTick)
+Events.OnGameStart.Add(function()
+    if duckRegistered then return end
+    duckRegistered = true
+    Events.OnTick.Add(duckTick)
+end)
 
 Events.OnServerCommand.Add(function(module, command, args)
     if module == C.MODULE and command == "now" then P.onNow(args) end
@@ -672,6 +737,7 @@ function P.status()
     else
         log("no station state yet")
     end
+    log("songs: " .. tostring(cur and cur.ownN) .. " own; True Music: " .. (cur and cur.tmN and (cur.tmN .. " songs, share " .. tostring(cur.tmPct) .. "%") or "none found"))
     log("candidates=" .. #candidates .. " worldFound=" .. #worldFound)
     for _, dd in ipairs(candidates) do
         pcall(function()

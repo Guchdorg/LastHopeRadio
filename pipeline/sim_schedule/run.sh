@@ -24,11 +24,16 @@ luajit "$HERE/sim.lua" "$WORK/synth.lua" "$SEED" 30 full
 FULL=$?
 
 echo
+echo "### True Music mix (30 fake songs, share 30)"
+luajit "$HERE/tm_test.lua" "$WORK/synth.lua" test "$SEED" 30
+TM=$?
+
+echo
 echo "### Pilot catalog smoke test (2 game days)"
 "$PY" "$HERE/../build_catalog.py" --mod "$WORK/mod/42" > "$WORK/build.log" 2>&1 || { cat "$WORK/build.log"; exit 1; }
 luajit "$HERE/sim.lua" "$WORK/mod/42/media/lua/shared/LastHopeRadio/SRS_Catalog.lua" "$SEED" 2 smoke
 SMOKE=$?
 
 echo
-if [ "$FULL" -eq 0 ] && [ "$SMOKE" -eq 0 ]; then echo "RUN OK"; exit 0; fi
-echo "RUN FAILED (full=$FULL smoke=$SMOKE)"; exit 1
+if [ "$FULL" -eq 0 ] && [ "$TM" -eq 0 ] && [ "$SMOKE" -eq 0 ]; then echo "RUN OK"; exit 0; fi
+echo "RUN FAILED (full=$FULL truemusic=$TM smoke=$SMOKE)"; exit 1

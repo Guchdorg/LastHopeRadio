@@ -35,3 +35,13 @@ option LastHopeRadio.AddRadioPreset
     type = boolean, default = true, page = LastHopeRadio,
     translation = LastHopeRadio_AddRadioPreset,
 }
+option LastHopeRadio.TrueMusicShare
+{
+    type = integer, min = 0, max = 100, default = 30, page = LastHopeRadio,
+    translation = LastHopeRadio_TrueMusicShare,
+}
+option LastHopeRadio.TrueMusicVolume
+{
+    type = integer, min = 10, max = 100, default = 40, page = LastHopeRadio,
+    translation = LastHopeRadio_TrueMusicVolume,
+}
