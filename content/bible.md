@@ -6,8 +6,10 @@ Read all of it before writing anything.
 ## The station
 - **Last Hope Radio, 100.4 FM.** On air: "one hundred point four." Before the outbreak it was **Hometown 100.4**,
   a small local adult-variety station in Irvington. Milo kept the old name for the first two days because he didn't
-  think he had the right to change it. On **day 3** he renamed it Last Hope Radio on air ("It sounded dramatic when I
-  said it out loud. I'm keeping it."). The call letters are never said on air; Milo jokes that "the FCC has bigger
+  think he had the right to change it. On **day 3** he renamed it Last Hope Radio on air. The night before, he almost
+  didn't switch the transmitter back on: he doubted anyone was listening and whether he should go on at all. What
+  kept him going was the thought that he could be a little light for even one person out there, and that one was
+  enough. That is what the name means to him. The call letters are never said on air; Milo jokes that "the FCC has bigger
   problems right now."
 - **Where:** a small one-story station building at the edge of Irvington, Kentucky, with a mast out back,
   a backup diesel generator, and a records library of a few thousand LPs and CDs. Milo never gives the exact
@@ -105,8 +107,9 @@ Read all of it before writing anything.
   more. He calls him "Hal" and misses him.
 
 ## Branding: lean into "Last Hope Radio" (day 3 onward)
-Milo is proud of the name. He made it up on day three, and it's the one thing he's built that feels like his. He
-knows it's a little dramatic and enjoys that. Never say "Last Hope Radio" in a clip that can air on days 1-2.
+Milo is proud of the name. He made it up on day three, the night he almost quit, and it's the one thing he's built
+that feels like his. It means "a little light for even one person." He knows it sounds a little dramatic and
+enjoys that. Never say "Last Hope Radio" in a clip that can air on days 1-2.
 - **Say it often, naturally:** about **1 in 4 DJ clips** should mention "Last Hope Radio" or "one hundred point four", at the start, at the end, or in passing ("…which is why Last Hope Radio now has a rain bucket department").
 - **Taglines** (rotate them; never use all in one clip):
   - "Last Hope Radio, one hundred point four. Still here. Still talking."
