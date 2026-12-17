@@ -1,10 +1,4 @@
 <p align="center">
-  <img src="promo/art/cover_1024.png" alt="Last Hope Radio, 100.4 FM" width="520">
-</p>
-
-<h1 align="center">Last Hope Radio</h1>
-
-<p align="center">
   <b>A radio station for the end of the world.</b><br>
   A Project Zomboid (Build 42) mod. Tune any radio or car stereo to <b>100.4 FM</b>.
 </p>
