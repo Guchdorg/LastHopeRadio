@@ -4,7 +4,7 @@
 usage: build_catalog.py --mod <path>/42 [--content ROOT] [--build DIR] [--mod-name LastHopeRadio] [--allow-qc-flagged]
 Writes into <mod>:
   media/lua/shared/<mod-name>/SRS_Catalog.lua      (Lua 5.1 / Kahlua)
-  media/scripts/<mod-name>_sounds.txt              (sound definitions: volume 0.35, is3D, distanceMax 25; plus a <name>_car twin of each with a small distanceMin)
+  media/scripts/<mod-name>_sounds.txt              (sound definitions: volume 1.0, is3D, distanceMax 25; plus a <name>_car twin of each with a small distanceMin)
   media/sound/<mod-name>/<id>.ogg                  (audio; stale .ogg files there are removed)
 The writers (lua_str, lua_val, catalog_lua, sound_script) are plain functions so the real mod's build can import them.
 """
@@ -20,11 +20,11 @@ from srs_common import DEFAULT_BUILD, DEFAULT_CONTENT, SR, asciify, ffmpeg_encod
 from srs_formats import SONG_OGG_ARGS  # noqa: E402
 
 NOTE = "[img=music] %s [img=music]"
-VOLUME, DISTANCE_MAX = 0.42, 25
+VOLUME, DISTANCE_MAX = 1.0, 25   # was 0.42 (set for the louder spike clips); the rendered clips are ~-20 LUFS, peaks ~-7 dBFS
 # 3D rolloff is FMOD inverse (gain = min/d beyond distanceMin; the game default distanceMin is 10). Normal sounds keep 10
 # (stated explicitly now). Car-stereo variants ("<name>_car", same audio file) use a small min so the level drops off
 # fast near the car; max stays the same.
-DISTANCE_MIN, CAR_DISTANCE_MIN, CAR_SUFFIX = 10, 2.5, "_car"
+DISTANCE_MIN, CAR_DISTANCE_MIN, CAR_SUFFIX = 10, 3, "_car"   # whole numbers only: GameSoundScript parses distanceMin with parseInt
 MID_DISTANCE_MIN, MID_SUFFIX = 5, "_carmid"   # car with some open/broken windows
 # Music-note-only subtitle lines for stretches without lyrics (all ms)
 NOTE_ONLY = "[img=music]"

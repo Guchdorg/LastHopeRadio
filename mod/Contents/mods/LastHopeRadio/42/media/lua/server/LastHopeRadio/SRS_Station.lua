@@ -67,6 +67,8 @@ S.seg = 0           -- 1-based segment index (songs), 0 otherwise
 S.segMs = 0         -- duration of the current segment/unit
 S.startClock = 0    -- C.now() at which the current segment/unit started (carries overshoot, so no drift)
 local lastPoll, lastCheck = 0, 0
+local INIT_RETRY_MS = 10000
+local nextInit = 0   -- after a failed init, wait before retrying so an error cannot flood the log every tick
 
 local function init()
     local ok, err = pcall(function()
@@ -171,7 +173,8 @@ local function onTick()
     local t = C.now()
     if not S.ready then
         if not (getGameTime and getGameTime() and getClimateManager and getClimateManager()) then return end
-        if not init() then return end
+        if t < nextInit then return end
+        if not init() then nextInit = t + INIT_RETRY_MS; return end
     end
     if t - lastPoll >= 5000 then
         lastPoll = t

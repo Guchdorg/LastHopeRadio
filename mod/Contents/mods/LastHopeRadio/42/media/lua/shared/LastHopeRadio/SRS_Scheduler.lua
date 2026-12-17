@@ -143,11 +143,37 @@ end
 ---------------------------------------------------------------------------------------------------
 -- Small helpers
 ---------------------------------------------------------------------------------------------------
+-- Iterative bottom-up merge sort with `<`. Kahlua's table.sort is a recursive quicksort that overflows the
+-- coroutine stack on the full catalog (~6,000 keys), so large key lists must not go through it.
+local function mergeSort(a)
+    local n = #a
+    local src, dst = a, {}
+    local width = 1
+    while width < n do
+        local i = 1
+        while i <= n do
+            local mid = math.min(i + width, n + 1)
+            local hi = math.min(i + 2 * width, n + 1)
+            local l, r, k = i, mid, i
+            while l < mid and r < hi do
+                if src[r] < src[l] then dst[k] = src[r]; r = r + 1 else dst[k] = src[l]; l = l + 1 end
+                k = k + 1
+            end
+            while l < mid do dst[k] = src[l]; l = l + 1; k = k + 1 end
+            while r < hi do dst[k] = src[r]; r = r + 1; k = k + 1 end
+            i = i + 2 * width
+        end
+        src, dst = dst, src
+        width = width * 2
+    end
+    if src ~= a then for i = 1, n do a[i] = src[i] end end
+    return a
+end
+
 local function sortedKeys(t)
     local keys = {}
     for k in pairs(t) do keys[#keys + 1] = k end
-    table.sort(keys)
-    return keys
+    return mergeSort(keys)
 end
 
 local function ringPush(list, v, cap)
