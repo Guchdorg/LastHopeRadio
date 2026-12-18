@@ -181,7 +181,7 @@ end
 local function announce()
     S.seq = S.seq + 1
     if S.unit.kind == "song" and S.clip and not S.clip.segments then
-        log("TM air seq=" .. S.seq .. " id=" .. tostring(S.unit.id) .. " ms=" .. tostring(S.segMs) .. " file=" .. tostring(S.clip.file))
+        dlog("TM air seq=" .. S.seq .. " id=" .. tostring(S.unit.id) .. " ms=" .. tostring(S.segMs) .. " file=" .. tostring(S.clip.file))
     end
     local a = S.snapshot()
     dlog("seq=" .. S.seq .. " kind=" .. tostring(S.unit.kind) .. " id=" .. tostring(S.unit.id) ..
@@ -235,10 +235,13 @@ function S.info()
              talk = tonumber(C.opt("TalkAmount")) or 2, night = tonumber(C.opt("OvernightMode")) or 1 }
 end
 
--- debug: skip to the next scheduler unit
+-- Skip to the next scheduler unit (radio menu "Next", debug Shift+F9). The current segment/unit is treated as ending
+-- now: advance() starts the next one at startClock + segMs, so without this the next unit would be timed from where
+-- the skipped one would have ended (dead air for the rest of a skipped song).
 function S.skip()
     if S.seq == 0 then return end
     if S.unit.kind == "song" and S.clip.segments then S.seg = #S.clip.segments end
+    S.startClock = C.now() - S.segMs
     advance(C.now())
 end
 

@@ -35,6 +35,11 @@ option LastHopeRadio.AddRadioPreset
     type = boolean, default = true, page = LastHopeRadio,
     translation = LastHopeRadio_AddRadioPreset,
 }
+option LastHopeRadio.EaseBoredom
+{
+    type = boolean, default = true, page = LastHopeRadio,
+    translation = LastHopeRadio_EaseBoredom,
+}
 option LastHopeRadio.TrueMusicShare
 {
     type = integer, min = 0, max = 100, default = 30, page = LastHopeRadio,

@@ -3,6 +3,7 @@
 -- placeholder sounds exist.
 require "LastHopeRadio/SRS_Config"
 require "LastHopeRadio/SRS_Catalog"
+require "RadioCom/ISRadioInteractions"
 
 SRS_Player = SRS_Player or {}
 local P = SRS_Player
@@ -327,6 +328,25 @@ end
 -- ---------------------------------------------------------------- subtitles
 -- AddDeviceText resolves to the (String,int,int,int,...) overload: colours are 0..255. SayRadio takes 0..1 floats.
 local subFailLogged = false
+local listenFailLogged = false
+
+-- Listening eases boredom, like any vanilla broadcast: each line goes through the game's own radio-effect code with
+-- BOR-1 (ISRadioInteractions: players within 5 tiles of the radio, same floor, both inside or both outside; a handheld
+-- radio counts for the player carrying it; the game's own cooldown and "Boredom" halo note apply).
+local LISTEN_CODES = "BOR-1"
+local function listenEffects(dd, text)
+    if not C.easeBoredom() or not ISRadioInteractions then return end
+    local inst = ISRadioInteractions:getInstance()
+    if dd:isInventoryDevice() then
+        local p = nil
+        pcall(function() p = dd:getParent():getPlayer() end)
+        p = p or getPlayer()
+        if p and not p:isDead() then inst.checkPlayer(p, nil, LISTEN_CODES, -1, -1, -1, text) end
+    else
+        local sq = deviceSquare(dd)
+        if sq then inst.OnDeviceText(nil, LISTEN_CODES, sq:getX(), sq:getY(), sq:getZ(), text) end
+    end
+end
 
 local function showLine(dd, text)
     local r, g, b = C.subtitleColor()
@@ -344,6 +364,11 @@ local function showLine(dd, text)
     if not ok and not subFailLogged then
         subFailLogged = true
         log("subtitle show failed: " .. tostring(err))
+    end
+    local ok2, err2 = pcall(listenEffects, dd, text)
+    if not ok2 and not listenFailLogged then
+        listenFailLogged = true
+        log("listening effect failed: " .. tostring(err2))
     end
     dlog("subtitle (" .. (dd:isInventoryDevice() and "SayRadio" or "AddDeviceText") .. " ok=" .. tostring(ok) .. "): " .. text)
 end
@@ -415,10 +440,10 @@ local function startUnitOn(dd, rec, em, t, joining)
     if rec.car then pollCar(dd, rec, t) end
     rec.handle = playOn(em, name, deviceSquare(dd))
     rec.wasPlaying = nil
-    if cur.whole then   -- True Music: always logged while this is new
+    if cur.whole then   -- True Music: debug log
         local known = nil
         pcall(function() known = GameSounds.isKnownSound(name) end)
-        log("TM start " .. tostring(name) .. " handle=" .. tostring(rec.handle) .. " known=" .. tostring(known) ..
+        dlog("TM start " .. tostring(name) .. " handle=" .. tostring(rec.handle) .. " known=" .. tostring(known) ..
             " ms=" .. tostring(cur.ms) .. " elapsed=" .. tostring(elapsed()) .. (joining and " (join)" or "") ..
             " car=" .. tostring(rec.car) .. " devVol=" .. tostring(dd:getDeviceVolume()))
     end
@@ -474,7 +499,7 @@ local function stepDevice(dd, em)
     local silent = (cur.kind == "silence") or unplayable(cur)
     if cur.whole and rec.tmLoggedSeq ~= cur.seq then
         rec.tmLoggedSeq = cur.seq
-        log("TM unit seq=" .. tostring(cur.seq) .. " id=" .. tostring(cur.id) .. " unplayable=" .. tostring(unplayable(cur)) ..
+        dlog("TM unit seq=" .. tostring(cur.seq) .. " id=" .. tostring(cur.id) .. " unplayable=" .. tostring(unplayable(cur)) ..
             " recSeq=" .. tostring(rec.seq) .. " waiting=" .. tostring(rec.waiting) .. " elapsed=" .. tostring(elapsed()))
     end
     local needPlay, joining = false, false
@@ -540,7 +565,7 @@ local function stepDevice(dd, em)
     if rec.handle and rec.handle ~= 0 then
         local playing = isPlaying(em, rec.handle) and true or false
         if playing ~= rec.wasPlaying and cur.whole then
-            log("TM handle " .. tostring(rec.handle) .. " playing=" .. tostring(playing) .. " at elapsed=" .. tostring(elapsed()))
+            dlog("TM handle " .. tostring(rec.handle) .. " playing=" .. tostring(playing) .. " at elapsed=" .. tostring(elapsed()))
         end
         if playing ~= rec.wasPlaying then
             dlog("handle " .. tostring(rec.handle) .. " playing=" .. tostring(playing) .. " at elapsed=" .. tostring(elapsed()))

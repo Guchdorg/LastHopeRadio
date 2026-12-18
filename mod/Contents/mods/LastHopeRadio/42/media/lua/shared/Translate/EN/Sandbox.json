@@ -25,5 +25,7 @@
     "Sandbox_LastHopeRadio_TrueMusicVolume": "True Music volume (10-100)",
     "Sandbox_LastHopeRadio_TrueMusicVolume_tooltip": "Volume of True Music songs next to the station's own recordings, in percent. True Music songs are mastered louder, so they are turned down; raise this if they are too quiet.",
     "Sandbox_LastHopeRadio_Debug": "Debug logging and hotkeys",
-    "Sandbox_LastHopeRadio_Debug_tooltip": "Writes [LHR] lines to the console log and enables Shift+F7 (status) and Shift+F9 (skip)."
+    "Sandbox_LastHopeRadio_Debug_tooltip": "Writes [LHR] lines to the console log and enables Shift+F7 (status) and Shift+F9 (skip).",
+    "Sandbox_LastHopeRadio_EaseBoredom": "Listening eases boredom",
+    "Sandbox_LastHopeRadio_EaseBoredom_tooltip": "Like any radio or TV broadcast, listening to the station slowly lowers boredom for players near the radio (or carrying it)."
 }
