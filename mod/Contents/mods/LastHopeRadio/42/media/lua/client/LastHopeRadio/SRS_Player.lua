@@ -39,10 +39,13 @@ P.freq = freq
 local cur = nil   -- {seq, id, kind, seg, ms, freq, title, whole, elapsed0, recv}
 P.cur = nil
 
+local statusShown = false
+
 function P.onNow(args)
     if not args or not args.seq then return end
+    if cur and cur.tmPct ~= args.tmPct then statusShown = false end   -- the mix changed: say so again
     cur = {seq = args.seq, id = args.id, kind = args.kind or "silence", seg = args.seg or 0, ms = args.ms or 0,
-           freq = args.freq, title = args.title, whole = args.whole, ownN = args.ownN, tmN = args.tmN, tmPct = args.tmPct, elapsed0 = args.elapsedMs or 0, recv = C.now()}
+           freq = args.freq, title = args.title, whole = args.whole, ownN = args.ownN, tmN = args.tmN, tmPct = args.tmPct, tmChosen = args.tmChosen, elapsed0 = args.elapsedMs or 0, recv = C.now()}
     P.cur = cur
     dlog("now seq=" .. tostring(cur.seq) .. " kind=" .. cur.kind .. " id=" .. tostring(cur.id) ..
          " seg=" .. cur.seg .. " elapsed=" .. cur.elapsed0)
@@ -440,14 +443,17 @@ local function canJoinSong(rec)
     return true
 end
 
-local statusShown = false
-
--- "[Last Hope Radio: 1759 songs]", plus the True Music songs and their share when any are installed
+-- "[Last Hope Radio: 1759 songs]", plus the True Music songs and the mix (ours/theirs, e.g. 70/30%) when any are installed
 local function statusText()
     local own = tostring(cur.ownN)
-    if not cur.tmN then return getText("UI_LastHopeRadio_Status", own) end
+    if not cur.tmN then
+        local pct = cur.tmPct or 0
+        -- warn only about a mix someone picked from the menu; the sandbox default (30%) must not nag players without True Music
+        if pct > 0 and cur.tmChosen then return getText("UI_LastHopeRadio_StatusNoTM", own, tostring(100 - pct), tostring(pct)) end
+        return getText("UI_LastHopeRadio_Status", own)
+    end
     if (cur.tmPct or 0) <= 0 then return getText("UI_LastHopeRadio_StatusTMOff", own, tostring(cur.tmN)) end
-    return getText("UI_LastHopeRadio_StatusTM", own, tostring(cur.tmN), tostring(cur.tmPct))
+    return getText("UI_LastHopeRadio_StatusTM", own, tostring(cur.tmN), tostring(100 - cur.tmPct), tostring(cur.tmPct))
 end
 
 local function stepDevice(dd, em)
@@ -512,13 +518,11 @@ local function stepDevice(dd, em)
     local fresh = not rec.armed
     rec.armed = true
     pcall(keepPlaceholders, dd, rec, em, t, fresh)
-    if needPlay then
-        startUnitOn(dd, rec, em, t, joining)
-        -- once per session, the first time the station is heard: the song count, and the True Music mix if any
-        if cur.ownN and not statusShown then
-            statusShown = true
-            showLine(dd, statusText())
-        end
+    if needPlay then startUnitOn(dd, rec, em, t, joining) end
+    -- once per session, the first time the station is heard (and again after the mix changes): the song count and the mix
+    if cur.ownN and not statusShown and rec.handle and rec.handle ~= 0 then
+        statusShown = true
+        showLine(dd, statusText())
     end
 
     if rec.handle and rec.handle ~= 0 then

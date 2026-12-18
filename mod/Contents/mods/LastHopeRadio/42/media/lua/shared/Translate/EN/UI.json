@@ -1,5 +1,10 @@
 {
     "UI_LastHopeRadio_Status": "[Last Hope Radio: %1 songs]",
-    "UI_LastHopeRadio_StatusTM": "[Last Hope Radio: %1 songs + %2 True Music songs, mix %3%]",
-    "UI_LastHopeRadio_StatusTMOff": "[Last Hope Radio: %1 songs. %2 True Music songs found, mix off]"
+    "UI_LastHopeRadio_StatusTM": "[Last Hope Radio: %1 songs + %2 True Music songs, mix %3/%4%]",
+    "UI_LastHopeRadio_StatusTMOff": "[Last Hope Radio: %1 songs. %2 True Music songs found, mix off]",
+    "UI_LastHopeRadio_MixMenu": "Last Hope Radio mix",
+    "UI_LastHopeRadio_MixOwnOnly": "Station songs only",
+    "UI_LastHopeRadio_MixTMOnly": "True Music only",
+    "UI_LastHopeRadio_MixSplit": "%1/%2 (station / True Music)",
+    "UI_LastHopeRadio_StatusNoTM": "[Last Hope Radio: %1 songs. Mix set to %2/%3%, but no True Music songs were found: station songs only until they are]"
 }

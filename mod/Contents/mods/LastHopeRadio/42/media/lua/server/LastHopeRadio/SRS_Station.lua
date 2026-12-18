@@ -72,25 +72,32 @@ local lastPoll, lastCheck = 0, 0
 local INIT_RETRY_MS = 10000
 local nextInit = 0   -- after a failed init, wait before retrying so an error cannot flood the log every tick
 
--- What the station may air: SRS_Catalog as it is, or (only with True Music songs installed and a share above 0) a catalog
--- with those songs added. They have no segments and no intros of their own, so the scheduler gives them the generic ones.
--- Also counts the songs for the status line the players see once (S.ownN, S.tmN, S.tmPct).
+-- The True Music share in force: the one picked from a radio's right-click menu (kept in the save), unless the sandbox
+-- option has been changed since; then the sandbox option wins again.
+local function sandboxPct() return math.floor(C.trueMusicShare() * 100 + 0.5) end
+local function effectivePct()
+    local md = S.md or {}
+    S.tmChosen = (md.tmMix ~= nil and md.tmMixSandbox == sandboxPct()) or nil   -- picked from the menu, not the sandbox default
+    if S.tmChosen then return md.tmMix end
+    return sandboxPct()
+end
+
+-- What the station may air: SRS_Catalog as it is, or (with True Music songs installed) a catalog with those songs added.
+-- They have no segments and no intros of their own, so the scheduler gives them the generic ones. With the share at 0
+-- the scheduler never picks them (no random draw is made for them), so the mix can be changed while the game runs.
+-- Also counts the songs for the status line the players see (S.ownN, S.tmN, S.tmPct).
 local function stationCatalog()
     local own = 0
     for _, c in pairs(SRS_Catalog.clips) do if c.kind == "song" then own = own + 1 end end
     S.ownN = own
-    local share = C.trueMusicShare()
     local clips = {}
     for id, c in pairs(SRS_Catalog.clips) do clips[id] = c end
-    local n = SRS_Music.addSongs(clips)              -- looked for even at share 0, so the status can say they were found
+    local n = SRS_Music.addSongs(clips)
+    S.tmPct = effectivePct()          -- the chosen mix, kept even without True Music (then only our songs play)
     if n == 0 then return SRS_Catalog end
-    S.tmN, S.tmPct = n, math.floor(share * 100 + 0.5)
-    if share <= 0 then
-        log("True Music: " .. n .. " songs found, mix off (share 0)")
-        return SRS_Catalog
-    end
-    local cat = setmetatable({ clips = clips, trueMusicShare = share, songMs = SRS_Music.lengthMs }, {__index = SRS_Catalog})
-    log("True Music mixed in: share " .. S.tmPct .. "%")
+    S.tmN = n
+    local cat = setmetatable({ clips = clips, trueMusicShare = S.tmPct / 100, songMs = SRS_Music.lengthMs }, {__index = SRS_Catalog})
+    log("True Music: " .. n .. " songs, share " .. S.tmPct .. "%")
     return cat
 end
 
@@ -117,7 +124,7 @@ function S.snapshot()
     local whole = S.unit.kind == "song" and S.clip and not S.clip.segments
     return {seq = S.seq, id = S.unit.id, kind = S.unit.kind, seg = S.seg, ms = S.segMs, freq = freq,
             whole = whole or nil, title = whole and S.clip.tags and S.clip.tags.title or nil,
-            ownN = S.ownN, tmN = S.tmN, tmPct = S.tmPct,
+            ownN = S.ownN, tmN = S.tmN, tmPct = S.tmPct, tmChosen = S.tmChosen,
             elapsedMs = math.max(0, C.now() - S.startClock)}
 end
 
@@ -190,6 +197,17 @@ local function advance(t)
     announce()
 end
 
+-- Set the True Music share (percent) from a radio's right-click menu. Kept in the save; tells every player.
+function S.setMix(pct)
+    pct = math.floor(tonumber(pct) or -1)
+    if not S.ready or pct < 0 or pct > 100 then return end
+    S.md.tmMix, S.md.tmMixSandbox = pct, sandboxPct()
+    S.tmPct, S.tmChosen = pct, true
+    if S.tmN then S.catalog.trueMusicShare = pct / 100 end   -- without True Music songs: kept for when they are found
+    log("True Music share set to " .. pct .. "% from the radio menu")
+    if S.seq > 0 then broadcast(S.snapshot()) end
+end
+
 -- debug: skip to the next scheduler unit
 function S.skip()
     if S.seq == 0 then return end
@@ -230,6 +248,14 @@ Events.OnClientCommand.Add(function(module, command, player, args)
             pcall(sendServerCommand, player, C.MODULE, "now", snap)
         elseif SRS_Player and SRS_Player.onNow then
             SRS_Player.onNow(snap)
+        end
+    elseif command == "setMix" then
+        local ok, yes = true, true
+        if isServer() then ok, yes = pcall(function() return player:getRole():hasCapability(Capability.SandboxOptions) end) end
+        if ok and yes == true then
+            S.setMix(args and args.pct)
+        else
+            log("setMix refused for " .. tostring(player and player:getUsername()))
         end
     elseif command == "skip" and C.debug() then
         S.skip()
