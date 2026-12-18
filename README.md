@@ -72,6 +72,27 @@ Then he keeps going, one song at a time, for as long as there's someone listenin
 
 If you start on a later date, you tune in to a station already in progress.
 
+## New in version 1.1
+
+**Your True Music songs on the station (optional).** If you use True Music song packs, Last Hope Radio mixes those
+songs in with its own. Milo and Hal keep their reads, station IDs and stories, and introduce the True Music songs too.
+
+- **What you need:** [PZ True Music](https://steamcommunity.com/sharedfiles/filedetails/?id=3568540249) plus any True
+  Music song packs. Most packs declare a True Music base mod as a requirement and don't load without one.
+- **Without True Music**, nothing changes: the station plays its own songs.
+- **The mix** is 30% True Music by default: set it in the sandbox options or from the radio menu.
+- **True Music volume** has its own option (40% by default), since those songs are often mastered much louder.
+- **[True Music Radio](https://steamcommunity.com/sharedfiles/filedetails/?id=3631572046)**, if installed, supplies the
+  playlist, and its song blacklist applies here too (after a reload).
+- No True Music audio is included in or needed by this repository; the songs come from the packs you install.
+
+**A radio menu.** Right-click any radio and open **Last Hope Radio**, or right-click the radio icon
+on a car's dashboard: **Next**, **DJ talk**, **Overnight**, **True Music mix** and **Info** (song counts, the mix, and
+a scrollable list of the True Music mods found). Menu changes apply at once and stay with the save until the sandbox
+option changes. In multiplayer only admins can change them.
+
+**Listening eases boredom**, like the game's own broadcasts (sandbox option, on by default).
+
 ## Install
 
 **Steam Workshop** (recommended): subscribe to **Last Hope Radio**, enable it in the mod list, and find a radio.
@@ -91,6 +112,9 @@ Then tune any radio or car stereo to **100.4 FM**.
 | Overnight mode | What happens while Milo sleeps: automation tape, dead air, or a mix |
 | Subtitle colour | White or amber for the DJ's on-screen lines |
 | Duck game music | Fades the game's own soundtrack down while you can hear the station |
+| Listening eases boredom | Listening lowers boredom like vanilla broadcasts, for players near the radio or carrying it |
+| True Music share | How much of the music comes from installed True Music packs, 0-100 (default 30) |
+| True Music volume | Volume of True Music songs, 10-100 (default 40) |
 | Add radio preset | Adds a "Last Hope Radio" preset to every radio and car stereo you open (once; delete it and it stays gone) |
 | Debug | Logs what the station is doing and why |
 
@@ -161,6 +185,8 @@ Made by **Guchdorg**, with:
 - **Breeze TTS 2** by BreezeBlue for the voices of Milo Pratt and Hal Whitaker (designed voices, not clones of any real person)
 - **Claude** by Anthropic for the lyrics, DJ scripts, story and code
 - **Whisper / faster-whisper** for lyric checks and picking the best takes
+- **lilBubby** ([@BigDumbRobot](https://github.com/BigDumbRobot)) for the True Music support, adapted with his permission
+  from his add-on [TheRadio](https://github.com/BigDumbRobot/TheRadio) (MIT). Thank you!
 
 Full details are in [`NOTICE.md`](NOTICE.md) and in `CREDITS.txt` inside the mod.
 

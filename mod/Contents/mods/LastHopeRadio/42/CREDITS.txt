@@ -22,6 +22,9 @@ DJ VOICES (Milo Pratt, Hal Whitaker)
 
 CODE
   Written with AI (Claude, by Anthropic). License: MIT.
+  The True Music support is adapted, with his permission, from lilBubby's
+  add-on TheRadio (github.com/BigDumbRobot/TheRadio, MIT License).
+  Thank you, lilBubby!
 
 Every audio file also carries these credits in its own tags
 (ARTIST, COMMENT, LICENSE, GENERATOR, AI_GENERATED).
