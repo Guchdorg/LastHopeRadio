@@ -1,7 +1,8 @@
 -- Last Hope Radio: the songs of the player's True Music packs, mixed in with the station's own music (optional; nothing
 -- here is needed without True Music). Based on Last Hope Radio: True Music by lilBubby (MIT).
--- Runs where the station runs (SP and the server). Every True Music pack registers its songs in the global table
--- GlobalMusic (key = item type = sound name); True Music Radio plays from the same table.
+-- Runs where the station runs (SP and the server). Every True Music pack defines its songs as sounds in the "True Music"
+-- category (found here directly, so no other mod is required) and, with a True Music base mod, in the global table
+-- GlobalMusic (key = item type = sound name), which True Music Radio plays from.
 --   SRS_Music.addSongs(clips) -> count    adds one catalog clip per song to `clips` (tags.source = "truemusic", no segments)
 --   SRS_Music.lengthMs(clip)  -> ms | nil real length of a song, read from its .ogg once, then kept
 -- Everything is guarded: without GlobalMusic, True Music Radio or New Music nothing is added and nothing fails.
@@ -50,18 +51,46 @@ end
 ---------------------------------------------------------------------------------------------------
 -- The song list
 ---------------------------------------------------------------------------------------------------
--- Registered song keys, sorted. With True Music Radio installed its own playlist is used, so its sandbox options
--- (theme songs, holiday songs...) and its in-game blacklist apply here too.
+-- Sounds the game registered in a "True Music" category. Every pack's sound script puts its songs there, and the scripts load
+-- even when the pack's Lua fails (no True Music base mod), so this finds the songs without depending on any other mod.
+local function categorySounds()
+    local out = {}
+    local ok, err = pcall(function()
+        local cats = GameSounds.getCategories()
+        for i = 0, cats:size() - 1 do
+            local cat = tostring(cats:get(i))
+            if string.gsub(string.lower(cat), "[%s_%-]", "") == "truemusic" then
+                local sounds = GameSounds.getSoundsInCategory(cat)
+                for j = 0, sounds:size() - 1 do out[#out + 1] = sounds:get(j):getName() end
+            end
+        end
+    end)
+    if not ok then log("True Music sound category unavailable: " .. tostring(err)) end
+    return out
+end
+
+-- Song keys (= sound names), sorted. Sources, all optional:
+--   True Music Radio's playlist, if installed and not empty: its sandbox options (theme songs, holiday songs...) apply.
+--   Otherwise every sound in the "True Music" category, plus the GlobalMusic table of a True Music base mod.
+-- True Music Radio's saved blacklist applies either way.
 local function songKeys()
-    if type(GlobalMusic) ~= "table" then return {} end
     local keys = nil
     if TMRadioServer and TMRadioServer.CreatePlaylist then
         local ok, list = pcall(TMRadioServer.CreatePlaylist)
-        if ok and type(list) == "table" then keys = list else log("True Music Radio playlist error: " .. tostring(list)) end
+        if ok and type(list) == "table" and #list > 0 then keys = list
+        elseif not ok then log("True Music Radio playlist error: " .. tostring(list)) end
     end
     if not keys then
+        local seen = {}
         keys = {}
-        for k in pairs(GlobalMusic) do keys[#keys + 1] = k end
+        for _, k in ipairs(categorySounds()) do
+            if not seen[k] then seen[k] = true; keys[#keys + 1] = k end
+        end
+        if type(GlobalMusic) == "table" then
+            for k in pairs(GlobalMusic) do
+                if type(k) == "string" and not seen[k] then seen[k] = true; keys[#keys + 1] = k end
+            end
+        end
     end
     local banned = {}
     pcall(function()      -- the saved blacklist; True Music Radio itself only loads it once a client asks for it
@@ -76,19 +105,57 @@ local function songKeys()
     return SRS_Scheduler.sort(out)
 end
 
+-- "media/yourMusic/TCBoombox/Alice In Chains - Am I Inside (1992).ogg" -> "Alice In Chains - Am I Inside (1992)"
+local function nameFromFile(file)
+    local base = string.match(tostring(file or ""), "([^/\\]+)$")
+    if not base then return nil end
+    base = string.gsub(base, "%.[%w]+$", "")
+    return base ~= "" and base or nil
+end
+
 -- song key -> the display name of its item
-local function itemNames()
-    local names = {}
+local function itemNames(keySet)
+    local names, files = {}, {}
     local ok, err = pcall(function()
         local items = getScriptManager():getAllItems()
         for i = 0, items:size() - 1 do
             local it = items:get(i)
             local key = it:getName()
-            if GlobalMusic[key] then names[key] = it:getDisplayName() end
+            if keySet[key] then
+                names[key] = it:getDisplayName()
+                pcall(function() files[key] = it:getFileAbsPath() end)
+            end
         end
     end)
     if not ok then log("True Music song names unavailable: " .. tostring(err)) end
-    return names
+    return names, files
+end
+
+-- The enabled mods' folders, longest first, so a song item's script file tells which mod it came from (for the info window).
+local function modFolders()
+    local list = {}
+    pcall(function()
+        local ids = getActivatedMods()
+        for i = 0, ids:size() - 1 do
+            local id = ids:get(i)
+            local info = getModInfoByID(id)
+            if info then
+                local dir = string.gsub(tostring(info:getDir()), "\\", "/")
+                list[#list + 1] = { dir = dir, name = tostring(info:getName() or id) }
+            end
+        end
+    end)
+    table.sort(list, function(a, b) return #a.dir > #b.dir end)
+    return list
+end
+
+local function modOf(folders, path)
+    if not path then return nil end
+    path = string.gsub(tostring(path), "\\", "/")
+    for _, f in ipairs(folders) do
+        if string.sub(path, 1, #f.dir) == f.dir then return f.name end
+    end
+    return nil
 end
 
 -- Album tracks of packs made for New Music: NMTrackCatalog.entries[item] = { tracks = { { sound =, label = }, ... } }.
@@ -102,7 +169,7 @@ local function albumTracks()
         for _, item in ipairs(SRS_Scheduler.sort(items)) do
             for _, t in ipairs(NMTrackCatalog.entries[item].tracks or {}) do
                 if type(t.sound) == "string" then
-                    out[#out + 1] = { key = t.sound, name = t.label ~= t.sound and t.label or nil }
+                    out[#out + 1] = { key = t.sound, name = t.label ~= t.sound and t.label or nil, item = item }
                 end
             end
         end
@@ -120,10 +187,23 @@ end
 
 function M.addTrueMusic(clips)
     local songs, keys = {}, songKeys()
-    local names = #keys > 0 and itemNames() or {}
-    for _, key in ipairs(keys) do songs[#songs + 1] = { key = key, name = names[key] } end
-    for _, t in ipairs(albumTracks()) do songs[#songs + 1] = t end
+    local names, files = {}, {}
+    if #keys > 0 then
+        local keySet = {}
+        for _, k in ipairs(keys) do keySet[k] = true end
+        names, files = itemNames(keySet)
+    end
+    for _, key in ipairs(keys) do songs[#songs + 1] = { key = key, name = names[key], path = files[key] } end
+    for _, t in ipairs(albumTracks()) do
+        pcall(function()                      -- an album's item script tells its mod
+            local it = getScriptManager():getItem(t.item)
+            if it then t.path = it:getFileAbsPath() end
+        end)
+        songs[#songs + 1] = t
+    end
+    M.perMod = {}                             -- mod name -> songs added (for the info window)
     if #songs == 0 then return 0 end
+    local folders = modFolders()
     local seenFile, seenName = {}, {}
     local n, noSound, copies, own = 0, 0, 0, 0
     for _, song in ipairs(songs) do
@@ -140,7 +220,7 @@ function M.addTrueMusic(clips)
         elseif not file or file == "" then
             noSound = noSound + 1
         else
-            local title = (name and name ~= "") and cleanName(name) or nameFromKey(key)
+            local title = (name and name ~= "") and cleanName(name) or nameFromFile(file) or nameFromKey(key)
             local same = string.gsub(string.lower(title), "[%s%p]", "")
             if same == "" then same = key end
             local lfile = string.lower(file)
@@ -152,6 +232,8 @@ function M.addTrueMusic(clips)
                 clips[key] = { id = key, kind = "song", file = file,
                                tags = { title = title, artist = artist and string.lower(artist) or nil, source = "truemusic" } }
                 n = n + 1
+                local mod = modOf(folders, song.path) or "?"
+                M.perMod[mod] = (M.perMod[mod] or 0) + 1
             end
         end
     end

@@ -105,6 +105,8 @@ local function init()
     local ok, err = pcall(function()
         S.md = ModData.getOrCreate(C.MODULE)       -- persisted with the save
         S.md.sched = S.md.sched or {}
+        S.md.opts = S.md.opts or {}
+        C.overrides = S.md.opts                    -- talk amount / overnight chosen from the radio menu
         S.catalog = stationCatalog()
         S.sched = SRS_Scheduler.new(S.catalog, S.md.sched)
     end)
@@ -125,6 +127,7 @@ function S.snapshot()
     return {seq = S.seq, id = S.unit.id, kind = S.unit.kind, seg = S.seg, ms = S.segMs, freq = freq,
             whole = whole or nil, title = whole and S.clip.tags and S.clip.tags.title or nil,
             ownN = S.ownN, tmN = S.tmN, tmPct = S.tmPct, tmChosen = S.tmChosen,
+            talk = tonumber(C.opt("TalkAmount")) or 2, night = tonumber(C.opt("OvernightMode")) or 1,
             elapsedMs = math.max(0, C.now() - S.startClock)}
 end
 
@@ -177,6 +180,9 @@ end
 
 local function announce()
     S.seq = S.seq + 1
+    if S.unit.kind == "song" and S.clip and not S.clip.segments then
+        log("TM air seq=" .. S.seq .. " id=" .. tostring(S.unit.id) .. " ms=" .. tostring(S.segMs) .. " file=" .. tostring(S.clip.file))
+    end
     local a = S.snapshot()
     dlog("seq=" .. S.seq .. " kind=" .. tostring(S.unit.kind) .. " id=" .. tostring(S.unit.id) ..
          " seg=" .. S.seg .. (S.clip and S.clip.segments and ("/" .. #S.clip.segments) or "") ..
@@ -206,6 +212,27 @@ function S.setMix(pct)
     if S.tmN then S.catalog.trueMusicShare = pct / 100 end   -- without True Music songs: kept for when they are found
     log("True Music share set to " .. pct .. "% from the radio menu")
     if S.seq > 0 then broadcast(S.snapshot()) end
+end
+
+-- Set an enum option from a radio's right-click menu (TalkAmount or OvernightMode, 1..3). Kept in the save; tells every
+-- player. The scheduler reads it from the next thing it plans.
+local MENU_OPTS = { TalkAmount = 3, OvernightMode = 3 }
+function S.setOption(name, v)
+    v = math.floor(tonumber(v) or 0)
+    if not S.ready or not MENU_OPTS[name] or v < 1 or v > MENU_OPTS[name] then return end
+    S.md.opts[name] = { v = v, sb = C.sv()[name] }
+    C.overrides = S.md.opts
+    log(name .. " set to " .. v .. " from the radio menu")
+    if S.seq > 0 then broadcast(S.snapshot()) end
+end
+
+-- What the info window shows: song counts per mod, the mix and the DJ options.
+function S.info()
+    local mods = {}
+    for name, n in pairs((S.tmN and SRS_Music.perMod) or {}) do mods[#mods + 1] = { name = name, n = n } end
+    table.sort(mods, function(a, b) if a.n ~= b.n then return a.n > b.n end return a.name < b.name end)
+    return { freq = C.frequency(), ownN = S.ownN, tmN = S.tmN, tmPct = S.tmPct, tmChosen = S.tmChosen, mods = mods,
+             talk = tonumber(C.opt("TalkAmount")) or 2, night = tonumber(C.opt("OvernightMode")) or 1 }
 end
 
 -- debug: skip to the next scheduler unit
@@ -249,13 +276,21 @@ Events.OnClientCommand.Add(function(module, command, player, args)
         elseif SRS_Player and SRS_Player.onNow then
             SRS_Player.onNow(snap)
         end
-    elseif command == "setMix" then
+    elseif command == "info" then                 -- anyone may look
+        if S.ready then pcall(sendServerCommand, player, C.MODULE, "info", S.info()) end
+    elseif command == "setMix" or command == "setOption" or command == "next" then
+        -- radio menu: in multiplayer only players allowed to change sandbox options
         local ok, yes = true, true
         if isServer() then ok, yes = pcall(function() return player:getRole():hasCapability(Capability.SandboxOptions) end) end
-        if ok and yes == true then
+        if not (ok and yes == true) then
+            log(command .. " refused for " .. tostring(player and player:getUsername()))
+        elseif command == "setMix" then
             S.setMix(args and args.pct)
+        elseif command == "setOption" then
+            S.setOption(args and args.name, args and args.v)
         else
-            log("setMix refused for " .. tostring(player and player:getUsername()))
+            log("next: skipped " .. tostring(S.unit and S.unit.id) .. " from the radio menu")
+            S.skip()
         end
     elseif command == "skip" and C.debug() then
         S.skip()

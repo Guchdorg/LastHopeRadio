@@ -17,6 +17,18 @@ local function sv()
 end
 C.sv = sv
 
+-- Choices made from a radio's right-click menu (server side; set by SRS_Station from the save's ModData):
+-- C.overrides[name] = { v = value, sb = the sandbox value when it was chosen }. One wins over the sandbox option until the
+-- sandbox option itself is changed.
+C.overrides = C.overrides or {}
+local function opt(name)
+    local s = sv()[name]
+    local o = C.overrides[name]
+    if o and o.sb == s then return o.v end
+    return s
+end
+C.opt = opt
+
 function C.debug()
     return sv().Debug == true
 end
@@ -34,14 +46,14 @@ end
 
 -- TalkAmount enum (1 Less, 2 Normal, 3 More) -> multiplier
 function C.talk()
-    local v = tonumber(sv().TalkAmount) or 2
+    local v = tonumber(opt("TalkAmount")) or 2
     if v == 1 then return 0.6 elseif v == 3 then return 1.5 end
     return 1.0
 end
 
 -- OvernightMode enum (1 Automation, 2 Dead air, 3 Mix) -> scheduler string
 function C.sleepMode()
-    local v = tonumber(sv().OvernightMode) or 1
+    local v = tonumber(opt("OvernightMode")) or 1
     if v == 2 then return "deadair" elseif v == 3 then return "mix" end
     return "automation"
 end

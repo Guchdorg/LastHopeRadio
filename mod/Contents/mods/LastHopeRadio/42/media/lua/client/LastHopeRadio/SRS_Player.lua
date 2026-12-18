@@ -45,7 +45,7 @@ function P.onNow(args)
     if not args or not args.seq then return end
     if cur and cur.tmPct ~= args.tmPct then statusShown = false end   -- the mix changed: say so again
     cur = {seq = args.seq, id = args.id, kind = args.kind or "silence", seg = args.seg or 0, ms = args.ms or 0,
-           freq = args.freq, title = args.title, whole = args.whole, ownN = args.ownN, tmN = args.tmN, tmPct = args.tmPct, tmChosen = args.tmChosen, elapsed0 = args.elapsedMs or 0, recv = C.now()}
+           freq = args.freq, title = args.title, whole = args.whole, ownN = args.ownN, tmN = args.tmN, tmPct = args.tmPct, tmChosen = args.tmChosen, talk = args.talk, night = args.night, elapsed0 = args.elapsedMs or 0, recv = C.now()}
     P.cur = cur
     dlog("now seq=" .. tostring(cur.seq) .. " kind=" .. cur.kind .. " id=" .. tostring(cur.id) ..
          " seg=" .. cur.seg .. " elapsed=" .. cur.elapsed0)
@@ -415,6 +415,13 @@ local function startUnitOn(dd, rec, em, t, joining)
     if rec.car then pollCar(dd, rec, t) end
     rec.handle = playOn(em, name, deviceSquare(dd))
     rec.wasPlaying = nil
+    if cur.whole then   -- True Music: always logged while this is new
+        local known = nil
+        pcall(function() known = GameSounds.isKnownSound(name) end)
+        log("TM start " .. tostring(name) .. " handle=" .. tostring(rec.handle) .. " known=" .. tostring(known) ..
+            " ms=" .. tostring(cur.ms) .. " elapsed=" .. tostring(elapsed()) .. (joining and " (join)" or "") ..
+            " car=" .. tostring(rec.car) .. " devVol=" .. tostring(dd:getDeviceVolume()))
+    end
     dlog("start " .. name .. " handle=" .. tostring(rec.handle) .. " seq=" .. tostring(cur.seq) ..
          (joining and " (join)" or ""))
 end
@@ -465,6 +472,11 @@ local function stepDevice(dd, em)
     if not cur then return end
     local t = C.now()
     local silent = (cur.kind == "silence") or unplayable(cur)
+    if cur.whole and rec.tmLoggedSeq ~= cur.seq then
+        rec.tmLoggedSeq = cur.seq
+        log("TM unit seq=" .. tostring(cur.seq) .. " id=" .. tostring(cur.id) .. " unplayable=" .. tostring(unplayable(cur)) ..
+            " recSeq=" .. tostring(rec.seq) .. " waiting=" .. tostring(rec.waiting) .. " elapsed=" .. tostring(elapsed()))
+    end
     local needPlay, joining = false, false
 
     if rec.seq == nil then
@@ -527,6 +539,9 @@ local function stepDevice(dd, em)
 
     if rec.handle and rec.handle ~= 0 then
         local playing = isPlaying(em, rec.handle) and true or false
+        if playing ~= rec.wasPlaying and cur.whole then
+            log("TM handle " .. tostring(rec.handle) .. " playing=" .. tostring(playing) .. " at elapsed=" .. tostring(elapsed()))
+        end
         if playing ~= rec.wasPlaying then
             dlog("handle " .. tostring(rec.handle) .. " playing=" .. tostring(playing) .. " at elapsed=" .. tostring(elapsed()))
             rec.wasPlaying = playing
