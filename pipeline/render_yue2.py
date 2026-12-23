@@ -189,9 +189,12 @@ def finish(song, files, gen_s):
     sid, d = song["id"], OUT / "songs" / song["id"]
     d.mkdir(parents=True, exist_ok=True)
     shutil.move(files["save_final"], d / "render.flac")
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(files["save_step1"]), "-c:a", "libvorbis", "-q:a", "6",
-                    str(d / "step1.ogg")], check=True)
-    files["save_step1"].unlink()
+    if files["save_step1"].suffix == ".ogg":        # from a rented pod, already encoded
+        shutil.move(files["save_step1"], d / "step1.ogg")
+    else:
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(files["save_step1"]), "-c:a", "libvorbis", "-q:a", "6",
+                        str(d / "step1.ogg")], check=True)
+        files["save_step1"].unlink()
     meta = render_song.process(song["path"], d, d / "render.flac", {"seed": song["seed"]}, True)
     write_json(d / "meta.json", meta)
     old = json.loads((OLD / sid / "meta.json").read_text())
