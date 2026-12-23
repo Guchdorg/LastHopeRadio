@@ -181,6 +181,7 @@ def lufs(path):
 
 
 def finish(song, files, gen_s):
+    import radio_variants
     import render_song
     if render_song._whisper is None:      # on the CPU: next to the renderer it runs out of GPU memory
         from faster_whisper import WhisperModel
@@ -198,12 +199,13 @@ def finish(song, files, gen_s):
     def side(m, **paths):
         return {"seconds": m["ms"] / 1000, "lyric_score": m.get("lyric_score"), "flags": m["qc"]["flags"],
                 "lufs": {k: lufs(p) for k, p in paths.items()}}
-    write_json(d / "info.json", {
+    info = {
         "id": sid, "title": song["title"], "artist": song["artist"], "genre": song["genre"], "style": song["caption"],
         "bpm": song["bpm"], "key": song["key"], "seed": song["seed"], "lyrics": song["lyrics"],
         "done_at": time.time(), "render_s": round(gen_s, 1),
         "old": side(old, full=OLD / sid / "render.flac", radio=OLD / sid / "final.flac"),
-        "new": side(meta, full=d / "render.flac", radio=d / "final.flac", step1=d / "step1.ogg")})
+        "new": side(meta, full=d / "render.flac", radio=d / "final.flac", step1=d / "step1.ogg")}
+    write_json(d / "info.json", radio_variants.add_to(d, info))
     print(f"{sid}: {gen_s:.0f}s to render, {meta['ms'] / 1000:.0f}s long (was {old['ms'] / 1000:.0f}s), "
           f"lyrics {meta['lyric_score']} (was {old.get('lyric_score')}) {meta['qc']['flags']}", flush=True)
 

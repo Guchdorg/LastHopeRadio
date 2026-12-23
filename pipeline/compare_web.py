@@ -19,10 +19,12 @@ from urllib.parse import parse_qs, urlsplit
 
 ID_PAT = r"s\d{4}_[a-z0-9_]+"
 ID_RE = re.compile(ID_PAT)
-AUDIO_RE = re.compile(r"/audio/(old|new)/(full|radio|step1)/(" + ID_PAT + r")")
+AUDIO_RE = re.compile(r"/audio/(old|new)/(full|radio|step1|clean|light|classic)/(" + ID_PAT + r")")
 AUDIO = {("old", "full"): ("build/songs", "render.flac"), ("old", "radio"): ("build/songs", "final.flac"),
          ("new", "full"): ("build/yue2/songs", "render.flac"), ("new", "radio"): ("build/yue2/songs", "final.flac"),
          ("new", "step1"): ("build/yue2/songs", "step1.ogg")}
+AUDIO.update({(side, v): ("build/yue2/songs", f"{side}_{v}.ogg")      # radio_variants.py, no sine effect
+              for side in ("old", "new") for v in ("clean", "light", "classic")})
 VOTES = ("old", "new", "same")
 STALE_S = 60
 OVERLAP_S = 10          # the songs cursor is handed back this far in the past; the page dedupes by id
@@ -278,7 +280,7 @@ input[type=range],input[type=checkbox]{accent-color:var(--accent)}
 .spread{justify-content:space-between}
 .tally b{color:var(--amber)}
 .controls label{display:flex;gap:6px;align-items:center;font:14px system-ui,sans-serif;min-height:36px}
-.seg{display:flex}.seg button{border-radius:0}.seg button:first-child{border-radius:6px 0 0 6px}.seg button:last-child{border-radius:0 6px 6px 0}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
 input[type=search]{flex:1 1 180px}
 ul{list-style:none;margin:0;padding:0}
 .style{margin:4px 0 10px;overflow-wrap:anywhere}
@@ -311,8 +313,14 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Georgia,serif;marg
   <div class="line">
     <div class="seg" role="group" aria-label="Sound version">
       <button type="button" id="v-full" aria-pressed="true">Full quality</button>
-      <button type="button" id="v-radio" aria-pressed="false">As heard in game</button>
+      <button type="button" id="v-radio" aria-pressed="false">In game today (sine)</button>
+      <button type="button" id="v-clean" aria-pressed="false">Clean</button>
+      <button type="button" id="v-light" aria-pressed="false">Light radio</button>
+      <button type="button" id="v-classic" aria-pressed="false">Classic radio</button>
     </div>
+  </div>
+  <div class="dim" id="about" style="margin:8px 0"></div>
+  <div class="line">
     <label><input type="checkbox" id="match" checked> Match loudness</label>
     <label><input type="checkbox" id="unjudged"> Not judged yet</label>
   </div>
@@ -320,7 +328,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Georgia,serif;marg
     <label>Genre <select id="genre"><option value="">All genres</option></select></label>
     <input type="search" id="search" placeholder="Search title, artist, style, lyrics" aria-label="Search">
   </div>
-  <div class="dim" id="keys" style="margin-top:8px">Keys: space play or pause, A Current, B New (same position), left and right arrows seek 5 seconds.</div>
+  <div class="dim" id="keys" style="margin-top:8px">Keys: space play or pause, A Current, B New (same position), left and right arrows seek 5 seconds, 1 to 5 switch the sound version.</div>
 </section>
 <div class="dim" id="count" style="margin:0 2px 8px"></div>
 <ul id="list"></ul>
@@ -359,9 +367,16 @@ function clock(s) {
   return h ? h + ":" + String(m).padStart(2, "0") + ":" + ss : m + ":" + ss;
 }
 
+const VERSIONS = {
+  full: "The original stereo render, before any radio processing.",
+  radio: "What the mod plays now: 16 sine waves, nothing above 3.5 kHz.",
+  clean: "No sine effect and no radio filter. Mono, as the game would play it.",
+  light: "No sine effect. Gentle radio filter that keeps highs up to about 7.5 kHz.",
+  classic: "Today's radio effect without the sine step. Highs up to about 5.5 kHz."
+};
 /* ---- sound ---------------------------------------------------------------------------------------------- */
 const cardOf = side => side === "old" ? "old" : "new";
-const available = (s, side) => !(side === "old" && version === "full" && s.old_full === false);
+const available = (s, side) => !(side === "old" && version !== "radio" && s.old_full === false);
 const url = (id, side) => "/audio/" + (side === "step1" ? "new/step1" : side + "/" + version) + "/" + id;
 function infoSeconds(s, side) {          // step 1 has no length of its own in info.json: same song as New
   const v = ((side === "old" ? s.old : s.new) || {}).seconds;
@@ -446,8 +461,8 @@ function setVersion(v) {
   if (v === version) return;
   const at = cur ? position() : 0, playing = cur && !audio.paused;
   version = v;
-  $("v-full").setAttribute("aria-pressed", v === "full");
-  $("v-radio").setAttribute("aria-pressed", v === "radio");
+  for (const k in VERSIONS) $("v-" + k).setAttribute("aria-pressed", k === v);
+  setText($("about"), VERSIONS[v]);
   if (cur) {
     if (!available(songs.get(cur.id), cur.side)) unload();
     else if (cur.side !== "step1") load(cur.id, cur.side, at, playing);
@@ -527,7 +542,7 @@ function paintRow(id) {
     const flags = Array.isArray(data.flags) ? data.flags : [];
     setText(c.flags, flags.length ? "QC flags: " + flags.join(", ") : "No QC flags");
     let note = !ok ? "original render not kept" : "";
-    if (active && cur.side === "step1") note = "Playing step 1, before YuE2. It has no in-game version.";
+    if (active && cur.side === "step1") note = "Playing step 1, before YuE2. The sound version does not apply to it.";
     if (active && audioError) note = audioError;
     setText(c.note, note);
   }
@@ -724,8 +739,8 @@ $("pause").addEventListener("click", async () => {
   catch (e) { setText($("problem"), "Could not change pause."); }
   pauseBusy = false; header();
 });
-$("v-full").addEventListener("click", () => setVersion("full"));
-$("v-radio").addEventListener("click", () => setVersion("radio"));
+for (const k in VERSIONS) $("v-" + k).addEventListener("click", () => setVersion(k));
+setText($("about"), VERSIONS[version]);
 $("match").addEventListener("change", setVolume);
 function refilter() { sticky.clear(); limit = PAGE_SIZE; render(); }
 $("genre").addEventListener("change", refilter);
@@ -751,6 +766,8 @@ document.addEventListener("keydown", e => {
     else choose(id, available(songs.get(id), "old") ? "old" : "new", true);
   } else if (key === "a" || key === "b") {
     if (id) choose(id, key === "a" ? "old" : "new", false);
+  } else if (key >= "1" && key <= "5") {
+    setVersion(Object.keys(VERSIONS)[key - 1]);
   } else if ((key === "arrowleft" || key === "arrowright") && cur) {
     e.preventDefault();
     seekTo(position() + (key === "arrowleft" ? -5 : 5));
