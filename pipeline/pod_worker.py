@@ -44,10 +44,15 @@ def finish(job, files, gen_s):
 
 def main():
     (Y.OUT / "songs").mkdir(parents=True, exist_ok=True)
-    jobs = [j for j in json.loads((ROOT / "jobs.json").read_text()) if not (DONE / j["id"] / "job.json").exists()]
-    comfy, in_a_row, futures = None, 0, []
+    comfy, in_a_row, futures, tried = None, 0, [], set()
     with ThreadPoolExecutor(1) as post:
-        for job in jobs:
+        while True:
+            # read again for every song: runpod_render.py replaces jobs.json when pods are added
+            job = next((j for j in json.loads((ROOT / "jobs.json").read_text())
+                        if j["id"] not in tried and not (DONE / j["id"] / "job.json").exists()), None)
+            if job is None:
+                break
+            tried.add(job["id"])
             if in_a_row >= Y.MAX_FAILS_IN_A_ROW:
                 print("too many failures in a row, giving up", flush=True)
                 break

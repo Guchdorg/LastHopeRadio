@@ -3,6 +3,7 @@
 
   runpod_render.py check                                   key, credit, GPU prices and stock (free)
   runpod_render.py up --pods 1 --songs 5 --max-hours 1 --yes     rent pods, send each its share of the unfinished songs
+  runpod_render.py scale --pods 4 --cloud secure --max-hours 10 --yes    grow to 4 pods and share all unfinished songs
   runpod_render.py sync                                    fetch finished songs until every pod is done, then delete the pods
   runpod_render.py status                                  pods, progress, cost per hour
   runpod_render.py down                                    fetch what is finished, then delete every pod we made
@@ -12,6 +13,7 @@ Safety: only pods recorded in build/yue2/pods.json are ever touched; each pod st
 --max-hours, even if this PC is off. A stopped pod keeps its songs (small disk fee) until `sync` or `down` deletes it.
 """
 import argparse
+import fcntl
 import json
 import os
 import re
@@ -19,6 +21,8 @@ import shutil
 import subprocess
 import sys
 import time
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -32,8 +36,7 @@ KNOWN = PROJECT / ".cache/yue2/runpod_known_hosts"
 PODS = Y.OUT / "pods.json"
 INCOMING = Y.OUT / "incoming"
 IMAGE = "runpod/pytorch:3.1.1-cu1290-torch2130-ubuntu2404"
-CUDA = "12.9"
-DISK_GB = 70                  # models 24, ComfyUI 5, songs about 26 MB each
+DISK_GB = 50                  # models 24, ComfyUI 5, songs about 26 MB each (a quarter of the set: 12)
 SECONDS_PER_SONG = {"NVIDIA RTX A5000": 145, "NVIDIA GeForce RTX 3090": 120, "NVIDIA GeForce RTX 4090": 70}   # estimates
 SEND = ["pipeline/pod_setup.sh", "pipeline/pod_worker.py", "pipeline/render_yue2.py", "pipeline/render_song.py",
         "pipeline/srs_common.py", "pipeline/srs_formats.py"]
@@ -65,11 +68,31 @@ def load_pods():
     return json.loads(PODS.read_text()) if PODS.exists() else {}
 
 
+def change_pods(fn):
+    """Read, change and write pods.json under a lock (sync and scale run at the same time)."""
+    with open(Y.OUT / "pods.lock", "w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        pods = load_pods()
+        fn(pods)
+        Y.write_json(PODS, pods)
+    return pods
+
+
 def address(pid):
     """(host, port) once the pod's SSH port is public, else None."""
-    info = ctl("ssh", "info", pid, check=False)
-    m = re.search(r"root@([\w.\-]+)[^\"]*?-p (\d+)", json.dumps(info or {}))
-    return (m[1], m[2]) if m else None
+    d = (pod_info(pid).get("ssh") or {}).get("direct") or {}
+    return (d["host"], str(d["port"])) if d.get("host") and d.get("port") else None
+
+
+def pod_info(pid):
+    """The pod as REST v2 sees it ({} when gone). runpodctl's own ssh info / runtimeStatus fail with a restricted key."""
+    req = urllib.request.Request(f"https://api.runpod.io/v2/pods/{pid}", headers={
+        "Authorization": "Bearer " + KEY_FILE.read_text().strip(), "User-Agent": "curl/8"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.loads(r.read())
+    except (OSError, ValueError):
+        return {}
 
 
 def ssh_opts(port):
@@ -82,7 +105,11 @@ def ssh(addr, cmd, check=True):
 
 
 def rsync(addr, src, dst, *extra):
-    subprocess.run(["rsync", "-a", *extra, "-e", " ".join(["ssh", *ssh_opts(addr[1])]), *src, dst], check=True)
+    subprocess.run(["rsync", "-rlt", *extra, "-e", " ".join(["ssh", *ssh_opts(addr[1])]), *src, dst], check=True)
+
+
+def pc_rendering():
+    return subprocess.run(["systemctl", "--user", "is-active", "-q", "lhr-yue2-render"]).returncode == 0
 
 
 def is_done(sid):
@@ -99,7 +126,7 @@ def check(a):
 
 
 def up(a):
-    if subprocess.run(["systemctl", "--user", "is-active", "-q", "lhr-yue2-render"]).returncode == 0 and not a.songs:
+    if pc_rendering() and not a.songs:
         sys.exit("this PC is still rendering; stop it first: systemctl --user stop lhr-yue2-render")
     pods = load_pods()
     taken = {s for p in pods.values() for s in p["songs"]}
@@ -124,8 +151,11 @@ def up(a):
     for i in range(a.pods):
         p = ctl("pod", "create", "--name", f"lhr-music-{len(pods) + 1}", "--image", IMAGE, "--gpu-id", a.gpu,
                 "--cloud-type", a.cloud.upper(), "--container-disk-in-gb", "20", "--volume-in-gb", str(DISK_GB),
-                "--volume-mount-path", "/workspace", "--ports", "22/tcp", "--min-cuda-version", CUDA,
+                "--volume-mount-path", "/workspace", "--ports", "22/tcp", "--min-cuda-version", a.min_cuda,
                 "--env", json.dumps({"PUBLIC_KEY": pub, "SSH_PUBLIC_KEY": pub}))
+        if p.get("costPerHr") and p["costPerHr"] > price * 1.1:      # never pay more than was announced
+            ctl("pod", "delete", p["id"])
+            sys.exit(f"pod costs ${p['costPerHr']}/h instead of ${price}/h; deleted it")
         pods[p["id"]] = {"songs": [s["id"] for s in todo[i::a.pods]], "price": p.get("costPerHr", price),
                          "created": time.time(), "started": False}
         Y.write_json(PODS, pods)         # recorded at once, so `down` can always find it
@@ -136,16 +166,15 @@ def up(a):
 
 
 def launch(pid, jobs, pods, max_hours):
-    for _ in range(90):
+    for _ in range(120):
         addr = address(pid)
         if addr and subprocess.run(["ssh", *ssh_opts(addr[1]), f"root@{addr[0]}", "true"], capture_output=True).returncode == 0:
             break
         time.sleep(10)
     else:
-        print(f"{pid}: not reachable after 15 min, deleting it")
+        print(f"{pid}: not reachable after 20 min, deleting it")
         ctl("pod", "delete", pid)
-        pods.pop(pid)
-        Y.write_json(PODS, pods)
+        change_pods(lambda p: p.pop(pid))
         return
     ssh(addr, "mkdir -p /workspace/lhr/pipeline; command -v rsync >/dev/null || (apt-get update -qq && apt-get install -y -qq rsync) >/dev/null 2>&1")
     box = Y.OUT / f"send_{pid}"
@@ -155,10 +184,86 @@ def launch(pid, jobs, pods, max_hours):
     rsync(addr, [str(PROJECT / f) for f in SEND], f"root@{addr[0]}:/workspace/lhr/pipeline/")
     rsync(addr, [str(box / "jobs.json"), str(box / "models.txt")], f"root@{addr[0]}:/workspace/lhr/")
     shutil.rmtree(box)
-    ssh(addr, f"cd /workspace/lhr && setsid nohup bash pipeline/pod_setup.sh {pid} {max_hours} > worker.log 2>&1 < /dev/null &")
-    pods[pid]["started"] = True
-    Y.write_json(PODS, pods)
+    ssh(addr, f"(cd /workspace/lhr; exec setsid nohup bash pipeline/pod_setup.sh {pid} {max_hours}) "
+              "> /workspace/lhr/worker.log 2>&1 < /dev/null &")
+    change_pods(lambda p: p[pid].update(started=True))
     print(f"{pid}: started with {len(jobs)} songs", flush=True)
+
+
+def push(pid, jobs, max_hours=None):
+    """Give a running pod a new song list (and time limit); it picks them up at its next song."""
+    addr = address(pid)
+    box = Y.OUT / f"send_{pid}"
+    box.mkdir(exist_ok=True)
+    (box / "jobs.json").write_text(json.dumps(jobs))
+    if max_hours:
+        (box / "deadline").write_text(str(int(time.time() + max_hours * 3600)))
+    rsync(addr, [str(f) for f in box.iterdir()], f"root@{addr[0]}:/workspace/lhr/")
+    shutil.rmtree(box)
+    print(f"{pid}: now has {len(jobs)} songs", flush=True)
+
+
+def reshare(songs):
+    """Even out the unfinished songs between the working pods, so none repeats a song or runs dry early."""
+    pods = [k for k, p in load_pods().items() if p["started"]]
+    todo = [dict(s, path=s["path"].name) for s in reversed(songs.values()) if not is_done(s["id"])]
+    if len(todo) < 8 * len(pods):        # nearly finished: let every pod end its own list
+        return
+    for i, pid in enumerate(pods):
+        try:
+            push(pid, todo[i::len(pods)])
+        except (subprocess.CalledProcessError, OSError, TypeError) as e:
+            print(f"{pid}: no new list ({e.__class__.__name__})", flush=True)
+            continue
+        change_pods(lambda p: p[pid].update(songs=[s["id"] for s in todo[i::len(pods)]]) if pid in p else None)
+
+
+def scale(a):
+    """This PC may keep rendering: it works from the front of the list, the pods from the back. After stopping it, run
+    again with --share so the pods skip what it finished."""
+    price = next((g.get(f"{a.cloud}PricePerHr") for g in ctl("gpu", "list") if g["gpuId"] == a.gpu), None)
+    have = load_pods()
+    want = a.pods - len(have)
+    todo = [dict(s, path=s["path"].name) for s in Y.load_songs(set()) if not is_done(s["id"])][::-1]
+    print(f"{len(todo)} songs, {len(have)} pods running, {want} more wanted: {a.gpu} at ${price}/h ({a.cloud})")
+    if want > 0 and not price:
+        print("none in stock")
+        want = 0
+    if not a.yes:
+        sys.exit("nothing rented; add --yes to go ahead")
+    new = []
+    for _ in range(max(0, want)):
+        try:
+            new.append(rent(a, price))
+        except RuntimeError as e:
+            print(str(e)[:200], flush=True)
+            break
+    if not new and not a.share:
+        return
+    pods = load_pods()
+    shares = {pid: todo[i::len(pods)] for i, pid in enumerate(pods)}
+    change_pods(lambda p: [p[k].update(songs=[s["id"] for s in v]) for k, v in shares.items()])
+    for pid in pods:
+        if pid not in new:
+            push(pid, shares[pid], a.max_hours)
+    with ThreadPoolExecutor(8) as ex:
+        list(ex.map(lambda pid: launch(pid, shares[pid], None, a.max_hours), new))
+
+
+def rent(a, price):
+    pub = SSH_KEY.with_suffix(".pub").read_text().strip()
+    p = ctl("pod", "create", "--name", f"lhr-music-{int(time.time()) % 100000}", "--image", IMAGE, "--gpu-id", a.gpu,
+            "--cloud-type", a.cloud.upper(), "--container-disk-in-gb", "20", "--volume-in-gb", str(DISK_GB),
+            "--volume-mount-path", "/workspace", "--ports", "22/tcp", "--min-cuda-version", a.min_cuda,
+            "--env", json.dumps({"PUBLIC_KEY": pub, "SSH_PUBLIC_KEY": pub}))
+    change_pods(lambda d: d.update({p["id"]: {"songs": [], "price": p.get("costPerHr", price), "created": time.time(),
+                                              "started": False}}))
+    if p.get("costPerHr") and p["costPerHr"] > price * 1.1:      # never pay more than was announced
+        ctl("pod", "delete", p["id"])
+        change_pods(lambda d: d.pop(p["id"]))
+        raise RuntimeError(f"pod costs ${p['costPerHr']}/h instead of ${price}/h; deleted it")
+    print("rented", p["id"], f"${p.get('costPerHr', price)}/h", flush=True)
+    return p["id"]
 
 
 def take_in(folder, songs):
@@ -194,38 +299,44 @@ def fetch(pid, songs):
 
 def sync(a, once=False):
     songs = {s["id"]: s for s in Y.load_songs(set())}
+    shared = time.time()
     while pods := load_pods():
+        if not once and time.time() - shared > 900 and all(p["started"] for p in pods.values()):
+            shared = time.time()
+            reshare(songs)
+            pods = load_pods()
         for pid, p in list(pods.items()):
             state, n = fetch(pid, songs)
+            p = load_pods().get(pid, p)            # scale may have given it more songs meanwhile
             left = [s for s in p["songs"] if not is_done(s)]
             if n:
                 print(f"{time.strftime('%H:%M')} {pid}: {len(p['songs']) - len(left)}/{len(p['songs'])}", flush=True)
-            info = ctl("pod", "get", pid, check=False) or {}
+            info = pod_info(pid)
             if state == "ended" or not left:
                 ctl("pod", "delete", pid)
-                pods.pop(pid)
-                Y.write_json(PODS, pods)
+                pods = change_pods(lambda d: d.pop(pid, None))
                 print(f"{pid}: deleted, {len(left)} of its songs did not finish", flush=True)
-            elif info.get("runtimeStatus") == "stopped":
+            elif info.get("status") in ("EXITED", "STOPPED"):
                 print(f"{pid}: stopped with {len(left)} songs not fetched; starting it to collect them is up to you "
                       f"(runpodctl pod start {pid}), or run `down --discard`", flush=True)
         if once:
             return
         busy = sum(not is_done(s) for p in pods.values() for s in p["songs"])
         done = sum(map(is_done, songs))
-        Y.set_state(state="rendering" if pods else "stopped", message=f"on {len(pods)} rented GPU(s)" if pods else "",
-                    current={"id": "", "title": f"{busy} songs on {len(pods)} rented GPU(s)", "genre": "", "stage": "",
-                             "started": min(p["created"] for p in pods.values())} if pods else None,
-                    done=done, total=len(songs))
+        if not pc_rendering():           # otherwise this PC's own renderer reports on the page
+            Y.set_state(state="rendering" if pods else "stopped", message=f"on {len(pods)} rented GPU(s)" if pods else "",
+                        current={"id": "", "title": f"{busy} songs on {len(pods)} rented GPU(s)", "genre": "", "stage": "",
+                                 "started": min(p["created"] for p in pods.values())} if pods else None,
+                        done=done, total=len(songs))
         if pods:
             time.sleep(30)
 
 
 def status(a):
     for pid, p in load_pods().items():
-        i = ctl("pod", "get", pid, check=False) or {}
+        i = pod_info(pid)
         h = (time.time() - p["created"]) / 3600
-        print(f"{pid}: {i.get('runtimeStatus', 'gone')}  {sum(map(is_done, p['songs']))}/{len(p['songs'])} fetched  "
+        print(f"{pid}: {i.get('status', 'unknown')}  {sum(map(is_done, p['songs']))}/{len(p['songs'])} fetched  "
               f"${p['price']}/h, at most ${h * p['price']:.2f} so far")
         if a.log and (addr := address(pid)):
             print(ssh(addr, "tail -n 15 /workspace/lhr/worker.log; cat /workspace/lhr/state", check=False))
@@ -241,24 +352,33 @@ def down(a):
         print("deleted", pid)
 
 
+def pod_args(p):
+    p.add_argument("--pods", type=int, required=True)
+    p.add_argument("--gpu", default="NVIDIA GeForce RTX 4090")
+    p.add_argument("--cloud", choices=["secure", "community"], default="community",
+                   help="community is cheaper, but a machine may have no public address; it is then deleted again")
+    p.add_argument("--min-cuda", default="13.2", help="oldest driver to accept; the PyTorch we install needs 13.x")
+    p.add_argument("--max-hours", type=float, required=True, help="every pod stops itself after this long")
+    p.add_argument("--yes", action="store_true")
+
+
 def main():
     ensure_main_venv()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("check")
     p = sub.add_parser("up")
-    p.add_argument("--pods", type=int, required=True)
+    q = sub.add_parser("scale")
+    q.add_argument("--share", action="store_true", help="share out the unfinished songs again even if no pod was added")
+    for p in (p, q):
+        pod_args(p)
+    p = sub.choices["up"]
     p.add_argument("--songs", type=int, help="only this many songs (a trial)")
-    p.add_argument("--gpu", default="NVIDIA GeForce RTX 4090")
-    p.add_argument("--cloud", choices=["secure", "community"], default="community",
-                   help="community is cheaper, but a machine may have no public address; it is then deleted again")
-    p.add_argument("--max-hours", type=float, required=True, help="every pod stops itself after this long")
-    p.add_argument("--yes", action="store_true")
     sub.add_parser("sync")
     sub.add_parser("status").add_argument("--log", action="store_true")
     sub.add_parser("down").add_argument("--discard", action="store_true", help="do not fetch finished songs first")
     a = ap.parse_args()
-    {"check": check, "up": up, "sync": sync, "status": status, "down": down}[a.cmd](a)
+    {"check": check, "up": up, "scale": scale, "sync": sync, "status": status, "down": down}[a.cmd](a)
 
 
 if __name__ == "__main__":

@@ -282,6 +282,8 @@ def main():
                     pass
             if stop.is_set():
                 break
+            if is_done(song):            # a rented pod was faster
+                continue
             if shutil.disk_usage(OUT).free < MIN_FREE_GB * 1e9:
                 end = ("error", f"Stopped: less than {MIN_FREE_GB} GB of disk space left")
                 break
