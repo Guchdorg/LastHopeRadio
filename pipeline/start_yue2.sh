@@ -6,6 +6,7 @@ R=$PWD
 for u in ${@:-web sync render}; do
   case $u in
     web) cmd=(pipeline/compare_web.py) ;;
+    radio) cmd=(pipeline/web_radio.py --port 8100) ;;      # the station player
     sync) cmd=(pipeline/runpod_render.py sync) ;;
     render) cmd=(pipeline/render_yue2.py) ;;
     redo) cmd=(pipeline/redo_yue2.py) ;;                  # flagged songs again, does its own checks

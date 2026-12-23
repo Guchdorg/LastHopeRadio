@@ -21,6 +21,19 @@ def instrumental(info):
     return (info.get("new") or {}).get("lyric_score") is None      # sung songs always have a number
 
 
+def removed(content=Path(__file__).resolve().parent.parent / "content"):
+    """Songs the user took off the station for good (the player's remove button)."""
+    p = content / "removed.json"
+    return {r["id"] for r in json.loads(p.read_text()) if r["kind"] == "song"} if p.exists() else set()
+
+
+def on_air(info, vote, usual):
+    """Is this song good enough for the station right now? (Not asked here: removed songs.)"""
+    if info["id"] in DROPPED or vote == "redo" or (instrumental(info) and info.get("method") != "solo"):
+        return False
+    return vote == "keep" or not review(info, usual)["why"]
+
+
 def norms(yue):
     """{genre: usual SongEval total}. Fixed once from the first takes, so replaced songs don't move the target."""
     path = yue / "norms.json"

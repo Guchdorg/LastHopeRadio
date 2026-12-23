@@ -3,8 +3,9 @@
 
     python3 pipeline/web_radio.py [--port 8100]     then open http://<this-pc-ip>:8100/ on any LAN machine
 
-The manifest is rebuilt on every page load, so newly rendered songs join the rotation. Only finished files under
-build/songs, build/dj and build/jingles are served (read-only, with Range support for seeking).
+Songs are the YuE2 versions (build/yue2/songs) in the in-game sound; those still flagged by review.py stay out until they
+pass. New ones join when the clock is set, or after 6 hours, so the show is not restarted while someone listens. Only
+finished files under build/yue2/songs, build/dj and build/jingles are served (read-only, with Range support for seeking).
 """
 import argparse
 import json
@@ -18,14 +19,18 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BUILD = ROOT / "build"
 sys.path.insert(0, str(ROOT / "pipeline"))
+import review  # noqa: E402
 from content import parse_yaml_list, load_content, incomplete_chains, song_features  # noqa: E402
 
 HEAD_RE = re.compile(r"^([a-z_]+):\s*(.*)$")
 _cache = {"t": 0, "data": None}
+YUE = BUILD / "yue2"
+SONGS, SONG_FILE = YUE / "songs", "new_cleanq3.ogg"        # the sound the mod ships
+VOTE_URL = "http://127.0.0.1:8101/api/vote"                # compare_web.py is the only writer of votes.json
 
 # ---- the real in-game scheduler (SRS_Scheduler.lua via pipeline/web_sched.lua) ----------------------------------
 import threading  # noqa: E402
-_sched = {"obj": None, "sig": None}
+_sched = {"obj": None, "ids": None, "data": None, "t": 0}
 _sched_lock = threading.Lock()
 _WX = {"clear", "rain", "storm", "fog", "snow", "hot", "cold"}
 _EV = {"power_off", "water_off", "storm_over", "first_snow", "helicopter", "day3", "day7", "day30", "day100"}
@@ -60,18 +65,19 @@ def _play_log(ctx, r):
 
 
 def sched_call(req):
-    """{cmd: reset, seed} or {cmd: next, ctx}. The catalog is rebuilt (and the scheduler restarted) when the
-    playable set changes; the reply then carries fresh=true."""
+    """{cmd: reset, seed} or {cmd: next, ctx}. The catalog is rebuilt (and the scheduler restarted, fresh=true)
+    when something in it is gone; additions wait for a reset or 6 hours."""
     import web_sched as ws
     with _sched_lock:
         data = build_manifest()
-        sig = (len(data["songs"]), len(data["clips"]), len(data["jingles"]))
+        ids, old = {x["id"] for k in ("songs", "clips", "jingles") for x in data[k]}, _sched["ids"]
         fresh = False
-        if _sched["sig"] != sig or _sched["obj"] is None:
+        if _sched["obj"] is None or old - ids or (ids - old and (req.get("cmd") == "reset" or time.time() - _sched["t"] > 6 * 3600)):
             ws.write_catalog(data, load_content(ROOT / "content"))
             _sched["obj"] = _sched["obj"] or ws.Sched()
             _sched["obj"].start()
-            _sched["sig"], fresh = sig, True
+            _sched.update(ids=ids, t=time.time(), data={x["id"]: x for k in ("songs", "clips", "jingles") for x in data[k]})
+            fresh = True
         S = _sched["obj"]
         if req.get("cmd") == "reset":
             with open(PLAY_LOG, "a") as f:
@@ -81,6 +87,7 @@ def sched_call(req):
             ctx = _clean_ctx(req.get("ctx"))
             r = S.next(ctx)
             _play_log(ctx, r)
+            r["item"] = _sched["data"].get(r.get("id"))       # the page may have loaded before this song joined
         r["fresh"] = fresh
         return r
 
@@ -110,13 +117,20 @@ def norm_tags(t):
     return out
 
 
+def votes():
+    p = YUE / "votes.json"
+    return json.loads(p.read_text()) if p.exists() else {}
+
+
 def flag_states():
     """Flags with a computed state: pending/queued -> 'waiting', or 'replaced' once a newer take exists."""
     f = BUILD / "flags.json"
+    out = [{"kind": "song", "id": s, "state": "waiting"} for s, v in votes().items() if v == "redo"]
     if not f.exists():
-        return []
-    out = []
+        return out
     for fl in json.loads(f.read_text()):
+        if fl["kind"] == "song" and fl.get("status") != "removed":     # re-takes of the old songs
+            continue
         sub = {"song": "songs", "dj": "dj", "jingle": "jingles"}.get(fl["kind"], "dj")
         meta = BUILD / sub / fl["id"] / "meta.json"
         st = fl.get("status")
@@ -194,13 +208,17 @@ def build_manifest():
     artists = {a["id"]: a for a in parse_yaml_list((ROOT / "content/artists.yaml").read_text())}
     held = {(f["kind"], f["id"]) for f in flag_states() if f["state"] in ("waiting", "removed")}   # out of rotation
     songs = []
-    for meta_p in sorted(BUILD.glob("songs/*/meta.json")):
-        sid = meta_p.parent.name
+    vote, usual = votes(), review.norms(YUE)
+    for info_p in sorted(SONGS.glob("*/info.json")):
+        meta_p, sid = info_p.with_name("meta.json"), info_p.parent.name
         src = ROOT / "content/songs" / f"{sid}.fms"
         if not src.exists():
             continue
-        m = json.loads(meta_p.read_text())
-        if not (meta_p.parent / m["file"]).exists() or (m.get("qc") or {}).get("ok") is False or ("song", sid) in held:
+        try:
+            m, info = json.loads(meta_p.read_text()), json.loads(info_p.read_text())
+        except FileNotFoundError:        # being replaced right now
+            continue
+        if ("song", sid) in held or not review.on_air(info, vote.get(sid), usual) or not (meta_p.parent / SONG_FILE).exists():
             continue
         h = song_header(src)
         a = artists.get(h.get("artist", ""), {})
@@ -208,7 +226,7 @@ def build_manifest():
             "id": sid, "title": m.get("title") or h.get("title", sid), "artist": a.get("name", h.get("artist", "")),
             "artist_id": h.get("artist", ""), "genre": h.get("genre", ""), "year": h.get("year", ""),
             "energy": int(h.get("energy", "3") or 3), "tod": h.get("tod", "any"), "feat": song_features(h),
-            "ms": m["duration_ms"], "url": f"/a/songs/{sid}/{m['file']}", "lines": m.get("lines", []),
+            "ms": m["duration_ms"], "url": f"/a/songs/{sid}/{SONG_FILE}", "lines": m.get("lines", []),
         })
     clips = []
     try:     # tags come from the live content files, so a tag edit (e.g. lead=yes) needs no re-record
@@ -273,7 +291,7 @@ def build_progress():
         g["written"] += 1
         written += 1
         w_secs += est_s
-        m = BUILD / "songs" / (h.get("id") or f.stem) / "meta.json"
+        m = SONGS / (h.get("id") or f.stem) / "meta.json"
         if m.exists():
             try:
                 ms = json.loads(m.read_text())["ms"]
@@ -309,8 +327,8 @@ def build_progress():
             j_s += json.loads(jm.read_text()).get("ms", 0) / 1000
     def du(pattern):
         return sum(f.stat().st_size for f in BUILD.glob(pattern) if f.is_file())
-    ship = {"songs": du("songs/*/segs/*.ogg"), "dj": du("dj/*/*.ogg"), "jingles": du("jingles/*/*.ogg")}
-    work = du("songs/**/*") + du("dj/**/*") + du("jingles/**/*")
+    ship = {"songs": du("yue2/songs/*/" + SONG_FILE), "dj": du("dj/*/*.ogg"), "jingles": du("jingles/*/*.ogg")}
+    work = du("yue2/songs/**/*") + du("dj/**/*") + du("jingles/**/*")
     ship_total = sum(ship.values())
     music_h = r_secs / 3600 or 1
     proj = ship["songs"] / music_h * PLAN_HOURS + (ship["dj"] + ship["jingles"]) / max(talk_s / 3600, 0.1) * PLAN_TALK_H
@@ -366,10 +384,14 @@ def build_progress():
     return data
 
 
+def media_dir(kind):
+    return SONGS if kind == "songs" else BUILD / kind
+
+
 def mp3_for(kind, folder, name):
     """Browsers without Vorbis/FLAC (Safari, iOS) get an MP3 made on first request and cached."""
     stem = name[:-4]
-    src = next((p for p in (BUILD / kind / folder / f"{stem}.{e}" for e in ("ogg", "flac")) if p.is_file()), None)
+    src = next((p for p in (media_dir(kind) / folder / f"{stem}.{e}" for e in ("ogg", "flac")) if p.is_file()), None)
     if not src:
         return None
     dst = CACHE / kind / folder / f"{stem}.mp3"
@@ -445,6 +467,12 @@ class Handler(BaseHTTPRequestHandler):
             action = "remove" if j.get("action") == "remove" else "retake"
             if kind not in ("song", "dj", "jingle") or not re.fullmatch(r"[A-Za-z0-9_\-]+", fid):
                 return self._send(400, b"bad flag", "text/plain")
+            if kind == "song" and action == "retake":        # same as Regenerate on the review page
+                import urllib.request
+                urllib.request.urlopen(urllib.request.Request(VOTE_URL, json.dumps({"id": fid, "vote": "redo"}).encode(),
+                                                              {"Content-Type": "application/json"}), timeout=10).close()
+                _cache["t"] = 0
+                return self._send(200, b'{"ok":true}', "application/json")
             import process_flags
             process_flags.add_flag(kind, fid, note, action)
             _cache["t"] = 0          # rebuild the manifest so the flagged item leaves rotation now
@@ -486,7 +514,7 @@ class Handler(BaseHTTPRequestHandler):
         m = SAFE.match(path)
         if not m:
             return self._send(404, b"not found", "text/plain")
-        f = BUILD / m.group(1) / m.group(2) / m.group(3)
+        f = media_dir(m.group(1)) / m.group(2) / m.group(3)
         if m.group(4) == "mp3":
             f = mp3_for(m.group(1), m.group(2), m.group(3)) or f
         if not f.is_file():
@@ -511,6 +539,7 @@ class Handler(BaseHTTPRequestHandler):
         else:
             self.send_response(200)
         self.send_header("Content-Type", TYPES[m.group(4)])
+        self.send_header("Cache-Control", "no-cache")          # a song's file changes when it gets a new take
         self.send_header("Accept-Ranges", "bytes")
         self.send_header("Content-Length", str(end - start + 1))
         self.end_headers()
@@ -744,7 +773,7 @@ async function planReal(){
   if(u.fresh&&!S.needReset)addNote('catalog changed: scheduler restarted');
   S.mode=u.mode;S.story=u.story;
   if(u.kind==='silence')return [{kind:'silence',ms:u.ms||0,id:'dead_air',lines:[],reason:u.reason||''}];
-  const x=findItem(u.id);
+  const x=findItem(u.id)||u.item;
   if(!x){addNote('not in the web manifest: '+u.id);return [{kind:'silence',ms:1000,id:'dead_air',lines:[],reason:'missing '+u.id}]}
   const it=item(u.kind,x);it.reason=u.reason||'';return [it]}
 // ---- the old simple planner: only a fallback now

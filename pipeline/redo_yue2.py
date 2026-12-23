@@ -59,10 +59,10 @@ def clear_vote(sid):
 
 def waiting(ledger, usual):
     """-> song ids to render, in order"""
-    votes, out = read(Y.OUT / "votes.json", {}), []
+    votes, out, off = read(Y.OUT / "votes.json", {}), [], R.DROPPED | R.removed()
     for p in SONGS.glob("*/info.json"):
         sid, info = p.parent.name, read(p)
-        if sid in R.DROPPED or R.instrumental(info) and HOLD.exists():
+        if sid in off or R.instrumental(info) and HOLD.exists():
             continue
         e, vote = ledger.get(sid, {}), votes.get(sid)
         r, solo = R.review(info, usual), R.instrumental(info)
