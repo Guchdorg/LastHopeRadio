@@ -19,12 +19,12 @@ from urllib.parse import parse_qs, urlsplit
 
 ID_PAT = r"s\d{4}_[a-z0-9_]+"
 ID_RE = re.compile(ID_PAT)
-AUDIO_RE = re.compile(r"/audio/(old|new)/(full|radio|step1|clean|light|classic)/(" + ID_PAT + r")")
+AUDIO_RE = re.compile(r"/audio/(old|new)/(full|radio|step1|clean|cleanq3|light|classic)/(" + ID_PAT + r")")
 AUDIO = {("old", "full"): ("build/songs", "render.flac"), ("old", "radio"): ("build/songs", "final.flac"),
          ("new", "full"): ("build/yue2/songs", "render.flac"), ("new", "radio"): ("build/yue2/songs", "final.flac"),
          ("new", "step1"): ("build/yue2/songs", "step1.ogg")}
 AUDIO.update({(side, v): ("build/yue2/songs", f"{side}_{v}.ogg")      # radio_variants.py, no sine effect
-              for side in ("old", "new") for v in ("clean", "light", "classic")})
+              for side in ("old", "new") for v in ("clean", "cleanq3", "light", "classic")})
 VOTES = ("old", "new", "same")
 STALE_S = 60
 OVERLAP_S = 10          # the songs cursor is handed back this far in the past; the page dedupes by id
@@ -315,6 +315,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Georgia,serif;marg
       <button type="button" id="v-full" aria-pressed="true">Full quality</button>
       <button type="button" id="v-radio" aria-pressed="false">In game today (sine)</button>
       <button type="button" id="v-clean" aria-pressed="false">Clean</button>
+      <button type="button" id="v-cleanq3" aria-pressed="false">Clean, quality 3</button>
       <button type="button" id="v-light" aria-pressed="false">Light radio</button>
       <button type="button" id="v-classic" aria-pressed="false">Classic radio</button>
     </div>
@@ -328,7 +329,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Georgia,serif;marg
     <label>Genre <select id="genre"><option value="">All genres</option></select></label>
     <input type="search" id="search" placeholder="Search title, artist, style, lyrics" aria-label="Search">
   </div>
-  <div class="dim" id="keys" style="margin-top:8px">Keys: space play or pause, A Current, B New (same position), left and right arrows seek 5 seconds, 1 to 5 switch the sound version.</div>
+  <div class="dim" id="keys" style="margin-top:8px">Keys: space play or pause, A Current, B New (same position), left and right arrows seek 5 seconds, 1 to 6 switch the sound version.</div>
 </section>
 <div class="dim" id="count" style="margin:0 2px 8px"></div>
 <ul id="list"></ul>
@@ -370,7 +371,8 @@ function clock(s) {
 const VERSIONS = {
   full: "The original stereo render, before any radio processing.",
   radio: "What the mod plays now: 16 sine waves, nothing above 3.5 kHz.",
-  clean: "No sine effect and no radio filter. Mono, as the game would play it.",
+  clean: "No sine effect and no radio filter. Mono, as the game would play it. OGG quality 5, about 2.1 GB for all songs.",
+  cleanq3: "The same as Clean, compressed more. OGG quality 3, about 1.7 GB for all songs.",
   light: "No sine effect. Gentle radio filter that keeps highs up to about 7.5 kHz.",
   classic: "Today's radio effect without the sine step. Highs up to about 5.5 kHz."
 };
@@ -766,7 +768,7 @@ document.addEventListener("keydown", e => {
     else choose(id, available(songs.get(id), "old") ? "old" : "new", true);
   } else if (key === "a" || key === "b") {
     if (id) choose(id, key === "a" ? "old" : "new", false);
-  } else if (key >= "1" && key <= "5") {
+  } else if (key >= "1" && key <= "6") {
     setVersion(Object.keys(VERSIONS)[key - 1]);
   } else if ((key === "arrowleft" || key === "arrowright") && cur) {
     e.preventDefault();

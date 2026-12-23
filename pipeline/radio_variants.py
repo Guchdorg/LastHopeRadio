@@ -2,11 +2,12 @@
 """Candidate replacements for the 16-sine radio sound, all WITHOUT the sine step, for the comparison page.
 
   clean    no radio filter, only mono 22 kHz and the usual loudness
+  cleanq3  the same sound at Vorbis quality 3 instead of 5, to save space
   light    90-7500 Hz, light compression and drive
   classic  the current radio effect (music_fx, 90-5500 Hz) without the sines
 
 usage: radio_variants.py            add missing versions to every finished song in build/yue2/songs
-Files: build/yue2/songs/<id>/{old,new}_{clean,light,classic}.ogg, encoded exactly like the in-game songs.
+Files: build/yue2/songs/<id>/{old,new}_{clean,cleanq3,light,classic}.ogg, encoded like the in-game songs (q5) except cleanq3.
 """
 import json
 import os
@@ -18,7 +19,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from srs_common import DEFAULT_BUILD, FM, ensure_main_venv, ffmpeg_encode  # noqa: E402
 from srs_formats import SONG_OGG_ARGS  # noqa: E402
 
-NAMES = ("clean", "light", "classic")
+NAMES = ("clean", "cleanq3", "light", "classic")
+Q3_ARGS = [*SONG_OGG_ARGS[:-1], "3"]
 
 
 def make(render, out_dir, side):
@@ -31,13 +33,14 @@ def make(render, out_dir, side):
     x = b.load(render)
     light = b.compress(b.band(x, 90, 7500), -20, 2)
     out = {"clean": b.norm(x, -20),
+           "cleanq3": b.norm(x, -20),
            "light": b.norm(np.tanh(1.1 * b.norm(light, -17)) / 1.1, -20),
            "classic": b.music_fx(x)}
     sizes = {}
     for name in NAMES:
         p = out_dir / f"{side}_{name}.ogg"
         tmp = p.with_name("tmp_" + p.name)
-        ffmpeg_encode(b.fade(out[name], 1.5, 4.0), tmp, SONG_OGG_ARGS)
+        ffmpeg_encode(b.fade(out[name], 1.5, 4.0), tmp, Q3_ARGS if name == "cleanq3" else SONG_OGG_ARGS)
         os.replace(tmp, p)
         sizes[name] = p.stat().st_size
     return sizes
@@ -63,7 +66,7 @@ def backfill(d):
 def main():
     ensure_main_venv()
     todo = [p.parent for p in sorted((DEFAULT_BUILD / "yue2/songs").glob("*/info.json"))
-            if "ogg_bytes" not in json.loads(p.read_text())["new"]]
+            if set(NAMES) - set(json.loads(p.read_text())["new"].get("ogg_bytes", {}))]
     with ProcessPoolExecutor(4) as ex:
         for name in ex.map(backfill, todo):
             print(name, flush=True)
