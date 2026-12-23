@@ -62,7 +62,7 @@ def waiting(ledger, usual):
     votes, out = read(Y.OUT / "votes.json", {}), []
     for p in SONGS.glob("*/info.json"):
         sid, info = p.parent.name, read(p)
-        if R.instrumental(info) and HOLD.exists():
+        if sid in R.DROPPED or R.instrumental(info) and HOLD.exists():
             continue
         e, vote = ledger.get(sid, {}), votes.get(sid)
         r, solo = R.review(info, usual), R.instrumental(info)

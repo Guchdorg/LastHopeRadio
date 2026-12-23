@@ -5,6 +5,7 @@ Uses the results in info.json from tune_check.py ("tune"), song_scores.py ("song
 import collections
 import json
 import statistics
+from pathlib import Path
 
 WORST, SHARE, BELOW, LYRICS = 0.5, 0.2, 0.5, 0.4      # worst 15 s, whole song, points under the genre's median, words
 
@@ -12,6 +13,8 @@ INSTRUMENTAL = 4.0       # a clean instrumental take this good ends the search e
 VOICE, VOICE_ALL = 0.2, 0.08     # share of an instrumental with a clear voice; median over the song (sung songs: 0.1-0.2).
 #                                  Light backing is fine: takes the user passed had 0-0.13, "full on singing" 0.28, humming 0.95
 LENGTH = (60, 300)       # s, instrumentals
+_list = Path(__file__).resolve().parent.parent / "content/instrumentals_dropped.txt"
+DROPPED = {line.split(" | ")[0] for line in _list.read_text().splitlines() if line and line[0] != "#"} if _list.exists() else set()
 
 
 def instrumental(info):
@@ -43,6 +46,8 @@ def score(info):
 
 
 def review_instrumental(info):
+    if info.get("id") in DROPPED:
+        return {"why": [], "bad": 0.0}
     if info.get("method") != "solo":
         return {"why": [{"text": "Waiting for its new version (YuE2 makes the tune, new prompt)."}], "bad": 10.0}
     why, v, s = [], info.get("voice") or {}, info["new"]["seconds"]

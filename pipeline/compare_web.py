@@ -225,7 +225,7 @@ class Handler(BaseHTTPRequestHandler):
         if url.path == "/instrumentals":
             return self._send(200, INSTRUMENTAL_PAGE.encode(), "text/html; charset=utf-8")
         if url.path == "/api/instrumentals":
-            return self._json({"total": len(list((ROOT / "content/instrumental_styles.txt").open())) - 2, "songs": new_instrumentals()})
+            return self._json({"total": len(list((ROOT / "content/instrumental_styles.txt").open())) - 2 - len(review.DROPPED), "songs": new_instrumentals()})
         m = AUDIO_RE.fullmatch(url.path)
         if m:
             return self._audio(*m.groups())
