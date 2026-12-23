@@ -8,7 +8,7 @@ import statistics
 
 WORST, SHARE, BELOW, LYRICS = 0.5, 0.2, 0.5, 0.4      # worst 15 s, whole song, points under the genre's median, words
 
-INSTRUMENTAL = 3.8       # with no singer to carry it, only a really good one is worth airing (their median was 3.5)
+INSTRUMENTAL = 4.0       # with no singer to carry it, only a really good one is worth airing (their median was 3.5)
 
 
 def instrumental(info):
