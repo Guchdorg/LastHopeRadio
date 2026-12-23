@@ -17,6 +17,8 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
+import review
+
 ID_PAT = r"s\d{4}_[a-z0-9_]+"
 ID_RE = re.compile(ID_PAT)
 AUDIO_RE = re.compile(r"/audio/(old|new)/(full|radio|step1|clean|cleanq3|light|classic)/(" + ID_PAT + r")")
@@ -64,7 +66,7 @@ def write_json(path, data):
 def songs_since(since):
     """Finished songs whose info.json changed at or after `since`, and the cursor to ask with next time."""
     cursor = time.time() - OVERLAP_S
-    out = []
+    out, usual = [], review.norms(yue_dir())
     try:
         entries = list(os.scandir(yue_dir() / "songs"))
     except OSError:
@@ -86,6 +88,7 @@ def songs_since(since):
                     cursor = min(cursor, stamp)            # unreadable for now: ask for it again
                     continue
                 info["id"] = e.name
+                info["review"] = review.review(info, usual)
                 info["old_full"] = (ROOT / "build" / "songs" / e.name / "render.flac").is_file()
                 hit = _songs[e.name] = ((stamp, st.st_size), info)
             if stamp >= since:
@@ -300,6 +303,7 @@ ul{list-style:none;margin:0;padding:0}
 #nowbar .what{flex:1 1 100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#nowbar input{flex:1 1 160px;min-width:100px}
 body.playerbar{padding-bottom:130px}
 .why{margin:8px 0;padding:0;list-style:none}.why li{margin:4px 0;color:var(--amber)}.why button{margin-left:8px}
+.take{font-weight:700;margin:6px 0}
 .votes{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.votes button{flex:1 1 110px}
 details{margin-top:10px}summary{cursor:pointer;color:var(--dim);font-size:14px}
 pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Georgia,serif;margin:8px 0 0}
@@ -332,7 +336,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Georgia,serif;marg
     <label><input type="checkbox" id="unjudged"> Not judged yet</label>
   </div>
   <div class="line" style="margin-top:10px">
-    <label>Show <select id="show"><option value="review">Needs review, worst first</option><option value="redo">Marked Regenerate</option><option value="all">All songs, newest first</option></select></label>
+    <label>Show <select id="show"><option value="review">Needs review, worst first</option><option value="takes">New takes, to sample</option><option value="redo">Marked Regenerate</option><option value="all">All songs, newest first</option></select></label>
     <label>Genre <select id="genre"><option value="">All genres</option></select></label>
     <input type="search" id="search" placeholder="Search title, artist, style, lyrics" aria-label="Search">
   </div>
@@ -518,6 +522,9 @@ function makeRow(id) {
   const bits = [s.artist, s.genre, num(s.bpm) ? Math.round(s.bpm * 10) / 10 + " bpm" : "", s.key].filter(Boolean);
   r.node.appendChild(el("div", "meta", bits.join(" \u00b7 ")));
   r.node.appendChild(el("div", "style", s.style || ""));
+  if (s.take) r.node.appendChild(el("div", "take", s.take.passed ? "New take. It passes every check (try " + s.take.tries + ")."
+    : s.take.kept_first ? "No better take in " + s.take.tries + " tries. This is still the first one."
+    : "Best of " + s.take.tries + " new takes, but still flagged."));
   r.why = el("ul", "why");
   r.node.appendChild(r.why);
   const pair = el("div", "pair");
@@ -591,7 +598,7 @@ function paintBar() {
   if (!cur) return;
   const s = songs.get(cur.id) || {}, total = duration(), at = position(), play = audio.paused ? "Play" : "Pause";
   setText($("b-title"), s.title || cur.id);
-  setText($("b-about"), [{old: "Current", new: "New", step1: "Step 1"}[cur.side], s.artist, s.genre].filter(Boolean).join(" \u00b7 "));
+  setText($("b-about"), [{old: "Current", new: "New", step1: "Step 1"}[cur.side], s.artist, s.genre, audioError].filter(Boolean).join(" \u00b7 "));
   setText($("b-play"), play);
   $("b-seek").max = total || 1;
   if (dragging !== $("b-seek")) $("b-seek").value = at;
@@ -601,44 +608,11 @@ function paintBar() {
 }
 
 /* ---- review ------------------------------------------------------------------------------------------------
-   Reasons to listen to a song again, from tune_check.py ("tune"), song_scores.py ("songeval") and Whisper. */
-const reviews = new Map();    // id -> {why: [{text, at}], bad: number}
-const LIMIT = {worst: 0.5, share: 0.2, below: 0.5, lyrics: 0.4};
-const total5 = s => s.songeval ? Object.values(s.songeval).reduce((a, b) => a + b, 0) / 5 : null;
-const usual = g => { const v = (byGenre.get(g) || []); return v.length >= 8 ? v[v.length >> 1] : null; };
-const byGenre = new Map();
+   Reasons to listen to a song again. */
+const reviews = new Map();    // id -> {why: [{text, at}], bad: number}, from review.py
 function computeReviews() {
-  byGenre.clear();
-  for (const s of songs.values()) if (s.songeval) {
-    if (!byGenre.has(s.genre)) byGenre.set(s.genre, []);
-    byGenre.get(s.genre).push(total5(s));
-  }
-  for (const v of byGenre.values()) v.sort((a, b) => a - b);
   reviews.clear();
-  const pct = x => Math.round(x * 100) + "%";
-  for (const s of songs.values()) {
-    const why = [], t = s.tune || {}, n = s.new || {};
-    let bad = 0;
-    if (t.worst_off >= LIMIT.worst || t.off_share >= LIMIT.share) {
-      why.push({text: "Singer may be off tune (" + pct(t.worst_off) + " of the held notes in the worst 15 seconds, " + pct(t.off_share) + " in the whole song).", at: t.worst_at});
-      bad += t.worst_off + 3 * t.off_share;
-    }
-    if (t.worst_key >= LIMIT.worst || t.outside_key >= LIMIT.share) {
-      why.push({text: "Sung notes outside the song's key (" + pct(t.worst_key) + " in the worst 15 seconds, " + pct(t.outside_key) + " in the whole song).", at: t.worst_key_at});
-      bad += t.worst_key + 3 * t.outside_key;
-    }
-    const score = total5(s), norm = usual(s.genre);
-    if (score !== null && norm !== null && norm - score >= LIMIT.below) {
-      why.push({text: "Weak overall score: " + score.toFixed(1) + " of 5, " + s.genre + " usually gets " + norm.toFixed(1) + "."});
-      bad += 1.5 * (norm - score);
-    }
-    if (num(n.lyric_score) && n.lyric_score < LIMIT.lyrics) {
-      why.push({text: "Only " + pct(n.lyric_score) + " of the lyrics understood. Words may be missing."});
-      bad += 1 - n.lyric_score;
-    }
-    for (const f of n.flags || []) if (!f.startsWith("lyric")) { why.push({text: "Check: " + f + "."}); bad += 0.5; }
-    if (why.length) reviews.set(s.id, {why: why, bad: bad});
-  }
+  for (const s of songs.values()) if (s.review && s.review.why.length) reviews.set(s.id, s.review);
 }
 const judged = id => votes[id] === "keep" || votes[id] === "redo";
 function sortSongs() {
@@ -653,6 +627,7 @@ function matches(s) {
   if (g && s.genre !== g) return false;
   const show = $("show").value;
   if (show === "review" && !reviews.has(s.id)) return false;
+  if (show === "takes" && !s.take) return false;
   if (show === "redo" && votes[s.id] !== "redo" && !sticky.has(s.id)) return false;
   if ($("unjudged").checked && judged(s.id) && !sticky.has(s.id)) return false;
   if (q && ![s.title, s.artist, s.style, s.genre, s.id, s.lyrics].join("\n").toLowerCase().includes(q)) return false;
@@ -727,7 +702,11 @@ function updateSongs(list) {
       r.node.replaceWith(fresh.node);
       rows.set(s.id, fresh);
       paintRow(s.id);                          // full height at once
-      if (cur && cur.id === s.id && had && had.done_at !== s.done_at) unload();     // new audio, not just new scores
+      if (cur && cur.id === s.id && had && had.done_at !== s.done_at) {      // new audio, not just new scores
+        load(s.id, cur.side, 0, false);
+        audioError = "This song was just replaced by a new take. Press Play to hear it.";
+        paint();
+      }
     }
   }
   if (!changed) return;
@@ -751,8 +730,11 @@ function drawHeader() {
   for (const s of songs.values()) if (s.tune && s.songeval) checked++;
   for (const id of reviews.keys()) if (!judged(id)) open++;
   for (const id in votes) if (votes[id] in tally) tally[votes[id]]++;
+  let takes = 0, passed = 0, liked = 0;
+  for (const s of songs.values()) if (s.take) { takes++; passed += s.take.passed; liked += votes[s.id] === "keep"; }
   const t = $("tally");
-  const text = checked + " of " + songs.size + " songs checked \u00b7 " + open + " to review \u00b7 Keep " + tally.keep + " \u00b7 Regenerate " + tally.redo;
+  const text = checked + " of " + songs.size + " songs checked \u00b7 " + open + " to review \u00b7 Keep " + tally.keep + " \u00b7 Regenerate " + tally.redo
+    + (takes ? " \u00b7 New takes: " + takes + ", " + passed + " pass the checks, you kept " + liked : "");
   if (t.textContent !== text) t.textContent = text;
   if (!status) return;
   const st = status.state, pause = status.pause, c = st && st.current;
@@ -763,7 +745,7 @@ function drawHeader() {
     line = "Rendering: " + (c.title || c.id) + (c.genre ? " (" + c.genre + ")" : "") + (c.stage ? ", " + c.stage : "")
       + (num(c.started) ? ", " + clock(Date.now() / 1000 + skew - c.started) : "");
   } else {
-    const words = {starting: "Starting.", rendering: "Rendering.", paused: "Paused.", finished: "Finished: every song is done.",
+    const words = {starting: "Starting.", rendering: "Rendering.", paused: "Paused.", finished: st.mode === "redo" ? "Finished." : "Finished: every song is done.",
                    stopped: "Renderer stopped.", error: "Renderer error."};
     line = words[st.state] || String(st.state);
     if (st.message) line += " " + st.message;
@@ -780,14 +762,15 @@ function drawHeader() {
   $("bar").firstElementChild.style.width = pct + "%";
   $("bar").setAttribute("aria-valuemax", total);
   $("bar").setAttribute("aria-valuenow", done);
-  let n = st ? done + " of " + total + " songs done" : songs.size + " songs done";
+  const redo = st && st.mode === "redo";
+  let n = redo ? done + " of " + total + " flagged songs settled" : st ? done + " of " + total + " songs done" : songs.size + " songs done";
   if (failed) n += ", " + failed + " failed";
   if (st && num(st.avg_s) && st.avg_s > 0) {
     n += " \u00b7 " + (st.avg_s / 60).toFixed(1) + " minutes per song";
     let left = Math.round(Math.max(0, total - done - failed) * st.avg_s / 60);
     if (left > 0) {
       const d = Math.floor(left / 1440), h = Math.floor(left / 60) % 24, m = left % 60;
-      n += " \u00b7 about " + (d ? d + " d " + h + " h" : h ? h + " h " + m + " min" : m + " min") + " left";
+      n += " \u00b7 about " + (d ? d + " d " + h + " h" : h ? h + " h " + m + " min" : m + " min") + " left" + (redo ? ", more when songs need several tries" : "");
     }
   }
   setText($("numbers"), n);

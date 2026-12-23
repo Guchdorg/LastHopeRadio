@@ -8,6 +8,7 @@ for u in ${@:-web sync render}; do
     web) cmd=(pipeline/compare_web.py) ;;
     sync) cmd=(pipeline/runpod_render.py sync) ;;
     render) cmd=(pipeline/render_yue2.py) ;;
+    redo) cmd=(pipeline/redo_yue2.py) ;;                  # flagged songs again, does its own checks
     scores) cmd=(pipeline/song_scores.py --follow) ;;     # these three not next to render: too little GPU memory
     tune0) cmd=(pipeline/tune_check.py --follow --part 0/2) ;;
     tune1) cmd=(pipeline/tune_check.py --follow --part 1/2) ;;

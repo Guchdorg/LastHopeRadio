@@ -180,13 +180,14 @@ def lufs(path):
     return float(m[-1]) if m else None
 
 
-def finish(song, files, gen_s):
+def finish(song, files, gen_s, d=None):
+    """Process a render into folder d (default: the song's own); d must be named after the song."""
     import radio_variants
     import render_song
     if render_song._whisper is None:      # on the CPU: next to the renderer it runs out of GPU memory
         from faster_whisper import WhisperModel
         render_song._whisper = WhisperModel(render_song.WHISPER_MODEL, device="cpu", compute_type="int8", cpu_threads=8)
-    sid, d = song["id"], OUT / "songs" / song["id"]
+    sid, d = song["id"], d or OUT / "songs" / song["id"]
     d.mkdir(parents=True, exist_ok=True)
     shutil.move(files["save_final"], d / "render.flac")
     if files["save_step1"].suffix == ".ogg":        # from a rented pod, already encoded

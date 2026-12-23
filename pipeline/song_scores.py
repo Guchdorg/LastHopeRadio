@@ -3,6 +3,7 @@
 
 usage: song_scores.py            score every finished song that has no score yet
        song_scores.py --follow   keep going while songs arrive; ends when all songs are scored
+       song_scores.py --dirs DIR...   both this score and tune_check.py for every song folder in DIR without them
        song_scores.py --files a.flac b.flac     just print scores
 
 Five scores from 1 to 5 go into build/yue2/songs/<id>/info.json as "songeval" (the comparison page shows them).
@@ -48,12 +49,31 @@ class Scorer:
         return {k: round(v, 3) for k, v in zip(NAMES, out)}
 
 
+def both(dirs):
+    import json
+    import warnings
+    warnings.filterwarnings("ignore")
+    for key, make in (("songeval", lambda: Scorer("cuda")), ("tune", lambda: tune_check.check)):
+        todo = [p.parent for d in dirs for p in sorted(d.glob("*/info.json")) if key not in json.loads(p.read_text())]
+        score = make() if todo else None
+        for d in todo:
+            try:
+                res = score(d / "render.flac")
+                tune_check.update_info(d, **{key: res})
+                print(d.name, key, json.dumps(res), flush=True)
+            except Exception as e:  # noqa: BLE001  counts as not checked
+                print(f"{d.name} {key}: {e.__class__.__name__}: {str(e)[:150]}", flush=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--follow", action="store_true")
     ap.add_argument("--files", nargs="*")
+    ap.add_argument("--dirs", nargs="*", type=Path)
     ap.add_argument("--cpu", action="store_true")
     a = ap.parse_args()
+    if a.dirs:
+        return both(a.dirs)
     score = Scorer("cpu" if a.cpu else "cuda")
     if a.files:
         for f in a.files:
