@@ -203,19 +203,35 @@ def push(pid, jobs, max_hours=None):
     print(f"{pid}: now has {len(jobs)} songs", flush=True)
 
 
+def spread(lists, everything):
+    """{pod: [ids]} -> the same with finished songs dropped, unassigned ones added and the lengths evened out. Songs only
+    ever move from the end of a list, never the ones a pod is about to render, so nothing is rendered twice."""
+    left = [i for i in everything if not is_done(i)]
+    ok, seen, out = set(left), set(), {}
+    for pid, ids in lists.items():
+        out[pid] = [i for i in ids if i in ok and i not in seen]
+        seen.update(out[pid])
+    for i in left:
+        if i not in seen:
+            min(out.values(), key=len).append(i)
+    while len(big := max(out.values(), key=len)) - len(small := min(out.values(), key=len)) > 6:
+        small.append(big.pop())
+    return out
+
+
 def reshare(songs):
-    """Even out the unfinished songs between the working pods, so none repeats a song or runs dry early."""
-    pods = [k for k, p in load_pods().items() if p["started"]]
-    todo = [dict(s, path=s["path"].name) for s in reversed(songs.values()) if not is_done(s["id"])]
-    if len(todo) < 8 * len(pods):        # nearly finished: let every pod end its own list
+    """Drop what this PC finished from the pods' lists and even them out."""
+    lists = {k: p["songs"] for k, p in load_pods().items() if p["started"]}
+    new = spread(lists, list(reversed(songs)))
+    if sum(map(len, new.values())) < 8 * len(new):        # nearly finished: let every pod end its own list
         return
-    for i, pid in enumerate(pods):
+    for pid, ids in new.items():
         try:
-            push(pid, todo[i::len(pods)])
+            push(pid, [dict(songs[i], path=songs[i]["path"].name) for i in ids])
         except (subprocess.CalledProcessError, OSError, TypeError) as e:
             print(f"{pid}: no new list ({e.__class__.__name__})", flush=True)
             continue
-        change_pods(lambda p: p[pid].update(songs=[s["id"] for s in todo[i::len(pods)]]) if pid in p else None)
+        change_pods(lambda p: p[pid].update(songs=ids) if pid in p else None)
 
 
 def scale(a):
@@ -241,7 +257,8 @@ def scale(a):
     if not new and not a.share:
         return
     pods = load_pods()
-    shares = {pid: todo[i::len(pods)] for i, pid in enumerate(pods)}
+    by_id = {t["id"]: t for t in todo}
+    shares = {k: [by_id[i] for i in v if i in by_id] for k, v in spread({k: p["songs"] for k, p in pods.items()}, list(by_id)).items()}
     change_pods(lambda p: [p[k].update(songs=[s["id"] for s in v]) for k, v in shares.items()])
     for pid in pods:
         if pid not in new:
