@@ -47,7 +47,8 @@ def review_instrumental(info):
         return {"why": [{"text": "Waiting for its new version (YuE2 makes the tune, new prompt)."}], "bad": 10.0}
     why, v, s = [], info.get("voice") or {}, info["new"]["seconds"]
     if v.get("share", 0) >= VOICE or statistics.median(v.get("steps") or [0]) >= VOICE_ALL:
-        why.append({"text": f"A human voice (clear in {round(v['share'] * 100)}% of the song).", "at": v.get("at")})
+        why.append({"text": f"A human voice, clear in {round(v['share'] * 100)}% of the song." if v["share"] >= VOICE
+                    else "Sounds like a soft voice through most of the song.", "at": v.get("at")})
     if not LENGTH[0] <= s <= LENGTH[1]:
         why.append({"text": f"Check: {s:.0f} s long."})
     if (info["new"].get("flags") or []) and any("silence" in f for f in info["new"]["flags"]):
