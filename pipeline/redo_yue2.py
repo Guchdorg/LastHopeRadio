@@ -32,6 +32,7 @@ from srs_common import ensure_main_venv, sha  # noqa: E402
 
 SONGS, NEW, BEST, OLD = Y.OUT / "songs", Y.OUT / "takes/new", Y.OUT / "takes/best", Y.OUT / "replaced"
 LEDGER = Y.OUT / "redo.json"
+HOLD = Y.OUT / "hold_instrumentals"         # while this file exists instrumentals wait (their prompts are being reworked)
 PAGE = "http://127.0.0.1:8101/api/vote"
 
 
@@ -59,6 +60,8 @@ def waiting(ledger, usual):
     votes, out = read(Y.OUT / "votes.json", {}), []
     for p in SONGS.glob("*/info.json"):
         sid, info = p.parent.name, read(p)
+        if R.instrumental(info) and HOLD.exists():
+            continue
         e, vote = ledger.get(sid, {}), votes.get(sid)
         r = R.review(info, usual)
         if vote == "redo" or (r["why"] and vote != "keep" and not e.get("gave_up")):
