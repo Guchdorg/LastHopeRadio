@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# Start the music test's background jobs again after a logout or reboot (they are transient user services).
+# Jobs that already run are left alone. "start_yue2.sh web sync" leaves this PC's own renderer off.
+cd "$(dirname "$0")/.." || exit 1
+R=$PWD
+for u in ${@:-web sync render}; do
+  case $u in
+    web) cmd=(pipeline/compare_web.py) ;;
+    sync) cmd=(pipeline/runpod_render.py sync) ;;
+    render) cmd=(pipeline/render_yue2.py) ;;
+    *) echo "unknown job: $u"; exit 1 ;;
+  esac
+  if systemctl --user is-active -q lhr-yue2-$u; then echo "$u: already running"; continue; fi
+  systemctl --user reset-failed lhr-yue2-$u 2>/dev/null
+  systemd-run -q --user --unit=lhr-yue2-$u --working-directory="$R" -p StandardOutput=append:"$R/build/yue2/$u.log" \
+    -p StandardError=append:"$R/build/yue2/$u.log" -p TimeoutStopSec=60 -p Nice=10 \
+    --setenv=PATH="$PATH" --setenv=PYTHONUNBUFFERED=1 /usr/bin/python3 "${cmd[@]}" && echo "$u: started"
+done
