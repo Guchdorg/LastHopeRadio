@@ -110,6 +110,11 @@ class Song:
             out += [ln.strip() for ln in body.split("\n") if ln.strip()]
         return out
 
+    def lyric_sections(self):
+        """For every line of lyric_lines(): the position in the form of the section it belongs to."""
+        return [i for i, name in enumerate(self.form)
+                for ln in self.sections.get(name, {}).get("lyrics", "").split("\n") if ln.strip()]
+
     def tags(self):
         h = self.head
         t = {"title": self.title, "artist": self.artist, "genre": h.get("genre", ""),
