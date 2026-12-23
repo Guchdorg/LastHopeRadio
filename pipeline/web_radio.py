@@ -8,8 +8,10 @@ pass. New ones join when the clock is set, or after 6 hours, so the show is not 
 finished files under build/yue2/songs, build/dj and build/jingles are served (read-only, with Range support for seeking).
 """
 import argparse
+import collections
 import json
 import re
+import statistics
 import subprocess
 import sys
 import time
@@ -202,13 +204,96 @@ def build_activity():
     return {"now": now_items, "gpu": gpu_state, "recent": events[-3:][::-1], "t": time.time()}
 
 
+EVAL = (("coherence", "Holds together"), ("musicality", "Musicality"), ("memorability", "Memorable"),
+        ("clarity", "Clear structure"), ("naturalness", "Natural phrasing"))       # SongEval's five scores
+_usual = {}                    # {genre: {metric: median over all new songs}}, refreshed with the manifest
+
+
+def flat_scores(info):
+    new = info.get("new") or {}
+    return {**(info.get("songeval") or {}), **(info.get("tune") or {}), "lyric_score": new.get("lyric_score"),
+            "seconds": new.get("seconds"), "lufs": (new.get("lufs") or {}).get("cleanq3"),
+            "voice_share": (info.get("voice") or {}).get("share")}
+
+
+def set_usual(infos):
+    by = collections.defaultdict(lambda: collections.defaultdict(list))
+    for i in infos:
+        for k, v in flat_scores(i).items():
+            if v is not None:
+                by[i["genre"]][k].append(v)
+    _usual.clear()
+    _usual.update({g: {k: statistics.median(v) for k, v in m.items()} for g, m in by.items()})
+
+
+def song_scores(sid):
+    """Everything measured on a song's current take, as rows for the player: [{name, rows: [{label, value, usual, bar, note, bad, at}]}]"""
+    info = json.loads((SONGS / sid / "info.json").read_text())
+    norm, vote = review.norms(YUE), votes().get(sid)
+    v, usual, instr, R = flat_scores(info), _usual.get(info["genre"], {}), review.instrumental(info), review
+    pct = lambda x: f"{x * 100:.0f}%"                                     # noqa: E731
+    clock = lambda x: f"{int(x) // 60}:{int(x) % 60:02d}"                 # noqa: E731
+    out = []
+
+    def row(key, label, fmt, bar=None, note="", bad=False, at=None, value=None, use=None):
+        x, u = v.get(key) if value is None else value, usual.get(key) if use is None else use
+        if x is not None:
+            out[-1]["rows"].append({"label": label, "value": fmt(x), "usual": "" if u is None else fmt(u),
+                                    "bar": None if bar is None else round(min(1, max(0, bar(x))), 3), "note": note, "bad": bool(bad), "at": at})
+
+    def section(name):
+        out.append({"name": name, "rows": []})
+    section("Song quality, 1 to 5")
+    five, bar5 = (lambda x: f"{x:.2f}"), (lambda x: (x - 1) / 4)
+    if info.get("songeval"):
+        total, n = R.score(info), norm.get(info["genre"])
+        row("", "Overall", five, bar5, "" if instr or n is None else f"flagged at {n - R.BELOW:.2f} or lower",
+            not instr and n is not None and n - total >= R.BELOW, value=total, use=n)
+    for k, label in EVAL:
+        row(k, label, five, bar5)
+    t = info.get("tune") or {}
+    if not instr:
+        section("Singing")
+        same = lambda x: x                                                # noqa: E731
+        if t.get("notes"):
+            row("off_share", "Off tune, whole song", pct, same, f"flagged at {pct(R.SHARE)}", t["off_share"] >= R.SHARE)
+            row("worst_off", "Off tune, worst 15 s", pct, same, f"flagged at {pct(R.WORST)}", t["worst_off"] >= R.WORST,
+                t["worst_at"] if t["worst_off"] else None)
+            row("outside_key", "Outside the key, whole song", pct, same, f"flagged at {pct(R.SHARE)}", t["outside_key"] >= R.SHARE)
+            row("worst_key", "Outside the key, worst 15 s", pct, same, f"flagged at {pct(R.WORST)}", t["worst_key"] >= R.WORST,
+                t["worst_key_at"] if t["worst_key"] else None)
+            row("off_cents", "Average miss", lambda x: f"{x:.1f} cents", None, "100 cents = one semitone; lower is better")
+            row("bias", "Leans sharp or flat", lambda x: f"{x:+.1f} cents", None, "+ is sharp, - is flat")
+            row("band_fit", "Notes fit the band", pct, same, "higher is better")
+            row("notes", "Held notes measured", lambda x: f"{x:.0f}")
+        rec = v["lyric_score"]
+        row("lyric_score", "Lyrics understood", pct, same, f"flagged below {pct(R.LYRICS)}", rec < R.LYRICS)
+    if info.get("voice"):
+        section("Human voice")
+        vo = info["voice"]
+        soft = statistics.median(vo.get("steps") or [0])
+        row("voice_share", "Clear voice", pct, lambda x: x, f"flagged at {pct(R.VOICE)} of the song", vo["share"] >= R.VOICE)
+        row("", "Soft voice throughout", pct, lambda x: x, f"flagged at {pct(R.VOICE_ALL)}", soft >= R.VOICE_ALL, value=soft)
+        row("", "Strongest moment", pct, lambda x: x, "", at=vo["at"] if vo["max"] else None, value=vo["max"])
+    section("Recording")
+    row("seconds", "Length", clock, None, f"flagged outside {clock(R.LENGTH[0])} to {clock(R.LENGTH[1])}" if instr else "",
+        instr and not R.LENGTH[0] <= v["seconds"] <= R.LENGTH[1])
+    row("lufs", "Loudness", lambda x: f"{x:.1f} LUFS")
+    why = [w["text"] for w in R.review(info, norm)["why"]]
+    take = info.get("take")
+    return {"id": sid, "genre": info["genre"].replace("_", " "), "sections": [x for x in out if x["rows"]], "why": why,
+            "vote": vote, "tries": take.get("tries") if take else None,
+            "unmeasured": "" if instr or t.get("notes") else "Tuning not measured: too few held notes, usual for rap."
+            if "tune" in info else "Tuning not measured yet."}
+
+
 def build_manifest():
     if _cache["data"] and time.time() - _cache["t"] < 30:
         return _cache["data"]
     artists = {a["id"]: a for a in parse_yaml_list((ROOT / "content/artists.yaml").read_text())}
     held = {(f["kind"], f["id"]) for f in flag_states() if f["state"] in ("waiting", "removed")}   # out of rotation
     songs = []
-    vote, usual = votes(), review.norms(YUE)
+    vote, usual, infos = votes(), review.norms(YUE), []
     for info_p in sorted(SONGS.glob("*/info.json")):
         meta_p, sid = info_p.with_name("meta.json"), info_p.parent.name
         src = ROOT / "content/songs" / f"{sid}.fms"
@@ -218,6 +303,7 @@ def build_manifest():
             m, info = json.loads(meta_p.read_text()), json.loads(info_p.read_text())
         except FileNotFoundError:        # being replaced right now
             continue
+        infos.append(info)
         if ("song", sid) in held or not review.on_air(info, vote.get(sid), usual) or not (meta_p.parent / SONG_FILE).exists():
             continue
         h = song_header(src)
@@ -228,6 +314,7 @@ def build_manifest():
             "energy": int(h.get("energy", "3") or 3), "tod": h.get("tod", "any"), "feat": song_features(h),
             "ms": m["duration_ms"], "url": f"/a/songs/{sid}/{SONG_FILE}", "lines": m.get("lines", []),
         })
+    set_usual(infos)
     clips = []
     try:     # tags come from the live content files, so a tag edit (e.g. lead=yes) needs no re-record
         _cc = load_content(ROOT / "content").clips
@@ -494,6 +581,12 @@ class Handler(BaseHTTPRequestHandler):
             return self._send_file(f, "video/mp4" if mt.group(2) == "mp4" else "image/jpeg")
         if path == "/manifest.json":
             return self._send(200, json.dumps(build_manifest()).encode(), "application/json")
+        ms = re.match(r"^/scores/([A-Za-z0-9_\-]+)$", path)
+        if ms:
+            try:
+                return self._send(200, json.dumps(song_scores(ms.group(1))).encode(), "application/json")
+            except FileNotFoundError:
+                return self._send(404, b"not found", "text/plain")
         if path == "/activity.json":
             return self._send(200, json.dumps(build_activity()).encode(), "application/json")
         if path == "/flags.json":
@@ -595,6 +688,13 @@ table.g td.n{text-align:right;font-family:ui-monospace,monospace;white-space:now
 .clk input[type=number],.clk input[type=time],.clk select{background:#2b251d;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:5px 7px;font:13px ui-monospace,monospace}
 .clk input[type=number]{width:70px}
 @media(max-width:560px){.cards{grid-template-columns:1fr 1fr}}
+#scores{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}#scores summary{cursor:pointer;font-size:14px}
+#scores table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}#scores td,#scores th{padding:3px 6px 3px 0;text-align:left;vertical-align:middle}
+#scores th{font-weight:normal;color:var(--dim)}#scores tr.sec th{padding-top:12px}#scores tr.sec th:first-child{color:var(--amber)}
+#scores td.v{font-family:ui-monospace,monospace;white-space:nowrap}#scores td.u,#scores td.o{color:var(--dim)}#scores td.u{white-space:nowrap}
+#scores .pb{width:90px;height:6px;margin:0}#scores tr.bad td,#scores .badt{color:#ff9d7a}#scores tr.bad .pb i{background:#ff9d7a}
+#scores button{padding:1px 7px;font-size:12px}#scores p{margin:8px 0 0;font-size:13px}
+@media(max-width:560px){#scores .b{display:none}#scores td.v,#scores td.u{white-space:normal}}
 #hist .ht{font-style:normal;opacity:.6;font-size:.85em;font-variant-numeric:tabular-nums}
 #hist em.hb,#hist em.hs{font-style:normal;font-size:.7em;font-weight:700;letter-spacing:.05em;padding:1px 5px;border-radius:3px;background:#444;color:#ddd}
 #hist .h-song em.hb{background:#2d5a8a}#hist .h-dj em.hb{background:#7a5a1e}#hist .h-jingle em.hb{background:#6a2d7a}#hist .h-silence em.hb{background:#555}
@@ -617,6 +717,7 @@ table.g td.n{text-align:right;font-family:ui-monospace,monospace;white-space:now
     <label title="Sandbox option Talk amount">Talk <select id="talkamt"><option value="0.6">Less</option><option value="1.0" selected>Normal</option><option value="1.5">More</option></select></label> <label title="Sandbox option Overnight: what airs while Milo sleeps">Overnight <select id="sleepmode"><option value="automation">Automation</option><option value="deadair">Dead air</option><option value="mix">Mix</option></select></label>
   </div>
   <div class="stat" id="stat"></div>
+  <details id="scores" open hidden><summary id="scsum">Scores</summary><div id="scbody"></div></details>
 </div>
 <div class="clk"><div class="live" id="gclock">&nbsp;</div>
   <div class="ctl">
@@ -821,6 +922,28 @@ function planNext(){
     if(intro){out.push(item('dj',intro));if(!st.recentClips.includes(intro.id))st.recentClips.push(intro.id)}
   }else st.sinceBreak++;
   out.push(item('song',s));return out}
+// ---- scores of the song that is playing (measured on its current take)
+let scFor=null;
+try{$('scores').open=localStorage.getItem('lhrScores')!=='closed'}catch(e){}
+$('scores').ontoggle=()=>{try{localStorage.setItem('lhrScores',$('scores').open?'open':'closed')}catch(e){}};
+function scEl(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+async function showScores(){
+  const me=cur;if(me===scFor)return;scFor=me;
+  if(!me||me.kind!=='song'){$('scores').hidden=true;return}
+  let d;try{const r=await fetch('scores/'+me.id);if(!r.ok)throw new Error(r.status);d=await r.json()}
+  catch(e){if(cur===me){$('scsum').textContent='Scores could not be loaded';$('scbody').replaceChildren();$('scores').hidden=false}return}
+  if(cur!==me)return;
+  $('scsum').textContent='Scores: '+(d.why.length?(d.vote==='keep'?'flagged, but you kept it':'flagged'):'passes every check')+(d.tries?` (new take, try ${d.tries})`:'');
+  const t=scEl('table');
+  d.sections.forEach((s,n)=>{const h=scEl('tr','sec');h.append(scEl('th','',s.name),scEl('th','b'),scEl('th'),scEl('th','',n?'':'Usual '+d.genre),scEl('th'));t.append(h);
+    for(const r of s.rows){const tr=scEl('tr',r.bad?'bad':''),b=scEl('td','b'),o=scEl('td','o',r.note);
+      if(r.bar!=null){const p=scEl('div','pb'),i=scEl('i','r');i.style.width=100*r.bar+'%';p.append(i);b.append(p)}
+      if(r.at!=null){const g=scEl('button','',`▶ ${Math.floor(r.at/60)}:${String(r.at%60).padStart(2,'0')}`);g.title='Jump to this moment';
+        g.onclick=()=>{if(cur===me)audio.currentTime=Math.max(0,r.at-1)};if(r.note)o.append(' ');o.append(g)}
+      tr.append(scEl('td','',r.label),b,scEl('td','v',r.value),scEl('td','v u',r.usual),o);t.append(tr)}});
+  $('scbody').replaceChildren(...d.why.map(w=>scEl('p','badt',w)),t,...(d.unmeasured?[scEl('p','',d.unmeasured)]:[]));
+  $('scores').hidden=false}
+setInterval(showScores,300);
 let FL={};   // "kind:id" -> state
 async function loadFlags(){try{const L=await (await fetch('flags.json')).json();FL={};L.forEach(f=>FL[f.kind+':'+f.id]=f.state);
   document.querySelectorAll('[data-fk]').forEach(b=>paintFlag(b))}catch(e){}}
