@@ -1,0 +1,787 @@
+#!/usr/bin/env python3
+"""Side-by-side listening page: the current radio songs against re-renders by the new music workflow.
+
+    python3 pipeline/compare_web.py [--port 8101] [--host 0.0.0.0] [--root DIR]
+
+A separate renderer writes build/yue2/songs/<id>/ (info.json last) and build/yue2/state.json; the page polls and
+shows each new song as it lands. This server only writes build/yue2/control.json (pause) and votes.json.
+"""
+import argparse
+import json
+import os
+import re
+import tempfile
+import threading
+import time
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
+
+ID_PAT = r"s\d{4}_[a-z0-9_]+"
+ID_RE = re.compile(ID_PAT)
+AUDIO_RE = re.compile(r"/audio/(old|new)/(full|radio|step1)/(" + ID_PAT + r")")
+AUDIO = {("old", "full"): ("build/songs", "render.flac"), ("old", "radio"): ("build/songs", "final.flac"),
+         ("new", "full"): ("build/yue2/songs", "render.flac"), ("new", "radio"): ("build/yue2/songs", "final.flac"),
+         ("new", "step1"): ("build/yue2/songs", "step1.ogg")}
+VOTES = ("old", "new", "same")
+STALE_S = 60
+OVERLAP_S = 10          # the songs cursor is handed back this far in the past; the page dedupes by id
+MAX_BODY = 4096
+
+ROOT = Path(__file__).resolve().parent.parent
+_songs = {}             # id -> (stamp, info)
+_songs_lock = threading.Lock()
+_write_lock = threading.Lock()
+
+
+def yue_dir():
+    return ROOT / "build" / "yue2"
+
+
+def read_json(path):
+    """The parsed file, or None when it is missing or unreadable."""
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+
+
+def write_json(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp = tempfile.mkstemp(dir=path.parent, prefix=path.name + ".", suffix=".tmp")
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as fh:
+            json.dump(data, fh)
+        os.chmod(tmp, 0o644)
+        os.replace(tmp, path)
+    finally:
+        if os.path.exists(tmp):
+            os.unlink(tmp)
+
+
+def songs_since(since):
+    """Finished songs whose info.json changed at or after `since`, and the cursor to ask with next time."""
+    cursor = time.time() - OVERLAP_S
+    out = []
+    try:
+        entries = list(os.scandir(yue_dir() / "songs"))
+    except OSError:
+        entries = []
+    with _songs_lock:
+        for e in entries:
+            if not ID_RE.fullmatch(e.name):
+                continue
+            path = os.path.join(e.path, "info.json")
+            try:
+                st = os.stat(path)
+            except OSError:
+                continue
+            stamp = max(st.st_mtime, st.st_ctime)          # ctime also moves on the renderer's rename
+            hit = _songs.get(e.name)
+            if not hit or hit[0] != (stamp, st.st_size):
+                info = read_json(Path(path))
+                if not isinstance(info, dict):
+                    cursor = min(cursor, stamp)            # unreadable for now: ask for it again
+                    continue
+                info["id"] = e.name
+                info["old_full"] = (ROOT / "build" / "songs" / e.name / "render.flac").is_file()
+                hit = _songs[e.name] = ((stamp, st.st_size), info)
+            if stamp >= since:
+                out.append(hit[1])
+    return {"now": cursor, "songs": out}
+
+
+def status():
+    now = time.time()
+    state = read_json(yue_dir() / "state.json")
+    if not isinstance(state, dict):
+        state = None
+    stale = False
+    if state and state.get("state") not in ("finished", "stopped"):
+        updated = state.get("updated")
+        stale = not isinstance(updated, (int, float)) or now - updated > STALE_S
+    control = read_json(yue_dir() / "control.json")
+    votes = read_json(yue_dir() / "votes.json")
+    return {"now": now, "state": state, "stale": stale,
+            "pause": bool(isinstance(control, dict) and control.get("pause") is True),
+            "votes": votes if isinstance(votes, dict) else {}}
+
+
+def set_vote(sid, vote):
+    path = yue_dir() / "votes.json"
+    with _write_lock:
+        votes = read_json(path)
+        if not isinstance(votes, dict):
+            if path.exists():
+                raise OSError("votes.json is unreadable; not overwriting it")
+            votes = {}
+        if vote is None:
+            votes.pop(sid, None)
+        else:
+            votes[sid] = vote
+        write_json(path, votes)
+
+
+class Handler(BaseHTTPRequestHandler):
+    def log_message(self, fmt, *args):
+        pass
+
+    def handle(self):
+        try:
+            super().handle()
+        except (BrokenPipeError, ConnectionResetError, TimeoutError):
+            pass
+
+    def _send(self, code, body, ctype):
+        self.send_response(code)
+        self.send_header("Content-Type", ctype)
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Cache-Control", "no-cache")
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.end_headers()
+        if self.command != "HEAD":
+            self.wfile.write(body)
+
+    def _json(self, data, code=200):
+        self._send(code, json.dumps(data).encode(), "application/json")
+
+    def _error(self, code, message):
+        self._json({"ok": False, "error": message}, code)
+
+    def _audio(self, side, version, sid):
+        if (side, version) not in AUDIO:
+            return self._error(404, "not found")
+        folder, name = AUDIO[(side, version)]
+        try:
+            fh = open(ROOT / folder / sid / name, "rb")
+        except OSError:
+            return self._error(404, "not found")
+        with fh:
+            size = os.fstat(fh.fileno()).st_size
+            start, end, code = 0, size - 1, 200
+            m = re.fullmatch(r"bytes=(\d*)-(\d*)", self.headers.get("Range", "").strip())
+            if m and (m.group(1) or m.group(2)):
+                if m.group(1):
+                    start = int(m.group(1))
+                    if m.group(2):
+                        end = min(int(m.group(2)), size - 1)
+                else:
+                    start = max(0, size - int(m.group(2)))
+                if start > end or start >= size:
+                    self.send_response(416)
+                    self.send_header("Content-Range", f"bytes */{size}")
+                    self.send_header("Content-Length", "0")
+                    self.end_headers()
+                    return
+                code = 206
+            self.send_response(code)
+            if code == 206:
+                self.send_header("Content-Range", f"bytes {start}-{end}/{size}")
+            self.send_header("Content-Type", "audio/ogg" if name.endswith(".ogg") else "audio/flac")
+            self.send_header("Accept-Ranges", "bytes")
+            self.send_header("Content-Length", str(end - start + 1))
+            self.send_header("Cache-Control", "no-cache")
+            self.end_headers()
+            if self.command == "HEAD":
+                return
+            fh.seek(start)
+            left = end - start + 1
+            while left > 0:
+                chunk = fh.read(min(65536, left))
+                if not chunk:
+                    break
+                self.wfile.write(chunk)
+                left -= len(chunk)
+
+    def do_GET(self):
+        url = urlsplit(self.path)
+        if url.path in ("/", "/index.html"):
+            return self._send(200, PAGE.encode(), "text/html; charset=utf-8")
+        if url.path == "/api/status":
+            return self._json(status())
+        if url.path == "/api/songs":
+            try:
+                since = float(parse_qs(url.query).get("since", ["0"])[0])
+            except ValueError:
+                return self._error(400, "bad since")
+            return self._json(songs_since(since))
+        m = AUDIO_RE.fullmatch(url.path)
+        if m:
+            return self._audio(*m.groups())
+        return self._error(404, "not found")
+
+    do_HEAD = do_GET
+
+    def do_POST(self):
+        self.connection.settimeout(10)
+        try:
+            length = int(self.headers.get("Content-Length", ""))
+        except ValueError:
+            return self._error(411, "Content-Length required")
+        if length < 0:
+            return self._error(400, "bad Content-Length")
+        # drain before answering, so a refusal reaches the client instead of a connection reset
+        raw = self.rfile.read(min(length, 65536))
+        if self.headers.get("Content-Type", "").split(";")[0].strip().lower() != "application/json":
+            return self._error(415, "send application/json")
+        if length > MAX_BODY:
+            return self._error(413, "too large")
+        try:
+            body = json.loads(raw)
+        except (ValueError, RecursionError):
+            return self._error(400, "bad JSON")
+        if not isinstance(body, dict):
+            return self._error(400, "expected an object")
+        path = urlsplit(self.path).path
+        try:
+            if path == "/api/pause":
+                if set(body) != {"pause"} or not isinstance(body["pause"], bool):
+                    return self._error(400, 'expected {"pause": true|false}')
+                with _write_lock:
+                    write_json(yue_dir() / "control.json", {"pause": body["pause"]})
+                return self._json({"ok": True})
+            if path == "/api/vote":
+                sid, vote = body.get("id"), body.get("vote")
+                if set(body) != {"id", "vote"} or not isinstance(sid, str) or not ID_RE.fullmatch(sid) \
+                        or not (vote is None or vote in VOTES):
+                    return self._error(400, 'expected {"id": song, "vote": "old"|"new"|"same"|null}')
+                if vote is not None and not (yue_dir() / "songs" / sid / "info.json").is_file():
+                    return self._error(404, "no such song")
+                set_vote(sid, vote)
+                return self._json({"ok": True})
+        except OSError as e:
+            return self._error(500, str(e))
+        return self._error(404, "not found")
+
+
+PAGE = r"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark"><link rel="icon" href="data:,">
+<title>Last Hope Radio: music test</title>
+<style>
+:root{--bg:#f4efe4;--panel:#fffdf8;--card:#f7f2e8;--ink:#2a241b;--dim:#6b604e;--amber:#8a5200;--accent:#a96500;--on:#fff;--line:#ddd2bd}
+@media (prefers-color-scheme:dark){:root{--bg:#14120f;--panel:#1f1b16;--card:#27221b;--ink:#e9e1d2;--dim:#a89d89;--amber:#e8a33d;--accent:#e8a33d;--on:#1a140b;--line:#3d362b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Georgia,serif;overflow-anchor:none}
+.wrap{max-width:860px;margin:0 auto;padding:20px 14px 80px}
+h1{font-size:23px;margin:0 0 10px;color:var(--amber);font-weight:700}
+h2{font-size:19px;margin:0;overflow-wrap:anywhere}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.dim,.meta,.style,.note,.flags,.time{color:var(--dim);font-size:14px}
+button,select,input[type=search]{font:14px/1.2 system-ui,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:9px 13px;max-width:100%}
+button{cursor:pointer}button:hover:not(:disabled){border-color:var(--accent)}button:disabled{opacity:.45;cursor:default}
+button[aria-pressed=true],button.primary{background:var(--accent);border-color:var(--accent);color:var(--on);font-weight:600}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+input[type=range],input[type=checkbox]{accent-color:var(--accent)}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:8px 0}.bar i{display:block;height:100%;width:0;background:var(--accent)}
+.line{display:flex;gap:8px 16px;align-items:center;flex-wrap:wrap}
+.spread{justify-content:space-between}
+.tally b{color:var(--amber)}
+.controls label{display:flex;gap:6px;align-items:center;font:14px system-ui,sans-serif;min-height:36px}
+.seg{display:flex}.seg button{border-radius:0}.seg button:first-child{border-radius:6px 0 0 6px}.seg button:last-child{border-radius:0 6px 6px 0}
+input[type=search]{flex:1 1 180px}
+ul{list-style:none;margin:0;padding:0}
+.style{margin:4px 0 10px;overflow-wrap:anywhere}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:620px){.pair{grid-template-columns:1fr}}
+.card{background:var(--card);border:2px solid var(--line);border-radius:8px;padding:10px 12px;min-width:0}
+.card.active{border-color:var(--accent)}
+.card h3{font-size:15px;margin:0 0 8px}
+.player{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.player button{min-width:72px}.player input{flex:1 1 110px;min-width:0}
+.time{font-variant-numeric:tabular-nums;font-family:system-ui,sans-serif;font-size:13px}
+.card p{margin:6px 0 0;font-size:14px}
+.card button.small{margin-top:10px;font-size:12px;padding:6px 10px}
+.votes{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.votes button{flex:1 1 110px}
+details{margin-top:10px}summary{cursor:pointer;color:var(--dim);font-size:14px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Georgia,serif;margin:8px 0 0}
+#keys{font-size:13px}
+#more{display:block;margin:6px auto}
+[hidden]{display:none!important}
+</style></head><body><div class="wrap">
+<header class="box">
+  <h1>Last Hope Radio: music test</h1>
+  <div class="line spread"><div id="now" role="status">Connecting.</div><button id="pause" type="button" disabled>Pause</button></div>
+  <div class="bar" id="bar" role="progressbar" aria-label="Songs rendered" aria-valuemin="0"><i></i></div>
+  <div class="dim" id="numbers"></div>
+  <div class="tally" id="tally"></div>
+  <div class="note" id="problem" role="alert"></div>
+</header>
+<section class="box controls" aria-label="Listening controls">
+  <div class="line">
+    <div class="seg" role="group" aria-label="Sound version">
+      <button type="button" id="v-full" aria-pressed="true">Full quality</button>
+      <button type="button" id="v-radio" aria-pressed="false">As heard in game</button>
+    </div>
+    <label><input type="checkbox" id="match" checked> Match loudness</label>
+    <label><input type="checkbox" id="unjudged"> Not judged yet</label>
+  </div>
+  <div class="line" style="margin-top:10px">
+    <label>Genre <select id="genre"><option value="">All genres</option></select></label>
+    <input type="search" id="search" placeholder="Search title, artist, style, lyrics" aria-label="Search">
+  </div>
+  <div class="dim" id="keys" style="margin-top:8px">Keys: space play or pause, A Current, B New (same position), left and right arrows seek 5 seconds.</div>
+</section>
+<div class="dim" id="count" style="margin:0 2px 8px"></div>
+<ul id="list"></ul>
+<button type="button" id="more" hidden>Show more</button>
+</div>
+<script>
+"use strict";
+const PAGE_SIZE = 60;
+const songs = new Map();      // id -> info
+const rows = new Map();       // id -> row (built only once shown)
+const sticky = new Set();     // judged while "not judged yet" was on: stay until the filters change
+const audio = new Audio();
+audio.preload = "auto";
+let order = [], votes = {}, limit = PAGE_SIZE, cursor = 0;
+let version = "full", cur = null, pending = null, dragging = null, audioError = "";
+let status = null, skew = 0, voteBusy = 0, voteSeq = 0, pauseBusy = false;
+
+const $ = id => document.getElementById(id);
+function el(tag, cls, text) {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text !== undefined) n.textContent = text;
+  return n;
+}
+function button(text, cls, onclick) {
+  const b = el("button", cls, text);
+  b.type = "button";
+  b.addEventListener("click", onclick);
+  return b;
+}
+function setText(node, text) { if (node.textContent !== text) node.textContent = text; }
+const num = v => typeof v === "number" && isFinite(v);
+function clock(s) {
+  s = Math.max(0, Math.floor(num(s) ? s : 0));
+  const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60, ss = String(s % 60).padStart(2, "0");
+  return h ? h + ":" + String(m).padStart(2, "0") + ":" + ss : m + ":" + ss;
+}
+
+/* ---- sound ---------------------------------------------------------------------------------------------- */
+const cardOf = side => side === "old" ? "old" : "new";
+const available = (s, side) => !(side === "old" && version === "full" && s.old_full === false);
+const url = (id, side) => "/audio/" + (side === "step1" ? "new/step1" : side + "/" + version) + "/" + id;
+function infoSeconds(s, side) {          // step 1 has no length of its own in info.json: same song as New
+  const v = ((side === "old" ? s.old : s.new) || {}).seconds;
+  return num(v) && v > 0 ? v : 0;
+}
+function duration() {
+  if (!cur) return 0;
+  if (pending === null && isFinite(audio.duration) && audio.duration > 0) return audio.duration;
+  return infoSeconds(songs.get(cur.id), cur.side);
+}
+const position = () => pending !== null ? pending : audio.currentTime;
+
+function setVolume() {
+  let v = 1;
+  if (cur && $("match").checked) {
+    const s = songs.get(cur.id);
+    const a = ((s.old || {}).lufs || {})[version], b = ((s.new || {}).lufs || {})[version];
+    const mine = cur.side === "step1" ? ((s.new || {}).lufs || {}).step1 : cur.side === "old" ? a : b;
+    if (num(a) && num(b) && num(mine)) v = Math.min(1, Math.pow(10, (Math.min(a, b) - mine) / 20));
+  }
+  audio.volume = v;
+}
+function start() {
+  const p = audio.play();
+  if (p) p.catch(e => { if (e.name === "NotAllowedError") { audioError = "Press Play to start."; paint(); } });   // other failures raise "error"
+}
+function load(id, side, at, play) {
+  const old = cur;
+  audio.pause();
+  cur = {id: id, side: side};
+  pending = Math.max(0, at || 0);
+  audioError = "";
+  audio.src = url(id, side);
+  setVolume();
+  if (play) start();
+  if (old && old.id !== id) paintRow(old.id);
+  paint();
+}
+function unload() {
+  const old = cur;
+  audio.pause();
+  cur = null; pending = null; audioError = "";
+  audio.removeAttribute("src");
+  audio.load();
+  if (old) paintRow(old.id);
+}
+/* Play on one side: toggles if it is already the loaded one, otherwise same song keeps the relative position. */
+function choose(id, side, toggle) {
+  const s = songs.get(id);
+  if (!s || !available(s, side)) return;
+  if (cur && cur.id === id && cur.side === side && !audioError) {
+    if (!toggle) { if (audio.paused) start(); }
+    else if (audio.paused) start(); else audio.pause();
+    return;
+  }
+  let at = 0;
+  if (cur && cur.id === id) {
+    const d = duration(), t = infoSeconds(s, side);
+    if (d > 0) at = Math.min(1, position() / d) * t;
+  }
+  load(id, side, at, true);
+}
+function seekTo(t) {
+  if (!cur) return;
+  const d = duration();
+  t = Math.max(0, d > 0 ? Math.min(t, d - 0.05) : t);
+  if (pending !== null) pending = t; else audio.currentTime = t;
+  paint();
+}
+audio.addEventListener("loadedmetadata", () => {
+  if (pending === null) return;
+  const t = isFinite(audio.duration) ? Math.min(pending, Math.max(0, audio.duration - 0.05)) : pending;
+  pending = null;
+  if (t > 0) audio.currentTime = t;
+  paint();
+});
+audio.addEventListener("ended", () => { audio.currentTime = 0; paint(); });
+audio.addEventListener("error", () => { if (cur) { audioError = "Could not play this file."; paint(); } });
+for (const e of ["play", "pause", "timeupdate", "seeked", "durationchange"]) audio.addEventListener(e, () => paint());
+
+function setVersion(v) {
+  if (v === version) return;
+  const at = cur ? position() : 0, playing = cur && !audio.paused;
+  version = v;
+  $("v-full").setAttribute("aria-pressed", v === "full");
+  $("v-radio").setAttribute("aria-pressed", v === "radio");
+  if (cur) {
+    if (!available(songs.get(cur.id), cur.side)) unload();
+    else if (cur.side !== "step1") load(cur.id, cur.side, at, playing);
+    else setVolume();
+  }
+  for (const id of rows.keys()) paintRow(id);
+}
+
+/* ---- rows ------------------------------------------------------------------------------------------------ */
+function sideCard(id, side, label) {
+  const c = {node: el("div", "card")};
+  c.node.appendChild(el("h3", "", label));
+  const p = el("div", "player");
+  c.play = button("Play", "", () => choose(id, side, true));
+  c.seek = el("input");
+  c.seek.type = "range"; c.seek.min = 0; c.seek.step = 0.1; c.seek.value = 0;
+  c.seek.setAttribute("aria-label", label + " position");
+  c.seek.addEventListener("pointerdown", () => { dragging = c.seek; });
+  c.seek.addEventListener("input", () => {
+    const t = Number(c.seek.value);
+    if (cur && cur.id === id && cardOf(cur.side) === side) seekTo(t);
+    else load(id, side, t, cur !== null && !audio.paused);
+  });
+  c.time = el("span", "time");
+  p.append(c.play, c.seek, c.time);
+  c.lyric = el("p"); c.flags = el("p", "flags"); c.note = el("p", "note");
+  c.node.append(p, c.lyric, c.flags, c.note);
+  return c;
+}
+function makeRow(id) {
+  const s = songs.get(id);
+  const r = {node: el("li", "box"), id: id};
+  r.node.appendChild(el("h2", "", s.title || id));
+  const bits = [s.artist, s.genre, num(s.bpm) ? Math.round(s.bpm * 10) / 10 + " bpm" : "", s.key].filter(Boolean);
+  r.node.appendChild(el("div", "meta", bits.join(" \u00b7 ")));
+  r.node.appendChild(el("div", "style", s.style || ""));
+  const pair = el("div", "pair");
+  r.old = sideCard(id, "old", "Current");
+  r.new = sideCard(id, "new", "New");
+  r.step1 = button("", "small", () => choose(id, "step1", true));
+  r.new.node.appendChild(r.step1);
+  pair.append(r.old.node, r.new.node);
+  r.node.appendChild(pair);
+  const v = el("div", "votes");
+  v.setAttribute("role", "group");
+  v.setAttribute("aria-label", "Which is better");
+  r.votes = {};
+  for (const [key, text] of [["old", "Current better"], ["new", "New better"], ["same", "Same"]]) {
+    r.votes[key] = button(text, "", () => vote(id, votes[id] === key ? null : key));
+    v.appendChild(r.votes[key]);
+  }
+  r.node.appendChild(v);
+  r.details = el("details");
+  r.details.append(el("summary", "", "Lyrics"), el("pre", "", s.lyrics || "No lyrics recorded."));
+  r.node.appendChild(r.details);
+  return r;
+}
+function paintRow(id) {
+  const r = rows.get(id);
+  if (!r) return;
+  const s = songs.get(id);
+  for (const side of ["old", "new"]) {
+    const c = r[side], data = s[side] || {};
+    const active = !!cur && cur.id === id && cardOf(cur.side) === side;
+    const playSide = active && cur.side === side;
+    const ok = available(s, side);
+    const total = active ? duration() : infoSeconds(s, side);
+    const at = active ? position() : 0;
+    c.node.classList.toggle("active", active);
+    c.play.disabled = c.seek.disabled = !ok;
+    setText(c.play, playSide && !audio.paused ? "Pause" : "Play");
+    c.play.setAttribute("aria-label", c.play.textContent + " " + (side === "old" ? "Current" : "New") + ": " + (s.title || id));
+    c.seek.max = total || 1;
+    if (dragging !== c.seek) c.seek.value = at;
+    setText(c.time, clock(at) + " / " + clock(total));
+    setText(c.lyric, num(data.lyric_score) ? "Lyrics understood " + Math.round(data.lyric_score * 100) + "%" : "Lyrics understood: not measured");
+    const flags = Array.isArray(data.flags) ? data.flags : [];
+    setText(c.flags, flags.length ? "QC flags: " + flags.join(", ") : "No QC flags");
+    let note = !ok ? "original render not kept" : "";
+    if (active && cur.side === "step1") note = "Playing step 1, before YuE2. It has no in-game version.";
+    if (active && audioError) note = audioError;
+    setText(c.note, note);
+  }
+  const s1 = !!cur && cur.id === id && cur.side === "step1" && !audio.paused;
+  setText(r.step1, s1 ? "Pause step 1" : "Hear step 1 only (before YuE2)");
+  for (const key in r.votes) r.votes[key].setAttribute("aria-pressed", votes[id] === key);
+}
+function paint() { if (cur) paintRow(cur.id); }
+
+/* ---- list ------------------------------------------------------------------------------------------------ */
+function matches(s) {
+  const g = $("genre").value, q = $("search").value.trim().toLowerCase();
+  if (g && s.genre !== g) return false;
+  if ($("unjudged").checked && votes[s.id] && !sticky.has(s.id)) return false;
+  if (q && ![s.title, s.artist, s.style, s.genre, s.id, s.lyrics].join("\n").toLowerCase().includes(q)) return false;
+  return true;
+}
+/* Change the page without moving what the reader is looking at. */
+function keepPlace(change) {
+  const list = $("list");
+  let anchor = null, top = 0;
+  if (list.getBoundingClientRect().top < 0) {
+    for (const node of list.children) {
+      const b = node.getBoundingClientRect();
+      if (b.bottom > 0) { anchor = node.dataset.id; top = b.top; break; }
+    }
+  }
+  change();
+  const r = anchor && rows.get(anchor);
+  if (r && r.node.isConnected) {
+    const d = r.node.getBoundingClientRect().top - top;
+    if (d) scrollBy(0, d);
+  }
+}
+function render() { keepPlace(rebuild); }
+function rebuild() {
+  const list = $("list");
+  const filtered = order.filter(id => matches(songs.get(id)));
+  let lastSeen = null;
+  for (const node of list.children) {
+    const b = node.getBoundingClientRect();
+    if (b.top > innerHeight) break;
+    if (b.bottom > 0) lastSeen = node.dataset.id;
+  }
+  let n = limit;          // rows on screen, playing, or with lyrics open are never pushed out by new arrivals
+  filtered.forEach((id, i) => {
+    const r = rows.get(id);
+    if (i >= n && (id === lastSeen || (cur && cur.id === id) || (r && r.node.isConnected && r.details.open))) n = i + 1;
+  });
+  const shown = filtered.slice(0, n);
+  const keep = new Set(shown);
+  for (const node of Array.from(list.children)) if (!keep.has(node.dataset.id)) node.remove();
+  shown.forEach((id, i) => {
+    let r = rows.get(id);
+    if (!r) { r = makeRow(id); r.node.dataset.id = id; rows.set(id, r); }
+    if (list.children[i] !== r.node) list.insertBefore(r.node, list.children[i] || null);
+    paintRow(id);
+  });
+  $("more").hidden = filtered.length <= shown.length;
+  setText($("count"), !order.length ? "No songs finished yet. Each one appears here as soon as it is done."
+    : filtered.length ? "Showing " + shown.length + " of " + filtered.length + " songs, newest first"
+    : "No songs match these filters.");
+}
+function addSongs(list) {
+  keepPlace(() => updateSongs(list));      // one anchor around the row swaps and the re-ordering
+}
+function updateSongs(list) {
+  let changed = false;
+  for (const s of list) {
+    const had = songs.get(s.id);
+    if (had && JSON.stringify(had) === JSON.stringify(s)) continue;
+    songs.set(s.id, s);
+    changed = true;
+    const r = rows.get(s.id);
+    if (r) {                                   // rendered again: rebuild the row in place
+      const fresh = makeRow(s.id);
+      fresh.node.dataset.id = s.id;
+      fresh.details.open = r.details.open;
+      r.node.replaceWith(fresh.node);
+      rows.set(s.id, fresh);
+      paintRow(s.id);                          // full height at once
+      if (cur && cur.id === s.id) unload();
+    }
+  }
+  if (!changed) return;
+  order = Array.from(songs.keys()).sort((a, b) => (songs.get(b).done_at || 0) - (songs.get(a).done_at || 0) || b.localeCompare(a));
+  const sel = $("genre"), have = new Set(Array.from(sel.options, o => o.value));
+  for (const g of Array.from(new Set(Array.from(songs.values(), s => s.genre).filter(Boolean))).sort()) {
+    if (have.has(g)) continue;
+    const o = el("option", "", g);
+    o.value = g;
+    sel.insertBefore(o, Array.from(sel.options).slice(1).find(x => x.value > g) || null);
+  }
+  rebuild();
+}
+
+/* ---- header ----------------------------------------------------------------------------------------------- */
+function header() { keepPlace(drawHeader); }
+function drawHeader() {
+  const tally = {old: 0, new: 0, same: 0};
+  for (const id in votes) if (votes[id] in tally) tally[votes[id]]++;
+  const t = $("tally");
+  const text = "Current better " + tally.old + " \u00b7 New better " + tally.new + " \u00b7 Same " + tally.same;
+  if (t.textContent !== text) t.textContent = text;
+  if (!status) return;
+  const st = status.state, pause = status.pause, c = st && st.current;
+  let line;
+  if (!st) line = "Waiting for the renderer to start.";
+  else if (status.stale) line = "Renderer not running.";
+  else if (st.state === "rendering" && c) {
+    line = "Rendering: " + (c.title || c.id) + (c.genre ? " (" + c.genre + ")" : "") + (c.stage ? ", " + c.stage : "")
+      + (num(c.started) ? ", " + clock(Date.now() / 1000 + skew - c.started) : "");
+  } else {
+    const words = {starting: "Starting.", rendering: "Rendering.", paused: "Paused.", finished: "Finished: every song is done.",
+                   stopped: "Renderer stopped.", error: "Renderer error."};
+    line = words[st.state] || String(st.state);
+    if (st.message) line += " " + st.message;
+  }
+  const running = st && !status.stale && st.state !== "finished" && st.state !== "stopped";
+  if (pause && running && st.state === "rendering") line = "Pausing after this song. " + line;
+  else if (pause && !(running && st.state === "paused")) line += " Pause is on.";
+  setText($("now"), line);
+  const b = $("pause");
+  b.disabled = pauseBusy;
+  setText(b, pause ? "Resume" : "Pause");
+  const done = st && num(st.done) ? st.done : 0, total = st && num(st.total) ? st.total : 0, failed = st && num(st.failed) ? st.failed : 0;
+  const pct = total ? Math.min(100, 100 * done / total) : 0;
+  $("bar").firstElementChild.style.width = pct + "%";
+  $("bar").setAttribute("aria-valuemax", total);
+  $("bar").setAttribute("aria-valuenow", done);
+  let n = st ? done + " of " + total + " songs done" : songs.size + " songs done";
+  if (failed) n += ", " + failed + " failed";
+  if (st && num(st.avg_s) && st.avg_s > 0) {
+    n += " \u00b7 " + (st.avg_s / 60).toFixed(1) + " minutes per song";
+    let left = Math.round(Math.max(0, total - done - failed) * st.avg_s / 60);
+    if (left > 0) {
+      const d = Math.floor(left / 1440), h = Math.floor(left / 60) % 24, m = left % 60;
+      n += " \u00b7 about " + (d ? d + " d " + h + " h" : h ? h + " h " + m + " min" : m + " min") + " left";
+    }
+  }
+  setText($("numbers"), n);
+}
+
+/* ---- server ----------------------------------------------------------------------------------------------- */
+async function getJSON(path) {
+  const r = await fetch(path, {cache: "no-store", signal: AbortSignal.timeout ? AbortSignal.timeout(30000) : undefined});
+  if (!r.ok) throw new Error("HTTP " + r.status);
+  return r.json();
+}
+async function post(path, body) {
+  const r = await fetch(path, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)});
+  if (!r.ok) throw new Error("HTTP " + r.status);
+}
+async function pollStatus() {
+  const seq = voteSeq;
+  const s = await getJSON("/api/status");
+  status = s;
+  skew = s.now - Date.now() / 1000;
+  if (!voteBusy && seq === voteSeq && JSON.stringify(s.votes) !== JSON.stringify(votes)) {
+    votes = s.votes;
+    render();
+  }
+  header();
+}
+async function pollSongs() {
+  const d = await getJSON("/api/songs?since=" + cursor);
+  addSongs(d.songs);
+  cursor = d.now;
+}
+async function poll() {
+  const res = await Promise.allSettled([pollStatus(), pollSongs()]);
+  const bad = res.find(r => r.status === "rejected");
+  if (bad) console.error(bad.reason);
+  setText($("problem"), bad ? "Cannot reach the page server. Trying again." : "");
+  setTimeout(poll, 3000);
+}
+async function vote(id, v) {
+  const before = votes[id];
+  const apply = x => { if (x) votes[id] = x; else delete votes[id]; };
+  if ($("unjudged").checked) sticky.add(id);
+  apply(v); voteSeq++; voteBusy++;
+  paintRow(id); header();
+  try { await post("/api/vote", {id: id, vote: v}); }
+  catch (e) { apply(before); setText($("problem"), "That vote was not saved."); paintRow(id); header(); }
+  finally { voteBusy--; voteSeq++; }
+}
+
+/* ---- wiring ----------------------------------------------------------------------------------------------- */
+$("pause").addEventListener("click", async () => {
+  if (!status) return;
+  const want = !status.pause;
+  pauseBusy = true; header();
+  try { await post("/api/pause", {pause: want}); status.pause = want; }
+  catch (e) { setText($("problem"), "Could not change pause."); }
+  pauseBusy = false; header();
+});
+$("v-full").addEventListener("click", () => setVersion("full"));
+$("v-radio").addEventListener("click", () => setVersion("radio"));
+$("match").addEventListener("change", setVolume);
+function refilter() { sticky.clear(); limit = PAGE_SIZE; render(); }
+$("genre").addEventListener("change", refilter);
+$("unjudged").addEventListener("change", refilter);
+$("search").addEventListener("input", refilter);
+$("more").addEventListener("click", () => { limit = $("list").children.length + PAGE_SIZE; render(); });
+for (const e of ["pointerup", "pointercancel"]) addEventListener(e, () => { dragging = null; });
+
+document.addEventListener("keydown", e => {
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  const t = e.target, tag = t.tagName;
+  if (tag === "TEXTAREA" || tag === "SELECT" || t.isContentEditable
+      || (tag === "INPUT" && t.type !== "range" && t.type !== "checkbox")) return;
+  const key = e.key.toLowerCase();
+  const first = $("list").firstElementChild;
+  const id = cur ? cur.id : first ? first.dataset.id : null;
+  if (key === " ") {
+    // a button reached with the keyboard keeps its normal space behaviour
+    if ((tag === "BUTTON" || tag === "SUMMARY" || t.type === "checkbox") && t.matches(":focus-visible")) return;
+    e.preventDefault();
+    if (e.repeat || !id) return;
+    if (cur) choose(cur.id, cur.side, true);
+    else choose(id, available(songs.get(id), "old") ? "old" : "new", true);
+  } else if (key === "a" || key === "b") {
+    if (id) choose(id, key === "a" ? "old" : "new", false);
+  } else if ((key === "arrowleft" || key === "arrowright") && cur) {
+    e.preventDefault();
+    seekTo(position() + (key === "arrowleft" ? -5 : 5));
+  }
+});
+document.addEventListener("keyup", e => {      // stop a mouse-focused button also "clicking" on space release
+  const t = e.target;
+  if (e.key === " " && (t.tagName === "BUTTON" || t.tagName === "SUMMARY") && !t.matches(":focus-visible")) e.preventDefault();
+});
+
+setInterval(header, 1000);
+poll();
+</script></body></html>
+"""
+
+
+def main():
+    global ROOT
+    ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
+    ap.add_argument("--port", type=int, default=8101)
+    ap.add_argument("--host", default="0.0.0.0")
+    ap.add_argument("--root", type=Path, default=ROOT, help="project root (default: parent of pipeline/)")
+    args = ap.parse_args()
+    ROOT = args.root.resolve()
+    srv = ThreadingHTTPServer((args.host, args.port), Handler)
+    print(f"music comparison on http://{args.host}:{args.port}/  (root {ROOT})", flush=True)
+    try:
+        srv.serve_forever()
+    except KeyboardInterrupt:
+        pass
+
+
+if __name__ == "__main__":
+    main()
