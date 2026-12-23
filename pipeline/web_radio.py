@@ -209,6 +209,23 @@ EVAL = (("coherence", "Holds together"), ("musicality", "Musicality"), ("memorab
 _usual = {}                    # {genre: {metric: median over all new songs}}, refreshed with the manifest
 
 
+LYRIC = (("title", "Earns its title"), ("genre", "Fits the genre"), ("era", "Fits the year"), ("artist", "Fits the artist"),
+         ("idea", "Idea that goes somewhere"), ("detail", "Specific images"), ("craft", "Rhyme and flow"), ("hook", "Chorus sticks"))
+_lyric = {"t": 0, "data": {}, "usual": {}}
+
+
+def lyric_ratings():
+    """content/lyric_scores.json (lyric-critic agent), read again when it changes; usual = {genre: {criterion: average}}"""
+    f = ROOT / "content/lyric_scores.json"
+    if f.exists() and f.stat().st_mtime != _lyric["t"]:
+        t, data, by = f.stat().st_mtime, json.loads(f.read_text()), collections.defaultdict(list)
+        for sid, r in data.items():
+            if (ROOT / "content/songs" / f"{sid}.fms").exists():
+                by[song_header(ROOT / "content/songs" / f"{sid}.fms").get("genre")].append({"total": r["total"], **r["scores"]})
+        _lyric.update(t=t, data=data, usual={g: {k: statistics.mean(x[k] for x in v) for k in v[0]} for g, v in by.items()})
+    return _lyric
+
+
 def flat_scores(info):
     new = info.get("new") or {}
     return {**(info.get("songeval") or {}), **(info.get("tune") or {}), "lyric_score": new.get("lyric_score"),
@@ -251,6 +268,15 @@ def song_scores(sid):
             not instr and n is not None and n - total >= R.BELOW, value=total, use=n)
     for k, label in EVAL:
         row(k, label, five, bar5)
+    ly = lyric_ratings()
+    words, wu = ly["data"].get(sid), ly["usual"].get(info["genre"], {})
+    if words:
+        section("The words, 1 to 5 (rated by AI)")
+        row("", "Overall", five, bar5, value=words["total"], use=wu.get("total"))
+        for k, label in LYRIC:
+            out[-1]["rows"].append({"label": label, "value": f"{words['scores'][k]:g}", "usual": f"{wu[k]:.1f}",
+                                    "bar": bar5(words["scores"][k]), "note": "", "bad": False, "at": None})
+        out[-1]["text"] = [f"{a}: {words[k]}" for a, k in (("Verdict", "note"), ("Best line", "best"), ("Weakest line", "worst"))]
     t = info.get("tune") or {}
     if not instr:
         section("Singing")
@@ -940,7 +966,8 @@ async function showScores(){
       if(r.bar!=null){const p=scEl('div','pb'),i=scEl('i','r');i.style.width=100*r.bar+'%';p.append(i);b.append(p)}
       if(r.at!=null){const g=scEl('button','',`▶ ${Math.floor(r.at/60)}:${String(r.at%60).padStart(2,'0')}`);g.title='Jump to this moment';
         g.onclick=()=>{if(cur===me)audio.currentTime=Math.max(0,r.at-1)};if(r.note)o.append(' ');o.append(g)}
-      tr.append(scEl('td','',r.label),b,scEl('td','v',r.value),scEl('td','v u',r.usual),o);t.append(tr)}});
+      tr.append(scEl('td','',r.label),b,scEl('td','v',r.value),scEl('td','v u',r.usual),o);t.append(tr)}
+    for(const x of s.text||[]){const tr=scEl('tr'),c=scEl('td','o',x);c.colSpan=5;tr.append(c);t.append(tr)}});
   $('scbody').replaceChildren(...d.why.map(w=>scEl('p','badt',w)),t,...(d.unmeasured?[scEl('p','',d.unmeasured)]:[]));
   $('scores').hidden=false}
 setInterval(showScores,300);

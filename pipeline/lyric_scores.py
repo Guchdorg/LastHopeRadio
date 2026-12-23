@@ -4,6 +4,7 @@
     lyric_scores.py batches [--size 25] [ids...]    write build/lyrics/batch_NNN.txt for songs without a rating
     lyric_scores.py check BATCH RESULT              is a result complete and are its quotes real?
     lyric_scores.py merge RESULT...                 checked results -> content/lyric_scores.json, with the genre-weighted total
+    lyric_scores.py second RESULT...                another rater's results for songs already rated: averaged, once per song
     lyric_scores.py report                          totals by genre and criterion, best and weakest songs
 """
 import json
@@ -27,8 +28,12 @@ def header(sid):
     return dict(re.findall(r"^([a-z_]+):\s*(.*)$", text, re.M))
 
 
+def info(sid):
+    return json.loads((SONGS / sid / "info.json").read_text())
+
+
 def words(sid):
-    return json.loads((SONGS / sid / "info.json").read_text())["lyrics"]
+    return info(sid)["lyrics"]
 
 
 def total(genre, scores):
@@ -53,7 +58,7 @@ def batches(size, ids):
     artists = {a["id"]: a for a in parse_yaml_list((ROOT / "content/artists.yaml").read_text())}
     skip = review.DROPPED | review.removed() | set(rated())
     ids = ids or [p.parent.name for p in sorted(SONGS.glob("*/info.json")) if p.parent.name not in skip]
-    ids = [i for i in ids if header(i).get("genre") in DOUBLE]              # not the instrumentals
+    ids = [i for i in ids if not review.instrumental(info(i))]
     WORK.mkdir(parents=True, exist_ok=True)
     for n in range(0, len(ids), size):
         path = WORK / f"batch_{n // size + 1:03d}.txt"
@@ -92,7 +97,7 @@ def main():
         got, bad = check(*args)
         print("\n".join(bad) or f"OK, {len(got)} songs")
         sys.exit(bool(bad))
-    elif cmd == "merge":
+    elif cmd in ("merge", "second"):
         have = rated()
         for p in args:                                  # result_X.json belongs to batch_X.txt
             got, bad = check(Path(p).with_name(Path(p).name.replace("result", "batch")).with_suffix(".txt"), p)
@@ -100,8 +105,18 @@ def main():
                 print(f"{p} left out:", *bad, sep="\n  ")
                 continue
             for r in got:
+                if review.instrumental(info(r["id"])):
+                    continue
                 g = header(r["id"])["genre"]
-                have[r["id"]] = {"total": total(g, r["scores"]), **{k: r[k] for k in ("scores", "best", "worst", "note", "fix")}}
+                new = {"total": total(g, r["scores"]), **{k: r[k] for k in ("scores", "best", "worst", "note", "fix")}}
+                old = have.get(r["id"])
+                if cmd == "second" and old and "ratings" not in old:         # average of two raters, words of the stricter one
+                    both = {k: (old["scores"][k] + new["scores"][k]) / 2 for k in KEYS}
+                    new = {**min(old, new, key=lambda x: x["total"]), "scores": both, "total": total(g, both),
+                           "ratings": [old["total"], new["total"]]}
+                elif cmd == "second":
+                    continue
+                have[r["id"]] = new
         OUT.write_text(json.dumps(dict(sorted(have.items())), indent=1, ensure_ascii=False) + "\n")
         print(len(have), "songs rated")
     elif cmd == "report":

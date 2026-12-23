@@ -67,6 +67,7 @@ def songs_since(since):
     """Finished songs whose info.json changed at or after `since`, and the cursor to ask with next time."""
     cursor = time.time() - OVERLAP_S
     out, usual = [], review.norms(yue_dir())
+    words = read_json(ROOT / "content" / "lyric_scores.json") or {}          # lyric-critic ratings
     try:
         entries = list(os.scandir(yue_dir() / "songs"))
     except OSError:
@@ -89,6 +90,9 @@ def songs_since(since):
                     continue
                 info["id"] = e.name
                 info["review"] = review.review(info, usual)
+                r = words.get(e.name)
+                if r:       # weak = both raters under 3 of 5
+                    info["words"] = {**{k: r[k] for k in ("total", "best", "worst", "note", "fix")}, "weak": max(r.get("ratings") or [5]) < 3}
                 info["old_full"] = (ROOT / "build" / "songs" / e.name / "render.flac").is_file()
                 hit = _songs[e.name] = ((stamp, st.st_size), info)
             if stamp >= since:
@@ -352,7 +356,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Georgia,serif;marg
     <label><input type="checkbox" id="unjudged"> Not judged yet</label>
   </div>
   <div class="line" style="margin-top:10px">
-    <label>Show <select id="show"><option value="review">Needs review, worst first</option><option value="takes">New takes, to sample</option><option value="instr">Instrumentals, highest score first</option><option value="redo">Marked Regenerate</option><option value="all">All songs, newest first</option></select></label>
+    <label>Show <select id="show"><option value="review">Needs review, worst first</option><option value="takes">New takes, to sample</option><option value="instr">Instrumentals, highest score first</option><option value="words">Weak lyrics, worst first</option><option value="redo">Marked Regenerate</option><option value="all">All songs, newest first</option></select></label>
     <label>Genre <select id="genre"><option value="">All genres</option></select></label>
     <input type="search" id="search" placeholder="Search title, artist, style, lyrics" aria-label="Search">
   </div>
@@ -543,6 +547,8 @@ function makeRow(id) {
     : s.take.passed ? "New take. It passes every check (try " + s.take.tries + ")."
     : s.take.kept_first ? "No better take in " + s.take.tries + " tries. This is still the first one."
     : "Best of " + s.take.tries + " new takes, but still flagged."));
+  if (s.words) r.node.appendChild(el("div", "take", "Lyrics rated " + s.words.total.toFixed(1) + " of 5 by AI"
+    + (s.words.weak ? ": " + s.words.note + " Weakest line: \u201c" + s.words.worst + "\u201d" : "")));
   r.why = el("ul", "why");
   r.node.appendChild(r.why);
   const pair = el("div", "pair");
@@ -638,8 +644,10 @@ const judged = id => votes[id] === "keep" || votes[id] === "redo";
 function sortSongs() {
   const newest = (a, b) => (songs.get(b).done_at || 0) - (songs.get(a).done_at || 0) || b.localeCompare(a);
   const bad = id => (reviews.get(id) || {bad: 0}).bad;
+  const wordScore = id => (songs.get(id).words || {total: 9}).total;
   const best = (a, b) => score5(songs.get(b)) - score5(songs.get(a)) || newest(a, b);
-  order = Array.from(songs.keys()).sort({review: (a, b) => bad(b) - bad(a) || newest(a, b), instr: best}[$("show").value] || newest);
+  order = Array.from(songs.keys()).sort({review: (a, b) => bad(b) - bad(a) || newest(a, b), instr: best,
+    words: (a, b) => wordScore(a) - wordScore(b)}[$("show").value] || newest);
 }
 
 /* ---- list ------------------------------------------------------------------------------------------------ */
@@ -650,6 +658,7 @@ function matches(s) {
   if (show === "review" && !reviews.has(s.id)) return false;
   if (show === "instr" && !instrumental(s)) return false;
   if (show === "takes" && !s.take) return false;
+  if (show === "words" && !(s.words && s.words.weak)) return false;
   if (show === "redo" && votes[s.id] !== "redo" && !sticky.has(s.id)) return false;
   if ($("unjudged").checked && judged(s.id) && !sticky.has(s.id)) return false;
   if (q && ![s.title, s.artist, s.style, s.genre, s.id, s.lyrics].join("\n").toLowerCase().includes(q)) return false;
