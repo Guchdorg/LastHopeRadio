@@ -25,7 +25,7 @@ AUDIO = {("old", "full"): ("build/songs", "render.flac"), ("old", "radio"): ("bu
          ("new", "step1"): ("build/yue2/songs", "step1.ogg")}
 AUDIO.update({(side, v): ("build/yue2/songs", f"{side}_{v}.ogg")      # radio_variants.py, no sine effect
               for side in ("old", "new") for v in ("clean", "cleanq3", "light", "classic")})
-VOTES = ("old", "new", "same")
+VOTES = ("keep", "redo", "old", "new", "same")      # the last three: the earlier old/new comparison
 STALE_S = 60
 OVERLAP_S = 10          # the songs cursor is handed back this far in the past; the page dedupes by id
 MAX_BODY = 4096
@@ -246,7 +246,7 @@ class Handler(BaseHTTPRequestHandler):
                 sid, vote = body.get("id"), body.get("vote")
                 if set(body) != {"id", "vote"} or not isinstance(sid, str) or not ID_RE.fullmatch(sid) \
                         or not (vote is None or vote in VOTES):
-                    return self._error(400, 'expected {"id": song, "vote": "old"|"new"|"same"|null}')
+                    return self._error(400, 'expected {"id": song, "vote": "keep"|"redo"|null}')
                 if vote is not None and not (yue_dir() / "songs" / sid / "info.json").is_file():
                     return self._error(404, "no such song")
                 set_vote(sid, vote)
@@ -294,6 +294,7 @@ ul{list-style:none;margin:0;padding:0}
 .time{font-variant-numeric:tabular-nums;font-family:system-ui,sans-serif;font-size:13px}
 .card p{margin:6px 0 0;font-size:14px}
 .card button.small{margin-top:10px;font-size:12px;padding:6px 10px}
+.why{margin:8px 0;padding:0;list-style:none}.why li{margin:4px 0;color:var(--amber)}.why button{margin-left:8px}
 .votes{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.votes button{flex:1 1 110px}
 details{margin-top:10px}summary{cursor:pointer;color:var(--dim);font-size:14px}
 pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Georgia,serif;margin:8px 0 0}
@@ -326,6 +327,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Georgia,serif;marg
     <label><input type="checkbox" id="unjudged"> Not judged yet</label>
   </div>
   <div class="line" style="margin-top:10px">
+    <label>Show <select id="show"><option value="review">Needs review, worst first</option><option value="redo">Marked Regenerate</option><option value="all">All songs, newest first</option></select></label>
     <label>Genre <select id="genre"><option value="">All genres</option></select></label>
     <input type="search" id="search" placeholder="Search title, artist, style, lyrics" aria-label="Search">
   </div>
@@ -501,6 +503,8 @@ function makeRow(id) {
   const bits = [s.artist, s.genre, num(s.bpm) ? Math.round(s.bpm * 10) / 10 + " bpm" : "", s.key].filter(Boolean);
   r.node.appendChild(el("div", "meta", bits.join(" \u00b7 ")));
   r.node.appendChild(el("div", "style", s.style || ""));
+  r.why = el("ul", "why");
+  r.node.appendChild(r.why);
   const pair = el("div", "pair");
   r.old = sideCard(id, "old", "Current");
   r.new = sideCard(id, "new", "New");
@@ -510,9 +514,9 @@ function makeRow(id) {
   r.node.appendChild(pair);
   const v = el("div", "votes");
   v.setAttribute("role", "group");
-  v.setAttribute("aria-label", "Which is better");
+  v.setAttribute("aria-label", "Keep or regenerate");
   r.votes = {};
-  for (const [key, text] of [["old", "Current better"], ["new", "New better"], ["same", "Same"]]) {
+  for (const [key, text] of [["keep", "Keep"], ["redo", "Regenerate"]]) {
     r.votes[key] = button(text, "", () => vote(id, votes[id] === key ? null : key));
     v.appendChild(r.votes[key]);
   }
@@ -522,9 +526,20 @@ function makeRow(id) {
   r.node.appendChild(r.details);
   return r;
 }
+function paintWhy(id, r) {
+  const list = (reviews.get(id) || {why: []}).why, key = JSON.stringify(list);
+  if (r.whyKey === key) return;
+  r.whyKey = key;
+  r.why.replaceChildren(...list.map(w => {
+    const li = el("li", "", w.text);
+    if (num(w.at)) li.appendChild(button("Listen at " + clock(w.at), "small", () => load(id, "new", Math.max(0, w.at - 1), true)));
+    return li;
+  }));
+}
 function paintRow(id) {
   const r = rows.get(id);
   if (!r) return;
+  paintWhy(id, r);
   const s = songs.get(id);
   for (const side of ["old", "new"]) {
     const c = r[side], data = s[side] || {};
@@ -554,11 +569,61 @@ function paintRow(id) {
 }
 function paint() { if (cur) paintRow(cur.id); }
 
+/* ---- review ------------------------------------------------------------------------------------------------
+   Reasons to listen to a song again, from tune_check.py ("tune"), song_scores.py ("songeval") and Whisper. */
+const reviews = new Map();    // id -> {why: [{text, at}], bad: number}
+const LIMIT = {worst: 0.5, share: 0.2, below: 0.5, lyrics: 0.4};
+const total5 = s => s.songeval ? Object.values(s.songeval).reduce((a, b) => a + b, 0) / 5 : null;
+const usual = g => { const v = (byGenre.get(g) || []); return v.length >= 8 ? v[v.length >> 1] : null; };
+const byGenre = new Map();
+function computeReviews() {
+  byGenre.clear();
+  for (const s of songs.values()) if (s.songeval) {
+    if (!byGenre.has(s.genre)) byGenre.set(s.genre, []);
+    byGenre.get(s.genre).push(total5(s));
+  }
+  for (const v of byGenre.values()) v.sort((a, b) => a - b);
+  reviews.clear();
+  const pct = x => Math.round(x * 100) + "%";
+  for (const s of songs.values()) {
+    const why = [], t = s.tune || {}, n = s.new || {};
+    let bad = 0;
+    if (t.worst_off >= LIMIT.worst || t.off_share >= LIMIT.share) {
+      why.push({text: "Singer may be off tune (" + pct(t.worst_off) + " of the held notes in the worst 15 seconds, " + pct(t.off_share) + " in the whole song).", at: t.worst_at});
+      bad += t.worst_off + 3 * t.off_share;
+    }
+    if (t.worst_key >= LIMIT.worst || t.outside_key >= LIMIT.share) {
+      why.push({text: "Sung notes outside the song's key (" + pct(t.worst_key) + " in the worst 15 seconds, " + pct(t.outside_key) + " in the whole song).", at: t.worst_key_at});
+      bad += t.worst_key + 3 * t.outside_key;
+    }
+    const score = total5(s), norm = usual(s.genre);
+    if (score !== null && norm !== null && norm - score >= LIMIT.below) {
+      why.push({text: "Weak overall score: " + score.toFixed(1) + " of 5, " + s.genre + " usually gets " + norm.toFixed(1) + "."});
+      bad += 1.5 * (norm - score);
+    }
+    if (num(n.lyric_score) && n.lyric_score < LIMIT.lyrics) {
+      why.push({text: "Only " + pct(n.lyric_score) + " of the lyrics understood. Words may be missing."});
+      bad += 1 - n.lyric_score;
+    }
+    for (const f of n.flags || []) if (!f.startsWith("lyric")) { why.push({text: "Check: " + f + "."}); bad += 0.5; }
+    if (why.length) reviews.set(s.id, {why: why, bad: bad});
+  }
+}
+const judged = id => votes[id] === "keep" || votes[id] === "redo";
+function sortSongs() {
+  const newest = (a, b) => (songs.get(b).done_at || 0) - (songs.get(a).done_at || 0) || b.localeCompare(a);
+  const bad = id => (reviews.get(id) || {bad: 0}).bad;
+  order = Array.from(songs.keys()).sort($("show").value === "review" ? (a, b) => bad(b) - bad(a) || newest(a, b) : newest);
+}
+
 /* ---- list ------------------------------------------------------------------------------------------------ */
 function matches(s) {
   const g = $("genre").value, q = $("search").value.trim().toLowerCase();
   if (g && s.genre !== g) return false;
-  if ($("unjudged").checked && votes[s.id] && !sticky.has(s.id)) return false;
+  const show = $("show").value;
+  if (show === "review" && !reviews.has(s.id)) return false;
+  if (show === "redo" && votes[s.id] !== "redo" && !sticky.has(s.id)) return false;
+  if ($("unjudged").checked && judged(s.id) && !sticky.has(s.id)) return false;
   if (q && ![s.title, s.artist, s.style, s.genre, s.id, s.lyrics].join("\n").toLowerCase().includes(q)) return false;
   return true;
 }
@@ -605,8 +670,8 @@ function rebuild() {
   });
   $("more").hidden = filtered.length <= shown.length;
   setText($("count"), !order.length ? "No songs finished yet. Each one appears here as soon as it is done."
-    : filtered.length ? "Showing " + shown.length + " of " + filtered.length + " songs, newest first"
-    : "No songs match these filters.");
+    : filtered.length ? "Showing " + shown.length + " of " + filtered.length + " songs"
+    : $("show").value === "review" ? "No songs need review with these filters." : "No songs match these filters.");
 }
 function addSongs(list) {
   keepPlace(() => updateSongs(list));      // one anchor around the row swaps and the re-ordering
@@ -626,11 +691,12 @@ function updateSongs(list) {
       r.node.replaceWith(fresh.node);
       rows.set(s.id, fresh);
       paintRow(s.id);                          // full height at once
-      if (cur && cur.id === s.id) unload();
+      if (cur && cur.id === s.id && had && had.done_at !== s.done_at) unload();     // new audio, not just new scores
     }
   }
   if (!changed) return;
-  order = Array.from(songs.keys()).sort((a, b) => (songs.get(b).done_at || 0) - (songs.get(a).done_at || 0) || b.localeCompare(a));
+  computeReviews();
+  sortSongs();
   const sel = $("genre"), have = new Set(Array.from(sel.options, o => o.value));
   for (const g of Array.from(new Set(Array.from(songs.values(), s => s.genre).filter(Boolean))).sort()) {
     if (have.has(g)) continue;
@@ -644,10 +710,13 @@ function updateSongs(list) {
 /* ---- header ----------------------------------------------------------------------------------------------- */
 function header() { keepPlace(drawHeader); }
 function drawHeader() {
-  const tally = {old: 0, new: 0, same: 0};
+  const tally = {keep: 0, redo: 0};
+  let checked = 0, open = 0;
+  for (const s of songs.values()) if (s.tune && s.songeval) checked++;
+  for (const id of reviews.keys()) if (!judged(id)) open++;
   for (const id in votes) if (votes[id] in tally) tally[votes[id]]++;
   const t = $("tally");
-  const text = "Current better " + tally.old + " \u00b7 New better " + tally.new + " \u00b7 Same " + tally.same;
+  const text = checked + " of " + songs.size + " songs checked \u00b7 " + open + " to review \u00b7 Keep " + tally.keep + " \u00b7 Regenerate " + tally.redo;
   if (t.textContent !== text) t.textContent = text;
   if (!status) return;
   const st = status.state, pause = status.pause, c = st && st.current;
@@ -724,7 +793,7 @@ async function poll() {
 async function vote(id, v) {
   const before = votes[id];
   const apply = x => { if (x) votes[id] = x; else delete votes[id]; };
-  if ($("unjudged").checked) sticky.add(id);
+  if ($("unjudged").checked || $("show").value === "redo") sticky.add(id);
   apply(v); voteSeq++; voteBusy++;
   paintRow(id); header();
   try { await post("/api/vote", {id: id, vote: v}); }
@@ -744,8 +813,9 @@ $("pause").addEventListener("click", async () => {
 for (const k in VERSIONS) $("v-" + k).addEventListener("click", () => setVersion(k));
 setText($("about"), VERSIONS[version]);
 $("match").addEventListener("change", setVolume);
-function refilter() { sticky.clear(); limit = PAGE_SIZE; render(); }
+function refilter() { sticky.clear(); limit = PAGE_SIZE; sortSongs(); render(); }
 $("genre").addEventListener("change", refilter);
+$("show").addEventListener("change", refilter);
 $("unjudged").addEventListener("change", refilter);
 $("search").addEventListener("input", refilter);
 $("more").addEventListener("click", () => { limit = $("list").children.length + PAGE_SIZE; render(); });

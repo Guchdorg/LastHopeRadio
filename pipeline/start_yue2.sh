@@ -8,6 +8,9 @@ for u in ${@:-web sync render}; do
     web) cmd=(pipeline/compare_web.py) ;;
     sync) cmd=(pipeline/runpod_render.py sync) ;;
     render) cmd=(pipeline/render_yue2.py) ;;
+    scores) cmd=(pipeline/song_scores.py --follow) ;;     # these three not next to render: too little GPU memory
+    tune0) cmd=(pipeline/tune_check.py --follow --part 0/2) ;;
+    tune1) cmd=(pipeline/tune_check.py --follow --part 1/2) ;;
     *) echo "unknown job: $u"; exit 1 ;;
   esac
   if systemctl --user is-active -q lhr-yue2-$u; then echo "$u: already running"; continue; fi
