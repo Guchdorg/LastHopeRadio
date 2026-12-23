@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Render flagged songs again with new seeds until they pass the checks in review.py (runs on this PC's GPU).
 
-usage: redo_yue2.py [--max-tries 6] [--batch 8] [--list]      --list only prints what would be rendered
+usage: redo_yue2.py [--max-tries 6] [--instrumental-tries 12] [--batch 8] [--list]      --list only prints what would be rendered
 
 Which songs: everything marked Regenerate on the page (first), and everything flagged that is not marked Keep.
 Every waiting song gets one try before any song gets its next. A take that passes replaces the song and clears its
@@ -88,7 +88,7 @@ def install(sid, src, take):
     src.rename(d)
 
 
-def judge(ledger, usual, max_tries):
+def judge(ledger, usual, max_tries, instrumental_tries=12):
     for d in sorted(NEW.iterdir()):
         sid, info = d.name, read(d / "info.json")
         if info is None:                    # stopped halfway
@@ -115,7 +115,7 @@ def judge(ledger, usual, max_tries):
             else:
                 shutil.rmtree(best, ignore_errors=True)
                 d.rename(best)
-        if passed or e["tries"] >= max_tries:
+        if passed or e["tries"] >= (instrumental_tries if R.instrumental(info) else max_tries):
             src = d if passed else best
             take = {"n": e["n"], "tries": e["tries"], "passed": passed}
             # a song the user sent back is always replaced; otherwise only by something better
@@ -171,6 +171,7 @@ def main():
     ensure_main_venv()
     ap = argparse.ArgumentParser()
     ap.add_argument("--max-tries", type=int, default=6)
+    ap.add_argument("--instrumental-tries", type=int, default=12, help="their bar is higher")
     ap.add_argument("--batch", type=int, default=8)
     ap.add_argument("--list", action="store_true")
     a = ap.parse_args()
@@ -191,8 +192,9 @@ def main():
 
     def count():
         left = len(waiting(ledger, usual))
-        done = [i for p in SONGS.glob("*/info.json") if (i := read(p)).get("take")]
-        ok = sum(i["take"]["passed"] for i in done)
+        again = set(waiting(ledger, usual))
+        done = [i for p in SONGS.glob("*/info.json") if (i := read(p)).get("take") and i["id"] not in again]
+        ok = sum(i["take"]["passed"] and not R.review(i, usual)["why"] for i in done)
         Y.set_state(mode="redo", total=left + len(done), done=len(done), passed=ok)
         return left
     count()
@@ -228,7 +230,7 @@ def main():
             score()
             if Y.stop.is_set():
                 break
-            judge(ledger, usual, a.max_tries)
+            judge(ledger, usual, a.max_tries, a.instrumental_tries)
             count()
             first = False
             bad_rounds = bad_rounds + 1 if batch and failed >= len(batch) else 0

@@ -522,7 +522,8 @@ function makeRow(id) {
   const bits = [s.artist, s.genre, num(s.bpm) ? Math.round(s.bpm * 10) / 10 + " bpm" : "", s.key].filter(Boolean);
   r.node.appendChild(el("div", "meta", bits.join(" \u00b7 ")));
   r.node.appendChild(el("div", "style", s.style || ""));
-  if (s.take) r.node.appendChild(el("div", "take", s.take.passed ? "New take. It passes every check (try " + s.take.tries + ")."
+  if (s.take) r.node.appendChild(el("div", "take", s.take.passed && s.review.why.length ? "New take, but below the current bar."
+    : s.take.passed ? "New take. It passes every check (try " + s.take.tries + ")."
     : s.take.kept_first ? "No better take in " + s.take.tries + " tries. This is still the first one."
     : "Best of " + s.take.tries + " new takes, but still flagged."));
   r.why = el("ul", "why");
@@ -731,7 +732,7 @@ function drawHeader() {
   for (const id of reviews.keys()) if (!judged(id)) open++;
   for (const id in votes) if (votes[id] in tally) tally[votes[id]]++;
   let takes = 0, passed = 0, liked = 0;
-  for (const s of songs.values()) if (s.take) { takes++; passed += s.take.passed; liked += votes[s.id] === "keep"; }
+  for (const s of songs.values()) if (s.take) { takes++; passed += s.take.passed && !reviews.has(s.id); liked += votes[s.id] === "keep"; }
   const t = $("tally");
   const text = checked + " of " + songs.size + " songs checked \u00b7 " + open + " to review \u00b7 Keep " + tally.keep + " \u00b7 Regenerate " + tally.redo
     + (takes ? " \u00b7 New takes: " + takes + ", " + passed + " pass the checks, you kept " + liked : "");

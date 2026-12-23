@@ -8,6 +8,12 @@ import statistics
 
 WORST, SHARE, BELOW, LYRICS = 0.5, 0.2, 0.5, 0.4      # worst 15 s, whole song, points under the genre's median, words
 
+INSTRUMENTAL = 3.8       # with no singer to carry it, only a really good one is worth airing (their median was 3.5)
+
+
+def instrumental(info):
+    return (info.get("new") or {}).get("lyric_score") is None      # sung songs always have a number
+
 
 def norms(yue):
     """{genre: usual SongEval total}. Fixed once from the first takes, so replaced songs don't move the target."""
@@ -43,8 +49,12 @@ def review(info, usual):
             why.append({"text": text.format(pct(w), pct(s)), "at": t.get(at)})
             bad += w + 3 * s
     norm = usual.get(info.get("genre"))
-    if info.get("songeval") and norm:
-        score = statistics.mean(info["songeval"].values())
+    score = statistics.mean(info["songeval"].values()) if info.get("songeval") else None
+    if score is not None and instrumental(info):
+        if score < INSTRUMENTAL:
+            why.append({"text": f"Instrumental scored {score:.2f} of 5, the bar for instrumentals is {INSTRUMENTAL}."})
+            bad += 1.5 * (INSTRUMENTAL - score)
+    elif score is not None and norm:
         if norm - score >= BELOW:
             why.append({"text": f"Weak overall score: {score:.1f} of 5, {info['genre']} usually gets {norm:.1f}."})
             bad += 1.5 * (norm - score)
