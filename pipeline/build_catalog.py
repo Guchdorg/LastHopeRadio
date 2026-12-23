@@ -16,8 +16,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from srs_common import DEFAULT_BUILD, DEFAULT_CONTENT, SR, asciify, ffmpeg_encode  # noqa: E402
-from srs_formats import SONG_OGG_ARGS  # noqa: E402
+from srs_common import DEFAULT_BUILD, DEFAULT_CONTENT, FM, SR, asciify, ffmpeg_encode  # noqa: E402
+from srs_formats import SONG_CLEAN_ARGS, SONG_OGG_ARGS  # noqa: E402
 
 NOTE = "[img=music] %s [img=music]"
 VOLUME, DISTANCE_MAX = 1.0, 25   # was 0.42 (set for the louder spike clips); the rendered clips are ~-20 LUFS, peaks ~-7 dBFS
@@ -158,22 +158,24 @@ def clip_sounds(c):
 
 def segment_song(src, seg_dir, song_id, target_ms=SEGMENT_MS):
     """Cut a song into ~target_ms segments at sample-accurate boundaries (no fades) and encode each with the song OGG
-    settings. src is build/songs/<id>/final.flac (lossless, processed), so each segment is encoded exactly once.
+    settings. src is the full-quality ACE render: made mono 22 kHz, set to -20 dB RMS and faded here ("clean" sound),
+    so each segment is encoded exactly once.
     Equal-length segments, so no tiny tail.
     -> [{"sound": name, "ms": int, "path": Path}]. Cached by (source size+mtime, target, encoder args)."""
     import numpy as np
     seg_dir = Path(seg_dir)
     seg_dir.mkdir(parents=True, exist_ok=True)
     st = src.stat()
-    stamp = json.dumps([st.st_size, int(st.st_mtime), target_ms, SONG_OGG_ARGS, SR])
+    stamp = json.dumps([st.st_size, int(st.st_mtime), target_ms, SONG_CLEAN_ARGS, SR, "clean-20,fade(1.5,4.0)"])
     meta = seg_dir / "segs.json"
     if meta.exists():
         old = json.loads(meta.read_text())
         if old["stamp"] == stamp and all((seg_dir / g["file"]).exists() for g in old["segs"]):
             return [{"sound": g["sound"], "ms": g["ms"], "path": seg_dir / g["file"]} for g in old["segs"]]
-    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(src), "-f", "f32le", "-ar", str(SR), "-ac", "1", "-"],
-                         capture_output=True, check=True).stdout
-    x = np.frombuffer(raw, dtype="<f4")
+    if str(FM / "radio") not in sys.path:
+        sys.path.insert(0, str(FM / "radio"))
+    import broadcast as b
+    x = b.fade(b.norm(b.load(src), -20), 1.5, 4.0)
     n = len(x)
     k = max(1, round(n / (SR * target_ms / 1000)))
     bounds = [round(i * n / k) for i in range(k + 1)]
@@ -181,14 +183,26 @@ def segment_song(src, seg_dir, song_id, target_ms=SEGMENT_MS):
         old_f.unlink()
     segs = []
     for i in range(k):
-        a, b = bounds[i], bounds[i + 1]
+        lo, hi = bounds[i], bounds[i + 1]
         name = f"{song_id}_s{i + 1:02d}"
         path = seg_dir / f"{name}.ogg"
-        ffmpeg_encode(x[a:b], path, SONG_OGG_ARGS)
-        segs.append({"sound": sound_name(name), "ms": round((b - a) * 1000 / SR), "path": path})
+        ffmpeg_encode(x[lo:hi], path, SONG_CLEAN_ARGS)
+        segs.append({"sound": sound_name(name), "ms": round((hi - lo) * 1000 / SR), "path": path})
     meta.write_text(json.dumps({"stamp": stamp, "segs": [{"sound": g["sound"], "ms": g["ms"], "file": g["path"].name}
                                                          for g in segs]}))
     return segs
+
+
+def song_source(d, m):
+    """The full-quality render of a song: in its own folder, or (the three pilot songs) where meta.json says."""
+    for p in (d / "render.flac", Path(m["render"])):
+        if p.exists():
+            return p
+    raise FileNotFoundError(f"{d.name}: no full-quality render, cannot make the in-game audio")
+
+
+def _segment_job(d):
+    return segment_song(song_source(d, json.loads((d / "meta.json").read_text())), d / "segs", d.name)
 
 
 # ---- assembling from build/ + content ----------------------------------------------------------------------
@@ -198,6 +212,11 @@ def collect(content, build):
     artists = {a["id"]: a for a in content.artists}
     rm_p = Path(content.root) / "removed.json"     # flagged "remove" in the web player
     removed = {(r["kind"], r["id"]) for r in json.loads(rm_p.read_text())} if rm_p.exists() else set()
+    from concurrent.futures import ProcessPoolExecutor
+    ready = [build / "songs" / s.id for s in content.songs
+             if ("song", s.id) not in removed and (build / "songs" / s.id / "meta.json").exists()]
+    with ProcessPoolExecutor(8) as ex:      # cached per song; only the changed ones are encoded again
+        segs_of = {d.name: g for d, g in zip(ready, ex.map(_segment_job, ready, chunksize=8))}
     for s in content.songs:
         if ("song", s.id) in removed:
             problems.append(f"song {s.id}: removed (content/removed.json)")
@@ -214,7 +233,7 @@ def collect(content, build):
         tags["artist_name"] = artists.get(s.artist, {}).get("name", "")
         from content import song_features
         tags["feat"] = song_features(s.head)
-        segs = segment_song(d / m["file"], d / "segs", s.id)
+        segs = segs_of[s.id]
         clips.append({"id": s.id, "kind": "song", "ms": m["ms"], "tags": tags,
                       "segments": [{"sound": g["sound"], "ms": g["ms"]} for g in segs],
                       "lines": add_note_lines(
