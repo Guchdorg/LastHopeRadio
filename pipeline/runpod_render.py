@@ -90,8 +90,8 @@ def is_done(sid):
 
 
 def check(a):
-    u = ctl("user")
-    print({k: v for k, v in u.items() if re.search("balance|spend|limit", k, re.I)})
+    u = ctl("user", check=False)
+    print({k: v for k, v in u.items() if re.search("balance|spend|limit", k, re.I)} if u else "balance: key may not read it")
     for g in ctl("gpu", "list"):
         if g.get("memoryInGb") == 24:
             print(f"{g['gpuId']:32} secure ${g.get('securePricePerHr')}/h  community ${g.get('communityPricePerHr')}/h  "
@@ -109,11 +109,11 @@ def up(a):
     for s in todo:
         s["path"] = s["path"].name
     gpu = next((g for g in ctl("gpu", "list") if g["gpuId"] == a.gpu), None)
-    if not gpu or not gpu.get("securePricePerHr"):
-        sys.exit(f"{a.gpu} is not available on Secure Cloud right now, see: runpod_render.py check")
-    price = gpu["securePricePerHr"]
+    price = gpu and gpu.get(f"{a.cloud}PricePerHr")
+    if not price:
+        sys.exit(f"{a.gpu} is not available on {a.cloud} cloud right now, see: runpod_render.py check")
     hours = len(todo) * SECONDS_PER_SONG.get(a.gpu, 120) / 3600 + 0.3 * a.pods
-    print(f"{len(todo)} songs on {a.pods} x {a.gpu} at ${price}/h: about {hours / a.pods:.1f} h, ${hours * price:.2f} "
+    print(f"{len(todo)} songs on {a.pods} x {a.gpu} at ${price}/h ({a.cloud} cloud): about {hours / a.pods:.1f} h, ${hours * price:.2f} "
           f"(never more than ${a.pods * a.max_hours * price:.2f}: every pod stops after {a.max_hours} h)")
     if not a.yes:
         sys.exit("nothing rented; add --yes to go ahead")
@@ -123,7 +123,7 @@ def up(a):
     new = []
     for i in range(a.pods):
         p = ctl("pod", "create", "--name", f"lhr-music-{len(pods) + 1}", "--image", IMAGE, "--gpu-id", a.gpu,
-                "--cloud-type", "SECURE", "--container-disk-in-gb", "20", "--volume-in-gb", str(DISK_GB),
+                "--cloud-type", a.cloud.upper(), "--container-disk-in-gb", "20", "--volume-in-gb", str(DISK_GB),
                 "--volume-mount-path", "/workspace", "--ports", "22/tcp", "--min-cuda-version", CUDA,
                 "--env", json.dumps({"PUBLIC_KEY": pub, "SSH_PUBLIC_KEY": pub}))
         pods[p["id"]] = {"songs": [s["id"] for s in todo[i::a.pods]], "price": p.get("costPerHr", price),
@@ -249,7 +249,9 @@ def main():
     p = sub.add_parser("up")
     p.add_argument("--pods", type=int, required=True)
     p.add_argument("--songs", type=int, help="only this many songs (a trial)")
-    p.add_argument("--gpu", default="NVIDIA RTX A5000")
+    p.add_argument("--gpu", default="NVIDIA GeForce RTX 4090")
+    p.add_argument("--cloud", choices=["secure", "community"], default="community",
+                   help="community is cheaper, but a machine may have no public address; it is then deleted again")
     p.add_argument("--max-hours", type=float, required=True, help="every pod stops itself after this long")
     p.add_argument("--yes", action="store_true")
     sub.add_parser("sync")
