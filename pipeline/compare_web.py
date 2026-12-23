@@ -336,7 +336,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Georgia,serif;marg
     <label><input type="checkbox" id="unjudged"> Not judged yet</label>
   </div>
   <div class="line" style="margin-top:10px">
-    <label>Show <select id="show"><option value="review">Needs review, worst first</option><option value="takes">New takes, to sample</option><option value="redo">Marked Regenerate</option><option value="all">All songs, newest first</option></select></label>
+    <label>Show <select id="show"><option value="review">Needs review, worst first</option><option value="takes">New takes, to sample</option><option value="instr">Instrumentals, highest score first</option><option value="redo">Marked Regenerate</option><option value="all">All songs, newest first</option></select></label>
     <label>Genre <select id="genre"><option value="">All genres</option></select></label>
     <input type="search" id="search" placeholder="Search title, artist, style, lyrics" aria-label="Search">
   </div>
@@ -522,6 +522,7 @@ function makeRow(id) {
   const bits = [s.artist, s.genre, num(s.bpm) ? Math.round(s.bpm * 10) / 10 + " bpm" : "", s.key].filter(Boolean);
   r.node.appendChild(el("div", "meta", bits.join(" \u00b7 ")));
   r.node.appendChild(el("div", "style", s.style || ""));
+  if (instrumental(s) && s.songeval) r.node.appendChild(el("div", "take", "Instrumental score: " + score5(s).toFixed(2) + " of 5"));
   if (s.take) r.node.appendChild(el("div", "take", s.take.passed && s.review.why.length ? "New take, but below the current bar."
     : s.take.passed ? "New take. It passes every check (try " + s.take.tries + ")."
     : s.take.kept_first ? "No better take in " + s.take.tries + " tries. This is still the first one."
@@ -615,11 +616,14 @@ function computeReviews() {
   reviews.clear();
   for (const s of songs.values()) if (s.review && s.review.why.length) reviews.set(s.id, s.review);
 }
+const instrumental = s => !num((s.new || {}).lyric_score);
+const score5 = s => s.songeval ? Object.values(s.songeval).reduce((a, b) => a + b, 0) / 5 : 0;
 const judged = id => votes[id] === "keep" || votes[id] === "redo";
 function sortSongs() {
   const newest = (a, b) => (songs.get(b).done_at || 0) - (songs.get(a).done_at || 0) || b.localeCompare(a);
   const bad = id => (reviews.get(id) || {bad: 0}).bad;
-  order = Array.from(songs.keys()).sort($("show").value === "review" ? (a, b) => bad(b) - bad(a) || newest(a, b) : newest);
+  const best = (a, b) => score5(songs.get(b)) - score5(songs.get(a)) || newest(a, b);
+  order = Array.from(songs.keys()).sort({review: (a, b) => bad(b) - bad(a) || newest(a, b), instr: best}[$("show").value] || newest);
 }
 
 /* ---- list ------------------------------------------------------------------------------------------------ */
@@ -628,6 +632,7 @@ function matches(s) {
   if (g && s.genre !== g) return false;
   const show = $("show").value;
   if (show === "review" && !reviews.has(s.id)) return false;
+  if (show === "instr" && !instrumental(s)) return false;
   if (show === "takes" && !s.take) return false;
   if (show === "redo" && votes[s.id] !== "redo" && !sticky.has(s.id)) return false;
   if ($("unjudged").checked && judged(s.id) && !sticky.has(s.id)) return false;
