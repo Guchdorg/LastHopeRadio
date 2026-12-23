@@ -27,6 +27,10 @@ AUDIO = {("old", "full"): ("build/songs", "render.flac"), ("old", "radio"): ("bu
          ("new", "step1"): ("build/yue2/songs", "step1.ogg")}
 AUDIO.update({(side, v): ("build/yue2/songs", f"{side}_{v}.ogg")      # radio_variants.py, no sine effect
               for side in ("old", "new") for v in ("clean", "cleanq3", "light", "classic")})
+TEST_RE = re.compile(r"/audio/test/(s\d{4})_([A-Z])")
+# the instrumental prompt test: version letter -> what the listener sees
+TEST = {"A": "Old prompt", "E": "Catchier description", "F": "Lead instrument", "G": "Lead instrument + film soundtrack",
+        "H": "Lead instrument, tune made up by YuE2"}
 VOTES = ("keep", "redo", "old", "new", "same")      # the last three: the earlier old/new comparison
 STALE_S = 60
 OVERLAP_S = 10          # the songs cursor is handed back this far in the past; the page dedupes by id
@@ -112,6 +116,20 @@ def status():
             "votes": votes if isinstance(votes, dict) else {}}
 
 
+def test_songs():
+    """The songs of the prompt test, with the versions rendered so far."""
+    names = {p.name[:5]: p for p in (yue_dir() / "songs").iterdir()}
+    have = {}
+    for p in sorted((yue_dir() / "prompt_test").glob("s*_?.flac")):
+        if p.stem[-1] in TEST:
+            have.setdefault(p.stem[:5], []).append(p.stem[-1])
+    out = []
+    for k, versions in have.items():
+        info = read_json(names[k] / "info.json") or {}
+        out.append({"id": k, "title": info.get("title", k), "genre": info.get("genre", ""), "versions": versions})
+    return {"names": TEST, "songs": out, "picks": read_json(yue_dir() / "test_picks.json") or {}}
+
+
 def set_vote(sid, vote):
     path = yue_dir() / "votes.json"
     with _write_lock:
@@ -157,8 +175,12 @@ class Handler(BaseHTTPRequestHandler):
         if (side, version) not in AUDIO:
             return self._error(404, "not found")
         folder, name = AUDIO[(side, version)]
+        return self._file(ROOT / folder / sid / name)
+
+    def _file(self, path):
+        name = path.name
         try:
-            fh = open(ROOT / folder / sid / name, "rb")
+            fh = open(path, "rb")
         except OSError:
             return self._error(404, "not found")
         with fh:
@@ -210,6 +232,13 @@ class Handler(BaseHTTPRequestHandler):
             except ValueError:
                 return self._error(400, "bad since")
             return self._json(songs_since(since))
+        if url.path == "/instrumentals":
+            return self._send(200, TEST_PAGE.encode(), "text/html; charset=utf-8")
+        if url.path == "/api/test":
+            return self._json(test_songs())
+        m = TEST_RE.fullmatch(url.path)
+        if m:
+            return self._file(yue_dir() / "prompt_test" / f"{m[1]}_{m[2]}.flac")
         m = AUDIO_RE.fullmatch(url.path)
         if m:
             return self._audio(*m.groups())
@@ -244,6 +273,18 @@ class Handler(BaseHTTPRequestHandler):
                     return self._error(400, 'expected {"pause": true|false}')
                 with _write_lock:
                     write_json(yue_dir() / "control.json", {"pause": body["pause"]})
+                return self._json({"ok": True})
+            if path == "/api/pick":            # {"id": "s0181", "version": "F", "pick": "good"|"bad"|null}
+                key, pick = f"{body.get('id')}_{body.get('version')}", body.get("pick")
+                if not TEST_RE.fullmatch("/audio/test/" + key) or pick not in ("good", "bad", None):
+                    return self._error(400, "bad pick")
+                with _write_lock:
+                    p = yue_dir() / "test_picks.json"
+                    picks = read_json(p) or {}
+                    picks.pop(key, None)
+                    if pick:
+                        picks[key] = pick
+                    write_json(p, picks)
                 return self._json({"ok": True})
             if path == "/api/vote":
                 sid, vote = body.get("id"), body.get("vote")
@@ -887,6 +928,68 @@ document.addEventListener("keyup", e => {      // stop a mouse-focused button al
 });
 
 setInterval(header, 1000);
+poll();
+</script></body></html>
+"""
+
+
+TEST_PAGE = r"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>Instrumental test</title>
+<style>
+:root{--bg:#f4efe4;--panel:#fffdf8;--ink:#2a241b;--dim:#6b604e;--accent:#8a5200;--on:#fff;--line:#ddd2bd}
+@media (prefers-color-scheme:dark){:root{--bg:#14120f;--panel:#1f1b16;--ink:#e9e1d2;--dim:#a89d89;--accent:#e8a33d;--on:#1a140b;--line:#3d362b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Georgia,serif}
+.wrap{max-width:860px;margin:0 auto;padding:20px 14px 60px}h1{font-size:23px;margin:0 0 6px;color:var(--accent)}h2{font-size:19px;margin:0 0 8px}
+.dim{color:var(--dim);font-size:14px}.box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:12px 0}
+.v{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:8px 0;border-top:1px solid var(--line)}
+.v.on b{color:var(--accent)}.v b{flex:1 1 220px;font-weight:400}audio{flex:2 1 260px;height:36px;min-width:0}
+button{font:14px system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:9px 13px;cursor:pointer}
+button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on)}:focus-visible{outline:3px solid var(--accent)}
+</style></head><body><div class="wrap"><h1>Instrumental test</h1>
+<div class="dim">Which ones would you play on the radio as they are, with no singer? Mark any that work, and any that sound like a background track. <a href="/" style="color:var(--accent)">Back to all songs</a></div>
+<div id="tally" class="box"></div><div id="list"></div></div>
+<script>
+"use strict";
+let picks = {}, seen = "";
+const el = (t, x) => { const n = document.createElement(t); if (x) n.textContent = x; return n; };
+function tally(d) {
+  $t.replaceChildren(...Object.entries(d.names).map(([v, name]) => {
+    const c = p => Object.entries(picks).filter(([k, x]) => k.endsWith("_" + v) && x === p).length;
+    return el("div", name + ": " + c("good") + " radio, " + c("bad") + " background");
+  }));
+}
+const $t = document.getElementById("tally"), $l = document.getElementById("list");
+function row(d, s, v) {
+  const r = el("div"), a = el("audio"), key = s.id + "_" + v; r.className = "v"; r.dataset.key = key;
+  a.controls = true; a.preload = "none"; a.src = "/audio/test/" + key; a.setAttribute("aria-label", s.title + ", " + d.names[v]);
+  a.onplay = () => { for (const o of document.querySelectorAll("audio")) if (o !== a) o.pause(); for (const o of document.querySelectorAll(".v")) o.classList.toggle("on", o === r); };
+  r.append(el("b", d.names[v]), a);
+  for (const [p, text] of [["good", "Radio"], ["bad", "Background"]]) {
+    const b = el("button", text); b.type = "button"; b.setAttribute("aria-pressed", picks[key] === p);
+    b.onclick = async () => {
+      const pick = picks[key] === p ? null : p;
+      const q = await fetch("/api/pick", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({id: s.id, version: v, pick: pick})});
+      if (!q.ok) return alert("That mark was not saved.");
+      if (pick) picks[key] = pick; else delete picks[key];
+      r.querySelectorAll("button").forEach((x, i) => x.setAttribute("aria-pressed", picks[key] === ["good", "bad"][i])); tally(d);
+    };
+    r.append(b);
+  }
+  return r;
+}
+async function poll() {
+  try {
+    const d = await (await fetch("/api/test")).json(); if (!seen) picks = d.picks;
+    for (const s of d.songs) {                       // only adds, so nothing moves or stops while listening
+      let box = document.getElementById(s.id);
+      if (!box) { box = el("section"); box.id = s.id; box.className = "box"; box.append(el("h2", s.title)); $l.append(box); }
+      for (const v of s.versions) if (!box.querySelector("[data-key=" + s.id + "_" + v + "]")) box.append(row(d, s, v));
+    }
+    seen = "yes"; tally(d);
+  } catch (e) { console.error(e); }
+  setTimeout(poll, 10000);
+}
 poll();
 </script></body></html>
 """
