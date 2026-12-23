@@ -1,0 +1,98 @@
+# Prompts for instrumentals when YuE2 makes up the tune (render_yue2.solo_graph): exact instruments only. The user picked this
+# style on 2026-12-23. Never mention singing or vocals here, not even "no vocals": it tends to bring a voice in.
+s0141 | cool jazz piano trio, lead piano, upright bass, brushed drums, airy catchy piano theme, piano solo, bass solo, early 1960s
+s0145 | hard bop jazz quintet, tenor saxophone and trumpet riff, piano, walking upright bass, fast swinging drums, saxophone solo, trumpet solo, late 1950s
+s0177 | orchestral pop, lead violins, string orchestra, soft brass, harp, piano, bass, light drums, sweeping romantic main theme, 1970
+s0178 | country, lead twangy electric guitar, pedal steel guitar, walking bass, brushed drums, bright catchy guitar riff, steel guitar solo, 1960s
+s0179 | synth ballad, lead analog synthesizer, electric piano, synth bass, slow drum machine, dreamy memorable main theme, late 1980s
+s0180 | lounge pop, lead vibraphone, nylon guitar, upright bass, brushed drums, wistful catchy main theme, nylon guitar solo, 1970s
+s0181 | solo grand piano, piano only, romantic ballad, catchy main theme that returns bigger each time, 1990s
+s0182 | surf rock, twangy reverb lead electric guitar riff, rhythm guitar, bass guitar, fast drums, tremolo-picked guitar solo, early 1960s
+s0183 | synth-pop, lead synthesizer riff, sequenced arpeggios, synth bass, drum machine, catchy and soaring, early 1990s
+s0225 | big band swing, lead clarinet, trumpets, trombones, saxophone section, piano, walking upright bass, swinging drums, brassy catchy riff, clarinet solo, 1960s
+s0226 | new age, lead grand piano, cello, soft strings, light percussion, warm rolling piano theme, cello solo, early 1990s
+s0270 | solo grand piano, piano only, gentle waltz, simple music-box melody that returns, tender, early 1990s
+s0271 | easy listening, lead vibraphone, acoustic guitar, upright bass, brushed drums, sunny strolling riff, guitar solo, 1970s
+s0315 | wedding waltz, lead grand piano, acoustic guitar, violin, upright bass, brushed drums, joyful lilting main theme, violin solo, early 1990s
+s0316 | bossa nova, lead flute, nylon guitar, electric piano, upright bass, light percussion, breezy catchy flute theme, guitar solo, 1970s
+s0360 | surf rock, reverb lead electric guitar, rhythm guitar, bass guitar, pounding drums, racing catchy riff, drum break, guitar solo, early 1960s
+s0361 | solo grand piano, piano only, slow rolling left hand, warm folk-like main theme, 1990
+s0405 | new age solo piano, grand piano, flowing arpeggios, rising hopeful main theme that opens up, early 1990s
+s0406 | country shuffle, lead twangy electric guitar, pedal steel guitar, walking bass, brushed drums, lazy playful riff, steel guitar solo, late 1960s
+s0450 | polka brass band, lead trumpets, clarinet, accordion, tuba, snare drum, jaunty catchy march tune, clarinet solo, 1960s
+s0451 | rock and roll twist, lead tenor saxophone, twangy electric guitar, bass guitar, tom-heavy drums, honking catchy riff, saxophone solo, early 1960s
+s0495 | solo grand piano, piano only, slow and sparse, hymn-like main theme that rises to a strong climax, 1980s
+s0496 | country two-step, lead twangy electric guitar, pedal steel guitar, fiddle, upright bass, snappy drums, bright catchy riff, fiddle solo, 1960s
+s0540 | orchestral pop, lead trumpet, string orchestra, french horns, harp, piano, bass, drums, grand main theme, 1970s
+s0541 | solo grand piano, piano only, very slow, delicate high melody over soft chords, early 1990s
+s0577 | jazz piano trio, lead piano, upright bass, brushed drums, catchy bluesy riff, piano solo, 1960s
+s0579 | hard bop jazz quintet, lead muted trumpet, tenor saxophone, piano, upright bass, drums, smoky medium swing riff, saxophone solo, 1960
+s0581 | orchestral waltz, lead violins, french horn, harp, flute, soft brass, light drums, graceful sweeping waltz theme, 1970s
+s0582 | synth ballad, lead glassy bell synthesizer, warm string synthesizer, synth bass, slow electronic drums, icy memorable main theme, early 1990s
+s0583 | garage surf rock, lead electric guitar, combo organ, bass guitar, stomping drums, handclaps, bouncy catchy riff, organ solo, 1960s
+s0584 | country two-step, lead pedal steel guitar, twangy electric guitar, bass guitar, light drums, easy catchy steel guitar tune, guitar solo, 1970s
+s0598 | slow jazz piano trio, lead piano, upright bass, brushed drums, warm bluesy main theme, piano solo, mid 1960s
+s0599 | synth-pop, lead saw synthesizer, clean electric guitar, synth bass, drum machine, shimmering driving riff, guitar solo, late 1980s
+s0600 | surf rock, tremolo lead electric guitar, rhythm guitar, bass guitar, rolling tom drums, wild catchy riff, drum break, early 1960s
+s0601 | easy listening orchestra, lead flute, violins, acoustic guitar, piano, bass, light drums, sunny strolling main theme, early 1970s
+s0634 | jazz waltz, lead piano, upright bass, brushed drums, lilting tender main theme, piano solo, bass solo, 1960s
+s0635 | hard bop jazz quintet, saxophone and trumpet riff, piano, walking upright bass, swinging drums, saxophone solo, trumpet solo, 1950s
+s0636 | orchestral waltz, lead flute, violins, french horns, harp, bright pastoral waltz theme that swells, 1970s
+s0637 | synth-pop ballad, lead bell synthesizer, electric piano, synth bass, soft drum machine, slowly rising hopeful riff, late 1980s
+s0638 | lounge bossa nova, lead vibraphone and flute, nylon guitar, upright bass, brushed drums, cheeky catchy riff, vibraphone solo, 1960s
+s0674 | noir jazz ballad, lead tenor saxophone, piano, upright bass, brushed drums, smoky slow main theme, saxophone solo, 1960s
+s0675 | fast bebop quintet, lead trumpet, alto saxophone, piano, walking upright bass, drums, tense tricky riff, trumpet solo, drum solo, late 1950s
+s0676 | orchestral pop, lead french horn, violins, trumpets, piano, bass, drums, proud rising main theme, 1960s
+s0677 | country waltz, lead twangy electric guitar, pedal steel guitar, bass guitar, light drums, tender swaying melody, steel guitar solo, early 1970s
+s0678 | synth ballad, lead saxophone, analog synthesizers, synth bass, slow drum machine, moody night-time main theme, saxophone solo, late 1980s
+s0715 | jazz piano trio ballad, lead piano, upright bass, brushed drums, nostalgic main theme, piano solo, 1960s
+s0716 | synth ballad, lead music-box synthesizer, electric piano, synth bass, soft electronic drums, wistful simple main theme, late 1980s
+s0717 | lounge pop, lead vibraphone, electric guitar, upright bass, drums, bouncy playful riff, vibraphone solo, early 1970s
+s0718 | orchestral waltz, lead french horn, violins, harp, piano, warm homecoming waltz theme, violin solo, 1960s
+s0782 | new age, lead grand piano, soft strings, acoustic guitar, slow misty main theme that grows, early 1990s
+s0822 | country, lead twangy electric guitar, harmonica, pedal steel guitar, walking bass, brushed drums, easy rolling riff, harmonica solo, 1970s
+s0862 | surf rock, lead electric guitar, tenor saxophone, bass guitar, driving drums, cruising catchy riff, saxophone solo, early 1960s
+s0901 | jazz waltz, lead tenor saxophone, muted trumpet, piano, upright bass, brushed drums, rolling smoky riff, saxophone solo, 1960s
+s0902 | new age, lead grand piano, cello, string section, acoustic guitar, calm memorable main theme, cello solo, early 1990s
+s0942 | synthwave, lead analog synthesizer, saxophone, synth bass, electronic drums, shimmering arpeggios, driving night-time riff, saxophone solo, late 1980s
+s0982 | western twang, lead baritone electric guitar, acoustic guitar, bass guitar, drums, lonesome catchy riff, tremolo guitar solo, 1960s
+s1022 | folk, lead fingerstyle acoustic guitar, pedal steel guitar, upright bass, light drums, cheerful picked riff, steel guitar solo, 1980s
+s1095 | smooth jazz ballad, lead soprano saxophone, electric piano, fretless bass, soft drum machine, romantic slow main theme, saxophone solo, late 1980s
+s1096 | smooth jazz, lead alto saxophone, electric piano, clean electric guitar, fretless bass, drums, sunny catchy riff, guitar solo, early 1990s
+s1138 | folk lullaby, lead fingerstyle acoustic guitar, pedal steel guitar, upright bass, simple gentle melody that returns, 1980s
+s1139 | surf rock stomp, lead electric guitar, bass guitar, stomping drums, handclaps, combo organ, tough catchy riff, tremolo guitar solo, 1960s
+s1140 | cool jazz, lead vibraphone, piano, upright bass, brushed drums, sly late-night riff, vibraphone solo, piano solo, 1960s
+s1180 | folk, lead fingerstyle acoustic guitar, mandolin, upright bass, light percussion, bright morning riff, mandolin solo, 1980s
+s1181 | hot rod surf rock, lead electric guitar, rhythm guitar, bass guitar, hard-driving drums, swaggering catchy riff, guitar solo, 1960s
+s1182 | cool jazz ballad, lead vibraphone, tenor saxophone, piano, upright bass, brushed drums, lonely main theme, vibraphone solo, early 1960s
+s1222 | folk ballad, lead fingerstyle acoustic guitar, cello, upright bass, slow wintry melody that returns, cello solo, 1980s
+s1223 | surf rock, lead electric guitar with heavy reverb, bass guitar, galloping drums, trumpet, western-style catchy riff, guitar solo, early 1960s
+s1224 | cool jazz, lead vibraphone, guitar, upright bass, brushed drums, elegant catchy main theme, guitar solo, early 1960s
+s1264 | folk, lead fingerstyle acoustic guitar, pedal steel guitar, upright bass, slow rainy melody that returns, steel guitar solo, 1980s
+s1265 | rock and roll twist, lead electric guitar, tenor saxophone, piano, bass guitar, driving drums, dance riff, saxophone solo, 1960s
+s1266 | noir jazz ballad, lead muted trumpet, vibraphone, piano, upright bass, brushed drums, smoky minor-key theme, trumpet solo, 1960s
+s1306 | surf rock stomp, lead electric guitar, tenor saxophone, bass guitar, stomping drums, fun stomping riff, drum break, saxophone solo, 1960s
+s1307 | smooth jazz, lead soprano saxophone, electric piano, fretless bass, drum machine, romantic main theme, saxophone solo, late 1980s
+s1308 | cool jazz ballad, lead vibraphone, piano, upright bass, brushed drums, warm slow main theme, piano solo, 1960s
+s1348 | smooth jazz, lead tenor saxophone, electric piano, clean electric guitar, fretless bass, drum machine, velvety slow riff, saxophone solo, late 1980s
+s1349 | smooth jazz, lead soprano saxophone, grand piano, fretless bass, drums, percussion, sunrise main theme that lifts, piano solo, early 1990s
+s1390 | smooth jazz ballad, lead clean electric guitar, soprano saxophone, electric piano, fretless bass, soft drums, dreamy main theme, guitar solo, 1990
+s1391 | smooth jazz, lead soprano saxophone, slap bass, electric piano, clean electric guitar, drums, breezy catchy riff, bass solo, early 1990s
+s1432 | smooth jazz, lead flugelhorn, electric piano, fretless bass, drum machine, silky slow main theme, flugelhorn solo, late 1980s
+s1474 | folk reel, lead fiddle, fingerstyle acoustic guitar, banjo, upright bass, light percussion, catchy dance tune, guitar solo, 1980s
+s1476 | bebop quintet, lead alto saxophone, trumpet, piano, upright bass, brushed drums, witty medium swing riff, trumpet solo, 1950s
+s1515 | country folk, lead acoustic guitar riff, pedal steel guitar, upright bass, light drums, bright and catchy, guitar solo, 1980s
+s1516 | hard bop jazz quintet, lead trumpet, tenor saxophone, piano, walking upright bass, swinging drums, bright brassy riff, piano solo, trumpet solo, late 1950s
+s1517 | cool jazz, lead vibraphone, piano, upright bass, brushed drums, rainy minor-key riff, vibraphone solo, bass solo, early 1960s
+s1556 | folk, lead fingerstyle acoustic guitar, harmonica, upright bass, light percussion, easy back-porch melody, harmonica solo, 1980s
+s1557 | bebop quintet, lead tenor saxophone, trumpet, piano, fast walking upright bass, drums, restless smoky riff, saxophone solo, 1950s
+s1558 | jazz ballad, lead vibraphone, piano, upright bass, brushed drums, memorable main theme, vibraphone solo, 1960s
+s1597 | folk lullaby, lead acoustic slide guitar, fingerstyle acoustic guitar, upright bass, drowsy simple melody that returns, early 1980s
+s1599 | cool jazz ballad, lead vibraphone, flute, piano, upright bass, brushed drums, delicate snowy main theme, flute solo, 1960s
+s1638 | bossa nova, lead vibraphone, nylon guitar, flute, upright bass, brushed drums, sunny relaxed riff, flute solo, early 1970s
+s1639 | cool jazz piano trio, lead piano, upright bass, brushed drums, rainy bluesy main theme, piano solo, early 1960s
+s1640 | cool jazz, lead vibraphone, piano, upright bass, brushed drums, wry medium swing riff, vibraphone solo, piano solo, 1960s
+s1679 | surf rock, lead electric guitar, combo organ, bass guitar, driving drums, playful fairground riff, organ solo, 1960s
+s1680 | slow jazz piano trio, lead piano, upright bass, brushed drums, late-night blues theme, bass solo, piano solo, 1960s
+s1720 | easy listening pop, lead flute, violins, piano, acoustic guitar, bass, light drums, sunny catchy main theme, piano solo, early 1970s
+s1761 | hot rod surf rock, lead electric guitar, rhythm guitar, bass guitar, pounding drums, roaring fast riff, drum break, guitar solo, early 1960s

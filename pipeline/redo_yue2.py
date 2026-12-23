@@ -4,8 +4,9 @@
 usage: redo_yue2.py [--max-tries 6] [--instrumental-tries 12] [--batch 8] [--list]      --list only prints what would be rendered
 
 Which songs: everything marked Regenerate on the page (first), and everything flagged that is not marked Keep.
-Every waiting song gets one try before any song gets its next. A take that passes replaces the song and clears its
-Regenerate mark. After --max-tries failed takes the least suspicious one stays, and the page says so. The loop then keeps
+Every waiting song gets one try before any song gets its next (instrumentals: finished in groups instead). A take that passes replaces the song and clears its
+Regenerate mark. Instrumentals come first and work differently: YuE2 makes up the tune from content/instrumental_styles.txt, and the best of
+4 clean takes (no voice up front) is chosen. After --max-tries failed takes the least suspicious one stays, and the page says so. The loop then keeps
 waiting for new Regenerate marks. Pause works as in render_yue2.py. It waits for lhr-yue2-render to finish first.
 
 build/yue2/redo.json             per song: last take number, tries since the last request, gave_up, seeds tried
@@ -33,6 +34,7 @@ from srs_common import ensure_main_venv, sha  # noqa: E402
 SONGS, NEW, BEST, OLD = Y.OUT / "songs", Y.OUT / "takes/new", Y.OUT / "takes/best", Y.OUT / "replaced"
 LEDGER = Y.OUT / "redo.json"
 HOLD = Y.OUT / "hold_instrumentals"         # while this file exists instrumentals wait (their prompts are being reworked)
+CLEAN = 4                                   # clean takes of an instrumental to choose from
 PAGE = "http://127.0.0.1:8101/api/vote"
 
 
@@ -63,10 +65,12 @@ def waiting(ledger, usual):
         if R.instrumental(info) and HOLD.exists():
             continue
         e, vote = ledger.get(sid, {}), votes.get(sid)
-        r = R.review(info, usual)
+        r, solo = R.review(info, usual), R.instrumental(info)
+        if solo and info.get("method") != "solo":
+            vote = None                      # all instrumentals are made anew, the kept ones too
         if vote == "redo" or (r["why"] and vote != "keep" and not e.get("gave_up")):
             tries = 0 if e.get("gave_up") else e.get("tries", 0)
-            out.append((tries, vote != "redo", -r["bad"], sid))
+            out.append((not solo, -tries if solo else tries, vote != "redo", -r["bad"], sid))
     return [x[-1] for x in sorted(out)]
 
 
@@ -99,42 +103,53 @@ def judge(ledger, usual, max_tries, instrumental_tries=12):
             continue
         e = ledger.setdefault(sid, {})
         vote = read(Y.OUT / "votes.json", {}).get(sid)
-        if vote == "keep":                  # the user kept the song meanwhile
+        instr, now = R.instrumental(info), read(SONGS / sid / "info.json")
+        anew = instr and now.get("method") != "solo"
+        if vote == "keep" and not anew:     # the user kept the song meanwhile
             shutil.rmtree(d)
             continue
         if e.get("gave_up"):
-            e.update(gave_up=False, tries=0)
+            e.update(gave_up=False, tries=0, clean=0)
         e["tries"] = e.get("tries", 0) + 1
-        cost = lambda i: R.review(i, usual)["bad"] + (0 if R.checked(i) else 5)     # noqa: E731
+
+        def cost(i):
+            c = R.review(i, usual)["bad"] + (0 if R.checked(i) else 5)
+            return c * 5 + 5 - R.score(i) + 2 * (i.get("voice") or {}).get("share", 0) if instr else c     # clean ones: best score, least voice
         r = R.review(info, usual)
         passed = R.checked(info) and not r["why"]
         e.setdefault("log", []).append({"seed": info["seed"], "bad": cost(info), "why": [w["text"] for w in r["why"]]})
         print(f"{sid}: take {e['n']}, try {e['tries']}: {'PASSED' if passed else 'failed: ' + ' '.join(w['text'] for w in r['why'])}",
               flush=True)
         best = BEST / sid
-        if not passed:
-            if best.exists() and cost(read(best / "info.json")) <= cost(info):
-                shutil.rmtree(d)
-            else:
-                shutil.rmtree(best, ignore_errors=True)
-                d.rename(best)
-        if passed or e["tries"] >= (instrumental_tries if R.instrumental(info) else max_tries):
-            src = d if passed else best
+        if best.exists() and cost(read(best / "info.json")) <= cost(info):
+            shutil.rmtree(d)
+        else:
+            shutil.rmtree(best, ignore_errors=True)
+            d.rename(best)
+        if instr:                           # choose from several clean takes, unless one is excellent
+            e["clean"] = e.get("clean", 0) + passed
+            enough = (passed and R.score(info) >= R.INSTRUMENTAL) or e["clean"] >= CLEAN
+            passed = e["clean"] > 0
+        else:
+            enough = passed
+        if enough or e["tries"] >= (instrumental_tries if instr else max_tries):
+            src = best
             take = {"n": e["n"], "tries": e["tries"], "passed": passed}
             # a song the user sent back is always replaced; otherwise only by something better
-            if passed or vote == "redo" or cost(read(src / "info.json")) < cost(read(SONGS / sid / "info.json")):
+            if passed or anew or vote == "redo" or cost(read(src / "info.json")) < cost(now):
                 install(sid, src, take)
             else:
                 Y.write_json(SONGS / sid / "info.json", {**read(SONGS / sid / "info.json"), "take": {**take, "kept_first": True}})
             shutil.rmtree(best, ignore_errors=True)
-            if vote == "redo":
+            if vote == "redo" or (anew and vote):
                 clear_vote(sid)
-            e.update(tries=0, gave_up=not passed)
+            e.update(tries=0, clean=0, gave_up=not passed)
         Y.write_json(LEDGER, ledger)
 
 
 def render(batch, songs, ledger, comfy):
     """-> (ComfyUI process, number of failures)"""
+    styles = Y.instrumental_styles()
     failed, jobs = 0, []
     with ThreadPoolExecutor(1) as post:
         for sid in batch:
@@ -143,13 +158,19 @@ def render(batch, songs, ledger, comfy):
             e = ledger.setdefault(sid, {})
             n = e.get("n", 1) + 1
             s = {**songs[sid], "seed": int(sha(f"{sid} take {n}")[:8], 16) & 0x7FFFFFFF}
+            solo = "vocal: none" in s["path"].read_text().splitlines()
+            if solo:
+                s.update(caption=styles[sid[:5]], method="solo")
+                g = Y.solo_graph(sid, s["caption"], s["lyrics"], s["seed"])
+            else:
+                g = Y.graph(sid, s["caption"], s["lyrics"], s["bpm"], s["secs"], s["seed"], s["meter"], s["key"])
             t0 = time.time()
             Y.set_state(state="rendering", message="", current={"id": sid, "title": s["title"], "genre": s["genre"],
                                                                 "stage": f"take {n}", "started": t0})
             try:
                 if comfy is None or comfy.poll() is not None:
                     comfy = Y.start_comfy()
-                files = Y.generate(Y.graph(sid, s["caption"], s["lyrics"], s["bpm"], s["secs"], s["seed"], s["meter"], s["key"]), comfy)
+                files = Y.generate(g, comfy)
             except InterruptedError:
                 break
             except Exception:  # noqa: BLE001

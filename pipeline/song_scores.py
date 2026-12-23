@@ -53,8 +53,10 @@ def both(dirs):
     import json
     import warnings
     warnings.filterwarnings("ignore")
-    for key, make in (("songeval", lambda: Scorer("cuda")), ("tune", lambda: tune_check.check)):
-        todo = [p.parent for d in dirs for p in sorted(d.glob("*/info.json")) if key not in json.loads(p.read_text())]
+    for key, make in (("songeval", lambda: Scorer("cuda")), ("tune", lambda: tune_check.check),
+                      ("voice", lambda: __import__("voice_check").check)):
+        todo = [p.parent for d in dirs for p in sorted(d.glob("*/info.json")) if key not in (i := json.loads(p.read_text()))
+                and (key != "voice" or i.get("method") == "solo")]
         score = make() if todo else None
         for d in todo:
             try:

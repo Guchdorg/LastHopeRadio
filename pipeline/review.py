@@ -8,7 +8,10 @@ import statistics
 
 WORST, SHARE, BELOW, LYRICS = 0.5, 0.2, 0.5, 0.4      # worst 15 s, whole song, points under the genre's median, words
 
-INSTRUMENTAL = 4.0       # with no singer to carry it, only a really good one is worth airing (their median was 3.5)
+INSTRUMENTAL = 4.0       # a clean instrumental take this good ends the search early (not a must: the score also likes humming)
+VOICE, VOICE_ALL = 0.2, 0.08     # share of an instrumental with a clear voice; median over the song (sung songs: 0.1-0.2).
+#                                  Light backing is fine: takes the user passed had 0-0.13, "full on singing" 0.28, humming 0.95
+LENGTH = (60, 300)       # s, instrumentals
 
 
 def instrumental(info):
@@ -32,12 +35,31 @@ def norms(yue):
 
 
 def checked(info):
-    return bool(info.get("songeval")) and "tune" in info
+    return bool(info.get("songeval")) and "tune" in info and ("voice" in info or info.get("method") != "solo")
+
+
+def score(info):
+    return statistics.mean(info["songeval"].values()) if info.get("songeval") else 0.0
+
+
+def review_instrumental(info):
+    if info.get("method") != "solo":
+        return {"why": [{"text": "Waiting for its new version (YuE2 makes the tune, new prompt)."}], "bad": 10.0}
+    why, v, s = [], info.get("voice") or {}, info["new"]["seconds"]
+    if v.get("share", 0) >= VOICE or statistics.median(v.get("steps") or [0]) >= VOICE_ALL:
+        why.append({"text": f"A human voice (clear in {round(v['share'] * 100)}% of the song).", "at": v.get("at")})
+    if not LENGTH[0] <= s <= LENGTH[1]:
+        why.append({"text": f"Check: {s:.0f} s long."})
+    if (info["new"].get("flags") or []) and any("silence" in f for f in info["new"]["flags"]):
+        why.append({"text": "Check: long silence."})
+    return {"why": why, "bad": float(len(why))}
 
 
 def review(info, usual):
     """-> {"why": [{"text", "at"?}], "bad": number}; no reasons = nothing suspicious found"""
     why, bad = [], 0.0
+    if instrumental(info):
+        return review_instrumental(info)
     t, n = info.get("tune") or {}, info.get("new") or {}
     pct = lambda x: f"{round(x * 100)}%"              # noqa: E731
     for text, worst, at, share in (("Singer may be off tune ({} of the held notes in the worst 15 seconds, {} in the whole song).",
@@ -49,15 +71,11 @@ def review(info, usual):
             why.append({"text": text.format(pct(w), pct(s)), "at": t.get(at)})
             bad += w + 3 * s
     norm = usual.get(info.get("genre"))
-    score = statistics.mean(info["songeval"].values()) if info.get("songeval") else None
-    if score is not None and instrumental(info):
-        if score < INSTRUMENTAL:
-            why.append({"text": f"Instrumental scored {score:.2f} of 5, the bar for instrumentals is {INSTRUMENTAL}."})
-            bad += 1.5 * (INSTRUMENTAL - score)
-    elif score is not None and norm:
-        if norm - score >= BELOW:
-            why.append({"text": f"Weak overall score: {score:.1f} of 5, {info['genre']} usually gets {norm:.1f}."})
-            bad += 1.5 * (norm - score)
+    total = score(info) or None
+    if total is not None and norm:
+        if norm - total >= BELOW:
+            why.append({"text": f"Weak overall score: {total:.1f} of 5, {info['genre']} usually gets {norm:.1f}."})
+            bad += 1.5 * (norm - total)
     rec = n.get("lyric_score")
     if rec is not None and rec < LYRICS:
         why.append({"text": f"Only {pct(rec)} of the lyrics understood. Words may be missing."})

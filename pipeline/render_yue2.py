@@ -142,6 +142,20 @@ def graph(sid, caption, lyrics, bpm, secs, seed, meter, key):
     }
 
 
+def solo_graph(sid, style, lyrics, seed):
+    """Instrumentals: YuE2 alone, which also makes up the tune (no melody from step 1). The user preferred this."""
+    g = graph(sid, style, lyrics, 0, 0, seed, "4", "")
+    for n in ("unet", "shift", "clip", "vae", "text", "neg", "lat", "ks", "ace", "save_step1", "enc", "abc"):
+        del g[n]
+    g["gen"]["inputs"].update(abc="", cfg_scale=1.01, max_duration=310.0)     # review.LENGTH ends at 300
+    return g
+
+
+def instrumental_styles():
+    text = (DEFAULT_CONTENT / "instrumental_styles.txt").read_text()
+    return dict(line.split(" | ", 1) for line in text.splitlines() if line and line[0] != "#")
+
+
 def generate(g, comfy):
     """Queue one graph and wait. -> {node id: output file}"""
     try:
@@ -190,7 +204,9 @@ def finish(song, files, gen_s, d=None):
     sid, d = song["id"], d or OUT / "songs" / song["id"]
     d.mkdir(parents=True, exist_ok=True)
     shutil.move(files["save_final"], d / "render.flac")
-    if files["save_step1"].suffix == ".ogg":        # from a rented pod, already encoded
+    if "save_step1" not in files:                    # solo_graph has no step 1
+        (d / "step1.ogg").unlink(missing_ok=True)
+    elif files["save_step1"].suffix == ".ogg":        # from a rented pod, already encoded
         shutil.move(files["save_step1"], d / "step1.ogg")
     else:
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(files["save_step1"]), "-c:a", "libvorbis", "-q:a", "6",
@@ -209,6 +225,8 @@ def finish(song, files, gen_s, d=None):
         "done_at": time.time(), "render_s": round(gen_s, 1),
         "old": side(old, full=OLD / sid / "render.flac", radio=OLD / sid / "final.flac"),
         "new": side(meta, full=d / "render.flac", radio=d / "final.flac", step1=d / "step1.ogg")}
+    if song.get("method"):
+        info["method"] = song["method"]
     write_json(d / "info.json", radio_variants.add_to(d, info))
     print(f"{sid}: {gen_s:.0f}s to render, {meta['ms'] / 1000:.0f}s long (was {old['ms'] / 1000:.0f}s), "
           f"lyrics {meta['lyric_score']} (was {old.get('lyric_score')}) {meta['qc']['flags']}", flush=True)
