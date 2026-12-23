@@ -294,6 +294,11 @@ ul{list-style:none;margin:0;padding:0}
 .time{font-variant-numeric:tabular-nums;font-family:system-ui,sans-serif;font-size:13px}
 .card p{margin:6px 0 0;font-size:14px}
 .card button.small{margin-top:10px;font-size:12px;padding:6px 10px}
+.box.playing{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
+#nowbar{position:fixed;left:0;right:0;bottom:0;background:var(--panel);border-top:2px solid var(--accent);padding:10px 16px;z-index:5}
+#nowbar[hidden]{display:none}#nowbar>div{max-width:830px;margin:0 auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#nowbar .what{flex:1 1 100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#nowbar input{flex:1 1 160px;min-width:100px}
+body.playerbar{padding-bottom:130px}
 .why{margin:8px 0;padding:0;list-style:none}.why li{margin:4px 0;color:var(--amber)}.why button{margin-left:8px}
 .votes{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.votes button{flex:1 1 110px}
 details{margin-top:10px}summary{cursor:pointer;color:var(--dim);font-size:14px}
@@ -333,10 +338,18 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Georgia,serif;marg
   </div>
   <div class="dim" id="keys" style="margin-top:8px">Keys: space play or pause, A Current, B New (same position), left and right arrows seek 5 seconds, 1 to 6 switch the sound version.</div>
 </section>
-<div class="dim" id="count" style="margin:0 2px 8px"></div>
+<div style="margin:0 2px 8px"><span class="dim" id="count"></span> <button type="button" class="small" id="fresh" hidden></button></div>
 <ul id="list"></ul>
 <button type="button" id="more" hidden>Show more</button>
 </div>
+<div id="nowbar" role="region" aria-label="Now playing" hidden><div>
+  <div class="what"><b id="b-title"></b> <span class="dim" id="b-about"></span></div>
+  <button type="button" id="b-play">Play</button>
+  <input type="range" id="b-seek" min="0" max="1" step="0.1" value="0" aria-label="Position">
+  <span class="time" id="b-time"></span>
+  <button type="button" id="b-keep">Keep</button><button type="button" id="b-redo">Regenerate</button>
+  <button type="button" id="b-find">Show in list</button>
+</div></div>
 <script>
 "use strict";
 const PAGE_SIZE = 60;
@@ -345,6 +358,7 @@ const rows = new Map();       // id -> row (built only once shown)
 const sticky = new Set();     // judged while "not judged yet" was on: stay until the filters change
 const audio = new Audio();
 audio.preload = "auto";
+let listed = [];              // the songs in the list: only changes when asked, never while someone listens
 let order = [], votes = {}, limit = PAGE_SIZE, cursor = 0;
 let version = "full", cur = null, pending = null, dragging = null, audioError = "";
 let status = null, skew = 0, voteBusy = 0, voteSeq = 0, pauseBusy = false;
@@ -426,6 +440,7 @@ function unload() {
   audio.removeAttribute("src");
   audio.load();
   if (old) paintRow(old.id);
+  paintBar();
 }
 /* Play on one side: toggles if it is already the loaded one, otherwise same song keeps the relative position. */
 function choose(id, side, toggle) {
@@ -538,7 +553,8 @@ function paintWhy(id, r) {
 }
 function paintRow(id) {
   const r = rows.get(id);
-  if (!r) return;
+  if (!r) { paintBar(); return; }
+  r.node.classList.toggle("playing", !!cur && cur.id === id);
   paintWhy(id, r);
   const s = songs.get(id);
   for (const side of ["old", "new"]) {
@@ -566,8 +582,23 @@ function paintRow(id) {
   const s1 = !!cur && cur.id === id && cur.side === "step1" && !audio.paused;
   setText(r.step1, s1 ? "Pause step 1" : "Hear step 1 only (before YuE2)");
   for (const key in r.votes) r.votes[key].setAttribute("aria-pressed", votes[id] === key);
+  paintBar();
 }
 function paint() { if (cur) paintRow(cur.id); }
+function paintBar() {
+  $("nowbar").hidden = !cur;
+  document.body.classList.toggle("playerbar", !!cur);
+  if (!cur) return;
+  const s = songs.get(cur.id) || {}, total = duration(), at = position(), play = audio.paused ? "Play" : "Pause";
+  setText($("b-title"), s.title || cur.id);
+  setText($("b-about"), [{old: "Current", new: "New", step1: "Step 1"}[cur.side], s.artist, s.genre].filter(Boolean).join(" \u00b7 "));
+  setText($("b-play"), play);
+  $("b-seek").max = total || 1;
+  if (dragging !== $("b-seek")) $("b-seek").value = at;
+  setText($("b-time"), clock(at) + " / " + clock(total));
+  for (const k of ["keep", "redo"]) $("b-" + k).setAttribute("aria-pressed", votes[cur.id] === k);
+  $("b-find").hidden = !listed.includes(cur.id);
+}
 
 /* ---- review ------------------------------------------------------------------------------------------------
    Reasons to listen to a song again, from tune_check.py ("tune"), song_scores.py ("songeval") and Whisper. */
@@ -644,10 +675,12 @@ function keepPlace(change) {
     if (d) scrollBy(0, d);
   }
 }
+function relist() { sortSongs(); listed = order.filter(id => matches(songs.get(id))); }
 function render() { keepPlace(rebuild); }
 function rebuild() {
   const list = $("list");
-  const filtered = order.filter(id => matches(songs.get(id)));
+  if (!listed.length) relist();
+  const filtered = listed;
   let lastSeen = null;
   for (const node of list.children) {
     const b = node.getBoundingClientRect();
@@ -668,6 +701,9 @@ function rebuild() {
     if (list.children[i] !== r.node) list.insertBefore(r.node, list.children[i] || null);
     paintRow(id);
   });
+  const have = new Set(listed), extra = order.filter(id => !have.has(id) && matches(songs.get(id))).length;
+  $("fresh").hidden = !extra;
+  setText($("fresh"), "Update list (" + extra + " new)");
   $("more").hidden = filtered.length <= shown.length;
   setText($("count"), !order.length ? "No songs finished yet. Each one appears here as soon as it is done."
     : filtered.length ? "Showing " + shown.length + " of " + filtered.length + " songs"
@@ -696,7 +732,7 @@ function updateSongs(list) {
   }
   if (!changed) return;
   computeReviews();
-  sortSongs();
+  sortSongs();                 // the list on screen stays as it is, see relist()
   const sel = $("genre"), have = new Set(Array.from(sel.options, o => o.value));
   for (const g of Array.from(new Set(Array.from(songs.values(), s => s.genre).filter(Boolean))).sort()) {
     if (have.has(g)) continue;
@@ -813,11 +849,22 @@ $("pause").addEventListener("click", async () => {
 for (const k in VERSIONS) $("v-" + k).addEventListener("click", () => setVersion(k));
 setText($("about"), VERSIONS[version]);
 $("match").addEventListener("change", setVolume);
-function refilter() { sticky.clear(); limit = PAGE_SIZE; sortSongs(); render(); }
+function refilter() { sticky.clear(); limit = PAGE_SIZE; relist(); render(); }
 $("genre").addEventListener("change", refilter);
 $("show").addEventListener("change", refilter);
 $("unjudged").addEventListener("change", refilter);
 $("search").addEventListener("input", refilter);
+$("fresh").addEventListener("click", refilter);
+$("b-play").addEventListener("click", () => { if (cur) choose(cur.id, cur.side, true); });
+$("b-seek").addEventListener("pointerdown", () => { dragging = $("b-seek"); });
+$("b-seek").addEventListener("input", () => seekTo(Number($("b-seek").value)));
+for (const k of ["keep", "redo"]) $("b-" + k).addEventListener("click", () => { if (cur) vote(cur.id, votes[cur.id] === k ? null : k); });
+$("b-find").addEventListener("click", () => {
+  if (!cur) return;
+  limit = Math.max(limit, listed.indexOf(cur.id) + 1);
+  rebuild();
+  rows.get(cur.id).node.scrollIntoView({block: "center"});
+});
 $("more").addEventListener("click", () => { limit = $("list").children.length + PAGE_SIZE; render(); });
 for (const e of ["pointerup", "pointercancel"]) addEventListener(e, () => { dragging = null; });
 
