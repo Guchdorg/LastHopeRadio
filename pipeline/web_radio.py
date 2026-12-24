@@ -280,13 +280,15 @@ def song_scores(sid):
     t = info.get("tune") or {}
     if not instr:
         section("Singing")
+        sung = info["genre"] not in R.SPOKEN
+        at = lambda x: f"flagged at {pct(x)}" if sung else "not judged for rap"     # noqa: E731
         same = lambda x: x                                                # noqa: E731
         if t.get("notes"):
-            row("off_share", "Off tune, whole song", pct, same, f"flagged at {pct(R.SHARE)}", t["off_share"] >= R.SHARE)
-            row("worst_off", "Off tune, worst 15 s", pct, same, f"flagged at {pct(R.WORST)}", t["worst_off"] >= R.WORST,
+            row("off_share", "Off tune, whole song", pct, same, at(R.SHARE), sung and t["off_share"] >= R.SHARE)
+            row("worst_off", "Off tune, worst 15 s", pct, same, at(R.WORST), sung and t["worst_off"] >= R.WORST,
                 t["worst_at"] if t["worst_off"] else None)
-            row("outside_key", "Outside the key, whole song", pct, same, f"flagged at {pct(R.SHARE)}", t["outside_key"] >= R.SHARE)
-            row("worst_key", "Outside the key, worst 15 s", pct, same, f"flagged at {pct(R.WORST)}", t["worst_key"] >= R.WORST,
+            row("outside_key", "Outside the key, whole song", pct, same, at(R.SHARE), sung and t["outside_key"] >= R.SHARE)
+            row("worst_key", "Outside the key, worst 15 s", pct, same, at(R.WORST), sung and t["worst_key"] >= R.WORST,
                 t["worst_key_at"] if t["worst_key"] else None)
             row("off_cents", "Average miss", lambda x: f"{x:.1f} cents", None, "100 cents = one semitone; lower is better")
             row("bias", "Leans sharp or flat", lambda x: f"{x:+.1f} cents", None, "+ is sharp, - is flat")

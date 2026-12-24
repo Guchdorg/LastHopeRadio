@@ -12,6 +12,7 @@ WORST, SHARE, BELOW, LYRICS = 0.5, 0.2, 0.5, 0.4      # worst 15 s, whole song, 
 INSTRUMENTAL = 4.0       # a clean instrumental take this good ends the search early (not a must: the score also likes humming)
 VOICE, VOICE_ALL = 0.2, 0.08     # share of an instrumental with a clear voice; median over the song (sung songs: 0.1-0.2).
 #                                  Light backing is fine: takes the user passed had 0-0.13, "full on singing" 0.28, humming 0.95
+SPOKEN = {"hiphop"}      # rap has no sung pitch to judge: the tune check flagged 43% of it, 1-20% of the other genres
 LENGTH = (60, 300)       # s, instrumentals
 _list = Path(__file__).resolve().parent.parent / "content/instrumentals_dropped.txt"
 DROPPED = {line.split(" | ")[0] for line in _list.read_text().splitlines() if line and line[0] != "#"} if _list.exists() else set()
@@ -86,7 +87,7 @@ def review(info, usual):
                                    ("Sung notes outside the song's key ({} in the worst 15 seconds, {} in the whole song).",
                                     "worst_key", "worst_key_at", "outside_key")):
         w, s = t.get(worst, 0), t.get(share, 0)
-        if w >= WORST or s >= SHARE:
+        if (w >= WORST or s >= SHARE) and info.get("genre") not in SPOKEN:
             why.append({"text": text.format(pct(w), pct(s)), "at": t.get(at)})
             bad += w + 3 * s
     norm = usual.get(info.get("genre"))
