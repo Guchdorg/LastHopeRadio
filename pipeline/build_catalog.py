@@ -201,6 +201,24 @@ def song_source(d, m):
     raise FileNotFoundError(f"{d.name}: no full-quality render, cannot make the in-game audio")
 
 
+def song_choice(build):
+    """-> (folder with the recordings, {song id: why it is left out}). The YuE2 recordings, only those good enough for the
+    station (review.on_air, the same rule as the web player); without them (tests) the folder build/songs."""
+    yue = build / "yue2"
+    if not (yue / "songs").exists():
+        return build / "songs", {}
+    import review as R
+    votes = json.loads((yue / "votes.json").read_text()) if (yue / "votes.json").exists() else {}
+    usual, off = R.norms(yue), {}
+    for p in (yue / "songs").glob("*/info.json"):
+        info = json.loads(p.read_text())
+        if info["id"] in R.DROPPED:
+            off[info["id"]] = "dropped instrumental"
+        elif not R.on_air(info, votes.get(info["id"]), usual):
+            off[info["id"]] = "waiting for a better recording"
+    return yue / "songs", off
+
+
 def _segment_job(d):
     return segment_song(song_source(d, json.loads((d / "meta.json").read_text())), d / "segs", d.name)
 
@@ -213,15 +231,19 @@ def collect(content, build):
     rm_p = Path(content.root) / "removed.json"     # flagged "remove" in the web player
     removed = {(r["kind"], r["id"]) for r in json.loads(rm_p.read_text())} if rm_p.exists() else set()
     from concurrent.futures import ProcessPoolExecutor
-    ready = [build / "songs" / s.id for s in content.songs
-             if ("song", s.id) not in removed and (build / "songs" / s.id / "meta.json").exists()]
+    songs_dir, off = song_choice(build)
+    ready = [songs_dir / s.id for s in content.songs
+             if ("song", s.id) not in removed and s.id not in off and (songs_dir / s.id / "meta.json").exists()]
     with ProcessPoolExecutor(8) as ex:      # cached per song; only the changed ones are encoded again
         segs_of = {d.name: g for d, g in zip(ready, ex.map(_segment_job, ready, chunksize=8))}
     for s in content.songs:
         if ("song", s.id) in removed:
             problems.append(f"song {s.id}: removed (content/removed.json)")
             continue
-        d = build / "songs" / s.id
+        if s.id in off:
+            problems.append(f"song {s.id}: {off[s.id]}, not in this build")
+            continue
+        d = songs_dir / s.id
         mp = d / "meta.json"
         if not mp.exists():
             problems.append(f"song {s.id}: not rendered (skipped)")
@@ -229,6 +251,8 @@ def collect(content, build):
         m = json.loads(mp.read_text())
         if not m["qc"]["ok"]:
             flagged.append(f"{s.id}: " + "; ".join(m["qc"]["flags"]))
+        if m.get("title", s.head["title"]) != s.head["title"]:
+            problems.append(f"WARNING song {s.id}: recorded as {m['title']!r}, now called {s.head['title']!r}")
         tags = s.tags()
         tags["artist_name"] = artists.get(s.artist, {}).get("name", "")
         from content import song_features
@@ -240,11 +264,13 @@ def collect(content, build):
                           [{"ms": l["ms"], "text": NOTE % asciify(l["text"])} for l in m["lines"]], m["ms"])})
         for g in segs:
             audio[g["path"].name] = g["path"]
+    aired = {c["id"] for c in clips}
     from content import incomplete_chains
     avail = {c.id for c in content.clips if ("dj", c.id) not in removed and (build / "dj" / c.id / "meta.json").exists()}
     broken = incomplete_chains(content.clips, avail)
     for c in content.clips:
-        if ("dj", c.id) in removed:
+        about = c.tags().get("for_song")
+        if ("dj", c.id) in removed or (about and about not in aired):     # an intro is left out with its song
             continue
         if c.id in broken:
             problems.append(f"dj {c.id}: part of a multi-part piece with a part missing (skipped)")
@@ -289,6 +315,8 @@ def collect(content, build):
 # ---- provenance tags (Vorbis comments) written into every installed .ogg -------------------------------------
 ALBUM = "Last Hope Radio 100.4 FM (Project Zomboid mod)"
 CONTENT_LICENSE = "CC BY-NC 4.0"
+SONG_NOTE = ("100% AI-generated. Music and vocals generated with ACE-Step 1.5 (MIT License) and YuE2 by M-A-P (CC BY-NC 4.0). "
+             "Lyrics written with AI (Claude, by Anthropic). Fictional artist; not a real recording.")
 ACE_NOTE = ("100% AI-generated. Music and vocals generated with ACE-Step 1.5 (model released under the MIT License). "
             "Lyrics written with AI (Claude, by Anthropic). Fictional artist; not a real recording.")
 BREEZE_NOTE = ("100% AI-generated speech. Voice synthesized with Breeze TTS 2 by BreezeBlue. Breeze TTS 2 is licensed under "
@@ -308,7 +336,7 @@ def provenance(c, part=None, parts=None):
         d["ARTIST"] = (t.get("artist_name") or "Unknown") + " (fictional artist)"
         if t.get("genre"):
             d["GENRE"] = str(t["genre"]).replace("_", " ")
-        d.update(COMMENT=ACE_NOTE, LICENSE=CONTENT_LICENSE, GENERATOR="ACE-Step 1.5")
+        d.update(COMMENT=SONG_NOTE, LICENSE=CONTENT_LICENSE, GENERATOR="ACE-Step 1.5; YuE2")
     elif c["kind"] == "jingle":
         d["TITLE"] = "Station jingle " + c["id"]
         d["ARTIST"] = "Last Hope Radio (fictional station)"

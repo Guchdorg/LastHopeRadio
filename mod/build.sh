@@ -23,4 +23,4 @@ if [ -n "$DEV" ]; then
     grep -q '^id=LastHopeRadioDev$' "$DST/42/mod.info" || { echo "ERROR: dev mod id not set in $DST/42/mod.info"; exit 1; }
 fi
 echo "installed copy -> $DST"
-[ -e "$HOME/Zomboid/mods/SurvivorRadio" ] && echo "NOTE: old pre-rename install still exists at ~/Zomboid/mods/SurvivorRadio -- remove it yourself (rm -rf) so both mods do not load."
+[ -e "$HOME/Zomboid/mods/SurvivorRadio" ] && echo "NOTE: old pre-rename install still exists at ~/Zomboid/mods/SurvivorRadio -- remove it yourself (rm -rf) so both mods do not load." || true

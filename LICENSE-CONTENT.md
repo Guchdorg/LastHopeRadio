@@ -13,7 +13,7 @@ The following are licensed under the Creative Commons Attribution-NonCommercial 
 - DJ scripts (`content/dj/`)
 - the story bible, writing guide and artist roster (`content/bible.md`, `content/WRITING_GUIDE.md`, `content/artists.yaml`)
 - other creative text in this repository
-- the songs and jingles rendered from them
+- the songs and jingles rendered from them (the songs were generated with ACE-Step 1.5 and YuE2; the YuE2 model is itself CC BY-NC 4.0)
 
 In short, you may share and adapt this material if you give credit and indicate changes, and you may **not**
 use it for commercial purposes. This summary is not the license; the full legal text at the link above is.

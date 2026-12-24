@@ -8,7 +8,9 @@ station itself are fictional. No real artist's work and no real person's
 voice was copied.
 
 MUSIC AND JINGLES
-  Generated with ACE-Step 1.5 (the model is released under the MIT License).
+  Songs generated with ACE-Step 1.5 (model released under the MIT License)
+  and YuE2 by M-A-P (model licensed under CC BY-NC 4.0, non-commercial).
+  Jingles generated with ACE-Step 1.5.
   Lyrics written with AI (Claude, by Anthropic).
   License for the songs and lyrics: CC BY-NC 4.0 (non-commercial).
 
@@ -22,6 +24,9 @@ DJ VOICES (Milo Pratt, Hal Whitaker)
 
 CODE
   Written with AI (Claude, by Anthropic). License: MIT.
+  The True Music support is adapted, with his permission, from lilBubby's
+  add-on TheRadio (github.com/BigDumbRobot/TheRadio, MIT License).
+  Thank you, lilBubby!
 
 Every audio file also carries these credits in its own tags
 (ARTIST, COMMENT, LICENSE, GENERATOR, AI_GENERATED).

@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  ~88 hours of original music &nbsp;·&nbsp; ~12 hours of DJ &nbsp;·&nbsp; 1,700+ songs &nbsp;·&nbsp; 200+ fictional artists &nbsp;·&nbsp; free forever
+  ~75 hours of original music &nbsp;·&nbsp; ~12 hours of DJ &nbsp;·&nbsp; 1,500+ songs &nbsp;·&nbsp; 200+ fictional artists &nbsp;·&nbsp; free forever
 </p>
 
 <p align="center">
@@ -42,7 +42,7 @@ Then he keeps going, one song at a time, for as long as there's someone listenin
 ## What you'll hear
 
 - **A real station, not a playlist.** Songs, intros, back-announces, station IDs, jingles, weather and tips, built
-  the way a small-town station builds an hour. The music never repeats quickly. It's about 88 hours deep.
+  the way a small-town station builds an hour. The music never repeats quickly. It's about 75 hours deep.
 - **A story that unfolds as you play.** Hal's last broadcast on the first day, the handoff to Milo, the rename, and
   Milo slowly finding his voice. Story beats play in order, once, across your first days.
 - **A DJ who lives in your world.** Milo knows what time it is and what the weather's doing. He notices when the
@@ -57,7 +57,7 @@ Then he keeps going, one song at a time, for as long as there's someone listenin
   alt rock, heartland rock, blues, new wave, bluegrass, jazz lounge, gospel, early hip-hop, instrumentals and more,
   by over two hundred made-up artists, some of them local Kentucky acts, all from records cut before the
   outbreak.
-- **It sounds like radio.** Everything is mixed to sound like it's coming out of a little speaker, and it plays
+- **It comes out of the radio.** The station plays
   through the actual in-game radio, so volume, distance and headphones behave the way you'd expect. DJ lines show up
   as subtitles over the radio.
 
@@ -71,6 +71,19 @@ Then he keeps going, one song at a time, for as long as there's someone listenin
 | **July 16** | The **Milo Minute** begins |
 
 If you start on a later date, you tune in to a station already in progress.
+
+## New in version 1.2
+
+**New music.** Every song on the station has been recorded again with a new AI music model (YuE2, together with
+ACE-Step 1.5).
+
+- **Better songs:** richer arrangements, more natural singing and stronger instrumentals.
+- **Clearer sound:** the music has much higher fidelity. If the songs sounded muffled or "underwater" to you before,
+  this is the update for you.
+- **New lyrics** for some of the weaker songs, including a few new titles, with new introductions from Milo to match.
+- **1,532 songs for now,** about 75 hours. Songs whose new recording isn't good enough yet are off the air while
+  they're redone. They'll return in version 1.2.1.
+- Existing saves carry on where they were. The download is a little bigger, about 1.8 GB.
 
 ## New in version 1.1
 
@@ -96,7 +109,7 @@ option changes. In multiplayer only admins can change them.
 ## Install
 
 **Steam Workshop** (recommended): subscribe to **Last Hope Radio**, enable it in the mod list, and find a radio.
-The Workshop item contains the finished mod with all its audio (about 1.5 GB).
+The Workshop item contains the finished mod with all its audio (about 1.8 GB).
 
 Then tune any radio or car stereo to **100.4 FM**.
 
@@ -158,8 +171,9 @@ monetized, and can't be reused in other paid projects.
 
 1. **Write** songs (`content/songs/*.fms`) and DJ clips (`content/dj/*.txt`).
 2. **Validate:** `python3 pipeline/content.py validate --quiet`
-3. **Render:** songs with ACE-Step (`pipeline/render_song.py`, `pipeline/render_batch.py`), DJ clips with
-   Breeze TTS 2 (`pipeline/render_dj.py`), then a radio sound pass.
+3. **Render:** songs with ACE-Step 1.5 and YuE2 (`pipeline/render_yue2.py`), jingles with ACE-Step
+   (`pipeline/render_song.py`), DJ clips with Breeze TTS 2 (`pipeline/render_dj.py`). `pipeline/redo_yue2.py` renders
+   songs again until they pass the checks in `pipeline/review.py`.
 4. **Build:** `bash mod/build.sh` builds the catalog and segmented audio, writes credit tags into every audio file,
    and installs the mod into `~/Zomboid/mods/LastHopeRadio`.
 5. **Simulate:** `bash pipeline/sim_schedule/run.sh 1` runs the real scheduler over weeks of simulated days and
@@ -172,7 +186,7 @@ monetized, and can't be reused in other paid projects.
 - Python 3, `luajit`, `ffmpeg`.
 - Validation and the simulator need nothing else.
 - Rendering audio needs an NVIDIA GPU and a local model setup that is **not included here**: ACE-Step 1.5,
-  Breeze TTS 2, their Python environments and the radio-effect code, in a folder named by the `FOURIER_MUSIC`
+  YuE2, Breeze TTS 2, their Python environments and the radio-effect code, in a folder named by the `FOURIER_MUSIC`
   environment variable (default `~/ai/FourierMusic`). Install the models yourself under their own licenses.
 
 </details>
@@ -181,7 +195,8 @@ monetized, and can't be reused in other paid projects.
 
 Made by **Guchdorg**, with:
 
-- **ACE-Step 1.5** for all songs and jingles (MIT License)
+- **ACE-Step 1.5** for the songs and jingles (MIT License)
+- **[YuE2](https://huggingface.co/m-a-p/YuE2-3B)** by M-A-P for the songs (CC BY-NC 4.0)
 - **Breeze TTS 2** by BreezeBlue for the voices of Milo Pratt and Hal Whitaker (designed voices, not clones of any real person)
 - **Claude** by Anthropic for the lyrics, DJ scripts, story and code
 - **Whisper / faster-whisper** for lyric checks and picking the best takes
