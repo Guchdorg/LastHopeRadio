@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  ~75 hours of original music &nbsp;·&nbsp; ~12 hours of DJ &nbsp;·&nbsp; 1,500+ songs &nbsp;·&nbsp; 200+ fictional artists &nbsp;·&nbsp; free forever
+  ~84 hours of original music &nbsp;·&nbsp; ~12 hours of DJ &nbsp;·&nbsp; 1,700+ songs &nbsp;·&nbsp; 200+ fictional artists &nbsp;·&nbsp; free forever
 </p>
 
 <p align="center">
@@ -42,7 +42,7 @@ Then he keeps going, one song at a time, for as long as there's someone listenin
 ## What you'll hear
 
 - **A real station, not a playlist.** Songs, intros, back-announces, station IDs, jingles, weather and tips, built
-  the way a small-town station builds an hour. The music never repeats quickly. It's about 75 hours deep.
+  the way a small-town station builds an hour. The music never repeats quickly. It's about 84 hours deep.
 - **A story that unfolds as you play.** Hal's last broadcast on the first day, the handoff to Milo, the rename, and
   Milo slowly finding his voice. Story beats play in order, once, across your first days.
 - **A DJ who lives in your world.** Milo knows what time it is and what the weather's doing. He notices when the
@@ -72,6 +72,16 @@ Then he keeps going, one song at a time, for as long as there's someone listenin
 
 If you start on a later date, you tune in to a station already in progress.
 
+## New in version 1.2.1
+
+**The rest of the new recordings.** 176 songs that were off the air in version 1.2 are back, each with a new recording.
+
+- **1,708 songs,** about 84 hours of music (1.2 had 1,532 songs and about 75 hours).
+- **Hip-hop, rewritten:** 39 songs have new lyrics that fit the artist and the period better, most of them with new
+  titles too. Milo has new introductions to match.
+- **New lyrics** for dozens of songs in other genres.
+- Existing saves carry on where they were. The download is about 2 GB.
+
 ## New in version 1.2
 
 **New music.** Every song on the station has been recorded again with a new AI music model (YuE2, together with
@@ -81,9 +91,7 @@ ACE-Step 1.5).
 - **Clearer sound:** the music has much higher fidelity. If the songs sounded muffled or "underwater" to you before,
   this is the update for you.
 - **New lyrics** for some of the weaker songs, including a few new titles, with new introductions from Milo to match.
-- **1,532 songs for now,** about 75 hours. Songs whose new recording isn't good enough yet are off the air while
-  they're redone. They'll return in version 1.2.1.
-- Existing saves carry on where they were. The download is a little bigger, about 1.8 GB.
+- Existing saves carry on where they were.
 
 ## New in version 1.1
 
@@ -109,7 +117,7 @@ option changes. In multiplayer only admins can change them.
 ## Install
 
 **Steam Workshop** (recommended): subscribe to **Last Hope Radio**, enable it in the mod list, and find a radio.
-The Workshop item contains the finished mod with all its audio (about 1.8 GB).
+The Workshop item contains the finished mod with all its audio (about 2 GB).
 
 Then tune any radio or car stereo to **100.4 FM**.
 
