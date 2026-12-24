@@ -110,9 +110,9 @@ Row gently.
 
 @intro_s1701_01
 #: category=intro for_song=s1701_thermos_of_cocoa
-Lindsey and Mark Aldridge, with Thermos of Cocoa.
-Snow day, thermos, and someone to pour for.
-This is the nicest sentence I know. Here is the song.
+Lindsey and Mark Aldridge, The Heater Never Worked.
+A married fight, somewhere on a cold road.
+I won't say who wins. The heater loses.
 
 @intro_s1702_01
 #: category=intro for_song=s1702_polaroid_on_the_dashboard

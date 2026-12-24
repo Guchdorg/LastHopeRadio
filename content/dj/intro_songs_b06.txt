@@ -69,8 +69,8 @@ I had detention exactly once, for reading under the desk. It was a comic. Worth 
 @intro_s1322_01
 #: category=intro for_song=s1322_behind_the_welders_mask
 Behind the Welder's Mask, by Brass Knuckle Choir.
-It's loud, it's bright and it's about hard work.
-Be careful out there if you're welding. Don't look at the spark. I read that somewhere.
+It's loud, it's bright and there's a woman at the pay window.
+Be careful if you're welding. Keep your mind on the spark.
 
 @intro_s1323_01
 #: category=intro for_song=s1323_garden_plans_in_january
@@ -111,8 +111,8 @@ Quick safety note from your indoor friend: use your lights.
 @intro_s1329_01
 #: category=intro for_song=s1329_dishwater_slow_dance
 Dorian and June Wyatt, Dishwater Slow Dance.
-It's about the best part of the evening, which is after dinner and before anything else.
-I wash my one plate very slowly now. It's become a ceremony.
+His hours got cut and he can't find how to say it.
+She already knows. She's in the choir.
 
 @intro_s1330_01
 #: category=intro for_song=s1330_sprinkler_summer
@@ -153,8 +153,8 @@ Or maybe I just got hungry.
 @intro_s1336_01
 #: category=intro for_song=s1336_thrift_store_armor
 Jade Sorenson, with Thrift Store Armor.
-This one is for when you need to yell at nobody.
-I own a coat from a church sale. It's my armor. It fits fine.
+A two dollar coat, and a note somebody left in the pocket.
+I own a coat from a church sale. Now I want to check it.
 
 @intro_s1337_01
 #: category=intro for_song=s1337_dusk_at_the_co_op_lot
@@ -177,8 +177,9 @@ He's got a bike, a bag and a very good arm. I'd have dropped everything in a pud
 @intro_s1340_01
 #: category=intro for_song=s1340_ironing_board_blues
 Pearl Ann Sutter, with Ironing Board Blues.
-She turns a pile of laundry into a heartbreak with swagger.
-I've been pressing one shirt for three days now. This is why.
+He wants his white shirt pressed for Saturday.
+She checked the pockets first.
+Stand well back from the iron.
 
 @intro_s1341_01
 #: category=intro for_song=s1341_weak_coffee_and_strong_words

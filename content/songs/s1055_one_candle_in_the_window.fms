@@ -10,41 +10,62 @@ tod: night
 weather: any
 season: winter
 phase: any
-themes: love, home
+themes: love, home, work
 vocal: m
 bpm: 76
 style: 1980s arena rock power ballad, clean arpeggio guitar verses, big distorted chorus, soaring guitar solo after second chorus, lighters-up, slow tempo, early 1980s
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:22
+form: intro verse chorus verse2 chorus solo bridge chorus2 outro
+# est 3:35
 source: library
 seed: 43011
 
 [section intro]
 bars: 4
+
 [section verse]
 bars: 8
-lyrics: There's a quiet in the hallway
-lyrics: There's a chill upon the stair
-lyrics: I still feel you in the quiet
-lyrics: Everywhere you are not there
+lyrics: You took your coat down off the door
+lyrics: I said, "Go on," and then said more
+lyrics: You said, "I'll drive by. Show a flame
+lyrics: and I'll know you can take the blame"
+lyrics: That Friday I sat in the dark
+lyrics: I heard you slow, I heard you park
+lyrics: I had the match right in my hand
+lyrics: and sat there acting like a man
+
 [section chorus]
 bars: 8
-lyrics: One candle in the window
-lyrics: Burning for you tonight
-lyrics: One candle in the window
-lyrics: Come in from the cold, hold me tight
-[section verse2 < verse]
-lyrics: I've tried to fill the silence
-lyrics: With the radio turned loud
-lyrics: But all it plays is your song
-lyrics: Drifting over the crowd
+lyrics: One candle in the window!
+lyrics: Let the whole South Side see!
+lyrics: One candle in the window!
+lyrics: I was wrong, come back to me!
+
+[section verse2]
+bars: 8
+lyrics: Now when I'm home from the rolling mill
+lyrics: I light one on the window sill
+lyrics: The lady downstairs asks who died
+lyrics: I tell her, "Just my foolish pride"
+
 [section solo]
 bars: 8
+
 [section bridge]
 bars: 8
-lyrics: Lift your lighter to the sky
-lyrics: Let the flame say what we can't
-lyrics: I will wait here till the morning
-lyrics: For the one who'd understand
+lyrics: The ice took every wire tonight
+lyrics: From here to the river there's not one light
+lyrics: Just one little window up on the hill
+lyrics: and down in the street, two headlights, still
+
+[section chorus2]
+bars: 12
+lyrics: One candle in the window!
+lyrics: It's the only thing to see!
+lyrics: One candle in the window!
+lyrics: I was wrong, come back to me!
+lyrics: I hear a car door, hear the stair,
+lyrics: I've got mine open, I don't care
+lyrics: who sees a grown man crying there
+
 [section outro]
 bars: 4

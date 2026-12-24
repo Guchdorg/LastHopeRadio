@@ -10,40 +10,47 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: faith, night, work
+themes: faith, night, friends
 vocal: m
 bpm: 74
 seed: 70016
 source: library
 style: gospel preacher blues, piano, handclaps, choir, booming male vocal, early 1970s, slow call and response, warm church room
 form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:01
+# est 3:02
 
 [section intro]
 bars: 4
 [section verse]
 bars: 8
-lyrics: Lord, I'm on my feet at the stroke of three
-lyrics: Folks in the hall waiting on the likes of me
-lyrics: Carrying a tray and a lantern and a prayer
-lyrics: Somebody's mama needs a hand in there
+lyrics: Telephone ringing and the clock says three
+lyrics: It's Odessa from the laundry, calling on me
+lyrics: "Reverend, my boy's in the county jail
+lyrics: And I ain't got a nickel that would go his bail
+lyrics: I try to pray, but I don't know where to begin"
+lyrics: I was standing in one sock when the Lord stepped in
 [section chorus]
 bars: 8
-lyrics: Pick up the line, pick up the line
-lyrics: Somebody's calling in the dark of the night
-lyrics: Pick up the line, pick up the line
-lyrics: Lord is on the other end and He says it's all right
+lyrics: Call me on the night shift (call him!)
+lyrics: On the night shift prayer line
+lyrics: If you can't find the words (can't find 'em!)
+lyrics: You can borrow some of mine
 [section verse2]
 bars: 8
-lyrics: Janitor's singing, and he's singing sweet
-lyrics: Nurse on the corner with her tired feet
-lyrics: Pray for the driver on the road alone
-lyrics: Pray for the baker with the dough and the stone
+lyrics: Well, the word got around like a word will do
+lyrics: There's a watchman at the stockyard calls at two
+lyrics: There's a baker with a husband that ain't come home
+lyrics: And a trucker crying softly on a truck stop phone
+lyrics: My wife said, "Amos, you ain't slept since Lent"
+lyrics: Then she put the coffee on and sat while I went
 [section bridge]
 bars: 8
-lyrics: When the sun comes up, I won't have to say
-lyrics: I'm gonna lay it down at the end of the day
-lyrics: But the night's got a mercy only watchers know
-lyrics: A hand on the shoulder when the lamps burn low
+lyrics: Then my wife took a fever and she didn't know my name
+lyrics: Twenty years preaching, couldn't pray against that flame
+lyrics: The telephone rang and I said, "I can't tonight"
+lyrics: Said Odessa, "Hush, Reverend, you just hold on tight
+lyrics: You can borrow some of mine, 'cause I got 'em from you"
 [section outro]
 bars: 4
+lyrics: She called me on the night shift
+lyrics: And she prayed me through

@@ -10,7 +10,7 @@ tod: day, evening
 weather: any
 season: any
 phase: any
-themes: small_town, humor, friends
+themes: small_town, love, humor
 vocal: m
 source: library
 bpm: 102
@@ -19,31 +19,38 @@ seed: 15106
 form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
-bars: 8
-lyrics: One stoplight blinking and it's still too bright
-lyrics: the barber knows your business and he's usually right
-lyrics: Miss Pearl's on the porch with the news by noon
-lyrics: gossip travels faster than a country tune
-[section verse2 < verse]
-lyrics: Friday night football and the whole town's there
-lyrics: grandma's in the bleachers with her lucky chair
-lyrics: pickle truck's a parade, and we cheer it on
-lyrics: we got nothing to prove and we're doing it strong
+bars: 12
+lyrics: You been circling those big city ads
+lyrics: Talking 'bout the good time you never had
+lyrics: I was born where the elevated runs
+lyrics: Paid rent on a window, never saw no sun
+lyrics: Here the barber calls me brother, lets me run a tab
+lyrics: And Miss Pearl knew I loved you 'fore I knew I had it bad
 [section chorus]
 bars: 8
-lyrics: It's a funky little town, funky little town
-lyrics: where everybody waves and nobody's down
-lyrics: gonna shake it on the main street, shake it all around
-lyrics: funky little town, funky little town
+lyrics: It's a funky little town (how funky?)
+lyrics: Don't you buy that ticket, put your money down
+lyrics: Who's gonna miss you in the city? (Nobody!)
+lyrics: Who's gonna miss you 'round here? (Everybody!)
+lyrics: It's a funky, funky little town
+[section verse2]
+bars: 12
+lyrics: Up there you never learn your neighbor's name
+lyrics: You holler out the window, every window's the same
+lyrics: Here the deacon does the bump by the hardware store
+lyrics: Mister Baker locks the bakery, brings his bass to the floor
+lyrics: So put your hand on my shoulder, put your hip by mine
+lyrics: Let 'em keep the skyline, we got Friday and time
 [section solo]
-bars: 16
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Break it down now, one-two-three
-lyrics: Mister Baker brings the pie for free
-lyrics: break it down now, can't you see
-lyrics: everybody's family, you and me
+lyrics: Walk it to the barber (walk it!)
+lyrics: Shake it past the bank (shake it!)
+lyrics: Dip it for Miss Pearl, she's the one to thank
+lyrics: She told the whole street you was leaving Saturday
+lyrics: Now they're all out here dancing and they're in your way
 [section outro]
 bars: 4

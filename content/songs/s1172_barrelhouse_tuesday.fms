@@ -1,4 +1,4 @@
-# barrelhouse tuesday: batch B02
+# barrelhouse tuesday: rewrite
 id: s1172_barrelhouse_tuesday
 title: Barrelhouse Tuesday
 artist: a197_juke_joint_marrow
@@ -10,35 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: night, humor, friends
+themes: night, humor, home
 vocal: group
+# est 3:04
 source: library
 bpm: 104
 style: electric blues, stinging guitar, barrelhouse piano, loose rhythm section, growly male vocal, 12-bar shuffle, mid 1980s
 seed: 96204
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:55
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Nothing ever happens on a Tuesday
-lyrics: Said the man at the end of the bar
-lyrics: Then the piano started rolling
-lyrics: And somebody broke a jar
+bars: 12
+lyrics: I told my wife on Tuesdays I got bookkeeping class
+lyrics: Yes, I told that good woman I got bookkeeping class
+lyrics: So I sit here keeping books on what goes in my glass
+lyrics: Professor pours 'em double and his lessons ain't long
+lyrics: Man behind the bar, his lessons never run too long
+lyrics: I been one year a freshman and I ain't got one wrong
 [section chorus]
 bars: 8
-lyrics: Well it's a barrelhouse Tuesday
-lyrics: Crowd's got nowhere to be
-lyrics: Barrelhouse Tuesday
-lyrics: Pour one out for me
+lyrics: Barrelhouse Tuesday, that's my night school
+lyrics: Barrelhouse Tuesday, on a wobbly stool
+lyrics: Don't you tell my baby, don't you tell a soul
+lyrics: Barrelhouse Tuesday, I'm on the honor roll
 [section verse2 < verse]
-lyrics: Bartender's got a bad knee
-lyrics: Drummer's got a cold
-lyrics: Guitar player's got the whole room
-lyrics: In the palm of his hand, I'm told
+bars: 12
+lyrics: Now she wants to see my grades, she wants to frame the thing
+lyrics: Said she wants to see my grades so she can frame the thing
+lyrics: So the drummer drew me one on a napkin from a wing
+lyrics: She hung it in the parlor where her mama comes to call
+lyrics: Right there in the parlor where the preacher comes to call
+lyrics: With a gravy spot that says I am the smartest of them all
 [section solo]
-bars: 28
+bars: 12
+[section verse3 < verse]
+bars: 12
+lyrics: Then the door flew open, there she stood in her church hat
+lyrics: Yes, the door flew open, and she had on her church hat
+lyrics: Barman hollered, "Lorraine! Is it Thursday? Fancy that!"
+lyrics: I said, "Thursdays, baby?" She said, "Pour me a beer"
+lyrics: She said, "Thursdays, Junior, I been quilting right in here
+lyrics: Now you scoot on over for the teacher of the year"
 [section outro]
 bars: 4

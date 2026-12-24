@@ -94,9 +94,9 @@ A long drive, a slow song, and one coffee gone cold.
 
 @intro_s1454_01
 #: category=intro for_song=s1454_kitchen_radio_weather
-Tom Whitacre, with Kitchen Radio Weather.
-A song about a radio in a kitchen.
-I feel seen. I feel very seen.
+Tom Whitacre, Twenty Minutes in the Kitchen.
+She works nights, he works days.
+They get the eggs in between. He makes it count.
 
 @intro_s1455_01
 #: category=intro for_song=s1455_postcards_from_the_lake_house
@@ -149,10 +149,9 @@ I have a feeling it has seen things.
 
 @intro_s1463_01
 #: category=intro for_song=s1463_shift_whistle_serenade
-Rick Amundsen, with Shift Whistle Serenade.
-Saxophone, sunrise,
-and a lunch pail.
-That is a complete day.
+Rick Amundsen, with Ten Minutes at Gate Three.
+She's on days, he's on nights,
+and they get one little window at the mill gate.
 
 @intro_s1464_01
 #: category=intro for_song=s1464_last_call_lighthouse

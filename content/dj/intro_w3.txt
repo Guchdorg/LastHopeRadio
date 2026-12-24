@@ -56,8 +56,8 @@ That's The Parallel Aunts, with Back Row Static.
 
 @intro_s0594_01
 #: category=intro for_song=s0594_mile_marker_fifty_five
-Roll the windows down, if you've still got windows.
-Two summers of band, one great road song.
+If you pass the same sign twice, check on your driver.
+Two years of band, one great road song.
 This is Mile Marker Fifty-Five, from Digital Zoo.
 
 @intro_s0595_01
@@ -348,9 +348,9 @@ Six O'Clock Whistle. That's The Mason Street Crew.
 
 @intro_s0670_01
 #: category=intro for_song=s0670_night_shift_prayer_line tod=night
-A prayer line in the middle of the night.
-If you're awake, you're not alone.
-Night Shift Prayer Line, by Reverend Amos Pettigrew.
+The phone rings at three, and a preacher picks up.
+Reverend Amos Pettigrew, nineteen seventy-two.
+This is Night Shift Prayer Line.
 
 @intro_s0671_01
 #: category=intro for_song=s0671_lay_your_lunch_pail_down
@@ -367,8 +367,9 @@ This is Three A.M. at the Counter, from Gloria Winslow.
 
 @intro_s0673_01
 #: category=intro for_song=s0673_streetcar_after_midnight tod=night
-Lucky Ferrante, with Streetcar After Midnight.
-The last streetcar goes by after midnight, and Lucky's in the front seat, grinning.
+Lucky Ferrante, Streetcar After Midnight.
+A man rides miles past home for a pretty stranger.
+She's counting stops too.
 
 @intro_s0674_01
 #: category=intro for_song=s0674_neon_through_venetian_blinds tod=night
@@ -421,8 +422,8 @@ Concrete Aquarium. That's Lazlo Kerr.
 
 @intro_s0682_01
 #: category=intro for_song=s0682_overtime_parade
-Overtime, and a parade nobody asked for.
-Everyone's in costume, and nobody's paid.
+Overtime, and a parade nobody can stop.
+It goes out the gate and down Route Nine.
 Overtime Parade, by The Parallel Aunts.
 
 @intro_s0683_01
@@ -760,9 +761,9 @@ Everybody Down to Grandma's. That's Sweet Harbor Revue.
 
 @intro_s0738_01
 #: category=intro for_song=s0738_sunday_pot_roast_soul
-Leon Whitfield on the board, with Sunday Pot Roast Soul.
-Sunday pot roast, soul on the side.
-If you smelled one right now, you'd know.
+A man out of work keeps walking past his mama's house.
+Leon Whitfield, nineteen sixty-eight.
+This one's Your Plate's Still Warm.
 
 @intro_s0739_01
 #: category=intro for_song=s0739_hold_the_line_for_me_mama

@@ -4,13 +4,13 @@ title: Dishwater Slow Dance
 artist: a171_dorian_and_june_wyatt
 year: 1977
 genre: soft_rock
-mood: tender, peaceful
+mood: tender, hopeful
 energy: 2
 tod: evening
 weather: clear
 season: fall
 phase: any
-themes: love, home, family
+themes: love, home, work
 vocal: duet
 source: library
 bpm: 74
@@ -21,24 +21,39 @@ form: intro verse chorus verse2 chorus solo chorus outro
 
 [section intro]
 bars: 4
+
 [section verse]
 bars: 8
-lyrics: Supper dishes stacked up in the sink
-lyrics: Kids are in bed, the house is in pink
-lyrics: You wash and I dry with a dishtowel flag
-lyrics: Soap bubbles floating, nothing to brag
+lyrics: I saw you shake the nickels from the jar
+lyrics: And write the gas bill on your hand
+lyrics: Friday they cut my hours at the plant
+lyrics: I practiced how to tell you in the car
+lyrics: I couldn't make it sound much like a plan
+lyrics: I talked about the ball game, and the rain
+lyrics: I took the towel, I said I'd dry
+lyrics: I didn't dare to look you in the eye
+
 [section chorus]
 bars: 8
 lyrics: Dance with me in the dishwater light
-lyrics: Slow and easy, left and right
-lyrics: Soapy hands and a steady song
-lyrics: Dishwater slow dance, all night long
+lyrics: Let the skillet soak all night
+lyrics: They can send the bill, they can cut the phone
+lyrics: They can't make either one of us dance alone
+lyrics: Dishwater light, hold on tight
+lyrics: Dance with me tonight
+
 [section verse2 < verse]
-lyrics: Faucet drips a little like a metronome
-lyrics: Floor creaks the beat in a house that's home
-lyrics: You hum off key and I follow your lead
-lyrics: A little thing is everything we need
+lyrics: Honey, I have known since Saturday
+lyrics: Your foreman's wife sits next to me in choir
+lyrics: I've watched you scrub that one blue pot
+lyrics: Like you could shine it up and get rehired
+lyrics: I've taken in some sewing from next door
+lyrics: It won't buy much, but it will buy us time
+lyrics: So quit that standing like a man on trial
+lyrics: You didn't do a thing. Your hand in mine
+
 [section solo]
 bars: 8
+
 [section outro]
 bars: 4

@@ -4,41 +4,52 @@ title: Bus Station Sunrise
 artist: a078_verna_lee_banks
 year: 1974
 genre: soul_rnb
-mood: hopeful, tender
+mood: tender, hopeful
 energy: 2
 tod: morning
 weather: clear
 season: any
 phase: any
-themes: road, hope, home
+themes: family, hope, road
 vocal: f
 bpm: 78
 style: sixties soul, tambourine, horns, strings, driving bass, powerful female vocal, slow and uplifting, early 1970s
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:05
+form: intro verse chorus verse2 bridge chorus outro
+# est 2:52
 source: library
 seed: 82231
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Waiting in the bus station gray
-lyrics: Ticket in my hand, no words to say
-lyrics: Coffee's cold and the clock is slow
-lyrics: But the sun is coming, I know
+bars: 12
+lyrics: I been on this bench since the Cleveland bus came in
+lyrics: With your old winter coat and my coffee gone thin
+lyrics: You wrote me three lines, and you said, "Mama, I might"
+lyrics: So I sat up on a might through the whole of the night
+lyrics: You were eighteen and hot when you went out my door
+lyrics: And I hollered, "If you go, don't you come back no more"
 [section chorus]
 bars: 8
-lyrics: Bus station sunrise
-lyrics: Light on my face
-lyrics: Bus station sunrise
-lyrics: Gonna find my place
-[section verse2 < verse]
-lyrics: Strangers sleeping on the benches
-lyrics: Dreams in the dust and the trenches
-lyrics: I'll climb aboard and roll away
-lyrics: Toward a brand new day
-[section solo]
+lyrics: Bus station sunrise (shine on, shine!)
+lyrics: Shine in every window till you find that child of mine
+lyrics: I ain't gonna ask you where you been or why
+lyrics: Just step down, baby, in the bus station sunrise
+[section verse2]
 bars: 12
+lyrics: The man with the mop says I ought to go home
+lyrics: The girl at the window says the New York's come and gone
+lyrics: But I studied every face that came down off them stairs
+lyrics: Every skinny young woman, was that your walk there?
+lyrics: She don't have to be proud, she don't have to be well
+lyrics: Just get her to Detroit, and she don't have to tell
+[section bridge]
+bars: 8
+lyrics: There's a gray bus pulling in with one headlight dead
+lyrics: There's a girl on the step with a scarf on her head
+lyrics: She's got no suitcase, and she's thin as a line
+lyrics: Is that you? (Mama!) Oh, Lord, that one's mine
 [section outro]
 bars: 4
+lyrics: Button up your coat, child, it's cold out there
+lyrics: Mama's got you, baby, Mama's got the fare

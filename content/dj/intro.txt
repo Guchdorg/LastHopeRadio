@@ -1129,8 +1129,8 @@ One hundred point four.
 
 @intro_s0433_01
 #: category=intro for_song=s0433_boogie_at_the_barbecue
-Boogie at the barbecue, boogie in the yard.
-Boogie at the Barbecue, from Sweet Harbor Revue.
+She only stopped by with a bag of ice.
+Sweet Harbor Revue, Just Dropping Off the Ice.
 Wish I had some ribs.
 
 @intro_s0436_01
@@ -1427,8 +1427,9 @@ Roscoe and Alma Teague, with Splitting Kindling for Two.
 
 @intro_s0568_01
 #: category=intro for_song=s0568_bring_the_wood_in_before_dark
-Bring the wood in before dark. Good advice.
-Bring the Wood In Before Dark, by Shiloh Road Harmonizers.
+They'd burned the kitchen chair. Then came a wagon.
+Bring the Wood In Before Dark.
+That's the Shiloh Road Harmonizers.
 
 @intro_s0571_01
 #: category=intro for_song=s0571_candle_in_the_window_tonight

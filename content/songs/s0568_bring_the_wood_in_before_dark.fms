@@ -10,36 +10,44 @@ tod: evening
 weather: cold
 season: fall, winter
 phase: any
-themes: faith, home, work
+themes: faith, home, friends
 vocal: group
 bpm: 96
 seed: 43999
 source: library
 style: traditional gospel quartet, tight male harmonies, clapping, light piano, soulful lead vocal, steady and warm, 1960s
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:00
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:40
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
-bars: 8
-lyrics: Bring the wood in before dark, Lord, the night is coming on
-lyrics: Stack it by the fire in the quiet of the hall
-lyrics: Bring the wood in before dark, let the work be done
-lyrics: He who made the winter made us all
+bars: 12
+lyrics: I was nine when my daddy couldn't rise from the bed
+lyrics: And the sleet came Sunday like the almanac said
+lyrics: When we burned the last oak and the kitchen chair
+lyrics: My mama hit her knees and she laid it out in prayer
+lyrics: We were huddled in our coats so she wouldn't hear us cry
+lyrics: When we heard a mule blowing and a wagon creaking by
 [section chorus]
 bars: 8
-lyrics: Bring it in, bring it in, bring it in before the night
-lyrics: Bring it in, bring it in, the Lord will keep us warm
-lyrics: Bring it in, bring it in, bring it in before the night
-lyrics: Bring it in, bring it in, safe from every storm
+lyrics: Bring the wood in (bring it in!) before dark
+lyrics: There's a cold house waiting on a load and a spark
+lyrics: The Lord's got a wagon, it's the one you drive
+lyrics: Bring the wood in, children, keep your neighbor alive
 [section verse2]
+bars: 12
+lyrics: It was Mister Cato Bell, Daddy wouldn't speak to
+lyrics: Over one stray hog and a fence that it got through
+lyrics: "I ain't here to visit, and I ain't here to mend
+lyrics: But I didn't see no smoke, so where you want it, friend?"
+lyrics: He stacked it by the stove and he never shed his hat
+lyrics: Daddy said, "God bless you," and they left it at that
+[section bridge]
 bars: 8
-lyrics: Mother's at the window with the lamp upon the sill
-lyrics: Children at the fireside with their hands to the glow
-lyrics: Father says the blessing, and the world is calm and still
-lyrics: Thanks be to the Giver of the warmth that we know
-[section solo]
-bars: 16
+lyrics: Now Cato's in the churchyard by my daddy's side
+lyrics: I got a truck and a crosscut and I'm still alive
+lyrics: There's a widow up my road, never cared for me
+lyrics: But her chimney ain't smoking, that's where I got to be
 [section outro]
-bars: 8
+bars: 4

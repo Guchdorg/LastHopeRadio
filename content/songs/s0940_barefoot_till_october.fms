@@ -1,4 +1,4 @@
-# barefoot till october: batch Z
+# barefoot till october: rewrite
 id: s0940_barefoot_till_october
 title: Barefoot Till October
 artist: a123_hickory_bend_string_band
@@ -14,7 +14,7 @@ themes: friends, humor, nature
 vocal: group
 bpm: 142
 style: old-time string band, clawhammer banjo, fiddle, guitar, stomping feet, group vocals, fast bluegrass breakdown, flying banjo, fiddle, mandolin chop, bright harmonies, late 1980s
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 # est 2:42
 source: library
 seed: 82364
@@ -22,23 +22,44 @@ seed: 82364
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Shoes are in the closet
-lyrics: Mama said to wear them
-lyrics: Not a chance, I'm running
-lyrics: Down to where the creek is
+bars: 16
+lyrics: My brother bet me Grandpa's fiddle
+lyrics: One fine day in May
+lyrics: If I could stay unshod till fall
+lyrics: He'd give the thing away
+lyrics: I flung my boots across the yard
+lyrics: I hollered, "Boy, you're on!"
+lyrics: I found a bee by dinner time
+lyrics: By dark my hide was gone
 [section chorus]
 bars: 8
 lyrics: Barefoot till October
-lyrics: Barefoot, nothing on
+lyrics: Hot road, cold ground
 lyrics: Barefoot till October
-lyrics: Summer's never gone
+lyrics: I ain't backing down
+lyrics: Grandpa's fiddle's waiting
+lyrics: Barefoot till October
 [section verse2 < verse]
-lyrics: Catching crawdads, climbing
-lyrics: Jumping off the dock
-lyrics: Mama's calling supper
-lyrics: Don't be late, I'm coming
+bars: 16
+lyrics: I high-stepped on the blacktop road
+lyrics: I tiptoed through the hay
+lyrics: The preacher saw my toes in church
+lyrics: And had to look away
+lyrics: I stubbed 'em on the cellar step
+lyrics: I soaked 'em in a pan
+lyrics: My brother brought me velvet slippers
+lyrics: He's a low-down man
 [section solo]
-bars: 48
+bars: 16
+[section bridge]
+bars: 16
+lyrics: Then Sally asked me to the dance
+lyrics: The night before it's through
+lyrics: Her daddy said, "No boots, no girl"
+lyrics: Lord, what's a man to do?
+lyrics: She looked down at my crusty feet
+lyrics: She looked up at her pa
+lyrics: She kicked her slippers in the creek
+lyrics: Prettiest thing I saw
 [section outro]
 bars: 4

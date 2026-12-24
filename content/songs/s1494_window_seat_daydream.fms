@@ -1,50 +1,69 @@
-# window seat daydream: batch B10
+# be at the depot, ellen: rewrite
 id: s1494_window_seat_daydream
-title: Window Seat Daydream
+title: Be at the Depot, Ellen
 artist: a046_gentle_weather
 year: 1977
 genre: soft_rock
-mood: peaceful, hopeful
+mood: hopeful, tender
 energy: 2
 tod: day
 weather: clear
 season: summer
 phase: any
-themes: road, freedom
+themes: love, road
 vocal: group
 source: library
 bpm: 90
-style: 1970s breezy soft rock, acoustic guitars, flute, soft bass, sweet harmony vocals, easy and floating
+style: 1970s breezy soft rock, acoustic guitars, flute, soft bass, sweet harmony vocals, gentle and yearning
 seed: 53592
 form: intro verse chorus verse2 chorus solo bridge chorus outro
 # est 3:01
 
 [section intro]
 bars: 4
+
 [section verse]
 bars: 8
-lyrics: Bus is rolling through the hay
-lyrics: Fields are green and gold
-lyrics: I rest my head against the glass
-lyrics: Dreaming of stories untold
+lyrics: I left in April with a duffel and a speech
+lyrics: About the room a man needs to grow
+lyrics: I found a room above a bait shop
+lyrics: That's all the room I'll ever care to know
+lyrics: I wrote you, "I'll be on the Friday bus"
+lyrics: And mailed it quick before I lost my nerve
+lyrics: You never had the time to answer back
+lyrics: So I rehearse at every curve
+
 [section chorus]
 bars: 8
-lyrics: Window seat daydream
-lyrics: Carry me away
-lyrics: Window seat daydream
-lyrics: Don't end today
+lyrics: Be at the depot, Ellen
+lyrics: Wear anything, wear a frown
+lyrics: Be at the depot, Ellen
+lyrics: When the Friday bus gets down
+lyrics: Be at the depot, Ellen
+
 [section verse2 < verse]
-lyrics: Barn roofs painted with a name
-lyrics: Cows that never look up
-lyrics: A boy waves from a fence post
-lyrics: A dog runs, a half-grown pup
+lyrics: I see you running in your yellow dress
+lyrics: You drop your purse, you holler at the side
+lyrics: I see your father reach to shake my hand
+lyrics: That's how I know I've dozed off on the ride
+lyrics: The truth is, you have every right
+lyrics: To change the lock, to let the telephone ring
+lyrics: To be out dancing Friday night
+lyrics: With some nice fellow who has never left a thing
+
 [section solo]
 bars: 8
+
 [section bridge]
 bars: 8
-lyrics: Nowhere that I have to be
-lyrics: Nothing that I have to do
-lyrics: Just the hum of the road
-lyrics: And a quiet, endless view
+lyrics: We're pulling in, I count them through the glass
+lyrics: A sailor and a granny and a cop
+lyrics: Not one of them is you, and I sit down
+lyrics: Till the driver says, "Hey, son. Last stop"
+lyrics: Then there across the street, your little coupe
+lyrics: The motor running, window halfway down
+lyrics: You never wave, you just lean across the seat
+lyrics: Pull up the lock, and there's your frown
+
 [section outro]
 bars: 8

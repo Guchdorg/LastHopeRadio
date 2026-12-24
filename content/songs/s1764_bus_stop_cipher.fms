@@ -1,48 +1,75 @@
-# bus stop cipher: batch B16
+# free color television: rewrite
 id: s1764_bus_stop_cipher
-title: Bus Stop Cipher
+title: Free Color Television
 artist: a210_tru_element
 year: 1992
 genre: hiphop
 mood: wry, upbeat
 energy: 3
-tod: morning
+tod: day
 weather: any
 season: fall
 phase: any
-themes: friends, small_town, humor
+themes: friends, humor
 vocal: group
+# est 2:57
 source: library
 bpm: 92
-style: early 1990s hip hop, jazzy samples, heavy drum break, deep bass, tag-team group raps
+style: early 1990s hip hop, jazzy samples, heavy drum break, deep bass, tag-team group raps, adult male rappers trading lines, comic storytelling
 seed: 36348
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:47
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Six forty-five, we're waiting on the bus
-lyrics: Bench is cold and the coffee's hot
-lyrics: Mike's got a rhyme about the driver
-lyrics: Dre's got three, he's not stopping
+bars: 12
+lyrics: Got a postcard with a gold seal stamped across the top
+lyrics: "Congratulations, Winner," man, I almost had to stop
+lyrics: Free color television, nineteen inches, with remote
+lyrics: Just tour a slice of paradise on Lake Lamont by boat
+lyrics: Only catch, you gotta be a married man with means
+lyrics: I got nine dollars and a girl who joined up with Marines
+lyrics: So I borrowed Mama's wig and I put lipstick on Dre
+lyrics: He got calves like two hams and a mustache in the way
+lyrics: Dre said, "I ain't no wife." I said, "Picture that screen"
+lyrics: "Do it get the ball games?" Then he shaved his face clean
+lyrics: Mike was our accountant in his dead uncle's suit
+lyrics: With a briefcase full of nothing but bologna and fruit
 [section chorus]
-bars: 8
-lyrics: Bus stop cipher, round the bench
-lyrics: Bus stop cipher, don't be tense
-lyrics: Pass the mic and pass the beat
-lyrics: Bus stop cipher on the street
+bars: 4
+lyrics: Free color television, all we gotta do is sit
+lyrics: Ninety minutes and we walking out with it
+lyrics: Hold your wallet, nod your head, don't sign a thing, Dre
+lyrics: Free color television, we been here since yesterday
 [section verse2 < verse]
-lyrics: Backpack heavy, bass is steady
-lyrics: Lady's got a ham biscuit to share
-lyrics: Rolling up and rolling out
-lyrics: Driver's honking, we don't care
+bars: 12
+lyrics: Then a man named Chip came grinning, teeth as white as chalk
+lyrics: Asked her name, and Dre said "Denise" and did the walk
+lyrics: Chip kissed Dre on the hand and said, "You married above"
+lyrics: I said, "Yes, sir, every morning I be shaving what I love"
+lyrics: Then he walked us to the water, which was mostly in a ditch
+lyrics: With a duck that had opinions and a smell that made you itch
+lyrics: Showed a cabin with a hot plate and a mattress with a past
+lyrics: "Picture your grandkids!" I said, "Picture leaving fast"
+lyrics: Four hours in, he got a chart, he got a bell, he got a gong
+lyrics: Every time somebody signed, he made us clap and sing along
+lyrics: "What it take to close you?" "Nineteen inches, and in color"
+lyrics: "Think about your future!" Man, my future looking duller
 [section solo]
 bars: 8
-[section bridge]
-bars: 8
-lyrics: Ride or walk, we hold the line
-lyrics: Rhyme till the bus is on time
+[section verse3 < verse]
+bars: 12
+lyrics: Then Chip leaned in on Denise and put his hand upon her knee
+lyrics: "Now a woman of your caliber deserves a week with me"
+lyrics: Dre was blushing, Dre was giggling, batting both his eyes
+lyrics: Ordering the shrimp cocktail and a second round of fries
+lyrics: Then the wig slid off sideways in the middle of a kiss
+lyrics: "Ma'am, you're balding!" Dre said, "Baby, worse than this"
+lyrics: Chip ain't blink. He told him, "Brother, I got quota due
+lyrics: Sign the paper, keep the wig, and I'll throw in a canoe"
+lyrics: Now I own a week in February, cabin number nine
+lyrics: For a hundred nine a month until two thousand and nine
+lyrics: And the TV that they gave us, it was smaller than my shoe
+lyrics: Black and white without a plug, and Denise got a date at two
 [section outro]
-bars: 4
+bars: 8

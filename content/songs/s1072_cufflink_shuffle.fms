@@ -15,36 +15,58 @@ vocal: group
 bpm: 120
 style: early 1980s Minneapolis synth-funk band, Linn-style drum machine, bright synth stabs, chicken-scratch guitar, slap synth bass, swaggering male frontman with group shouts, 1983
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:48
+# est 2:56
 source: library
 seed: 61018
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Sharp suits
-lyrics: Shiny shoes
-lyrics: Fresh shirt
-lyrics: Nothing to lose
+bars: 16
+lyrics: Hey, you on the wall (hey, you!)
+lyrics: In your uncle's coat (that coat!)
+lyrics: Sleeves down to your knuckles
+lyrics: Collar at your throat
+lyrics: Left foot, slide it slow
+lyrics: Stick your arm out straight
+lyrics: Like you're checking your gold watch
+lyrics: And your limousine is late
+lyrics: Snap that sleeve back off your wrist
+lyrics: Let that little diamond shine
+lyrics: Do it with the other one
+lyrics: Brother, you are fine
 [section chorus]
 bars: 8
-lyrics: Do the cufflink shuffle
-lyrics: Shuffle, shuffle, hey
-lyrics: Do the cufflink shuffle
-lyrics: All night and all day
-[section verse2 < verse]
-lyrics: Tie's on tight
-lyrics: Hair's on straight
-lyrics: Step in line
-lyrics: Don't be late
+lyrics: Shoot your cuff (hah!) flash your link
+lyrics: Slide on back and give that girl a wink
+lyrics: Left one! (Hey!) Right one! (Ho!)
+lyrics: Cufflink Shuffle, let your money show
+[section verse2]
+bars: 16
+lyrics: You got no cufflinks?
+lyrics: Say it one more time!
+lyrics: Walked up in this party
+lyrics: With a button? That's a crime!
+lyrics: But we don't leave a man behind
+lyrics: Ask the girl at coat check
+lyrics: She got two big paper clips
+lyrics: Never mind the looks
+lyrics: Bend 'em through your buttonholes
+lyrics: Like a pair of silver hooks
+lyrics: Catch that mirror ball just right
+lyrics: From across the room, my brother
+lyrics: You got diamonds on tonight
 [section solo]
-bars: 28
-[section bridge]
 bars: 8
-lyrics: Break it down
-lyrics: Hold it there
-lyrics: One more beat
-lyrics: In the air
+[section bridge]
+bars: 16
+lyrics: All the fellas (shoot it!)
+lyrics: All the ladies (flash it!)
+lyrics: Bartender (shoot it!)
+lyrics: Man that owns the place (flash it!)
+lyrics: Whole room wearing paper clips
+lyrics: Whole room looking rich
+lyrics: Mine fell in the pile with theirs
+lyrics: Can't tell which is which
 [section outro]
 bars: 4

@@ -67,7 +67,7 @@ Ours says that every summer.
 @intro_s0996_01
 #: category=intro for_song=s0996_midnight_shift_whistle
 Kerosene Saints, with Midnight Shift Whistle.
-This is for everyone working while the rest of the town sleeps.
+This is for everyone working while somebody warm stays home.
 Hello. I am also up.
 
 @intro_s0997_01
@@ -113,8 +113,9 @@ A paycheck is just a permission slip for Friday night. She uses hers right away.
 
 @intro_s1005_01
 #: category=intro for_song=s1005_take_back_the_last_goodbye
-Moxie Rae, with Take Back the Last Goodbye.
-Saying sorry takes about two seconds. Getting up the nerve takes years.
+Moxie Rae, Take Back the Last Goodbye.
+She made a magnificent exit on Saturday.
+By Wednesday she'd like to return it.
 
 @intro_s1006_01
 #: category=intro for_song=s1006_forgive_me_monday_morning
@@ -124,7 +125,8 @@ Everybody needs a Monday that lets them try again.
 @intro_s1007_01
 #: category=intro for_song=s1007_union_hall_saturday
 Clarence Dupree, with Union Hall Saturday.
-Pretend the folding chairs are pushed against the wall, and dance.
+Nine weeks on strike, and there's still a dance.
+Push the folding chairs back and go.
 
 @intro_s1008_01
 #: category=intro for_song=s1008_booth_in_the_back_two_a_m

@@ -4,45 +4,76 @@ title: Behind the Welder's Mask
 artist: a166_brass_knuckle_choir
 year: 1989
 genre: classic_rock
-mood: tense, defiant
+mood: defiant, upbeat
 energy: 5
 tod: night
 weather: clear
-season: winter
+season: any
 phase: any
-themes: work, night, freedom
+themes: work, love, freedom
 vocal: group
 source: library
 bpm: 140
 style: late 1980s hard rock, screaming lead guitar, pounding drums, gang vocals, glossy production, driving and anthemic
 seed: 18147
-form: intro verse chorus solo verse2 chorus solo bridge chorus chorus outro
-# est 2:58
+form: intro verse chorus verse2 chorus solo verse3 bridge chorus2 outro
+# est 3:12
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: Sparks on the floor
-lyrics: Steel in the night
-lyrics: Punch the clock, shut the door
-lyrics: Hold the line tight
+lyrics: Sparks on the floor and it's half past ten
+lyrics: Same seam, same beam, same foreman again
+lyrics: He says, "You dreaming?" and I say, "No, sir"
+lyrics: But the mask comes down and I'm gone with her
+
 [section chorus]
+bars: 16
+lyrics: Behind the welder's mask!
+lyrics: I got sand between my toes!
+lyrics: Behind the welder's mask!
+lyrics: She's got freckles on her nose!
+lyrics: Let the foreman holler,
+lyrics: let him blow a gasket,
+lyrics: I'm a free man, brother,
+lyrics: behind the welder's mask!
+
+[section verse2]
 bars: 8
-lyrics: Behind the welder's mask
-lyrics: I see a different sky
-lyrics: Behind the welder's mask
-lyrics: Where the blue sparks fly
+lyrics: She works the pay window, Fridays at three
+lyrics: She's never said nothing but "Sign here" to me
+lyrics: But in here she's laughing, all salty and brown,
+lyrics: wearing my shirt while the sun goes down
+
 [section solo]
-bars: 20
-[section verse2 < verse]
-lyrics: Hands burn, eyes sting
-lyrics: Sweat on the glass
-lyrics: Pay's all it can bring
-lyrics: Time's about to pass
+bars: 16
+
+[section verse3]
+bars: 8
+lyrics: Friday she slid me my check through the bars,
+lyrics: said, "Monday I'm quitting, I'm loading the car,
+lyrics: it's pointed at Carolina, there's room for one more,
+lyrics: you've got till the whistle, I'll be by the door"
+
 [section bridge]
 bars: 8
-lyrics: One more weld, one more seam
-lyrics: Every bead a little gleam
+lyrics: Mask up! And the light's all wrong
+lyrics: Gray floor, cold coffee, the same old song
+lyrics: Mask down, she's there on the sand
+lyrics: Mask up, she's there with her keys in her hand
+
+[section chorus2]
+bars: 16
+lyrics: Throw down the welder's mask!
+lyrics: I can see her by the door!
+lyrics: Throw down the welder's mask!
+lyrics: I ain't dreaming anymore!
+lyrics: Let the foreman holler,
+lyrics: let him blow a gasket,
+lyrics: I'm a free man, brother,
+lyrics: throw down the welder's mask!
+
 [section outro]
-bars: 4
+bars: 8

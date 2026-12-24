@@ -1,17 +1,17 @@
 # convalescent swing: batch O
-# est 2:46
+# est 2:47
 id: s0494_convalescent_swing
 title: Convalescent Swing
 artist: a135_ellis_marchand
 year: 1979
 genre: jazz_lounge
-mood: hopeful, wry
+mood: wry, hopeful
 energy: 2
 tod: day
 weather: any
 season: any
 phase: any
-themes: hope, humor, family
+themes: love, humor
 vocal: m
 source: library
 bpm: 92
@@ -24,34 +24,51 @@ bars: 4
 
 [section verse]
 bars: 8
-lyrics: They've got me in a bed with a view of the park
-lyrics: Where the nurse comes at nine and the nurse comes at dark
-lyrics: The pudding's a color I can't quite define
-lyrics: But I'm snapping my fingers and I'm feeling fine
+lyrics: They took out my appendix
+lyrics: I never used the thing
+lyrics: And who comes clicking down the hall
+lyrics: But you, without your ring
+lyrics: They phoned you as my next of kin
+lyrics: I never changed the card
+lyrics: You came to sign a paper Monday
+lyrics: And you're finding leaving hard
 
 [section chorus]
 bars: 8
-lyrics: Swing, swing, convalescent swing
-lyrics: Take it slow and let the day begin
-lyrics: Swing, swing, tap your toe in bed
-lyrics: There's a song upon the way, in my head
+lyrics: Take my pulse, it's doing
+lyrics: The convalescent swing
+lyrics: It jumps when you come in, my dear
+lyrics: It drags when you take wing
+lyrics: I need broth, I need rest
+lyrics: I need your cool hand on my chest
+lyrics: Don't let them cure a thing
+lyrics: I've got the convalescent swing
 
-[section verse2]
-bars: 8
-lyrics: The doctor says, "Three weeks, and you can go home"
-lyrics: I say, "Doc, I'm not alone"
-lyrics: There's a girl at the door with a bunch of flowers
-lyrics: She's got a hundred reasons, and I've got a hundred hours
+[section verse2 < verse]
+lyrics: The surgeon says I'm mended
+lyrics: I've since acquired a limp
+lyrics: I hold the glass thermometer
+lyrics: Against the reading lamp
+lyrics: At home I've got a hot plate
+lyrics: A chair that knows my shape
+lyrics: And no one there to scold me
+lyrics: When I'm plotting my escape
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: It's all in the mind
-lyrics: It's all in the beat
-lyrics: A little bit of rhythm
-lyrics: And a bed with clean sheets
+lyrics: You read aloud the mercury
+lyrics: "A hundred and eleven
+lyrics: A man who runs that hot," you said
+lyrics: "Is halfway up to heaven
+lyrics: So find your trousers, faker
+lyrics: There's a sofa on Ninth Street
+lyrics: You may have your relapse there
+lyrics: Provided you wipe your feet"
 
 [section outro]
 bars: 4
+lyrics: Hail a taxi slowly, nurse
+lyrics: I'm a very sick man

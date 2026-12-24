@@ -6,39 +6,48 @@ year: 1961
 genre: soul_rnb
 mood: hopeful, wry
 energy: 3
-tod: morning
+tod: day, evening
 weather: clear
 season: any
 phase: any
-themes: road, freedom, love
+themes: love, home
 vocal: m
 bpm: 96
 style: early soul, saxophone, doo-wop backing vocals, simple drums, pleading male vocal, early 1960s soul, bright horn section, walking bass, tambourine, warm gospel-tinged male vocal
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:00
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:40
 source: library
 seed: 82350
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Got a suitcase by the door
-lyrics: Got a map across my knee
-lyrics: Got a feeling in my feet
-lyrics: That says it's time for me
+bars: 12
+lyrics: I come home whistling with a sack of greens
+lyrics: Your key is on the table by the magazines
+lyrics: Your picture's off the mirror and your brush is gone
+lyrics: You're sitting in the kitchen with your good hat on
+lyrics: I stayed out with the fellows and I stayed too long
+lyrics: And you won't say a word, but I know I done you wrong
 [section chorus]
 bars: 8
-lyrics: Gonna go, gonna go
-lyrics: Before the sun is high
-lyrics: Gonna go, gonna go
-lyrics: Wave my town goodbye
-[section verse2 < verse]
-lyrics: Don't you cry now, baby
-lyrics: I'll write when I land
-lyrics: Got a song inside my chest
-lyrics: And a ticket in my hand
-[section solo]
-bars: 24
+lyrics: Don't pick it up (don't pick it up!)
+lyrics: Please, oh please, don't pick it up
+lyrics: You can fuss, you can cry, you can wear out my floor
+lyrics: But don't you touch that suitcase by the door
+[section verse2]
+bars: 12
+lyrics: You bought it for our honeymoon the second week of June
+lyrics: We rode to Cincinnati and we came home soon
+lyrics: You said, "Someday we'll be going somewhere grand"
+lyrics: I said, "Sure, baby," with the paper in my hand
+lyrics: Now the taxi man is honking and he's honking for you
+lyrics: So I slipped him my last dollar, said, "Go round or two"
+[section bridge]
+bars: 8
+lyrics: There he go around (one time!)
+lyrics: There he go again (two times!)
+lyrics: If that bag has got to travel, let me carry it for you
+lyrics: I'll tote it to the depot and I'll buy a ticket too
 [section outro]
 bars: 4

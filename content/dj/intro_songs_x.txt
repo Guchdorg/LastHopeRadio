@@ -80,9 +80,9 @@ I have a very good fridge hum.
 
 @intro_s0837_01
 #: category=intro for_song=s0837_old_yearbook_weather
-Neal Everett sings Old Yearbook Weather.
-Signing a yearbook is the first time we ask a friend to remember us.
-Good luck, Sarah. You were right.
+Neal Everett, Your Mother Still Has That Number.
+She wrote it in the back of his yearbook.
+He took seven years. Call people back, folks.
 
 @intro_s0838_01
 #: category=intro for_song=s0838_sunday_morning_clean_slate
@@ -168,8 +168,8 @@ I know about flickering.
 @intro_s0850_01
 #: category=intro for_song=s0850_duct_tape_loyalty
 Gravel Saint, with Duct Tape Loyalty.
-A song about friends held together by a roll of tape.
-Honestly, that is also my transmitter.
+A van, a drummer named Dale and a roll of tape.
+Honestly, that last one is also my transmitter.
 
 @intro_s0851_01
 #: category=intro for_song=s0851_faces_on_the_fridge_door
@@ -179,10 +179,9 @@ Mine has a takeout menu and a faded cousin.
 
 @intro_s0852_01
 #: category=intro for_song=s0852_lord_im_not_so_sure_tonight
-Slim Harlan Poole, with Lord, I'm Not So Sure Tonight.
-Honest blues about faith and a rainy night.
-It's allowed to ask questions in here.
-I do it hourly.
+Slim Harlan Poole prayed for his woman to come home.
+Her mama showed up instead.
+Here's Lord, I'm Not So Sure Tonight.
 
 @intro_s0853_01
 #: category=intro for_song=s0853_friday_night_fish_fry_stomp
@@ -220,8 +219,7 @@ You can't see them.
 #: category=intro for_song=s0858_glow_of_the_late_show
 Angular Sunday, with Glow of the Late Show.
 A song for being awake while the television hums.
-I'm the radio version of that.
-Welcome to the glow.
+If the host starts talking to you, go to bed.
 
 @intro_s0859_01
 #: category=intro for_song=s0859_faithful_as_the_creek_is_long

@@ -1,48 +1,65 @@
-# barn loft ballroom: batch B16
+# barn loft ballroom: rewrite
 id: s1725_barn_loft_ballroom
 title: Barn Loft Ballroom
 artist: a009_cumberland_switchback
 year: 1989
 genre: country
-mood: upbeat, hopeful
+mood: upbeat, tender
 energy: 4
 tod: evening
 weather: clear
 season: summer
 phase: any
-themes: friends, small_town, work
+themes: home, small_town, friends
 vocal: group
+# est 2:54
 source: library
 bpm: 132
 style: fast two-step, late 1980s country rock, bright banjo, fiddle, handclaps, stomping drums
 seed: 50799
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:47
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Swept the loft and hung the lanterns
-lyrics: Cousins brought their fiddles down
-lyrics: Hay bales lined the plank floor walls
-lyrics: Half the county's come to town
+bars: 16
+lyrics: Mama saved a magazine
+lyrics: From nineteen fifty-nine
+lyrics: A ballroom with a chandelier
+lyrics: And couples in a line
+lyrics: Daddy said, "I'll take you there"
+lyrics: The week that they were wed
+lyrics: Then came three kids and thirty crops
+lyrics: He raised a barn instead
 [section chorus]
 bars: 8
-lyrics: Swing your partner in the barn
-lyrics: Dust is rising off the boards
-lyrics: Stomp it out till the rafters shake
-lyrics: Tobacco Barn Dance, one more round
+lyrics: It's a barn loft ballroom
+lyrics: Lanterns on a nail
+lyrics: Sawdust on the dance floor
+lyrics: Punch in a milking pail
+lyrics: No chandelier, but the moon shines through
+lyrics: Barn loft ballroom, all for you
 [section verse2 < verse]
-lyrics: Preacher's boy is two-stepping now
-lyrics: Granny taps her cane in time
-lyrics: Somebody brought a jar of peaches
-lyrics: Everybody's dancing, feeling fine
+bars: 16
+lyrics: We hauled the hay and swept the boards
+lyrics: Aunt June brought peaches in jars
+lyrics: The Pruitt boys brought fiddles
+lyrics: And we strung the lights like stars
+lyrics: Mama climbed the ladder grumbling
+lyrics: In her apron, with a spoon
+lyrics: Said, "Who's been burning my good oil?"
+lyrics: Then the boys struck up a tune
 [section solo]
-bars: 36
+bars: 16
 [section bridge]
-bars: 8
-lyrics: Stars come in through the slatted roof
-lyrics: Fiddle bow is smoking, that's the proof
+bars: 16
+lyrics: Now Daddy don't dance, never has
+lyrics: He's told us all our lives
+lyrics: He'd stand and talk tobacco
+lyrics: While the men swung round their wives
+lyrics: But he walked out in a borrowed tie
+lyrics: And he bowed down from the hip
+lyrics: He'd been practicing all winter with a broom
+lyrics: And he never missed a step
 [section outro]
 bars: 4

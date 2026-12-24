@@ -4,47 +4,65 @@ title: Take Back the Last Goodbye
 artist: a181_moxie_rae
 year: 1991
 genre: pop80s
-mood: hopeful, upbeat
+mood: upbeat, wry
 energy: 4
 tod: morning
 weather: clear
 season: spring
 phase: any
-themes: love, hope
+themes: love, humor
 vocal: f
 bpm: 112
-style: pop dance, hip drum machine, bright synth hooks, sassy female vocal, polished late-80s production, pop dance, bright synth hooks, punchy drum machine, sassy female vocal, glossy early 90s production, bright and bouncy
+style: pop dance, bright synth hooks, punchy drum machine, sassy female vocal, glossy early 90s production, bright and bouncy
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:00
+# est 2:51
 source: library
 seed: 82429
 
 [section intro]
 bars: 4
+
 [section verse]
-bars: 8
-lyrics: I called your name down the hall
-lyrics: You never turned around
-lyrics: The elevator closed on us
-lyrics: I never made a sound
+bars: 16
+lyrics: You should have seen me Saturday night
+lyrics: Earrings swinging, chin up high
+lyrics: Told you, "Baby, lose my number"
+lyrics: Blew a kiss and waved bye-bye
+lyrics: Stepped in the elevator like a queen
+lyrics: Pushed the button, tossed my hair
+lyrics: Rode it down eleven floors
+lyrics: And cried on seven, I swear
+
 [section chorus]
 bars: 8
+lyrics: Take back, take back the last goodbye
+lyrics: It was a great exit, it was a lie
+lyrics: I had the coat, I had the line
+lyrics: I had the door slam right on time
+lyrics: Now I want it back, and you know why
 lyrics: Take back the last goodbye
-lyrics: Let me try one more time
-lyrics: Take back the last goodbye
-lyrics: I'll be right on time
+
 [section verse2 < verse]
-lyrics: I wrote it on a postcard
-lyrics: Then I tore it up
-lyrics: Now I'm at your doorstep
-lyrics: With a bag and a cup
+lyrics: Sunday I was fabulous and free
+lyrics: Monday I was fine till half past two
+lyrics: Tuesday I was calling your machine
+lyrics: Hanging up before the beep was through
+lyrics: Wednesday I am standing in your hall
+lyrics: Same red coat, a whole lot less proud
+lyrics: Got your sweatshirt in a grocery sack
+lyrics: And a speech I can't get out loud
+
 [section solo]
-bars: 28
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: Maybe it's too late
-lyrics: Maybe you won't stay
-lyrics: But I had to come and say
-lyrics: Sorry's a start today
+lyrics: You open up, you're leaning in your socks
+lyrics: You say, "That was some exit. Ten out of ten"
+lyrics: Laugh if you've got to, I had it coming
+lyrics: Just don't make me walk it again
+
 [section outro]
 bars: 4
+lyrics: Is that the chain I hear
+lyrics: Sliding off the door

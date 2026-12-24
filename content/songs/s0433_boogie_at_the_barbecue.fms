@@ -1,52 +1,55 @@
 # boogie at the barbecue: batch N song
-# est 2:58
+# est 2:40
 id: s0433_boogie_at_the_barbecue
-title: Boogie at the Barbecue
+title: Just Dropping Off the Ice
 artist: a082_sweet_harbor_revue
 year: 1977
 genre: soul_rnb
 mood: upbeat, wry
 energy: 5
-tod: day
+tod: day, evening
 weather: any
 season: summer
 phase: any
-themes: friends, humor, family
+themes: love, friends, humor
 vocal: group
 source: library
 bpm: 108
 style: 70s funk soul, slap bass, wah guitar, tight horns, congas, clavinet, dynamic mixed vocals with call-and-response, party feel
 seed: 43325
-form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Uncle Clyde has got the grill on fire
-lyrics: cousin Dee is playing the radio higher
-lyrics: the potato salad's passing hand to hand
-lyrics: there's a speaker on a stump and a four-piece band
+bars: 12
+lyrics: You rolled up in your sister's car at two
+lyrics: Said, "I got a hundred other things to do
+lyrics: I can't eat, I can't sit, and I sure can't dance
+lyrics: I'm just dropping off the ice," well, here's your chance
+lyrics: Uncle Clyde put a rib in your hand for the road
+lyrics: Cousin Dee took your keys while you set down your load
 [section chorus]
 bars: 8
-lyrics: Boogie at the barbecue, boogie in the yard
-lyrics: shake it, shake it, shake it, shake it hard
-lyrics: boogie at the barbecue, take a plate and sway
-lyrics: we're gonna dance the whole darn day
+lyrics: Just dropping off the ice? (Sure you are!)
+lyrics: One more plate, baby, you ain't walking to that car
+lyrics: Your ice is melting (melting!) you are too
+lyrics: Nobody ever just drops by a barbecue
 [section verse2]
-bars: 8
-lyrics: Auntie's got the moves from nineteen sixty-two
-lyrics: the little ones are hopping like they know what to do
-lyrics: Grandpa's in a lawn chair keeping time with his cane
-lyrics: and he says that smoke gets in your eyes,
-lyrics: but not in your brain
+bars: 12
+lyrics: Five o'clock you hollered, "Now I got to run"
+lyrics: But you're running in a circle with a hot dog bun
+lyrics: Grandpa hooked you with his cane and asked for a spin
+lyrics: You told him just the one, then you spun him again
+lyrics: Now your shoes are in the grass, and let me say it twice
+lyrics: That's a whole lot of dancing just for dropping off ice
 [section solo]
-bars: 16
-[section verse3]
 bars: 8
-lyrics: The sun goes down, the coals turn red
-lyrics: the kids are sleepy on the lawn, half in bed
-lyrics: but the music's still on and the dancing's slow
-lyrics: and nobody wants to be the one to go
+[section bridge]
+bars: 8
+lyrics: Midnight, and the coals burned low
+lyrics: I said, "I guess you really got to go"
+lyrics: You said, "Sugar, don't you ever think twice?
+lyrics: Who you think called your mama, asking could I bring ice?"
 [section outro]
 bars: 4

@@ -129,9 +129,9 @@ Busy Signal Heart.
 
 @intro_s0966_01
 #: category=intro for_song=s0966_hand_me_down_the_porch_swing
-The Honeywell Sisters want somebody to hand them down the porch swing.
-Three generations of rocking, and the chains still hold.
-This is Hand Me Down the Porch Swing.
+The Honeywell Sisters have one rule for the porch.
+Keep the swing moving, or Mama comes out.
+This is Keep That Swing Creaking.
 
 @intro_s0967_01
 #: category=intro for_song=s0967_good_neighbor_soul
@@ -160,7 +160,7 @@ Static on the Front Steps.
 @intro_s0971_01
 #: category=intro for_song=s0971_tin_roof_thunder
 Paper Hymnal on a tin roof in a thunderstorm.
-Tin Roof Thunder.
+Somebody said ten minutes. Tin Roof Thunder.
 Turn it up, or at least find a flashlight.
 
 @intro_s0972_01
@@ -206,8 +206,8 @@ Wishing Well Waiting.
 
 @intro_s0979_01
 #: category=intro for_song=s0979_banjo_on_the_back_forty
-Slate Creek Boys have a banjo on the back forty.
-It is a fast banjo and a slow hoe.
+The Slate Creek Boys on a hired hand,
+a patient mule, and not much plowing.
 Banjo on the Back Forty.
 
 @intro_s0980_01

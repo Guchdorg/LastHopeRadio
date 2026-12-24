@@ -4,47 +4,73 @@ title: Postcard from the Riviera
 artist: a222_sapphire_embassy
 year: 1982
 genre: new_wave
-mood: wry, upbeat
+mood: wry, melancholy
 energy: 4
 tod: evening
 weather: clear
 season: summer
 phase: any
-themes: road, night
+themes: work, love
 vocal: m
 bpm: 126
 style: early 1980s glamorous British new romantic, slap bass, shimmering synths, angular guitar, dramatic baritone male vocal, 1982
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:55
+form: intro verse chorus verse2 chorus solo bridge chorus chorus2 outro
+# est 2:40
 source: library
 seed: 7892
 
 [section intro]
 bars: 4
+
 [section verse]
 bars: 8
-lyrics: White sand
-lyrics: Silver spoon
-lyrics: Yacht in the bay
-lyrics: Under the moon
+lyrics: White tables, silver spoons
+lyrics: A little band, a paper moon
+lyrics: Champagne sweating by the sea
+lyrics: A lady's fan, a bow from me
+lyrics: A tan as deep as violin wood
+lyrics: I look, I'm told, extremely good
+lyrics: I kiss a hand, I light a flame
+lyrics: I can't recall a single name
+
 [section chorus]
 bars: 8
 lyrics: Postcard from the Riviera
-lyrics: Wish you were here
+lyrics: I'm having a marvellous time
 lyrics: Postcard from the Riviera
-lyrics: Pour another, dear
-[section verse2 < verse]
-lyrics: Palm trees sway
-lyrics: Sails go gold
-lyrics: I'm in love
-lyrics: With being bold
+lyrics: You hardly cross my mind
+
+[section verse2]
+bars: 8
+lyrics: I met a countess, poured her wine
+lyrics: She spoke of diamonds, I said "Divine"
+lyrics: She snapped her fingers: "Boy! The bill!"
+lyrics: I brought it charmingly. I always will
+lyrics: My yacht is shaped just like a swan
+lyrics: It's fifty pence, you pedal on
+lyrics: We close at six. The sky goes pink
+lyrics: I leave her glass beside the sink
+
 [section solo]
-bars: 36
+bars: 16
+
 [section bridge]
 bars: 8
-lyrics: Waiters bow
-lyrics: Fountains sing
-lyrics: I tip the band
-lyrics: And everything
+lyrics: The Riviera, Marine Parade
+lyrics: Cream teas, hot pies and lemonade
+lyrics: The rain comes sideways off the pier
+lyrics: I've got an apron. Wish you were here
+
+[section chorus2]
+bars: 12
+lyrics: Postcard from the Riviera
+lyrics: on the back of a bill
+lyrics: Postcard from the Riviera
+lyrics: I've got your address still
+lyrics: I'm having a marvellous time
+lyrics: I'm having a marvellous time
+lyrics: Please write
+lyrics: Please write
+
 [section outro]
 bars: 4

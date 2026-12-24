@@ -1,21 +1,21 @@
-# lord, i'm not so sure tonight: batch X
+# lord, i'm not so sure tonight: rewrite
 id: s0852_lord_im_not_so_sure_tonight
 title: Lord, I'm Not So Sure Tonight
 artist: a109_slim_harlan_poole
 year: 1961
 genre: blues
-mood: melancholy, wry
+mood: wry, melancholy
 energy: 2
 tod: night
 weather: rain
 season: fall
 phase: any
-themes: faith, night
+themes: faith, humor, home
 vocal: m
 bpm: 66
-style: raw electric blues, twangy guitar, upright bass, harmonica, dry laconic male vocal, raw electric blues, twangy guitar, upright bass, harmonica, dry laconic male vocal, early 1960s, slow shuffle
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:09
+style: raw electric blues, twangy guitar, upright bass, harmonica, dry laconic male vocal, early 1960s, slow shuffle
+form: intro verse chorus verse2 chorus verse3 chorus outro
+# est 3:23
 source: library
 seed: 82276
 
@@ -23,22 +23,25 @@ seed: 82276
 bars: 4
 [section verse]
 bars: 8
-lyrics: Went to church and I sang along
-lyrics: Didn't feel the words, they felt wrong
-lyrics: Rain is falling on the tin
-lyrics: Hoping something lets me in
+lyrics: I prayed all night to have my woman home
+lyrics: Yes, I prayed all night to have my woman home
+lyrics: Got her mama on my porch with her suitcase and her comb
 [section chorus]
 bars: 8
 lyrics: Lord, I'm not so sure tonight
-lyrics: Can you leave on a little light
-lyrics: I will wait and I will sing
-lyrics: Lord, I'm not so sure of a thing
+lyrics: That you heard your servant right
+lyrics: I said, send me home the apple
+lyrics: And you sent me the whole tree
+lyrics: Lord, I'm not so sure tonight
 [section verse2 < verse]
-lyrics: Preacher says to just believe
-lyrics: Easy for him, I can't deceive
-lyrics: I'm a sinner and I'm tired
-lyrics: Take my hand, I'm tired
-[section solo]
-bars: 4
+bars: 8
+lyrics: She got my easy chair, she got my side of the bed
+lyrics: Got my easy chair and the good side of my bed
+lyrics: And she brought a bird that calls me knucklehead
+[section verse3 < verse]
+bars: 8
+lyrics: My baby called, said, "Daddy, I miss it there"
+lyrics: My baby called me, crying how she miss it there
+lyrics: "But I ain't coming long as Mama's in your chair"
 [section outro]
 bars: 4

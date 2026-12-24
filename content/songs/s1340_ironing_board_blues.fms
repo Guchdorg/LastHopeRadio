@@ -1,4 +1,4 @@
-# ironing board blues: batch B06
+# ironing board blues: rewrite
 id: s1340_ironing_board_blues
 title: Ironing Board Blues
 artist: a196_pearl_ann_sutter
@@ -12,38 +12,47 @@ season: summer
 phase: any
 themes: home, humor, work
 vocal: f
+# est 3:12
 source: library
 bpm: 100
 style: Chicago electric blues shuffle, harmonica, walking bass, shuffling drums, big female blues belter, 1960s, swaggering
 seed: 71609
 form: intro verse chorus verse2 chorus solo verse3 chorus outro
-# est 3:02
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Got shirts piled high past the door
-lyrics: Iron in my hand, hot to the core
-lyrics: Steam in my face and a man to feed
-lyrics: Got the ironing board blues, yes indeed
+bars: 12
+lyrics: My man said, "Baby, press me that white shirt"
+lyrics: Yes, he said, "Sweet baby, press my nice white shirt
+lyrics: Got a lodge meeting Saturday, I can't go in dirt"
+lyrics: I was turning out his pockets like a good wife do
+lyrics: Turning out his pockets like a careful woman do
+lyrics: Found a ticket to the Blue Room, and another one too
 [section chorus]
 bars: 8
-lyrics: Ironing board blues, I press and I sigh
-lyrics: Ironing board blues, the creases don't lie
-lyrics: Pressing every collar till the day is done
-lyrics: Ironing board blues, I'm the one
+lyrics: I got the ironing board blues
+lyrics: Got 'em hot, got 'em flat
+lyrics: I can press out any wrinkle
+lyrics: But I can't press out that
+lyrics: I got the ironing board blues
 [section verse2 < verse]
-lyrics: He says honey, can you starch my shirt
-lyrics: I say sugar, can you wash my dirt
-lyrics: Spray and press and a pinch of salt
-lyrics: It's his shirt but it's my fault
+bars: 12
+lyrics: Thirteen years I starched his collar till it stood alone
+lyrics: Thirteen years of starching till that collar stood alone
+lyrics: So some gal could lay her cheek on what I ironed at home
+lyrics: Now he's singing in my bathtub, splashing water on my floor
+lyrics: Got his big foot on my faucet, hollers through the door
+lyrics: "Is it ready yet, sugar?" I say, "Just a minute more"
 [section solo]
-bars: 20
+bars: 12
 [section verse3 < verse]
-lyrics: Radio plays a tune that I like
-lyrics: I swing the iron and I swing it right
-lyrics: Fold it neat and hang it high
-lyrics: Ironing board blues, bye-bye
+bars: 12
+lyrics: I set that iron on his shirtfront and I went to curl my hair
+lyrics: Let it sit there on his shirtfront while I curled my hair
+lyrics: Here he come out through the smoke in socks and underwear
+lyrics: There's a hole just like an iron where his pocket used to be
+lyrics: I said, "Wear it, let her see where your heart ought to be
+lyrics: There's a ticket gone missing, and it's going out with me"
 [section outro]
 bars: 4

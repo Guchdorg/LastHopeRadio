@@ -613,7 +613,8 @@ Every wire loose, every gear out of place, and he's putting himself back togethe
 @intro_s0494_01
 #: category=intro for_song=s0494_convalescent_swing
 Ellis Marchand, Convalescent Swing.
-A bed with a view of the park, a nurse who comes at nine. It's the swingiest song about getting better I know.
+He loses an appendix and finds his ex-wife at the bedside.
+He'd like to stay sick, please.
 
 @intro_s0495_01
 #: category=intro for_song=s0495_after_the_water_went_down
@@ -782,8 +783,9 @@ The windows hum and a hundred cars roll by. If you're up with the train, you'll 
 
 @intro_s0552_01
 #: category=intro for_song=s0552_snow_day_morning
-Snow Day Morning is Neal Everett.
-The radio says the buses aren't running. That was the best sentence in the world when I was eleven. Still is.
+Neal Everett, Till the Plows Come Through.
+A man packs to leave, and then it snows all night.
+I've never been so grateful to a county road crew.
 
 @intro_s0554_01
 #: category=intro for_song=s0554_frozen_river_blues

@@ -10,36 +10,64 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: night, road, humor
+themes: night, love, humor
 vocal: m
 bpm: 132
 seed: 70019
 source: library
 style: swinging lounge jazz, big band horns, walking bass, snappy drums, suave male vocal, 1960s, finger-snapping swing
-form: intro verse chorus verse2 chorus solo chorus solo chorus outro
-# est 2:54
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:55
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 8
-lyrics: Last car's rolling down the avenue, bells are ringing low
-lyrics: Conductor tips his cap and says, "Honey, there you go"
-lyrics: Hat pulled down and the collar turned up
-lyrics: A little rain on the window like a champagne cup
+bars: 16
+lyrics: First stop was the fish market
+lyrics: She moved her hat for me
+lyrics: Second stop, I told her
+lyrics: I was big in industry
+lyrics: Third stop, she read my matchbook
+lyrics: From the club where I check coats
+lyrics: Fourth stop, she said, "Big shot"
+lyrics: And I said, "Well, in coats"
+
 [section chorus]
 bars: 8
-lyrics: Streetcar after midnight, ride it with me
-lyrics: Streetcar after midnight, swing so free
-lyrics: Every stop's a story and every light's a star
-lyrics: Streetcar after midnight, going far
-[section verse2]
-bars: 8
-lyrics: Bartender with a towel and his shift's all done
-lyrics: Dancer with a dollar and a bit of fun
-lyrics: Newsboy on the bench with the early edition
-lyrics: Says the whole wide city is on a mission
+lyrics: Streetcar after midnight
+lyrics: Miss, is this seat free
+lyrics: Streetcar after midnight
+lyrics: Rocking you and me
+lyrics: You get off at Tenth Street
+lyrics: What luck, I do too
+lyrics: I live clear the other way
+lyrics: But what's a man to do
+
+[section verse2 < verse]
+bars: 16
+lyrics: Fifth stop, the cathedral
+lyrics: She said, "I have a beau"
+lyrics: Sixth stop, I said, "Where is he?"
+lyrics: Seventh, "I don't know"
+lyrics: Eighth stop was the brewery
+lyrics: She let go of the strap
+lyrics: Ninth stop, on the curve, she
+lyrics: Landed neatly in my lap
+
 [section solo]
 bars: 16
+
+[section bridge]
+bars: 8
+lyrics: "Your corner, miss," the man called
+lyrics: She never left her place
+lyrics: She'd passed it three stops back, she said
+lyrics: With a perfectly straight face
+lyrics: Now we're at the car barn
+lyrics: And they're putting out the light
+lyrics: Conductor, here's my wristwatch
+lyrics: Take us round all night
+
 [section outro]
 bars: 8

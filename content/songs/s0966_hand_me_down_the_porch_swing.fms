@@ -1,44 +1,55 @@
 # hand me down the porch swing: batch AA
 id: s0966_hand_me_down_the_porch_swing
-title: Hand Me Down the Porch Swing
+title: Keep That Swing Creaking
 artist: a184_the_honeywell_sisters
 year: 1967
 genre: soul_rnb
-mood: tender, hopeful
+mood: upbeat, wry
 energy: 3
 tod: evening
 weather: clear
 season: summer
 phase: any
-themes: home, family, love
+themes: love, family, humor
 vocal: group
 bpm: 92
-style: 1960s Memphis soul, punchy horn section, tight bass, organ, passionate tenor
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:57
+style: 1960s girl-group soul, tambourine, handclaps, bright horns, sassy female lead, answering female harmonies, mono warmth, bouncing mid-tempo
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:47
 source: library
 seed: 82390
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Granddaddy built it with a hammer and a prayer
-lyrics: Hung it from the rafters, with plenty to spare
-lyrics: Three generations rocking in the heat
-lyrics: Hand me down the porch swing, sweet
+bars: 12
+lyrics: Mama's got her sewing and the window raised
+lyrics: She can't see the porch from the chair where she stays
+lyrics: But she knows that swing and she knows that sound
+lyrics: Long as it's a-creaking, ain't no fooling around
+lyrics: So you push with your left and I'll push with my right
+lyrics: And tell me I'm the prettiest thing tonight
 [section chorus]
 bars: 8
-lyrics: Hand me down the porch swing, I'm coming home
-lyrics: Hand me down the porch swing, I'm not alone
-lyrics: Chains are rusty and the paint is cracked
-lyrics: Hand me down the porch swing, bring it back
-[section verse2 < verse]
-lyrics: Little sister learned to walk by the rail
-lyrics: Aunt Louise told her best tale
-lyrics: Evening comes and the crickets start
-lyrics: Swing me gently, steal my heart
-[section solo]
-bars: 20
+lyrics: Keep that swing (creak, creak!) creaking, baby
+lyrics: Keep it going (to and fro!)
+lyrics: If it stops (uh-oh!) for a kiss or maybe
+lyrics: Mama's gonna know (Mama's gonna know!)
+[section verse2]
+bars: 12
+lyrics: Last July with Raymond it got quiet as a stone
+lyrics: Out came Mama with the broom, and Raymond ran home
+lyrics: Now I like your shaving lotion and your Sunday tie
+lyrics: I been waiting on that kiss since the Fourth of July
+lyrics: You can lean in closer, you can squeeze my hand
+lyrics: Only keep your shoe a-pushing, do you understand?
+[section bridge]
+bars: 8
+lyrics: Screen door banging (sit up straight!)
+lyrics: Here come Mama and it's only half past eight
+lyrics: But she oiled both the chains and she shut the window tight
+lyrics: Said, "I caught your daddy on a quiet night"
 [section outro]
 bars: 4
+lyrics: Hush that swing (hush, hush!) hush it, baby
+lyrics: Mama knows, and Mama don't mind

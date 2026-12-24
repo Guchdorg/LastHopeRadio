@@ -10,40 +10,60 @@ tod: day, night
 weather: clear
 season: summer
 phase: any
-themes: road, freedom
+themes: road, love
 vocal: group
 bpm: 132
 seed: 50951
 source: library
 style: robotic synth new wave, sequenced synthesizers, drum machine, playful vocoder-like group vocals, early 1980s, road trip energy
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:02
+form: intro verse chorus verse2 chorus bridge verse3 chorus outro
+# est 3:09
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
-bars: 12
-lyrics: Dashboard blinking, tank is full
-lyrics: Green sign flashing, mile after mile
-lyrics: Counting posts like a chorus pull
-lyrics: Highway stretching in a straight line style
+bars: 8
+lyrics: Dottie said at breakfast,
+lyrics: "I get out at the next town"
+lyrics: Truck stop coffee in a paper cup
+lyrics: and she wouldn't put it down
+
 [section chorus]
 bars: 16
 lyrics: Mile marker fifty-five
+lyrics: Fifty-five again
+lyrics: Didn't we just pass it?
+lyrics: Fifty-five again
 lyrics: Mile marker fifty-five
-lyrics: Keep the engine alive
+lyrics: Fifty-five and then
 lyrics: Mile marker fifty-five
+lyrics: Fifty-five again
+
 [section verse2]
-bars: 12
-lyrics: Truck stop coffee in a paper cup
+bars: 8
 lyrics: Radio static between two towns
-lyrics: Windows down and the wind is up
-lyrics: Sun is melting and the evening drowns
+lyrics: The man says, "Quarter after six"
+lyrics: The sun is parked behind a silo
+lyrics: and he says, "Quarter after six"
+
 [section bridge]
+bars: 8
+lyrics: Fifty-two, fifty-three
+lyrics: Fifty-four and then
+lyrics: Fifty-five, fifty-five
+lyrics: Does not compute. Begin again
+
+[section verse3]
 bars: 16
-lyrics: Zero, one, two, three, four
-lyrics: Numbers on the white post count
-lyrics: Every mile is one mile more
-lyrics: Every mile is a great amount
+lyrics: She went to sleep at sundown
+lyrics: with her shoes up on the dash
+lyrics: I know a gap across the median
+lyrics: where a car can double back
+lyrics: Now she opens up one eye
+lyrics: says, "I saw you turn the wheel.
+lyrics: Take it slower this time, honey,"
+lyrics: and she kicks off the other heel
+
 [section outro]
 bars: 8

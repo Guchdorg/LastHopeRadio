@@ -320,9 +320,9 @@ Everybody Down to Grandma's.
 
 @intro_s0738_02
 #: category=intro for_song=s0738_sunday_pot_roast_soul
-You can almost smell the roast when Leon Whitfield starts singing.
-Nineteen sixty-eight, carrots in the pot, and a church bell.
-Sunday Pot Roast Soul.
+Leon Whitfield on the board, with Your Plate's Still Warm.
+Daddy pulls a chair up by the heat.
+Go on in, whoever you are.
 
 @intro_s0739_02
 #: category=intro for_song=s0739_hold_the_line_for_me_mama
@@ -662,7 +662,7 @@ Barber Shop Prophet, nineteen eighty-four, with a stripe on the pole and free ad
 
 @intro_s0795_02
 #: category=intro for_song=s0795_river_rat_rodeo power=off
-Inner tubes, a rusty chain and a cooler floating off.
+A tractor tube, a rusty chain and a man named Tater.
 Wolf Hollow is for when Big Doug is running well and I feel brave.
 River Rat Rodeo, from nineteen eighty-eight.
 
@@ -734,8 +734,8 @@ Double Time Saturday, nineteen eighty-four.
 
 @intro_s0807_02
 #: category=intro for_song=s0807_bus_station_sunrise
-Verna Lee Banks has more soul in one breath than I have in my whole collection.
-Here she's holding a ticket in a gray bus station.
+Verna Lee Banks has more soul than my whole collection.
+Here she's holding her girl's old coat and thin coffee.
 Bus Station Sunrise, nineteen seventy-four.
 
 @intro_s0808_02
@@ -836,8 +836,8 @@ Corner Store Chronicles.
 
 @intro_s0824_02
 #: category=intro for_song=s0824_meet_me_at_the_landing
-Faith Ann Corley is one of the newest in the pile, and I'm saving her.
-Okay, I'm playing one. Boats tied to old wood, hands lifted.
+Faith Ann Corley is one of the newest in the pile.
+I'm saving her. Okay, I'm playing one.
 Meet Me at the Landing, nineteen ninety.
 
 @intro_s0825_02
@@ -914,9 +914,9 @@ Kitchen Light After Midnight, nineteen seventy-three.
 
 @intro_s0837_02
 #: category=intro for_song=s0837_old_yearbook_weather
-Neal Everett had one great summer and one great song, and I'd take that.
-Somebody wrote don't change a bit, and he changed a lot.
-Old Yearbook Weather, nineteen eighty-eight.
+A leaky roof, a swollen yearbook and a girl named Carla.
+Neal Everett, nineteen eighty-eight.
+One great summer, one great song, and I'd take that.
 
 @intro_s0838_02
 #: category=intro for_song=s0838_sunday_morning_clean_slate
@@ -993,7 +993,7 @@ Faith Is a Flickering Thing.
 @intro_s0850_02
 #: category=intro for_song=s0850_duct_tape_loyalty
 Gravel Saint is local, and I played them first.
-Nobody got paid a dime in this one, and they played anyway.
+They play a wedding for a ham and half a cake in this one.
 Duct Tape Loyalty, nineteen ninety-two. Van's got a hole in the floor.
 
 @intro_s0851_02
@@ -1004,8 +1004,8 @@ Faces on the Fridge Door, nineteen eighty-nine.
 
 @intro_s0852_02
 #: category=intro for_song=s0852_lord_im_not_so_sure_tonight
-Slim Harlan Poole, nineteen sixty-one, a church, and a rainy tin roof.
-It's honest blues. You're allowed to not be sure in here.
+Slim Harlan Poole, nineteen sixty-one, with a prayer that went a little sideways.
+There's a mama-in-law in it, and a rude bird.
 Lord, I'm Not So Sure Tonight.
 
 @intro_s0853_02
@@ -1040,7 +1040,7 @@ Strobe and Shadow, nineteen eighty-three.
 
 @intro_s0858_02
 #: category=intro for_song=s0858_glow_of_the_late_show
-Black and white on a bluish glow, and a cat on the cushion.
+A cat on the cushion, and a host who knows your name.
 Angular Sunday was a local favorite. I used to sneak into their shows.
 This is Glow of the Late Show, nineteen eighty-six.
 
@@ -1448,9 +1448,9 @@ Request Line Romance, nineteen eighty-nine.
 
 @intro_s0926_02
 #: category=intro for_song=s0926_suitcase_by_the_door
-A Louisville record store kept Deacon Rhodes behind the counter.
-This one's the one with the suitcase by the door.
-Nineteen sixty-one. Suitcase by the Door.
+A Louisville record store kept him behind the counter.
+Here he pays a cabbie to drive around the block.
+Deacon Rhodes, Suitcase by the Door, nineteen sixty-one.
 
 @intro_s0927_02
 #: category=intro for_song=s0927_same_ground_i_stood_on
@@ -1496,9 +1496,10 @@ Stubborn Woman Blues. I'd bring a casserole and not say a word.
 
 @intro_s0934_02
 #: category=intro for_song=s0934_lonesome_lights_over_the_hill
-Gutbucket Jones looks at the glow of a city twenty miles off.
-His cousin lives there and says it never sleeps.
-I'm fine with that, honestly. Lonesome Lights Over the Hill, nineteen seventy.
+Gutbucket Jones, nineteen seventy.
+His woman's across the holler with a man named Jay,
+and guess who's paying to light the place.
+Porch Light on My Dime.
 
 @intro_s0935_02
 #: category=intro for_song=s0935_outrun_the_water_tower
@@ -1532,9 +1533,9 @@ Sleep, Little Mountain Child, nineteen sixty-three.
 
 @intro_s0940_02
 #: category=intro for_song=s0940_barefoot_till_october
-Shoes are in the closet, and not a chance anybody's wearing them.
+A man bets his boots against his grandpa's fiddle.
 The Hickory Bend String Band, nineteen eighty-nine.
-Barefoot Till October. Catch some crawdads for me.
+Barefoot Till October. Watch out for bees.
 
 @intro_s0941_02
 #: category=intro for_song=s0941_lullaby_for_late_hours
@@ -1628,7 +1629,7 @@ Hold the Hill, nineteen eighty-seven.
 
 @intro_s0956_02
 #: category=intro for_song=s0956_fair_ground_fever
-Two men, one Rhonda, and a demolition derby.
+Two fellows, one Rhonda, and a demolition derby.
 Brass Knuckle Choir, nineteen eighty-five.
 This is Fair Ground Fever.
 
@@ -1688,9 +1689,9 @@ Busy Signal Heart, nineteen eighty-eight.
 
 @intro_s0966_02
 #: category=intro for_song=s0966_hand_me_down_the_porch_swing
-Granddaddy built it with a hammer and a prayer.
-Three generations have rocked in it, and the chains still hold.
-The Honeywell Sisters, nineteen sixty-seven, with Hand Me Down the Porch Swing.
+Mama can't see the porch, but she can hear it.
+The Honeywell Sisters, nineteen sixty-seven.
+Keep That Swing Creaking. Push with your left.
 
 @intro_s0967_02
 #: category=intro for_song=s0967_good_neighbor_soul
@@ -1718,8 +1719,9 @@ Static on the Front Steps, nineteen ninety.
 
 @intro_s0971_02
 #: category=intro for_song=s0971_tin_roof_thunder
-Paper Hymnal, nineteen ninety-three. The bucket is in the hall, the dog is under the table.
-A neighbor knocks with a flashlight and says come on over.
+Paper Hymnal, nineteen ninety-three. The bucket is in the hall,
+the dog is under the table.
+A neighbor with a flashlight says come sit with us.
 This is Tin Roof Thunder.
 
 @intro_s0972_02
@@ -1766,9 +1768,9 @@ Wishing Well Waiting.
 
 @intro_s0979_02
 #: category=intro for_song=s0979_banjo_on_the_back_forty
-The Slate Creek Boys played so fast the fiddle strings needed a warning label.
-Nineteen sixty-two. Cousin Jed on the tin lid, beans on the vine.
-Banjo on the Back Forty.
+Nineteen sixty-two. Pa pays Cousin Jed a dollar to plow.
+Jed brings his banjo.
+The Slate Creek Boys, Banjo on the Back Forty.
 
 @intro_s0980_02
 #: category=intro for_song=s0980_county_fair_breakdown
@@ -1869,7 +1871,8 @@ Bring the Old Wreck Back.
 @intro_s0996_02
 #: category=intro for_song=s0996_midnight_shift_whistle
 The Kerosene Saints are fuel for a good Saturday.
-Nineteen seventy-three. Lunch pail, boots, a radio, and the roar of the press.
+Nineteen seventy-three. A lunch pail, the roar of the press,
+and a woman named Loretta.
 Midnight Shift Whistle.
 
 @intro_s0997_02
@@ -1923,7 +1926,7 @@ Cash It and Dance, nineteen ninety.
 @intro_s1005_02
 #: category=intro for_song=s1005_take_back_the_last_goodbye
 Moxie Rae again, nineteen ninety-one.
-She called your name down the hall, wrote it on a postcard and tore it up.
+She cried on the seventh floor and came back with a sweatshirt.
 Take Back the Last Goodbye.
 
 @intro_s1006_02
@@ -1934,7 +1937,7 @@ Forgive Me, Monday Morning.
 
 @intro_s1007_02
 #: category=intro for_song=s1007_union_hall_saturday
-Pipefitters, glass house crew, and ladies in bright lipstick.
+A man with a picket sign asks Loretta to dance.
 Clarence Dupree, nineteen sixty-nine.
 This is Union Hall Saturday. The floor shakes.
 

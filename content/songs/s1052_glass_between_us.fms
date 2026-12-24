@@ -15,34 +15,51 @@ vocal: m
 bpm: 70
 style: mid-1980s moody synth ballad, atmospheric synth pads, drum machine, huge gated reverb drums enter late, emotional male vocal, 1984
 form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:12
+# est 3:25
 source: library
 seed: 42013
 
 [section intro]
 bars: 4
+
 [section verse]
 bars: 8
-lyrics: I see you through the window pane
-lyrics: The fog is on the glass
-lyrics: You wave and I can't hear a word
-lyrics: I watch the moments pass
+lyrics: Your coach is idling in the Walnut Street bay
+lyrics: You've got the window, and your coat's still on
+lyrics: A year I had you close enough to hear
+lyrics: I found my tongue the night you'd be gone
+lyrics: You touch your ear, you can't make out a sound
+lyrics: The diesel and the fog are in the way
+lyrics: I'm running down the sidewalk by your seat
+lyrics: With all the things I didn't say
+
 [section chorus]
 bars: 8
-lyrics: There's glass between us, only glass
-lyrics: Just a little wall
-lyrics: There's glass between us, hold on fast
-lyrics: I'll break it down, that's all
+lyrics: Glass between us
+lyrics: And I'm shouting what I never would say
+lyrics: Read my lips, I'm begging you, stay
+lyrics: I had all those quiet nights, and I let them pass
+lyrics: Now I'm breaking my heart on the glass
+
 [section verse2 < verse]
-lyrics: I pressed my palm against the cold
-lyrics: You pressed yours on the other side
-lyrics: We stood there like two ghosts of love
-lyrics: With nowhere left to hide
+lyrics: I write it backwards so it reads to you
+lyrics: Four crooked letters in the frost and grime
+lyrics: You watch my finger making out the Y
+lyrics: The driver checks his watch a second time
+lyrics: You lay your palm against the other side
+lyrics: I lay mine over it, and there we stand
+lyrics: And I can't tell if you are holding on
+lyrics: Or if goodbye is all that's in your hand
+
 [section bridge]
 bars: 8
-lyrics: Tell me what it is you need
-lyrics: Tell me what to do
-lyrics: I'll climb the highest wall there is
-lyrics: To get back to you
+lyrics: It wasn't just this window, was it
+lyrics: I had one up at supper, and in bed
+lyrics: You'd talk, and I'd be nodding from behind it
+lyrics: I never heard the half of what you said
+
 [section outro]
-bars: 4
+bars: 8
+lyrics: Then the door folds open, and your shoe comes down
+lyrics: No glass now
+lyrics: Say it loud

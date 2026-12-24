@@ -16,33 +16,71 @@ source: library
 bpm: 138
 style: raw alternative rock, scratchy guitar, loud drums, powerful angry female vocal, early 1990s, loud and tight
 seed: 63172
-form: intro verse chorus solo verse2 chorus solo bridge chorus chorus outro
+form: intro verse chorus verse2 chorus solo verse3 bridge verse4 chorus2 outro
 # est 3:01
 
 [section intro]
 bars: 4
+
 [section verse]
 bars: 8
-lyrics: Flannel from the bin for a buck
-lyrics: Boots with a story and a streak of muck
-lyrics: Nobody's looking at the girl in the back
-lyrics: I'm wearing my armor, I'm wearing black
+lyrics: Two dollars on a Saturday
+lyrics: Green army coat, too wide
+lyrics: The sleeves came past my knuckles
+lyrics: There was room in there to hide
+
 [section chorus]
+bars: 16
+lyrics: Thrift store armor!
+lyrics: Buttoned to the chin!
+lyrics: Thrift store armor!
+lyrics: Nothing's getting in!
+lyrics: Say it on the bus
+lyrics: Say it on the stairs
+lyrics: I got two bucks of iron
+lyrics: and I don't care
+
+[section verse2]
 bars: 8
-lyrics: Thrift store armor, thrift store armor
-lyrics: Somebody else's coat is fine
-lyrics: Thrift store armor, thrift store armor
-lyrics: I wear it and I draw the line
+lyrics: Found half a roll of mints,
+lyrics: a bowling pencil and a dime
+lyrics: and a note in blue that said,
+lyrics: "Back by supper. Save me mine."
+
 [section solo]
-bars: 20
-[section verse2 < verse]
-lyrics: Price tag on the sleeve says two
-lyrics: Smells like cedar and a dusty shoe
-lyrics: Teacher calls me out, I stare right back
-lyrics: Nobody's gonna steal this stack
+bars: 8
+
+[section verse3]
+bars: 8
+lyrics: Third period, Mrs. Harlan
+lyrics: says, "Take that rag off in my class"
+lyrics: I said, "Make me." She stood up
+lyrics: She was coming pretty fast
+
 [section bridge]
 bars: 8
-lyrics: Scream it out, scream it loud
-lyrics: Hold your head up in the crowd
+lyrics: Then she stopped with her hand out
+lyrics: and she didn't make a sound
+lyrics: She was looking at the elbow
+lyrics: where the patch was orange brown
+
+[section verse4]
+bars: 8
+lyrics: She said, "I sewed that elbow.
+lyrics: I ran out of green that night."
+lyrics: She asked was there anything in it
+lyrics: I said mints. I held on tight
+
+[section chorus2]
+bars: 16
+lyrics: Thrift store armor
+lyrics: buttoned to the chin
+lyrics: Thrift store armor
+lyrics: something's getting in
+lyrics: I left her the note
+lyrics: lying by the chalk
+lyrics: I kept the coat on
+lyrics: and I couldn't talk
+
 [section outro]
 bars: 4

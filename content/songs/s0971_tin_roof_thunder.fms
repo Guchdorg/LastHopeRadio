@@ -4,41 +4,69 @@ title: Tin Roof Thunder
 artist: a188_paper_hymnal
 year: 1993
 genre: alt_rock
-mood: tense, wry
+mood: tense, melancholy
 energy: 4
 tod: night
 weather: storm
 season: summer
 phase: any
-themes: rain, night, home
+themes: rain, night, love
 vocal: group
 bpm: 114
 style: lo-fi 1990s indie rock, detuned guitars, loose drums, mumbled male vocal, thunder dynamics
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:56
+form: intro verse chorus verse2 chorus solo verse3 chorus2 outro
+# est 2:40
 source: library
 seed: 82395
 
 [section intro]
 bars: 4
+
 [section verse]
 bars: 8
 lyrics: Tin roof thunder, the whole house hums
 lyrics: A bucket in the hallway where the water comes
-lyrics: Dog under the table with a shaky tail
-lyrics: Lights go out, the porch light fails
+lyrics: Dog under the table with his eye on the door
+lyrics: You said ten minutes, and you said it at four
+
 [section chorus]
 bars: 8
-lyrics: Tin roof thunder, tin roof thunder
-lyrics: We sit in the dark and wonder
-lyrics: Count the seconds, hold on tight
-lyrics: Tin roof thunder, all night
-[section verse2 < verse]
-lyrics: Neighbor knocks with a flashlight beam
-lyrics: Says come over, we've got a cream
-lyrics: Pie in the oven and a gas stove flame
-lyrics: Nobody's alone, we're all the same
+lyrics: Tin roof thunder
+lyrics: I keep hearing your car
+lyrics: Tin roof thunder
+lyrics: I keep hearing your car
+lyrics: One and two and three and
+lyrics: that one isn't far
+lyrics: Tin roof thunder
+lyrics: I keep hearing your car
+
+[section verse2]
+bars: 8
+lyrics: Neighbor with a flashlight says come sit with us
+lyrics: Says she thinks she saw you getting on a bus
+lyrics: Might have been your sister, she was pretty far
+lyrics: I say thank you, shut the door. I hear your car
+
 [section solo]
-bars: 36
+bars: 8
+
+[section verse3]
+bars: 8
+lyrics: The bucket ran over and I let it go
+lyrics: There's a lake in the hallway moving slow
+lyrics: Your good shoes are gone, but your toothbrush is here
+lyrics: I touched it, and it's been dry all year
+
+[section chorus2]
+bars: 16
+lyrics: Headlights on the ceiling
+lyrics: and the engine knocks
+lyrics: One and two and three and
+lyrics: no one tries the lock
+lyrics: Porch light's working
+lyrics: shining on your car
+lyrics: I'm under the table
+lyrics: I don't know who you are
+
 [section outro]
-bars: 4
+bars: 8

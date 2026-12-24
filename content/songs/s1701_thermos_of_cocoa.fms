@@ -1,19 +1,19 @@
-# thermos of cocoa: batch B15
+# the heater never worked: rewrite
 id: s1701_thermos_of_cocoa
-title: Thermos of Cocoa
+title: The Heater Never Worked
 artist: a045_lindsey_and_mark_aldridge
 year: 1982
 genre: soft_rock
-mood: tender, hopeful
+mood: wry, tender
 energy: 2
-tod: day
+tod: night
 weather: cold
 season: winter
 phase: any
-themes: love, home
+themes: love, road, humor
 vocal: duet
 bpm: 90
-style: warm early 1980s soft pop-rock duet, acoustic guitar, soft synth pad, brushed drums, harmonized male and female vocals
+style: warm early 1980s soft pop-rock duet, acoustic piano, light guitar, easy drums, intertwined male and female vocals
 seed: 51907
 form: intro verse chorus verse2 chorus solo bridge chorus outro
 # est 3:01
@@ -21,30 +21,45 @@ source: library
 
 [section intro]
 bars: 4
+
 [section verse]
 bars: 8
-lyrics: Snowed out and the school bus slid
-lyrics: Mark is shoveling the drive
-lyrics: I pour the cocoa in a thermos lid
-lyrics: And watch him come alive
+lyrics: You didn't have to tell my mother that
+lyrics: About the way I balance up the books
+lyrics: You've got your lecture face, your driving hat
+lyrics: I've got my arms crossed and my coldest looks
+lyrics: It's thirty-one degrees on the Mesa road
+lyrics: The vents are blowing nothing, like before
+lyrics: You swore you'd fix that thing in April
+lyrics: I said you swear a lot, and slammed the door
+
 [section chorus]
 bars: 8
-lyrics: A thermos of cocoa and you
-lyrics: The windows white with frost
-lyrics: A thermos of cocoa and you
-lyrics: Nothing's ever lost
+lyrics: The heater never worked in this old car
+lyrics: It's too cold to be as mad as we are
+lyrics: Slide on over, bring your half of the fight
+lyrics: We can finish it some warmer night
+lyrics: Don't you ever fix the heater in this car
+
 [section verse2 < verse]
-lyrics: Gloves are drying on the stove
-lyrics: The cat is on the chair
-lyrics: The radio plays low, in love
-lyrics: With every snowy air
+lyrics: Your mother asked me were we doing fine
+lyrics: I couldn't say we're broke, so I got smart
+lyrics: I picked on you because the fault was mine
+lyrics: I bounced that check, and didn't have the heart
+lyrics: Here, take my jacket, I can drive like this
+lyrics: You say I look ridiculous, I do
+lyrics: I'd sooner freeze from here to Tucson, miss
+lyrics: Than sit here warm a mile away from you
+
 [section solo]
 bars: 12
+
 [section bridge]
 bars: 8
-lyrics: Stay a while, stay a while
-lyrics: Warm your hands on mine
-lyrics: Stay a while, stay a while
-lyrics: The snow is doing fine
+lyrics: Pulled in the drive, the porch light's on
+lyrics: The engine's off, the argument is gone
+lyrics: Nobody's reaching for the door
+lyrics: What were we being so stubborn for
+
 [section outro]
 bars: 4

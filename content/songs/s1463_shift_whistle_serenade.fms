@@ -1,10 +1,10 @@
-# shift whistle serenade: batch B09
+# ten minutes at gate three: rewrite
 id: s1463_shift_whistle_serenade
-title: Shift Whistle Serenade
+title: Ten Minutes at Gate Three
 artist: a191_rick_amundsen
 year: 1987
 genre: heartland_rock
-mood: upbeat, hopeful
+mood: tender, hopeful
 energy: 4
 tod: morning
 weather: any
@@ -12,37 +12,54 @@ season: fall
 phase: any
 themes: work, small_town, hope
 vocal: m
+# est 2:52
 source: library
 bpm: 134
 style: heartland rock, driving drums, ringing guitar, saxophone solo, warm gravelly male vocal, 1980s
 seed: 11173
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:06
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: Shift whistle at the mill at six
-lyrics: Boots ring out on the steel
-lyrics: Steam curls up in the cold gray light
-lyrics: Punching in, we're real
+bars: 16
+lyrics: Carla works the day line
+lyrics: I run the graveyard crew
+lyrics: We got a house on Tyler Street
+lyrics: We're hardly ever two
+lyrics: I find her coffee going cold
+lyrics: She finds my boots by the door
+lyrics: We got a bed that's always warm
+lyrics: We don't meet there anymore
 [section chorus]
 bars: 8
-lyrics: Shift whistle serenade, loud and bright
-lyrics: Shift whistle serenade, morning light
-lyrics: Every man and woman on the line
-lyrics: Sings along to the clocking time
+lyrics: Ten minutes at Gate Three
+lyrics: When the shifts are changing over
+lyrics: Ten minutes, her and me
+lyrics: With my chin down on her shoulder
+lyrics: Let the foreman yell, let the whole mill see
+lyrics: Give me ten minutes at Gate Three
 [section verse2 < verse]
-lyrics: Sparks fly off the welder's mask
-lyrics: Coffee cups pass hand to hand
-lyrics: Somebody's cussing at the lathe
-lyrics: Somebody's got a plan
+bars: 16
+lyrics: She brings me half a sandwich
+lyrics: I hand her the light bill stub
+lyrics: She says that Danny lost a tooth
+lyrics: I say the truck needs a hub
+lyrics: She smells like soap and winter
+lyrics: I smell like slag and smoke
+lyrics: She's laughing with her whole face
+lyrics: Before I get the joke
 [section solo]
-bars: 40
-[section bridge]
 bars: 8
-lyrics: Eight hours isn't forever
-lyrics: But we'll make it sound that way
+[section bridge]
+bars: 16
+lyrics: In August both our numbers
+lyrics: Went up on the office wall
+lyrics: Now we got all day together
+lyrics: With the bills out in the hall
+lyrics: We talk about the mortgage
+lyrics: We don't talk about much more
+lyrics: I'd trade you all these hours
+lyrics: For ten minutes like before
 [section outro]
 bars: 8

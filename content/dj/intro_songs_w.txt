@@ -64,7 +64,7 @@ He's a good barber, though.
 #: category=intro for_song=s0795_river_rat_rodeo
 Wolf Hollow, River Rat Rodeo.
 I have never done this. It sounds wonderful and dangerous.
-Wear a life jacket, fellow indoor enthusiasts.
+Wear a life jacket, fellow indoor enthusiasts. And a belt.
 
 @intro_s0796_01
 #: category=intro for_song=s0796_pay_phone_at_the_edge_of_town
@@ -135,8 +135,8 @@ Take the better offer.
 @intro_s0807_01
 #: category=intro for_song=s0807_bus_station_sunrise
 Verna Lee Banks, Bus Station Sunrise.
-A song for anyone waiting for the first bus of the morning.
-It will come. They usually do.
+A mother waits all night for one particular bus.
+Stay with her. It's worth it.
 
 @intro_s0808_01
 #: category=intro for_song=s0808_mister_fix_it_on_fifth_street
@@ -237,5 +237,5 @@ I could really go for a soda right now.
 @intro_s0824_01
 #: category=intro for_song=s0824_meet_me_at_the_landing
 Faith Ann Corley, Meet Me at the Landing.
-Morning, a river, and a choir.
+A ferryman's daughter gets her voice back.
 Meet her there. I'll bring the thermos.

@@ -1,16 +1,16 @@
-# kitchen radio weather: batch B09
+# twenty minutes in the kitchen: rewrite
 id: s1454_kitchen_radio_weather
-title: Kitchen Radio Weather
+title: Twenty Minutes in the Kitchen
 artist: a047_tom_whitacre
 year: 1988
 genre: soft_rock
-mood: hopeful, tender
+mood: tender, hopeful
 energy: 3
 tod: morning
 weather: clear
 season: summer
 phase: any
-themes: home, hope, memory
+themes: love, home, work
 vocal: m
 source: library
 bpm: 100
@@ -21,28 +21,46 @@ form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
 bars: 8
-lyrics: Radio on the windowsill
-lyrics: Dial stuck on a station I like
-lyrics: Eggs on the stove and the porch screen open
-lyrics: Sunrise rolling up on a bike
+lyrics: You come home from the night shift at St. Anne's
+lyrics: Carrying your white shoes in your hands
+lyrics: I've got my tie half knotted, and the eggs
+lyrics: Are burning while I rub your aching legs
+lyrics: You talk about the old man in room nine
+lyrics: I talk about the muffler and the time
+lyrics: You steal my coffee, I don't mind at all
+lyrics: And neither one will look up at the wall
+
 [section chorus]
 bars: 8
-lyrics: Kitchen radio weather, clear and bright
-lyrics: Kitchen radio weather, set it right
-lyrics: Nothing's wrong that coffee can't mend
-lyrics: Kitchen radio weather, don't let it end
+lyrics: Twenty minutes in the kitchen
+lyrics: With the radio down low
+lyrics: Twenty minutes in the kitchen
+lyrics: Till one of us has to go
+lyrics: I save it up all day, what I want to say
+lyrics: Give me twenty minutes, babe, and I'm okay
+
 [section verse2 < verse]
-lyrics: Dishes clink in the dripping sink
-lyrics: Cat on the counter blinks at the day
-lyrics: Somebody sings a half-forgotten line
-lyrics: And the whole kitchen sings away
+lyrics: The boss has asked me twice why I run late
+lyrics: I've blamed the bridge, I've blamed the interstate
+lyrics: How could I tell him you dozed off on me
+lyrics: Snoring like a puppy, peacefully
+lyrics: And I sat there with my car keys in my fist
+lyrics: While eight o'clock went sliding past my wrist
+lyrics: He can dock me, he can frown and shake his head
+lyrics: I wasn't about to wake you up for bed
+
 [section solo]
 bars: 12
+
 [section bridge]
 bars: 8
-lyrics: Turn it up, we've got all morning
-lyrics: Turn it up, there's no warning
+lyrics: You say you'll put in for days come fall
+lyrics: I say that's fine, but after all
+lyrics: I'd take you tired, I'd take you gray
+lyrics: I wouldn't trade you rested any day
+
 [section outro]
 bars: 8

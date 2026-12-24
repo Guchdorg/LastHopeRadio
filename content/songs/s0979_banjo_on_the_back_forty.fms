@@ -1,4 +1,4 @@
-# banjo on the back forty: batch AA
+# banjo on the back forty: rewrite
 id: s0979_banjo_on_the_back_forty
 title: Banjo on the Back Forty
 artist: a202_slate_creek_boys
@@ -10,11 +10,11 @@ tod: day
 weather: clear
 season: summer
 phase: any
-themes: work, friends, humor
+themes: work, humor, home
 vocal: group
 bpm: 132
 style: traditional 1960s bluegrass, fast banjo, fiddle, flat-pick guitar, upright bass, high lonesome harmony
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 # est 2:54
 source: library
 seed: 82403
@@ -22,23 +22,43 @@ seed: 82403
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Hoe the corn and pick the beans
-lyrics: Banjo ringing through the greens
-lyrics: Cousin Jed on the old tin lid
-lyrics: Nobody's saying what he did
+bars: 16
+lyrics: Pa paid Cousin Jed a dollar
+lyrics: To go and plow all day
+lyrics: Jed hitched the mule up to the plow
+lyrics: And slapped her on her way
+lyrics: He propped his back against a stump
+lyrics: He never walked a row
+lyrics: The mule went circles round the field
+lyrics: While Jed sang "Gee" and "Whoa"
 [section chorus]
 bars: 8
-lyrics: Banjo on the back forty, pick it fast
-lyrics: Banjo on the back forty, make it last
-lyrics: Dance with the dust and the summer sun
-lyrics: Banjo on the back forty, run
+lyrics: Banjo on the back forty
+lyrics: Hear it, hear it ring
+lyrics: Somebody's drawing wages
+lyrics: And he ain't plowed a thing
+lyrics: Banjo on the back forty
 [section verse2 < verse]
-lyrics: Supper bell and the dishes clink
-lyrics: Neighbors on the porch for a drink
-lyrics: Fiddle up and the strings are tight
-lyrics: Pick till the moon is bright
+bars: 16
+lyrics: Pa stood a-listening on the porch
+lyrics: He said, "Now, how can he
+lyrics: Be plowing with his hands that full?"
+lyrics: And took the path to see
+lyrics: He found one furrow, big and round
+lyrics: The mule about to drop
+lyrics: He snatched that banjo by the neck
+lyrics: And ran Jed off the crop
 [section solo]
-bars: 48
+bars: 16
+[section bridge]
+bars: 16
+lyrics: That night we heard it after dark
+lyrics: Way down below the spring
+lyrics: Jed was snoring in the loft
+lyrics: So who could make it ring?
+lyrics: We took a lantern through the corn
+lyrics: And there sat Pa like a king
+lyrics: He had that mule a-walking rounds
+lyrics: And hadn't plowed a thing
 [section outro]
 bars: 4

@@ -10,35 +10,66 @@ tod: day
 weather: clear
 season: summer
 phase: any
-themes: friends, road
+themes: friends, road, work
 vocal: group
 bpm: 136
-style: gritty alternative rock, buzzy guitar, pounding bass, snarling male vocal, loud choruses, gritty alternative rock, buzzy guitar, pounding bass, snarling male vocal, loud choruses, early 1990s
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:56
+style: gritty alternative rock, buzzy guitar, pounding bass, snarling male vocal, loud choruses, early 1990s
+form: intro verse chorus verse2 chorus verse3 bridge solo verse4 chorus outro
+# est 3:11
 source: library
 seed: 82274
 
 [section intro]
 bars: 4
+
 [section verse]
 bars: 8
 lyrics: Van's got a hole in the floor
-lyrics: Bandmate's asleep by the door
-lyrics: Held together by a dream
-lyrics: And a roll of tape, it seems
+lyrics: Dale's asleep against the door
+lyrics: Ninety miles to Paducah
+lyrics: and the gas light's been on since four
+
 [section chorus]
-bars: 8
+bars: 16
+lyrics: Duct tape on the muffler!
+lyrics: Duct tape on the drum!
+lyrics: Duct tape on my only shoes
+lyrics: the side mirror and my thumb
+lyrics: It ain't pretty
+lyrics: but it ain't come off yet
 lyrics: Duct tape loyalty
-lyrics: You and me, we
-lyrics: Stick through thick and thin
-lyrics: Duct tape, let's begin
-[section verse2 < verse]
-lyrics: Nobody got paid a dime
-lyrics: We played anyway, every time
-lyrics: When the engine coughed and died
-lyrics: You were right there by my side
+lyrics: That's as loyal as it gets
+
+[section verse2]
+bars: 8
+lyrics: Played a wedding in a barn
+lyrics: for a ham and half a cake
+lyrics: The bride's old man, he pulled the plug
+lyrics: We kept on for spite's sake
+
+[section verse3]
+bars: 8
+lyrics: Now Dale's uncle's got an opening
+lyrics: selling tires, starts at eight
+lyrics: Dale's got a necktie in a paper sack
+lyrics: and he says it's getting late
+
+[section bridge]
+bars: 8
+lyrics: He got out at the county line
+lyrics: and he would not meet my eye
+lyrics: I drove home with his cymbal riding shotgun
+lyrics: and I never asked him why
+
 [section solo]
-bars: 52
+bars: 12
+
+[section verse4]
+bars: 8
+lyrics: Monday, quarter after nine
+lyrics: somebody's kicking at my door
+lyrics: It's Dale with a brand new silver roll
+lyrics: and no necktie anymore
+
 [section outro]
 bars: 4

@@ -1,43 +1,64 @@
-# barn dance breakdown at midnight: est 3:16
+# through the floor at midnight: rewrite
 id: s1386_barn_dance_breakdown_at_midnight
-title: Barn Dance Breakdown at Midnight
+title: Through the Floor at Midnight
 artist: a202_slate_creek_boys
 year: 1962
 genre: bluegrass
-mood: upbeat, defiant
+mood: upbeat, wry
 energy: 5
 tod: night
 weather: any
 season: fall
 phase: any
-themes: friends, small_town, night
+themes: friends, small_town, humor
 vocal: group
+# est 2:33
 source: library
 bpm: 156
 style: traditional bluegrass, fast banjo, fiddle, flat-pick guitar, upright bass, high lonesome male harmony, traditional bluegrass, fast banjo, fiddle, flat-pick guitar, upright bass, high lonesome harmony, 1960s
 seed: 10420
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
 
 [section intro]
 bars: 8
 [section verse]
 bars: 16
-lyrics: Fiddler's got a fire in his bow
-lyrics: Banjo's picking and the floor's aglow
-lyrics: Swing your partner and don't be slow
-lyrics: Round the barn we go, go, go
+lyrics: Old man Gentry built a barn
+lyrics: He built it on the cheap
+lyrics: Said, "Don't you stomp beside the crib,
+lyrics: That drop is eight feet deep"
+lyrics: I had my eye on Nellie Gentry
+lyrics: He had his eye on me
+lyrics: So Friday while he went to town
+lyrics: I sawed a joist or three
 [section chorus]
-bars: 16
-lyrics: Breakdown, breakdown at midnight
-lyrics: Breakdown, breakdown, hold on tight
-lyrics: Fiddle and banjo, dance till light
-lyrics: Breakdown, breakdown at midnight
-[section verse2 < verse]
-lyrics: Granny's stomping with a cane in hand
-lyrics: Boys are whooping to beat the band
-lyrics: Dust is flying in a golden spray
-lyrics: And the stars won't leave till break of day
-[section solo]
-bars: 32
-[section outro]
 bars: 8
+lyrics: Stomp it, boys, and swing her
+lyrics: Stomp it one time more
+lyrics: Hold your hat and hold your gal
+lyrics: Through the floor at midnight
+lyrics: We're going through the floor
+[section verse2 < verse]
+bars: 16
+lyrics: I swung her once, I swung her twice
+lyrics: I steered her to the spot
+lyrics: The clock struck twelve, I jumped up high
+lyrics: And stomped with all I got
+lyrics: I only meant to drop us two
+lyrics: All cozy in the hay
+lyrics: But the preacher, fiddler, aunts and all
+lyrics: Went down the self-same way
+[section solo]
+bars: 16
+[section verse3 < verse]
+bars: 16
+lyrics: We landed in the slop below
+lyrics: Among old Gentry's sows
+lyrics: The banjo never missed a lick
+lyrics: The bass went to the cows
+lyrics: I said, "Miss Nell, I can't think how"
+lyrics: She wiped her muddy chin
+lyrics: "I sawed the other side," said she,
+lyrics: "You took too long to begin"
+[section outro]
+bars: 4

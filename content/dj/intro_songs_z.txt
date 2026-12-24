@@ -142,9 +142,8 @@ Hint, hint.
 @intro_s0926_01
 #: category=intro for_song=s0926_suitcase_by_the_door
 Deacon Rhodes sings Suitcase by the Door.
-Horns, a ticket, and a very sure voice.
-If you've been thinking about packing, this is your sign.
-Probably.
+Horns, a taxi, and a very worried man.
+Don't pick it up. Please.
 
 @intro_s0927_01
 #: category=intro for_song=s0927_same_ground_i_stood_on
@@ -195,9 +194,9 @@ I would bring a casserole.
 
 @intro_s0934_01
 #: category=intro for_song=s0934_lonesome_lights_over_the_hill
-This is Lonesome Lights Over the Hill, by Gutbucket Jones.
-A blues about the glow of a city you don't live in.
-Honestly, I like the quiet porch more.
+This is Porch Light on My Dime, by Gutbucket Jones.
+She left, but the light bill stayed.
+I feel for the man, and for his candle.
 
 @intro_s0935_01
 #: category=intro for_song=s0935_outrun_the_water_tower
@@ -233,9 +232,9 @@ If you're up past your bedtime, now is a respectable time to start winding down.
 
 @intro_s0940_01
 #: category=intro for_song=s0940_barefoot_till_october
-This one is Barefoot Till October, by Hickory Bend String Band.
-It is fast, bright, and a little muddy.
-Mothers across Kentucky have strong opinions about shoes.
+This one is Barefoot Till October,
+by the Hickory Bend String Band.
+There's a fiddle riding on it, and two very sore feet.
 
 @intro_s0941_01
 #: category=intro for_song=s0941_lullaby_for_late_hours

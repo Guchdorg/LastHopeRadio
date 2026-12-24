@@ -1,21 +1,21 @@
-# lonesome lights over the hill: batch Z
+# porch light on my dime: rewrite
 id: s0934_lonesome_lights_over_the_hill
-title: Lonesome Lights Over the Hill
+title: Porch Light on My Dime
 artist: a112_gutbucket_jones
 year: 1970
 genre: blues
-mood: melancholy, tender
+mood: wry, melancholy
 energy: 2
 tod: night
 weather: clear
 season: any
 phase: any
-themes: night, road, memory
+themes: night, humor, home
 vocal: m
 bpm: 70
 style: rough barrelhouse blues, honky-tonk piano, bottleneck guitar, simple drums, rasping male vocal, slow lonesome blues, slide guitar, soft piano, brushed drums, weary male vocal, 1970s
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:12
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:25
 source: library
 seed: 82358
 
@@ -23,22 +23,27 @@ seed: 82358
 bars: 4
 [section verse]
 bars: 8
-lyrics: Standing on the highway
-lyrics: Looking at the glow
-lyrics: The city's twenty miles off
-lyrics: And I've nowhere to go
+lyrics: She moved across the holler with a man named Jay
+lyrics: I said she moved across the holler with that Jay
+lyrics: I kept the light bill and the light all went her way
 [section chorus]
 bars: 8
-lyrics: Lonesome lights over the hill
-lyrics: Shining where I'm not
-lyrics: Lonesome lights over the hill
-lyrics: All I ever got
+lyrics: Porch light on my dime
+lyrics: Shining over the hill
+lyrics: She got a brand new man
+lyrics: I got the same old bill
+lyrics: Porch light on my dime
 [section verse2 < verse]
-lyrics: My cousin went and lives there
-lyrics: Says it never sleeps
-lyrics: I'd rather have the quiet
-lyrics: That my own porch keeps
-[section solo]
 bars: 8
+lyrics: I sit here with one candle and a can of beans
+lyrics: Yes, I'm sitting with a candle, eating cold pork and beans
+lyrics: So that man can see to iron the creases in his jeans
+[section solo]
+bars: 4
+[section verse3 < verse]
+bars: 8
+lyrics: I went down to the office, told the man, "Cut it off"
+lyrics: I marched in there, slapped the counter, said, "Cut it off"
+lyrics: Then I couldn't see her window, so I paid to have it on
 [section outro]
 bars: 4

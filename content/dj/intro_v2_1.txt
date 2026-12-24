@@ -772,8 +772,9 @@ Slow Down the Sunset.
 
 @intro_s0151_02
 #: category=intro for_song=s0151_funky_little_town
-One blinking stoplight, a barber who knows your business, and a pickle truck for a parade. Curtis Hightower, seventy-six.
-Funky Little Town. I know that town. I live there.
+He's begging his girl to stay in a one-light town.
+Curtis Hightower, seventy-six, Funky Little Town.
+I know that town. I live there.
 
 @intro_s0152_02
 #: category=intro for_song=s0152_lift_the_window
@@ -867,8 +868,9 @@ Laundromat Philosophy.
 
 @intro_s0170_02
 #: category=intro for_song=s0170_say_it_to_my_face
-Jade Sorenson, ninety-two. Shoulders back, chin up, and everybody quiet.
-Say It to My Face. Yell it at the wall.
+Jade Sorenson, ninety-two. A yellow coat, a burned feed store,
+and somebody who won't look her way.
+Say It to My Face.
 
 @intro_s0171_02
 #: category=intro for_song=s0171_hometown_hangover

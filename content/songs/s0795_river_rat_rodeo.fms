@@ -10,35 +10,70 @@ tod: evening
 weather: clear
 season: summer
 phase: any
-themes: river, humor, friends
+themes: river, humor, love
 vocal: group
 bpm: 136
 style: heavy rock, razor-sharp guitar riffs, bass-heavy rhythm, double-kick drums, powerful male vocal, fast and rowdy, late 1980s
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:04
+form: intro verse chorus verse2 chorus solo verse3 bridge chorus2 outro
+# est 3:11
 source: library
 seed: 82219
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: Inner tubes and a rusty chain
-lyrics: Cooler floating in the rain
-lyrics: Hop in, boys, the river's high
-lyrics: Ride the current to the sky
+lyrics: Tater Bell had a tractor tube,
+lyrics: a rusty chain and an attitude
+lyrics: He said, "Darlene, if I ride them shoals,
+lyrics: you'll dance with me slow when the jukebox rolls"
+
 [section chorus]
+bars: 16
+lyrics: River rat rodeo!
+lyrics: Eight seconds or you go below!
+lyrics: River rat rodeo!
+lyrics: Hang on, Tater, don't let go!
+lyrics: River rat rodeo!
+lyrics: Eight seconds or you go below!
+lyrics: River rat rodeo!
+lyrics: Hang on, Tater, don't let go!
+
+[section verse2]
 bars: 8
-lyrics: River rat rodeo
-lyrics: Hold on tight and let it go
-lyrics: River rat rodeo
-lyrics: Splash and holler, down we go
-[section verse2 < verse]
-lyrics: Dusty bank and a bonfire glow
-lyrics: Every one of us knows the flow
-lyrics: Bullfrog chorus, cricket drum
-lyrics: River rat rodeo, here we come
+lyrics: He lasted three, and the cooler flew
+lyrics: He hit the big rock and the tube did too
+lyrics: He came up hollering, proud and pink,
+lyrics: without his britches and without his drink
+
 [section solo]
-bars: 56
+bars: 16
+
+[section verse3]
+bars: 8
+lyrics: Darlene laughed till she couldn't stand
+lyrics: Then she kicked her sandals off on the sand
+lyrics: She took that tube and she rode it clean,
+lyrics: sixteen seconds, the best I've seen
+
+[section bridge]
+bars: 8
+lyrics: Now she's up on the rock in her cutoff jeans
+lyrics: Says, "Who's man enough to dance with me?"
+lyrics: Tater's in a towel and he's first in line
+lyrics: She says, "Find your britches, we'll talk sometime"
+
+[section chorus2]
+bars: 16
+lyrics: River rat rodeo!
+lyrics: Darlene's got the record, whoa!
+lyrics: River rat rodeo!
+lyrics: Tater's towel's hanging low!
+lyrics: River rat rodeo!
+lyrics: Darlene's got the record, whoa!
+lyrics: River rat rodeo!
+lyrics: Somebody get that boy some clothes!
+
 [section outro]
 bars: 4

@@ -6,45 +6,50 @@ year: 1969
 genre: soul_rnb
 mood: upbeat, defiant
 energy: 4
-tod: day
+tod: evening, night
 weather: any
 season: summer
 phase: any
-themes: work, friends, small_town
+themes: work, love, small_town
 vocal: m
 bpm: 108
 style: 1960s Memphis soul, punchy horn section, tight bass, organ, passionate male tenor, live-in-the-room feel, 1960s soul, punchy horns, tight bass, organ, handclaps, passionate male vocal, danceable groove
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:57
+# est 2:40
 source: library
 seed: 82431
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Hall is packed with working folk
-lyrics: Pipefitters and the glass house crew
-lyrics: Band on stage and the floor shakes
-lyrics: Sunday gets the blues
+bars: 12
+lyrics: Nine weeks walking with a sign in my hand
+lyrics: Beans on the table and they came out a can
+lyrics: I couldn't buy you flowers, couldn't take you to a show
+lyrics: You been taking in ironing, think I didn't know
+lyrics: But the local got a band and it won't cost a dime
+lyrics: So stand that iron on the stove, girl, it's our time
 [section chorus]
 bars: 8
-lyrics: Union hall Saturday
-lyrics: Come on, shake it down
-lyrics: Union hall Saturday
-lyrics: Best dance in town
-[section verse2 < verse]
-lyrics: Steelworkers in their Sunday best
-lyrics: Ladies with a bright lipstick
-lyrics: Fiddle, horns and a hand drum
-lyrics: Everybody's laughing quick
+lyrics: Union hall Saturday (Saturday!)
+lyrics: Dance with me, Loretta, till they stack the chairs away
+lyrics: They can stop my money, they can chain up the gate
+lyrics: But they can't have Saturday (no, they can't!)
+[section verse2]
+bars: 12
+lyrics: You say you got no dress, I like the one you got
+lyrics: You say your feet are tired, we can dance on the spot
+lyrics: Big Otis on the trumpet ain't been paid since May
+lyrics: And he's blowing like the boss just doubled his pay
+lyrics: Lay your cheek right here where the picket sign's been
+lyrics: Let me hold you like a man with a check coming in
 [section solo]
-bars: 24
+bars: 8
 [section bridge]
 bars: 8
-lyrics: We earned this night, we earned it clean
-lyrics: With every shift and every dream
-lyrics: Hold your partner, hold on tight
-lyrics: The week was long, tonight's alright
+lyrics: Monday we gonna vote, go back or stay out
+lyrics: I don't know which, and I'm eaten up with doubt
+lyrics: But I know who stood by me when the cupboard got bare
+lyrics: When I raise my hand Monday, I want you there
 [section outro]
 bars: 4

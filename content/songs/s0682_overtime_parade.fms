@@ -16,34 +16,53 @@ bpm: 152
 seed: 70028
 source: library
 style: quirky new wave, jerky guitar, wobbly keyboards, tight drums, nasal male group vocals, 1982 production, bouncy and silly
-form: intro verse chorus verse2 chorus solo bridge chorus chorus chorus chorus chorus outro
-# est 2:56
+form: intro verse chorus verse2 chorus verse3 bridge verse4 chorus chorus outro
+# est 3:09
 
 [section intro]
 bars: 8
+
 [section verse]
 bars: 8
 lyrics: Whistle in the morning and a boss in a tie
 lyrics: Eight hours stretching to a quarter past nine
 lyrics: Everybody's marching in a wobbly line
-lyrics: Overtime, overtime, the pay is fine
+lyrics: He says keep it moving and we're doing fine
+
 [section chorus]
-bars: 8
+bars: 16
 lyrics: Overtime parade, overtime parade
-lyrics: March around the lathe in the sun and the shade
+lyrics: Left foot, right foot, gotta get paid
 lyrics: Overtime parade, we are the band
-lyrics: Time and a half for the clap of a hand
+lyrics: Time and a half and we can't disband
+
 [section verse2]
 bars: 8
 lyrics: Lunchbox trumpets and a gloves-on drum
-lyrics: Janitor's got a mop and he's playing it, hum
-lyrics: Shirts in a row like a row of flags
-lyrics: Pocket full of pencils and a dozen bags
-[section solo]
-bars: 16
+lyrics: Shirley from the payroll is popping her gum
+lyrics: Boss yells "Quit it!" but his shoes won't quit
+lyrics: His tie's a-flapping and he's leading it
+
+[section verse3]
+bars: 8
+lyrics: Out through the gate and we're down Route Nine
+lyrics: Past the laundromat and the welfare line
+lyrics: There goes a mailman, a bride and a groom
+lyrics: Grandma's coming with her own vacuum
+
 [section bridge]
 bars: 8
-lyrics: Left, right, left, right, count the cash
-lyrics: Left, right, left, right, make it last
+lyrics: Left, right, it's Sunday now
+lyrics: Left, right, the boss says "Ow!"
+lyrics: Left, right, the boss is pale
+lyrics: Left, right, he owes double scale
+
+[section verse4]
+bars: 8
+lyrics: He dropped to his knees outside city hall
+lyrics: Crying, "Stop, I'm broke, I can't pay you all!"
+lyrics: Couldn't stop marching if we wanted to
+lyrics: So we gave him a lunchbox. He's marching too
+
 [section outro]
 bars: 8
