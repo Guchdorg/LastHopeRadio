@@ -15,35 +15,61 @@ vocal: group
 bpm: 94
 seed: 44039
 source: library
-style: boom-bap hip hop, dusty drum breaks, warm bass, confident group raps, clean lyrics, crisp snare, early 90s
-form: intro verse chorus verse2 chorus verse3 chorus outro
-# est 2:43
+style: boom-bap hip hop, dusty drum breaks, warm bass, crisp snare, confident adult male group raps, comic storytelling, clear diction, early 90s
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:54
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
-bars: 8
-lyrics: Friday night, the gym is lit
-lyrics: Sneakers squeak and the crowd gets lit
-lyrics: Coach is yelling, point guard's quick
-lyrics: Pass the ball, now make it stick
+bars: 12
+lyrics: Friday night lights, it's the alumni game
+lyrics: Class of seventy-nine and we're calling out names
+lyrics: Knee brace, headband, shorts way too small
+lyrics: Last time these fit me, I could dunk that ball
+lyrics: Band plays loud and they're playing our song
+lyrics: Took one warm-up lap and the lap was too long
+lyrics: Varsity's laughing, they're all seventeen
+lyrics: Skinny as a broom and they're twice as mean
+lyrics: Mama's in the third row, proud as can be
+lyrics: Hollering my business for the whole town to see
+lyrics: "That's my baby boy, and he's single!" she said
+lyrics: I pulled my whole jersey up over my head
 [section chorus]
-bars: 8
-lyrics: Squeak, squeak, on the gym floor
-lyrics: Squeak, squeak, hear the crowd roar
-lyrics: Squeak, squeak, one more score
-lyrics: Friday night, we want more
+bars: 4
+lyrics: Squeak, squeak, that's the gym floor, y'all
+lyrics: Squeak, squeak, that's my knees, not the ball
+lyrics: Squeak, squeak, hear the whole crowd roar
+lyrics: We used to run this, now we crawl out the door
 [section verse2]
+bars: 12
+lyrics: Tip-off, I jumped about an inch and a half
+lyrics: Heard a little something tear, then I heard the ref laugh
+lyrics: Big Lou's playing center on a stomach full of ribs
+lyrics: Telling all the young bucks a bunch of old fibs
+lyrics: Said, "Back in the day, I could fly from the line"
+lyrics: Lou, the only thing flying was the beer and the time
+lyrics: My ex in the bleachers with a man in a suit
+lyrics: So I called for the rock and I had to go shoot
+lyrics: Crossover, spin, and I gave it a shot
+lyrics: It cleared the whole backboard and the parking lot
+lyrics: She laughed so hard that she spilled her drink
+lyrics: Then gave me a look that was damn near a wink
+[section solo]
 bars: 8
-lyrics: Cheerleaders chant and the band plays loud
-lyrics: Mother in the third row, she's proud
-lyrics: Little brother on the bench with a towel
-lyrics: Dreaming of the day he'll make the crowd howl
 [section verse3]
-bars: 8
-lyrics: Fourth quarter, down by two
-lyrics: Number twelve with the shot, he's through
-lyrics: Swish, the buzzer, and the place goes wild
-lyrics: Everybody's hugging like a happy child
+bars: 12
+lyrics: Down by forty with a minute to go
+lyrics: Coach needs a smoke and the clock's moving slow
+lyrics: Lou's on the floor and he's asking for pie
+lyrics: Dre's breathing hard like he's ready to die
+lyrics: I stole me a pass, now don't ask me how
+lyrics: Whole gym on their feet and they're hollering now
+lyrics: Nobody near me, I rose for the jam
+lyrics: Got two inches up and I thought, "Well, damn"
+lyrics: Laid it in soft off the glass, nice and sweet
+lyrics: Lost by thirty-eight but I'm back on my feet
+lyrics: Ice on my knees and her number in my sock
+lyrics: Same time next year, if they'll wind back the clock
 [section outro]
 bars: 8

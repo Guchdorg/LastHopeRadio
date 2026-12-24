@@ -59,7 +59,8 @@ def clear_vote(sid):
 
 def waiting(ledger, usual):
     """-> song ids to render, in order"""
-    votes, out, off = read(Y.OUT / "votes.json", {}), [], R.DROPPED | R.removed()
+    plan = read(Y.OUT / "queue.json", {})     # by hand: "first" = before all others, "hold" = not now (words being rewritten)
+    votes, out, off = read(Y.OUT / "votes.json", {}), [], R.DROPPED | R.removed() | set(plan.get("hold", []))
     for p in SONGS.glob("*/info.json"):
         sid, info = p.parent.name, read(p)
         if sid in off or R.instrumental(info) and HOLD.exists():
@@ -70,7 +71,7 @@ def waiting(ledger, usual):
             vote = None                      # all instrumentals are made anew, the kept ones too
         if vote == "redo" or (r["why"] and vote != "keep" and not e.get("gave_up")):
             tries = 0 if e.get("gave_up") else e.get("tries", 0)
-            out.append((not solo, -tries if solo else tries, vote != "redo", -r["bad"], sid))
+            out.append((sid not in plan.get("first", []), not solo, -tries if solo else tries, vote != "redo", -r["bad"], sid))
     return [x[-1] for x in sorted(out)]
 
 

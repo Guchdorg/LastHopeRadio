@@ -13,38 +13,63 @@ phase: any
 themes: work, night, small_town
 vocal: m
 bpm: 94
-style: early-90s hip hop, funky bass loop, hard snare, scratched samples, young male rap, early-90s hip hop, funky bass loop, hard snare, scratched samples, young male rap, gritty late night feel
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:53
+style: early-90s hip hop, funky bass loop, hard snare, scratched samples, confident young male rapper, witty storytelling, clear diction, gritty late night feel
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:54
 source: library
 seed: 82447
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Eleven p.m., I'm clocking in
-lyrics: Fluorescent hum and a vending machine
-lyrics: Mop in the bucket, boots on the floor
-lyrics: Everybody asleep but me
-[section chorus]
-bars: 8
-lyrics: Third shift stories, third shift flow
-lyrics: Third shift stories, nowhere to go
-lyrics: Third shift stories, third shift flow
-lyrics: Dawn brings a paycheck, slow
-[section verse2 < verse]
-lyrics: Mama says, "Sleep, boy, rest"
-lyrics: I say, "Mama, I'll rest when I'm dead"
-lyrics: Twelve hours, a little bread
-lyrics: And a dream inside my head
-[section solo]
 bars: 12
-[section bridge]
-bars: 8
-lyrics: The city's a mystery
-lyrics: When the lights go low
-lyrics: I see the whole thing
-lyrics: Where the nightwatch go
-[section outro]
+lyrics: Eleven on the dot and the time clock bites
+lyrics: Badge on my chest under buzzing blue lights
+lyrics: Boss man grinning like he's doing me a favor
+lyrics: Four and a quarter, and he wants good behavior
+lyrics: Mop in the bucket, got a pen in my right
+lyrics: I clean up their mess and I write through the night
+lyrics: College boy's gone with his name on the door
+lyrics: I know what he makes, I've been sweeping his floor
+lyrics: Boots on the floor and my mind on the money
+lyrics: Folks laugh at the jumpsuit, I don't see what's funny
+lyrics: They lock up the pharmacy, hand me the key
+lyrics: So who runs the place at a quarter to three?
+[section chorus]
 bars: 4
+lyrics: Third shift stories, city's dead asleep
+lyrics: Got dirt on my hands and some dirt that I keep
+lyrics: Third shift stories, everybody's got a few
+lyrics: Be nice to the janitor, he's got one on you
+[section verse2]
+bars: 12
+lyrics: Night nurse Denise in the break room at two
+lyrics: Says, "Coffee's like my ex, it's bitter and it's through"
+lyrics: Laughs with her head back, kicks off a shoe
+lyrics: Now I'm ten minutes late with the east wing to do
+lyrics: Said, "What's a smooth talker doing pushing a broom?"
+lyrics: I said, "Making it shine till you walk in the room"
+lyrics: She rolled both her eyes but she wrote down her number
+lyrics: I buffed the whole hall while the rest of them slumber
+lyrics: Surgeon slides by with some lipstick on his collar
+lyrics: Gave me a look and a folded five dollar
+lyrics: I handed it back, I said, "Doc, you're all right
+lyrics: I don't see a thing but the floor every night"
+[section solo]
+bars: 8
+[section verse3]
+bars: 12
+lyrics: Mama says, "Rest, boy, you look like a ghost"
+lyrics: I say, "Rent's three-fifty and I've got three at most"
+lyrics: Sun's coming up like it's sneaking in late
+lyrics: I punch out at seven with the world at the gate
+lyrics: Suits on the sidewalk, all starch and cologne
+lyrics: Step right around me while I'm walking home
+lyrics: But there's a rhyme in my pocket on a paper towel
+lyrics: And it's mean as a dog and it's wise as an owl
+lyrics: One day you'll hear it come out of your car
+lyrics: You'll say, "Who is that?" and you won't know how far
+lyrics: He came with a mop and a pen and a plan
+lyrics: So tip your hat, baby, to the third shift man
+[section outro]
+bars: 8

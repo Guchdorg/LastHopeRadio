@@ -13,32 +13,63 @@ phase: any
 themes: friends, small_town, humor
 vocal: group
 bpm: 96
-style: hip hop crew, jazzy samples, heavy drum break, deep bass, tag-team group raps
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:00
+style: early-90s hip hop crew, jazzy samples, heavy drum break, deep bass, tag-team group raps, playful adult male rappers trading lines, clear diction, party feel
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:50
 source: library
 seed: 82407
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Hydrant open, kids in a line
-lyrics: Auntie's got the grill and the grill's divine
-lyrics: Boombox on the stoop with a funky beat
-lyrics: Everybody's dancing in the street
+bars: 12
+lyrics: Hydrant's wide open and the street's shut down
+lyrics: Best damn barbecue on this side of town
+lyrics: Extension cord running out of Tony's back door
+lyrics: His mama pays the bill and she don't know what for
+lyrics: Kick drum's knocking all the plates off the table
+lyrics: Speaker's so loud that it scrambles the cable
+lyrics: Here comes Renee in the cutoffs and shades
+lyrics: Six grown men forgot how to play spades
+lyrics: I said, "Hey there, sugar, can I fix you a plate?"
+lyrics: She said, "Fix that line, baby, that one's out of date"
+lyrics: So I'm back at the grill with my pride medium rare
+lyrics: And old Mr. Jones laughed right out of his chair
 [section chorus]
-bars: 8
-lyrics: Block party, block party, come on down
-lyrics: Block party, block party, all around
-lyrics: Neighbors, cousins, spin it round
-lyrics: Block party, best in town
-[section verse2 < verse]
-lyrics: Old Mr. Jones with a lawn chair throne
-lyrics: Says I remember when this was home
-lyrics: Little girl on a trike with a big grin
-lyrics: Everybody's in, everybody's in
-[section solo]
-bars: 24
-[section outro]
 bars: 4
+lyrics: Block party rhyme, bring a dish and a chair
+lyrics: Block party rhyme, put your hands in the air
+lyrics: If the cops come by, tell them, "Grab you a plate"
+lyrics: We said done by ten, but we started it late
+[section verse2]
+bars: 12
+lyrics: Old Mr. Jones with a lawn chair throne
+lyrics: Been running this block since the rotary phone
+lyrics: Got gin in the pitcher and he swears that it's tea
+lyrics: Dealing out advice and he's dealing it free
+lyrics: Said, "Son, I had moves before your daddy was born"
+lyrics: Threw his hip out of joint on the very next horn
+lyrics: Loretta's potato salad, don't you ask what's in it
+lyrics: You'll hear the whole divorce, and it takes a hot minute
+lyrics: Cousin Ray brought a date and his ex brought the cake
+lyrics: Now there's two women laughing at the same mistake
+lyrics: DJ, cut it up before the forks start to fly
+lyrics: Give me some of that bass and a piece of that pie
+[section solo]
+bars: 8
+[section verse3]
+bars: 12
+lyrics: Pass me the mic. No, pass it to me
+lyrics: You rhyme like a man who fell out of a tree
+lyrics: I saw you on the dance floor, that was a crime
+lyrics: Two witnesses fainted, the third's doing time
+lyrics: You borrowed my sneakers, you borrowed my car
+lyrics: You'd borrow my flow but you wouldn't get far
+lyrics: Streetlights are on and there's kids on the stoop
+lyrics: Sleeping in a pile like a chicken coop
+lyrics: Nobody's rich and the rent's coming due
+lyrics: But tonight this block's worth a million or two
+lyrics: So save me a dance and the last of the wine
+lyrics: Till next July, baby, block party rhyme
+[section outro]
+bars: 8
