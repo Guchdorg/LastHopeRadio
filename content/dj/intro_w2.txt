@@ -852,8 +852,9 @@ Frost like lace on the window, Grandma at the stove. The last voice the station 
 
 @intro_s0575_01
 #: category=intro for_song=s0575_bus_route_in_the_snow
-MC Quickstep and DJ Brass, Bus Route in the Snow.
-Mister Dale drives the yellow bus down the county road. I'd have waved to him every single morning.
+A man, a lawn chair and two feet of snow.
+MC Quickstep and DJ Brass, That's My Chair.
+I wouldn't move that chair if you paid me.
 
 @intro_s0577_01
 #: category=intro for_song=s0577_snowfall_over_the_depot

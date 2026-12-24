@@ -50,8 +50,8 @@ This is Broke Down in Harlan.
 
 @intro_s0953_01
 #: category=intro for_song=s0953_summer_night_fuzz
-The Vinyl Wolves have a backyard party going.
-The neighbors are invited, whether or not they like fuzz guitar.
+The Vinyl Wolves are rehearsing after dark.
+A neighbor has some thoughts about that.
 This is Summer Night Fuzz.
 
 @intro_s0954_01
@@ -69,8 +69,8 @@ This is Hold the Hill.
 @intro_s0956_01
 #: category=intro for_song=s0956_fair_ground_fever
 Brass Knuckle Choir brings Fair Ground Fever.
-Symptoms include funnel cake and an urgent need to ride the Zipper.
-Fair Ground Fever.
+Symptoms include jealousy and a borrowed station wagon.
+Do not try this with your uncle's car.
 
 @intro_s0957_01
 #: category=intro for_song=s0957_kitchen_light_across_the_lane
@@ -111,9 +111,9 @@ Mason Jar Moon.
 
 @intro_s0963_01
 #: category=intro for_song=s0963_neighbor_boy_in_nineteen_eighty_nine
-Nikki Vale has a thing for the neighbor boy.
-This is a very familiar situation from summer nineteen eighty-nine.
-Neighbor Boy.
+Nikki Vale, I Don't Even Bake.
+She keeps borrowing sugar from the man next door.
+Seven cups so far. Nobody is fooled.
 
 @intro_s0964_01
 #: category=intro for_song=s0964_boardwalk_fireworks
@@ -218,9 +218,9 @@ County Fair Breakdown.
 
 @intro_s0981_01
 #: category=intro for_song=s0981_midnight_mirror_ballroom
-Mavis Dupont dances through the Midnight Mirror Ballroom.
+Mavis Dupont sings A Hundred of You.
+One man, one mirror ball, far too many copies.
 Pour something warm and listen.
-Midnight Mirror Ballroom.
 
 @intro_s0982_01
 #: category=intro for_song=s0982_gravel_and_pine

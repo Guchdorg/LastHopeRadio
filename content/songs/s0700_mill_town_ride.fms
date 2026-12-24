@@ -1,49 +1,66 @@
 # mill town ride: batch T
 id: s0700_mill_town_ride
-title: Mill Town Ride
+title: Her Daddy Owns the Mill
 artist: a035_the_ohio_fuse
 year: 1972
 genre: classic_rock
-mood: upbeat, hopeful
+mood: defiant, upbeat
 energy: 4
 tod: evening
 weather: any
 season: any
 phase: any
-themes: road, small_town, work
+themes: small_town, work
 vocal: group
 bpm: 124
 seed: 70046
 source: library
-style: late-sixties rock, jangly guitar, combo organ, driving drums, harmonized group vocals, early 1970s, rolling and bright
+style: late-sixties rock, jangly guitar, combo organ, driving drums, harmonized group vocals, early 1970s, cocky and bright
 form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 # est 2:50
 
 [section intro]
-bars: 8
+bars: 4
+
 [section verse]
 bars: 8
-lyrics: Five o'clock whistle, I'm out the gate
-lyrics: Hop in the Ford and I'm running late
-lyrics: Every smokestack's waving in the setting sun
-lyrics: Mill town ride, and the day is done
+lyrics: I sweep his floor from eight to five
+lyrics: I eat my lunch out on the dock
+lyrics: His daughter brings his dinner by
+lyrics: And I forget to watch the clock
+lyrics: She wrote her number on my glove
+lyrics: In lipstick, right across the thumb
+lyrics: I haven't washed that glove since June
+lyrics: I wave it when I see him come
+
 [section chorus]
 bars: 8
-lyrics: Mill town ride, take me down the road
-lyrics: Mill town ride, light the load
-lyrics: Radio's playing and the engine's humming
-lyrics: Mill town ride, and the weekend's coming
+lyrics: Her daddy owns the mill, boys
+lyrics: He owns the bank and the hill
+lyrics: He can own the water tower
+lyrics: But he don't own her Friday nights
+lyrics: And I don't think he will
+
 [section verse2]
 bars: 8
-lyrics: Cross the old bridge with the windows down
-lyrics: Past the water tower and the edge of town
-lyrics: Boys on the corner with a ball and a bat
-lyrics: Waving as I'm passing, and I'm waving back
+lyrics: He called me up the office stairs
+lyrics: He poured himself, he didn't pour me
+lyrics: He said, "There's a foreman's job for you
+lyrics: Down at our plant in Tennessee"
+lyrics: It's twice the money, and a desk
+lyrics: A man could get a brand new start
+lyrics: I said, "That's mighty generous, sir
+lyrics: How far from Tennessee's her heart?"
+
 [section solo]
-bars: 16
+bars: 24
+
 [section bridge]
 bars: 8
-lyrics: Turn up the dial, turn up the sound
-lyrics: Mill town ride, we've got it found
+lyrics: He fired me 'fore I shut the door
+lyrics: He shipped her to an aunt in Maine
+lyrics: So who's that honking in the lot
+lyrics: In Daddy's car, in the pouring rain?
+
 [section outro]
-bars: 8
+bars: 4

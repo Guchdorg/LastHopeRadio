@@ -10,41 +10,50 @@ tod: day
 weather: clear
 season: summer
 phase: any
-themes: humor, home, small_town
+themes: humor, home, family
 vocal: group
 source: library
 bpm: 128
 style: progressive bluegrass, banjo, fiddle, mandolin, tight harmonies, bright modern production, lively mid-fast tempo
 seed: 72643
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:52
+# est 2:53
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Grandpa's on the pine bench
-lyrics: Whittling at a stick
-lyrics: Shavings pile around his boots
-lyrics: And he's whittling very quick
+bars: 16
+lyrics: The roof has got a leak
+lyrics: The mule has got a limp
+lyrics: Mamaw's got a skillet
+lyrics: And she's looking straight at him
+lyrics: Papaw's on the porch
+lyrics: With his pocketknife and chair
+lyrics: Says, I'd love to help you, honey
+lyrics: But I've got a stick to pare
 [section chorus]
 bars: 8
-lyrics: Whittling stick, whittling stick
-lyrics: Shave it down to a point
-lyrics: Whittling stick, whittling stick
-lyrics: Let the old knife sing
+lyrics: Hush, don't bother Papaw
+lyrics: With a chore you want done quick
+lyrics: He can't hoe the taters
+lyrics: Till he's done his whittling stick
 [section verse2 < verse]
-lyrics: Dogs lie down in the shade
-lyrics: Flies buzz in the air
-lyrics: Grandma brings the sweet tea out
-lyrics: And she pulls up a chair
+bars: 16
+lyrics: The preacher came to dinner
+lyrics: The taxman came at two
+lyrics: The well rope broke on Monday
+lyrics: And the cows got through
+lyrics: It started as a fence post
+lyrics: It was cedar, it was thick
+lyrics: By August it was skinny
+lyrics: As a penny candle wick
 [section solo]
-bars: 32
+bars: 16
 [section bridge]
 bars: 8
-lyrics: What's he carving, nobody knows
-lyrics: A whistle or a spoon
-lyrics: He's whittled half the mountain down
-lyrics: And he'll finish it soon
+lyrics: Labor Day he stood up
+lyrics: And we all came running round
+lyrics: He picked his teeth with all of it
+lyrics: And the porch roof tumbled down
 [section outro]
 bars: 8

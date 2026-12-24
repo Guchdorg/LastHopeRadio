@@ -1,44 +1,59 @@
-# interstate daydream: batch W
+# sick day: batch W
 id: s0804_interstate_daydream
-title: Interstate Daydream
+title: Sick Day
 artist: a072_brent_ashworth
 year: 1987
 genre: pop80s
-mood: upbeat, hopeful
+mood: upbeat, wry
 energy: 4
-tod: day
+tod: morning
 weather: clear
 season: summer
 phase: any
-themes: road, freedom, memory
+themes: road, freedom, humor
 vocal: m
 bpm: 118
 style: upbeat pop rock, synth hooks, electric guitar, big snare, clean male vocal, bright and breezy, late 1980s
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:07
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:43
 source: library
 seed: 82228
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Windows down on a summer road
-lyrics: Sunglasses and a lighter load
-lyrics: Radio's playing our favorite song
-lyrics: Thinking about where we belong
+bars: 16
+lyrics: You've got your work shoes in your hand
+lyrics: I've got a full tank and a plan
+lyrics: There's eighty dollars in my jeans
+lyrics: A corner pay phone and a dime
+lyrics: Your boss can run his own machines
+lyrics: He'll live without you one more time
+lyrics: So hold your nose and dial the floor
+lyrics: And cough like you've never coughed before
 [section chorus]
 bars: 8
-lyrics: Interstate daydream
-lyrics: Roll on, roll on
-lyrics: Interstate daydream
-lyrics: Singing till the dawn
+lyrics: Sick day, take a sick day
+lyrics: Tell him that it came on quick, hey
+lyrics: You've got a fever and it's me
+lyrics: Sick day, take a sick day
 [section verse2 < verse]
-lyrics: Mile markers fly like falling stars
-lyrics: Past the barn and the old cars
-lyrics: I could drive forever on this ride
-lyrics: With you right here by my side
+bars: 16
+lyrics: We're doing sixty past the plant
+lyrics: You want to feel bad, but you can't
+lyrics: Your hair is flying, so's your badge
+lyrics: You tossed it somewhere in the back
+lyrics: We split a basket by the lake
+lyrics: You steal my fries, make no mistake
+lyrics: You say that this could get us canned
+lyrics: With ketchup shining on your hand
 [section solo]
-bars: 44
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Then at the bait shop, who's in line
+lyrics: In rubber boots at half past nine
+lyrics: It's your own boss, he drops his pole
+lyrics: He coughs, and says, I've got a cold
 [section outro]
 bars: 4

@@ -1,44 +1,53 @@
-# midnight mirror ballroom: batch AA
+# a hundred of you: batch AA
 id: s0981_midnight_mirror_ballroom
-title: Midnight Mirror Ballroom
+title: A Hundred of You
 artist: a205_mavis_dupont
 year: 1963
 genre: jazz_lounge
-mood: tender, wry
+mood: melancholy, wry
 energy: 2
 tod: night
 weather: clear
 season: winter
 phase: any
-themes: night, love, memory
+themes: night, love, loss
 vocal: f
 bpm: 74
 style: smoky lounge jazz, upright bass, brushed drums, muted trumpet, piano, smoky female torch vocal, 1960s
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:01
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:28
 source: library
 seed: 82405
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Mirror ball spins in the empty hall
-lyrics: One last waltz and a quiet call
-lyrics: Your hand is warm and the lights are low
-lyrics: Take me where the soft winds blow
+bars: 12
+lyrics: They hung a mirrored ball above the floor
+lyrics: To make a little starlight for a fee
+lyrics: It hands me back the man I'm looking for
+lyrics: In pieces, and not one of them for me
+lyrics: You're dancing with a redhead by the stair
+lyrics: The ceiling has the details, if I care
 [section chorus]
 bars: 8
-lyrics: Midnight mirror ballroom, dance with me
-lyrics: Midnight mirror ballroom, one more spree
-lyrics: A hundred diamonds on the floor
-lyrics: Midnight mirror ballroom, one more
+lyrics: There's a hundred of you turning on the wall
+lyrics: A hundred on the ceiling and the floor
+lyrics: With a hundred pretty strangers, one and all
+lyrics: And not one of you takes me home anymore
 [section verse2 < verse]
-lyrics: The bandleader's yawning, the trumpet is shy
-lyrics: The waiter's polishing the glass nearby
-lyrics: Whisper a story of long ago
-lyrics: Whisper it low
-[section solo]
+bars: 12
+lyrics: I had you when you only came in one
+lyrics: One hat, one key, one collar I could press
+lyrics: I thought that was a plenty, it was fun
+lyrics: I never dreamed of managing with less
+lyrics: Now look at me, so wealthy and so poor
+lyrics: With all this you, and no one at my door
+[section bridge]
 bars: 8
+lyrics: The waiter throws the switch at half past two
+lyrics: The little moons go out on every chair
+lyrics: And there you are, just one, and leaving too
+lyrics: And one, my love, was all I couldn't spare
 [section outro]
 bars: 4

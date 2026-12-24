@@ -4,41 +4,63 @@ title: Summer Night Fuzz
 artist: a164_the_vinyl_wolves
 year: 1968
 genre: classic_rock
-mood: upbeat, wry
+mood: wry, defiant
 energy: 4
 tod: night
 weather: hot
 season: summer
 phase: any
-themes: night, friends, freedom
+themes: night, freedom
 vocal: group
 bpm: 126
-style: 1960s garage psych, fuzz guitar, farfisa organ, tambourine, snarling
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:02
+style: 1960s garage psych, fuzz guitar, farfisa organ, tambourine, snarling male vocal, lo-fi reverb, sneering
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:40
 source: library
 seed: 82377
 
 [section intro]
 bars: 4
+
 [section verse]
 bars: 8
-lyrics: Backyard party, the hose is on
-lyrics: Sparklers waving until the dawn
-lyrics: Neighbor's radio, a tinny sound
-lyrics: Dancing barefoot on the ground
+lyrics: I plugged in at a quarter to ten
+lyrics: Aimed my amp at your window screen
+lyrics: Had a three-chord song with your name in it
+lyrics: And a fuzzbox mean and green
+lyrics: Your light came on, I saw you grin
+lyrics: Then another light downstairs
+lyrics: There's your mama on the telephone
+lyrics: With her rollers in her hair
+
 [section chorus]
 bars: 8
-lyrics: Summer night, turn it up
-lyrics: Summer night, fill the cup
-lyrics: Fuzz in the air and the stars so near
-lyrics: Summer night, we're all here
-[section verse2 < verse]
-lyrics: Girl next door has a Chevy van
-lyrics: Boy from church has a rubber band
-lyrics: Someone lights the fireworks wrong
-lyrics: Everyone laughs and sings along
+lyrics: She called the fuzz! She called the fuzz!
+lyrics: On a hot summer night
+lyrics: I got fuzz in the garage
+lyrics: I got fuzz in the drive
+lyrics: Yeah, she called the fuzz on my fuzz!
+
+[section verse2]
+bars: 8
+lyrics: Here comes Sergeant Pulaski now
+lyrics: Got his thumbs hooked in his belt
+lyrics: Says, "Son, that is the ugliest noise
+lyrics: That these ears have ever felt"
+lyrics: He says, "Unplug it." I say, "Make me!"
+lyrics: He says, "Boy, I might just do"
+lyrics: Then his big boot finds my pedal
+lyrics: And his face lights up like new
+
 [section solo]
-bars: 48
+bars: 20
+
+[section bridge]
+bars: 8
+lyrics: Now the sergeant's on my guitar
+lyrics: And he will not give it back
+lyrics: While your mama yells for backup
+lyrics: You come shinnying out the back!
+
 [section outro]
 bars: 4

@@ -4,41 +4,63 @@ title: Fair Ground Fever
 artist: a166_brass_knuckle_choir
 year: 1985
 genre: classic_rock
-mood: upbeat, defiant
+mood: upbeat, wry
 energy: 5
 tod: evening
 weather: clear
 season: summer
 phase: any
-themes: friends, freedom, small_town
+themes: small_town, freedom
 vocal: group
 bpm: 136
-style: 1980s hard rock, driving double-kick, screaming guitar, gang chant chorus, glossy
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:49
+style: 1980s hard rock, driving double-kick, screaming lead guitar, gang chant chorus, glossy
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:35
 source: library
 seed: 82380
 
 [section intro]
 bars: 4
+
 [section verse]
 bars: 8
-lyrics: Ferris wheel is lit up red
-lyrics: Cotton candy on my head
-lyrics: Tickets burning in my hand
-lyrics: Everybody's on the stand
+lyrics: Rhonda came with Dale tonight
+lyrics: Dale who drives the number three
+lyrics: Arms like hams and a gold front tooth
+lyrics: And she's looking right at me
+lyrics: I bought her a lemonade
+lyrics: Dale bought a bear as big as a door
+lyrics: So I drove my uncle's wagon
+lyrics: To the derby, number four
+
 [section chorus]
 bars: 8
-lyrics: Fair ground fever, fair ground fever
-lyrics: Spin it faster, I'm a believer
-lyrics: Night is young and the lights are bright
-lyrics: Fair ground fever tonight
-[section verse2 < verse]
-lyrics: Demolition derby, mud and cheers
-lyrics: Funnel cake and sticky ears
-lyrics: Meet me by the ring toss stand
-lyrics: Hold on to my hand
+lyrics: Fever! Fair ground fever!
+lyrics: Gonna wreck it all to please her
+lyrics: Hit me once, hit me twice
+lyrics: I don't need no good advice
+lyrics: I got fair ground fever!
+
+[section verse2]
+bars: 8
+lyrics: Flag drops down and I find Dale
+lyrics: Put my bumper in his door
+lyrics: He knocks off my radiator
+lyrics: I come limping back for more
+lyrics: Steam is pouring, crowd is screaming
+lyrics: Uncle's crying by the fence
+lyrics: Me and Dale are locked together
+lyrics: Neither one of us has sense
+
 [section solo]
-bars: 48
+bars: 24
+
+[section bridge]
+bars: 8
+lyrics: Then a pink sedan comes backing
+lyrics: Flattens Dale and flattens me
+lyrics: Rhonda climbs out with the trophy
+lyrics: Says, "You both can ride with me"
+
 [section outro]
 bars: 4

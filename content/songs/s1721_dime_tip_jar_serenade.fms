@@ -1,6 +1,6 @@
-# dime tip jar serenade: batch B15
+# that one costs extra: batch B15
 id: s1721_dime_tip_jar_serenade
-title: Dime Tip Jar Serenade
+title: That One Costs Extra
 artist: a134_lucky_ferrante
 year: 1964
 genre: jazz_lounge
@@ -10,41 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: night, humor
+themes: night, humor, memory
 vocal: m
 bpm: 84
 style: smoky late-night jazz lounge, upright bass, brushed drums, muted trumpet, piano, relaxed male crooner, early 1960s
 seed: 52047
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:02
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:26
 source: library
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Dime in the jar for the bandstand boy
-lyrics: Nickel for the bass man's thirst
-lyrics: A quarter for the waitress's joy
-lyrics: And a lonely heart that's cursed
+bars: 16
+lyrics: Step right up, the jar is by my knee
+lyrics: A dollar buys a waltz about the sea
+lyrics: For two I'll do a mambo with a grin
+lyrics: For five I'll look sincere from brow to chin
+lyrics: I've sung for brides, for bookies and their wives
+lyrics: I've crooned for people running from their lives
+lyrics: But who is that in emerald by the door
+lyrics: With someone who can tip a whole lot more
 [section chorus]
 bars: 8
-lyrics: Dime tip jar serenade
-lyrics: Drop another, make it paid
-lyrics: Dime tip jar serenade
-lyrics: Play it soft, play it shade
+lyrics: Oh, that one costs extra, my dear
+lyrics: You won't hear it often in here
+lyrics: Ask me for moonlight, I'll throw it in free
+lyrics: But that one costs extra to me
 [section verse2 < verse]
-lyrics: Smoke is curling round the lamp
-lyrics: A couple leaves their drink
-lyrics: The piano man is getting cramped
-lyrics: But he still hits the pink
-[section solo]
-bars: 8
+bars: 16
+lyrics: He lays a crisp new fifty on the lid
+lyrics: He says you hum it, and he likes it, kid
+lyrics: He'd like it slow, he'd like it just for two
+lyrics: He'd like it sung the way I sang to you
+lyrics: Well, business is business, and rent is rent
+lyrics: My bass man's got the fifty halfway spent
+lyrics: I clear my throat, I button up my coat
+lyrics: And find I can't get past the second note
 [section bridge]
 bars: 8
-lyrics: One more tune and one more beat
-lyrics: The night is on its way
-lyrics: One more tune and one more beat
-lyrics: Pay what you can say
+lyrics: So keep your fifty, pal, and keep the girl
+lyrics: I'll keep the one thing that I couldn't sell
+lyrics: But when you drive her home in all that pearl
+lyrics: And hear her humming, don't ask her to tell
 [section outro]
 bars: 4

@@ -13,38 +13,53 @@ phase: any
 themes: road, freedom
 vocal: group
 bpm: 138
-style: 1970s hard rock, crunchy riffs, wailing lead guitar, thumping bass, high male screams, big drum fills, 1970s hard rock, crunchy riffs, wailing lead guitar, pounding drums, high male vocal, fast and driving
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:46
+style: 1970s hard rock, crunchy riffs, wailing lead guitar, thumping bass, high male screams, pounding drums, fast and driving
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:40
 source: library
 seed: 82415
 
 [section intro]
 bars: 4
+
 [section verse]
 bars: 8
-lyrics: Wheels hum on the interstate
-lyrics: Sun comes up, I'm running late
-lyrics: Diesel roar and a cold wind
-lyrics: Pedal down, let the road begin
+lyrics: Found your note at five fifteen
+lyrics: Taped it to my coffee can
+lyrics: Said you're leaving on the six o'clock
+lyrics: Said you need a grown-up man
+lyrics: Well, I'm grown enough to steal
+lyrics: My own truck back from the shop
+lyrics: It's got half a set of brakes
+lyrics: So I don't intend to stop
+
 [section chorus]
 bars: 8
-lyrics: Overdrive at daybreak
-lyrics: Mile after mile, no brake
-lyrics: Overdrive at daybreak
-lyrics: Nothing left to wait for
-[section verse2 < verse]
-lyrics: Truckers flash their lights hello
-lyrics: Mist is burning off the road
-lyrics: Radio is turned up loud
-lyrics: I'm leaving all my cares behind
+lyrics: Overdrive! At daybreak!
+lyrics: Hold that bus, I'm on my way
+lyrics: Running lights and running late
+lyrics: Overdrive at daybreak!
+
+[section verse2]
+bars: 8
+lyrics: Pulled up as the door was closing
+lyrics: Saw your suitcase and your hat
+lyrics: You looked down on me like something
+lyrics: That got dragged in by the cat
+lyrics: Driver shut it, driver gunned it
+lyrics: Driver gave a little wave
+lyrics: Buddy, you have never met
+lyrics: A man with this much gas to waste
+
 [section solo]
-bars: 40
+bars: 28
+
 [section bridge]
 bars: 8
-lyrics: One more hill, one more bend
-lyrics: The highway has no end
-lyrics: Hold the wheel and hold it tight
-lyrics: We're riding into the light
+lyrics: Ninety miles I rode beside you
+lyrics: Honking till you slid the glass
+lyrics: You yelled, "Are you coming with me?"
+lyrics: Baby, all you had to ask!
+
 [section outro]
 bars: 4

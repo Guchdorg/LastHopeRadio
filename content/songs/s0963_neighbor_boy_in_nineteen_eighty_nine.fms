@@ -1,6 +1,6 @@
-# neighbor boy in nineteen eighty-nine: batch AA
+# i don't even bake: batch AA
 id: s0963_neighbor_boy_in_nineteen_eighty_nine
-title: Neighbor Boy in Nineteen Eighty-Nine
+title: I Don't Even Bake
 artist: a178_nikki_vale
 year: 1989
 genre: pop80s
@@ -10,35 +10,50 @@ tod: day
 weather: clear
 season: summer
 phase: any
-themes: love, small_town, humor
+themes: love, humor, home
 vocal: f
 bpm: 122
 style: upbeat synth-pop, gated drums, punchy synth bass, sparkling keys, bright female vocal, big hook
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:00
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:45
 source: library
 seed: 82387
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: The boy next door has a motorbike
-lyrics: Waves at me, which I really like
-lyrics: I'm on the porch with my radio
-lyrics: He passes by real slow
+[section verse]
+bars: 16
+lyrics: You moved in next door in June
+lyrics: With a mattress and a fern
+lyrics: I've been knocking since that noon
+lyrics: And my cheeks still start to burn
+lyrics: I've got sugar by the sack
+lyrics: I've got flour stacked up high
+lyrics: But you answer in a towel
+lyrics: And I swear I'm baking pie
 [section chorus]
 bars: 8
-lyrics: Neighbor boy, neighbor boy
-lyrics: Make my summer full of joy
-lyrics: I see you cruising down the street
-lyrics: Neighbor boy, you're so sweet
+lyrics: I don't even bake, I don't even bake
+lyrics: I've never in my life produced a cake
+lyrics: I've got seven cups of sugar, for heaven's sake
+lyrics: And I want one more, but I don't even bake
 [section verse2 < verse]
-lyrics: He washes his car every Saturday
-lyrics: I water my plants a different way
-lyrics: We trade a smile across the lawn
-lyrics: Wish he'd stay till dawn
+bars: 16
+lyrics: Monday it was two brown eggs
+lyrics: Tuesday butter, just a stick
+lyrics: You were leaning on the frame
+lyrics: And my heart was beating quick
+lyrics: You said, what's it gonna be
+lyrics: I said, something with a glaze
+lyrics: I've got seven things of yours
+lyrics: And an oven cold for days
 [section solo]
-bars: 44
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Friday night you rang my bell
+lyrics: Said, tomorrow's my big day
+lyrics: Since you bake so very well
+lyrics: Make my birthday cake, okay?
 [section outro]
 bars: 4

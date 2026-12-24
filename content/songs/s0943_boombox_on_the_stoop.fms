@@ -1,44 +1,75 @@
-# boombox on the stoop: batch Z
+# straight from the hay: rewrite
 id: s0943_boombox_on_the_stoop
-title: Boombox on the Stoop
+title: Straight from the Hay
 artist: a150_easy_mike_rollins
 year: 1991
 genre: hiphop
-mood: upbeat, wry
+mood: wry, upbeat
 energy: 4
 tod: evening
 weather: hot
 season: summer
 phase: any
-themes: friends, humor, small_town
+themes: humor, work, small_town
 vocal: m
 bpm: 94
-style: laid-back hip hop, jazzy samples, soft drum break, deep bass, relaxed male rap, early 90s boom-bap hip hop, dusty drum break, deep bass, scratchy vinyl sample, relaxed male rap
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:04
+style: laid-back hip hop, jazzy samples, soft drum break, deep bass, scratchy vinyl sample, relaxed male rap, sly comic storytelling, early 90s
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:54
 source: library
 seed: 82367
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Boombox on the stoop, the cord runs far
-lyrics: Cousin on the bass, I'm on the bar
-lyrics: Sunday evening, the stoop is hot
-lyrics: Fresh tape in and it hits the spot
+bars: 12
+lyrics: Eight horses in the seventh and I got me eight friends
+lyrics: So I whisper each a different one, and that's how it ends
+lyrics: Seven go home crying, but there's one gonna win
+lyrics: And that one thinks I'm Moses, and he's coming again
+lyrics: Told the barber Lucky Biscuit, told the mailman Blue Jane
+lyrics: Told the preacher Holy Moly, told a cop Novocaine
+lyrics: "Now I got it from a groom who sleeps right in the hay
+lyrics: And the horse told him personal he's running today"
+lyrics: Never bet a single nickel, that's a sucker's disease
+lyrics: I just take a little taste off of the winner with ease
+lyrics: Got a toothpick, a program and some borrowed cologne
+lyrics: And a face so sincere you'd co-sign on my loan
 [section chorus]
-bars: 8
-lyrics: Boombox on the stoop, hear the drum
-lyrics: Everybody's here, everybody come
-lyrics: Boombox on the stoop, hear the drum
-lyrics: Neighbors on the block say "turn it on"
-[section verse2 < verse]
-lyrics: Mister Greene brings lemonade out
-lyrics: Says he's tired of hearing us shout
-lyrics: Then he nods his head in time
-lyrics: Good friends, good beat, summertime
-[section solo]
-bars: 24
-[section outro]
 bars: 4
+lyrics: It's a sure thing, sure thing, put your twenty on the side
+lyrics: If he wins, we split it even, if he don't, well, I tried
+lyrics: Sure thing, sure thing, got it straight from the hay
+lyrics: Don't tell another soul, 'cause I told eight today
+[section verse2]
+bars: 12
+lyrics: Summer got so hot that the business got good
+lyrics: I had half of Lexington, the whole neighborhood
+lyrics: I had dentists, I had plumbers, I had Tina from the bank
+lyrics: With her glasses on a chain and a voice like a tank
+lyrics: Then Big Curtis caught my collar by the liquor store sign
+lyrics: Said, "I put my rent on that nag, and she quit on the line"
+lyrics: I said, "Curtis, my brother, did she run or did she not?"
+lyrics: He said, "Run? She sat down like a dog on a cot"
+lyrics: I said, "That's a long game, that's a strategy, see?
+lyrics: She's saving all her speed for the next one with me"
+lyrics: He said, "Double or nothing, or I'm doubling your lip"
+lyrics: So I needed me a winner, and I needed a tip
+[section solo]
+bars: 8
+[section verse3]
+bars: 12
+lyrics: Here come Tina in a sun hat, smelling like a peach
+lyrics: Said, "My uncle owns a filly that no other can reach
+lyrics: Sweet Loretta in the ninth, baby, forty to one
+lyrics: Put it all on her nose and we'll be rich when it's done"
+lyrics: So I emptied out my sock and I emptied my shoe
+lyrics: Pawned my mama's good TV and her microwave too
+lyrics: Old Loretta left the gate like a couch up a stair
+lyrics: She was still coming round when they swept up the chairs
+lyrics: And there's Tina at the window, counting winnings with Dean
+lyrics: Told eight men eight horses and she picked us all clean
+lyrics: Now I'm sleeping at my cousin's, but I'm feeling all right
+lyrics: 'Cause he just got twenty dollars and they're racing tonight
+[section outro]
+bars: 8

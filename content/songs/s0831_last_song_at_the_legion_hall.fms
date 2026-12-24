@@ -4,41 +4,63 @@ title: Last Song at the Legion Hall
 artist: a027_tin_cathedral
 year: 1974
 genre: classic_rock
-mood: wry, upbeat
+mood: defiant, wry
 energy: 4
 tod: evening
-weather: clear
+weather: any
 season: fall
 phase: any
 themes: small_town, friends
 vocal: group
 bpm: 126
-style: progressive rock, soaring electric guitar, choir keyboard, shifting drums, dramatic male vocal, rock with choir keyboards and soaring guitar, early 1970s, big and anthemic, stomping beat
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:02
+style: progressive rock, soaring electric guitar, choir keyboard, shifting drums, dramatic male vocal, early 1970s, big and anthemic, stomping beat
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:48
 source: library
 seed: 82255
 
 [section intro]
 bars: 4
+
 [section verse]
 bars: 8
-lyrics: Streamers sag and the punch bowl's low
-lyrics: The band's still playing, so we go
-lyrics: Mirror ball spins on a nail
-lyrics: Everybody dancing, nobody pale
+lyrics: They sold the hall on Monday morning
+lyrics: To a man who deals in cars
+lyrics: He'll pave the floor where we got married
+lyrics: And haul away the flags and stars
+lyrics: The old boys polish up their medals
+lyrics: The widow Baines has rouged her cheeks
+lyrics: I've played this organ twenty Octobers
+lyrics: Tonight I'll play it till it shrieks
+
 [section chorus]
 bars: 8
-lyrics: Last dance at the Legion hall
-lyrics: Hold me close, don't let it stall
-lyrics: One more song and the lights come on
-lyrics: Last dance, and then we're gone
-[section verse2 < verse]
-lyrics: Bartender's winking, the drummer's grinning
-lyrics: Old couples swaying, new ones spinning
-lyrics: Somebody's brother plays the bass
-lyrics: Smiles are bright on every face
+lyrics: Raise it to the rafters!
+lyrics: Last song at the Legion Hall
+lyrics: Let the man who bought the ceiling
+lyrics: Hear it coming through the wall
+lyrics: Last song, so sing it all!
+
+[section verse2]
+bars: 8
+lyrics: At midnight came the man with papers
+lyrics: He said, "Your time is up, my friend"
+lyrics: He pulled the plug out on the organ
+lyrics: He thought he'd brought it to an end
+lyrics: But Sergeant Doyle got on a table
+lyrics: With one good leg and half a voice
+lyrics: And ninety people roared behind him
+lyrics: You never heard so fine a noise
+
 [section solo]
-bars: 48
+bars: 24
+
+[section bridge]
+bars: 8
+lyrics: The car man stood there with his papers
+lyrics: He let them flutter down, and then
+lyrics: He said, "I met my wife here dancing
+lyrics: Could you play that one again?"
+
 [section outro]
 bars: 4

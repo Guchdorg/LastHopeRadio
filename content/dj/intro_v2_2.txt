@@ -1393,9 +1393,10 @@ Best new voice we got, and the last one in.
 
 @intro_s0575_02
 #: category=intro for_song=s0575_bus_route_in_the_snow
-Wipers going, windows fogged, and somebody's lunchbox gets dropped.
-MC Quickstep and DJ Brass, nineteen eighty-nine, Bus Route in the Snow.
-Older than my turntable, twice as cool.
+Chicago rules say you dig it, you keep it.
+DJ Brass didn't read the rules.
+MC Quickstep and DJ Brass, nineteen eighty-nine.
+That's My Chair.
 
 @intro_s0576_02
 #: category=intro for_song=s0576_layaway_on_main_street

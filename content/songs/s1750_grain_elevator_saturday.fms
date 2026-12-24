@@ -4,7 +4,7 @@ title: Grain Elevator Saturday
 artist: a104_corn_belt_revival
 year: 1985
 genre: heartland_rock
-mood: upbeat, hopeful
+mood: hopeful, tense
 energy: 4
 tod: day
 weather: clear
@@ -17,32 +17,43 @@ bpm: 130
 style: roots rock, mid 1980s, ringing guitars, organ, fiddle, rolling drums, shouted harmonies
 seed: 89139
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:50
+# est 2:42
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Trucks line up by the grain elevator
-lyrics: Dust is floating gold and bright
-lyrics: Farmers swap their stories at the scale
-lyrics: Everybody's laughing in the light
+bars: 16
+lyrics: The banker gave me Monday
+lyrics: Or he takes my daddy's ground
+lyrics: I got the last corn in the truck
+lyrics: And the tailgate's wired down
+lyrics: There's twenty rigs ahead of me
+lyrics: From here back to the church
+lyrics: And Verna at the scale house
+lyrics: Looking down from her perch
 [section chorus]
 bars: 8
-lyrics: Grain elevator Saturday night
-lyrics: Fill it up and haul it away
-lyrics: Grain elevator Saturday sun
-lyrics: Tall as the day is long
+lyrics: Grain elevator Saturday
+lyrics: Put it on the scale
+lyrics: Weigh my whole year, Verna
+lyrics: Did I make it, did I fail
 [section verse2 < verse]
-lyrics: Boys up top in the dusty beams
-lyrics: Little girls with ice cream cones
-lyrics: Tractor parade on the county road
-lyrics: Everyone is going home
+bars: 16
+lyrics: She run it through the tester
+lyrics: And she wouldn't meet my eye
+lyrics: Said, Dale, you're hauling water
+lyrics: Should've let it stand to dry
+lyrics: I figured on my ticket
+lyrics: With a stub of pencil lead
+lyrics: One whole truckload short, boys
+lyrics: I just sat and held my head
 [section solo]
-bars: 36
+bars: 16
 [section bridge]
 bars: 8
-lyrics: Raise a glass to the golden grain
-lyrics: Every bushel's worth the strain
+lyrics: Then old Hank pulled on the scale
+lyrics: We ain't talked since that old fence
+lyrics: Said, put mine on Dale's ticket
+lyrics: He can pay when he gets sense
 [section outro]
 bars: 4

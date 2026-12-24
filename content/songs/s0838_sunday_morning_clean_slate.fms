@@ -1,44 +1,61 @@
-# sunday morning clean slate: batch X
+# call it sunday: batch X
 id: s0838_sunday_morning_clean_slate
-title: Sunday Morning Clean Slate
+title: Call It Sunday
 artist: a049_silver_lake_drive
 year: 1985
 genre: soft_rock
-mood: hopeful, peaceful
+mood: tender, hopeful
 energy: 2
 tod: morning
 weather: clear
 season: spring
 phase: any
-themes: hope, rebuilding
+themes: love, home, hope
 vocal: group
 bpm: 90
 style: easy rock, shimmering electric guitar, synthesizer pad, soft drums, smooth male lead, easy rock, shimmering electric guitar, soft synth pad, gentle drums, smooth male lead, mid 1980s
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:01
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:33
 source: library
 seed: 82262
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Church bells ring across the street
-lyrics: I'm still in my socks, no shoes on my feet
-lyrics: Sunlight spilling on the floor
-lyrics: A brand new page, a open door
+bars: 16
+lyrics: I heard you crying through the wall
+lyrics: I lay there counting what I said
+lyrics: About your sister, and the car
+lyrics: And who forgot to come to bed
+lyrics: Your ring was sitting by the sink
+lyrics: I didn't dare to ask you why
+lyrics: I've burned the toast, I've made it twice
+lyrics: I'm not too proud this time to try
 [section chorus]
 bars: 8
-lyrics: Sunday morning clean slate
-lyrics: Nothing's written yet
-lyrics: Sunday morning clean slate
-lyrics: Nothing to regret
+lyrics: Can we call it Sunday
+lyrics: And let Saturday go
+lyrics: I don't need to win it
+lyrics: I just need you to stay
+lyrics: Can we call it Sunday
+lyrics: Start with good morning today
 [section verse2 < verse]
-lyrics: Coffee's fresh and the paper's thin
-lyrics: Whatever I did, I can begin
-lyrics: No one's keeping score today
-lyrics: Just the light and the easy way
+bars: 16
+lyrics: You're standing barefoot in the door
+lyrics: You've got my flannel and your frown
+lyrics: You take the coffee from my hand
+lyrics: But you're not ready to sit down
+lyrics: You say it isn't just one night
+lyrics: It's all the nights I didn't hear
+lyrics: So tell me slow, I'll shut my mouth
+lyrics: I've got all morning, got all year
 [section solo]
-bars: 20
+bars: 8
+[section bridge]
+bars: 8
+lyrics: And then you slide your ring back on
+lyrics: You don't say everything's all right
+lyrics: You only say the toast is bad
+lyrics: And pull your chair up close to mine
 [section outro]
 bars: 4

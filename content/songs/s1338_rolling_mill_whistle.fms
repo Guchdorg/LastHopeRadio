@@ -4,7 +4,7 @@ title: Rolling Mill Whistle
 artist: a194_last_call_mercantile
 year: 1993
 genre: heartland_rock
-mood: defiant, upbeat
+mood: defiant, hopeful
 energy: 4
 tod: morning
 weather: clear
@@ -16,29 +16,44 @@ source: library
 bpm: 118
 style: bar-band heartland rock, jangly guitars, organ, rolling bass, worn male vocal, 1993, brisk and proud
 seed: 47962
-form: intro verse chorus verse2 chorus solo chorus chorus outro
-# est 2:59
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:43
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Lunch pail swinging in the early gray
-lyrics: Whistle blows and I'm on my way
-lyrics: Daddy walked this road and so did his friend
-lyrics: Now the shift is mine until the end
+bars: 16
+lyrics: They nailed it to the time clock
+lyrics: The mill shuts down in May
+lyrics: I drove up and down on Fulton
+lyrics: With nothing I could say
+lyrics: Jo was frying eggs for me
+lyrics: She read it in my face
+lyrics: She said, you gonna eat those
+lyrics: Or you gonna save this place
 [section chorus]
 bars: 8
-lyrics: Hear the rolling mill whistle blow
-lyrics: Telling the whole town where to go
-lyrics: Hear the rolling mill whistle call
-lyrics: Calling to the working man, one and all
+lyrics: Blow, rolling mill whistle
+lyrics: Blow it loud and long
+lyrics: There's a light in every kitchen
+lyrics: And we're not all gone
 [section verse2 < verse]
-lyrics: Mama packed the bread and the cheese
-lyrics: Boots by the door and a bag of keys
-lyrics: We punch in together, a river of caps
-lyrics: Steam on the glass and the old time claps
+bars: 16
+lyrics: Big Lou stood up at the union hall
+lyrics: Said, let's buy the thing
+lyrics: The banker up from the city
+lyrics: Said, what'll you boys bring
+lyrics: Lou put down his bass boat
+lyrics: The Ruiz boys sold a truck
+lyrics: I put our house on paper
+lyrics: And Jo said, Lord, good luck
 [section solo]
-bars: 32
+bars: 8
+[section bridge]
+bars: 8
+lyrics: We were short at midnight
+lyrics: Then my daddy came
+lyrics: With thirty years of pension
+lyrics: And he wrote down his name
 [section outro]
 bars: 4

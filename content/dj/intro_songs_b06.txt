@@ -165,8 +165,8 @@ I live for this kind of song. It's like overhearing a good evening.
 @intro_s1338_01
 #: category=intro for_song=s1338_rolling_mill_whistle
 Rolling Mill Whistle by Last Call Mercantile.
-It's an early shift and a whistle that tells the whole town the time.
-My alarm clock is much less dignified. It sounds like a goose.
+The mill's closing, so the fellows try to buy it.
+I can't afford a whistle. I admire the nerve.
 
 @intro_s1339_01
 #: category=intro for_song=s1339_paper_route_pete

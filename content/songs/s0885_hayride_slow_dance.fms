@@ -1,44 +1,59 @@
-# hayride slow dance: batch Y
+# just the slow one: batch Y
 id: s0885_hayride_slow_dance
-title: Hayride Slow Dance
+title: Just the Slow One
 artist: a073_jordan_and_vee
 year: 1989
 genre: pop80s
-mood: tender
+mood: tender, wry
 energy: 3
 tod: evening
-weather: clear
-season: fall
+weather: any
+season: any
 phase: any
-themes: love, small_town
+themes: love, memory
 vocal: duet
 bpm: 104
 style: romantic pop duet, soft synths, drum machine, saxophone, smooth male and female vocals, late 1980s romantic pop duet, soft synths, drum machine, saxophone, smooth male and female vocals
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:04
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:05
 source: library
 seed: 82309
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Wagon rolling through the dark
-lyrics: Blanket on the straw
-lyrics: Your hand slipped into mine
-lyrics: I'd never seen the stars before
+bars: 16
+lyrics: I saw you by the wedding cake
+lyrics: In that blue dress I used to know
+lyrics: You're staring, that's your first mistake
+lyrics: I came to kiss the bride and go
+lyrics: It's been a year, you've lost the beard
+lyrics: You've learned to tie a decent tie
+lyrics: The band is worse than what I feared
+lyrics: Then dance with me and tell me why
 [section chorus]
 bars: 8
-lyrics: Hayride slow dance
-lyrics: Moonlight, maybe a chance
-lyrics: Hayride slow dance
-lyrics: Don't let go of the romance
+lyrics: Just the slow one, only the slow one
+lyrics: No talking about the lawyers or the car
+lyrics: Just the slow one, one little slow one
+lyrics: Then you go back to whoever you are
 [section verse2 < verse]
-lyrics: Tractor humming on the road
-lyrics: Cider in a paper cup
-lyrics: You said let's get off here
-lyrics: So we walked the rest, held up
+bars: 16
+lyrics: Your hand still finds that very place
+lyrics: You still step only on my right
+lyrics: Don't put that look upon your face
+lyrics: Don't wear that same perfume tonight
+lyrics: You kept the dog, I kept the flat
+lyrics: I got the couch, you got the chairs
+lyrics: We signed our names and that was that
+lyrics: So why's your nose down in my hair
 [section solo]
-bars: 32
+bars: 8
+[section bridge]
+bars: 8
+lyrics: The song is done, the lights are up
+lyrics: They're stacking chairs around our feet
+lyrics: You haven't moved, I haven't stopped
+lyrics: We're dancing to the sweeper's beat
 [section outro]
 bars: 4

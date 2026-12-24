@@ -10,41 +10,50 @@ tod: day
 weather: any
 season: any
 phase: any
-themes: work, friends
+themes: work, love, humor
 vocal: group
 bpm: 128
 style: mid-1980s horn-driven pop-rock, brassy sax riffs, tight doo-wop harmonies, shuffle groove, harmonica, warm male lead, 1984
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:52
+# est 2:45
 source: library
 seed: 7871
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Monday drags
-lyrics: Tuesday too
-lyrics: Wednesday's long
-lyrics: Thursday's blue
+bars: 16
+lyrics: Monday at the pay window
+lyrics: Marlene slid the glass
+lyrics: I had a speech all ready
+lyrics: And I let the moment pass
+lyrics: Tuesday I came back again
+lyrics: To say my stub was wrong
+lyrics: She added it up slowly
+lyrics: And she hummed a little song
 [section chorus]
 bars: 8
 lyrics: Five days to Friday
-lyrics: Count them on one hand
+lyrics: And the Legion has a band
 lyrics: Five days to Friday
-lyrics: Then we'll make our stand
+lyrics: And I mean to take her hand
 [section verse2 < verse]
-lyrics: Whistle blows
-lyrics: Gates swing wide
-lyrics: Pay in hand
-lyrics: Friends outside
+bars: 16
+lyrics: Wednesday, Big Ray from shipping
+lyrics: Walked up with a rose
+lyrics: He's got a car with bucket seats
+lyrics: And alligator toes
+lyrics: Thursday I was at the glass
+lyrics: With nothing left to say
+lyrics: I asked her what the date was
+lyrics: She said, Thursday. One more day
 [section solo]
-bars: 36
+bars: 16
 [section bridge]
 bars: 8
-lyrics: Punch the clock
-lyrics: Eat the pie
-lyrics: Wave at Joe
-lyrics: As he goes by
+lyrics: Friday, and she hands me
+lyrics: My envelope of green
+lyrics: On the back in pencil
+lyrics: Pick me up at seven-fifteen
 [section outro]
 bars: 4

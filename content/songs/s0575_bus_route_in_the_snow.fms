@@ -1,49 +1,75 @@
-# bus route in the snow: batch Q
+# that's my chair: rewrite
 id: s0575_bus_route_in_the_snow
-title: Bus Route in the Snow
+title: That's My Chair
 artist: a148_mc_quickstep_and_dj_brass
 year: 1989
 genre: hiphop
-mood: upbeat, hopeful
+mood: wry, defiant
 energy: 4
 tod: morning
 weather: snow
 season: winter
 phase: any
-themes: small_town, friends, road
+themes: humor, home, small_town
 vocal: duet
 bpm: 98
 seed: 44055
 source: library
-style: old-school hip hop, scratched turntables, snappy drum machine, funky bass, two rapped voices trading lines, clean lyrics, late 80s
-form: intro verse chorus verse2 chorus verse3 chorus outro
-# est 3:15
+style: old-school hip hop, scratched turntables, snappy drum machine, funky bass, two rapped voices feuding in turns, comic storytelling, adult male rappers, late 80s
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:47
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Mister Dale drives the yellow bus
-lyrics: Down the county road with a little less fuss
-lyrics: Chains on the tires and the heater's loud
-lyrics: Forty kids singing and a happy crowd
+bars: 12
+lyrics: Six in the morning and I'm shoveling the street
+lyrics: Two feet of powder and I can't feel my feet
+lyrics: Dug with a dustpan, a skillet and a lid
+lyrics: Hollered at the plow for the mess that it did
+lyrics: Carved me a space like a sculptor with stone
+lyrics: Set my lawn chair in it so they leave it alone
+lyrics: Came back at noon with a sack from the store
+lyrics: My chair's in a drift by the barber shop door
+lyrics: Long green sedan sitting snug in my spot
+lyrics: Fuzzy dice swinging and the hood still hot
+lyrics: Brass, you know anything? Don't you lie to me
+lyrics: Man, I know that it's warm and the parking was free
 [section chorus]
-bars: 16
-lyrics: Bus route in the snow, we're going slow
-lyrics: Bus route in the snow, how it goes
-lyrics: Pick up Tommy, pick up Sue
-lyrics: Bus route in the snow, I'm with you
-[section verse2]
-bars: 8
-lyrics: Wipers going, windows fogged
-lyrics: Somebody's lunchbox got dropped
-lyrics: Frozen creek by the bend in the road
-lyrics: Mister Dale, he knows the code
-[section verse3]
-bars: 8
-lyrics: Last stop's school with the flag outside
-lyrics: Everybody's out, no one's left behind
-lyrics: Mister Dale says "have a good day"
-lyrics: Snow keeps falling, we're on our way
-[section outro]
 bars: 4
+lyrics: That's my chair, that's my spot, that's my sweat in the snow
+lyrics: You can park it on the moon, but that car's gotta go
+lyrics: That's my chair! (Sit down.) That's my spot! (You say.)
+lyrics: I dug it with a skillet and you slid in today
+[section verse2]
+bars: 12
+lyrics: Quick, let me school you, 'cause you're slow on the law
+lyrics: A space is a space till it starts in to thaw
+lyrics: I saw an empty chair, and it looked kind of sad
+lyrics: So I gave it a rest, it's the best day it had
+lyrics: You dug it? Real cute. Did you buy the street?
+lyrics: Is your name on the slush? Is the curb your receipt?
+lyrics: I got business upstairs on the second floor
+lyrics: With a lady who's sweet and she locks the door
+lyrics: She fed me some grits and she scratched on my back
+lyrics: Said her grown son drops laundry every week in a sack
+lyrics: Said he eats all her pork chops and he can't keep a wife
+lyrics: Quick, you look pale. Is there a thing in your life?
+[section solo]
+bars: 8
+[section verse3]
+bars: 12
+lyrics: Second floor? Blue door? With a wreath made of pine?
+lyrics: Man, that's my mama! Brass, that's way out of line!
+lyrics: I packed up your windshield with ice to the roof
+lyrics: Poured a bucket on top and it froze waterproof
+lyrics: Go ahead, scrape it, I'll be up in her chair
+lyrics: Eating your breakfast in my long underwear
+lyrics: Hold up, young blood, 'fore you puff up with pride
+lyrics: That car's a present for the son of my bride
+lyrics: Title's in the glove box and it's got your name
+lyrics: We get married in April, now ain't that a shame?
+lyrics: So chip it out, son, with your skillet and lid
+lyrics: And you can call me Pops, like a good little kid
+[section outro]
+bars: 8

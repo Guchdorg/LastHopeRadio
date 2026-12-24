@@ -39,7 +39,8 @@ That is the secret, I think.
 @intro_s0991_01
 #: category=intro for_song=s0991_overdrive_at_daybreak
 Granite Ridge floors it with Overdrive at Daybreak.
-Turn it up and drive somewhere. Or just stay in the driveway and pretend.
+A note on a coffee can and a bus at six.
+Please check your brakes first.
 
 @intro_s0992_01
 #: category=intro for_song=s0992_rust_belt_payday
@@ -48,8 +49,9 @@ Factory towns run on Fridays, and this is the sound of one starting.
 
 @intro_s0993_01
 #: category=intro for_song=s0993_neon_puddles_on_fourth_street
-Dennis Hollister walks Neon Puddles on Fourth Street.
-A rainy city, a lot of lights, and one tenor who understands.
+Dennis Hollister sings Neon Puddles on Fourth Street.
+He left her, she got famous, and now it's raining.
+Serves him right, and he knows it.
 
 @intro_s0994_01
 #: category=intro for_song=s0994_come_back_and_try_me_again

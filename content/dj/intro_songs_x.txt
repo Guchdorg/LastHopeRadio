@@ -44,14 +44,13 @@ Don't tell Big Doug.
 #: category=intro for_song=s0831_last_song_at_the_legion_hall
 Tin Cathedral, with Last Song at the Legion Hall.
 Every town has one hall that smells like floor wax.
-Mine had a punch bowl and a lot of hope.
+This one just got sold to a car dealer.
 
 @intro_s0832_01
 #: category=intro for_song=s0832_never_left_your_side
-Gideon Flatt sings Never Left Your Side.
-Loyalty with a loud guitar.
-Which is the best kind.
-Please, no air guitar. I'm talking to myself.
+Gideon Flatt sings You Still Owe Me Twenty.
+Everybody has a friend like Ray.
+If you don't, I'm sorry. You might be Ray.
 
 @intro_s0833_01
 #: category=intro for_song=s0833_doubting_thomas_road
@@ -87,9 +86,9 @@ Good luck, Sarah. You were right.
 
 @intro_s0838_01
 #: category=intro for_song=s0838_sunday_morning_clean_slate
-Silver Lake Drive, with Sunday Morning Clean Slate.
-It's a little song about not carrying yesterday around.
-Which I could stand to practice.
+Silver Lake Drive, with Call It Sunday.
+The morning after a bad fight.
+He burned the toast twice. Give him credit.
 
 @intro_s0839_01
 #: category=intro for_song=s0839_saved_you_a_seat
@@ -201,8 +200,8 @@ Be the person with the stew.
 @intro_s0855_01
 #: category=intro for_song=s0855_the_saturday_shift_is_over
 Jack Loomis and the Night Shift, with The Saturday Shift Is Over.
-Work ends, the night begins, and nobody has to be anywhere.
-I'm a night shifter. I'm on shift now.
+There's a ring in his shoe and a layoff list on the way.
+That's a lot to carry on one night out.
 
 @intro_s0856_01
 #: category=intro for_song=s0856_sunrise_on_the_new_plow
@@ -250,9 +249,9 @@ Roll the windows down. Metaphorically.
 
 @intro_s0863_01
 #: category=intro for_song=s0863_day_one_crew
-Lady Ember, with Day One Crew.
-That's what it sounds like when friends outlast everything.
-Anybody who sticks around that long gets my respect.
+Lady Ember is taking applications.
+The line's long and the standards are high.
+This is We'll Be in Touch.
 
 @intro_s0864_01
 #: category=intro for_song=s0864_show_me_a_sign

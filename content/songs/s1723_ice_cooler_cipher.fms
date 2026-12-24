@@ -1,50 +1,75 @@
-# ice cooler cipher: batch B15
+# window unit: rewrite
 id: s1723_ice_cooler_cipher
-title: Ice Cooler Cipher
+title: Window Unit
 artist: a210_tru_element
 year: 1991
 genre: hiphop
-mood: defiant, upbeat
+mood: wry, upbeat
 energy: 4
 tod: evening
 weather: hot
 season: summer
 phase: any
-themes: small_town, friends
+themes: friends, humor, home
 vocal: group
 bpm: 94
-style: boom-bap hip hop, dusty drum break, deep bass, scratchy samples, confident group rhymes, early 90s
+style: boom-bap hip hop, dusty drum break, deep bass, scratchy samples, confident group rhymes, adult male rappers, comic storytelling, early 90s
 seed: 52061
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:03
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:54
 source: library
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Soda cold and the screen door slams
-lyrics: Counter man hums a tune
-lyrics: We trade our rhymes and our plans
-lyrics: Under a pale moon
+bars: 12
+lyrics: Hundred and two and the tar's turning soft
+lyrics: I been sleeping on the roof and it's hot as a loft
+lyrics: Put my drawers in the freezer by the peas and the meat
+lyrics: Stuck my head in the icebox till my wife smacked my seat
+lyrics: Then I heard a little humming from the third floor right
+lyrics: Like an angel with asthma, running all through the night
+lyrics: It was Clarence, newlywed, with a brand new machine
+lyrics: Eighteen thousand units of the coldest I seen
+lyrics: So I knocked with a cake that I bought for a buck
+lyrics: Said, "Congratulations on your marriage, and good luck"
+lyrics: He said, "Five minutes, fellas, then you're out of my place"
+lyrics: That was June. It's September. You should see his face
 [section chorus]
-bars: 8
-lyrics: Ice cooler cipher, line it up
-lyrics: Ice cooler cipher, fill the cup
-lyrics: Rhymes on the step, beats in the street
-lyrics: Ice cooler cipher, we can't be beat
-[section verse2 < verse]
-lyrics: Penny candy and a bag of ice
-lyrics: Quarters for the box
-lyrics: Everybody's rhymes are nice
-lyrics: Everybody talks
-[section solo]
-bars: 16
-[section bridge]
-bars: 8
-lyrics: Pass the mic, pass the mic
-lyrics: Next one up
-lyrics: Pass the mic, pass the mic
-lyrics: Fill my cup
-[section outro]
 bars: 4
+lyrics: Window unit, window unit, blowing on me
+lyrics: I ain't leaving till it's forty degrees
+lyrics: Clarence, don't you sweat it, man, there's no need to sweat
+lyrics: You got a window unit, we ain't finished with it yet
+[section verse2]
+bars: 12
+lyrics: I moved in with a toothbrush and a robe and a fan
+lyrics: Which I never even use, it's the thought, understand
+lyrics: Big Terry brought his mama and his mama brought Bo
+lyrics: And Bo brought a skillet and a hound and a crow
+lyrics: We got cards on the table, we got ribs on the bed
+lyrics: We got Terry in the bathtub with a pop on his head
+lyrics: Poor Clarence want romance, got his candles and wine
+lyrics: Got his slow jams playing, got Yvonne looking fine
+lyrics: And he leans in to kiss her, and she closes her eyes
+lyrics: And I holler from the sofa, "Are you finishing them fries?"
+lyrics: Yvonne said, "Clarence, it's your friends or your wife"
+lyrics: Clarence looked at us and her, and he feared for his life
+[section solo]
+bars: 8
+[section verse3]
+bars: 12
+lyrics: So he hit us with a broom and he chased us outside
+lyrics: Double locked the door while the three of us cried
+lyrics: Then we plotted on the stoop like we're robbing a bank
+lyrics: Terry climbed the fire escape with his belly like a tank
+lyrics: Got his fingers on the unit just to angle the breeze
+lyrics: And the whole thing tipped like a drunk on his knees
+lyrics: It went three floors down and it landed with a crunch
+lyrics: On the hood of Yvonne's daddy, who was coming for lunch
+lyrics: Now there's nobody cool, not a one on the block
+lyrics: Clarence sleeping in the hall with a fan and a sock
+lyrics: So he's staying at my house, eating all of my greens
+lyrics: And my wife's asking me, "What's this 'five minutes' mean?"
+[section outro]
+bars: 8

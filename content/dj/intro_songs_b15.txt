@@ -57,8 +57,8 @@ This is the best summer you ever had.
 @intro_s1692_01
 #: category=intro for_song=s1692_furnace_eyes
 Tin Cathedral, with Furnace Eyes.
-This one is loud and a little scary, like a steel mill at midnight.
-I have my ear plugs ready.
+A steel man, a hungry furnace, and his boy.
+This one is loud and a little scary.
 
 @intro_s1693_01
 #: category=intro for_song=s1693_lava_lamp_sermon
@@ -230,9 +230,9 @@ Take your time. It will wait.
 
 @intro_s1721_01
 #: category=intro for_song=s1721_dime_tip_jar_serenade
-Lucky Ferrante, and Dime Tip Jar Serenade.
-Smoky room, small change, big heart.
-If you are ever in a lounge, tip the piano. They remember.
+Lucky Ferrante, and That One Costs Extra.
+His old flame walks in with a big tipper.
+Everything has a price. Almost.
 
 @intro_s1722_01
 #: category=intro for_song=s1722_bell_rope_morning
@@ -242,6 +242,6 @@ Let her ring it for you.
 
 @intro_s1723_01
 #: category=intro for_song=s1723_ice_cooler_cipher
-Tru Element, with Ice Cooler Cipher.
-A corner store, a cold soda, and a lot of rhymes.
-I like how they treat the step like a stage.
+Tru Element, with Window Unit.
+One cold room, one patient man and too many friends.
+I'd have knocked too. I'd have brought a cake.

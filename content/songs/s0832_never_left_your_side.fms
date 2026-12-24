@@ -1,44 +1,66 @@
 # never left your side: batch X
 id: s0832_never_left_your_side
-title: Never Left Your Side
+title: You Still Owe Me Twenty
 artist: a032_gideon_flatt
 year: 1983
 genre: classic_rock
-mood: defiant, hopeful
+mood: wry, upbeat
 energy: 4
 tod: day
-weather: clear
-season: summer
+weather: any
+season: any
 phase: any
 themes: friends, small_town
 vocal: m
 bpm: 128
 style: guitar-driven rock, crunchy rhythm guitar, big drums, gritty male vocal, singalong chorus, crunchy guitar rock, big drums, gritty male vocal, singalong chorus, early 1980s
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:00
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+# est 2:45
 source: library
 seed: 82256
 
 [section intro]
 bars: 4
+
 [section verse]
 bars: 8
-lyrics: Years go by, we lose the way
-lyrics: Some friends drift, some friends stay
-lyrics: When I fell, you knew the call
-lyrics: You were the first to catch me, y'all
+lyrics: You borrowed it for gasoline
+lyrics: The summer we were twenty-two
+lyrics: You swore you'd pay me Friday, Ray
+lyrics: But Friday never did come through
+lyrics: You wrecked my truck, you drank my beer
+lyrics: You slept a winter on my floor
+lyrics: And when your Linda changed the locks
+lyrics: Who helped you kick in your own door?
+
 [section chorus]
 bars: 8
-lyrics: I never left your side
-lyrics: Through the rain or the tide
-lyrics: Wherever you roam
-lyrics: I'll walk you home
-[section verse2 < verse]
-lyrics: Beat-up car and an empty tank
-lyrics: We shared the road and the loan at the bank
-lyrics: Never a word about who owed
-lyrics: Just a handshake and a rolled-down road
+lyrics: You still owe me twenty!
+lyrics: Don't you die on me, Ray
+lyrics: You can't skip town, you can't check out
+lyrics: You got a debt to pay
+lyrics: You still owe me twenty!
+
+[section verse2]
+bars: 8
+lyrics: The night they hauled you to the county
+lyrics: I sold my amp to make your bail
+lyrics: You said, "You're such a true friend, buddy,"
+lyrics: Then asked for ten outside the jail
+lyrics: And when they cut you on the table
+lyrics: I sat three nights in that hard chair
+lyrics: I told the nurse I was your brother
+lyrics: I said, "He owes me. I'm not going nowhere"
+
 [section solo]
-bars: 48
+bars: 24
+
+[section bridge]
+bars: 8
+lyrics: Now you come up with a brand new bill
+lyrics: All shaved and sober, looking proud
+lyrics: I stuffed it back inside your shirt
+lyrics: 'Cause then why would you come around?
+
 [section outro]
 bars: 4

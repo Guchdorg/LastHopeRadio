@@ -1,44 +1,75 @@
-# day one crew: batch X
+# we'll be in touch: rewrite
 id: s0863_day_one_crew
-title: Day One Crew
+title: We'll Be in Touch
 artist: a149_lady_ember
 year: 1991
 genre: hiphop
-mood: defiant, upbeat
+mood: wry, defiant
 energy: 4
 tod: day
 weather: clear
 season: any
 phase: any
-themes: friends, small_town
+themes: love, humor, work
 vocal: f
 bpm: 94
-style: smooth hip hop, mellow samples, deep bass, crisp drums, confident female rap, smooth hip hop, mellow samples, deep bass, crisp drums, confident female rap, early 1990s
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:03
+style: smooth hip hop, mellow samples, deep bass, crisp drums, confident female rap, witty adult storytelling, clear diction, early 1990s
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:54
 source: library
 seed: 82287
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Same block, same stoop, same stairs
-lyrics: Fifth grade secrets and the dares
-lyrics: You held my back when the whole street ran
-lyrics: Day one friend, day one plan
+bars: 12
+lyrics: Friday at the lounge and I'm sipping my drink
+lyrics: Here comes Mister Silk with a wink and a mink
+lyrics: Says, "Baby, I'm a player, I got money to blow"
+lyrics: Then he asked could he borrow a five for the show
+lyrics: Said he's got a car phone and he held it to his ear
+lyrics: It's his mama's cordless and it don't work from here
+lyrics: Says he stays in a mansion with a pool and a gate
+lyrics: It's his mama's garage and he's got to be in by eight
+lyrics: Honey, I do the hiring, I been reading your file
+lyrics: There's a gap in your work and a gap in your smile
+lyrics: Got no references, sugar, but your cousin named Lou
+lyrics: And Lou owes me money, so what's that say for you?
 [section chorus]
-bars: 8
-lyrics: Day one crew, we stay true
-lyrics: Day one crew, me and you
-lyrics: Come what may, day by day
-lyrics: Day one crew, all the way
-[section verse2 < verse]
-lyrics: Hand-me-down shoes and a boombox's hum
-lyrics: Ten years later, we're still the ones
-lyrics: Nobody changed us, nobody knew
-lyrics: We were always the day one crew
-[section solo]
-bars: 24
-[section outro]
 bars: 4
+lyrics: Leave your name, leave your number, and we'll be in touch
+lyrics: You been talking real big, but you ain't saying much
+lyrics: Next! Mm-hm, very nice, we'll be in touch
+lyrics: Don't you wait by the phone, don't you wait by it much
+[section verse2]
+bars: 12
+lyrics: Monday comes a deacon with a Bible and roses
+lyrics: Says the Lord sent him over, and the Lord only knows
+lyrics: Says he's seeking him a helpmeet who is humble and sweet
+lyrics: Who can fry for the Lord and can rub the Lord's feet
+lyrics: Tuesday was a lifter with his neck in a knot
+lyrics: Kissed his own bicep, said, "Look what you got"
+lyrics: Wednesday was a poet with a rhyme for the moon
+lyrics: He was living off a waitress and she's quitting him soon
+lyrics: Thursday, two brothers had one suit and no plans
+lyrics: One was wearing the jacket, one was wearing the pants
+lyrics: I said, "Fellas, I admire how you're saving on cloth
+lyrics: But I can't marry half a man, so both of you, off"
+[section solo]
+bars: 8
+[section verse3]
+bars: 12
+lyrics: Then the man come to fix my radiator's knock
+lyrics: Didn't flex, didn't brag, didn't look at the clock
+lyrics: Had a pencil on his ear and some grease on his thumb
+lyrics: Ate a sandwich on my stoop and he offered me some
+lyrics: I said, "Ain't you gonna brag how you're living large?"
+lyrics: He said, "Ma'am, it's thirty dollars and a parts charge"
+lyrics: So I put on perfume and I broke my own heat
+lyrics: Called him three times a week till he memorized my street
+lyrics: Laid my resume out with my bank book and such
+lyrics: Said, "I cook, I got dental, and I don't ask for much"
+lyrics: He just wiped off his wrench and he picked up his stuff
+lyrics: Said, "You seem real nice, Miss Ember. I'll be in touch"
+[section outro]
+bars: 8

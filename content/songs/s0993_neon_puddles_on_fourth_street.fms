@@ -4,7 +4,7 @@ title: Neon Puddles on Fourth Street
 artist: a163_dennis_hollister
 year: 1980
 genre: classic_rock
-mood: melancholy, tender
+mood: melancholy, tense
 energy: 3
 tod: night
 weather: rain
@@ -15,36 +15,52 @@ vocal: m
 bpm: 104
 style: 1970s arena rock, layered guitars, soaring male tenor, rolling piano, big chorus, 1970s arena rock, layered guitars, rolling piano, soaring male tenor, moody city atmosphere, slow build
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:55
+# est 2:46
 source: library
 seed: 82417
 
 [section intro]
 bars: 4
+
 [section verse]
 bars: 8
-lyrics: Taxi lights in the window glass
-lyrics: Streetcar rattles and wheezes past
-lyrics: Red and blue on the wet black road
-lyrics: Every sign is a story told
+lyrics: I left you with the rent past due
+lyrics: To sing for bigger, better rooms
+lyrics: I said I'd send for you by spring
+lyrics: I meant it for an afternoon
+lyrics: Tonight I'm back with empty pockets
+lyrics: And there's a line around the block
+lyrics: They're paying seven at the door
+lyrics: To hear the girl whose heart I dropped
+
 [section chorus]
 bars: 8
 lyrics: Neon puddles on Fourth Street
-lyrics: Walking home with weary feet
-lyrics: Neon puddles on Fourth Street
-lyrics: Where the city and the rain meet
-[section verse2 < verse]
-lyrics: Pawnshop window, a saxophone
-lyrics: Somebody's singing there alone
-lyrics: I turn my collar to the night
-lyrics: Counting every flickering light
+lyrics: Your name is burning in the rain
+lyrics: I kick it into pieces
+lyrics: And it comes back again
+lyrics: Your name, your name on Fourth Street
+
+[section verse2]
+bars: 8
+lyrics: The doorman doesn't know my face
+lyrics: He says, "It's seven, pal," and shoves
+lyrics: I hear you through the alley wall
+lyrics: You never sang like that, my love
+lyrics: You're singing 'bout a man who left
+lyrics: You make him small, you make him cheap
+lyrics: The whole room's laughing at the fool
+lyrics: And I know every word is me
+
 [section solo]
-bars: 20
+bars: 16
+
 [section bridge]
 bars: 8
-lyrics: Maybe I'll stay until it clears
-lyrics: Maybe I'll stay a few more years
-lyrics: There's a room above the corner store
-lyrics: And a song behind every door
+lyrics: Then you come out to get some air
+lyrics: You look me over, wet and thin
+lyrics: You press a five and two ones on me
+lyrics: And say, "You ought to hear the end"
+
 [section outro]
 bars: 4

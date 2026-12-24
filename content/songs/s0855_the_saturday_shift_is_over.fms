@@ -4,41 +4,56 @@ title: The Saturday Shift Is Over
 artist: a103_jack_loomis_and_the_night_shift
 year: 1986
 genre: heartland_rock
-mood: upbeat, defiant
+mood: hopeful, defiant
 energy: 4
 tod: evening
 weather: clear
 season: summer
 phase: any
-themes: work, friends
+themes: work, love
 vocal: group
 bpm: 130
-style: bar-band heartland rock, saxophone, bright guitar, driving drums, gruff male lead, bar-band heartland rock, saxophone, bright guitar, driving drums, gruff male lead, mid 1980s
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:57
+style: bar-band heartland rock, saxophone, bright guitar, driving drums, gruff male lead, shouted group chorus, mid 1980s
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:42
 source: library
 seed: 82279
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Punch the clock and the whistle blows
-lyrics: Grease on my hands, a fresh clean shirt
-lyrics: Pay in my pocket, the night is mine
-lyrics: Neon down on Main Street shines
+bars: 16
+lyrics: Ten hours pouring iron
+lyrics: At Ostrander's, on the line
+lyrics: They'll post the list on Monday
+lyrics: Says who goes and who is fine
+lyrics: I scrubbed up in the locker room
+lyrics: I put my good shirt on
+lyrics: Darlene gets off at Dot's at eight
+lyrics: With her paper apron on
 [section chorus]
 bars: 8
 lyrics: The Saturday shift is over
-lyrics: Let the weekend begin
-lyrics: The Saturday shift is over
-lyrics: Come on, let me in
+lyrics: I got one night in my hand
+lyrics: Monday can do its worst to me
+lyrics: Tonight I'm a working man
 [section verse2 < verse]
-lyrics: Buddies in the parking lot
-lyrics: Radio's on and the beer is hot
-lyrics: Sweetheart's waiting at the diner light
-lyrics: We're gonna dance all night
+bars: 16
+lyrics: I had the money for a ring
+lyrics: Folded in my shoe
+lyrics: But a man without a paycheck
+lyrics: Can't do what I meant to do
+lyrics: So I bought her ribs and onions
+lyrics: And we drove the river road
+lyrics: I talked about the ball game
+lyrics: Like I wasn't carrying a load
 [section solo]
-bars: 48
+bars: 16
+[section bridge]
+bars: 8
+lyrics: She said, Joey, pull it over
+lyrics: Mama's cousin types that list
+lyrics: Ask me now while you don't know
+lyrics: Or don't bother after this
 [section outro]
 bars: 4

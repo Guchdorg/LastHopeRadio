@@ -1,50 +1,75 @@
-# bus pass philosophy: batch B03
+# roach in a jar: rewrite
 id: s1226_bus_pass_philosophy
-title: Bus Pass Philosophy
+title: Roach in a Jar
 artist: a209_kid_cumberland
 year: 1992
 genre: hiphop
-mood: wry, hopeful
+mood: wry, defiant
 energy: 3
 tod: morning
 weather: clear
 season: fall
 phase: any
-themes: small_town, work, humor
+themes: home, humor, work
 vocal: m
 bpm: 94
-style: early 1990s hip hop, funky bass loop, hard snare, scratched samples, young male rap, confident easy flow
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:53
+style: early 1990s hip hop, funky bass loop, hard snare, scratched samples, young male rap, confident easy flow, comic storytelling, clear diction
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:54
 source: library
 seed: 58180
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Seven-ten bus and the window's cracked
-lyrics: Driver's got a smile and a cup of joe
-lyrics: Old lady's got a bag of tangerines
-lyrics: I watch the whole town come and go
-[section chorus]
-bars: 8
-lyrics: Bus pass philosophy, ride it all the way
-lyrics: Bus pass philosophy, learn something every day
-lyrics: Bus pass philosophy, you don't need a car
-lyrics: Just a ticket and a seat, and you'll go far
-[section verse2 < verse]
-lyrics: School kids in the back with a boom box
-lyrics: Man in a suit with a crossword
-lyrics: Girl with a guitar case on her knee
-lyrics: Everybody's heard, everybody's heard
-[section solo]
 bars: 12
-[section bridge]
-bars: 8
-lyrics: Yeah, I'm not rich, I'm just riding
-lyrics: Through the places that I know
-lyrics: Every stop is a little lesson
-lyrics: Every window's a free show
-[section outro]
+lyrics: Moved out on the first and I left that place clean
+lyrics: Scrubbed the oven with a toothbrush, bleached the latrine
+lyrics: Pettibone walks through with a flashlight and pad
+lyrics: Writing down every sin that the building ever had
+lyrics: "Fifty for the carpet." Man, the carpet's a rumor
+lyrics: "Thirty for the wall." Sir, that paint has a tumor
+lyrics: "Twenty for the smell." Sir, the smell had a lease
+lyrics: It was here before me and it pays you in grease
+lyrics: I had three hundred down and he's keeping it whole
+lyrics: Plus he says I owe him twelve for the toilet paper roll
+lyrics: So I went and caught a witness and I caught him quick
+lyrics: In a mayonnaise jar. Got a chip like a brick
+[section chorus]
 bars: 4
+lyrics: Mister Pettibone, where's my deposit at?
+lyrics: I got a roach in a jar and your ceiling in my hat
+lyrics: Exhibit A, he got six legs and a grin
+lyrics: He's your oldest living tenant and he's ready to begin
+[section verse2]
+bars: 12
+lyrics: Caught the bus to small claims in my grandaddy's suit
+lyrics: With the sleeves past my knuckles and a clip-on to boot
+lyrics: Got my snapshots shuffled like a dealer in the back
+lyrics: There's the tub full of ceiling and the heater with a crack
+lyrics: There's me in December in a coat in my bed
+lyrics: With a sock on each hand and a pot on my head
+lyrics: Pettibone stands up with a tan and a ring
+lyrics: Says, "Your Honor, it's a palace, and he wrecked the thing"
+lyrics: Palace? Your Highness, your stairs are a dare
+lyrics: Your hot water's a legend, folks swear it was there
+lyrics: You collect on the first like a wolf at the door
+lyrics: But you're deaf on the second when I holler from the floor
+[section solo]
+bars: 8
+[section verse3]
+bars: 12
+lyrics: Judge looks over her glasses, "Son, now what's in the jar?"
+lyrics: I said, "Ma'am, that's my witness, and he's traveled far"
+lyrics: Then he squeezed past the lid that I forgot to screw tight
+lyrics: Ran straight up Pettibone's trouser leg, left and then right
+lyrics: Pettibone's hollering and dancing, got his belt on the floor
+lyrics: Heart boxers in the courtroom, he's heading for the door
+lyrics: Judge said, "If that's your tenant, keep him in your drawers
+lyrics: Pay the boy his three hundred, and the filing fee's yours"
+lyrics: Now I'm riding the bus with a roll in my sock
+lyrics: And a brand new apartment on a much nicer block
+lyrics: Met the landlord this morning, shook his hand, said, "Hey"
+lyrics: It was Pettibone's brother. Lord, I'm saving Exhibit A
+[section outro]
+bars: 8

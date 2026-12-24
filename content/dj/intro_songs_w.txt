@@ -39,8 +39,8 @@ I have not solved anything either.
 @intro_s0791_01
 #: category=intro for_song=s0791_foreman_s_whistle
 Copperhead Mile, with Foreman's Whistle.
-Turn it up to six and close the curtains.
-Let's all go to work.
+This one's for anybody who got asked to stay late.
+You have my permission to go home.
 
 @intro_s0792_01
 #: category=intro for_song=s0792_exit_forty_and_a_half
@@ -110,15 +110,15 @@ She's right, though. Eventually.
 
 @intro_s0803_01
 #: category=intro for_song=s0803_punching_in
-Mandy Kessler, Punching In.
-Morning song. Coffee song. Possibly a short-sleeve-shirt song.
-Go clock in to something today.
+Mandy Kessler, My Name on the Door.
+She quit, she signed a lease, and she is terrified.
+Sounds like a great morning.
 
 @intro_s0804_01
 #: category=intro for_song=s0804_interstate_daydream
-Brent Ashworth, Interstate Daydream.
-Roll the windows down. I'll wait.
-If you don't have windows to roll, imagine them.
+Brent Ashworth, with Sick Day.
+I would never tell you to lie to your boss.
+Brent would. Cough twice and turn it up.
 
 @intro_s0805_01
 #: category=intro for_song=s0805_umbrella_season
@@ -171,8 +171,8 @@ The cat knows too.
 @intro_s0813_01
 #: category=intro for_song=s0813_monday_at_the_tipple
 Roxanne Teal, Monday at the Tipple.
-A coal town song. Kentucky knows this one in its bones.
-Respect to the shift.
+She's got a rival for her man, and it's made of iron.
+I wouldn't bet against either one.
 
 @intro_s0814_01
 #: category=intro for_song=s0814_low_water_blues

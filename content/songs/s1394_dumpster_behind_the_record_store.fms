@@ -1,43 +1,75 @@
-# dumpster behind the record store: est 3:24
+# three notes behind: rewrite
 id: s1394_dumpster_behind_the_record_store
-title: Dumpster Behind the Record Store
+title: Three Notes Behind
 artist: a210_tru_element
 year: 1992
 genre: hiphop
-mood: wry, defiant
+mood: wry, tense
 energy: 3
 tod: night
 weather: any
 season: fall
 phase: any
-themes: humor, night, friends
+themes: friends, humor, night
 vocal: group
 source: library
 bpm: 94
-style: hip hop crew, jazzy samples, heavy drum break, deep bass, tag-team group raps, hip hop crew, jazzy samples, heavy drum break, deep bass, tag-team group raps, early 1990s
+style: hip hop crew, jazzy samples, heavy drum break, deep bass, tag-team group raps, adult male rappers trading lines, comic storytelling, early 1990s
 seed: 16273
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:54
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Back alley crates, we dig for the gold
-lyrics: Cardboard sleeves and a smell of old
-lyrics: Found a vinyl with a scratch on the side
-lyrics: But the break was clean, so we took it
+bars: 12
+lyrics: Dre bought a ride with a sunroof and chrome
+lyrics: Couldn't pay for the car, couldn't pay for his home
+lyrics: Leather smell so good that he slept in the seat
+lyrics: Told the ladies it was paid for, told the bank, "Next week"
+lyrics: Now it's three notes behind and the phone's off the hook
+lyrics: And there's Otis on the corner with his clipboard and book
+lyrics: Repo man Otis, got a neck like a ham
+lyrics: Got a tow truck idling and he don't give a damn
+lyrics: Dre said, "Fellas, if he takes it, then she's taking a walk
+lyrics: Tasha says she loves me, but it's the sunroof that talks"
+lyrics: So we met in the alley at a quarter to ten
+lyrics: Three grown men with a tarp and a plan once again
 [section chorus]
-bars: 8
-lyrics: Dumpster behind the record store
-lyrics: Digging for more, digging for more
-lyrics: Dumpster behind the record store
-lyrics: Dust on my hands, and I want more
-[section verse2 < verse]
-lyrics: Dig through the dirt, don't let it slow
-lyrics: Every crate's a window, row by row
-lyrics: Turn it up loud in a basement stall
-lyrics: We're making something from nothing at all
-[section solo]
-bars: 32
-[section outro]
 bars: 4
+lyrics: Three notes behind, hide it, hide it from the man
+lyrics: Throw a bedsheet on it, push it quiet as you can
+lyrics: Three notes behind, here he come, kill the light
+lyrics: If Otis don't find it, then we ride tonight
+[section verse2]
+bars: 12
+lyrics: First we parked it at the church by the deacon's sedan
+lyrics: Deacon wanted twenty dollars and a ham in a can
+lyrics: Then we rolled it in the car wash and we hid it in the suds
+lyrics: Otis drove up whistling, so we ducked down in the mud
+lyrics: Stuck a sign on the window saying, "Funeral use"
+lyrics: Put a wreath on the hood and a lily on the roof
+lyrics: Dre was laid across the back with his hands on his chest
+lyrics: I was crying for the brother, I was doing my best
+lyrics: Otis took his hat off and he bowed down his head
+lyrics: Said, "I'm sorry for your loss," then he looked at the dead
+lyrics: Said, "He breathing kinda heavy for a man that's deceased"
+lyrics: And we peeled out the lot doing sixty at least
+[section solo]
+bars: 8
+[section verse3]
+bars: 12
+lyrics: Twelve o'clock, we got it covered in my grandmama's shed
+lyrics: With the lawnmower, the Christmas tree, a broke down bed
+lyrics: We was toasting, we was boasting, we was slapping our thighs
+lyrics: Dre was phoning up Tasha, with the stars in his eyes
+lyrics: "Baby, meet me at the shed, put your red dress on
+lyrics: We done beat the man, the man is gone, gone, gone"
+lyrics: Well, she came in the red dress, she was looking so fine
+lyrics: And she had her a companion and he stood six foot nine
+lyrics: It was Otis with a corsage and a hook and a chain
+lyrics: She said, "He got a steady check. Now, Dre, don't complain"
+lyrics: So he hitched it to the truck and they rode off in the night
+lyrics: And we're three grown men on a bus. That ain't right
+[section outro]
+bars: 8

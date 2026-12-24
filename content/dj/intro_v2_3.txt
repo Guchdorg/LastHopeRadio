@@ -92,9 +92,9 @@ Waitress on Third Street.
 
 @intro_s0700_02
 #: category=intro for_song=s0700_mill_town_ride
-The Ohio Fuse is the first record I ever bought with my own money.
-Four dollars, I think. Worth it.
-Mill Town Ride, with the windows down and smokestacks waving.
+Never fall for the boss's daughter.
+Or do, and get a song out of it.
+Her Daddy Owns the Mill. That's The Ohio Fuse.
 
 @intro_s0701_02
 #: category=intro for_song=s0701_quarter_in_the_jukebox_light
@@ -638,8 +638,8 @@ Truck Stop Coffee Philosophy.
 
 @intro_s0791_02
 #: category=intro for_song=s0791_foreman_s_whistle
-Copperhead Mile is best played with the volume at six and the curtains closed.
-Boots hit the floor and lunch pails swing.
+Copperhead Mile is best played at volume six.
+A clipboard, a redhead, and a boss named Earl.
 This is Foreman's Whistle, from nineteen eighty.
 
 @intro_s0792_02
@@ -710,15 +710,15 @@ Old Man Pettit's Mule, nineteen seventy.
 
 @intro_s0803_02
 #: category=intro for_song=s0803_punching_in
-Alarm at seven, toast, bus is late, boss says hey.
-Mandy Kessler, nineteen ninety-one, wants you to make it count.
-This is Punching In. I play it when the sun's out.
+One salon, two chairs, and a phone that will not ring.
+Mandy Kessler, nineteen ninety-one.
+This is My Name on the Door. Cheer for her.
 
 @intro_s0804_02
 #: category=intro for_song=s0804_interstate_daydream
-Brent Ashworth's biggest hit had a key change I could hum in my sleep.
-This one has mile markers like falling stars.
-Interstate Daydream, nineteen eighty-seven.
+A full tank, eighty dollars, and a very fake cough.
+Brent Ashworth, nineteen eighty-seven.
+This is Sick Day.
 
 @intro_s0805_02
 #: category=intro for_song=s0805_umbrella_season
@@ -771,8 +771,8 @@ Flooded Basement Blues.
 @intro_s0813_02
 #: category=intro for_song=s0813_monday_at_the_tipple
 A tipple is where the coal gets sorted and loaded.
-Roxanne Teal sings from the shift's point of view.
-Monday at the Tipple, nineteen eighty-eight.
+Roxanne Teal talks about it like it's the other woman.
+This is Monday at the Tipple.
 
 @intro_s0814_02
 #: category=intro for_song=s0814_low_water_blues
@@ -878,15 +878,15 @@ Porch Light Till Three, from nineteen sixty-six.
 
 @intro_s0831_02
 #: category=intro for_song=s0831_last_song_at_the_legion_hall
-Tin Cathedral has a song that's eleven minutes long, and I've played it twice for company.
-This one isn't. It's a sagging streamer and a mirror ball on a nail.
+Tin Cathedral once made a song eleven minutes long.
+This one is shorter, with an organ and an eviction.
 Last Song at the Legion Hall.
 
 @intro_s0832_02
 #: category=intro for_song=s0832_never_left_your_side
-Gideon Flatt, nineteen eighty-three, with a beat-up car and an empty tank.
-Some friends drift. Some friends stay. I'm lucky with a few.
-Never Left Your Side.
+Gideon Flatt, nineteen eighty-three, and a very old debt.
+Some friends pay you back. Some friends stay.
+You Still Owe Me Twenty.
 
 @intro_s0833_02
 #: category=intro for_song=s0833_doubting_thomas_road
@@ -920,9 +920,9 @@ Old Yearbook Weather, nineteen eighty-eight.
 
 @intro_s0838_02
 #: category=intro for_song=s0838_sunday_morning_clean_slate
-Silver Lake Drive, nineteen eighty-five. Socks on, church bells across the street.
-Whatever I did yesterday, I can begin again.
-Sunday Morning Clean Slate. I needed that.
+Silver Lake Drive, nineteen eighty-five.
+Sometimes you need to let Saturday go.
+This is Call It Sunday.
 
 @intro_s0839_02
 #: category=intro for_song=s0839_saved_you_a_seat
@@ -1022,9 +1022,9 @@ A Friend Like You Is Hard to Find.
 
 @intro_s0855_02
 #: category=intro for_song=s0855_the_saturday_shift_is_over
-Jack Loomis is a night-shifter, same as me, so we're basically friends.
-He's got grease on his hands and a clean shirt in the truck.
-The Saturday Shift Is Over, nineteen eighty-six.
+Jack Loomis is a night-shifter, same as me, so we're friends.
+My friend has a girl named Darlene and a problem due Monday.
+The Saturday Shift Is Over.
 
 @intro_s0856_02
 #: category=intro for_song=s0856_sunrise_on_the_new_plow
@@ -1070,9 +1070,9 @@ Saturday Night Cruise.
 
 @intro_s0863_02
 #: category=intro for_song=s0863_day_one_crew
-Hand-me-down shoes, a boombox's hum, and ten years later they're still here.
+A lounge lizard, a deacon and two men sharing one suit.
 Lady Ember, the best new voice we got in, and the last.
-Day One Crew, nineteen ninety-one.
+We'll Be in Touch, nineteen ninety-one.
 
 @intro_s0864_02
 #: category=intro for_song=s0864_show_me_a_sign
@@ -1203,8 +1203,8 @@ Scarecrow Disco. It's real, and it's glorious.
 @intro_s0885_02
 #: category=intro for_song=s0885_hayride_slow_dance
 Jordan and Vee are sappy. I play them anyway, so there.
-A wagon, a blanket on the straw, and cider in a paper cup.
-Hayride Slow Dance, nineteen eighty-nine.
+One kept the chairs. One kept the dog.
+Just the Slow One, nineteen eighty-nine.
 
 @intro_s0886_02
 #: category=intro for_song=s0886_let_her_go_slow
@@ -1550,9 +1550,9 @@ Night Drive Skyline, from nineteen eighty-nine.
 
 @intro_s0943_02
 #: category=intro for_song=s0943_boombox_on_the_stoop
-Easy Mike Rollins is a Lexington kid with plenty to say, and it's enough.
-Cord stretched from the window, a cousin on bass, and Mister Greene's patience running out.
-Boombox on the Stoop, nineteen ninety-one.
+Easy Mike Rollins is a Lexington kid with plenty to say.
+Don't lend him anything while he's saying it.
+Straight from the Hay, nineteen ninety-one.
 
 @intro_s0944_02
 #: category=intro for_song=s0944_rock_a_bye_hallelujah
@@ -1610,8 +1610,8 @@ This is Broke Down in Harlan.
 
 @intro_s0953_02
 #: category=intro for_song=s0953_summer_night_fuzz
-The Vinyl Wolves sound like a basement that learned to howl.
-Sparklers, a garden hose, and a neighbor's tinny radio.
+The Vinyl Wolves sound like a basement learning to howl.
+Somebody's mama has already called the law.
 Summer Night Fuzz, nineteen sixty-eight.
 
 @intro_s0954_02
@@ -1628,7 +1628,7 @@ Hold the Hill, nineteen eighty-seven.
 
 @intro_s0956_02
 #: category=intro for_song=s0956_fair_ground_fever
-Ferris wheel lit red, tickets burning in your hand, mud at the derby.
+Two men, one Rhonda, and a demolition derby.
 Brass Knuckle Choir, nineteen eighty-five.
 This is Fair Ground Fever.
 
@@ -1670,9 +1670,9 @@ Mason Jar Moon.
 
 @intro_s0963_02
 #: category=intro for_song=s0963_neighbor_boy_in_nineteen_eighty_nine
-Nikki Vale is pure glitter, and I refuse to feel guilty about it.
-There's a motorbike next door, and a boy who washes his car every Saturday.
-Neighbor Boy in Nineteen Eighty-Nine.
+Nikki Vale is pure glitter, and I refuse to feel guilty.
+Two eggs Monday, butter Tuesday, no cake ever.
+This is I Don't Even Bake.
 
 @intro_s0964_02
 #: category=intro for_song=s0964_boardwalk_fireworks
@@ -1778,9 +1778,9 @@ County Fair Breakdown, nineteen ninety.
 
 @intro_s0981_02
 #: category=intro for_song=s0981_midnight_mirror_ballroom
-Mavis Dupont turns the radio into a lamp-lit bar for a few minutes.
-Mirror ball spinning in an empty hall, and a bandleader yawning.
-Midnight Mirror Ballroom, nineteen sixty-three.
+Mavis Dupont turns the radio into a lamp-lit bar.
+He is dancing with a redhead, a hundred times over.
+A Hundred of You, nineteen sixty-three.
 
 @intro_s0982_02
 #: category=intro for_song=s0982_gravel_and_pine
@@ -1838,8 +1838,8 @@ Forgive Me Like the Rain, nineteen seventy-four.
 
 @intro_s0991_02
 #: category=intro for_song=s0991_overdrive_at_daybreak
-Granite Ridge is what I blast when I need to feel brave.
-Mist burning off the road and truckers flashing their lights hello.
+Granite Ridge is what I blast to feel brave.
+This fella needs it. He's chasing a bus.
 Overdrive at Daybreak, nineteen seventy-eight.
 
 @intro_s0992_02
@@ -1850,8 +1850,8 @@ Rust Belt Payday. Old Joe's buying.
 
 @intro_s0993_02
 #: category=intro for_song=s0993_neon_puddles_on_fourth_street
-Dennis Hollister had one stadium night and lived on it for the rest of his career.
-Pawnshop window, a saxophone, and a streetcar that wheezes past.
+Dennis Hollister had one stadium night.
+Here's a man who can't even afford the door.
 Neon Puddles on Fourth Street, nineteen eighty.
 
 @intro_s0994_02

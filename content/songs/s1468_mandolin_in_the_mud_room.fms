@@ -1,48 +1,59 @@
-# mandolin in the mud room: batch B09
+# the nail beside the door: batch B09
 id: s1468_mandolin_in_the_mud_room
-title: Mandolin in the Mud Room
+title: The Nail Beside the Door
 artist: a116_the_bell_creek_boys
 year: 1964
 genre: bluegrass
-mood: upbeat, wry
+mood: melancholy, tender
 energy: 4
 tod: evening
 weather: rain
 season: spring
 phase: any
-themes: home, friends, family
+themes: family, home, memory
 vocal: group
 source: library
 bpm: 136
-style: traditional bluegrass, fast banjo, mandolin, fiddle, upright bass, high lonesome harmonies, 1960s
+style: traditional bluegrass, fast banjo, mandolin, fiddle, upright bass, high lonesome harmonies, aching lead, 1960s
 seed: 91760
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:03
+# est 2:49
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: Boots by the door and rain on the roof
-lyrics: Mandolin hangs from a nail
-lyrics: Neighbors stop in for a little tune
-lyrics: Biscuits baking in the pan
+bars: 16
+lyrics: My brother took the bus
+lyrics: One cold and rainy spring
+lyrics: He went to build them cars
+lyrics: Where the hammers ring
+lyrics: He hung it on a nail
+lyrics: Beside the kitchen door
+lyrics: Said, don't you let it fall
+lyrics: I'll want it like before
 [section chorus]
 bars: 8
-lyrics: Mandolin in the mud room, pick it
-lyrics: Mandolin in the mud room, kick it
-lyrics: Rain keeps falling, we keep playing
-lyrics: Mandolin in the mud room, stay in
+lyrics: High on the nail
+lyrics: Where the coats hang down
+lyrics: Eight strings waiting
+lyrics: For a boy in town
 [section verse2 < verse]
-lyrics: Granddad's fiddle cracked last fall
-lyrics: Still plays sweet with a little glue
-lyrics: Everyone claps in the muddy light
-lyrics: Singing the whole night through
+bars: 16
+lyrics: His letters came on Fridays
+lyrics: And then they came but few
+lyrics: He's got a city woman
+lyrics: And a city point of view
+lyrics: He wrote, go on and sell it
+lyrics: I've got no time to play
+lyrics: Send the money to Mama
+lyrics: And tell her it's my pay
 [section solo]
-bars: 40
+bars: 16
 [section bridge]
 bars: 8
-lyrics: Wring your coat out by the stove
-lyrics: Join the music, share the love
+lyrics: I sent her twenty dollars
+lyrics: I made loading Johnson's hay
+lyrics: I told her it was from him
+lyrics: And that nail ain't bare today
 [section outro]
 bars: 8

@@ -4,18 +4,18 @@ title: Monday at the Tipple
 artist: a113_roxanne_teal
 year: 1988
 genre: blues
-mood: melancholy, defiant
+mood: wry, defiant
 energy: 2
 tod: morning
 weather: cold
 season: any
 phase: any
-themes: work, home, small_town
+themes: work, love, humor
 vocal: f
 bpm: 66
 style: modern blues rock, fiery electric guitar, organ, solid drums, smoky female vocal, slow and heavy, late 1980s
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:24
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 3:38
 source: library
 seed: 82237
 
@@ -23,22 +23,25 @@ seed: 82237
 bars: 4
 [section verse]
 bars: 8
-lyrics: Alarm goes off in the dark
-lyrics: Dust on the window, sky still dark
-lyrics: He's been down in the shaft for years
-lyrics: Coal on his hands and coal in his tears
+lyrics: I can whip any woman that winks at my man
+lyrics: Lord, I'd whip any woman that looks twice at my man
+lyrics: But she's sixty feet of iron, and she's got him by the hand
 [section chorus]
 bars: 8
-lyrics: Monday at the tipple
-lyrics: Another long day of toil
-lyrics: Monday at the tipple
-lyrics: Hands as black as oil
+lyrics: It's Monday at the tipple, and she's got him again
+lyrics: Yes, it's Monday at the tipple, she has got him again
+lyrics: I get him on Sunday, too tired to be a man
 [section verse2 < verse]
-lyrics: Church bell rings at the end of the lane
-lyrics: Same old shift and the same old rain
-lyrics: But Sunday's coming, I can wait
-lyrics: Monday at the tipple, don't be late
-[section solo]
 bars: 8
+lyrics: He comes home wearing her, she's all in the bathtub too
+lyrics: Yes, he comes home wearing her, she's all in the bathtub too
+lyrics: I scrub that hussy off him, and she still soaks back through
+[section solo]
+bars: 4
+[section verse3 < verse]
+bars: 8
+lyrics: I said, quit her, daddy, he said, who's gonna pay
+lyrics: Who's gonna buy that sofa where you cuss me half the day
+lyrics: So I packed his dinner bucket, and I sent him on his way
 [section outro]
 bars: 4
