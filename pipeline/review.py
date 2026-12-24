@@ -12,6 +12,7 @@ WORST, SHARE, BELOW, LYRICS = 0.5, 0.2, 0.5, 0.4      # worst 15 s, whole song, 
 INSTRUMENTAL = 4.0       # a clean instrumental take this good ends the search early (not a must: the score also likes humming)
 VOICE, VOICE_ALL = 0.2, 0.08     # share of an instrumental with a clear voice; median over the song (sung songs: 0.1-0.2).
 #                                  Light backing is fine: takes the user passed had 0-0.13, "full on singing" 0.28, humming 0.95
+LOW_WORDS = 3.3          # lyric rating under this: the words are reviewed (rewritten, or cleared with "words_ok") before a new recording
 SPOKEN = {"hiphop"}      # rap has no sung pitch to judge: the tune check flagged 43% of it, 1-20% of the other genres
 LENGTH = (60, 300)       # s, instrumentals
 _list = Path(__file__).resolve().parent.parent / "content/instrumentals_dropped.txt"

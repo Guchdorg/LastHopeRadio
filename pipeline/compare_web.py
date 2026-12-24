@@ -92,7 +92,8 @@ def songs_since(since):
                 info["review"] = review.review(info, usual)
                 r = words.get(e.name)
                 if r:       # weak = both raters under 3 of 5
-                    info["words"] = {**{k: r[k] for k in ("total", "best", "worst", "note", "fix")}, "weak": max(r.get("ratings") or [5]) < 3}
+                    info["words"] = {**{k: r[k] for k in ("total", "best", "worst", "note", "fix")}, "weak": max(r.get("ratings") or [5]) < 3,
+                                     "low": r["total"] < review.LOW_WORDS and not r.get("words_ok")}
                 info["old_full"] = (ROOT / "build" / "songs" / e.name / "render.flac").is_file()
                 hit = _songs[e.name] = ((stamp, st.st_size), info)
             if stamp >= since:
@@ -548,7 +549,8 @@ function makeRow(id) {
     : s.take.kept_first ? "No better take in " + s.take.tries + " tries. This is still the first one."
     : "Best of " + s.take.tries + " new takes, but still flagged."));
   if (s.words) r.node.appendChild(el("div", "take", "Lyrics rated " + s.words.total.toFixed(1) + " of 5 by AI"
-    + (s.words.weak ? ": " + s.words.note + " Weakest line: \u201c" + s.words.worst + "\u201d" : "")));
+    + (s.words.weak ? ": " + s.words.note + " Weakest line: \u201c" + s.words.worst + "\u201d" : "")
+    + (s.words.low ? " Regenerate sends the words to be reviewed first; it is not sung again until that is done." : "")));
   r.why = el("ul", "why");
   r.node.appendChild(r.why);
   const pair = el("div", "pair");

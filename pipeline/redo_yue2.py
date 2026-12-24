@@ -57,10 +57,16 @@ def clear_vote(sid):
     raise RuntimeError("the page server does not answer, cannot clear a Regenerate mark")
 
 
+def low_words():
+    """Songs whose words must be reviewed before they are sung again. A review ends in new words (rated anew) or "words_ok": true."""
+    rated = read(Path(__file__).resolve().parents[1] / "content/lyric_scores.json", {})
+    return {i for i, r in rated.items() if r["total"] < R.LOW_WORDS and not r.get("words_ok")}
+
+
 def waiting(ledger, usual):
     """-> song ids to render, in order"""
     plan = read(Y.OUT / "queue.json", {})     # by hand: "first" = before all others, "hold" = not now (words being rewritten)
-    votes, out, off = read(Y.OUT / "votes.json", {}), [], R.DROPPED | R.removed() | set(plan.get("hold", []))
+    votes, out, off = read(Y.OUT / "votes.json", {}), [], R.DROPPED | R.removed() | set(plan.get("hold", [])) | low_words()
     for p in SONGS.glob("*/info.json"):
         sid, info = p.parent.name, read(p)
         if sid in off or R.instrumental(info) and HOLD.exists():
