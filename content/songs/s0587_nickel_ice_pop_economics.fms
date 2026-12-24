@@ -1,49 +1,75 @@
-# nickel ice pop economics: batch R
+# undefeated since tuesday: rewrite
 id: s0587_nickel_ice_pop_economics
-title: Nickel Ice Pop Economics
+title: Undefeated Since Tuesday
 artist: a148_mc_quickstep_and_dj_brass
 year: 1989
 genre: hiphop
-mood: upbeat, wry
+mood: upbeat, defiant
 energy: 4
-tod: day
-weather: hot
-season: summer
+tod: evening, night
+weather: any
+season: any
 phase: any
-themes: humor, small_town
+themes: humor, friends
 vocal: duet
-bpm: 98
+bpm: 102
 seed: 56469
 source: library
-style: old-school hip hop, scratched turntables, snappy drum machine, funky bass, two rapped voices trading lines, late 80s, playful
-form: intro verse chorus verse2 chorus verse3 chorus outro
-# est 3:06
+style: old-school hip hop, scratched turntables, snappy drum machine, funky bass, two rapped voices trading boasts, shouted hook, late 80s, cocky and playful
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:30
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
-bars: 8
-lyrics: Corner store freezer got a frosty lid
-lyrics: Quarter in my pocket, I count it twice
-lyrics: Red one, blue one, which one did I
-lyrics: Pick last summer, was it worth the price
-[section chorus]
 bars: 12
-lyrics: Ice pop, ice pop, cold on my tongue
-lyrics: Ice pop, ice pop, the day is young
-lyrics: Ice pop, ice pop, melting on my wrist
-lyrics: Ice pop, ice pop, can't be missed
+lyrics: Step back, I'm the Quickstep, I'm the talk of the tier
+lyrics: I've been undefeated since Tuesday of this year
+lyrics: I don't walk in the party, the party walks to me
+lyrics: Doorman takes my jacket and he pays me a fee
+lyrics: I spin so fast on the floor that the varnish complains
+lyrics: Fire marshal wrote me up for some friction and flames
+lyrics: I did one split so wide at the Polish hall
+lyrics: They're still charging admission to the crack in the wall
+lyrics: My rhymes got muscles, my adjectives lift
+lyrics: My commas work overtime, my verbs pull a shift
+lyrics: You want to test the champion? Take a number, take a seat
+lyrics: There's a dentist and a boxer still ahead of you this week
+[section chorus]
+bars: 4
+lyrics: Who's undefeated? (Since when?) Since Tuesday!
+lyrics: Who's undefeated? (Since when?) Since Tuesday!
+lyrics: Don't ask about Monday, Monday was a bad day
+lyrics: Who's undefeated? (Since when?) Since Tuesday!
 [section verse2]
+bars: 12
+lyrics: Brass here, on the faders, I'm the hands of the law
+lyrics: I cut a beat so sharp that the needle got a saw
+lyrics: He's the mouth, I'm the muscle, I'm the reason he's loud
+lyrics: Without me he's a man talking fast at a crowd
+lyrics: I can scratch with my elbow while I'm signing a check
+lyrics: I can mix with a sandwich and a phone on my neck
+lyrics: Your DJ wears gloves and he's afraid of the dust
+lyrics: He alphabetizes records, now that's a man you can't trust
+lyrics: He plays requests, he says please, he says thank you, ma'am
+lyrics: I play what I want, and if you're mad, you can scram
+lyrics: I'm the king of the crate, I'm the duke of the groove
+lyrics: When I drop the bottom out, the wallpaper moves
+[section solo]
 bars: 8
-lyrics: Mister Ortiz at the register chair
-lyrics: Fan on the counter blowing paper around
-lyrics: Sells me a penny candy, says take a pair
-lyrics: Best deal going in this part of town
 [section verse3]
-bars: 8
-lyrics: Sticky fingers and a purple chin
-lyrics: Sit on the stoop till the stick goes soft
-lyrics: Brass on the cut, let the record spin
-lyrics: Summer's a song and the sun's aloft
+bars: 12
+lyrics: All right, Monday. Since you all keep asking me why
+lyrics: There's a lady named Bernice with a gleam in her eye
+lyrics: Sixty-two years old in a sequin and a shoe
+lyrics: Said, "Junior, I been watching, and you ain't got a clue"
+lyrics: She did a slide, I did a slide, she did it twice as far
+lyrics: I did a drop, she did a drop and lit a cigar
+lyrics: I threw my best spin and I landed in the dip
+lyrics: She stepped right over me and never spilled a sip
+lyrics: So rematch Friday, Bernice, bring your crew and your cane
+lyrics: I been icing both my knees, I been training in the rain
+lyrics: But if you beat me again, then I'll tell the whole town
+lyrics: I've been undefeated since the Friday I went down
 [section outro]
-bars: 8
+bars: 4

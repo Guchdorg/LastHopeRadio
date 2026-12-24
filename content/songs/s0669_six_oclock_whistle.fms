@@ -1,62 +1,73 @@
 # six o'clock whistle: batch T
 id: s0669_six_oclock_whistle
-title: Six O'Clock Whistle
+title: Wet Cement
 artist: a003_the_mason_street_crew
 year: 1991
 genre: hiphop
-mood: upbeat, hopeful
+mood: defiant, wry
 energy: 4
-tod: evening
+tod: day, evening
 weather: any
 season: any
 phase: any
-themes: work, small_town, freedom
+themes: work, friends, humor
 vocal: group
 bpm: 98
 seed: 70015
 source: library
-style: boom-bap hip hop, dusty drum breaks, warm bass, group raps with shouted hook, early 90s production, bright horn sample, clean
-form: intro verse hook verse2 hook verse3 hook outro
-# est 3:15
+style: boom-bap hip hop, dusty drum breaks, warm bass, bright horn sample, group raps with shouted hook, early 90s production, punchy and clean
+form: intro verse chorus verse2 chorus verse3 chorus outro
+# est 2:36
 
 [section intro]
-bars: 4
-[section verse]
-bars: 16
-lyrics: Hear it from the river, hear it from the yard
-lyrics: The whistle blows at six and the day's been hard
-lyrics: Gates swing open and the boots hit the street
-lyrics: Everybody's walking with a rhythm in their feet
-lyrics: Dust on my shoulders, grease on my hands
-lyrics: Soap at the sink and I'm making some plans
-lyrics: Sunset on the brick and the sky goes pink
-lyrics: Home and a shower and a cold drink
-[section hook]
 bars: 8
-lyrics: Six o'clock whistle, hear it blow
-lyrics: Six o'clock whistle, time to go
-lyrics: Hands in the air, now let it ring
-lyrics: Six o'clock whistle, sing, sing, sing
-[section verse2]
-bars: 16
-lyrics: Crew on the corner with a boombox on the wall
-lyrics: Drummer in the doorway, he's got a bucket for the ball
-lyrics: Cook in the diner flips a patty to the beat
-lyrics: Waitress taps her pencil on the counter and her feet
-lyrics: Half the town is moving when the whistle starts to wail
-lyrics: A river of workers and a parade you can't stop
-lyrics: Old man salutes from his porch chair
-lyrics: Says he blew that whistle once, and he was there
-[section verse3]
-bars: 16
-lyrics: Dark comes down and the streetlights flare
-lyrics: Neon on the avenue, music in the air
-lyrics: Friday or Monday, it's the same sweet sound
-lyrics: Six o'clock whistle, go and get around
-lyrics: Mason Street has got the mic, hear it ring
-lyrics: Every voice on the block is gonna sing
-lyrics: Take the day behind you and the night is yours
-lyrics: Six o'clock whistle opens up the doors
-[section outro]
+[section verse]
+bars: 12
+lyrics: Foreman Dunlap got a whistle and a clipboard and gut
+lyrics: Got a toupee like a doormat that he glued to his nut
+lyrics: Docked me fifteen minutes for a minute and a half
+lyrics: Docked Tee for going potty, docked Marcus for a laugh
+lyrics: Then on Friday he come smiling, which is never a sign
+lyrics: Say, "I got a little project, and it pays you in swine"
+lyrics: Meaning barbecue, fellas, meaning sandwich and slaw
+lyrics: For a driveway at his house, which I think's against the law
+lyrics: On a company Monday, with company sand
+lyrics: A company mixer and three company hands
+lyrics: He said, "Keep it between us, and I'll keep you in mind"
+lyrics: Same thing he said in April, and I'm still way behind
+[section chorus]
 bars: 4
-lyrics: Six o'clock whistle, Mason Street
+lyrics: Wet cement, wet cement, put your name in it quick
+lyrics: You can dock us, you can clock us, but it's setting up thick
+lyrics: Every man got a finger, every finger got a dent
+lyrics: Forty years from now they'll read it in the wet cement
+[section verse2 < verse]
+bars: 12
+lyrics: So we out in his yard and it's ninety degrees
+lyrics: He's in a hammock with a lemonade balanced on his knees
+lyrics: "Little smoother on the left, boys, you're missing a spot
+lyrics: My wife's cousin pour it better half asleep on a cot"
+lyrics: Mrs. Dunlap bring the sandwiches, she cut 'em in half
+lyrics: She count the pickles out loud like she's doing the math
+lyrics: Then they got in the sedan for a two o'clock show
+lyrics: Said, "Don't nobody touch it till it's hard. Y'all know."
+lyrics: And it's laying there before us like a sheet of gray cake
+lyrics: Soft and shining, and a man only got so much he can take
+lyrics: Marcus looked at me, I looked at Tee, Tee found a nail
+lyrics: And the three of us got busy like we're sorting the mail
+[section verse3 < verse]
+bars: 12
+lyrics: I wrote FIFTEEN MINUTES big as life by the walk
+lyrics: Tee drew him with the toupee sliding off while he talk
+lyrics: Marcus wrote the date and the address of the plant
+lyrics: And "Poured on company time," try explaining that. You can't
+lyrics: Monday he was purple, he was shaking, he was hoarse
+lyrics: Said, "You're fired!" I said, "Cool, tell the boss, sir
+lyrics: Take him out to your house, let him read it, let him look"
+lyrics: Dunlap swallowed like a bullfrog and he put away his book
+lyrics: Now he's parking on it daily with a rug on the worst
+lyrics: When the wind take the rug, it's the toupee you see first
+lyrics: We get raises? Naw. But he don't dock us a dime
+lyrics: And he say "Good morning, gentlemen," every single time
+[section outro]
+bars: 8

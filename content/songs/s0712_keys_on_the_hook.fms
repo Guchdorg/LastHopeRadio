@@ -1,47 +1,73 @@
+# still in my book: rewrite
 id: s0712_keys_on_the_hook
-title: Keys on the Hook
+title: Still in My Book
 artist: a149_lady_ember
 year: 1991
 genre: hiphop
-mood: tender, hopeful
+mood: tender, melancholy
 energy: 2
 tod: night
 weather: any
 season: any
 phase: any
-themes: home, memory
+themes: friends, memory
 vocal: f
 bpm: 86
-style: smooth hip hop, mellow jazzy samples, deep warm bass, crisp laid-back drums, confident soft female rap with sung hook, early 90s production
-form: intro verse chorus verse2 chorus verse3 chorus outro
-# est 3:10
+style: smooth hip hop, sparse mellow jazz piano sample, deep warm bass, soft crisp drums, intimate confident female rap, low sung hook, early 90s
+form: intro verse hook verse2 hook verse3 hook outro
 source: library
 seed: 80472
+# est 2:47
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Drove all night to my mama's street
-lyrics: porch light's on, so I know she's up
-lyrics: she don't ask where I've been, says come in
-lyrics: soup on the stove and a chipped old cup
-[section chorus]
 bars: 12
-lyrics: Keys on the hook, my name's still on the wall
-lyrics: keys on the hook, she kept a light for me
-lyrics: whatever the road did, whatever I lost
-lyrics: keys on the hook, I'm home, I'm free
-[section verse2 < verse]
-lyrics: The posters in my room are still up
-lyrics: a shoebox of tapes under the bed
-lyrics: she knocks twice soft, says, you hungry, girl
-lyrics: we eat, and nothing needs to be said
-[section verse3 < verse]
-lyrics: In the morning she's humming at the sink
-lyrics: I take a towel and dry beside her
-lyrics: stay till the weather clears, she says
-lyrics: and I say, Ma, I might stay longer
-[section outro]
+lyrics: I was doing my address book over in ink
+lyrics: 'Cause the old one got drowned when it fell in the sink
+lyrics: I was copying cousins, the dentist, the vet
+lyrics: Two men I regret and a plumber I met
+lyrics: Then I came to the D, and I came to a stop
+lyrics: There's your name with a star and a lipstick on top
+lyrics: Three numbers crossed out from the places you stayed
+lyrics: From the man with the boat to the year with the maid
+lyrics: You'd have laughed at me, Dee, sitting here with my pen
+lyrics: Like it's some kind of test that I'm failing again
+lyrics: It's been since February, I did all the right things
+lyrics: I wore black, I sent lilies, I gave back your rings
+[section hook]
 bars: 4
-
+lyrics: You're still in my book, still under D
+lyrics: Still got your number where you left it with me
+lyrics: I don't need you to answer, don't need you to look
+lyrics: I just need you to stay, so you're still in my book
+[section verse2]
+bars: 12
+lyrics: You were loud in the movies, you were wrong about shoes
+lyrics: You owe me forty dollars that I'm ready to lose
+lyrics: You would tell me the truth when I asked for a lie
+lyrics: Like, "That haircut's a crime and that man ain't your guy"
+lyrics: You were right on the man, I will give you that one
+lyrics: He was gone by July and my toaster was gone
+lyrics: When the doctor said months, you said, "Months of what?
+lyrics: If it's months of his face, you can keep the whole lot"
+lyrics: And you painted your nails in that bed by the door
+lyrics: Fire engine, you said, "They can look at me more"
+lyrics: I held your left hand while the right one was drying
+lyrics: You said, "Smudge it, I'll haunt you," and caught me crying
+[section verse3]
+bars: 12
+lyrics: So last night around two, with a glass in me, Dee
+lyrics: I dialed all seven numbers like it's you and it's me
+lyrics: And a woman picked up, she was sleepy and kind
+lyrics: I said, "Sorry, wrong number." She said, "Honey, never mind
+lyrics: Is it somebody gone?" and I said, "How'd you know?"
+lyrics: Said, "They call for a Mister Ames. He passed years ago"
+lyrics: Then she asked what you're like, and I talked till near four
+lyrics: About the boat and the lipstick, the bed by the door
+lyrics: She laughed where you'd want her, she was quiet the rest
+lyrics: She said, "Call me some Sunday, I make coffee the best"
+lyrics: So I wrote her in pencil on the line under you
+lyrics: I ain't crossing you out. There's just room here for two
+[section outro]
+bars: 8

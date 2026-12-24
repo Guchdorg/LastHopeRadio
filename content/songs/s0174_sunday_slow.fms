@@ -1,59 +1,75 @@
-# sunday slow: est 3:02
+# singles table: est 2:46
 id: s0174_sunday_slow
-title: Sunday Slow
+title: Singles Table
 artist: a150_easy_mike_rollins
 year: 1990
 genre: hiphop
-mood: peaceful, wry
-energy: 2
-tod: morning, day
+mood: wry, hopeful
+energy: 3
+tod: evening
 weather: any
-season: any
+season: spring
 phase: any
-themes: home, humor, small_town
+themes: love, humor, friends
 vocal: m
 source: library
-bpm: 84
-style: 1990 laid-back jazzy hip hop, mellow upright bass sample, soft drum break, warm keys, relaxed smooth male rap, easy conversational flow
+bpm: 92
+style: 1990 jazzy hip hop, swinging horn sample, walking upright bass, soft drum break, smooth male rap, party room feel, sing-along hook
 seed: 17430
-form: intro verse hook verse2 hook break hook outro
+form: intro verse hook verse2 hook solo verse3 hook outro
+# est 2:46
 
 [section intro]
 bars: 4
 [section verse]
 bars: 12
-lyrics: Sunday, sunday, nothing on the plate
-lyrics: sleeping in the sunbeam, I am never late
-lyrics: cereal at noon in a bathrobe and socks
-lyrics: the paper's on the porch like a pile of old rocks
-lyrics: Neighbor's mowing slow like he's got all day
-lyrics: church bells ringing somewhere far away
-lyrics: no one calling, no one needing me to run
-lyrics: I'm riding on a rhythm and a hum
-lyrics: Coffee's getting cold, but I don't mind
-lyrics: crossword's half finished and I'm in no bind
-lyrics: dog's on the couch and he's guarding my feet
-lyrics: that's my whole religion, and it's pretty sweet
-[section verse2 < verse]
-lyrics: Pops is on the front step fixing a chair
-lyrics: telling the same joke with the same old flair
-lyrics: I laugh like it's new, 'cause the joke's not the thing
-lyrics: it's the way that he looks when he gets to sing
-lyrics: Grill's on the lawn, smoke is in the sky
-lyrics: kids on their bikes, wave as they go by
-lyrics: I got nowhere to go and nobody to be
-lyrics: just a man and a Sunday and a cup of sweet tea
-lyrics: Monday's coming, but it's not here yet
-lyrics: let me lean in the doorway with no regret
-lyrics: take a little time, take a little breath
-lyrics: Sunday slow, it's the best I've ever had
+lyrics: My boy Terrence getting married, got the invite in the mail
+lyrics: It said "Michael and a guest," and my whole face went pale
+lyrics: Couldn't scare up a guest, so I came with a comb
+lyrics: And a gravy boat I lifted from my auntie's home
+lyrics: Now the bride's side is crying and the groom's side is lit
+lyrics: And there's a little paper tent where they want me to sit
+lyrics: Not the head of the party where the fellas all be
+lyrics: Not beside the wedding cake where the pretty people be
+lyrics: They put me by the kitchen where the swinging door swings
+lyrics: With a cousin and a dentist and a widow with rings
+lyrics: I'm a grown man, lady, I got credit, I got a car
+lyrics: Why I'm sitting with the leftovers, this far from the bar?
 [section hook]
+bars: 4
+lyrics: At the singles table, where they park the spare parts
+lyrics: Little bowl of mints for the broken hearts
+lyrics: If you came here alone, pull up a seat
+lyrics: At the singles table, at least we get to eat
+[section verse2]
+bars: 12
+lyrics: To my left is Uncle Lester, who's been thrice divorced
+lyrics: He says love is like a mule, you can't lead it by force
+lyrics: To my right is Cousin Tammy with a cat in her purse
+lyrics: Been to thirty weddings and she says they're getting worse
+lyrics: There's a deacon's nephew hiding from the deacon's wife
+lyrics: There's a man who only talks about insurance and life
+lyrics: And across the centerpiece in a mustard-color gown
+lyrics: Sits a woman eating olives with her shoes kicked down
+lyrics: She said, "Don't you even try it, I can see you getting set
+lyrics: I have heard every line that a man has thought of yet"
+lyrics: I said, "Good, I'll just be quiet, pick the one you like"
+lyrics: And she almost cracked a smile and she passed me the rice
+[section solo]
 bars: 8
-lyrics: Sunday slow, take it easy
-lyrics: Sunday slow, let it breeze through
-lyrics: nothing to prove, nowhere to be
-lyrics: Sunday slow, that's the way for me
-[section break]
-bars: 8
+[section verse3]
+bars: 12
+lyrics: When they called for single fellas for the garter in the air
+lyrics: I got busy with my napkin like I wasn't even there
+lyrics: When they hollered for the ladies, she ain't moved a toe
+lyrics: Said, "I ain't about to tackle nobody for a bow"
+lyrics: So we sat like two statues while the others took the floor
+lyrics: Then the band got lazy and they turned the lights low
+lyrics: She said, "This ain't a dance, I'm only stretching my feet
+lyrics: And you happen to be standing where my feet and I meet"
+lyrics: Now I'm not saying it's forever, I'm not shopping for a ring
+lyrics: I'm just saying that she laughed at almost every other thing
+lyrics: And if Terrence ever asks me how I like where I sat
+lyrics: I'ma tell him, "Put me by the kitchen, I can live with that"
 [section outro]
 bars: 4

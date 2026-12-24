@@ -1,75 +1,73 @@
-# tomato season: est 3:03
+# tomato season: est 2:40
 id: s0408_tomato_season
 title: Tomato Season
 artist: a150_easy_mike_rollins
 year: 1991
 genre: hiphop
-mood: upbeat, wry
-energy: 3
-tod: day
+mood: tender, hopeful
+energy: 2
+tod: evening
 weather: hot
 season: summer
 phase: any
-themes: nature, small_town, humor
+themes: love, home, hope
 vocal: m
 source: library
-bpm: 94
-style: laid-back hip hop, jazzy samples, soft drum break, deep bass, relaxed male rap, 1991, boom-bap with a sunny loop, clean and playful, catchy sung hook
+bpm: 84
+style: 1991 mellow hip hop, mellow guitar loop, warm bass, soft brushed drum break, low relaxed male rap, sincere late summer feel, smooth sung hook
 seed: 40839
 form: intro verse hook verse2 hook verse3 hook outro
+# est 2:40
 
 [section intro]
 bars: 4
 [section verse]
-bars: 16
-lyrics: It's August in the city but the block is looking green
-lyrics: Vacant lot behind the church where I've been working clean
-lyrics: Mister Al brought the rakes and the bags of manure
-lyrics: and the neighborhood showed up like a soldier for the cure
-lyrics: Tomato cages made of coat hangers and wire
-lyrics: little kids with watering cans and a mission to inspire
-lyrics: I got beefsteaks, cherries, Romas by the row
-lyrics: and the whole community is watching how they grow
-lyrics: Miss Dolores brings the basil and she's cooking up the sauce
-lyrics: nobody on this street is acting like a boss
-lyrics: sweaty in the sunshine with a bandana on my head
-lyrics: a salt-and-pepper sandwich is the finest way to be fed
-lyrics: Weeds are in the corner but I'm pulling every one
-lyrics: little green bombs of flavor in the middle of the sun
-lyrics: and the same old lot that was a trash heap yesterday
-lyrics: Is the heart of the block, where all the kids play
-[section verse2 < verse]
-lyrics: Hornworm on the vine, fat and green and slow
-lyrics: Ricky found it, yelled, yo yo yo, look what we got
-lyrics: Put him in a jar like a monster at the zoo
-lyrics: He's the most famous bug on Fourth and Preston, too
-lyrics: Blossom end rot, yeah, you gotta water deep
-lyrics: Little tips from Mister Al are the secrets that we keep
-lyrics: One a day for the neighbors, that's the rule of the lot
-lyrics: And the stand on Saturday is selling what we've got
-lyrics: Seventy-five cents a pound, and a quarter for a smile
-lyrics: Lady with a stroller buys a bag and stays a while
-lyrics: Old man from the corner says it tastes like Tennessee
-lyrics: Says a tomato never lies, it's got honesty
-lyrics: Salt it on the sidewalk, bite it like an apple
-lyrics: Juice runs down your elbow, and the whole block's grinning
-lyrics: Kids line up with quarters, there's a line out to the street
-lyrics: Nothing beats a summer tomato, nothing beats the heat
-[section verse3]
-bars: 8
-lyrics: Frost is on the forecast and the vines are turning black
-lyrics: So we pick the green ones, wrap them, stack them in a sack
-lyrics: Mister Al says wait a week and they'll blush behind the door
-lyrics: next year we'll plant double, and then double it some more
-lyrics: One more for my mother and one more for the lot
-lyrics: wipe it on my shirt and take a bite, it's piping hot
-lyrics: I'm a gardener from the city, and I'm proud to say it plain
-lyrics: see you in the summer when it's tomato time again
+bars: 12
+lyrics: You left in May with your mama's good pan
+lyrics: Two suitcases, a lamp and the box for the fan
+lyrics: Said, "You love me like a habit, like a shoe by the door"
+lyrics: Said, "I'm tired of a thing you don't look at no more"
+lyrics: I was too proud to ask you what it took to make you stay
+lyrics: So I turned the ball game up while you were carrying away
+lyrics: But you left them green tomatoes in a tub on the stair
+lyrics: Little skinny plant leaning on a kitchen chair
+lyrics: First week I didn't touch it, that was your thing, not mine
+lyrics: Second week it looked pitiful, I gave it some twine
+lyrics: Third week I'm at the library in my work shoes and shirt
+lyrics: Asking some old lady what you're supposed to do with dirt
 [section hook]
-bars: 8
-lyrics: Tomato season, tomato season
-lyrics: red on the vine and there's no better reason
-lyrics: tomato season, tomato season
-lyrics: grow it with your neighbors and you'll never need a reason
+bars: 4
+lyrics: It's tomato season and I kept it alive
+lyrics: Been watering at seven, been home before five
+lyrics: Can't say it pretty, but I hope it's a reason
+lyrics: Come see what I been doing, it's tomato season
+[section verse2]
+bars: 12
+lyrics: Now a man can learn a lot from a thing that can't talk
+lyrics: It won't say it's thirsty, it just droops on a stalk
+lyrics: You can't feed it on your birthday and forget it till fall
+lyrics: Can't swear you're gonna get to it and never do at all
+lyrics: And I thought about the evenings that you stood by the sink
+lyrics: Saying, "Nothing," when I didn't even ask what you think
+lyrics: I thought about the dress that you wore just for me
+lyrics: And I told you that it's fine with my eyes on the TV
+lyrics: Fellas came by Friday with a deck and a case
+lyrics: Said, "You're free now, Mikey, put a smile on your face"
+lyrics: They caught me on the landing with a spoon full of feed
+lyrics: Talking sweet to a vegetable, yes, indeed
+[section verse3]
+bars: 12
+lyrics: The first one came in red on the tenth of July
+lyrics: Fat and split a little and as big as my pride
+lyrics: I could slice it up with salt and never tell you a word
+lyrics: I could let you hear I'm doing fine, whatever you heard
+lyrics: But I rode across the river with it wrapped in a sock
+lyrics: And I stood there like a schoolboy till you heard me knock
+lyrics: I said, "This belongs to you, I just been minding the thing"
+lyrics: You looked at it, then at me, and you still had on the ring
+lyrics: I said, "I ain't asking you to come home tonight
+lyrics: I'm just asking for one supper in that old lamplight"
+lyrics: You were quiet for a minute with your hand on the frame
+lyrics: Then you said, "I got the bacon," and you said my whole name
 [section outro]
 bars: 4

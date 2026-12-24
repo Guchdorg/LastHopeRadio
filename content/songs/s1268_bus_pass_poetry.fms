@@ -1,44 +1,75 @@
-# bus pass poetry: batch B04
+# the best man has a few words: est 2:47
 id: s1268_bus_pass_poetry
-title: Bus Pass Poetry
+title: The Best Man Has a Few Words
 artist: a209_kid_cumberland
 year: 1992
 genre: hiphop
-mood: wry, hopeful
-energy: 4
-tod: day
+mood: wry, defiant
+energy: 3
+tod: night
 weather: any
 season: any
 phase: any
-themes: home, humor, freedom
+themes: friends, love, humor
 vocal: m
 source: library
 bpm: 92
-style: early-90s hip hop, funky bass loop, hard snare, scratched samples, young male rap, clean boom-bap
+style: early-90s hip hop, funky bass loop, hard snare, scratched samples, young male rap with a Kentucky drawl, punchy boom bap, organ sample, sharp deadpan delivery
 seed: 72279
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:08
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:47
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Number nine bus at half past seven
-lyrics: Rolling down Broadway like it's heaven
-lyrics: Transfers in my pocket, notebook on my knee
-lyrics: Writing every rhyme that the city gave me
+bars: 12
+lyrics: Tap the glass with a fork, can I borrow your ear?
+lyrics: I'm the best man, they tell me, that's why I'm up here
+lyrics: I known Marcus since we both had a gap in our grin
+lyrics: He would ask for one bite, and the bone would go in
+lyrics: He had borrowed my jacket, he borrowed my comb
+lyrics: He borrowed my car and forgot to come home
+lyrics: Borrowed three hundred dollars for a tooth that was sore
+lyrics: Never did fix the tooth, but his stereo roared
+lyrics: So when Tasha said, "Kid, I been seein' a guy"
+lyrics: I said, "Treat him real good," with a tear in my eye
+lyrics: Then she told me his name, and I had to sit down
+lyrics: 'Cause he's wearin' my jacket all over this town
 [section chorus]
-bars: 8
-lyrics: Bus pass poetry, ride the line
-lyrics: Bus pass poetry, every sign
-lyrics: Bus pass poetry, stop to stop
-lyrics: Writing it down till I hit the top
+bars: 4
+lyrics: Raise your glass to the groom, he's a hell of a friend
+lyrics: Anything that you got, he'll be happy to tend
+lyrics: Keep an eye on your wallet, your ride and your date
+lyrics: Raise your glass to the groom, but don't set down your plate
 [section verse2 < verse]
-lyrics: Old lady's got her groceries stacked
-lyrics: Driver knows my name and he's got my back
-lyrics: Window fogged up with a Louisville sky
-lyrics: Every block's a verse as we roll by
+bars: 12
+lyrics: Now the bride looks a vision, I mean that for true
+lyrics: I should know, I was there when she picked out that hue
+lyrics: And her mama's still cryin', she's cryin' at me
+lyrics: Used to fix me a plate and she'd call me "Sweet Pea"
+lyrics: Now she's got her a son with a real business card
+lyrics: Sellin' waterbeds out on the boulevard
+lyrics: And I hear he's a natural, he lies on 'em well
+lyrics: He could lie on a mattress or lie to Michelle
+lyrics: Who's Michelle? Never mind, that was way before spring
+lyrics: Sit down, Marcus, I'm toastin', I'm doin' my thing
+lyrics: You said, "Say somethin' nice," and I'm gettin' to that
+lyrics: I been gettin' to it, partner, since you wore my hat
 [section solo]
-bars: 20
-[section outro]
 bars: 8
+[section verse3 < verse]
+bars: 12
+lyrics: All right, here it is, and I'll say it one time
+lyrics: She would wait by the phone while I polished a rhyme
+lyrics: I said "Saturday, baby," then booked me a show
+lyrics: I said "Next one for certain," and she let it go
+lyrics: When her daddy took sick, I was rockin' a crowd
+lyrics: It was nine drunk people, but the speakers were loud
+lyrics: And it's Marcus who drove her, in my car, it's true
+lyrics: But he sat in that hallway the whole night through
+lyrics: So I ain't been robbed, y'all, I left the door wide
+lyrics: And a man with no manners had sense to step inside
+lyrics: Be good to her, brother, I mean it, I do
+lyrics: Now about that three hundred, I'm talkin' to you
+[section outro]
+bars: 4

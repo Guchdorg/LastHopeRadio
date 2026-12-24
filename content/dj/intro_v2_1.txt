@@ -14,9 +14,9 @@ Satellite Summer, and it still sounds like July.
 
 @intro_s0003_02
 #: category=intro for_song=s0003_brick_by_brick
-There's a line in here about writing your future on a notebook.
-I keep a notebook now too. It's mostly about fuel.
-The Mason Street Crew, Brick by Brick.
+The Mason Street Crew, nineteen ninety-one.
+This is Put the Brick Down.
+I hope you have somebody who'll step in front of you.
 
 @intro_s0004_02
 #: category=intro for_song=s0004_kitchen_light_left_on
@@ -879,28 +879,33 @@ Hometown Hangover.
 
 @intro_s0172_02
 #: category=intro for_song=s0172_two_turntables_one_town
-A flatbed, a lemonade stand and a sound check. MC Quickstep and DJ Brass, eighty-eight.
-Two Turntables, One Town. Check one, two.
+Never date your partner's sister on the quiet.
+MC Quickstep and DJ Brass, eighty-eight,
+Why You Got My Sister's Keys?
 
 @intro_s0173_02
 #: category=intro for_song=s0173_mamas_recipe
-An index card, a thumbprint, flour like snow on the corner. Lady Ember, ninety-one.
-Mama's Recipe. Nobody left the table till the plate was clean.
+A pound cake card, and writing on the back.
+Lady Ember, ninety-one.
+Mama's Recipe. Read both sides.
 
 @intro_s0174_02
 #: category=intro for_song=s0174_sunday_slow
-Sleeping in a sunbeam, cereal at noon, and a crossword half done. Easy Mike Rollins, ninety.
-Sunday Slow.
+They sat him by the kitchen door at the wedding.
+Easy Mike Rollins, ninety.
+Singles Table.
 
 @intro_s0175_02
 #: category=intro for_song=s0175_block_party_rules
-Rule two says if you're hungry, you eat. The Mason Street Crew, ninety-two. Block Party Rules.
-Bring a folding chair, and a smile.
+The Mason Street Crew, ninety-two, Rules of the Loan.
+Big Doug owes me two batteries.
+I have not brought it up in front of ladies.
 
 @intro_s0176_02
 #: category=intro for_song=s0176_both_hands
-Cold floor, dark window, light the stove. Lady Ember wrote this at the end of her short run, nineteen ninety-two.
-Both Hands.
+He gets home at five. Her things have other plans.
+Lady Ember wrote this one, nineteen ninety-two.
+It's called Gone by Five.
 
 @intro_s0177_02
 #: category=intro for_song=s0177_evening_on_the_lake_road tod=evening
@@ -1159,8 +1164,9 @@ Hands That Worked All Week. Look at yours.
 
 @intro_s0228_02
 #: category=intro for_song=s0228_time_clock_hustle
-Bus pass in the pocket, vest and name tag, and thirty minutes for lunch. MC Quickstep and DJ Brass, nineteen ninety.
-Time Clock Hustle.
+A lake, a mayor and a very large fish.
+MC Quickstep and DJ Brass, nineteen ninety.
+According to Brass, it was a ferry.
 
 @intro_s0229_02
 #: category=intro for_song=s0229_granddaddys_pocketknife
@@ -1384,8 +1390,9 @@ Mama knelt and called every name.
 
 @intro_s0273_02
 #: category=intro for_song=s0273_little_cousins_first_verse
-Little Jerome is ten, with a notebook and a rhyme about his shoes. Easy Mike Rollins, ninety-one.
-Little Cousin's First Verse.
+He used to be a rambler with a toothbrush in his jacket.
+Now somebody puts two blocks of ice on him at one.
+Easy Mike Rollins, ninety-one. Your Cold Feet.
 
 @intro_s0274_02
 #: category=intro for_song=s0274_third_time_asking
@@ -1609,8 +1616,10 @@ A Cord of Three Strands.
 
 @intro_s0318_02
 #: category=intro for_song=s0318_ask_her_out_already
-He sees her at the bus stop every day at eight and has planned what to say for a week. Easy Mike Rollins, ninety-one.
-Ask Her Out Already.
+Silk shirt, a rose, and a booth in the corner.
+Then she starts in on her old boyfriend.
+Easy Mike Rollins, ninety-one.
+Tell Me More About Kevin.
 
 @intro_s0319_02
 #: category=intro for_song=s0319_truck_stop_pie

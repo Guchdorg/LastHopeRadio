@@ -1,59 +1,73 @@
 # block party rules: est 3:03
 id: s0175_block_party_rules
-title: Block Party Rules
+title: Rules of the Loan
 artist: a003_the_mason_street_crew
 year: 1992
 genre: hiphop
-mood: upbeat, hopeful
+mood: wry, upbeat
 energy: 4
 tod: day, evening
-weather: clear
-season: summer
+weather: any
+season: any
 phase: any
-themes: friends, small_town, home
+themes: friends, humor
 vocal: group
 source: library
 bpm: 94
-style: 1992 boom-bap hip hop, dusty drum breaks, warm funky bass, bright horn sample stab, group raps trading verses, shout-along crowd hook
+style: 1992 boom-bap hip hop, dusty drum breaks, warm funky bass, bright horn sample stab, group raps trading verses, shout-along hook
 seed: 17531
-form: intro verse hook verse2 hook break hook outro
+form: intro verse chorus verse2 chorus verse3 chorus outro
+# est 2:43
 
 [section intro]
-bars: 4
+bars: 8
 [section verse]
 bars: 12
-lyrics: Rule number one: bring something to share
-lyrics: potato salad, speakers, or a folding chair
-lyrics: rule number two: if you're hungry, you eat
-lyrics: rule number three: keep the music on the street
-lyrics: Fire hydrant sprinkler, kids in a line
-lyrics: grandma on the stoop says everything is fine
-lyrics: rule number four: if you're new, you're a friend
-lyrics: we don't do a stranger, we do a start with no end
-lyrics: Barbecue smoke and the bassline thump
-lyrics: uncle's on the grill with a grin and a pump
-lyrics: rule number five: if the beat is right
-lyrics: you can dance till the porch lights come on at night
-[section verse2 < verse]
-lyrics: Rule number six: we look out for each other
-lyrics: if you lose your keys, you can crash at my mother's
-lyrics: rule number seven: bring a smile, leave a frown
-lyrics: we got the whole block holding the whole town down
-lyrics: Double-dutch ropes and a boom-box wave
-lyrics: seven-year-old champion, ain't got a thing to save
-lyrics: rule number eight: don't forget your name
-lyrics: and remember every face when you walk back to your lane
-lyrics: Moon over the roof and the sparklers go high
-lyrics: somebody's got a story and it makes us cry
-lyrics: rule number nine: you can't fake the feeling
-lyrics: and the last rule's love, that's the one we're dealing
-[section hook]
-bars: 8
-lyrics: Block party rules, we run it tonight
-lyrics: block party rules, everybody's alright
-lyrics: bring your people, bring your heart
-lyrics: block party rules, that's the start
-[section break]
-bars: 16
-[section outro]
+lyrics: Rule number one: when he call you "my brother"
+lyrics: Hide your wallet in a sock and your checks in another
+lyrics: Rule number two: if he open with your mama
+lyrics: How she doing, how she been, here come the drama
+lyrics: I had a man named Curtis, we go back to the swings
+lyrics: Took a punch for me once, and he bring up such things
+lyrics: So when he hit me for a hundred on the second of June
+lyrics: Said his transmission died and he'd have it back soon
+lyrics: I peeled it off slow like the skin off my back
+lyrics: He said, "You want it in writing?" I said, "Curtis, relax"
+lyrics: That's rule number three, and I learned it with pain
+lyrics: Get the man's name on paper while he still know your name
+[section chorus]
 bars: 4
+lyrics: Never lend a friend what you can't stand to lose
+lyrics: Rent money, gas money, or your good shoes
+lyrics: He'll hug you on Friday, on Monday he's gone
+lyrics: Read it, repeat it, them's the rules of the loan
+[section verse2 < verse]
+bars: 12
+lyrics: Rule number four: watch the feet on the debtor
+lyrics: Ain't a man should owe you money and be dressing much better
+lyrics: I seen Curtis on Broadway in a cream linen suit
+lyrics: With a gold tooth, a date and a basket of fruit
+lyrics: Rule number five: never ask in front of ladies
+lyrics: He'll look wounded, like you just ran down his babies
+lyrics: "A hundred? In public? After all we been through?"
+lyrics: Now she's patting his shoulder and she's glaring at you
+lyrics: I apologized, fellas! I picked up the check!
+lyrics: Forty dollars for the lobster while he rubbed on his neck
+lyrics: Rule number six, you can paint it on the wall
+lyrics: The second loan is how you pay to never see the first at all
+[section verse3 < verse]
+bars: 12
+lyrics: Rule number seven, this is Marcus, sit down
+lyrics: I'm the one that drove you over when your car left town
+lyrics: You been preaching on Curtis like you're holding the scroll
+lyrics: But you owe me thirty-five from that night at the bowl
+lyrics: You got rules for the brother, got a sermon and chart
+lyrics: Never asked the man once what was tearing him apart
+lyrics: He was short on his lights with a baby on the way
+lyrics: He ain't tell you, 'cause you'd preach at him all day
+lyrics: So I asked him, and he told me, and I floated him two
+lyrics: No paper, no witness, no speeches from you
+lyrics: Rule eight: if you love him, give it, never say when
+lyrics: Rule nine don't count for me. Give my thirty-five, friend
+[section outro]
+bars: 8

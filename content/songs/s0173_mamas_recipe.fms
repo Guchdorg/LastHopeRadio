@@ -1,4 +1,4 @@
-# mama's recipe: est 3:05
+# mama's recipe: rewrite
 id: s0173_mamas_recipe
 title: Mama's Recipe
 artist: a149_lady_ember
@@ -10,50 +10,64 @@ tod: day, evening
 weather: any
 season: fall
 phase: any
-themes: family, home, memory
+themes: family, memory, hope
 vocal: f
 source: library
 bpm: 88
 style: 1991 smooth hip hop, mellow soulful sample loop, deep warm bass, crisp boom bap drums, confident female rap with clear flow, sung soulful hook
 seed: 17329
-form: intro verse hook verse2 hook break hook outro
+form: intro verse hook verse2 hook verse3 hook outro
+# est 2:44
 
 [section intro]
 bars: 4
 [section verse]
 bars: 12
-lyrics: Index card in her handwriting, stained with a thumb
-lyrics: flour on the corner like a snowfall drum
-lyrics: first line says a pinch, second says a cup
-lyrics: she never wrote the secret, said you'll figure it up
-lyrics: Kitchen at six with the radio on
-lyrics: gospel on the dial and the light of the dawn
-lyrics: I'd stand on a stool just to see in the bowl
-lyrics: she'd say stir with your heart, kid, and stir with your soul
-lyrics: Cornbread in the skillet, greens on the stove
-lyrics: all the aunties gathering like a chorus in the cove
-lyrics: no one left the table till the plates were clean
-lyrics: that's the only kind of church I ever really seen
-[section verse2 < verse]
-lyrics: Now I'm in my own place with a pot and a pan
-lyrics: trying to bring the taste back, doing what I can
-lyrics: it comes out close, but it's missing something small
-lyrics: then I hear her laugh, and I remember it all
-lyrics: The secret was the time that she took with me
-lyrics: not the butter, not the salt, not the sugar, you see
-lyrics: it's the hand on my shoulder and the song in the air
-lyrics: it's the way she said grace, and the love in the prayer
-lyrics: So I call up my cousin and I call up my friend
-lyrics: set a long wooden table with no start and no end
-lyrics: and I cook what she taught, and I pass down the plate
-lyrics: from the old to the young, it's never too late
+lyrics: We buried her Monday in the lavender suit
+lyrics: By Wednesday my aunties were counting the loot
+lyrics: Lorraine took the china, Bernice took the mink
+lyrics: They were scrapping on a stole that was rabbit, I think
+lyrics: I just wanted the tin with the cards for the cake
+lyrics: The pound cake that made every deacon awake
+lyrics: That cake got my uncle a job with the city
+lyrics: Got my cousin probation when the judge had no pity
+lyrics: And her card says "some butter," and "eggs till it's right"
+lyrics: Says "bake till you smell it," so I baked half the night
+lyrics: First one sank like a tire, second one could've killed
+lyrics: Third one stood for a minute, then it leaned and it spilled
 [section hook]
-bars: 8
-lyrics: Mama's recipe, stir it slow
-lyrics: Mama's recipe, let it grow
-lyrics: a little bit of love and a whole lot of time
-lyrics: Mama's recipe, the taste is mine
-[section break]
-bars: 12
-[section outro]
 bars: 4
+lyrics: It's Mama's recipe, turn the card around
+lyrics: A little bit of butter and you stand your ground
+lyrics: Beat it slow, bake it long, till it rises on its own
+lyrics: Mama's recipe for a woman of her own
+[section verse2]
+bars: 12
+lyrics: I was cussing that card with the flour in my hair
+lyrics: When I flipped it to fan out the smoke in the air
+lyrics: On the back in small pencil, the date, sixty-three
+lyrics: "Left Curtis this morning. Took the baby and me
+lyrics: Took the pan and the mixer, he can keep the TV
+lyrics: Got eleven dollars and a room over Lee's
+lyrics: Sold nine cakes to the barber, sold six to the church
+lyrics: Curtis came with his hat. I did not leave my perch"
+lyrics: And that baby was me, and I never knew that
+lyrics: I thought Daddy had wandered off, loose as a cat
+lyrics: All those Saturdays baking with her hip to the door
+lyrics: That was rent, that was shoes, that was never no more
+[section verse3]
+bars: 12
+lyrics: She was twenty-three, younger than I am today
+lyrics: With a child on her arm and no people to stay
+lyrics: And she never once told it, not mad, not for show
+lyrics: She just said, "Keep your own money," and beat the eggs slow
+lyrics: I been wearing a ring from a man who keeps score
+lyrics: Who says why am I working, what's the paycheck for
+lyrics: So I set the pan down and I read it again
+lyrics: Every line on the back in that little gray pen
+lyrics: Then I put me some butter, put eggs till it's right
+lyrics: And it rose like a Sunday, all golden and light
+lyrics: He can come for his ring, it's in the dish by the sink
+lyrics: I got cake orders Friday. I got twelve, Ma, I think
+[section outro]
+bars: 8

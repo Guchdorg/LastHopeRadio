@@ -1,58 +1,75 @@
+# stretch that record, brass: rewrite
 id: s0631_sweep_up_the_block
-title: Sweep Up the Block
+title: Stretch That Record, Brass
 artist: a148_mc_quickstep_and_dj_brass
 year: 1989
 genre: hiphop
-mood: upbeat, hopeful
+mood: tender, wry
 energy: 4
-tod: morning, day
-weather: clear
-season: spring
+tod: night
+weather: any
+season: any
 phase: any
-themes: rebuilding, small_town, friends
+themes: love, friends, humor
 vocal: duet
-source: library
-bpm: 100
+bpm: 92
 seed: 60007
-style: old-school hip hop, scratched turntables, snappy drum machine, two trading rappers, party energy, late 80s, clean and cheerful
-form: intro verse chorus verse2 chorus bridge verse3 chorus outro
-# est 3:02
+source: library
+style: old-school hip hop, slow smooth groove, soft drum machine, warm funky bass, mellow sample, smooth rapper pleading with his DJ, sung hook, late 80s
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:46
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
 bars: 12
-lyrics: Winter left the street
-lyrics: in a mess of grit and glass
-lyrics: Brooms and buckets coming out
-lyrics: the neighbors on the grass
-lyrics: Mrs. Perkins on the porch
-lyrics: is running the whole show
-lyrics: Says a clean block's a happy block
-lyrics: so go, go, go
+lyrics: Brass, lean in close, I've got a favor to ask
+lyrics: There's a woman by the coat check and I'm losing my mask
+lyrics: I've talked to stadiums. (You've talked to a gym.)
+lyrics: I've talked to stadiums, now I'm out on a limb
+lyrics: She's in a green dress and she's holding her shoes
+lyrics: She's been on her feet and she's got nothing to lose
+lyrics: She's looking at her watch and she's looking for her ride
+lyrics: I've got one song left to get myself to her side
+lyrics: So put on something slow with a saxophone in
+lyrics: Something long, something low, where a man can begin
+lyrics: No scratching, no flipping, no messing with the pace
+lyrics: Just give me six minutes and a look at her face
 [section chorus]
+bars: 4
+lyrics: Stretch that record, Brass, make it last, make it last
+lyrics: I'm a slow-talking man and the night's going fast
+lyrics: When it gets to the end, put it back where it passed
+lyrics: Stretch that record, Brass, make it last
+[section verse2]
+bars: 12
+lyrics: So I walk like I'm cool and I trip on a chair
+lyrics: I say, "Is this seat taken?" She says, "Only by air"
+lyrics: I say, "What's your sign?" She says, "Exit" and points
+lyrics: I can feel all the oil going out of my joints
+lyrics: I'm the man with a thousand lines, I'm down to none
+lyrics: I said, "Your feet look tired." Yeah, I said that one
+lyrics: But she laughed, and she set both her shoes on the seat
+lyrics: Said, "That's the first true thing that I've heard all week"
+lyrics: "I've been typing for a lawyer till my fingers are numb
+lyrics: And I only came out 'cause my sister said come"
+lyrics: So we swayed in our socks by the fire door light
+lyrics: And she smelled like vanilla and a very long night
+[section solo]
 bars: 8
-lyrics: Sweep up the block, sweep up the block
-lyrics: Spring is here and we're running the clock
-lyrics: Sweep up the block, sweep up the block
-lyrics: Everybody out, we're taking back the walk
-[section verse2 < verse]
-lyrics: I got the hose, my brother's got the rake
-lyrics: Little kids painting stripes
-lyrics: for the games they make
-lyrics: Somebody's radio is playing on the stoop
-lyrics: Dust turns to music, we're a working troop
-[section bridge]
-bars: 8
-lyrics: Scratch it, scratch it, back and forth
-lyrics: Sweep from the south to the north
-[section verse3 < verse]
-lyrics: By the time it's evening
-lyrics: and the lamps come on
-lyrics: The sidewalk's shining like the dawn
-lyrics: We sit down on the steps
-lyrics: with a pitcher of tea
-lyrics: Nothing in this world is as sweet
-lyrics: as a street that's free
+[section verse3]
+bars: 12
+lyrics: Here's the end of the record, here's the hiss and the click
+lyrics: And her sister's got her keys and she's saying, "Be quick"
+lyrics: I look up at the booth with the pain in my eyes
+lyrics: And that beautiful fool pulls a sweet surprise
+lyrics: He's got two of the same one, he's catching the start
+lyrics: Back and forth, back and forth, he's a surgeon, it's art
+lyrics: Eighteen minutes of saxophone, same eight bars
+lyrics: While the bouncer is yelling and they're moving their cars
+lyrics: I got her name, it's Denise, I got seven digits down
+lyrics: On the back of her ticket from the cleaners in town
+lyrics: Brass, I owe you a steak and a twenty in cash
+lyrics: (Make it forty.) Don't push it. Just make that thing last
 [section outro]
-bars: 8
+bars: 4

@@ -1,49 +1,73 @@
-# cold mornings, warm kitchen: batch Q
+# one drawer: rewrite
 id: s0574_cold_mornings_warm_kitchen
-title: Cold Mornings, Warm Kitchen
+title: One Drawer
 artist: a149_lady_ember
 year: 1992
 genre: hiphop
-mood: tender, hopeful
-energy: 2
+mood: wry, upbeat
+energy: 3
 tod: morning
 weather: cold
 season: winter
 phase: any
-themes: home, family, memory
+themes: love, humor, home
 vocal: f
-bpm: 88
+bpm: 90
 seed: 44047
 source: library
-style: smooth hip hop, mellow samples, deep bass, crisp drums, confident female rap, clean lyrics, warm and reflective, early 90s
-form: intro verse chorus verse2 chorus verse3 chorus outro
-# est 2:54
+style: smooth hip hop, mellow electric piano sample, deep bass, crisp drums, confident female rap, sly and warm, catchy chanted hook, early 90s
+form: intro verse hook verse2 hook verse3 hook outro
+# est 2:40
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
-bars: 8
-lyrics: Window's got a frost like lace
-lyrics: Grandma's at the stove, she's got that look on her face
-lyrics: Biscuits in the oven, bacon in the pan
-lyrics: Radio is humming, it's the morning plan
-[section chorus]
-bars: 8
-lyrics: Cold mornings, warm kitchen
-lyrics: Everything I need is right here in it
-lyrics: Cold mornings, warm kitchen
-lyrics: Love is the thing that she's been giving
+bars: 12
+lyrics: Seven in the morning and the heater's on strike
+lyrics: There's a long-legged man in the bed that I like
+lyrics: He's got shoulders for days and a voice like a cello
+lyrics: He can cook him an egg without breaking the yellow
+lyrics: But I counted two toothbrushes up by my sink
+lyrics: One was mine, one was bold, and it gave me a wink
+lyrics: There's a boot by the radiator, boot by the door
+lyrics: There's a sock with ambitions all over my floor
+lyrics: Now his mail's on my table with my name on the light
+lyrics: He said, "Baby, it's freezing, let me stay one more night"
+lyrics: That was back before Christmas, and the calendar shows
+lyrics: I been sharing my closet with a stranger's clothes
+[section hook]
+bars: 4
+lyrics: You get one drawer, one drawer, don't ask me for more
+lyrics: One drawer, baby, and your boots by the door
+lyrics: You can stay till the coffee, you can't stay till the spring
+lyrics: One drawer, one drawer, and you're lucky, sweet thing
 [section verse2]
-bars: 8
-lyrics: Ice on the pump and the dog by the door
-lyrics: Little cousins fighting on the cracked linoleum floor
-lyrics: Granddaddy's reading from the paper, slow
-lyrics: Says the winter's coming and the cold winds blow
+bars: 12
+lyrics: So I sat him down gentle with his coffee and toast
+lyrics: I said, "Darling, I like you, I might like you the most
+lyrics: But I paid for this quiet with a double-shift year
+lyrics: And I didn't buy a sofa so your cousin sleeps here
+lyrics: You can have you a Friday, you can have you a kiss
+lyrics: You can warm up my feet, I'm not giving up this
+lyrics: You can borrow my sugar, you can't borrow my key
+lyrics: This apartment's a country and the president's me"
+lyrics: He said, "Every good woman wants a man around"
+lyrics: I said, "Around is a circle, baby, circle the town"
+lyrics: He got quiet and he looked at me over the cup
+lyrics: Said, "So what do I get?" and I opened it up
 [section verse3]
-bars: 8
-lyrics: I don't need much, I just need this
-lyrics: The steam and the laughter and a morning kiss
-lyrics: Take me back to the kitchen where I'm known
-lyrics: Cold mornings, I'm home
+bars: 12
+lyrics: It's the bottom on the left, and it sticks when it rains
+lyrics: It'll hold you three shirts and your razor and chains
+lyrics: No bowling ball, no trophy, no picture of Mom
+lyrics: And the day that you fill it is the day that you're gone
+lyrics: Well, he folded so careful, like he's making a bed
+lyrics: Then he kissed me so slow I went back there instead
+lyrics: And I'll tell you a secret that he don't need to know
+lyrics: When he left for his shift in the ice and the snow
+lyrics: I pulled open that drawer like a fool in a play
+lyrics: And I smelled that man's sweater for half of the day
+lyrics: I ain't changing the rule, and I ain't giving him two
+lyrics: But I might buy a dresser. Don't you tell him I knew
 [section outro]
 bars: 8

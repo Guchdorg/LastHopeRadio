@@ -1,54 +1,75 @@
-# ask her out already: est 2:53
+# tell me more about kevin: est 2:43
 id: s0318_ask_her_out_already
-title: Ask Her Out Already
+title: Tell Me More About Kevin
 artist: a150_easy_mike_rollins
 year: 1991
 genre: hiphop
-mood: upbeat, wry
+mood: wry, upbeat
 energy: 3
-tod: day
+tod: evening, night
 weather: any
 season: any
 phase: any
-themes: love, humor, friends
+themes: love, humor, night
 vocal: m
 source: library
 bpm: 94
-style: laid-back hip hop, jazzy samples, soft drum break, deep bass, relaxed male rap, early 1990s hip hop, dusty drum break, funky bass sample, scratching, horn stab, laid-back clean male rap with storytelling, boom bap, no profanity
+style: early 90s hip hop, laid-back jazzy piano loop, dusty drum break, deep bass, relaxed male rap, wry storytelling, clear diction, sly sung hook
 seed: 11877
-form: intro verse chorus verse2 chorus verse3 chorus outro
+form: intro verse hook verse2 hook solo verse3 hook outro
+# est 2:43
 
-[section verse]
-bars: 12
-lyrics: Yo, I see her at the bus stop every day at eight
-lyrics: Got a smile that says she's wise and she don't wait
-lyrics: I've been planning what to say for about a week
-lyrics: But when she says hello, I can't even speak
-lyrics: My boy says man, you're stuck, so what's the deal
-lyrics: She's not a mystery, she's a girl, and she's real
-[section chorus]
-bars: 8
-lyrics: Ask her out already, ask her out
-lyrics: What you waiting for, what's it all about
-lyrics: Ask her out already, don't be shy
-lyrics: Worst she says is no, and you'll wave goodbye
-[section verse2 < verse]
-lyrics: So I walked up Tuesday with my heart in my throat
-lyrics: Said I like your jacket, and I like your coat
-lyrics: She laughed and said you're sweet, but you took your time
-lyrics: Then she said yes, and the sun said it's time
-lyrics: Now we're walking to the diner with a plan for two
-lyrics: And my boy's across the street like I told you, I knew
-[section verse3 < verse]
-lyrics: So if you're at the stop with a speech in your head
-lyrics: Just say hey, just say hi, that's all that's said
-lyrics: Don't wait for the perfect line or the perfect day
-lyrics: Walk on up, and let the rest go your way
-lyrics: Cause the girl might be waiting just as scared as you
-lyrics: And the bus is coming, and you've got something to do
-[section solo]
-bars: None
 [section intro]
 bars: 4
+[section verse]
+bars: 12
+lyrics: Had a silk shirt on and a splash of my best
+lyrics: Had a reservation, had a rose against my chest
+lyrics: Booth in the corner where the candle burns low
+lyrics: Figured I'd be charming, take it easy, take it slow
+lyrics: She sat down pretty and she looked me in the eye
+lyrics: Said, "Kevin loved this place," and she let out a sigh
+lyrics: I said, "That's nice, now what you drinking tonight?"
+lyrics: She said, "Kevin drank bourbon," and she ordered it right
+lyrics: By the bread I knew his birthday and his mama's name
+lyrics: By the soup I knew his jump shot and which knee was lame
+lyrics: I came to be the headline, the main man, the star
+lyrics: I'm the opening act for a man who sells cars
+[section hook]
+bars: 4
+lyrics: Tell me more about Kevin, what a guy, what a man
+lyrics: Did he cut up your chicken, did he hold your hand?
+lyrics: I'm paying for the dinner, he's the one you brought along
+lyrics: Tell me more about Kevin, we got all night long
+[section verse2]
+bars: 12
+lyrics: Now a proud man leaves, but I had ordered the steak
+lyrics: And I don't walk out on a plate for heartbreak's sake
+lyrics: So I chewed and I nodded like a doctor in a chair
+lyrics: Said, "How'd that make you feel?" with a serious air
+lyrics: She said he never listened, I said, "Mm, go on"
+lyrics: She said he hogged the covers and he snored until dawn
+lyrics: She said he called his mama every night around ten
+lyrics: I put my fork down slow, 'cause I call mine then
+lyrics: She said he kept his sneakers in the box they came in
+lyrics: I slid my feet back under with a sorry little grin
+lyrics: The more that she despised him, the more I understood
+lyrics: This Kevin was a brother, and he sounded pretty good
+[section solo]
+bars: 8
+[section verse3]
+bars: 12
+lyrics: Dessert hit the table and she finally drew breath
+lyrics: Said, "You're easy to talk to," and it tickled me to death
+lyrics: I hadn't said a sentence that was longer than three
+lyrics: But a quiet man's a genius when the check is on me
+lyrics: She said, "Call me Friday," and she wrote it on my hand
+lyrics: But my Friday got taken by a better kind of plan
+lyrics: 'Cause the waiter slid a napkin with a number and a name
+lyrics: Some fella at the bar who'd been listening to the game
+lyrics: It said, "Bet you got the history, I'm sorry for your loss
+lyrics: I'm Kevin. She did this to a Greg and a Ross"
+lyrics: So I took him for a nightcap, now we bowl on Friday nights
+lyrics: And we never bring her up, except to say he was right
 [section outro]
 bars: 4

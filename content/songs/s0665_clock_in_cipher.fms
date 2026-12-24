@@ -1,62 +1,73 @@
 # clock-in cipher: batch T
 id: s0665_clock_in_cipher
-title: Clock-In Cipher
+title: Says Who?
 artist: a003_the_mason_street_crew
 year: 1990
 genre: hiphop
-mood: defiant, upbeat
+mood: upbeat, wry
 energy: 4
-tod: day, morning
+tod: day, evening
 weather: any
 season: any
 phase: any
-themes: work, small_town
+themes: friends, humor
 vocal: group
 bpm: 92
 seed: 70011
 source: library
-style: boom-bap hip hop, dusty drum breaks, warm bass, confident group raps trading verses, 1990 production, head-nod groove, clean
-form: intro verse hook verse2 hook verse3 hook outro
-# est 3:18
+style: boom-bap hip hop, dusty drum breaks, fat bass, funk guitar chop, boastful group raps trading verses, call and response hook, 1990 production
+form: intro verse chorus verse2 chorus verse3 chorus outro
+# est 2:46
 
 [section intro]
-bars: 2
-[section verse]
-bars: 16
-lyrics: Alarm at five-ten and the kettle's on the stove
-lyrics: Union card in my pocket and my boots by the door
-lyrics: Bus stop on Mason with the steam off the grates
-lyrics: Six-fifteen sharp, 'cause the foreman hates late
-lyrics: Punch the clock, punch the clock, hear the metal sing
-lyrics: Every man on the line is a piece of the thing
-lyrics: We don't ask for much, just a fair day's pay
-lyrics: And a Friday night to turn the whole week away
-[section hook]
 bars: 8
-lyrics: Clock in, clock in, we get the work done
-lyrics: Clock out, clock out, we go find the fun
-lyrics: Clock in, clock in, the whole crew rolls
-lyrics: Every shift's a verse and the paycheck's the goal
-[section verse2]
-bars: 16
-lyrics: Lunch bell rings and the bench is where we meet
-lyrics: Baloney on white and a story to repeat
-lyrics: Old Mr. Ames got a rhyme for every part
-lyrics: He's been on the line since before I could start
-lyrics: Hands got calluses, minds stay quick
-lyrics: Every rack and every bin got a rhythm and a trick
-lyrics: Forty minutes later, back to the floor
-lyrics: Sparks on the ceiling, hear the big press roar
-[section verse3]
-bars: 16
-lyrics: Whistle at three-thirty and the doors swing wide
-lyrics: Tired and proud, we spill outside
-lyrics: Down to the corner for a soda and a song
-lyrics: Boom-bap rolling from the speaker all night long
-lyrics: Nobody famous, but we know our name
-lyrics: We built what you ride in, we're the reason it came
-lyrics: See you tomorrow, five-ten, same crew
-lyrics: Clock in, clock in, we'll get it through
+[section verse]
+bars: 12
+lyrics: I'm the Duke of the West End, I'm the cream in the cup
+lyrics: When I walk in the bank, well, the president stand up
+lyrics: I got silk on my back and I got gators on my feet
+lyrics: I got a waterbed so big that it got its own fleet
+lyrics: (Hold up, Duke, them is vinyl, and they peeling at the toe
+lyrics: And that silk is your auntie's, we was there, so we know
+lyrics: And the president stood 'cause you was bouncing a check
+lyrics: And your waterbed's a floatie with a duck head and neck)
+lyrics: See, that's envy talking, that's a man with no taste
+lyrics: That's a man who got a belt going twice round his waist
+lyrics: I'm so fine that the mirror asked me, "Please, take a break"
+lyrics: (That's your mama's mirror, and it cracked for your sake)
+[section chorus]
+bars: 4
+lyrics: I'm the smoothest in the city. Says who? Says who?
+lyrics: I got women by the dozen. Name two! Name two!
+lyrics: I got money like the mayor. Then pay what you due
+lyrics: Every man a living legend till his boys come through
+[section verse2 < verse]
+bars: 12
+lyrics: Now move, little Duke, let a grown man speak
+lyrics: I'm Professor Long Money, I make ladies go weak
+lyrics: I speak French, I speak Spanish, I speak Butterscotch Tongue
+lyrics: I was teaching slow dancing to the old when I was young
+lyrics: (Say something French, then.) Croissant. (Is that all?)
+lyrics: Croissant, mon-sewer, and a croissant for y'all
+lyrics: I got a house up in the Highlands with a fountain and a swan
+lyrics: (You house-sit for a dentist, and the swan's on the lawn
+lyrics: It's plastic, Professor, and it's missing a beak
+lyrics: And you got to feed his hamster twice a day, all week)
+lyrics: Well, the hamster respect me, and the hamster got class
+lyrics: (The hamster bit you Monday, and you cried in the grass)
+[section verse3 < verse]
+bars: 12
+lyrics: Y'all children, sit down, it's the Reverend of Cool
+lyrics: I was born in sunglasses, I wore a cape to school
+lyrics: I once kissed a beauty queen for forty-five days
+lyrics: (It was forty-five seconds, and she kissed you both ways
+lyrics: She was doing it on a dare and she was paid in advance)
+lyrics: And I still say she liked it. Did you see how she glanced?
+lyrics: (Man, we love you, but you lying.) Man, I love you too
+lyrics: Who gon' tell me that I'm pretty if I leave it up to you?
+lyrics: (You ain't pretty.) See? (You ain't rich.) I know
+lyrics: (You still owe me for them tacos.) That was ages ago!
+lyrics: But if a stranger try to say it, any one of these things
+lyrics: (Then we swear it on our mothers that the man got wings!)
 [section outro]
-bars: 2
-lyrics: Clock in, clock out, Mason Street
+bars: 8

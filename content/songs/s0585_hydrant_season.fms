@@ -1,49 +1,73 @@
-# hydrant season: batch R
+# is there a mister: rewrite
 id: s0585_hydrant_season
-title: Hydrant Season
+title: Is There a Mister
 artist: a149_lady_ember
 year: 1991
 genre: hiphop
-mood: upbeat, wry
+mood: defiant, wry
 energy: 3
 tod: day
-weather: hot
-season: summer
+weather: any
+season: any
 phase: any
-themes: friends, small_town
+themes: work, home, hope
 vocal: f
 bpm: 92
 seed: 55306
 source: library
-style: smooth boom-bap hip hop, mellow samples, deep bass, crisp drums, confident female rap, late 80s early 90s production, summer block party feel
-form: intro verse chorus verse2 chorus verse3 chorus outro
-# est 2:57
+style: boom-bap hip hop, late 80s early 90s production, soulful organ loop, deep bass, hard crisp drums, confident female rap, dry wit, chanted hook
+form: intro verse hook verse2 hook verse3 hook outro
+# est 2:37
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Ninety-five degrees and the asphalt's soft
-lyrics: Super in the stairwell with a wrench for the cap
-lyrics: Kids on the curb with their sneakers kicked off
-lyrics: Wait for the water like a drum roll, snap
-[section chorus]
 bars: 12
-lyrics: Hydrant season, open it wide
-lyrics: Hydrant season, the whole block's outside
-lyrics: Hydrant season, jump in the spray
-lyrics: Hydrant season, it's a cool kind of day
-[section verse2]
-bars: 8
-lyrics: Mrs. Bell on her stoop with a paper fan
-lyrics: Granddad's got a radio on the windowsill
-lyrics: Little cousin Dee in a soaking-wet cap
-lyrics: Even the mailman says take your time, take your fill
-[section verse3]
-bars: 8
-lyrics: Streetlights hum and the water runs thin
-lyrics: Moms call names from the third-floor rail
-lyrics: Sun goes down, but nobody's going in
-lyrics: Puddles on the sidewalk like a silver trail
-[section outro]
+lyrics: Eight years of bag lunches and patching my hose
+lyrics: Eight tax seasons squinting at other folks' woes
+lyrics: Got a coffee can, passbook, a bond and a plan
+lyrics: For a two-bedroom brick with a porch and a fan
+lyrics: So I put on the navy, the one that means war
+lyrics: And I walked in the bank and they buzzed the back door
+lyrics: Mister Harlan had a candy dish, a fern and a grin
+lyrics: And a little gold pen that he clicked me on in
+lyrics: I showed him my stubs and I showed him my stack
+lyrics: He was nodding and clicking and leaning way back
+lyrics: Then he looked past my shoulder, out into the hall
+lyrics: Said, "And when will your husband be giving a call?"
+[section hook]
 bars: 4
+lyrics: Is there a mister? No, sir, there's a miss
+lyrics: Is there a mister? Put your pen down on this
+lyrics: I got money, I got papers, I got eight years, mister
+lyrics: Is there a mister? Say it one more time, mister
+[section verse2]
+bars: 12
+lyrics: I said, "Which one you mean, sir? I fired that goon
+lyrics: I had one on approval. I returned him in June"
+lyrics: He said, "Maybe your father could sign on the line"
+lyrics: My daddy owes money to a cousin of mine
+lyrics: "Any brother? An uncle? A gentleman friend?"
+lyrics: I got a gentleman Saturdays, he's good to the end
+lyrics: But he can't keep a checkbook, he can't keep a shoe
+lyrics: If he's holding my mortgage, then what do I do?
+lyrics: Harlan said, "It's just policy, nothing unkind
+lyrics: A young lady might marry and might change her mind"
+lyrics: I said, "Harlan, I might, I might dye my hair green
+lyrics: But I never been late, and your books ain't that clean"
+[section verse3]
+bars: 12
+lyrics: See, I knew about Harlan, I do people's returns
+lyrics: I know who's got a condo and whose money burns
+lyrics: I said nothing about it, I'm a professional, see
+lyrics: I just asked how his wife was, and smiled. Let him be
+lyrics: Then I said, "There's a law and I got me a copy
+lyrics: I can read it to you, or a judge can, Poppy"
+lyrics: Well, he clicked and he clicked till the spring flew away
+lyrics: And he found I'm a very fine risk, by the way
+lyrics: Now I'm out on my porch with my feet in the air
+lyrics: There's one name on the deed and it's mine sitting there
+lyrics: My gentleman knocked with a rose and a tune
+lyrics: I said, "Wipe your feet, baby, and be gone by noon"
+[section outro]
+bars: 8

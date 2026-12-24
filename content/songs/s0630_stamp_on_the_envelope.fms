@@ -1,49 +1,72 @@
 id: s0630_stamp_on_the_envelope
-title: Stamp on the Envelope
+title: Somebody Told Yvette
 artist: a003_the_mason_street_crew
 year: 1990
 genre: hiphop
-mood: upbeat, hopeful
+mood: upbeat, wry
 energy: 4
-tod: day
+tod: evening, night
 weather: any
 season: spring
 phase: any
-themes: friends, love, hope
+themes: friends, humor, night
 vocal: group
 source: library
 bpm: 98
 seed: 60006
-style: boom-bap hip hop, dusty drum breaks, warm bass, confident group raps trading verses, late 80s production, friendly and bouncy
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:06
+style: boom-bap hip hop, dusty drum breaks, bouncy warm bass, horn sample, group raps trading verses, late 80s production, comic shouted hook
+form: intro verse chorus verse2 chorus verse3 chorus outro
+# est 2:36
 
 [section intro]
-bars: 12
+bars: 8
 [section verse]
 bars: 12
-lyrics: Walked to the box with a letter in my hand
-lyrics: Three pages front and back
-lyrics: tried to make it grand
-lyrics: Said I'm sorry for the quiet
-lyrics: said I missed the crew
-lyrics: Licked the stamp and prayed
-lyrics: that it would get to you
+lyrics: Friday was the last night that Mike was a free man
+lyrics: So we borrowed him a jacket and we borrowed a van
+lyrics: Took an oath in the lot with our hands on his hat
+lyrics: What goes down on River Road stays just like that
+lyrics: Then it went, oh, it went, it went down like a stone
+lyrics: Mike sang to a waitress on the club microphone
+lyrics: Lost his shoe at the Flamingo, kept the other for luck
+lyrics: Took a nap on a sack in a vegetable truck
+lyrics: Saturday at breakfast I was nursing my head
+lyrics: Phone rang, it's Yvette, and you should hear what she said
+lyrics: "Tell your boy that the waitress's name is Lorraine
+lyrics: And she got his left shoe, and she's asking again"
 [section chorus]
-bars: 8
-lyrics: Stamp on the envelope, hope on the line
-lyrics: Words on a page crossing town in time
-lyrics: Stamp on the envelope, hope on the line
-lyrics: Open up the mailbox, let the sunshine shine
+bars: 4
+lyrics: Somebody told Yvette, and it wasn't me
+lyrics: We swore on the hat, on the grave, on the tree
+lyrics: She know the time, the place, and the price of the set
+lyrics: One of y'all got a big mouth, somebody told Yvette
 [section verse2 < verse]
-lyrics: Three days later, you know the mailman came
-lyrics: Blue paper, my name
-lyrics: the handwriting the same
-lyrics: Said I'm sorry too, come around Sunday
-lyrics: We'll fix up the stoop like a brand new day
-[section bridge]
-bars: 8
-lyrics: Mail it, mail it, don't you wait
-lyrics: Better early than too late
-[section outro]
 bars: 12
+lyrics: So we met at the barber's like a court was in town
+lyrics: I said, "Marcus, you a talker, sit your narrow self down"
+lyrics: Marcus said, "I was home, I was sleeping like a child"
+lyrics: Tee said, "You was on a table doing something kinda wild"
+lyrics: Marcus pointed at Tee, "Well, your woman do hair
+lyrics: And she do Yvette's hair every Saturday, there"
+lyrics: Tee said, "Man, my woman think I was at a wake
+lyrics: I had to make up a dead man and describe me the cake"
+lyrics: Then they all looked at me with my innocent face
+lyrics: 'Cause I gave Yvette a ring in a little blue case
+lyrics: That was twelve years back, and she threw back my ring
+lyrics: It came out a gumball machine, it don't mean a thing!
+[section verse3 < verse]
+bars: 12
+lyrics: Sunday come the wedding, we in line at the door
+lyrics: Got a split lip, a limp, and we don't speak no more
+lyrics: I whispered to the bride while I was kissing her cheek
+lyrics: "Tell me who it was, I ain't slept in a week"
+lyrics: She said, "Baby, he called me at a quarter to three
+lyrics: From a pay phone, collect, and he was crying to me
+lyrics: Said he lost him a shoe, said he sang to a girl
+lyrics: Said he only did it 'cause I'm the best in the world
+lyrics: Then he begged, don't let him know he told, and so I won't"
+lyrics: And she winked, said, "Now you got it, and now you don't"
+lyrics: So Mike's up there grinning in his rented tuxedo
+lyrics: Bragging how he got some brothers who can keep it on the low
+[section outro]
+bars: 8

@@ -1,57 +1,73 @@
+# i'll do the asking: rewrite
 id: s0629_ribbon_in_her_hair_beat_in_my_chest
-title: Ribbon in Her Hair, Beat in My Chest
+title: I'll Do the Asking
 artist: a149_lady_ember
 year: 1991
 genre: hiphop
-mood: tender, upbeat
+mood: upbeat, tender
 energy: 3
 tod: evening
 weather: any
 season: spring
 phase: any
-themes: love, friends
+themes: love, humor
 vocal: f
 source: library
-bpm: 92
+bpm: 90
 seed: 60005
-style: smooth hip hop, mellow jazzy samples, deep bass, crisp drums, confident female rap with sung hook, early 90s, clean and romantic
-form: intro verse chorus verse2 chorus bridge verse3 chorus outro
-# est 2:57
+style: smooth hip hop, mellow jazzy guitar sample, deep bass, crisp drums, confident sultry female rap with sung hook, early 90s, flirtatious
+form: intro verse hook verse2 hook verse3 hook outro
+# est 2:40
 
 [section intro]
 bars: 4
 [section verse]
 bars: 12
-lyrics: Prom night, gym lights
-lyrics: crepe paper in the air
-lyrics: Borrowed shoes pinching but I'm
-lyrics: walking like I don't care
-lyrics: He's by the punch bowl, tie a little crooked
-lyrics: Looking at me like the DJ booked it
-[section chorus]
-bars: 8
-lyrics: Ribbon in her hair, beat in my chest
-lyrics: Slow song coming up, let me do my best
-lyrics: Ribbon in her hair, beat in my chest
-lyrics: Spring night, last dance
-lyrics: nothing else to guess
-[section verse2 < verse]
-lyrics: Corsage on my wrist from his mama's garden
-lyrics: Said he picked it himself
-lyrics: I said I beg your pardon
-lyrics: Hand on my back like he's carrying glass
-lyrics: Two steps left and we're
-lyrics: letting the song pass
-[section bridge]
-bars: 8
-lyrics: Spin me slow, spin me slow
-lyrics: Where we go, we don't know
-[section verse3 < verse]
-lyrics: Parking lot after, cars are warm with talk
-lyrics: Crickets in the ditch
-lyrics: and the whole town on a walk
-lyrics: Tomorrow it's Monday, but tonight it's ours
-lyrics: Pinned a little ribbon
-lyrics: and the night has flowers
-[section outro]
+lyrics: At my cousin's third wedding in a hall by the lake
+lyrics: I was seated by the kitchen with a fork and some cake
+lyrics: All the single girls lined up to jump for the flowers
+lyrics: I been grown too long to go jumping for hours
+lyrics: Then I spotted this brother in a charcoal suit
+lyrics: Fixing Grandmama's chair, and the man was cute
+lyrics: Not the loud kind of fine with the shirt open wide
+lyrics: He was quiet, with his glasses, and a pencil inside
+lyrics: My auntie said, "Sit, let him come to you, child
+lyrics: A lady looks bored and she looks it with style"
+lyrics: Auntie, you been looking bored since they paved Cascade Lane
+lyrics: I got lipstick, two legs, and some wedding champagne
+[section hook]
 bars: 4
+lyrics: I'll do the asking, you can do the blushing
+lyrics: Take your time, baby, ain't nobody rushing
+lyrics: If I like what I see, I'm not waiting on fate
+lyrics: I'll do the asking, just don't you be late
+[section verse2]
+bars: 12
+lyrics: I said, "Evening. You're handsome. Is anyone claiming?"
+lyrics: He dropped a whole screwdriver, started explaining
+lyrics: Said he teaches geometry, ninth grade and ten
+lyrics: And he hasn't been flirted with since I don't know when
+lyrics: I said, "Good, then you're rested. Now here's what I see
+lyrics: There's a slow song in two, and you're having it with me
+lyrics: After that there's a diner that's open till three
+lyrics: You can order you something and argue with me"
+lyrics: He said, "Aren't I supposed to be the one with the line?"
+lyrics: I said, "You had all night, and you been sweet-talking pine
+lyrics: You can lead on the floor if you're able to lead
+lyrics: But I'm choosing the man, 'cause I know what I need"
+[section verse3]
+bars: 12
+lyrics: Well, he danced like a ruler, all angles and straight
+lyrics: Counting one, two, three under his breath, and I'd wait
+lyrics: Then his hand found my back and it quit being math
+lyrics: And I felt it go warm like the steam off a bath
+lyrics: In the booth over pancakes he told me the rest
+lyrics: How he came as a favor to a groom he detests
+lyrics: How he stood by that chair so he'd look occupied
+lyrics: Praying somebody'd see him. I said, "Somebody tried"
+lyrics: When he walked to my door, he just stood on the mat
+lyrics: So I said, "You may kiss me," he said, "May I do that?"
+lyrics: Lord, a man who will ask is a rare thing to find
+lyrics: So I asked him for Tuesday. He said he don't mind
+[section outro]
+bars: 8

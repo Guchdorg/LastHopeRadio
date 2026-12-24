@@ -1,51 +1,75 @@
-# last pick on the blacktop: batch N song
-# est 2:54
+# we are not lost: est 2:40
 id: s0453_last_pick_on_the_blacktop
-title: Last Pick on the Blacktop
+title: We Are Not Lost
 artist: a150_easy_mike_rollins
 year: 1991
 genre: hiphop
 mood: wry, hopeful
 energy: 3
-tod: day
-weather: any
-season: summer
+tod: night
+weather: clear
+season: fall
 phase: any
-themes: friends, humor, hope
+themes: love, road, humor
 vocal: m
 source: library
-bpm: 94
-style: early 90s boom-bap hip hop, dusty drum break, deep bass, jazzy sampled piano loop, relaxed confident male rap, clean lyrics
+bpm: 96
+style: early 90s boom-bap hip hop, funky guitar loop, crisp snare, deep bass, relaxed confident male rap, comic storytelling, chanted hook
 seed: 45345
-form: intro verse chorus verse2 chorus verse3 chorus outro
+form: intro verse hook verse2 hook solo verse3 hook outro
+# est 2:40
 
 [section intro]
 bars: 4
 [section verse]
 bars: 12
-lyrics: Yo, it's July, the court is hot, the chain-link's all I see
-lyrics: two captains pick their teams, and nobody's picking me
-lyrics: I tie my shoes tight, I bounce the ball once
-lyrics: they said I was too short, they said I'd be a dunce
-[section chorus]
-bars: 8
-lyrics: Last pick on the blacktop, but I'm still on the court
-lyrics: last pick on the blacktop, ain't no time to quit short
-lyrics: you can see me at the free throw line, I'm calm and cool
-lyrics: last pick on the blacktop, but I'm nobody's fool
+lyrics: Ten years married, so I planned it like a heist
+lyrics: Got a cabin with a hot tub at a reasonable price
+lyrics: Packed the car myself, put a ribbon on the dash
+lyrics: Had a tape of all our songs and a pocket full of cash
+lyrics: She unfolded up a road map that was wider than the seat
+lyrics: I said, "Put away the paper, I got compass in my feet"
+lyrics: She said, "North." I told her, "Signs been wrong before"
+lyrics: I been driving since sixteen, I don't need it anymore
+lyrics: Took a left at a silo for a feeling that I had
+lyrics: Took a right at a heifer, and the heifer looked sad
+lyrics: Now the blacktop's gravel and the gravel's turning mud
+lyrics: And my swagger's leaking out of me like a cracked old jug
+[section hook]
+bars: 4
+lyrics: We are not lost, this is the scenic way
+lyrics: You can't put a price on a view like today
+lyrics: It's pitch black, so what, you can picture the trees
+lyrics: We are not lost, now quit looking at me
 [section verse2]
 bars: 12
-lyrics: First play, I stole the ball and I went the whole way down
-lyrics: the crowd was shocked, the captain had a frown
-lyrics: I hit a jumper from the corner, and then I hit another
-lyrics: and now they want me on the squad,
-lyrics: but I said I'd think it over
+lyrics: There's a man at a station with a toothpick and a stool
+lyrics: She said, "Ask him the way." I said, "Ask him? I'm no fool"
+lyrics: I went in for some peanuts and a soda and a stare
+lyrics: Came out talking loud so she would think I asked in there
+lyrics: "Man says straight ahead," I said, and lied through my teeth
+lyrics: Drove an hour in a circle, sweating through underneath
+lyrics: Passed the same busted mailbox with the flag standing tall
+lyrics: Third time by it she was waving, saying, "Evening, y'all"
+lyrics: Then the needle hit the E and the engine gave a cough
+lyrics: And the tape of all our songs got eaten halfway off
+lyrics: She didn't yell, she didn't cry, she didn't say a word
+lyrics: Just a smile out the window, that's the worst thing I heard
+[section solo]
+bars: 8
 [section verse3]
 bars: 12
-lyrics: Next week I'm picking last again, by choice, you see
-lyrics: the kid who's picked the last remembers where he used to be
-lyrics: so I'll throw it to the newbie who's standing by the fence
-lyrics: and show him that it's all heart,
-lyrics: and it makes the whole thing sense
+lyrics: So we're parked on a shoulder with the windows rolled tight
+lyrics: With a sleeve of soda crackers for our big romantic night
+lyrics: I said, "Go ahead and say it," she said, "Say it for what?"
+lyrics: "I been married to that pig head, I know what I got"
+lyrics: She said, "I knew at the silo, I was certain by the cow
+lyrics: I'd have turned you right around, but where's the fun now?
+lyrics: You ain't looked at me this long since the kids came along
+lyrics: You been working doubles, honey, you been gone, gone, gone"
+lyrics: Well, the seats lay back and the heater had a spark
+lyrics: And I learned a thing or two you only study in the dark
+lyrics: We never saw that cabin and they kept the whole fee
+lyrics: But next year I'm getting lost on our anniversary
 [section outro]
 bars: 4

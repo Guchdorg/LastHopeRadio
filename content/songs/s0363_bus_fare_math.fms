@@ -1,49 +1,75 @@
-# bus fare math: batch L
-# est 2:57 (177s, 68 bars)
+# after the beep: est 2:50
 id: s0363_bus_fare_math
-title: Bus Fare Math
+title: After the Beep
 artist: a150_easy_mike_rollins
 year: 1991
 genre: hiphop
-mood: wry, hopeful
+mood: wry, tense
 energy: 3
-tod: day
+tod: night
 weather: any
 season: any
 phase: any
-themes: road, work, humor
+themes: love, humor, night
 vocal: m
 source: library
-bpm: 92
-style: laid-back hip hop, jazzy samples, soft drum break, deep bass, relaxed clean male rap, storytelling flow, early 90s
+bpm: 90
+style: early 90s hip hop, smoky saxophone loop, deep bass, soft drum break, close relaxed male rap, late night comic storytelling, scratched hook
 seed: 7432
-form: intro verse chorus verse2 chorus verse3 chorus outro
+form: intro verse hook verse2 hook solo verse3 hook outro
+# est 2:50
 
 [section intro]
-bars: 12
+bars: 4
 [section verse]
-bars: 8
-lyrics: Dollar twenty-five for the ride across town
-lyrics: Pocket full of pennies, so I'm counting them down
-lyrics: Two quarters, a dime, then a nickel makes a pair
-lyrics: Twenty-five more, and I'm halfway there
-[section chorus]
-bars: 8
-lyrics: It's bus fare math, add it up, add it up
-lyrics: Bus fare math, fill the cup, fill the cup
-lyrics: Get to work on time, get paid, get home
-lyrics: Bus fare math, I'm on my own
+bars: 12
+lyrics: Met a girl at the party by the onion dip bowl
+lyrics: She had a laugh like a trumpet and it rattled my soul
+lyrics: Wrote her number on a matchbook, said, "Call if you dare"
+lyrics: And I told my whole crew I was cool, didn't care
+lyrics: Gonna wait about a week like a player supposed to
+lyrics: I lasted till the minute that I got my front door through
+lyrics: Practiced in the mirror in a voice real deep
+lyrics: Then her answering machine said, "Talk after the beep"
+lyrics: "Hey, it's Mike from the party, the smooth one in the vest
+lyrics: No, I didn't have a vest, I just mean I'm better dressed
+lyrics: Anyway, I was just in the neighborhood, at home
+lyrics: Which is nowhere near yours, now I'm rambling on your phone"
+[section hook]
+bars: 4
+lyrics: After the beep, I should've hung up and gone to sleep
+lyrics: Talking real slick, but I'm in too deep
+lyrics: Every word I say is a word that you keep
+lyrics: Somebody stop me, after the beep
 [section verse2]
+bars: 12
+lyrics: So I called right back just to straighten it out
+lyrics: Said, "Disregard the first one, that ain't what I'm about
+lyrics: I'm a very busy man, I got places to be
+lyrics: I got women by the dozen leaving messages for me"
+lyrics: Then I heard how that sounded, so I called her again
+lyrics: Said, "By dozen I meant mama and my mama's two friends"
+lyrics: Third call I got romantic and I tried to recite
+lyrics: Lost the words in the middle, so I hummed it outright
+lyrics: Fourth call I got salty, "Well, I guess you're too good
+lyrics: To pick up for a brother from the neighborhood"
+lyrics: Fifth call I apologized for call number four
+lyrics: And the tape ran out of room, it couldn't take any more
+[section solo]
 bars: 8
-lyrics: Transfer in the pocket, sweating by the stop
-lyrics: The driver's got a mirror and his eye on the top
-lyrics: Old lady with her groceries, kid with his gear
-lyrics: We all share a window, and it's all the same here
 [section verse3]
-bars: 8
-lyrics: Add it up on Friday, what the check will bring
-lyrics: Take away the rent, and then the other thing
-lyrics: Left with a quarter and a little bit of hope
-lyrics: Bus fare math, and I know how to cope
+bars: 12
+lyrics: I laid there till the morning with my face in the spread
+lyrics: Thinking, change your name, Mike, go and shave your head
+lyrics: Get a job where the only one who hears you is a mule
+lyrics: I have heard of sorry suckers, I have studied every fool
+lyrics: But a fool at least has practice, you're an amateur clown
+lyrics: Then the telephone rang and I nearly fell down
+lyrics: She said, "I worked a double, I just listened to the tape
+lyrics: I played it for my roommate and she's in real bad shape"
+lyrics: I said, "Go ahead and laugh, I'll be leaving the state"
+lyrics: She said, "Pick me up Saturday, don't you dare be late
+lyrics: I've had smooth men before and they were gone in a week
+lyrics: Bring the fool on the machine, he's the one I want to meet"
 [section outro]
-bars: 8
+bars: 4

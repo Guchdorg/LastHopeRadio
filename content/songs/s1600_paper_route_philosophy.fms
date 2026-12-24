@@ -1,67 +1,73 @@
-# paper route philosophy: batch B12
+# out of gas on the ohio: est 2:51
 id: s1600_paper_route_philosophy
-title: Paper Route Philosophy
+title: Out of Gas on the Ohio
 artist: a209_kid_cumberland
 year: 1992
 genre: hiphop
-mood: hopeful, wry
-energy: 3
-tod: morning
+mood: tender, wry
+energy: 2
+tod: evening
 weather: any
-season: spring
+season: summer
 phase: any
-themes: work, small_town, hope
+themes: love, river, humor
 vocal: m
 source: library
-bpm: 92
-style: early-90s hip hop, funky bass loop, hard snare, scratched samples, young male rap, confident and laid-back
+bpm: 84
+style: early-90s hip hop, funky bass loop, hard snare, scratched samples, young male rap with a Kentucky drawl, smooth mellow groove, electric piano sample, confident smooth delivery
 seed: 70540
-form: intro verse hook verse2 hook verse3 hook outro
-# est 2:57
+form: intro verse chorus verse2 chorus verse3 chorus outro
+# est 2:51
 
 [section intro]
 bars: 4
 [section verse]
 bars: 12
-lyrics: Five a.m., my bike is cold
-lyrics: Newspaper bag, a hundred strong
-lyrics: Dogs bark loud on every block
-lyrics: But I just ride on by
-lyrics: Headlines say the world is mad
-lyrics: I fold it up and throw it
-lyrics: Porches wait for what I bring
-lyrics: Little did they know
-lyrics: Sun comes up behind the church
-lyrics: I count the tips and quarters
-lyrics: Mama says the early bird
-lyrics: Gets more than just a worm
-[section hook]
-bars: 8
-lyrics: Paper route philosophy, yeah
-lyrics: Every day is a new page
-lyrics: Paper route philosophy, yeah
-lyrics: Throw it straight, don't engage
-[section verse2 < verse]
-lyrics: Mrs. Delgado waves from her window
-lyrics: Gives me cookies on the first
-lyrics: Old man Hargrove tips a dollar
-lyrics: Says don't waste it all
-lyrics: Winter mornings freeze my hands
-lyrics: But the paper's got to get there
-lyrics: Some folks read the box scores first
-lyrics: I read the faces
-lyrics: Summer mornings, sprinklers hiss
-lyrics: I learn the whole town's habits
-lyrics: Everybody's got a story
-lyrics: That the paper doesn't tell
-[section verse3 < verse]
-lyrics: Nine-to-three I'm in the school
-lyrics: Dreaming of a bigger route
-lyrics: But I know the small things matter
-lyrics: Every house is on the map
-lyrics: Someday I'll write the headlines
-lyrics: Till then I'm tossing news
-lyrics: Philosophy is real simple, man
-lyrics: Show up and do your part
-[section outro]
+lyrics: Now Renee had a man with a leather back seat
+lyrics: And another with a condo, and both of 'em sweet
+lyrics: I had eight dollars fifty and a tooth with a chip
+lyrics: So I told her, "Girl, Friday, I'm takin' you on a ship"
+lyrics: She came down to the ramp in a yellow silk thing
+lyrics: Heels as high as the price on a diamond ring
+lyrics: And she looked at my vessel, fourteen foot of dent
+lyrics: With a coffee can for bailin' and a seat that was bent
+lyrics: I said, "Watch for the worms, and step over the net"
+lyrics: She said, "This the yacht?" I said, "You ain't seen it yet
+lyrics: There's a cooler for a table, there's a candle in a jar
+lyrics: And bologna cut in hearts under every last star"
+[section chorus]
 bars: 4
+lyrics: Out of gas on the Ohio, driftin' slow
+lyrics: Ain't no place we gotta be and no way to go
+lyrics: Got the city on the left, Indiana on the right
+lyrics: I can't steer it, baby, so it's gonna be all night
+[section verse2 < verse]
+bars: 12
+lyrics: Well, the motor gave a cough right about by the bridge
+lyrics: I was yankin' on the cord like a stuck old fridge
+lyrics: I was sweatin', I was cussin' in a gentleman's tone
+lyrics: She was filin' her nails like she's sittin' at home
+lyrics: Then the sun went to butter on the water and stayed
+lyrics: And she kicked off them heels and she leaned in the shade
+lyrics: Told me how she wants a shop with her name on the glass
+lyrics: How she's tired of men who keep on checkin' the gas
+lyrics: On the bill, on the tip, on whatever they spent
+lyrics: Like a dinner is a payment and a kiss is the rent
+lyrics: I said, "Darlin', I got nothin' you could ever owe
+lyrics: I got one cracker left, and I will split it, though"
+[section verse3 < verse]
+bars: 12
+lyrics: Now it's quarter after two and the barges are lit
+lyrics: And I'm still tryin' to figure why the engine quit
+lyrics: 'Cause I filled it at the dock, and I shook it, it sloshed
+lyrics: Pulled the plug, blew it off, got my knuckles all squashed
+lyrics: Then I moved her pretty foot just to reach for the oar
+lyrics: And that fuel line popped like a knock on the door
+lyrics: She'd been standin' on the hose since a quarter to eight
+lyrics: With a face like a deacon that's passin' the plate
+lyrics: I said, "Woman, you knew?" She said, "Since the first mile
+lyrics: You were cute when you panicked, I watched for a while
+lyrics: You can row if you're ready, you can crank it and run"
+lyrics: I said, "What motor, baby? I don't see me one"
+[section outro]
+bars: 8

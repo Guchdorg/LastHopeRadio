@@ -1,56 +1,75 @@
-# cooler door cipher: batch B05
+# giant scissors: rewrite
 id: s1310_cooler_door_cipher
-title: Cooler Door Cipher
+title: Giant Scissors
 artist: a210_tru_element
 year: 1992
 genre: hiphop
-mood: upbeat, wry
+mood: wry, defiant
 energy: 4
 tod: day
 weather: hot
 season: summer
 phase: any
-themes: friends, small_town, humor
+themes: small_town, work, humor
 vocal: group
-source: library
 bpm: 92
-style: hip hop crew, jazzy samples, heavy drum break, deep bass, tag-team group raps, laid-back summer groove, early 90s
 seed: 71528
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:57
+source: library
+style: hip hop crew, jazzy samples, heavy drum break, deep bass, tag-team group raps, sharp social commentary, wry chant hook, early 90s
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:46
 
-[section verse]
-bars: 8
-lyrics: Hot July, the asphalt's sticky
-lyrics: Cooler by the door humming slow
-lyrics: Pop bottles sweating, penny candy
-lyrics: Five of us ready, here we go
-lyrics: Mike drops one about his sister's bike
-lyrics: Jay says his rhymes are tight
-lyrics: Cooler door cipher, throw it down
-lyrics: Every verse is a good sound
-[section chorus]
-bars: 8
-lyrics: Cooler door cipher, circle tight
-lyrics: Trading bars into the night
-lyrics: Cooler door cipher, one more round
-lyrics: Hear the beat go down
-[section verse2 < verse]
-lyrics: Clerk is shaking his head and smiling
-lyrics: Yes, we know we've been here an hour
-lyrics: Mrs. Lee brings out a bag of ice
-lyrics: Says keep it up, you've got the power
-lyrics: Drum break clapping off the glass
-lyrics: Every kid in town will pass
-lyrics: Cooler door cipher, make it clear
-lyrics: We're not going anywhere
-[section bridge]
-bars: 8
-lyrics: One, two, three, four
-lyrics: Pass the mic and do some more
 [section intro]
 bars: 4
-[section solo]
+[section verse]
 bars: 12
+lyrics: Saturday the mayor came to Kinsman in a tie
+lyrics: With a pair of giant scissors and a tear in his eye
+lyrics: They swept one side of the street, the side the camera sees
+lyrics: Hung a banner on the clinic, locked since 'eighty-three
+lyrics: There's a podium, a tuba and a girl with a baton
+lyrics: There's a tray of little hot dogs and in ten they were gone
+lyrics: He said, "Friends, a new day," and the microphone squealed
+lyrics: He was opening a parking lot where we had a ball field
+lyrics: Painted lines so fresh you could smell them from the bus
+lyrics: Sixty spaces for the people who don't ride out here with us
+lyrics: Mister Odom coached the Hornets there for twenty years
+lyrics: Now he's holding up a corner of the ribbon for the cheers
+[section chorus]
+bars: 4
+lyrics: Giant scissors (snip!) everybody clap
+lyrics: Giant scissors (snip!) put us on the map
+lyrics: Smile for the paper while they cut it in half
+lyrics: Giant scissors (snip!) hold your laugh
+[section verse2]
+bars: 12
+lyrics: Now my cousin got a job, and I ain't mad about that
+lyrics: Four and a quarter in a booth with a stool and a hat
+lyrics: Aunt Pearl sells her dinners to the suits by the gate
+lyrics: And she says, "Hush up, baby, I got rent running late"
+lyrics: That's the hook in the worm, that's the sugar on the spoon
+lyrics: Feed a few of us on Friday, keep us quiet till June
+lyrics: Councilman was with us when he needed our names
+lyrics: Had a flyer and a promise and a talk about games
+lyrics: Now he's got a new suit with a shine on the sleeve
+lyrics: And a parking space reserved that he ain't ever gonna leave
+lyrics: I don't hate a man for eating, we all got to eat
+lyrics: I just wonder who they asked before they paved up our street
+[section solo]
+bars: 8
+[section verse3]
+bars: 12
+lyrics: So the speeches got long and the sun got mean
+lyrics: And the biggest pair of scissors that you ever have seen
+lyrics: Wouldn't cut, wouldn't bite, they were plywood and foil
+lyrics: He was sawing at the satin while the whole council toiled
+lyrics: Then my little sister Nia, who is seven and small
+lyrics: Walked up with her school scissors, didn't ask him at all
+lyrics: Snipped it clean, and the cameras all swung to her face
+lyrics: Asked him, "Mister Mayor, where we playing? What place?"
+lyrics: Man, he opened up his mouth, and the tuba player sneezed
+lyrics: He looked over at his people, and his people looked at trees
+lyrics: Mister Odom dropped his end and he picked up a ball
+lyrics: Said, "We practice Monday. In the lot. Bring 'em all."
 [section outro]
 bars: 4

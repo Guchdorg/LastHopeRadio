@@ -1,52 +1,73 @@
 # corner store chronicles: batch W
 id: s0823_corner_store_chronicles
-title: Corner Store Chronicles
+title: Eight Bars for Ray
 artist: a003_the_mason_street_crew
 year: 1991
 genre: hiphop
-mood: upbeat, wry
-energy: 3
-tod: day
+mood: melancholy, hopeful
+energy: 2
+tod: evening, night
 weather: any
 season: any
 phase: any
-themes: small_town, humor, friends
+themes: friends, work, loss
 vocal: group
-bpm: 92
-style: boom-bap hip hop, dusty drum breaks, warm bass, confident group raps, laid-back groove, early 1990s, playful and warm
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:08
+bpm: 86
+style: boom-bap hip hop, dusty drum break, deep warm bass, mournful soul horn loop, reflective group raps trading verses, sung hook, early 1990s
+form: intro verse chorus verse2 chorus verse3 chorus outro
+# est 2:58
 source: library
 seed: 82247
 
 [section intro]
-bars: 4
+bars: 8
 [section verse]
-bars: 8
-lyrics: Bell rings on the glass door
-lyrics: Soda pop on the cold floor
-lyrics: Old man Sam counts the change
-lyrics: Says the prices are strange
-lyrics: Lottery tickets, penny candy
-lyrics: Gossip on the counter, handy
-lyrics: Everybody knows your name
-lyrics: Every day is just the same
+bars: 12
+lyrics: We was four on the poster that my sister drew
+lyrics: Now it's three in the basement, we're cutting it through
+lyrics: Ray quit in November, didn't give us a speech
+lyrics: Took a job driving buses, took his rhymes out of reach
+lyrics: I was hot, I was spitting, calling him names
+lyrics: Said he traded in the mic for a pension and chains
+lyrics: Saw him pull up on Market in his little gray cap
+lyrics: I was standing at the stop, and I turned him my back
+lyrics: He held that door open while the whole bus stared
+lyrics: Said, "You getting on, brother?" like a man who still cared
+lyrics: I said, "I don't ride with strangers." Man, that was cold
+lyrics: He just nodded, shut the door, and he rolled
 [section chorus]
-bars: 8
-lyrics: Corner store, corner store
-lyrics: Chronicles of the neighborhood
-lyrics: Corner store, corner store
-lyrics: Everything is understood
-[section verse2 < verse]
-lyrics: Kids with a nickel and a dream
-lyrics: Rolling out with a sugar stream
-lyrics: Ladies pick up bread and milk
-lyrics: Talking soft as silk
-lyrics: Corner store keeps the news alive
-lyrics: Up on the shelf, we all survive
-lyrics: Hear the bell ring, come on in
-lyrics: Where the chronicles begin
-[section solo]
-bars: 24
-[section outro]
 bars: 4
+lyrics: Eight bars for Ray, let the drum run clean
+lyrics: Don't nobody step on the space in between
+lyrics: He can come when he's ready, he can stay gone too
+lyrics: But it's eight bars open, Ray, they belong to you
+[section verse2 < verse]
+bars: 12
+lyrics: February come, and the man at the booth
+lyrics: Said, "You boys is paid up," and I asked him the truth
+lyrics: We was three months behind, we was washing his car
+lyrics: We was promising him royalties from being a star
+lyrics: He said, "Fella in a uniform, he come by the first
+lyrics: Peel it off in little twenties from a lunch bag purse
+lyrics: Say don't tell 'em it was me, they got pride, let 'em be
+lyrics: Say the booth had a sale." That's a new one on me
+lyrics: There's a girl with his eyes, and she's got a bad chest
+lyrics: It's a doctor, it's a bill, it's a man doing his best
+lyrics: He was working him a double with a cot in the hall
+lyrics: We was saying he had sold out, he was paying for us all
+[section verse3 < verse]
+bars: 12
+lyrics: So I waited on the corner, hat in my fist
+lyrics: Twenty minutes in the sleet for the bus that he's missed
+lyrics: When the door folded open, I ain't know how to start
+lyrics: I had practiced a speech, had it mostly by heart
+lyrics: What came out was, "I'm a fool." He said, "Knew it in school
+lyrics: Put your quarters in the box, man, we still got a rule"
+lyrics: So I rode to the end of the line and back twice
+lyrics: He did his verse at the wheel, and you know it was nice
+lyrics: Now he can't make the Tuesdays, and he can't make the shows
+lyrics: But he come by some Sundays, no time to change his clothes
+lyrics: And he sit there half sleeping with the baby on his knee
+lyrics: Till that drum come around, and he's better than me
+[section outro]
+bars: 8

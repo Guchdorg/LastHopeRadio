@@ -1,44 +1,75 @@
-# hydrant fountain days: batch B06
+# going once: rewrite
 id: s1352_hydrant_fountain_days
-title: Hydrant Fountain Days
+title: Going Once
 artist: a210_tru_element
 year: 1991
 genre: hiphop
-mood: upbeat, hopeful
+mood: tense, hopeful
 energy: 4
-tod: day
-weather: hot
-season: summer
+tod: morning, day
+weather: cold
+season: winter
 phase: any
-themes: friends, small_town, home
+themes: home, small_town, hope
 vocal: group
-source: library
 bpm: 94
-style: hip hop crew, jazzy samples, heavy drum break, deep bass, tag-team group raps, early 1990s, laid-back and bright
 seed: 89166
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:54
+source: library
+style: hip hop crew, jazzy samples, heavy drum break, deep bass, tag-team group raps, early 1990s, moody piano loop, serious storytelling, chanted hook
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:43
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Ninety-five in the shade of the block
-lyrics: Cut-off shorts and a pair of white socks
-lyrics: Hydrant's open and the cold goes wide
-lyrics: Every kid's out for the ride
+bars: 12
+lyrics: County steps on Monday and the slush is in my shoe
+lyrics: Got a coffee can of money from the whole back avenue
+lyrics: Miss Ladonna's house is going for the taxes that she owes
+lyrics: Same house where we ate when our own refrigerators froze
+lyrics: She is eighty, she is home with the radio low
+lyrics: And we told her it was paperwork and nothing, don't you go
+lyrics: Dre put in his overtime, the barber put a ten
+lyrics: The twins brought bottle money and went back to get again
+lyrics: Eighteen hundred forty dollars and a button and a dime
+lyrics: And I'm holding up a paddle with the number forty-nine
+lyrics: There's a man in camel hair with a folder on his knee
+lyrics: He got thirty other houses and he's never heard of me
 [section chorus]
-bars: 8
-lyrics: Hydrant fountain days, spray it high
-lyrics: Hydrant fountain days, touch the sky
-lyrics: Water on the concrete, laughter in the street
-lyrics: Hydrant fountain days, feel the beat
-[section verse2 < verse]
-lyrics: Granddad's on the stoop with a paper fan
-lyrics: Auntie's got the grill and a pan
-lyrics: Beat on a bucket, flip on a lid
-lyrics: Making our own music, like we always did
+bars: 4
+lyrics: Going once (hold on) going twice (wait)
+lyrics: That's a front porch you're selling by the pound
+lyrics: Going once (hold on) going twice (wait)
+lyrics: We got nickels, we got neighbors, hold that hammer down
+[section verse2]
+bars: 12
+lyrics: Caller talking fast like he's got somewhere to be
+lyrics: Lot fifteen, frame dwelling, with a yard and one tree
+lyrics: He don't say the tree is pear, and he don't say who it fed
+lyrics: Nothing 'bout the pencil marks that measured every head
+lyrics: I bid eight, and the camel hair just lifted up a pen
+lyrics: I bid ten, and he yawned, and he lifted it again
+lyrics: Twelve, thirteen, I can hear my own blood in my ears
+lyrics: That's a lot of double shifts, that's a lot of skipped beers
+lyrics: At eighteen I was shouting, at eighteen forty I was through
+lyrics: He said, "Two thousand," easy, like he's ordering a stew
+lyrics: And the hammer's in the air, and the caller's looking round
+lyrics: And I'm standing with a paddle and I cannot make a sound
 [section solo]
-bars: 20
+bars: 8
+[section verse3]
+bars: 12
+lyrics: Then a voice from the back by the radiator pipe
+lyrics: Mister Sal, who sells the fish, not the friendly type
+lyrics: Man will charge you for the paper that he wraps your perch
+lyrics: Man once chased me with a broom as I was leaving church
+lyrics: He said, "Twenty-one hundred," never looked me in the eye
+lyrics: Camel said, "Twenty-two," Sal said, "Three," with a sigh
+lyrics: And the lady from the laundry said, "Put me in for more"
+lyrics: And a bus driver I never seen stood up by the door
+lyrics: Twenty-nine, the man in camel hair shut his folder tight
+lyrics: Said it wasn't worth the trouble, and he's probably right
+lyrics: Sal said, "Tell her nothing happened. You all owe me too"
+lyrics: Then he asked me if she still put up them pears. She do.
 [section outro]
 bars: 4

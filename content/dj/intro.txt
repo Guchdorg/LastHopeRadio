@@ -12,9 +12,9 @@ I had this on a cassette single. I wore it out.
 
 @intro_s0003_01
 #: category=intro for_song=s0003_brick_by_brick
-This one's for everybody fixing up a place to live.
-Boarding windows, stacking cans, one day at a time.
-The Mason Street Crew, Brick by Brick.
+A rope, a doorman,
+and a friend with something heavy in his hand.
+The Mason Street Crew, Put the Brick Down.
 
 @intro_generic_01
 #: category=intro
@@ -428,21 +428,21 @@ Fold your thoughts neatly.
 
 @intro_s0172_01
 #: category=intro for_song=s0172_two_turntables_one_town
-MC Quickstep and DJ Brass are older than my turntable.
-They're twice as cool.
-Two Turntables, One Town.
+A man spots a rabbit's foot he knows.
+MC Quickstep and DJ Brass,
+with Why You Got My Sister's Keys?
 
 @intro_s0173_01
 #: category=intro for_song=s0173_mamas_recipe
 Lady Ember is the best new voice I got in.
 She was also the last.
-Mama's Recipe.
+Turn the card over. That's Mama's Recipe.
 
 @intro_s0176_01
 #: category=intro for_song=s0176_both_hands
-Lady Ember again, with Both Hands.
-It's a song about work and rebuilding.
-Roll up those sleeves.
+Lady Ember again, with Gone by Five.
+Four women, one bread truck and a man's work schedule.
+Call your friends. That's my whole advice.
 
 @intro_s0180_01
 #: category=intro for_song=s0180_brushed_rain
@@ -680,9 +680,9 @@ It's called Quitting Time.
 
 @intro_s0228_01
 #: category=intro for_song=s0228_time_clock_hustle
-Nine to five, but the rhyme's all mine.
-MC Quickstep and DJ Brass, with Time Clock Hustle.
-One hundred point four.
+One man tells a tale, the other one checks it.
+MC Quickstep and DJ Brass,
+with According to Brass.
 
 @intro_s0231_01
 #: category=intro for_song=s0231_reunion_plates
@@ -778,8 +778,8 @@ Here's Sunday Drive With Grandpa, by Glen Ames Ensemble.
 
 @intro_s0273_01
 #: category=intro for_song=s0273_little_cousins_first_verse days=3-
-A little cousin's first verse. Everybody cheers.
-Easy Mike Rollins, with Little Cousin's First Verse.
+Here's a slow one, and he means it.
+Easy Mike Rollins, with Your Cold Feet.
 Last Hope Radio, still here.
 
 @intro_s0276_01
@@ -877,8 +877,8 @@ Glen Ames Ensemble, with Fortieth Anniversary Bossa.
 
 @intro_s0318_01
 #: category=intro for_song=s0318_ask_her_out_already
-Ask her out already. We've all been that friend.
-Ask Her Out Already, from Easy Mike Rollins.
+He bought dinner and she brought Kevin.
+Tell Me More About Kevin, from Easy Mike Rollins.
 
 @intro_s0321_01
 #: category=intro for_song=s0321_green_river_waltz
@@ -975,9 +975,9 @@ Last Hope Radio, one hundred point four.
 
 @intro_s0363_01
 #: category=intro for_song=s0363_bus_fare_math
-Bus fare math. Add it up, add it up.
-Bus Fare Math, from Easy Mike Rollins.
-My math never comes out either.
+He should've hung up after the first one.
+After the Beep, from Easy Mike Rollins.
+I've been there, friend.
 
 @intro_s0366_01
 #: category=intro for_song=s0366_deer_stand_sunrise
@@ -1073,9 +1073,9 @@ Slow Water Over Limestone, played by Cal Sutherland.
 
 @intro_s0408_01
 #: category=intro for_song=s0408_tomato_season
-Tomato season, even on an empty lot.
+She left, and the tomato plant stayed.
 Easy Mike Rollins, with Tomato Season.
-I want to plant some tomatoes.
+This one gets me.
 
 @intro_s0411_01
 #: category=intro for_song=s0411_down_by_six_at_homecoming days=3-
@@ -1175,8 +1175,8 @@ Last Hope Radio.
 
 @intro_s0453_01
 #: category=intro for_song=s0453_last_pick_on_the_blacktop
-Last pick on the blacktop, but still on the court.
-Easy Mike Rollins, with Last Pick on the Blacktop.
+Ten years married, and he won't unfold the map.
+Easy Mike Rollins, with We Are Not Lost.
 
 @intro_s0456_01
 #: category=intro for_song=s0456_forty_trucks_in_the_yard
@@ -1275,9 +1275,9 @@ Cal Sutherland, with Foreman's Two-Step.
 
 @intro_s0498_01
 #: category=intro for_song=s0498_plan_b_is_my_middle_name
-Lost his job at the plant, but not his mind.
-Easy Mike Rollins brings you Plan B Is My Middle Name.
-Notebook full of ideas.
+He's the fella she calls when the other one cancels.
+Easy Mike Rollins brings you
+Plan B Is My Middle Name.
 
 @intro_s0501_01
 #: category=intro for_song=s0501_mile_marker_nine days=3-
@@ -1374,8 +1374,9 @@ One hundred point four.
 
 @intro_s0543_01
 #: category=intro for_song=s0543_all_night_cypher
-Midnight on the block and the circle's getting loud.
-MC Quickstep and DJ Brass, with All Night Cypher.
+Payday for the act, and somebody can't divide.
+MC Quickstep and DJ Brass,
+with Half of Sixty Dollars.
 
 @intro_s0546_01
 #: category=intro for_song=s0546_hanging_burley
@@ -1465,15 +1466,15 @@ The Reverb Rangers, with Fast Break Stomp.
 
 @intro_s0586_01
 #: category=intro for_song=s0586_tar_beach_saturday
-Tar beach Saturday, rooftop high, stars close by.
-The Mason Street Crew, with Tar Beach Saturday.
-I know a roof or two.
+A rooftop, four lawn chairs,
+and a friend with a bus ticket.
+The Mason Street Crew, Best Seat in the House.
 
 @intro_s0588_01
 #: category=intro for_song=s0588_block_party_extension_cord
-Plug it in, stretch it down the street.
+The only live socket on the street is in her window.
 Block Party Extension Cord, from Easy Mike Rollins.
-Safe on the extension cords.
+Be nice to your exes.
 
 @intro_s0591_01
 #: category=intro for_song=s0591_a_lamp_in_the_window_till_you_re_home days=3-
@@ -1563,9 +1564,9 @@ New Mercy at the Window, by Faith Ann Corley.
 
 @intro_s0631_01
 #: category=intro for_song=s0631_sweep_up_the_block days=3-
-Sweep up the block, spring is here.
-MC Quickstep and DJ Brass, with Sweep Up the Block.
-Last Hope Radio.
+A smooth talker runs out of words.
+MC Quickstep and DJ Brass,
+with Stretch That Record, Brass.
 
 @intro_s0633_01
 #: category=intro for_song=s0633_waltz_me_past_the_last_frost

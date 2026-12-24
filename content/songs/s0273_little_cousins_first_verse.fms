@@ -1,59 +1,73 @@
-# little cousin's first verse: est 3:03
+# your cold feet: est 2:43
 id: s0273_little_cousins_first_verse
-title: Little Cousin's First Verse
+title: Your Cold Feet
 artist: a150_easy_mike_rollins
 year: 1991
 genre: hiphop
-mood: upbeat, wry
-energy: 3
-tod: day
-weather: any
-season: any
+mood: tender, peaceful
+energy: 2
+tod: night
+weather: cold
+season: winter
 phase: any
-themes: family, humor
+themes: love, home, night
 vocal: m
-bpm: 94
+bpm: 82
 seed: 36263
 source: library
-style: laid-back hip hop, jazzy samples, soft drum break, deep bass, smooth easy male rap delivery, 1991, clean and playful
-form: intro verse chorus verse2 chorus bridge verse3 chorus outro
-# est 3:03
+style: 1991 smooth slow jam hip hop, warm electric piano sample, mellow upright bass, soft drum break, close relaxed male rap, gentle sung hook
+form: intro verse hook verse2 hook verse3 hook outro
+# est 2:43
 
 [section intro]
 bars: 4
 [section verse]
 bars: 12
-lyrics: My little cousin Jerome is only ten years old
-lyrics: Walked up with a notebook, and he said he's feeling bold
-lyrics: Said, "Cuz, I wrote a rhyme about my teacher and my shoes"
-lyrics: I said, "Let's hear it, little man, don't you try to lose"
-lyrics: He cleared his throat, stood up straight, met my eye
-lyrics: He said, "My name is Jerome, and I'm the fly guy"
-[section chorus]
-bars: 8
-lyrics: Little cousin's first verse, it's a real big deal
-lyrics: Little cousin's first verse, and he's got the feel
-lyrics: Pen to the paper, you can hear him shine
-lyrics: Little cousin's first verse, and he's all mine
+lyrics: It's a quarter after one and the radiator knocks
+lyrics: You slide in beside me wearing nothing like socks
+lyrics: Two blocks of ice come looking for the back of my knee
+lyrics: I holler like a siren, you say, "Hush, it's only me"
+lyrics: I used to be a rambler with a different zip code
+lyrics: Kept a toothbrush in my jacket for wherever it rode
+lyrics: Had a black book thicker than the yellow pages
+lyrics: Now I couldn't find it if you paid me double wages
+lyrics: I used to like a mattress with the whole thing to myself
+lyrics: One pillow, one towel and one can on the shelf
+lyrics: Now I'm hanging off the edge with a scrap of the spread
+lyrics: And I wouldn't trade an inch for a king-size bed
+[section hook]
+bars: 4
+lyrics: Put your cold feet on me, I can take it, I'm grown
+lyrics: I'd rather freeze beside you than be toasty alone
+lyrics: Steal all the cover, you can have all the heat
+lyrics: Long as every winter you bring me your cold feet
 [section verse2]
 bars: 12
-lyrics: He rhymed about his sister and the dog who ate his sock
-lyrics: The bus that's always late and the ticking of the clock
-lyrics: He rhymed about his mama and the dinner on the stove
-lyrics: And the way I always showed him how to live and love
-lyrics: Now I'm standing there amazed at what he's got
-lyrics: A little bit of sauce and a whole lot of thought
-[section bridge]
-bars: 8
-lyrics: Remember when you started, with a tape and a beat
-lyrics: Somebody gave you room to rock, and somebody gave you heat
-lyrics: Now it's my turn to pass it on, to hand the mic along
-lyrics: That's how the whole thing works, that's how you stay strong
+lyrics: We ain't a greeting card, we had a fight about the gas
+lyrics: You called me something ugly and I slammed the storm glass
+lyrics: I sat out in the car with my pride and no coat
+lyrics: Rehearsing a speech with a frog in my throat
+lyrics: I could go to Ray's, he got a couch and a fan
+lyrics: Ray's been a bachelor since the day he was a man
+lyrics: He got mustard in the fridge and a lamp with no shade
+lyrics: He got nobody asking if the light bill's paid
+lyrics: I looked up at our window and you'd left the lamp on
+lyrics: You was faking you was sleeping with the chain lock gone
+lyrics: I came tiptoe in the dark and I forgot my whole speech
+lyrics: You just moved your feet over till they got within reach
 [section verse3]
-bars: 8
-lyrics: So Jerome, keep on writing, keep on telling it true
-lyrics: Write about the family and what you've been through
-lyrics: And when you're on the big stage with your name in lights
-lyrics: Just remember who was there to hold the mic that night
+bars: 12
+lyrics: There's a hole in my good sweater that you say you adore
+lyrics: There's a belly on your rambler that he didn't have before
+lyrics: You got a little line that shows up when you count the rent
+lyrics: You got grandma house shoes and you wear 'em with intent
+lyrics: I don't need the shiny version from the night we met
+lyrics: With the big hoop earrings and the dance floor sweat
+lyrics: I like the one who's snoring with her mouth a little wide
+lyrics: Talking 'bout the groceries with her eyes shut tight
+lyrics: And if I get to ninety and my memory's thin
+lyrics: If I can't recall the city or the shape I'm in
+lyrics: Don't you show me any pictures, don't you read me any sheet
+lyrics: I'll know exactly who you are when I feel them cold feet
 [section outro]
 bars: 4

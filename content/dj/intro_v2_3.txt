@@ -152,21 +152,22 @@ This is Home by the Dinner Bell.
 
 @intro_s0710_02
 #: category=intro for_song=s0710_stoop_steps_and_spaghetti
-Somebody on the third floor is stirring a pot, and the whole block is hot.
-The Mason Street Crew, Louisville's own, with Stoop Steps and Spaghetti.
-They're all my heroes, honestly.
+The Mason Street Crew, Louisville's own,
+give a building tour to remember.
+Gentlemen on Saturday. They're all my heroes.
 
 @intro_s0711_02
 #: category=intro for_song=s0711_report_card_on_the_fridge
-Dad signs the report card, and says he got Fs himself.
-That's the best parenting in nineteen eighty-nine.
-Here are MC Quickstep and DJ Brass, with Report Card on the Fridge.
+I threw my back out once reaching for a tape.
+No nurse came.
+MC Quickstep and DJ Brass, nineteen eighty-nine,
+Doctor Said Sit Down.
 
 @intro_s0712_02
 #: category=intro for_song=s0712_keys_on_the_hook
-Lady Ember is the best new voice I got in, and the last.
-Nineteen ninety-one. There's a porch light on in this one, and a shoebox of tapes under the bed.
-Keys on the Hook.
+Lady Ember, nineteen ninety-one.
+This one's for a friend with a loud laugh.
+It's called Still in My Book.
 
 @intro_s0713_02
 #: category=intro for_song=s0713_mother_s_birthday_swing
@@ -591,8 +592,8 @@ No words. Just Morning Fog Over the Ridge, from nineteen ninety.
 @intro_s0783_02
 #: category=intro for_song=s0783_rent_party_rhythm
 Lady Ember, the best new voice we got in, and the last.
-Nineteen ninety-two. Fold the table, bring the chairs, Auntie's on the keys.
-This is Rent Party Rhythm.
+Nineteen ninety-two.
+They told her, Just Sing the Hook. She didn't.
 
 @intro_s0784_02
 #: category=intro for_song=s0784_river_bend_sunday
@@ -830,9 +831,9 @@ Down the River Road, from nineteen seventy.
 
 @intro_s0823_02
 #: category=intro for_song=s0823_corner_store_chronicles
-Old man Sam counts the change at the corner store, and a bell rings on the glass.
-The Mason Street Crew, nineteen ninety-one, are all my heroes.
-Corner Store Chronicles.
+The Mason Street Crew, nineteen ninety-one,
+leaving room for an old friend.
+Eight Bars for Ray. I'd save some for a few people.
 
 @intro_s0824_02
 #: category=intro for_song=s0824_meet_me_at_the_landing

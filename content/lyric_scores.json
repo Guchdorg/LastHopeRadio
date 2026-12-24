@@ -38,21 +38,25 @@
   "fix": "Make verse 2 and the bridge stick to the orbit idea, with two people circling and not quite touching."
  },
  "s0003_brick_by_brick": {
-  "total": 3.2,
+  "total": 4.2,
+  "best": "He don't even know my name, and he slept through it fast",
+  "worst": "Then he waved in some fellas smelling strictly of soap",
+  "note": "A tense, humane talk-down with a memorable named plea and an honest admission that the anger is justified.",
+  "fix": "Replace the soap line with a sharper picture of who gets let in.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 5.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "corner store got my picture hanging up in a frame",
-  "worst": "got a playlist full of reasons and a pocket full of blues",
-  "note": "A coherent come-up story with a few good pictures, but the rhymes are mostly plain end rhymes, the group sounds like one rapper, and 'playlist' is loose talk for 1991.",
-  "fix": "Trade verses between voices with denser inner rhyme and swap 'playlist' for 'mixtape'."
+  "ratings": [
+   4.1,
+   4.3
+  ]
  },
  "s0004_kitchen_light_left_on": {
   "total": 4.1,
@@ -2933,89 +2937,109 @@
   "fix": "Drop the dear and gimmick rhymes and let the hangover hurt, with him wanting to leave and unable to."
  },
  "s0172_two_turntables_one_town": {
-  "total": 3.4,
+  "total": 4.6,
+  "best": "I was standing right behind it with her robe on my back",
+  "worst": "Well, she had me. So I asked him, man to man, on the floor",
+  "note": "A first-rate two-voice comedy with clues, confession, sister's entrance and a tender button, over a chant you cannot miss.",
+  "fix": "Tighten the parenthetical interruptions so each speaker is unmistakable by ear.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 2
+   "title": 4.0,
+   "genre": 5.0,
+   "era": 4.5,
+   "artist": 5.0,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.5
   },
-  "best": "set up on a flatbed with a lemonade stand",
-  "worst": "rhymes for the guy who fixes the paving maker",
-  "note": "A friendly old-school party routine with good local props, but filler rhymes and a flat hook ending sap it, and it sounds small-town rather than Chicago.",
-  "fix": "Replace we don't care in the hook with a shout-back line and cut the paving maker couplet."
+  "ratings": [
+   4.6,
+   4.6
+  ]
  },
  "s0173_mamas_recipe": {
-  "total": 3.7,
+  "total": 4.2,
+  "best": "Took the pan and the mixer, he can keep the TV",
+  "worst": "Mama's recipe for a woman of her own",
+  "note": "The note on the back of the recipe card is a superb turn that outclasses the plain title and self-rhyming hook.",
+  "fix": "Fix the hook so it does not rhyme 'own' with 'own' and draws on the pencil note.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 3.5,
+   "genre": 4.0,
+   "era": 4.5,
+   "artist": 4.0,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 3.0
   },
-  "best": "she never wrote the secret, said you'll figure it up",
-  "worst": "all the aunties gathering like a chorus in the cove",
-  "note": "A well-built memory story that moves from index card to passing the plate, with end rhymes that are sound but little inner wordplay.",
-  "fix": "Tighten the hook around the unwritten secret and add internal rhyme to the second verse."
+  "ratings": [
+   4.1,
+   4.3
+  ]
  },
  "s0174_sunday_slow": {
-  "total": 3.3,
+  "total": 4.05,
+  "best": "Little bowl of mints for the broken hearts",
+  "worst": "(rewritten since)",
+  "note": "A likeable wedding-reception sketch with a good sing-along hook, though the meet-cute is gentle and predictable.",
+  "fix": "Rewrite the opening couplet, whose 'tale' rhyme stumbles, and give the woman in mustard one sharper exchange.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 2
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.5,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 3.5,
+   "hook": 4.0
   },
-  "best": "the paper's on the porch like a pile of old rocks",
-  "worst": "Sunday slow, it's the best I've ever had",
-  "note": "Easy, pleasant lazy-day detail with a nice turn about Pops, but simple couplets and a sleepy hook make it slight as rap.",
-  "fix": "Pack inner rhymes into the verses and give the hook a phrase more distinctive than take it easy."
+  "ratings": [
+   3.8,
+   4.3
+  ]
  },
  "s0175_block_party_rules": {
-  "total": 3.8,
+  "total": 3.9,
+  "best": "Get the man's name on paper while he still know your name",
+  "worst": "Read it, repeat it, them's the rules of the loan",
+  "note": "The numbered rules give it drive and Marcus turning on the narrator gives it a real second side, though the chorus is proverb more than hook.",
+  "fix": "Give the chorus a chant with more snap and a true rhyme on its last two lines.",
   "scores": {
-   "title": 5,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 3.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "we don't do a stranger, we do a start with no end",
-  "worst": "sevenyearold champion, ain't got a thing to save",
-  "note": "Numbered rules are a smart group-rap device with vivid neighborhood props, though the flow is basic and the hook is mild.",
-  "fix": "Make the hook a crowd shout of one rule and fix the muddled start with no end line, which is also the weakest sense in verse 1."
+  "ratings": [
+   3.9,
+   3.9
+  ]
  },
  "s0176_both_hands": {
-  "total": 3.2,
+  "total": 4.45,
+  "best": "You can love what he was when he brought you the rose",
+  "worst": "Then I dialed up the sisters and we counted our hands",
+  "note": "A real rescue movie with a named crew, a clock and a tender beat in the middle, funny and serious at once.",
+  "fix": "Sharpen the line about counting hands, which muffles the call to the crew just before the hook.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.5,
+   "artist": 4.5,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.5
   },
-  "best": "Got a hammer in the closet, got a notebook in the drawer",
-  "worst": "grandma's got the gospel and she's rolling up her clothes",
-  "note": "A sincere work-and-neighbors message with a good sung hook, but the images blur into slogans and several lines do not make sense.",
-  "fix": "Follow one hard day and the girl on the stair as a story, and rewrite the lines bent purely for rhyme."
+  "ratings": [
+   4.5,
+   4.4
+  ]
  },
  "s0184_sawdust_in_my_cuffs": {
   "total": 4.4,
@@ -3735,24 +3759,24 @@
   "fix": "Recast the bridge around the carpenter's hands so it turns the image without 'he did not shirk'."
  },
  "s0228_time_clock_hustle": {
-  "total": 3.2,
+  "total": 4.2,
+  "best": "(He gave you a towel.) It was a ceremonial towel",
+  "worst": "And the man with the sword took a knee and a vow",
+  "note": "A classic old-school two-voice tall tale whose interruptions keep it moving and suit the duo perfectly.",
+  "fix": "Mend the knee-and-vow line, which bends the grammar for the rhyme.",
   "scores": {
-   "title": 3.5,
-   "genre": 3.5,
+   "title": 4.0,
+   "genre": 5.0,
    "era": 4.0,
-   "artist": 3.0,
-   "idea": 3.0,
-   "detail": 3.5,
-   "craft": 2.5,
-   "hook": 3.0
+   "artist": 5.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "scribbling on a napkin where the rhymes belong",
-  "worst": "one day I'll be a legend, that's the way I like",
-  "note": "Likable work-day story, but the rapping is all plain end rhyme with no wordplay and no sense of two MCs.",
-  "fix": "Split the verses into trading bars with inner rhyme and a distinct job and boast for each voice.",
   "ratings": [
-   2.8,
-   3.6
+   4.2,
+   4.2
   ]
  },
  "s0229_granddaddys_pocketknife": {
@@ -4486,21 +4510,25 @@
   "fix": "Swap the 'way that's sweet' line for one particular thing her prayers got someone through."
  },
  "s0273_little_cousins_first_verse": {
-  "total": 3.0,
+  "total": 4.0,
+  "best": "You just moved your feet over till they got within reach",
+  "worst": "I holler like a siren, you say, \"Hush, it's only me\"",
+  "note": "A warm, grown marriage rap whose fight-and-return verse is lovely, though the gray mustache and ten-years-on voice hardly fits a Lexington kid.",
+  "fix": "Drop the old-age verse's gray mustache and reading glasses for a young couple's second winter, and add more inner rhyme.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 3,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 2,
-   "hook": 3
+   "title": 4.0,
+   "genre": 3.5,
+   "era": 4.5,
+   "artist": 3.0,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "He rhymed about his sister and the dog who ate his sock",
-  "worst": "He said, \"My name is Jerome, and I'm the fly guy\"",
-  "note": "A sweet pass-the-mic idea delivered in end rhymes with almost no inner rhyme or wordplay, so it sounds like a children's record.",
-  "fix": "Pack the verses with internal rhyme and let Jerome's quoted verse actually impress."
+  "ratings": [
+   4.1,
+   3.9
+  ]
  },
  "s0274_third_time_asking": {
   "total": 4.3,
@@ -5221,24 +5249,24 @@
   "fix": "Give one verse a particular couple and the trouble they held on through."
  },
  "s0318_ask_her_out_already": {
-  "total": 2.95,
+  "total": 4.3,
+  "best": "I'm the opening act for a man who sells cars",
+  "worst": "Did he cut up your chicken, did he hold your hand?",
+  "note": "A first-date premise that escalates cleanly and pays off with Kevin's napkin, though the rhyme is mostly plain end couplets.",
+  "fix": "Give the second verse more inner rhyme, and make the hook's second line a sharper jab than cut-up chicken.",
   "scores": {
-   "title": 4.0,
-   "genre": 3.0,
-   "era": 3.0,
-   "artist": 3.5,
-   "idea": 3.0,
-   "detail": 3.0,
-   "craft": 2.0,
-   "hook": 3.0
+   "title": 4.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 5.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Said I like your jacket, and I like your coat",
-  "worst": "Then she said yes, and the sun said it's time",
-  "note": "A sweet, clear story with a chantable hook, but the rhymes are single end words and several lines are filler.",
-  "fix": "Add inner rhyme and replace 'the sun said it's time' and the jacket-and-coat line with real punchlines from the boy's friend.",
   "ratings": [
-   2.9,
-   3.0
+   4.5,
+   4.1
   ]
  },
  "s0319_truck_stop_pie": {
@@ -5964,24 +5992,24 @@
   "fix": "Add one particular witness, naming who waded in and what they sang."
  },
  "s0363_bus_fare_math": {
-  "total": 3.3,
+  "total": 4.25,
+  "best": "Fifth call I apologized for call number four",
+  "worst": "Thinking, change your name, Mike, go and shave your head",
+  "note": "The mounting answering-machine disasters are very funny and very 1991, with a sweet callback.",
+  "fix": "Cut the third verse's self-scolding short and get to her phone call sooner.",
   "scores": {
    "title": 4.0,
-   "genre": 2.5,
-   "era": 4.0,
-   "artist": 3.5,
-   "idea": 3.5,
-   "detail": 3.5,
-   "craft": 2.5,
-   "hook": 3.5
+   "genre": 4.5,
+   "era": 5.0,
+   "artist": 4.5,
+   "idea": 4.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Two quarters, a dime, then a nickel makes a pair",
-  "worst": "Bus fare math, and I know how to cope",
-  "note": "A nice everyday concept, but the rhyme is bare end-couplets with no inner rhyme or wordplay and the coin arithmetic does not add up.",
-  "fix": "Rebuild verse one so the sum comes out right and pack internal rhymes into the counting.",
   "ratings": [
-   2.9,
-   3.7
+   4.1,
+   4.4
   ]
  },
  "s0364_bluegill_sunday": {
@@ -6699,21 +6727,25 @@
   "fix": "Mark answering choir lines in the verses and replace the vague second line."
  },
  "s0408_tomato_season": {
-  "total": 3.6,
+  "total": 4.2,
+  "best": "Asking some old lady what you're supposed to do with dirt",
+  "worst": "I could let you hear I'm doing fine, whatever you heard",
+  "note": "The neglected plant teaching a man to pay attention is a fine story, though it leans closer to a country song than a rap record.",
+  "fix": "Add inner rhyme and bounce to the verses and give the hook a more chantable second half.",
   "scores": {
-   "title": 3,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.5,
+   "genre": 3.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "Tomato cages made of coat hangers and wire",
-  "worst": "and the neighborhood showed up like a soldier for the cure",
-  "note": "Warm, specific block-garden storytelling, but the rhymes are plain couplets that sometimes go missing and the hook rhymes 'reason' with itself.",
-  "fix": "Add inner rhyme, fix the slow/got and apple/grinning misses and find a new last line for the hook."
+  "ratings": [
+   4.1,
+   4.3
+  ]
  },
  "s0409_bingo_night_at_the_fire_hall": {
   "total": 3.5,
@@ -7457,24 +7489,24 @@
   "fix": "Replace the chorus second line with a period phrase that completes a thought and rhyme the 'cloth' couplet."
  },
  "s0453_last_pick_on_the_blacktop": {
-  "total": 3.2,
+  "total": 4.3,
+  "best": "We are not lost, this is the scenic way",
+  "worst": "And my swagger's leaking out of me like a cracked old jug",
+  "note": "An excellent comic road story with a sweet turn, but a man ten years married with kids and double shifts is not the Lexington kid on the label.",
+  "fix": "Make it a first anniversary or a first weekend away so it fits Easy Mike's age.",
   "scores": {
    "title": 4.0,
-   "genre": 3.5,
-   "era": 3.5,
+   "genre": 4.0,
+   "era": 4.5,
    "artist": 3.0,
-   "idea": 3.5,
-   "detail": 3.5,
-   "craft": 2.5,
-   "hook": 2.5
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.5
   },
-  "best": "the kid who's picked the last remembers where he used to be",
-  "worst": "and it makes the whole thing sense",
-  "note": "A clear underdog story with a decent turn, but the rap has almost no inner rhyme or wordplay and some broken grammar.",
-  "fix": "Rebuild the verses with inner rhymes and punch lines, starting by fixing the last couplet.",
   "ratings": [
-   2.9,
-   3.5
+   4.4,
+   4.2
   ]
  },
  "s0454_flood_line_on_the_doorframe": {
@@ -8200,24 +8232,24 @@
   "fix": "Strengthen the refrain's final line and add a response part for the choir."
  },
  "s0498_plan_b_is_my_middle_name": {
-  "total": 3.5,
+  "total": 4.15,
+  "best": "I'm the spare in the trunk, but I ride just the same",
+  "worst": "You ain't never stood in line, and now it's your turn too",
+  "note": "A likable loser persona with sharp images and a satisfying reversal, slightly muddied at the very end.",
+  "fix": "Make the final refusal line say plainly and wittily what she now has to wait for.",
   "scores": {
-   "title": 4.5,
-   "genre": 3.0,
+   "title": 4.0,
+   "genre": 4.0,
    "era": 4.0,
-   "artist": 3.5,
-   "idea": 3.5,
-   "detail": 3.5,
-   "craft": 3.0,
-   "hook": 3.5
+   "artist": 4.0,
+   "idea": 4.5,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Sold my stereo, saved the one good tape",
-  "worst": "Plan C's in the wings with a little dance",
-  "note": "A likable persona and hook, but simple end rhymes with little inner rhyme or wordplay sound like a school assembly.",
-  "fix": "Rewrite the second verse with internal rhymes and specific scenes in place of slogans.",
   "ratings": [
-   2.9,
-   4.1
+   4.3,
+   4.0
   ]
  },
  "s0499_counting_fence_posts_till_morning": {
@@ -8943,21 +8975,25 @@
   "fix": "Give verse two one thing only Sister Odell would have seen, and write the bridge as call and response with an answer line."
  },
  "s0543_all_night_cypher": {
-  "total": 3.1,
+  "total": 4.55,
+  "best": "By my daughter's school picture and a dry cleaning card",
+  "worst": "Don't go soft on me, Quick, you'll make the busboy laugh",
+  "note": "A money quarrel between partners that turns unexpectedly touching with the ketchup-signed napkin.",
+  "fix": "Mark the voice changes in the last verse more clearly, since the lines trade speakers mid-bar.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 5.0,
+   "era": 4.5,
+   "artist": 5.0,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Pops looks out the window and he's shaking his head",
-  "worst": "Every word I'm saying is a slick little trick",
-  "note": "Clean party rap with a nice parents detail, but plain end rhymes and little wordplay or trading between the two voices.",
-  "fix": "Add inner rhymes and name-calling handoffs between Quickstep and Brass, with a shorter shoutable chant."
+  "ratings": [
+   4.5,
+   4.6
+  ]
  },
  "s0544_in_memory_of_kate": {
   "total": 4.25,
@@ -9502,24 +9538,24 @@
   ]
  },
  "s0574_cold_mornings_warm_kitchen": {
-  "total": 2.75,
+  "total": 4.2,
+  "best": "This apartment's a country and the president's me",
+  "worst": "Now his mail's on my table with my name on the light",
+  "note": "A sly, well-kept conceit with a soft landing in the last verse makes the drawer mean more than a drawer.",
+  "fix": "Rewrite the mail line so it clearly says his bills or his name are moving in.",
   "scores": {
-   "title": 3.0,
-   "genre": 2.0,
-   "era": 3.0,
-   "artist": 3.0,
-   "idea": 2.0,
-   "detail": 3.5,
-   "craft": 2.5,
-   "hook": 2.5
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.5
   },
-  "best": "Little cousins fighting on the cracked linoleum floor",
-  "worst": "Love is the thing that she's been giving",
-  "note": "A tender kitchen scene in nursery couplets with almost no flow or persona for a confident rapper.",
-  "fix": "Lengthen the lines with inner rhyme and put Lady Ember in the room as someone looking back from somewhere colder.",
   "ratings": [
-   2.6,
-   2.9
+   4.0,
+   4.4
   ]
  },
  "s0575_bus_route_in_the_snow": {
@@ -9603,76 +9639,88 @@
   "fix": "Cut the blanket cap and add a bridge saying why the other chair is empty."
  },
  "s0585_hydrant_season": {
-  "total": 3.6,
+  "total": 4.55,
+  "best": "I had one on approval. I returned him in June",
+  "worst": "I can read it to you, or a judge can, Poppy",
+  "note": "A sharp, specific stand against a loan officer with a superb chant, though so open a husband demand feels more 1970s than 1991.",
+  "fix": "Have Harlan hint at the husband question sideways, as a 1991 banker would, and drop 'Poppy'.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 4.5,
+   "genre": 4.5,
+   "era": 3.5,
+   "artist": 4.5,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.5,
+   "hook": 4.5
   },
-  "best": "Super in the stairwell with a wrench for the cap",
-  "worst": "Hydrant season, it's a cool kind of day",
-  "note": "A vivid block scene that moves from noon to dusk, though the rhyme is sparse and the hook trails off weakly.",
-  "fix": "Replace the last chorus line with something punchier and pack inner rhymes into the verses."
+  "ratings": [
+   4.4,
+   4.7
+  ]
  },
  "s0586_tar_beach_saturday": {
-  "total": 3.5,
+  "total": 4.1,
+  "best": "And I turned the meat over like the smoke was in there",
+  "worst": "Looking dumb, looking proud, looking grown, looking loyal",
+  "note": "A rich rooftop farewell told through small behavior, with a chorus gentler than the verses deserve.",
+  "fix": "Work Terry's leaving or the busted chair into the first half of the chorus.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 3.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.5,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 3.0
   },
-  "best": "Best seat in the house is the top of the town",
-  "worst": "Hold this night, it's a good one, note",
-  "note": "A likeable rooftop cookout with a solid chorus, but the rapping is loose and New York slang sits oddly on a Louisville crew.",
-  "fix": "Fix the 'note' line and give the group a handoff with their own names and West End details."
+  "ratings": [
+   4.2,
+   4.0
+  ]
  },
  "s0587_nickel_ice_pop_economics": {
-  "total": 2.75,
+  "total": 4.2,
+  "best": "I've been undefeated since the Friday I went down",
+  "worst": "I cut a beat so sharp that the needle got a saw",
+  "note": "Good old-school boasting that turns on Bernice, with a shout-back chorus that works, although some brags are filler.",
+  "fix": "Replace the needle-got-a-saw line and tighten Brass's verse so it sets up Monday instead of only boasting.",
   "scores": {
-   "title": 2.5,
-   "genre": 2.5,
-   "era": 3.5,
-   "artist": 3.0,
-   "idea": 2.5,
-   "detail": 3.0,
-   "craft": 2.5,
-   "hook": 2.5
+   "title": 4.5,
+   "genre": 4.0,
+   "era": 4.5,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.5
   },
-  "best": "Quarter in my pocket, I count it twice",
-  "worst": "Red one, blue one, which one did I",
-  "note": "The title promises a clever money lesson and the song delivers only a sweet summer treat.",
-  "fix": "Make the verses actual hustle arithmetic, with what a quarter buys and what the price went up to.",
   "ratings": [
-   2.7,
-   2.8
+   4.3,
+   4.1
   ]
  },
  "s0588_block_party_extension_cord": {
-  "total": 3.7,
+  "total": 3.8,
+  "best": "Sorry for the time I told you that your meatloaf was great",
+  "worst": "(rewritten since)",
+  "note": "The ex holding the power cord is a strong comic setup with a real turn, but the hook stumbles on its own punch line.",
+  "fix": "Replace 'a man with a board' with an image that plainly shows the party going dead.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 3.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.5,
+   "detail": 4.0,
+   "craft": 3.5,
+   "hook": 3.5
   },
-  "best": "Orange cord from the secondfloor sill",
-  "worst": "Moms bring the casseroles, nobody's ill",
-  "note": "The orange cord is a fine concrete hook for a block party, held back by filler rhymes and light flow.",
-  "fix": "Make the cord carry a turn, such as someone tripping it and the whole street waiting in silence."
+  "ratings": [
+   3.6,
+   4.0
+  ]
  },
  "s0589_down_at_the_creek_bend_baptizing": {
   "total": 3.9,
@@ -10311,55 +10359,67 @@
   "fix": "Replace 'a gold I couldn't assume' and break the chorus so 'earn it' is not split."
  },
  "s0629_ribbon_in_her_hair_beat_in_my_chest": {
-  "total": 3.4,
+  "total": 4.25,
+  "best": "You had all night, and you been sweet-talking pine",
+  "worst": "And I felt it go warm like the steam off a bath",
+  "note": "A charming role reversal with a confident persona and a shy geometry teacher drawn well.",
+  "fix": "Trade the bath-steam simile for one more image from his math class.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.5,
+   "artist": 5.0,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Looking at me like the DJ booked it",
-  "worst": "Said he picked it himself",
-  "note": "A sweet, well-furnished prom story, but the rhyme is light for rap and the hook's 'her' clashes with a narrator who is the girl wearing the flowers.",
-  "fix": "Make the hook consistent in point of view and add inner rhyme to the verses."
+  "ratings": [
+   4.1,
+   4.4
+  ]
  },
  "s0630_stamp_on_the_envelope": {
-  "total": 3.1,
+  "total": 4.25,
+  "best": "I had to make up a dead man and describe me the cake",
+  "worst": "It came out a gumball machine, it don't mean a thing!",
+  "note": "A bustling whodunit with a good twist that the groom himself talked, though the crowd of names blurs.",
+  "fix": "Cut the gumball ring aside and keep the suspects to two so the reveal hits cleaner.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 2,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.5,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.5,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Blue paper, my name",
-  "worst": "Open up the mailbox, let the sunshine shine",
-  "note": "A clear, friendly story with a reply that pays off, but the rhymes are simple and the chorus is too soft and sugary for a boom-bap crew.",
-  "fix": "Trade verses between two voices with denser rhyme and name what caused the falling out."
+  "ratings": [
+   4.5,
+   4.0
+  ]
  },
  "s0631_sweep_up_the_block": {
-  "total": 3.6,
+  "total": 4.2,
+  "best": "Eighteen minutes of saxophone, same eight bars",
+  "worst": "I say, \"Is this seat taken?\" She says, \"Only by air\"",
+  "note": "A warm, well-built last-dance story in which the DJ's trick pays off the request.",
+  "fix": "Swap the stock pickup-line exchange for something only this woman at the coat check would say.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 3.5,
+   "genre": 4.0,
+   "era": 4.5,
+   "artist": 4.5,
+   "idea": 4.5,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Mrs. Perkins on the porch",
-  "worst": "Dust turns to music, we're a working troop",
-  "note": "A cheerful, coherent block cleanup with a good party chant, though the flow is nursery-simple even for old school.",
-  "fix": "Let the two rappers trade boasts about who sweeps best, with inner rhymes."
+  "ratings": [
+   3.9,
+   4.5
+  ]
  },
  "s0632_april_needs_a_partner": {
   "total": 4.2,
@@ -10846,21 +10906,25 @@
   "fix": "Give the reply some bite, such as her sending the note back with the spelling corrected."
  },
  "s0665_clock_in_cipher": {
-  "total": 3.4,
+  "total": 4.05,
+  "best": "Croissant, mon-sewer, and a croissant for y'all",
+  "worst": "I was born in sunglasses, I wore a cape to school",
+  "note": "Lively, funny crew boasting with a warm ending, though it is a string of gags more than a situation that builds.",
+  "fix": "Let the third verse's loyalty turn arrive earlier and set it up with a stranger who actually shows up.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 3,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 3.5,
+   "genre": 4.5,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 3.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.5
   },
-  "best": "Bus stop on Mason with the steam off the grates",
-  "worst": "Every man on the line is a piece of the thing",
-  "note": "Solid factory-shift detail and a good chant, but the rhymes are plain end couplets and the cipher in the title never appears.",
-  "fix": "Add inner rhyme and trade bars between members so the shift becomes an actual cipher."
+  "ratings": [
+   4.3,
+   3.8
+  ]
  },
  "s0666_last_transfer_home": {
   "total": 4.2,
@@ -10880,55 +10944,67 @@
   "fix": "Tighten the last verse's weak filler couplet and push more inner rhyme through it."
  },
  "s0667_friday_check_cashed": {
-  "total": 3.6,
+  "total": 4.25,
+  "best": "By the time that I own it, it'll fit where it pinches",
+  "worst": "He's been swearing that loan since he had him no phone",
+  "note": "The envelopes and the solo steak dinner make a small triumph vivid and earned.",
+  "fix": "Fix the brother couplet, and let the hook lean on 'Table for one'.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 3.0,
+   "genre": 4.0,
+   "era": 4.5,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 5.0,
+   "craft": 4.5,
+   "hook": 4.0
   },
-  "best": "Laundromat's a sauna and the dryers hum a tune",
-  "worst": "But Friday's got a fire that I've been hired",
-  "note": "A bright payday stroll with a good chant and neighborhood color, though the flow is simple and a few lines are forced.",
-  "fix": "Rewrite the fire and hired couplet and add more wordplay around the money math."
+  "ratings": [
+   4.1,
+   4.4
+  ]
  },
  "s0668_dryer_number_six": {
-  "total": 3.4,
+  "total": 3.7,
+  "best": "If you can't see the supper, you can't say what you got",
+  "worst": "Told her I was trained by a French kind of guy",
+  "note": "A lively but familiar bad-cook date that gets by on its shouted hook and its bologna medallions.",
+  "fix": "Add a less expected twist than the smoke alarm and confession.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 3.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 3.5,
+   "idea": 3.5,
+   "detail": 4.0,
+   "craft": 3.5,
+   "hook": 4.0
   },
-  "best": "Hot clothes fresh like a loaf from the oven",
-  "worst": "Magazine from last year and a candy for a treat",
-  "note": "A warm, well-observed laundromat sketch, but the rhyme is mostly plain end rhyme and the title dryer gets only one line.",
-  "fix": "Make dryer number six the thread of all three verses and pack inner rhymes into the bars."
+  "ratings": [
+   3.7,
+   3.7
+  ]
  },
  "s0669_six_oclock_whistle": {
-  "total": 3.2,
+  "total": 4.1,
+  "best": "When the wind take the rug, it's the toupee you see first",
+  "worst": "Take him out to your house, let him read it, let him look",
+  "note": "A satisfying workplace revenge story with a fine chant, muddied where the firing and the comeback are hard to follow.",
+  "fix": "Recast the Monday confrontation so it is plain that the crew is daring Dunlap to show the boss the driveway.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.5,
+   "artist": 4.0,
+   "idea": 4.5,
+   "detail": 4.5,
+   "craft": 3.5,
+   "hook": 4.0
   },
-  "best": "Says he blew that whistle once, and he was there",
-  "worst": "A river of workers and a parade you can't stop",
-  "note": "A likable block-party chant with a good old-man cameo, but it rhymes like a children's song and drops the rhyme altogether in verse two.",
-  "fix": "Rewrite the unrhymed wail/stop couplet and trade verses between distinct voices with denser inner rhyme."
+  "ratings": [
+   3.8,
+   4.4
+  ]
  },
  "s0670_night_shift_prayer_line": {
   "total": 4.25,
@@ -11566,59 +11642,67 @@
   "fix": "Make the dinner bell stand for the last call home in a final verse, and mend the pause/porch rhyme."
  },
  "s0710_stoop_steps_and_spaghetti": {
-  "total": 3.2,
+  "total": 4.05,
+  "best": "Got a mushroom in the bathroom, got a face on the wall",
+  "worst": "Gaines sat down on the steps, then he sat there again",
+  "note": "Vivid tenants' revenge farce with real rent politics under it, let down by a soft chorus tag.",
+  "fix": "Trade 'let's give 'em a walk' for a shout that names what the tenants plan to show the buyers.",
   "scores": {
-   "title": 4.0,
-   "genre": 2.5,
-   "era": 3.5,
-   "artist": 3.0,
-   "idea": 3.0,
-   "detail": 4.0,
-   "craft": 2.5,
+   "title": 3.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 5.0,
+   "craft": 4.0,
    "hook": 3.0
   },
-  "best": "I climb the steps with a loaf in my hand",
-  "worst": "she's in the window, like she planned",
-  "note": "Nice block-and-grandma pictures, but it is a sing-song family poem with end rhymes only and no crew trading lines.",
-  "fix": "Pack the verses with inner rhyme, pass lines between voices and cut the chorus to a chant.",
   "ratings": [
-   2.8,
-   3.6
+   4.0,
+   4.1
   ]
  },
  "s0711_report_card_on_the_fridge": {
-  "total": 3.4,
+  "total": 4.05,
+  "best": "Then my left hip resigned from the medical plan",
+  "worst": "(rewritten since)",
+  "note": "A solid physical-comedy party rap with a shoutable argument for a chorus, though the third verse gets crowded and loose before the payoff.",
+  "fix": "Give DJ Brass his own lines in the verses so the duet is heard beyond the chorus, and replace the 'he's a slob' filler.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 3.5,
+   "genre": 4.0,
+   "era": 4.5,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.5
   },
-  "best": "says, son, I got Fs myself",
-  "worst": "it's not the grade, it's the pride by the door",
-  "note": "The dad's confession and the sister's jab are funny and human, but the rhyming is far too thin for a dueling old-school pair.",
-  "fix": "Have the two rappers trade couplets with inner rhymes about each grade, and lose 'pride by the door'."
+  "ratings": [
+   3.9,
+   4.2
+  ]
  },
  "s0712_keys_on_the_hook": {
-  "total": 3.3,
+  "total": 4.3,
+  "best": "You said, \"Smudge it, I'll haunt you,\" and caught me crying",
+  "worst": "From the man with the boat to the year with the maid",
+  "note": "Grief told through an address book, specific and unsentimental, with a last verse that earns the title again.",
+  "fix": "Clarify the line about the man with the boat and the maid so the old addresses read at once.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 2,
-   "hook": 3
+   "title": 4.0,
+   "genre": 3.5,
+   "era": 4.5,
+   "artist": 4.0,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "a shoebox of tapes under the bed",
-  "worst": "keys on the hook, I'm home, I'm free",
-  "note": "A quietly affecting homecoming with good details, but it barely rhymes and has no persona or flow, so it reads as a ballad rather than a rap.",
-  "fix": "Build the verses on tight multisyllable rhyme and say what the road did to her."
+  "ratings": [
+   4.2,
+   4.4
+  ]
  },
  "s0713_mother_s_birthday_swing": {
   "total": 3.25,
@@ -12754,21 +12838,25 @@
   "fix": "Give the chorus a turn on 'one', for instance the second place setting he keeps sending back."
  },
  "s0783_rent_party_rhythm": {
-  "total": 3.0,
+  "total": 4.25,
+  "best": "And you could've heard a dime change its mind in the room",
+  "worst": "Man at the board didn't bother to find her",
+  "note": "A pointed, funny studio showdown in the MC Lyte line, with a hook that answers back.",
+  "fix": "Replace the muddy second line with a clear insult from the man at the board.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 3,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 2,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.5,
+   "era": 4.5,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.5,
+   "hook": 4.0
   },
-  "best": "Somebody's paying rent, and we're asking for more",
-  "worst": "Cousin brought the records and a bag of treats",
-  "note": "A warm community scene and a good chant, but it is a sung party song with end rhyme only, no persona or wordplay from the rapper.",
-  "fix": "Write the verses with inner rhyme and a first-person voice: whose rent, how much is short, what Lady Ember brings."
+  "ratings": [
+   4.0,
+   4.5
+  ]
  },
  "s0784_river_bend_sunday": {
   "total": 3.0,
@@ -13436,24 +13524,24 @@
   "fix": "Finish the thought in the chorus with a clever turn on leaving and calling."
  },
  "s0823_corner_store_chronicles": {
-  "total": 3.0,
+  "total": 4.35,
+  "best": "We was saying he had sold out, he was paying for us all",
+  "worst": "Said he traded in the mic for a pension and chains",
+  "note": "A moving crew story whose hidden studio payments recast everything, with a refrain that honors it.",
+  "fix": "Sharpen the loose opening pair about the speech and the rhymes, which scan weakly.",
   "scores": {
-   "title": 3.5,
-   "genre": 3.0,
+   "title": 4.0,
+   "genre": 4.0,
    "era": 4.0,
-   "artist": 3.0,
-   "idea": 3.0,
-   "detail": 3.5,
-   "craft": 2.0,
-   "hook": 2.5
+   "artist": 4.5,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Old man Sam counts the change",
-  "worst": "Talking soft as silk",
-  "note": "Warm neighborhood detail, but the simple couplets have almost no inner rhyme, persona or chant worth the name.",
-  "fix": "Pack the bars with internal rhyme and give each verse one regular's actual story.",
   "ratings": [
-   2.9,
-   3.1
+   4.4,
+   4.3
   ]
  },
  "s0824_meet_me_at_the_landing": {
@@ -18923,24 +19011,24 @@
   "fix": "Replace 'and camp' with a true rhyme for 'lamp', or rebuild the last two lines as a short answered call."
  },
  "s1142_corner_store_cipher": {
-  "total": 2.85,
+  "total": 4.2,
+  "best": "I had wrote fifty songs about bein' so hard",
+  "worst": "Well, it ain't on a vine, see, I've been gone a while",
+  "note": "A moving, exact story of a son paying off his father's tobacco note in secret, with a hook more solemn than catchy.",
+  "fix": "Name the father again in the last verse, since 'he' slides between banker and daddy.",
   "scores": {
-   "title": 3.5,
-   "genre": 3.0,
-   "era": 3.5,
-   "artist": 3.0,
-   "idea": 3.0,
-   "detail": 2.5,
-   "craft": 2.5,
-   "hook": 2.5
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 3.0
   },
-  "best": "Old man at the counter nods his head",
-  "worst": "Everybody's rhyming, everybody's from",
-  "note": "Nice corner-store setting, but the rap has almost no inner rhyme or wordplay and some lines collapse into filler.",
-  "fix": "Rewrite verse two with inner rhymes and real boasts, and finish the sentence that stops at 'everybody's from'.",
   "ratings": [
-   2.3,
-   3.4
+   4.2,
+   4.2
   ]
  },
  "s1143_feed_store_radio": {
@@ -19602,24 +19690,24 @@
   "fix": "Rewrite the last line of verse 2 so it plainly says the Lord counts what was left for others."
  },
  "s1184_louisville_drawl": {
-  "total": 2.9,
+  "total": 4.5,
+  "best": "But a man who'll sell his mouth got no place left to eat",
+  "worst": "Had a number with commas, had a pen with a cap",
+  "note": "Regional pride with wit, a persona and a payoff at a thousand a vowel; it could only be this kid's record.",
+  "fix": "Trim the pen-with-a-cap filler for a sharper picture of the contract.",
   "scores": {
    "title": 4.0,
-   "genre": 3.0,
-   "era": 3.5,
-   "artist": 3.0,
-   "idea": 2.5,
-   "detail": 3.0,
-   "craft": 2.0,
-   "hook": 3.0
+   "genre": 5.0,
+   "era": 4.0,
+   "artist": 5.0,
+   "idea": 4.5,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.5
   },
-  "best": "Every word's a hammock",
-  "worst": "Louisville drawl, you know",
-  "note": "A likable subject with one lovely image, but it is a nursery-simple chant with almost no rhyme density, wordplay or chip on the shoulder for a 1992 rapper.",
-  "fix": "Write sixteen-bar verses with inner rhyme that go after the people who mocked how he talks.",
   "ratings": [
-   2.7,
-   3.1
+   4.5,
+   4.5
   ]
  },
  "s1185_thirty_cents_a_dozen": {
@@ -20968,24 +21056,24 @@
   "fix": "Give the bass lead an answering line in the chorus and name one person waiting on the far bank."
  },
  "s1268_bus_pass_poetry": {
-  "total": 3.25,
+  "total": 4.2,
+  "best": "So I ain't been robbed, y'all, I left the door wide",
+  "worst": "He would ask for one bite, and the bone would go in",
+  "note": "A roast of a toast that turns into an honest confession in the third verse, which is what lifts it above a joke record.",
+  "fix": "Rewrite the 'one bite' line so the childhood mooching reads at first hearing.",
   "scores": {
    "title": 4.0,
-   "genre": 3.0,
-   "era": 4.0,
-   "artist": 3.0,
-   "idea": 3.5,
-   "detail": 3.5,
-   "craft": 2.5,
-   "hook": 3.0
+   "genre": 4.0,
+   "era": 4.5,
+   "artist": 4.0,
+   "idea": 5.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "Old lady's got her groceries stacked",
-  "worst": "Rolling down Broadway like it's heaven",
-  "note": "A likable title and real bus-ride detail, but the rapping is plain end rhymes with no inner rhyme, wordplay or chip on the shoulder.",
-  "fix": "Rewrite the verses with stacked internal rhymes and some Louisville attitude, such as who doubts him and what he says back.",
   "ratings": [
-   2.9,
-   3.6
+   4.1,
+   4.3
   ]
  },
  "s1269_cold_coffee_at_the_depot": {
@@ -21647,21 +21735,25 @@
   "fix": "Add a testimony verse saying what kind of winter the singer has come through."
  },
  "s1310_cooler_door_cipher": {
-  "total": 3.0,
+  "total": 4.35,
+  "best": "Sixty spaces for the people who don't ride out here with us",
+  "worst": "He was sawing at the satin while the whole council toiled",
+  "note": "Sharp, humane civic satire with a Cleveland address and a chant that bites.",
+  "fix": "Tighten the last verse so the little sister's question is the peak and the sneeze business is trimmed.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 3,
-   "artist": 3,
-   "idea": 3,
-   "detail": 4,
-   "craft": 2,
-   "hook": 2
+   "title": 4.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.5,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Mrs. Lee brings out a bag of ice",
-  "worst": "Every verse is a good sound",
-  "note": "The corner-store scene is warm and specific, but the rapping itself has almost no rhyme density or wordplay and only talks about having bars.",
-  "fix": "Rewrite the verses with inner rhymes and actual punch lines from each member instead of reporting that Mike and Jay rhyme."
+  "ratings": [
+   4.4,
+   4.3
+  ]
  },
  "s1311_feed_store_calendar": {
   "total": 4.25,
@@ -22363,24 +22455,24 @@
   "fix": "Name the particular trouble she is scrubbing out before the bridge."
  },
  "s1352_hydrant_fountain_days": {
-  "total": 3.2,
+  "total": 4.3,
+  "best": "Nothing 'bout the pencil marks that measured every head",
+  "worst": "He said, \"Two thousand,\" easy, like he's ordering a stew",
+  "note": "A tense, concrete auction story with a real rescue and a perfect last exchange, held back only by sounding like one narrator rather than a tag-team crew.",
+  "fix": "Split the bidding and the rescue between voices so it is recognisably Tru Element.",
   "scores": {
    "title": 4.0,
-   "genre": 2.5,
-   "era": 3.5,
+   "genre": 4.0,
+   "era": 4.5,
    "artist": 3.5,
-   "idea": 2.5,
-   "detail": 4.0,
-   "craft": 2.5,
-   "hook": 3.0
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Beat on a bucket, flip on a lid",
-  "worst": "Auntie's got the grill and a pan",
-  "note": "Pleasant block-summer pictures written as a pop song, with almost no inner rhyme, wordplay or separate voices for a crew.",
-  "fix": "Rewrite the verses as dense traded bars with internal rhymes and give each MC a persona.",
   "ratings": [
-   2.7,
-   3.7
+   4.2,
+   4.4
   ]
  },
  "s1353_casserole_number_nine": {
@@ -26522,21 +26614,25 @@
   "fix": "Turn the round-the-block fare into the chorus's wit: paying to go nowhere."
  },
  "s1600_paper_route_philosophy": {
-  "total": 3.2,
+  "total": 4.0,
+  "best": "And bologna cut in hearts under every last star",
+  "worst": "Heels as high as the price on a diamond ring",
+  "note": "A charming broke-man date with a neat reveal about the fuel line, carried by the pictures more than the mild chorus.",
+  "fix": "Put a punchier chant on the back half of the chorus and let some of Kid Cumberland's chip show.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 2,
-   "hook": 2
+   "title": 3.5,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 3.5,
+   "idea": 4.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "Some folks read the box scores first",
-  "worst": "Gets more than just a worm",
-  "note": "A likeable persona with real neighbors, but there is barely any rhyme or wordplay, which sinks it as hip hop.",
-  "fix": "Rewrite the verses in rhymed couplets with inner rhyme, keeping Delgado and Hargrove."
+  "ratings": [
+   3.9,
+   4.1
+  ]
  },
  "s1601_rhinestone_ashtray": {
   "total": 3.9,
@@ -27172,21 +27268,25 @@
   "fix": "Make the mother's reply a sharper joke that clearly reacts to the smell."
  },
  "s1641_lunch_line_legend": {
-  "total": 3.5,
+  "total": 4.3,
+  "best": "So don't sweat in the pits, don't you spill on the vest",
+  "worst": "And these people would follow me clean into France",
+  "note": "A Derby-day caper in a dead man's suit, with escalating trouble and a generous twist from the widow.",
+  "fix": "Replace the France line, which is there only for the rhyme, with something from the track.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 3,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Fruit cup gets traded, nothing cheap",
-  "worst": "About the legend of the lunch ladies' bids",
-  "note": "Fun, specific cafeteria boasting with steady end rhymes but little inner rhyme and some lines that exist only to rhyme.",
-  "fix": "Tighten verse two and three with internal rhymes and give the legend one actual feat."
+  "ratings": [
+   4.3,
+   4.3
+  ]
  },
  "s1642_pressed_and_waiting": {
   "total": 4.3,
@@ -27826,24 +27926,24 @@
   "fix": "Rewrite 'And the song is followed after' and give the choir an answer line in the chorus."
  },
  "s1682_paper_route_prophet": {
-  "total": 3.0,
+  "total": 4.0,
+  "best": "He's a sofa with legs, and he's used to a load",
+  "worst": "Well, they might not been clowns, I'd had more than I said",
+  "note": "A lively courtroom tall tale, but it plays like a novelty story song more than a young rapper with something to prove.",
+  "fix": "Put a harder chant in the chorus and more inner rhyme in the chase verse.",
   "scores": {
    "title": 3.5,
-   "genre": 2.0,
+   "genre": 3.5,
    "era": 4.0,
    "artist": 3.5,
-   "idea": 2.5,
-   "detail": 3.5,
-   "craft": 2.5,
-   "hook": 2.5
+   "idea": 4.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "Dog named Tank chases my wheel",
-  "worst": "Rolling in my theme",
-  "note": "Good neighbourhood pictures and a fine title, but it has almost no rhyme density or wordplay and never shows why he is a prophet.",
-  "fix": "Write full bars with inner rhymes in which the kid foretells things from the headlines he delivers.",
   "ratings": [
-   3.0,
-   3.0
+   3.9,
+   4.1
   ]
  },
  "s1683_tobacco_barn_dance": {

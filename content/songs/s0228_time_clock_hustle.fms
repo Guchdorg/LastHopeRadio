@@ -1,58 +1,75 @@
-# time clock hustle: est 3:03
+# according to brass: rewrite
 id: s0228_time_clock_hustle
-title: Time Clock Hustle
+title: According to Brass
 artist: a148_mc_quickstep_and_dj_brass
 year: 1990
 genre: hiphop
-mood: upbeat, defiant
+mood: upbeat, wry
 energy: 4
-tod: day
+tod: evening, night
 weather: any
 season: any
 phase: any
-themes: work, freedom, humor
+themes: humor, friends, river
 vocal: duet
-bpm: 94
-style: 1990 boom-bap hip hop, hard drum break, funky horn sample, deep bassline, vinyl scratches, two confident male MCs trading bars, clean
+bpm: 96
 seed: 18445
-form: intro verse chorus verse2 chorus bridge verse3 chorus outro
 source: library
+style: 1990 boom-bap hip hop, hard drum break, funky horn sample, deep bassline, vinyl scratches, MC tall tale with DJ interrupting, clean
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:40
 
 [section intro]
 bars: 4
 [section verse]
 bars: 12
-lyrics: Wake up at six with the sun in my face
-lyrics: bus pass in my pocket, got a long way to chase
-lyrics: punch in at seven, got a vest and a name
-lyrics: every day is the same, but I'm not the same
-lyrics: make a dollar, make a plan, make a way, make a stand
-lyrics: got a dream in my head and a pen in my hand
+lyrics: Let me tell you 'bout the night that I rocked on the lake
+lyrics: On a yacht with a ballroom and a ten-foot cake
+lyrics: (It was a ferry.) It was a vessel of class
+lyrics: With a chandelier swinging made of genuine glass
+lyrics: (It was a bulb.) And the mayor was aboard
+lyrics: With a duchess from Europe and a man with a sword
+lyrics: (That was the cook.) When a wind came a-howling
+lyrics: The captain went pale and the engine was growling
+lyrics: He said, "Is there a doctor? Is there anyone brave?
+lyrics: Is there anyone fresh who can talk to a wave?"
+lyrics: I adjusted my collar like a man of the night
+lyrics: I said, "Step aside, sailor, this is work for a mic"
 [section chorus]
-bars: 8
-lyrics: It's the time clock hustle, push the card, take the time
-lyrics: nine to five, but the rhyme's all mine
-lyrics: it's the time clock hustle, I'm on the grind
-lyrics: clocking out with a beat in my mind
+bars: 4
+lyrics: That's how it happened! (No, it didn't!)
+lyrics: I swear on my mother! (Leave her out of it!)
+lyrics: Big waves, big crowd, and I rhymed till it passed
+lyrics: That's how it happened! (Not according to Brass!)
 [section verse2]
 bars: 12
-lyrics: Lunch is thirty minutes, got a sandwich and a song
-lyrics: scribbling on a napkin where the rhymes belong
-lyrics: my boss thinks I'm slacking but I'm working on the flow
-lyrics: and a rhyme is just a job that you can't let go
-lyrics: saving up for turntables, saving up for a mic
-lyrics: one day I'll be a legend, that's the way I like
-[section bridge]
+lyrics: So the boat's going sideways, the duchess is green
+lyrics: I got one foot up on the buffet machine
+lyrics: I rhymed so smooth that the water lay flat
+lyrics: A sturgeon jumped on deck just to ask for my hat
+lyrics: (It was a perch.) It was the size of a couch
+lyrics: It had whiskers, a grin and a quarter in its pouch
+lyrics: The mayor started crying, said, "You've rescued the fleet"
+lyrics: And he gave me the key to the city and a seat
+lyrics: (He gave you a towel.) It was a ceremonial towel
+lyrics: And the man with the sword took a knee and a vow
+lyrics: The duchess wrote her number on the back of my hand
+lyrics: Said, "Come rule my little country, I'll buy you a band"
+[section solo]
 bars: 8
-lyrics: Check it, check it, one two, one two
-lyrics: whatever you do, do it well, you do
-lyrics: if the work is honest, it's all the same
-lyrics: punch the clock, then punch the game
 [section verse3]
-bars: 8
-lyrics: Friday at five and the whole crew's out
-lyrics: we're laughing on the corner, there's no doubt
-lyrics: we made it through the week with a smile and a rhyme
-lyrics: and we'll do it all again, in time
+bars: 12
+lyrics: All right, Brass, Mister Truthful, tell the people your way
+lyrics: Okay. It's a Sunday, it's the dockworkers' day
+lyrics: He ate four chili dogs before we ever left shore
+lyrics: He got sick on the second song and lay on the floor
+lyrics: The boat never rocked, it was as still as a plate
+lyrics: He just hollered "We're sinking!" to a lady named Kate
+lyrics: Who was seventy, patient, and a nurse on her break
+lyrics: She held his little hand till we got back off the lake
+lyrics: Now that is a lie. I was resting my eyes
+lyrics: I was writing new material and looking at the skies
+lyrics: You were calling for your mama. I was calling for the crew
+lyrics: The duchess loves me! (That was Kate.) Well, she'll do!
 [section outro]
 bars: 4

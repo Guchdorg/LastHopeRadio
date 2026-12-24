@@ -1,6 +1,6 @@
-# two turntables, one town: est 3:02
+# why you got my sister's keys?: rewrite
 id: s0172_two_turntables_one_town
-title: Two Turntables, One Town
+title: Why You Got My Sister's Keys?
 artist: a148_mc_quickstep_and_dj_brass
 year: 1988
 genre: hiphop
@@ -10,50 +10,66 @@ tod: day, evening
 weather: any
 season: summer
 phase: any
-themes: small_town, friends, humor
+themes: family, friends, humor
 vocal: duet
-source: library
-bpm: 100
-style: 1988 old-school hip hop, scratched turntables, snappy drum machine, funky bass line, two rapped voices trading lines, playful party energy, chant hook
+bpm: 108
 seed: 17228
-form: intro verse hook verse2 hook break hook outro
+source: library
+style: 1988 old-school hip hop, fast party rap, scratched turntables, snappy drum machine, funky bass line, MC and DJ arguing in rhyme, shouted chant hook
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:31
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
 bars: 12
-lyrics: Check it, check it, from the town you never heard
-lyrics: where the biggest thing around is a water tower bird
-lyrics: I'm MC Quickstep, got the mic in my hand
-lyrics: DJ Brass on the wheels, and he's the master of the band
-lyrics: Two turntables, one town, that's the whole plan
-lyrics: set up on a flatbed with a lemonade stand
-lyrics: sound check, sound check, one, two, three
-lyrics: Mrs. Johnson in the front row shaking her knee
-lyrics: Crates of vinyl dusty from the thrift store sale
-lyrics: every record's got a story and a funky tail
-lyrics: we don't need a stadium, we don't need a stage
-lyrics: just a plug in the wall and a block-party page
-[section verse2 < verse]
-lyrics: Brass, take it away, let the needle drop
-lyrics: cut it, scratch it, never gonna stop
-lyrics: I got rhymes for the barber, rhymes for the baker
-lyrics: rhymes for the guy who fixes the paving maker
-lyrics: Little kids pop-locking on the church-lot ground
-lyrics: grandpa's got the cane and he's spinning around
-lyrics: nobody's too cool and nobody's too old
-lyrics: when the beat drops in, we're a story told
-lyrics: Corner store is shaking with the bass from the van
-lyrics: can't stop the rhythm, can't stop the clan
-lyrics: from the left to the right, from the porch to the street
-lyrics: one town, one beat, and the whole crowd's on its feet
-[section hook]
-bars: 8
-lyrics: Two turntables, one town, spin it around
-lyrics: two turntables, one town, bring the sound
-lyrics: everybody in the place, put your hands in the air
-lyrics: two turntables, one town, we don't care
-[section break]
-bars: 16
-[section outro]
+lyrics: Hold the record, stop the party, put the lights up, please
+lyrics: There's a rabbit's foot a-swinging from my partner's keys
+lyrics: It's a pink one, bald one, missing half of a toe
+lyrics: And I won it for my sister at a ring toss show
+lyrics: (Lots of rabbits got feet.) Not with nail polish, clown
+lyrics: (Found it on the sidewalk.) On the north side of town?
+lyrics: Now what about them Sundays when you said you had the flu
+lyrics: And that Monday you were humming while you shined your shoe
+lyrics: You got cologne now, you floss, and you're neat
+lyrics: You're eating vegetables, you never ate but meat
+lyrics: And Tanya's got a crate of old forty-fives by her chair
+lyrics: Alphabetized, Brass! Now who did that there?
+[section chorus]
 bars: 4
+lyrics: Why you got my sister's keys? (Man, I can explain!)
+lyrics: Why you got my sister's keys? (Man, it's not a thing!)
+lyrics: Start from the beginning, take it slow, if you please
+lyrics: No, faster! Why you got my sister's keys?
+[section verse2]
+bars: 12
+lyrics: All right, Quick, sit down, you are turning kind of blue
+lyrics: It was back around Easter, she had nothing else to do
+lyrics: (Watch it.) She had plenty! She's a woman with a plan
+lyrics: But her kitchen sink was backing and she needed a man
+lyrics: (You can't plumb!) I can't plumb, so I flooded the hall
+lyrics: And we sat up on the counter and we talked about it all
+lyrics: She said I'm kind of funny when I'm not trying to be
+lyrics: She said, "Don't tell my brother, he's a baby." (That's me?)
+lyrics: So I've been sneaking out her window like a cat with a date
+lyrics: I hid inside the shower while you cleaned off her plate
+lyrics: Remember when you borrowed her umbrella from the rack?
+lyrics: I was standing right behind it with her robe on my back
+[section solo]
+bars: 8
+[section verse3]
+bars: 12
+lyrics: Then the door swings open, here's my sister with the mail
+lyrics: Said, "I'm thirty, I've got dental, and I don't need bail
+lyrics: I can pick my own trouble, I can pick my own fool
+lyrics: And I picked this one, Leon, so you're gonna be cool"
+lyrics: I said, "Tanya, he's a DJ! He owns one pair of jeans
+lyrics: He thinks a balanced dinner is a hot dog and some beans
+lyrics: He will leave you for a record, he will borrow your car"
+lyrics: She said, "He learned it from somebody. I know who you are"
+lyrics: Well, she had me. So I asked him, man to man, on the floor
+lyrics: "Do you love her?" and he couldn't find his mouth anymore
+lyrics: First time in eight years that I saw him stall
+lyrics: Keep the keys, fool. But you're knocking when I call
+[section outro]
+bars: 8

@@ -121,9 +121,9 @@ Sing along if you've got a window to hide behind.
 
 @intro_s0363_02
 #: category=intro for_song=s0363_bus_fare_math
-Dollar twenty-five, and a pocket full of pennies.
-Easy Mike Rollins, nineteen ninety-one, Bus Fare Math.
-A Lexington kid with a notebook of verses, and every one of them is enough.
+A number on a matchbook and an answering machine.
+Easy Mike Rollins, nineteen ninety-one, After the Beep.
+He left five messages. Count along.
 
 @intro_s0364_02
 #: category=intro for_song=s0364_bluegill_sunday
@@ -391,9 +391,9 @@ His sermons run longer than his songs, and I'm honestly fine with that.
 
 @intro_s0408_02
 #: category=intro for_song=s0408_tomato_season
-One a day for the neighbors, that's the rule of the lot.
+A proud man, a plant on the stair, and some twine.
 Easy Mike Rollins, nineteen ninety-one, Tomato Season.
-A vacant lot behind a church, turned green. I love this kid.
+Water yours. I mean that more ways than one.
 
 @intro_s0409_02
 #: category=intro for_song=s0409_bingo_night_at_the_fire_hall
@@ -661,9 +661,9 @@ Shiloh Road Harmonizers, nineteen sixty-eight, Covered Dish Shout.
 
 @intro_s0453_02
 #: category=intro for_song=s0453_last_pick_on_the_blacktop
-July, the court is hot, and nobody's picking him.
-Then a jumper from the corner.
-Easy Mike Rollins, nineteen ninety-one, Last Pick on the Blacktop.
+A cabin, a hot tub, and a heifer that looked sad.
+Mind your turns out there.
+Easy Mike Rollins, nineteen ninety-one, We Are Not Lost.
 
 @intro_s0454_02
 #: category=intro for_song=s0454_flood_line_on_the_doorframe
@@ -931,9 +931,10 @@ It sounds like a Sunday I wish I'd gone to.
 
 @intro_s0498_02
 #: category=intro for_song=s0498_plan_b_is_my_middle_name
-When the door slams shut, find a window.
-Easy Mike Rollins, nineteen ninety-one, with Plan B Is My Middle Name.
-He lost the plant job, not his mind. I like that.
+Somebody's way down in the back of a little red book.
+Easy Mike Rollins, nineteen ninety-one,
+with Plan B Is My Middle Name.
+I've been the spare tire myself.
 
 @intro_s0499_02
 #: category=intro for_song=s0499_counting_fence_posts_till_morning
@@ -1201,9 +1202,9 @@ That voice can lift a roof, and a bad mood.
 
 @intro_s0543_02
 #: category=intro for_song=s0543_all_night_cypher
-Pass the mic around and do it right, all night till the break.
-MC Quickstep and DJ Brass, nineteen ninety, All Night Cypher.
-Older than my turntable, and twice as cool.
+A napkin contract, fifty-fifty till they die.
+MC Quickstep and DJ Brass, nineteen ninety,
+Half of Sixty Dollars.
 
 @intro_s0544_02
 #: category=intro for_song=s0544_in_memory_of_kate
@@ -1387,9 +1388,9 @@ Louisville's own. Every one a hero of mine.
 
 @intro_s0574_02
 #: category=intro for_song=s0574_cold_mornings_warm_kitchen
-Ice on the pump, the dog by the door, cousins fighting on the cracked linoleum.
-Lady Ember, nineteen ninety-two, Cold Mornings, Warm Kitchen.
-Best new voice we got, and the last one in.
+First a toothbrush. Then a sock, then his mail.
+Lady Ember has some rules about that.
+Nineteen ninety-two, One Drawer.
 
 @intro_s0575_02
 #: category=intro for_song=s0575_bus_route_in_the_snow
@@ -1454,27 +1455,28 @@ Grab a partner. Or a broom. I'm not judging.
 
 @intro_s0585_02
 #: category=intro for_song=s0585_hydrant_season
-Mrs. Bell on her stoop with a paper fan, Granddad's radio on the sill.
-Lady Ember, nineteen ninety-one, Hydrant Season.
-Ninety-five degrees and the asphalt's gone soft.
+She saved eight years for a house with a porch.
+Then the bank asked where her husband was.
+Lady Ember, Is There a Mister.
 
 @intro_s0586_02
 #: category=intro for_song=s0586_tar_beach_saturday
-Grill on the gravel by the water tower, and an uncle turning the dial.
-The Mason Street Crew, nineteen ninety, Tar Beach Saturday.
-Everybody should know a roof like that.
+The Mason Street Crew, nineteen ninety.
+This one's Best Seat in the House.
+If somebody's got a chair saved for you, go sit in it.
 
 @intro_s0587_02
 #: category=intro for_song=s0587_nickel_ice_pop_economics
-A quarter in his pocket and he counts it twice, and the fan blows paper around.
-MC Quickstep and DJ Brass, nineteen eighty-nine, Nickel Ice Pop Economics.
-My allowance never stretched either.
+He's never lost, as long as you start counting late.
+MC Quickstep and DJ Brass, nineteen eighty-nine,
+Undefeated Since Tuesday.
 
 @intro_s0588_02
 #: category=intro for_song=s0588_block_party_extension_cord
-Orange cord from the second-floor sill, turntable on a card table.
-Easy Mike Rollins, nineteen ninety, Block Party Extension Cord.
-Mister Fields brought the peach cobbler. Good man.
+Speakers on a chair, and no power.
+Then she leans out on the second floor.
+Easy Mike Rollins, nineteen ninety,
+Block Party Extension Cord.
 
 @intro_s0589_02
 #: category=intro for_song=s0589_down_at_the_creek_bend_baptizing
@@ -1718,21 +1720,21 @@ I'm saving her records. Here's one.
 
 @intro_s0629_02
 #: category=intro for_song=s0629_ribbon_in_her_hair_beat_in_my_chest
-Prom night, gym lights, crepe paper in the air.
-He said he picked it himself. She said, I beg your pardon.
-Lady Ember, nineteen ninety-one, Ribbon in Her Hair, Beat in My Chest.
+Nineteen ninety-one, and the lady picks.
+Lady Ember, I'll Do the Asking.
+Gentlemen, try to keep up.
 
 @intro_s0630_02
 #: category=intro for_song=s0630_stamp_on_the_envelope
-Three pages, front and back, and a walk to the mailbox.
-The Mason Street Crew, nineteen ninety, Stamp on the Envelope.
-Write somebody a letter. Leave it somewhere they'll find it.
+The Mason Street Crew, nineteen ninety.
+They swore on a hat and it still got out.
+This is Somebody Told Yvette.
 
 @intro_s0631_02
 #: category=intro for_song=s0631_sweep_up_the_block
-Winter left the street in a mess of grit and glass, and kids are painting stripes for their games.
-MC Quickstep and DJ Brass, nineteen eighty-nine, Sweep Up the Block.
-Grab a broom.
+She's holding her shoes, and he has one song.
+MC Quickstep and DJ Brass, nineteen eighty-nine,
+Stretch That Record, Brass.
 
 @intro_s0632_02
 #: category=intro for_song=s0632_april_needs_a_partner
@@ -1934,9 +1936,9 @@ Loudest band in the building, with a very soft heart.
 
 @intro_s0665_02
 #: category=intro for_song=s0665_clock_in_cipher
-Union card in the pocket, boots by the door, and old Mister Ames has a rhyme for every part.
-The Mason Street Crew, nineteen ninety, Clock-In Cipher.
-Louisville's own.
+The Mason Street Crew, nineteen ninety, Says Who?
+There's a plastic swan in this one.
+I believe every word about the hamster.
 
 @intro_s0666_02
 #: category=intro for_song=s0666_last_transfer_home
@@ -1946,21 +1948,21 @@ MC Quickstep and DJ Brass, nineteen eighty-nine, Last Transfer Home.
 
 @intro_s0667_02
 #: category=intro for_song=s0667_friday_check_cashed
-The teller counts it twice, and the laundromat's a sauna.
-Lady Ember, nineteen ninety-one, Friday Check Cashed.
-The last voice we got in. The first I put on in a good mood.
+The teller counts it twice. So would I.
+Lady Ember, nineteen ninety-one.
+Friday Check Cashed. Table for one, and proud of it.
 
 @intro_s0668_02
 #: category=intro for_song=s0668_dryer_number_six
-Quarters in a paper cup, a basket full of clothes, and everybody's alive.
-Easy Mike Rollins, nineteen ninety-one, Dryer Number Six.
-A Lexington kid with a lot to say. It's enough.
+Chef Michael, by Easy Mike Rollins.
+One burner working.
+That's one more than some of you have.
 
 @intro_s0669_02
 #: category=intro for_song=s0669_six_oclock_whistle
-The cook flips a patty to the beat, and the waitress taps her pencil.
-The Mason Street Crew, nineteen ninety-one, Six O'Clock Whistle.
-Hear it from the river, hear it from the yard.
+The Mason Street Crew, nineteen ninety-one,
+on doing the boss a favor.
+This is Wet Cement.
 
 @intro_s0670_02
 #: category=intro for_song=s0670_night_shift_prayer_line

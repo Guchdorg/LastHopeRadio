@@ -1,47 +1,75 @@
+# doctor said sit down: rewrite
 id: s0711_report_card_on_the_fridge
-title: Report Card on the Fridge
+title: Doctor Said Sit Down
 artist: a148_mc_quickstep_and_dj_brass
 year: 1989
 genre: hiphop
 mood: upbeat, wry
 energy: 4
-tod: day
+tod: evening, night
 weather: any
-season: fall
+season: any
 phase: any
-themes: family, humor
+themes: humor, love
 vocal: duet
 bpm: 100
-style: old-school hip hop, scratched turntables, snappy drum machine, bouncy bass, playful dueling rhymes, late 80s production, clean and funny
-form: intro verse chorus verse2 chorus verse3 chorus outro
-# est 3:02
-source: library
 seed: 80419
+source: library
+style: old-school hip hop, scratched turntables, snappy drum machine, bouncy bass, fast party rap, shouted hook, late 80s, dance floor comedy
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:33
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
-bars: 8
-lyrics: Got an A in gym and a C in math
-lyrics: Mama read it twice and she took a breath
-lyrics: she stuck it on the fridge with a magnet
-lyrics: said, I know there's more, now go get it
-[section chorus]
 bars: 12
-lyrics: Report card on the fridge, for all to see
-lyrics: report card on the fridge, that's family
-lyrics: it's not the grade, it's the pride by the door
-lyrics: report card on the fridge, I'll earn some more
-[section verse2 < verse]
-lyrics: Dad signs the bottom with the pen on the shelf
-lyrics: says, son, I got Fs myself
-lyrics: Grandpa on the porch with a nod and a wink
-lyrics: says, it's not what you know, it's how you think
-[section verse3 < verse]
-lyrics: Now the card's got a B on the fridge door
-lyrics: Mama moves the magnet, makes room for more
-lyrics: little sister says I got lucky, fine
-lyrics: paper on the door, but it's mine
-[section outro]
+lyrics: Doctor Feinberg had me bent on a paper sheet
+lyrics: Poked a spot near my spine and I kicked with both feet
+lyrics: He said, "Son, you've got the back of a man of eighty-three
+lyrics: Six weeks with no dancing, and you owe the desk a fee"
+lyrics: I said, "Doc, I'm a professional, I move for my bread"
+lyrics: He said, "Move to the sofa, or you'll move from a bed"
+lyrics: So I promised on my pension that I don't even own
+lyrics: I would stand by the wall with a seltzer alone
+lyrics: I got a heating pad taped to the small of my spine
+lyrics: I got aspirin in my sock, I'm a man in decline
+lyrics: I'm a mature individual, I'm calm, I'm a tree
+lyrics: Then this fool DJ Brass put on the one record for me
+[section chorus]
+bars: 4
+lyrics: Doctor said, "Sit down!" (But the bass said, "Up!")
+lyrics: Doctor said, "Sit down!" (But the bass said, "Up!")
+lyrics: Ooh, my back! (Get down!) Ooh, my back! (Get up!)
+lyrics: Doctor said, "Sit down!" (But the bass said, "Up!")
+[section verse2]
+bars: 12
+lyrics: First it's only my finger, that's allowed by the law
+lyrics: Then a shoulder got ideas, then it traveled to my jaw
+lyrics: Then my left hip resigned from the medical plan
+lyrics: And it walked to the floor like a separate man
+lyrics: There's a sister in gold doing things to the beat
+lyrics: That would knock a pacemaker right out of its seat
+lyrics: She said, "Can you keep up?" and I said, "Can I what?"
+lyrics: And I dropped like a shot, and I stuck to the spot
+lyrics: I was folded like a lawn chair with my hind in the air
+lyrics: So I rhymed from the floor like I meant to be there
+lyrics: Now the people are impressed, and they want to learn it slow
+lyrics: Now they're all down beside me, yelling, "New one! Go!"
+[section solo]
 bars: 8
-
+[section verse3]
+bars: 12
+lyrics: Now there's sixty grown adults lying flat on their backs
+lyrics: Kicking legs like a beetle to the snare when it cracks
+lyrics: There's a banker and a plumber and a judge in a wig
+lyrics: There's a man from the gas company digging the dig
+lyrics: Brass is laughing so hard that he's leaning on the knob
+lyrics: (Quick, you're mopping the floor!) Brass, stick to your job
+lyrics: Then the lady in gold rolls me gently on my side
+lyrics: Says, "I'm a nurse, you big baby, quit moving your pride"
+lyrics: "I've got Friday off and a very firm bed
+lyrics: You'll be flat for a week, and you'll do what I said"
+lyrics: So I'm following orders like I never did before
+lyrics: Doc, you wanted me lying down. Well, I'm off the floor!
+[section outro]
+bars: 4

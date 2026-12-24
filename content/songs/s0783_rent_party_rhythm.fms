@@ -1,44 +1,73 @@
-# rent party rhythm: batch V
+# just sing the hook: rewrite
 id: s0783_rent_party_rhythm
-title: Rent Party Rhythm
+title: Just Sing the Hook
 artist: a149_lady_ember
 year: 1992
 genre: hiphop
-mood: upbeat, defiant
+mood: defiant, upbeat
 energy: 4
 tod: evening
 weather: any
 season: any
 phase: any
-themes: friends, small_town
+themes: work, humor
 vocal: f
-bpm: 92
-style: smooth hip hop, mellow samples, deep bass, crisp drums, confident female rap, early 1990s, warm and rolling
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:57
+bpm: 96
+style: hard-swinging early-90s hip hop, punchy horn stab sample, deep bass, heavy crisp drums, fierce confident female rap, chanted hook, sharp and witty
+form: intro verse hook verse2 hook verse3 hook outro
 source: library
 seed: 82207
+# est 2:30
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Fold the table, bring the chairs, apartment's packed tonight
-lyrics: Neighbors with a dish or two, the stereo's turned right
-lyrics: Auntie's on the keyboard, and the kids are on the floor
-lyrics: Somebody's paying rent, and we're asking for more
-[section chorus]
-bars: 8
-lyrics: Rent party rhythm, move your feet
-lyrics: Rent party rhythm, feel the beat
-lyrics: Everybody's giving what they can
-lyrics: Rent party rhythm, hand in hand
-[section verse2 < verse]
-lyrics: Little brother's spinning on a cardboard sheet
-lyrics: Cousin brought the records and a bag of treats
-lyrics: We pass the hat around, and we laugh till late
-lyrics: Rent party rhythm, can't be beat
-[section solo]
-bars: 20
-[section outro]
+bars: 12
+lyrics: Walked in at eight with my rhymes in a binder
+lyrics: Man at the board didn't bother to find her
+lyrics: Said, "Sweetie, the coffee pot's back on the right
+lyrics: And the girl who does the oohs is expected tonight"
+lyrics: I said, "I'm the eight o'clock." He looked at his sheet
+lyrics: Looked at my earrings, looked down at my feet
+lyrics: Said, "Ember? I figured that Ember's a dude
+lyrics: With a gold tooth, a limp and a bad attitude"
+lyrics: Well, the tooth I can borrow, and I'll work on the rest
+lyrics: I can limp if it helps you to feel less distressed
+lyrics: He said, "Cute. Here's the deal, we got Rock on the track
+lyrics: He's a genius, you'll hum something sweet in the back"
+[section hook]
 bars: 4
+lyrics: Just sing the hook? Now who told you that?
+lyrics: Just sing the hook? You can hang up your hat
+lyrics: I brought verses, I brought three, and I brought me a pen
+lyrics: Just sing the hook? Don't you say it again
+[section verse2]
+bars: 12
+lyrics: So in comes this Rock in his shades after dark
+lyrics: Walking into the furniture, missing his mark
+lyrics: Got a rhyme about money, he rhymes it with money
+lyrics: Then he rhymes it with money and waits for the funny
+lyrics: He got lost on the two, he got found on the three
+lyrics: Then he blamed it on the headphones and then blamed it on me
+lyrics: Seven takes, eighteen takes, it was going on ten
+lyrics: He said, "Yo," took a breath, and said, "Yo" once again
+lyrics: At a hundred an hour, that's a costly hello
+lyrics: And the man at the board's getting sick, getting low
+lyrics: He said, "Girl, while he's resting, go on, hold the spot
+lyrics: Just a little la la," so I gave what I got
+[section verse3]
+bars: 12
+lyrics: I came in like the landlord, I knocked and I stayed
+lyrics: I had bars like the county and a tongue like a blade
+lyrics: I was smooth as the gravy, I was sharp as the fork
+lyrics: I was popping them syllables clean as a cork
+lyrics: I did sixteen on Rock and his sunglasses too
+lyrics: I did sixteen on coffee and who makes it for who
+lyrics: When I finished, the janitor dropped his broom
+lyrics: And you could've heard a dime change its mind in the room
+lyrics: Man said, "Baby, that's fresh, can we give it to him?"
+lyrics: I said, "Sure, for a price, and the price isn't slim
+lyrics: You can put it in his mouth, you can sell it off the shelf
+lyrics: But the label and the check are gonna say Ember herself"
+[section outro]
+bars: 8

@@ -27,15 +27,15 @@ This is Tobacco Barn Two-Step, from Cal Sutherland.
 
 @intro_s0585_01
 #: category=intro for_song=s0585_hydrant_season
-Hydrant season, when the whole block ran outside.
-I miss the sound of that.
-Lady Ember, with Hydrant Season.
+Lady Ember, with Is There a Mister.
+A woman, a down payment and a man at the bank.
+He picked the wrong woman to ask twice.
 
 @intro_s0587_01
 #: category=intro for_song=s0587_nickel_ice_pop_economics
-MC Quickstep and DJ Brass on the board, with Nickel Ice Pop Economics.
-My allowance never stretched either.
-These two did the math better than my teacher did.
+MC Quickstep and DJ Brass on the board,
+with Undefeated Since Tuesday.
+Please don't ask them about Monday.
 
 @intro_s0589_01
 #: category=intro for_song=s0589_down_at_the_creek_bend_baptizing
@@ -185,15 +185,15 @@ Reverend Amos Pettigrew, with Thaw in the Churchyard.
 
 @intro_s0629_01
 #: category=intro for_song=s0629_ribbon_in_her_hair_beat_in_my_chest
-Lady Ember, with Ribbon in Her Hair, Beat in My Chest.
-Ribbon in her hair, beat in my chest.
-I had to read that title twice, and I smiled both times.
+Lady Ember, with I'll Do the Asking.
+She saw a man she liked at a wedding.
+She did not sit there waiting on him.
 
 @intro_s0630_01
 #: category=intro for_song=s0630_stamp_on_the_envelope
-When did you last get a letter?
-A real one, with a stamp and handwriting you knew.
-Stamp on the Envelope. That's The Mason Street Crew.
+A bachelor night, a lost shoe,
+and somebody with a big mouth.
+The Mason Street Crew, Somebody Told Yvette.
 
 @intro_s0632_01
 #: category=intro for_song=s0632_april_needs_a_partner
@@ -318,9 +318,9 @@ Thumbtack Love Letter, by Fuzzbucket.
 
 @intro_s0665_01
 #: category=intro for_song=s0665_clock_in_cipher
-Time to clock in.
-Punch your card, find your station, and let's get started.
-That's The Mason Street Crew, with Clock-In Cipher.
+Every man's a legend
+till his friends show up.
+That's The Mason Street Crew, with Says Who?
 
 @intro_s0666_01
 #: category=intro for_song=s0666_last_transfer_home
@@ -330,21 +330,21 @@ This is Last Transfer Home, from MC Quickstep and DJ Brass.
 
 @intro_s0667_01
 #: category=intro for_song=s0667_friday_check_cashed
-It's Friday somewhere, and the check is cashed.
-Let's all feel a little richer.
+It's Friday, and the check is cashed.
+She paid the whole world and saved herself a steak.
 Lady Ember, with Friday Check Cashed.
 
 @intro_s0668_01
 #: category=intro for_song=s0668_dryer_number_six
-Dryer Number Six, by Easy Mike Rollins.
-Dryer six is the good one.
-Everybody knows it, and nobody tells.
+One skillet, half a pack of bologna, and a date at eight.
+Easy Mike Rollins, nineteen ninety-one, Chef Michael.
+Don't try this at home.
 
 @intro_s0669_01
 #: category=intro for_song=s0669_six_oclock_whistle
-When the whistle blows, the whole town changes shape.
-It's a good one.
-Six O'Clock Whistle. That's The Mason Street Crew.
+A foreman, a free driveway,
+and three men with a nail.
+Wet Cement. That's The Mason Street Crew.
 
 @intro_s0670_01
 #: category=intro for_song=s0670_night_shift_prayer_line tod=night
@@ -592,22 +592,21 @@ That's Jordan Road Singers, with Home by the Dinner Bell.
 
 @intro_s0710_01
 #: category=intro for_song=s0710_stoop_steps_and_spaghetti
-Grandma on the stoop and spaghetti on the stove.
-Somebody's calling everyone in.
-This is Stoop Steps and Spaghetti, from The Mason Street Crew.
+Your landlord never paints
+unless somebody's buying.
+This is Gentlemen on Saturday, from The Mason Street Crew.
 
 @intro_s0711_01
 #: category=intro for_song=s0711_report_card_on_the_fridge
-The report card goes on the fridge, whatever it says.
-Mine had a magnet shaped like a pear.
-MC Quickstep and DJ Brass, with Report Card on the Fridge.
+A man, a bad back and the wrong record.
+MC Quickstep and DJ Brass,
+with Doctor Said Sit Down.
 
 @intro_s0712_01
 #: category=intro for_song=s0712_keys_on_the_hook
-Keys on the hook means somebody's home.
-I like that rule.
-Keep your keys where you can find them.
-Keys on the Hook. That's Lady Ember.
+Some numbers you don't scratch out of the book.
+I've got a few of those myself.
+Lady Ember, Still in My Book.
 
 @intro_s0713_01
 #: category=intro for_song=s0713_mother_s_birthday_swing
@@ -1030,9 +1029,9 @@ Morning Fog Over the Ridge, by Sandra Whitlock.
 
 @intro_s0783_01
 #: category=intro for_song=s0783_rent_party_rhythm
-Lady Ember on the board, with Rent Party Rhythm.
-A rent party, and everybody brought something.
-A pot, a record, a chair.
+Lady Ember on the board, with Just Sing the Hook.
+A man at a studio asked her for something pretty.
+She gave him three verses instead.
 
 @intro_s0784_01
 #: category=intro for_song=s0784_river_bend_sunday

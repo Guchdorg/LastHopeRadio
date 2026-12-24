@@ -1,4 +1,4 @@
-# friday check cashed: batch T
+# friday check cashed: rewrite
 id: s0667_friday_check_cashed
 title: Friday Check Cashed
 artist: a149_lady_ember
@@ -10,53 +10,64 @@ tod: evening
 weather: any
 season: any
 phase: any
-themes: work, friends
+themes: work, humor, hope
 vocal: f
 bpm: 94
 seed: 70013
 source: library
-style: smooth hip hop, mellow samples, deep bass, crisp drums, confident female rap, early 90s production, relaxed swagger, clean
+style: smooth hip hop, mellow horn samples, deep bass, crisp drums, confident female rap, early 90s production, relaxed swagger, catchy chant hook
 form: intro verse hook verse2 hook verse3 hook outro
-# est 3:14
+# est 2:33
 
 [section intro]
-bars: 2
+bars: 4
 [section verse]
-bars: 16
-lyrics: Envelope in my hand, little window, little line
-lyrics: Teller counts it twice and says the number's looking fine
-lyrics: Ember in the doorway with a hundred in my shoe
-lyrics: Rent is in the mail and I've got something left to do
-lyrics: Not a lot of cash but it's mine, all mine
-lyrics: Dollar for the bus and a dollar for the shine
-lyrics: Walking down the avenue with my head up high
-lyrics: Friday's got a rhythm and I'm riding it by
+bars: 12
+lyrics: Teller counts it twice through her two-inch nails
+lyrics: Then she slides me my week like it's fresh off the scales
+lyrics: I got a system of envelopes, licked and lined
+lyrics: There's a light bill in blue with a threat underlined
+lyrics: There's a rent one, a gas one, a tooth that I owe
+lyrics: There's my mama's prescription, the first one to go
+lyrics: There's a lay-away coat that I'm paying by inches
+lyrics: By the time that I own it, it'll fit where it pinches
+lyrics: There's a ten for my brother, who swears it's a loan
+lyrics: He's been swearing that loan since he had him no phone
+lyrics: When the licking is over and the stamps are all mashed
+lyrics: There's a twenty and change from my Friday check cashed
 [section hook]
-bars: 8
-lyrics: Friday check cashed, now the whole block glows
-lyrics: Friday check cashed, everybody knows
-lyrics: Heels on the pavement and the bass is slow
-lyrics: Friday check cashed, here we go
+bars: 4
+lyrics: Friday check cashed, pay the man, pay the light
+lyrics: Friday check cashed, but the last bit's mine tonight
+lyrics: Everybody got a hand out, everybody gets passed
+lyrics: Table for one on my Friday check cashed
 [section verse2]
-bars: 16
-lyrics: Corner store sells a soda and a slice of pie
-lyrics: Ladies from the hospital are waving as they pass by
-lyrics: Laundromat's a sauna and the dryers hum a tune
-lyrics: Folding up my week underneath the neon moon
-lyrics: Barber on the corner got his radio loud
-lyrics: Old men on the stoop are drawing a crowd
-lyrics: Everybody's talking about a place to go tonight
-lyrics: Roller rink or record shop, anywhere with light
+bars: 12
+lyrics: Now a twenty's a small thing to most of the town
+lyrics: But it's mine, and it's crisp, and it won't be broke down
+lyrics: Not on diapers that ain't mine, not on somebody's bail
+lyrics: Not on Ray with the story that his check's in the mail
+lyrics: Ray can smell a fresh dollar from over the bridge
+lyrics: He shows up with a sad face and looks in my fridge
+lyrics: "Baby girl, you look lovely, you lose a few pound?"
+lyrics: Ray, I lost about twenty, the last time you came 'round
+lyrics: I got heels out the closet, got some lotion on my knees
+lyrics: I got perfume from a sample they gave me for free
+lyrics: I got on the bus like it's long, black and waxed
+lyrics: 'Cause a woman walks different with her Friday check cashed
 [section verse3]
-bars: 16
-lyrics: Monday I'll be early and Tuesday I'll be tired
-lyrics: But Friday's got a fire that I've been hired
-lyrics: To carry through the weekend like a lantern in the street
-lyrics: Pay the folks I owe and the rest is mine to keep
-lyrics: That's the whole math and it adds up right
-lyrics: Work all week and dance all night
-lyrics: Ember on the mic, let the bassline ride
-lyrics: Friday check cashed, with a whole lot of pride
+bars: 12
+lyrics: At the steakhouse on Ninth where the napkins stand up
+lyrics: Man in a bow tie said, "Just one?" Yes, just. Fill the cup
+lyrics: He tried to put me by the swinging door in the back
+lyrics: I said, "Window," real gentle, and he took up the slack
+lyrics: I had the small steak and the potato with all
+lyrics: I had pie that I didn't split, no, not at all
+lyrics: Couples staring like something had happened to me
+lyrics: Something did: I had dinner in peace, can't you see?
+lyrics: Nobody cut my meat, nobody borrowed my roll
+lyrics: Nobody told me his dreams while my supper got cold
+lyrics: Left a dollar and a quarter, walked home with a dime
+lyrics: Monday, take me, I'm ready. I had me a time
 [section outro]
-bars: 2
-lyrics: Friday check cashed, you know the rest
+bars: 8

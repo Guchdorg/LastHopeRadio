@@ -1,59 +1,75 @@
-# all night cypher: est 2:54 (175s)
+# half of sixty dollars: rewrite
 id: s0543_all_night_cypher
-title: All Night Cypher
+title: Half of Sixty Dollars
 artist: a148_mc_quickstep_and_dj_brass
 year: 1990
 genre: hiphop
-mood: upbeat, wry
+mood: wry, defiant
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, friends, freedom
+themes: friends, work, humor
 vocal: duet
-source: library
-bpm: 88
-style: old-school hip hop, scratched turntables, snappy drum machine, funky bass, two rapped voices trading verses, party energy, clean lyrics, 1990
+bpm: 90
 seed: 49945
-form: intro verse hook verse2 hook outro
+source: library
+style: old-school hip hop, scratched turntables, snappy drum machine, funky bass, MC and DJ arguing in rhyme, comic battle, shouted hook, 1990
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:50
 
 [section intro]
 bars: 4
 [section verse]
-bars: 20
-lyrics: Yo, it's midnight on the block and the corner's getting loud
-lyrics: Got my crew in a circle and we're gathering a crowd
-lyrics: Brass on the turntables, he's cutting up the groove
-lyrics: I've got a rhyme in my pocket, and I'm ready to move
-lyrics: The streetlamp's flicker, the rhythm's getting quick
-lyrics: Every word I'm saying is a slick little trick
-lyrics: Pass me the mic and I'll give it right back
-lyrics: Cause the night is a canvas and the beat is the track
-lyrics: Mama said be home by the time the lights go down
-lyrics: I said, Mama, I'm just working on the sound
-lyrics: No trouble in my pocket, no trouble in my hand
-lyrics: Just a bunch of kids with a beat and a plan
-lyrics: Quarter after two and the sneakers hit the floor
-lyrics: Couple more verses, then we'll call it for sure
-[section hook]
+bars: 12
+lyrics: It's a quarter after three and the chairs are on the tables
+lyrics: Brass is on his knees, he's unplugging all the cables
+lyrics: Promoter paid us sixty, three twenties and a wink
+lyrics: I'm the voice, I'm the face, so it's forty, I think
+lyrics: I did the talking, the walking, the pointing at the ceiling
+lyrics: I did the part where the people get a feeling
+lyrics: You stood behind a table like you're selling people socks
+lyrics: You moved your wrist a little and you nodded at a box
+lyrics: Now I got expenses, I got cologne to replace
+lyrics: I got a hat that got stepped on in the middle of the place
+lyrics: So here's your twenty, partner, go and fold it in your jeans
+lyrics: Don't you look at me like that, you know what partner means
+[section chorus]
+bars: 4
+lyrics: Half of sixty! (Thirty!) Say it again!
+lyrics: Half of sixty! (Thirty!) Count it, my friend!
+lyrics: I was your partner when we didn't have a penny
+lyrics: Half of sixty is thirty, and you're holding too many
+[section verse2]
+bars: 12
+lyrics: Hold up, microphone man, let me open up the books
+lyrics: You've been paid for eight years on a smile and your looks
+lyrics: Who bought the needles? Who soldered the wire?
+lyrics: Who put your sneaker out the night your lace caught fire?
+lyrics: Who drove the hatchback with the door tied shut?
+lyrics: Who told your mother you were studying? Guess what
+lyrics: You forgot your own verse at the Elks in July
+lyrics: I scratched the same word till it came back to you, guy
+lyrics: You said "uh" fifty times, I turned it into a song
+lyrics: They thought you meant it, and I let them think wrong
+lyrics: So take your little twenty and your big old head
+lyrics: I'll take forty and the pizza, like the contract said
+[section solo]
 bars: 8
-lyrics: All night, all night, we're rocking all night
-lyrics: Pass the mic around, and we're doing it right
-lyrics: All night, all night, till the break of day
-lyrics: Everybody's here, and nobody's going away
-[section verse2 < verse]
-lyrics: Now it's DJ Brass with the funk on the wheels
-lyrics: Got a crate full of wax and a handful of deals
-lyrics: Every scratch is a story, every cut is a line
-lyrics: And we're sharpening our wit, and we're doing just fine
-lyrics: The moon is on the roof like a record on the shelf
-lyrics: We're out here in the dark and we're just being ourselves
-lyrics: Dawn on the horizon, but we don't pay it no mind
-lyrics: Cause the cypher's got a rhythm that's one of a kind
-lyrics: Pops looks out the window and he's shaking his head
-lyrics: Then he turns up the radio, and he's tapping instead
-lyrics: Sun's coming up now, so we'll wrap it, we'll say
-lyrics: Peace to the night, we'll be back to play
+[section verse3]
+bars: 12
+lyrics: What contract? This napkin! That's ketchup, that ain't ink
+lyrics: It's got your name on it, fool, it's older than you think
+lyrics: It says, "Me and Leon, fifty-fifty till we die
+lyrics: Even if we get famous, even if one gets fly"
+lyrics: Man. You kept that? In my wallet since the start
+lyrics: By my daughter's school picture and a dry cleaning card
+lyrics: Well, damn. Now I feel like a heel and a half
+lyrics: Don't go soft on me, Quick, you'll make the busboy laugh
+lyrics: Take the thirty. No, you take it, you've got the kid to feed
+lyrics: No, you take it. No, you! Take exactly what you need
+lyrics: So we argued till sunrise in a booth by the door
+lyrics: And the eggs came to sixty, and we owed a tip more
 [section outro]
 bars: 4

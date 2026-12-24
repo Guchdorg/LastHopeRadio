@@ -508,13 +508,14 @@ Drink some water. That goes double now.
 
 @intro_s0174_w1_01
 #: category=intro for_song=s0174_sunday_slow tod=morning
-Easy Mike Rollins, Sunday Slow.
-No place to be. A rare luxury.
+Easy Mike Rollins, Singles Table.
+If you're eating breakfast alone, pull up a chair.
 
 @intro_s0175_w1_01
 #: category=intro for_song=s0175_block_party_rules
-Block Party Rules, The Mason Street Crew.
-Rule one is to be kind to the neighbors. They're all we've got.
+Rules of the Loan, The Mason Street Crew.
+Rule one: hide your wallet
+when a friend calls you brother.
 
 @intro_s0177_w1_01
 #: category=intro for_song=s0177_evening_on_the_lake_road tod=evening

@@ -1,47 +1,72 @@
 id: s0710_stoop_steps_and_spaghetti
-title: Stoop Steps and Spaghetti
+title: Gentlemen on Saturday
 artist: a003_the_mason_street_crew
 year: 1991
 genre: hiphop
-mood: upbeat, tender
+mood: defiant, wry
 energy: 3
-tod: evening
+tod: day, evening
 weather: any
 season: summer
 phase: any
-themes: family, memory
+themes: home, friends, humor
 vocal: group
 bpm: 92
-style: boom-bap hip hop, dusty drum break, warm bass, soulful sample loop, relaxed confident group raps, early 90s production, clean and friendly
+style: boom-bap hip hop, dusty drum break, warm upright bass, soulful organ loop, relaxed sly group raps trading verses, early 90s production
 form: intro verse chorus verse2 chorus verse3 chorus outro
-# est 2:57
+# est 2:46
 source: library
 seed: 80366
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Grandma's on the third floor stirring the pot
-lyrics: sauce on the burner, the whole block hot
-lyrics: I'm on the stoop with my cousins in a row
-lyrics: waiting on the window for the word to go
-[section chorus]
+[section verse]
 bars: 12
-lyrics: Stoop steps and spaghetti, Sunday never gets old
-lyrics: a warm bowl waiting on the cold
-lyrics: everybody's got a seat, nobody's alone
-lyrics: stoop steps and spaghetti, that's home
-[section verse2 < verse]
-lyrics: Uncle brings his records, stacks them by the door
-lyrics: little sister's dancing on the kitchen floor
-lyrics: Mama says, set a plate on the rail
-lyrics: for the neighbor who'll be by without fail
-[section verse3 < verse]
-lyrics: Now I'm grown with a place across town
-lyrics: but I catch that sauce when the wind comes down
-lyrics: I climb the steps with a loaf in my hand
-lyrics: she's in the window, like she planned
-[section outro]
+lyrics: Seven years I been asking for a knob on my door
+lyrics: Seven years a soup pot catching rain on the floor
+lyrics: Mister Gaines don't come, Mister Gaines don't call
+lyrics: Got a mushroom in the bathroom, got a face on the wall
+lyrics: Then I woke on a Tuesday to the smell of latex
+lyrics: Seen a ladder in the lobby, seen a man writing checks
+lyrics: Gaines out there in a necktie, fern in each hand
+lyrics: Got a welcome mat, a doorman, his cousin from a band
+lyrics: I said, "Gaines, is you dying? Have you found the Lord?"
+lyrics: He said, "Stay inside Saturday, and don't touch that cord
+lyrics: Got gentlemen coming with a whole lot of cash
+lyrics: And they like a quiet building, so go hide all your trash"
+[section chorus]
 bars: 4
-
+lyrics: Gentlemen on Saturday, hide what you got
+lyrics: White on the mildew and green on the rot
+lyrics: You can gloss it and floss it, but the pipes gonna knock
+lyrics: Gentlemen on Saturday, let's give 'em a walk
+[section verse2 < verse]
+bars: 12
+lyrics: Marcus got it from the painter, they're buying the place
+lyrics: Gonna triple up the rent, put a fern in your space
+lyrics: Call it lofts, call it gardens, call it Bluegrass Court
+lyrics: And the people who been living here are coming up short
+lyrics: So we called a little meeting in the basement by the dryer
+lyrics: Miss Odom from the second, the Reverend, the choir
+lyrics: I said, "Gentlemen are coming, and they're touring the hall
+lyrics: Let's be neighborly, y'all, let's be helpful to all"
+lyrics: Miss Odom got her soup pot and her rheumatism cane
+lyrics: Tee's been saving up a jar full of what come out the drain
+lyrics: And the man on the fourth with seventeen cats
+lyrics: Said he'd never been so honored, and he brushed every back
+[section verse3 < verse]
+bars: 12
+lyrics: Saturday at noon come three suits with a chart
+lyrics: Gaines selling like a preacher, hand on his heart
+lyrics: Miss Odom swung her door, "Come see my cascade!"
+lyrics: And the ceiling, God bless it, dropped the best it had made
+lyrics: Tee said, "Care for some water?" and he held up the jar
+lyrics: Fourteen cats hit the hallway, three got in the man's car
+lyrics: Reverend blessed 'em on the stairs with a hand on each head
+lyrics: Said, "Last man to buy it, we still pray for the dead"
+lyrics: They was gone by one-fifteen, left a shoe and a pen
+lyrics: Gaines sat down on the steps, then he sat there again
+lyrics: I said, "Cheer up, landlord, you got us, you ain't poor
+lyrics: Now about that knob I mentioned, and that pot on my floor"
+[section outro]
+bars: 8

@@ -1,58 +1,75 @@
-# plan b is my middle name: batch O
-# est 2:40
+# plan b is my middle name: est 2:40
 id: s0498_plan_b_is_my_middle_name
 title: Plan B Is My Middle Name
 artist: a150_easy_mike_rollins
 year: 1991
 genre: hiphop
-mood: upbeat, defiant
+mood: wry, defiant
 energy: 3
-tod: any
+tod: night
 weather: any
 season: any
 phase: any
-themes: work, hope, humor
+themes: love, humor, night
 vocal: m
 source: library
 bpm: 96
 seed: 45445
-style: 1991 laid-back hip hop, jazzy samples, soft drum break, deep bass, relaxed male rap flow, clean and positive, smooth chorus hook
-form: intro verse hook verse2 hook break hook outro
+style: 1991 laid-back hip hop, jazzy guitar sample, soft drum break, deep bass, relaxed male rap, wry and confident, smooth sung chorus hook
+form: intro verse hook verse2 hook solo verse3 hook outro
+# est 2:40
 
 [section intro]
 bars: 4
-
 [section verse]
 bars: 12
-lyrics: Lost my job at the plant, but I ain't lost my mind
-lyrics: Got a notebook full of ideas, and some of 'em's mighty fine
-lyrics: Pounded on the pavement and the pavement pounded back
-lyrics: Like a drum machine in the dark, and I stayed on track
-lyrics: Sold my stereo, saved the one good tape
-lyrics: Learned to fix a faucet, learned to make a cake
-lyrics: Down at the laundromat I met a man
-lyrics: Said "Hey, you can rap," so I made a plan
-
+lyrics: When the big shot cancels and the roses don't show
+lyrics: When the fella with the sports car is feeling kind of low
+lyrics: When it's Friday, eight thirty, and your hair is done right
+lyrics: And you ain't about to waste all that pretty on the night
+lyrics: You flip to the back of your little red book
+lyrics: Past the lawyer and the drummer and the man who could cook
+lyrics: Past the fine one, the tall one, the one with the boat
+lyrics: And you find me in the margin like a little footnote
+lyrics: And I answer on the first ring, trying not to sound quick
+lyrics: Say, "Let me check my calendar," and I flip it real thick
+lyrics: There's nothing on that calendar, it's three years old
+lyrics: But a man has got his pride, even when he's on hold
 [section hook]
-bars: 8
+bars: 4
 lyrics: Plan B is my middle name
-lyrics: Plan B, I'm in the game
-lyrics: When the door slams shut, I find a window
-lyrics: Plan B is my middle name
-
+lyrics: I'm the spare in the trunk, but I ride just the same
+lyrics: When your Mister Right don't know how to behave
+lyrics: Plan B, Plan B is my middle name
 [section verse2]
 bars: 12
-lyrics: Now I'm doing speeches for a couple of schools
-lyrics: Rhyming for the kids and teaching 'em the rules
-lyrics: Never take a no as a final word
-lyrics: Turn it up, turn it round, make it be heard
-lyrics: Plan A had a flat, Plan B had a chance
-lyrics: Plan C's in the wings with a little dance
-lyrics: Everybody falls and everybody climbs
-lyrics: Everybody's got a rhythm, and it rhymes
-
-[section break]
+lyrics: I have been to your cousin's and your company ball
+lyrics: I have carried your sofa up your mother's front hall
+lyrics: I have been the designated shoulder for your tears
+lyrics: Over Darnell, Antoine and a Steve for two years
+lyrics: And you tell me I'm a sweetheart, you tell me I'm a friend
+lyrics: Which is what you tell a puppy when you shut him in again
+lyrics: My boys say, "Michael, man, you ought to get up and leave"
+lyrics: "You a doormat with a haircut," and I see why they believe
+lyrics: But they never saw you barefoot at a quarter to three
+lyrics: Eating cold lo mein and laughing till you're leaning on me
+lyrics: So I tell 'em I'm just patient, that I'm playing it cool
+lyrics: It's the same thing as a sucker, but it sounds like a rule
+[section solo]
 bars: 8
-
+[section verse3]
+bars: 12
+lyrics: Then one night I had company, a lady named Renee
+lyrics: She was pretty, she was funny, and she picked me right away
+lyrics: And the telephone was ringing and I knew it was you
+lyrics: And I let it ring eleven, that's a thing I never do
+lyrics: You came knocking Sunday morning with a look I never seen
+lyrics: Saying, "Who was in here, Michael? You been acting real mean
+lyrics: I was thinking on the way here, maybe you could be the one"
+lyrics: Funny how a man gets handsome when he's busy having fun
+lyrics: Now I waited three years just to hear you say that
+lyrics: And I had me a speech and a new feathered hat
+lyrics: But I looked at you and listened and I knew it wasn't true
+lyrics: You ain't never stood in line, and now it's your turn too
 [section outro]
 bars: 4

@@ -1,49 +1,75 @@
-# block party extension cord: batch R
+# block party extension cord: est 2:46
 id: s0588_block_party_extension_cord
 title: Block Party Extension Cord
 artist: a150_easy_mike_rollins
 year: 1990
 genre: hiphop
-mood: peaceful, upbeat
-energy: 3
+mood: wry, defiant
+energy: 4
 tod: evening
 weather: clear
 season: summer
 phase: any
-themes: friends, home
+themes: love, humor, friends
 vocal: m
-bpm: 88
+bpm: 92
 seed: 50792
 source: library
-style: laid-back hip hop, jazzy samples, soft drum break, deep bass, relaxed male rap, 1990 production, warm evening groove
-form: intro verse chorus verse2 chorus verse3 chorus outro
-# est 3:05
+style: 1990 hip hop, funky bass sample, hard drum break, horn stab, scratching, confident male rap, heated comic storytelling, shouted hook
+form: intro verse hook verse2 hook solo verse3 hook outro
+# est 2:46
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Orange cord from the second-floor sill
-lyrics: Down to the turntable on a card table stand
-lyrics: Moms bring the casseroles, nobody's ill
-lyrics: Everybody's here with a plate in hand
-[section chorus]
 bars: 12
-lyrics: Plug it in, plug it in, stretch it down the street
-lyrics: Plug it in, plug it in, feel the beat
-lyrics: Plug it in, the whole block's one
-lyrics: Block party light till the day is done
+lyrics: Got the crates on the curb and the speakers on a chair
+lyrics: Got my name on a flyer and a fresh cut of hair
+lyrics: Been a month I been waiting just to show the whole block
+lyrics: Michael's doing mighty fine since she changed the front lock
+lyrics: Then I went to plug it in and every socket was dead
+lyrics: The church was padlocked and the barber went to bed
+lyrics: Only juice on the street, and I wish I was wrong
+lyrics: Is a window on the second floor, and her cord's real long
+lyrics: Now she's leaning on the sill in her pink hair scarf
+lyrics: Looking down at me, smiling, and she's starting to laugh
+lyrics: Said, "You need a little something that I got up here?"
+lyrics: I said, "Need is strong." She said, "Bye now, my dear"
+[section hook]
+bars: 4
+lyrics: She got the other end of the cord, of the cord
+lyrics: One yank and it's me in the dark, ignored
+lyrics: Smile real pretty when you're begging your landlord
+lyrics: 'Cause she got the other end of the cord
 [section verse2]
+bars: 12
+lyrics: So I swallowed down my pride, and it was chunky going down
+lyrics: I said, "Sugar, you're the finest and most generous in town"
+lyrics: Down came the orange like a rope to a well
+lyrics: With a list of her conditions, and that woman can yell
+lyrics: Number one, I say I'm sorry on the microphone loud
+lyrics: Number two, I say it twice for the back of the crowd
+lyrics: Number three, I give her back that album that I swore
+lyrics: Was at my cousin's house in Cleveland, not behind my door
+lyrics: Number four, no dedications to that girl from the bank
+lyrics: Number five, I tell the people who it was that drank
+lyrics: All the good stuff at her birthday and then slept on the rug
+lyrics: I said, "That's extortion," and she reached for the plug
+[section solo]
 bars: 8
-lyrics: Mister Fields with the tray of peach cobbler
-lyrics: Double dutch ropes going snap in the heat
-lyrics: Little man's trying a spin on his shoulder
-lyrics: Old folks nodding with their tapping feet
 [section verse3]
-bars: 8
-lyrics: Cops roll by and they just wave on
-lyrics: Porch light shines like a yellow moon
-lyrics: Crates of records till the night is gone
-lyrics: Sing it low, we'll be back by noon
+bars: 12
+lyrics: So I did it, yes, I did it with the whole street there
+lyrics: With the mamas and the deacon and the kids on the stair
+lyrics: Said, "I'm sorry I was selfish, and I'm sorry I was late
+lyrics: Sorry for the time I told you that your meatloaf was great
+lyrics: When you knew that I was lying, and I knew that you knew"
+lyrics: And the crowd went quiet, and my voice cracked too
+lyrics: 'Cause I started out performing just to get the thing done
+lyrics: Then I heard what I was saying, and I meant every one
+lyrics: "I ain't slept right since April and I hate my new place"
+lyrics: I looked up and saw her wiping something off of her face
+lyrics: Then she yanked it anyway, and the whole party went black
+lyrics: And she hollered in the dark, "Bring your toothbrush back"
 [section outro]
 bars: 4

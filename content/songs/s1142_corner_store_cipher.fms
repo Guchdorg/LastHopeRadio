@@ -1,50 +1,73 @@
-# corner store cipher: est 2:57
+# paid in burley: est 2:47
 id: s1142_corner_store_cipher
-title: Corner Store Cipher
+title: Paid in Burley
 artist: a209_kid_cumberland
 year: 1992
 genre: hiphop
-mood: defiant, upbeat
-energy: 4
-tod: day
+mood: melancholy, hopeful
+energy: 3
+tod: evening
 weather: any
-season: summer
+season: fall
 phase: any
-themes: friends, small_town, freedom
+themes: family, work, small_town
 vocal: m
 source: library
-bpm: 92
-style: early-90s hip hop, funky bass loop, hard snare, scratched samples, young male rap, early 1990s hip hop, funky bass loop, hard snare, scratched samples, young male rap with a Kentucky drawl, boom-bap
+bpm: 86
+style: early-90s hip hop, funky bass loop, hard snare, scratched samples, young male rap with a Kentucky drawl, mellow reflective boom bap, warm upright bass sample
 seed: 12671
-form: intro verse chorus verse2 chorus bridge solo chorus outro
-# est 2:57
+form: intro verse chorus verse2 chorus verse3 chorus outro
+# est 2:47
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Corner store, cold pop, sunlight on the glass
-lyrics: Me and my crew got a little class
-lyrics: Chewing on the tape and the lyric pad
-lyrics: Spitting off the stoop, the best I've had
-[section chorus]
-bars: 8
-lyrics: Corner store cipher, circle round
-lyrics: Corner store cipher, hear the sound
-lyrics: Drop it, flip it, keep it clean
-lyrics: Corner store cipher, you know what I mean
-[section verse2 < verse]
-lyrics: Old man at the counter nods his head
-lyrics: Says that boy's got something to be said
-lyrics: Quarters for a ticket, nickel for a gum
-lyrics: Everybody's rhyming, everybody's from
-[section bridge]
-bars: 8
-lyrics: Gonna make it big or just make it home
-lyrics: Either way I'm gonna roam
-lyrics: Pen in the pocket, beat in the chest
-lyrics: Kentucky kid, and I'll be the best
-[section solo]
 bars: 12
-[section outro]
+lyrics: Got a call in September from my mama, real low
+lyrics: "Your daddy's back is out and there's tobacco to go"
+lyrics: I was loadin' up trucks for a warehouse in town
+lyrics: Savin' up for a studio, puttin' it down
+lyrics: But there's a note at the bank with his name on the line
+lyrics: Signed it over the crop, and the crop's on the vine
+lyrics: Well, it ain't on a vine, see, I've been gone a while
+lyrics: It's a stalk and a stick and it's mile after mile
+lyrics: So I cut till the sun got as red as a brand
+lyrics: Till the gum turned as black as a boot on my hand
+lyrics: Daddy sat on a bucket, too proud to lay flat
+lyrics: Tellin' me that I'm slow from the shade of his hat
+[section chorus]
 bars: 4
+lyrics: We got paid in burley, what we owe, we owe in leaf
+lyrics: Hang it high in the rafters with the sweat and the grief
+lyrics: My old man never ran from a dollar he signed
+lyrics: You can leave from a farm, but the note's right behind
+[section verse2 < verse]
+bars: 12
+lyrics: Now I'm up in the barn on a rail like a bird
+lyrics: Passin' sticks to the top, never sayin' a word
+lyrics: While he hollers from below how his daddy could climb
+lyrics: Housed an acre by noon with one hand at a time
+lyrics: And I heard about the drought and the year of the mold
+lyrics: How he pawned mama's ring when the winter got cold
+lyrics: How he got it all back with a calf and a load
+lyrics: How a man with a debt doesn't cross to the road
+lyrics: When he sees the banker comin', he walks up and speaks
+lyrics: Even if he's been eatin' on beans for six weeks
+lyrics: I had wrote fifty songs about bein' so hard
+lyrics: Never wrote one about that old man in the yard
+[section verse3 < verse]
+bars: 12
+lyrics: In December we hauled it to the auction floor
+lyrics: And the buyer walked the row, and he'd seen it before
+lyrics: Said, "It's thin in the middle, it got wet on the end"
+lyrics: And it came up five hundred short of the lend
+lyrics: I had six in a coffee can, studio bound
+lyrics: So I slipped to the bank with it, not makin' a sound
+lyrics: Then I told him, "Good market, it covered the note"
+lyrics: He said, "Well, ain't that somethin'," and buttoned his coat
+lyrics: But he studied the sheet, and he studied my shoes
+lyrics: Same old pair with the hole, and he read 'em like news
+lyrics: And he never let on, but he said in the truck
+lyrics: "Bring that tape by the house. I might listen. With luck"
+[section outro]
+bars: 8

@@ -1,10 +1,10 @@
 # tar beach saturday: batch R
 id: s0586_tar_beach_saturday
-title: Tar Beach Saturday
+title: Best Seat in the House
 artist: a003_the_mason_street_crew
 year: 1990
 genre: hiphop
-mood: upbeat, tender
+mood: tender, melancholy
 energy: 3
 tod: evening, night
 weather: clear
@@ -12,38 +12,62 @@ season: summer
 phase: any
 themes: friends, home, night
 vocal: group
-bpm: 94
+bpm: 88
 seed: 52472
 source: library
-style: boom-bap hip hop, dusty drum breaks, warm bass, confident group raps, early 1990s production, laid-back rooftop cookout vibe
+style: boom-bap hip hop, dusty drum breaks, warm bass, mellow electric piano loop, smooth group raps trading verses, early 1990s, laid-back rooftop mood
 form: intro verse chorus verse2 chorus verse3 chorus outro
-# est 3:04
+# est 2:54
 
 [section intro]
-bars: 4
+bars: 8
 [section verse]
-bars: 8
-lyrics: Up the fire stairs with a bag of charcoal
-lyrics: Grill on the gravel by the water tower
-lyrics: Pop brings a cooler and a folding chair
-lyrics: We got the whole skyline for an hour
-[section chorus]
 bars: 12
-lyrics: Tar beach Saturday, rooftop high
-lyrics: Smoke in the air and the stars close by
-lyrics: Tar beach Saturday, don't come down
+lyrics: Six flights and a hatch that we jimmied with a spoon
+lyrics: Four lawn chairs, a hibachi and a lopsided moon
+lyrics: Terry got the ribs and he's guarding the sauce
+lyrics: Talking slick like the roof is a yacht and he's boss
+lyrics: Same Terry who cried when a pigeon got near
+lyrics: Same Terry who been borrowing my comb for a year
+lyrics: He keep looking at the bridge, he keep checking his watch
+lyrics: Ain't touched his own plate, and he ain't touched the scotch
+lyrics: I know a man with news by the way that he chew
+lyrics: By the way he say "Fellas" like a deacon would do
+lyrics: He got a ticket in his pocket for the Monday at eight
+lyrics: Line job up in Detroit, and the line's gonna wait
+[section chorus]
+bars: 4
 lyrics: Best seat in the house is the top of the town
-[section verse2]
-bars: 8
-lyrics: Uncle on the radio, turning the dial
-lyrics: Cousins in the corner with a game of cards
-lyrics: Ribs on the fire and a long slow smile
-lyrics: Whole neighborhood glowing in the yards
-[section verse3]
-bars: 8
-lyrics: Planes blink low over the river road
-lyrics: Somebody's baby sleeps on a coat
-lyrics: Last of the lemonade, last of the load
-lyrics: Hold this night, it's a good one, note
+lyrics: Pass me that bottle, don't nobody go down
+lyrics: The city look rich when you see it from here
+lyrics: Best seat in the house, save Terry a chair
+[section verse2 < verse]
+bars: 12
+lyrics: Dex say, "Detroit? Man, they got winter in June
+lyrics: They got rats wearing mittens, you'll be back with us soon"
+lyrics: Marcus say, "Who gonna hold my ladder in the fall?
+lyrics: Who gon' tell my lady that I'm late because of y'all?"
+lyrics: I said nothing for a minute, I was poking the coals
+lyrics: Thinking 'bout the winter we wore cardboard in our soles
+lyrics: How he split his one sandwich with a length of kite string
+lyrics: Gave me both halves, swore he ate. Man, he ain't ate a thing
+lyrics: Now it's fourteen an hour with a dental and a plan
+lyrics: And a girl with a baby who been needing a man
+lyrics: So I swallow what I had, which was "Stay, don't you dare"
+lyrics: And I turned the meat over like the smoke was in there
+[section verse3 < verse]
+bars: 12
+lyrics: Round midnight Terry stood with his back to the light
+lyrics: Said, "I ain't never slept nowhere but here, not a night
+lyrics: What if nobody up there get the way that I joke?
+lyrics: What if I'm just a quiet dude who sit there and smoke?"
+lyrics: And that's the first time I seen that fool without a grin
+lyrics: So I told him, "Call collect, and we will laugh you back in
+lyrics: You go get that money, kiss your baby on the head
+lyrics: We'll be right here talking bad about you like you're dead"
+lyrics: Then I handed him the chair with the busted green strap
+lyrics: He been claiming it for years, now it's riding on his lap
+lyrics: On a northbound bus with a rib wrapped in foil
+lyrics: Looking dumb, looking proud, looking grown, looking loyal
 [section outro]
 bars: 8

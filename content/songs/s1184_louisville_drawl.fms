@@ -1,4 +1,4 @@
-# louisville drawl: batch B02
+# louisville drawl: est 2:51
 id: s1184_louisville_drawl
 title: Louisville Drawl
 artist: a209_kid_cumberland
@@ -8,37 +8,68 @@ mood: defiant, wry
 energy: 3
 tod: evening
 weather: any
-season: summer
+season: any
 phase: any
-themes: small_town, freedom
+themes: work, home, humor
 vocal: m
 source: library
-bpm: 94
-style: early-90s hip hop, funky bass loop, hard snare, scratched samples, young male rap, laid-back swagger
+bpm: 90
+style: early-90s hip hop, funky bass loop, hard snare, scratched samples, young male rap with a Kentucky drawl, laid-back swagger
 seed: 96288
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:53
+form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:51
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Born where the river bends slow
-lyrics: Where the vowels stretch and go
-lyrics: Speak it long, speak it low
-lyrics: Louisville drawl, you know
+bars: 12
+lyrics: Caught a bus to New York with a tape in my sock
+lyrics: Forty floors up, man in a ponytail talk
+lyrics: Real fast, like his mouth had a meter to feed
+lyrics: Said, "I love it, I love it, now here's what we need
+lyrics: Could you hurry it up, could you flatten the vowel?
+lyrics: You sound like a hound that's asleep on a towel"
+lyrics: I said, "Slick, I been slow since the day I was born
+lyrics: I was late to my christening, I yawned at the horn
+lyrics: But you rewound that tape, and you rewound it twice
+lyrics: You don't run a thing back if it ain't kinda nice
+lyrics: So don't tell me it's country like country's a crime
+lyrics: I can say more in one word than you fit in a line"
 [section chorus]
-bars: 8
-lyrics: Louisville drawl, Louisville drawl
-lyrics: Rolling out the front door and the hall
-lyrics: Louisville drawl, Louisville drawl
-lyrics: Say it slow and say it tall
+bars: 4
+lyrics: It's a Louisville drawl, and I ain't gonna trim it
+lyrics: You got somewhere to be, well, I'm takin' a minute
+lyrics: Let it pour, let it drip, let it crawl up the wall
+lyrics: You can hurry all you want, you can't hurry the drawl
 [section verse2 < verse]
-lyrics: Mama said talk proper
-lyrics: I said I do just fine
-lyrics: Every word's a hammock
-lyrics: Swinging off the line
+bars: 12
+lyrics: He said, "Here is a contract, and here is a coach
+lyrics: Lady charges by the hour, got a gentle approach
+lyrics: She'll teach you 'you guys,' she will cure you of 'fixin'
+lyrics: Put some city on your tongue, stop the sorghum from mixin'"
+lyrics: Had a number with commas, had a pen with a cap
+lyrics: Had my granny's whole house in the fold of his lap
+lyrics: And I thought about it, partner, I ain't gonna lie
+lyrics: I tried "cawfee" in the mirror till I wanted to cry
+lyrics: But a man who'll sell his mouth got no place left to eat
+lyrics: So I slid him back the paper, and I stood on my feet
+lyrics: Said, "I came here to rhyme, not to talk through my nose"
+lyrics: And I said it so slow that the elevator closed
 [section solo]
-bars: 20
+bars: 8
+[section verse3 < verse]
+bars: 12
+lyrics: Now it's June, I'm at home, sellin' tapes from a trunk
+lyrics: By the ball field, the car wash, the man selling junk
+lyrics: Got the preacher's boy bumpin' it low in the lot
+lyrics: Got a nurse on the night shift who plays what I got
+lyrics: And the phone on the wall rang a quarter past three
+lyrics: It was Ponytail, sweatin', just dyin' for me
+lyrics: Said the whole town is lookin' for somethin' down home
+lyrics: Said they hired them a fella, but he's faking the tone
+lyrics: Boy from Queens in some overalls, chewin' a straw
+lyrics: Sayin' "Howdy, y'all partner," with a cramp in his jaw
+lyrics: "Would you teach him?" he asked. I said, "Sure, I'm your man
+lyrics: It's a thousand a vowel, and I talk slow as I can"
 [section outro]
 bars: 4

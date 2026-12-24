@@ -1,62 +1,75 @@
-# dryer number six: batch T
+# chef michael: est 2:36
 id: s0668_dryer_number_six
-title: Dryer Number Six
+title: Chef Michael
 artist: a150_easy_mike_rollins
 year: 1991
 genre: hiphop
-mood: wry, peaceful
-energy: 2
-tod: night
+mood: upbeat, wry
+energy: 3
+tod: evening
 weather: any
 season: any
 phase: any
-themes: night, humor, small_town
+themes: love, humor, home
 vocal: m
-bpm: 88
+bpm: 98
 seed: 70014
 source: library
-style: laid-back hip hop, jazzy samples, soft drum break, deep bass, relaxed male rap, early 90s production, lazy and thoughtful, clean
-form: intro verse hook verse2 hook verse3 hook outro
-# est 3:16
+style: 1991 upbeat hip hop, bouncy organ sample, funky bass loop, hard snare, scratching, boastful playful male rap, catchy shouted hook
+form: intro verse hook verse2 hook solo verse3 hook outro
+# est 2:36
 
 [section intro]
-bars: 2
+bars: 4
 [section verse]
-bars: 16
-lyrics: Ten o'clock on a Tuesday in the washateria glow
-lyrics: Quarters in a paper cup and a basket full of clothes
-lyrics: Spin cycle thinking while the white load turns
-lyrics: Sock goes missing every time, that's the lesson learned
-lyrics: Plastic chair with a crack in the middle of the seat
-lyrics: Magazine from last year and a candy for a treat
-lyrics: Mike's got a notebook and a pencil nub
-lyrics: Writing out a rhyme in the hum of the tub
+bars: 12
+lyrics: Told Yvette I could cook, told her that in July
+lyrics: Told her I was trained by a French kind of guy
+lyrics: Now it's Saturday at five and she's coming at eight
+lyrics: And I got a single skillet and a chip in every plate
+lyrics: In the icebox I got mustard and an egg and a lime
+lyrics: Half a pack of bologna that's been biding its time
+lyrics: But a man with my talent doesn't panic or sweat
+lyrics: I'm a genius with a can, you ain't seen nothing yet
+lyrics: Put a necktie on a bottle and a candle in the neck
+lyrics: Threw a bedsheet on the card table, covered up the wreck
+lyrics: Turned the lamp down low so she can't tell what's what
+lyrics: If you can't see the supper, you can't say what you got
 [section hook]
-bars: 8
-lyrics: Round and round, that's the laundromat way
-lyrics: Round and round, wash the whole day
-lyrics: Soap and water and a little bit of time
-lyrics: Round and round, till it's all fine
+bars: 4
+lyrics: Call me Chef Michael, hat stacked to the ceiling
+lyrics: One burner working and a whole lot of feeling
+lyrics: Sprinkle on the parsley, say it with an accent
+lyrics: Call me Chef Michael, don't ask where the rent went
 [section verse2]
-bars: 16
-lyrics: Lady with a laundry cart is folding in a line
-lyrics: Fella in a uniform is humming something fine
-lyrics: Dryer number six eats a quarter every five
-lyrics: Nobody complains, everybody's alive
-lyrics: Hot clothes fresh like a loaf from the oven
-lyrics: Warm against my chest like a letter from a cousin
-lyrics: Ain't no big mystery, ain't no secret door
-lyrics: Clean shirt in the morning and I'm good for some more
+bars: 12
+lyrics: She rang the bell looking like a million and change
+lyrics: I said, "Welcome to my bistro, pay no mind to the range"
+lyrics: Served the bologna in a circle with a cut down each side
+lyrics: Said, "This is medallions," with a great deal of pride
+lyrics: Poured some grape soda in a jelly jar glass
+lyrics: Swirled it, smelled it, told her it was very high class
+lyrics: Then some noodles from a packet with a ketchup design
+lyrics: She said, "What old country?" I said, "Baby girl, mine"
+lyrics: She was chewing kind of careful with a look on her face
+lyrics: I was talking about Paris like I'd been to the place
+lyrics: Then the smoke alarm hollered and the toast went to coal
+lyrics: And I beat it with a broom till it fell in the bowl
+[section solo]
+bars: 8
 [section verse3]
 bars: 12
-lyrics: Midnight comes slow and the lights are buzzing low
-lyrics: Door chime rings, who's the last to go
-lyrics: Sleeping bus driver on the bench with his hat
-lyrics: Folds his own pants and he's proud of that
-lyrics: Mike's philosophy is a simple thing
-lyrics: Take your time, let the cycle swing
-lyrics: Sort your colors and your dreams the same
-lyrics: Tomorrow's a new load, no one's to blame
+lyrics: Well, the jig was up, brother, I could see that it was
+lyrics: So I hung up the apron with a great big pause
+lyrics: Said, "I never met a Frenchman, I can't boil or bake
+lyrics: I just wanted you to like me and I made a mistake"
+lyrics: She said, "Fool, I knew in summer, you said saute with a T
+lyrics: But nobody ever burned a whole kitchen for me"
+lyrics: Then she rummaged in the cabinet and she found an old can
+lyrics: Made a supper out of nothing with a flick of her hand
+lyrics: Now I'm sitting with a napkin tucked up under my chin
+lyrics: Asking could she come on Sunday and destroy me again
+lyrics: She said, "Sunday you're cooking, I enjoyed the show"
+lyrics: So it's back to the bistro, and the skillet, here we go
 [section outro]
-bars: 2
-lyrics: Round and round, Mike's gonna fold
+bars: 4

@@ -1,57 +1,73 @@
 # brick by brick: pilot song (rendered in FourierMusic)
 id: s0003_brick_by_brick
-title: Brick by Brick
+title: Put the Brick Down
 artist: a003_the_mason_street_crew
 year: 1991
 genre: hiphop
-mood: defiant, hopeful
-energy: 3
-tod: day, evening
+mood: tense, defiant
+energy: 4
+tod: night
 weather: any
 season: any
 phase: weeks, months
-themes: rebuilding, family, work
+themes: friends, night
 vocal: group
 source: library
 bpm: 90
-style: hip hop, boom bap drums, deep warm bass, dusty piano loop, confident male rapper with clear flow, catchy sung hook
+style: hip hop, hard boom bap drums, deep warm bass, dark piano loop, urgent group raps trading verses, shouted hook, early 1990s
 seed: 45
-form: intro verse hook verse2 hook outro
+form: intro verse chorus verse2 chorus verse3 chorus outro
+# est 2:50
 
 [section intro]
-bars: 4
+bars: 8
 [section verse]
 bars: 12
-lyrics: Started from the corner with a notebook and a pen
-lyrics: writing out my future on the back of what I spend
-lyrics: Mama said be patient, every season gotta turn
-lyrics: every bridge I ever burned was another way to learn
-lyrics: Late night, street lights, humming like a bassline
-lyrics: counting every blessing while I'm working on the grind
-lyrics: nobody gave me nothing, so I built it with my hands
-lyrics: turned a rumor to a record, turned a whisper to a plan
-lyrics: Cold mornings, warm coffee, never hit the snooze
-lyrics: got a playlist full of reasons and a pocket full of blues
-lyrics: now the city know my name, but I'm the same kid inside
-lyrics: brick by brick I build it, and I'm building it with pride
-[section verse2 < verse]
-lyrics: Second floor, new view, but I remember the stairs
-lyrics: all the friends who held me down when nobody else cared
-lyrics: little brother watching, so I gotta move right
-lyrics: every verse is a lantern for the ones still in the night
-lyrics: They said dreams don't pay the rent, so I did both
-lyrics: worked the double shift, still I wrote, never broke the oath
-lyrics: rhyme scheme tight like a blueprint on the table
-lyrics: every beat's a foundation, every bar makes it stable
-lyrics: Took the long way home just to see how far we came
-lyrics: corner store got my picture hanging up in a frame
-lyrics: never chasing the fame, I'm just chasing the craft
-lyrics: brick by brick I built a house where we can laugh
-[section hook]
-bars: 8
-lyrics: Brick by brick, yeah, we building it up
-lyrics: day by day, never giving it up
-lyrics: from the bottom to the top, gonna never stop
-lyrics: brick by brick, yeah, we building it up
-[section outro]
+lyrics: Line around the corner at the Sapphire Lounge
+lyrics: Put our best on our backs, every dime we could scrounge
+lyrics: Stood an hour in the wind while the doorman chose
+lyrics: Looking over our shoulders, looking down at our clothes
+lyrics: "Private party," he told us, with his hand on the rope
+lyrics: Then he waved in some fellas smelling strictly of soap
+lyrics: "Members only," he told us, so I asked how to join
+lyrics: He said, "You couldn't," real slow, and he flipped a coin
+lyrics: Tee was ready to leave, Marcus stared at the street
+lyrics: I was chewing on my pride, it was tough as old meat
+lyrics: But Dex ain't said nothing, and that's how you know
+lyrics: He went round by the alley where the loose things go
+[section chorus]
 bars: 4
+lyrics: Put the brick down, Dex, put it down where you stand
+lyrics: He'd love nothing better than that thing in your hand
+lyrics: He goes home to his supper, you go off in the van
+lyrics: Put the brick down, Dex. Walk with me, man
+[section verse2 < verse]
+bars: 12
+lyrics: He came back with his right hand heavy and low
+lyrics: With his eyes on the window where the blue letters glow
+lyrics: I know that walk, I seen it on him once in the gym
+lyrics: When a grown man called his mama something ugly to him
+lyrics: He said, "All my life it's a rope and a grin
+lyrics: It's a man with a list saying who can get in
+lyrics: At the bank, at the plant, at the school, at the store
+lyrics: I been polite to these people, I ain't polite no more"
+lyrics: And the thing about it is, he ain't told one lie
+lyrics: I had the same list burning in the back of my eye
+lyrics: I wanted that glass on the sidewalk in pieces
+lyrics: I wanted that doorman to sweat through his creases
+[section verse3 < verse]
+bars: 12
+lyrics: So I stood in between him and the window and said
+lyrics: "I was nineteen years old with that noise in my head
+lyrics: Threw a bottle through a window at a quarter to one
+lyrics: Felt like a king for about as long as it took me to run
+lyrics: It was eight months, Dex, and a job at the mill
+lyrics: It was Mama on a bus with a sack and a bill
+lyrics: And the man that I was mad at? He got brand new glass
+lyrics: He don't even know my name, and he slept through it fast"
+lyrics: Dex stood there shaking till the doorman yawned
+lyrics: Then he set it on the curb like a thing he had pawned
+lyrics: We got fish on white bread at an all-night stand
+lyrics: And he cried in the hot sauce, and I held his hand. Man.
+[section outro]
+bars: 8
