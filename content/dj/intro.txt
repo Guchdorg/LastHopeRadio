@@ -232,7 +232,7 @@ Locker Number Seven.
 #: category=intro for_song=s0090_midnight_platform
 Glass Metro sounds like a station at three in the morning.
 My favorite place.
-Midnight Platform.
+Last Car North.
 
 @intro_s0092_01
 #: category=intro for_song=s0092_sparklers
@@ -631,8 +631,9 @@ You're on Last Hope Radio, one hundred point four.
 
 @intro_s0206_01
 #: category=intro for_song=s0206_double_shift_dreams
-Double Shift Dreams, by Brent Ashworth.
-If you've ever slept on your feet, this one's for you. I have. Standing at the board.
+Her Name on the Door, by Brent Ashworth.
+His wife gets the promotion and he gets the grocery list.
+He takes it about as well as you'd guess.
 
 @intro_s0208_01
 #: category=intro for_song=s0208_overtime_don_t_love_you_back

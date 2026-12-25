@@ -147,13 +147,14 @@ A church, a farm supply store, a barn that leans. Everybody has a road like that
 
 @intro_s0339_01
 #: category=intro for_song=s0339_terminal_nine
-Glass Metro, Terminal Nine.
-Three in the morning in a train station. Somebody in a long coat, moving walkway, nobody around. I like this one more than I should.
+Glass Metro, nineteen eighty-five.
+A man puts on a tie every morning with nowhere to take it.
+This is Don't Ask How It Went.
 
 @intro_s0340_01
 #: category=intro for_song=s0340_top_down_to_taylorsville
-Top Down to Taylorsville. That's Brent Ashworth.
-Borrowed convertible, a scarf in the wind. It's the least responsible three minutes on the whole shelf, and I mean that kindly.
+Keep the Gold Watch. That's Brent Ashworth.
+A man watches a retirement party and does some math.
 
 @intro_s0342_01
 #: category=intro for_song=s0342_cross_that_bridge_tonight
@@ -287,8 +288,9 @@ He was on a lot of bedroom walls when I was in school. Not mine. Mine had a map 
 
 @intro_s0385_01
 #: category=intro for_song=s0385_ice_on_the_windshield
-Brent Ashworth, Ice on the Windshield.
-Alarm clock, frozen grass, a car that doesn't want to go. A Monday song. I'm sorry.
+She's back, and the chain stays on.
+Brent Ashworth, Say It on the Porch, nineteen eighty-six.
+The neighbors are up. So am I.
 
 @intro_s0387_01
 #: category=intro for_song=s0387_sweet_potato_love
@@ -552,8 +554,9 @@ Some nights the words come slow, or they don't come. This is a song for those ni
 
 @intro_s0474_01
 #: category=intro for_song=s0474_weekend_contractor
-Brent Ashworth, Weekend Contractor.
-The storm took the shingles and the roofer wants three thousand dollars. So he's doing it himself. I'm proud of him already. And a little scared.
+Brent Ashworth, nineteen eighty-six, Separate Checks.
+A husband and wife go to dinner like strangers.
+Watch what she does with the onions.
 
 @intro_s0475_01
 #: category=intro for_song=s0475_rent_is_due_love_is_too
@@ -689,8 +692,9 @@ The corn is cut and standing in tents like a village. Quiet, soft and old. I'd p
 
 @intro_s0519_01
 #: category=intro for_song=s0519_glass_towers_after_dark
-Glass Metro, Glass Towers After Dark.
-Elevators idle on the thirty-second floor and the cleaners wheel their carts down the hall. I've always wondered what the buildings did when we left.
+Glass Metro, nineteen eighty-five, I've Seen the List.
+A man knows something she needs to hear before Friday.
+Tell her, Jim. Tell her on Monday.
 
 @intro_s0520_01
 #: category=intro for_song=s0520_wish_on_a_blinking_plane

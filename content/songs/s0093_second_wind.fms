@@ -1,54 +1,59 @@
-# second wind: batch C song
+# twelve miles of pride: 2026-12-25 rewrite
 id: s0093_second_wind
-title: Second Wind
+title: Twelve Miles of Pride
 artist: a072_brent_ashworth
 year: 1988
 genre: pop80s
 mood: defiant, hopeful
 energy: 5
-tod: day, morning
+tod: night
 weather: any
 season: any
 phase: any
-themes: road, freedom, hope
+themes: road, love, home
 vocal: m
 source: library
-bpm: 128
-style: upbeat pop rock, bright synth hooks, crunchy electric guitar, big gated snare, clean confident male vocal, anthemic chorus with a rising key change, 1988
+bpm: 132
+style: driving 1988 pop rock, crunchy electric guitar, bright synth hooks, huge gated snare, clean strong adult male vocal, shouted anthem chorus, key change at the end
 seed: 9301
-form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
-# est 2:52
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:40
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: I was down on mile marker nine
-lyrics: with a blown tire and a burned-out light
-lyrics: the sun came up on the county road
-lyrics: and I didn't feel like a fight
-[section pre]
-bars: 4
-lyrics: Something stirred, something broke
+bars: 16
+lyrics: I slammed the screen so hard the hinges cried
+lyrics: Said, "Keep the house, Denise, I'm done inside"
+lyrics: I took my razor and my bowling shirt
+lyrics: I left her standing there to show her what I'm worth
+lyrics: I hit the bridge at ninety, windows down
+lyrics: I sang goodbye to every light in town
+lyrics: Kentucky opened up its arms to me
+lyrics: A single man, or what I thought I'd be
 [section chorus]
 bars: 8
-lyrics: I caught my second wind, I caught it on the hill
-lyrics: I caught my second wind and I'm running still
-lyrics: the road was long, the night was black
-lyrics: but I turned my face and I'm coming back
+lyrics: Twelve miles of pride, that's all I had
+lyrics: Twelve miles of pride, and it ran out bad
+lyrics: The road went on, but the nerve ran dry
+lyrics: Turn it around on twelve miles of pride
 [section verse2]
-bars: 8
-lyrics: There's a diner at the edge of town
-lyrics: a waitress with a kind of grace
-lyrics: she poured the coffee, said, hey, honey
-lyrics: you've got a lot of space
+bars: 16
+lyrics: At the Florence exit I pulled in for gas
+lyrics: I practiced being happy in the glass
+lyrics: I thought of waitresses and motel beds
+lyrics: I thought about the last damn thing she said
+lyrics: She didn't say, "Don't go," she didn't cry
+lyrics: She said, "You've got a tail light out. Drive right."
+lyrics: A woman walking out on a man that's through
+lyrics: Does not care if his tail light's out. Would you?
 [section solo]
-bars: 12
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Everybody falls at least once
-lyrics: everybody has a day
-lyrics: but the sun comes up on the broken ones
-lyrics: and it lights the way
+lyrics: The porch was lit, she had a bulb in hand
+lyrics: A little one, the kind that fits a sedan
+lyrics: She never looked surprised, she checked the time
+lyrics: "That's fifty minutes. Last time you made nine."
 [section outro]
 bars: 8

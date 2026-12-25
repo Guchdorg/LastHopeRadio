@@ -1,54 +1,59 @@
-# midnight platform: batch C song
+# last car north: 2026-12-25 rewrite
 id: s0090_midnight_platform
-title: Midnight Platform
+title: Last Car North
 artist: a069_glass_metro
 year: 1985
 genre: pop80s
-mood: melancholy, tense
+mood: tense, melancholy
 energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, road, memory
+themes: night, love, road
 vocal: group
 source: library
-bpm: 112
-style: new-romantic synth-pop, cold shimmering synthesizers, rolling arpeggios, electronic drums, smooth detached male vocal, 1985 production, nocturnal and sleek
+bpm: 96
+style: dark 1985 synth pop, minor key, slow sequenced bass like train wheels, cold drum machine, wide icy pads, cool intimate male lead with low harmonies
 seed: 9001
-form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
-# est 3:00
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:40
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
 bars: 8
-lyrics: The departure board is flickering
-lyrics: an empty bench, a paper cup
-lyrics: the last train sighs along the rail
-lyrics: and I'm still holding up
-[section pre]
-bars: 4
-lyrics: Is anyone coming, is anyone leaving
+lyrics: Tuesdays and Fridays, the eleven-ten
+lyrics: You take the seat by the door again
+lyrics: Grey wool skirt and a hospital badge
+lyrics: Flipped to the blank side to keep me off that
+lyrics: We don't say hello till we're past Belmont
+lyrics: Nobody asks what the other one wants
+lyrics: Your hand finds mine where the car lights fail
+lyrics: Five dark seconds on a bend in the rail
 [section chorus]
 bars: 8
-lyrics: Midnight platform, I'm waiting in the blue
-lyrics: midnight platform, I'm waiting here for you
-lyrics: the wheels are far away, the signal's turning green
-lyrics: midnight platform, the loneliest place I've been
+lyrics: Don't tell me your name
+lyrics: Don't tell me who waits
+lyrics: Ride with me, ride with me, last car north
+lyrics: Don't tell me your name
 [section verse2]
 bars: 8
-lyrics: A janitor is mopping up
-lyrics: the tiles in tired arcs
-lyrics: a suitcase left beside the stairs
-lyrics: is ticking like a clock
+lyrics: I know that you bite your thumb when you're tired
+lyrics: I know you were crying the night someone died
+lyrics: You know that I talk when I've had a few
+lyrics: You know there's a woman, you've never asked who
+lyrics: Then Friday you fell half asleep on my chest
+lyrics: You murmured "Tom," and you murmured the rest
+lyrics: My name isn't Tom and I held very still
+lyrics: I rode past my station, I'm riding there still
 [section solo]
 bars: 8
 [section bridge]
 bars: 8
-lyrics: All the strangers come and go
-lyrics: all the lights burn low
-lyrics: I could take the next one anywhere
-lyrics: but I don't want to go
+lyrics: Tonight at Howard, the end of the line
+lyrics: I opened my mouth for the very first time
+lyrics: "I'm Daniel," I said, and you shut your eyes
+lyrics: You said, "Oh, Daniel," like somebody died
 [section outro]
 bars: 4

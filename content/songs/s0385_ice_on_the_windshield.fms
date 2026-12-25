@@ -1,53 +1,59 @@
-# ice on the windshield: est 2:56
+# say it on the porch: 2026-12-25 rewrite
 id: s0385_ice_on_the_windshield
-title: Ice on the Windshield
+title: Say It on the Porch
 artist: a072_brent_ashworth
 year: 1986
 genre: pop80s
-mood: wry, defiant
+mood: defiant, wry
 energy: 4
-tod: morning
-weather: cold
-season: fall
+tod: night
+weather: any
+season: any
 phase: any
-themes: work, nature, humor
+themes: love, home, night
 vocal: m
 source: library
-bpm: 136
-style: upbeat pop rock, synth hooks, electric guitar, big snare, clean male vocal, mid 1980s, punchy and bright, gated drums, hooky chorus
+bpm: 116
+style: tough 1986 pop rock, clipped electric guitar, pulsing synth bass, gated drums, minor key verses, proud rasping clean male vocal, hooky shouted chorus
 seed: 38516
-form: intro verse prechorus chorus verse2 prechorus chorus bridge solo chorus chorus chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: Alarm clock rings and the world is made of ice
-lyrics: The grass is crunchy white and the sky is looking nice
-lyrics: First hard frost of the season, and I'm late for the bus
-lyrics: Scraping with a library card and making quite a fuss
-[section prechorus]
-bars: 4
-lyrics: Heater's blowing cold and the clock says seven-ten
-lyrics: Gonna scrape a peephole and then try again
+bars: 16
+lyrics: Forty-six nights and you're ringing my bell
+lyrics: A suitcase, a taxi, I know you too well
+lyrics: You want to come in and hang up your coat
+lyrics: Like you went for some bread and you left me a note
+lyrics: You've cut off your hair and you've got a new scent
+lyrics: You ask have I eaten, you don't say where you went
+lyrics: I've got the chain on, I'm blocking the light
+lyrics: Nobody walks in here for free tonight
 [section chorus]
 bars: 8
-lyrics: Ice on the windshield, scrape, scrape, scrape
-lyrics: Breath in a cloud and my fingers turning blue
-lyrics: Ice on the windshield, scrape, scrape, scrape
-lyrics: Gonna clear a little window and I'm coming through
-[section verse2 < verse]
-lyrics: Neighbor swears a kettle works, and I believed him once
-lyrics: Now there's a crack across the glass, I feel like a dunce
-lyrics: Pumpkins by the fence are all wilted, soft and gray
-lyrics: Tomato vines have blackened, the garden's called it a day
+lyrics: Say it on the porch
+lyrics: Say it where the whole damn block can hear
+lyrics: You don't get the stairs, you don't get the door
+lyrics: Till you say it, say it on the porch
+[section verse2]
+bars: 16
+lyrics: You say he was nothing, I say he had a name
+lyrics: You say you were lonely, well, I was the same
+lyrics: Mrs. Kowalski is up with her shade
+lyrics: She's waited for this like a Christmas parade
+lyrics: "I made a mistake," well, that's pretty thin
+lyrics: You could say that to the bank and they'd let you in
+lyrics: I want the big one, I want it out loud
+lyrics: I want it in front of this sweet nosy crowd
+[section solo]
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Then the sun comes up and the whole thing starts to sing
-lyrics: Melting down in rivers like a promise made in spring
-lyrics: I forgot to hate the winter for a minute, or a while
-lyrics: Sun on the dashboard, and I can't help but smile
+lyrics: Then you set down the suitcase and looked at my feet
+lyrics: "You've got your shoes on," you said, soft and sweet
+lyrics: "A man who's asleep doesn't answer in shoes
+lyrics: You say it first, baby, and then I will too"
 [section outro]
 bars: 8
-[section solo]
-bars: 12

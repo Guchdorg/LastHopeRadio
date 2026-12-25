@@ -253,9 +253,9 @@ Someone's bedroom wall just got a little warmer.
 
 @intro_s0385_02
 #: category=intro for_song=s0385_ice_on_the_windshield
-A neighbor swears a kettle of hot water works.
-Brent Ashworth, Ice on the Windshield, nineteen eighty-six.
-The key change is coming. I can hum it. Wait for it.
+Brent Ashworth, Say It on the Porch.
+Pride is a fine thing to stand behind.
+It's drafty out there, though.
 
 @intro_s0386_02
 #: category=intro for_song=s0386_bluebird_morning
@@ -787,9 +787,9 @@ Mandy Kessler, nineteen ninety, Typed Up and Ready. Wish her luck.
 
 @intro_s0474_02
 #: category=intro for_song=s0474_weekend_contractor
-The neighbor leaned a ladder on the wall and told him he's holding it backwards.
-Brent Ashworth, nineteen eighty-six, Weekend Contractor.
-I've been in that ladder's position myself. Roof, binoculars, same story.
+Brent Ashworth, Separate Checks.
+Twenty years married, two bills on the table.
+I'm rooting for him, quietly, from over here.
 
 @intro_s0475_02
 #: category=intro for_song=s0475_rent_is_due_love_is_too
@@ -1058,9 +1058,9 @@ Ghost stories with a flashlight. I remember.
 
 @intro_s0519_02
 #: category=intro for_song=s0519_glass_towers_after_dark
-Forty floors of silence and a single square of gold.
-Glass Metro, nineteen eighty-five, Glass Towers After Dark.
-Sounds like a train station at three a.m., which is my favorite place.
+Glass Metro, I've Seen the List.
+Office romance, twenty-six names, one yellow sheet.
+I work alone, and I've never felt so lucky.
 
 @intro_s0520_02
 #: category=intro for_song=s0520_wish_on_a_blinking_plane

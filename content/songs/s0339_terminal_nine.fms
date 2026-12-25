@@ -1,47 +1,53 @@
-# terminal nine: batch L
-# est 2:52 (172s, 76 bars)
+# don't ask how it went: 2026-12-25 rewrite
 id: s0339_terminal_nine
-title: Terminal Nine
+title: Don't Ask How It Went
 artist: a069_glass_metro
 year: 1985
 genre: pop80s
 mood: melancholy, tense
 energy: 3
-tod: night
+tod: morning, evening
 weather: any
 season: any
 phase: any
-themes: road, night, loss
+themes: work, love, loss
 vocal: m
 source: library
-bpm: 106
-style: new-romantic synth-pop, cold synthesizers, cascading arpeggios, electronic drums, smooth male vocal, glossy and distant, mid-80s
+bpm: 84
+style: brooding 1985 synth pop, minor key, ticking drum machine, heavy sequenced bass, glassy synth bells, smooth weary male vocal, restrained verses, aching chorus
 seed: 6160
 form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:40
 
 [section intro]
-bars: 16
+bars: 4
 [section verse]
 bars: 8
-lyrics: Terminal Nine at the end of the line
-lyrics: Moving walkways carrying the strangers by
-lyrics: Your face in the glass and my face behind
-lyrics: We say it's only a week, but we both know why
+lyrics: You knot my tie at a quarter to seven
+lyrics: You say I look like a man they can't threaten
+lyrics: I kiss you, I take the Evanston train
+lyrics: It's been since April they cancelled my name
+lyrics: I sit with the old men at Harold's till three
+lyrics: One cup of coffee, the second one's free
 [section chorus]
 bars: 8
-lyrics: Terminal Nine, I'm leaving
-lyrics: Terminal Nine, I'm gone
-lyrics: Neon on the runway and the engines starting up
-lyrics: Terminal Nine, and I'm holding on
+lyrics: Don't ask how it went
+lyrics: Put your mouth on my mouth, don't ask how it went
+lyrics: Pour me a tall one, the money's been spent
+lyrics: Love me like payday, don't ask how it went
 [section verse2]
 bars: 8
-lyrics: Boarding pass in hand and a coat I can't fold
-lyrics: Every announcement says another city's name
-lyrics: I keep looking back for a wave, for a sign
-lyrics: But the crowd is a river, and the river's the same
+lyrics: You've seen a dress in a window on State
+lyrics: You think there's a bonus, you say you can wait
+lyrics: I sold my father's gold watch on the Loop
+lyrics: I bought you the dress and I said it came through
+lyrics: "The fellows upstairs said to send their regards"
+lyrics: You kissed me. It felt like a mouthful of shards
 [section bridge]
-bars: 4
-lyrics: Turn, turn, the carousel is turning
-lyrics: Turn, turn, and nothing's coming home
+bars: 8
+lyrics: Tonight there's a matchbook from Harold's by the sink
+lyrics: You're sitting up, and you've poured your own drink
+lyrics: You called at the office at twenty past two
+lyrics: A girl said, "Who?" And she said it to you
 [section outro]
-bars: 16
+bars: 4

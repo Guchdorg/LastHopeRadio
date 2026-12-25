@@ -1,6 +1,6 @@
-# escalator lights: batch B16
+# tip the doorman: 2026-12-25 rewrite
 id: s1743_escalator_lights
-title: Escalator Lights
+title: Tip the Doorman
 artist: a069_glass_metro
 year: 1985
 genre: pop80s
@@ -10,39 +10,50 @@ tod: night
 weather: any
 season: fall
 phase: any
-themes: night, love, small_town
+themes: night, work, love
 vocal: m
 source: library
-bpm: 118
-style: new-romantic synth-pop, mid 1980s, cold synthesizers, arpeggios, electronic drums, smooth male vocal
+bpm: 108
+style: sinister sleek 1985 synth pop, minor key, stalking synth bass, dry electronic drums, muted guitar, cold bell synth, sly smooth low male vocal
 seed: 85955
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:51
+# est 3:16
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Closing bell and the floors go dark
-lyrics: Mannequins stand in their coats
-lyrics: You're riding up in a blur of chrome
-lyrics: Reflections drift like ghosts
+[section verse]
+bars: 16
+lyrics: Nine-ninety Lake Shore, I stand by the brass
+lyrics: Gold on my shoulders, I don't miss who'll pass
+lyrics: Mrs. Devereaux comes down at eight
+lyrics: Says, "If he calls, I am working late"
+lyrics: Folds me a twenty as small as a stamp
+lyrics: Steps to a gray sedan under the lamp
+lyrics: Mister comes home on the Wednesday flight
+lyrics: Folds me a fifty: "Who took her tonight?"
 [section chorus]
 bars: 8
-lyrics: Escalator lights, going up
-lyrics: Escalator lights, going down
-lyrics: Turn me round in the glass tonight
-lyrics: Escalator lights, chasing you
-[section verse2 < verse]
-lyrics: Perfume counter, silver case
-lyrics: Footsteps echo on the tile
-lyrics: I see you wave from the floor above
-lyrics: Neon blinking, I smile
+lyrics: Tip the doorman, tip him well
+lyrics: He's got nothing but time and a story to sell
+lyrics: He holds your umbrella, he's holding your life
+lyrics: Tip the doorman, ask your wife
+[section verse2]
+bars: 16
+lyrics: I tell the husband she went to her aunt
+lyrics: I tell the lady he asks, but I can't
+lyrics: Lately the boyfriend's been tipping me too
+lyrics: He wants to know if there's somebody new
+lyrics: I have a boat on a lot in Racine
+lyrics: Paid for by people who like to stay clean
+lyrics: All of them call me their very good friend
+lyrics: None of them know what I make in the end
 [section solo]
-bars: 28
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Meet me by the revolving door
-lyrics: Where the city sleeps no more
+lyrics: Tonight she came down with no coat in the rain
+lyrics: No car was waiting, she asked me my name
+lyrics: Six years I've carried her parcels upstairs
+lyrics: I said, "It's Louis," and stood there and stared
 [section outro]
-bars: 4
+bars: 8

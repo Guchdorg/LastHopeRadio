@@ -1,57 +1,55 @@
-# weekend contractor: batch O
-# est 2:40
+# separate checks: 2026-12-25 rewrite
 id: s0474_weekend_contractor
-title: Weekend Contractor
+title: Separate Checks
 artist: a072_brent_ashworth
 year: 1986
 genre: pop80s
-mood: upbeat, wry
-energy: 4
-tod: day
+mood: melancholy, tender
+energy: 2
+tod: evening
 weather: any
 season: any
 phase: any
-themes: home, rebuilding, humor
+themes: love, memory, loss
 vocal: m
 source: library
-bpm: 108
+bpm: 80
 seed: 45421
-style: upbeat pop rock, synth hooks, electric guitar, big snare, clean male vocal, 1980s, bouncy and cheerful, handclaps
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+style: 1986 pop rock power ballad, minor key, chorused clean guitar, warm synth pads, slow huge gated drums, aching clean male vocal, soaring last chorus
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:12
 
 [section intro]
 bars: 4
-
 [section verse]
 bars: 8
-lyrics: Storm took the shingles and the gutter and the gate
-lyrics: Roofer wants three thousand and the quote can't wait
-lyrics: So I bought a tape measure and a hammer for ten bucks
-lyrics: And I'm up on the ladder with my own bad luck
-
+lyrics: Ten weeks apart and I picked the old place
+lyrics: I shaved two times and I still nicked my face
+lyrics: You came in the blue dress, or maybe it's new
+lyrics: I used to know every last thing about you
+lyrics: We talked about gutters, we talked about your mom
+lyrics: We talked like two people who're keeping it calm
 [section chorus]
 bars: 8
-lyrics: I'm a weekend contractor, nail by nail
-lyrics: I'm a weekend contractor, I won't fail
-lyrics: Every board I'm laying got a story to tell
-lyrics: I'm a weekend contractor, and it's going well
-
+lyrics: Separate checks, you told the man
+lyrics: Separate checks, and you moved your hand
+lyrics: Twenty years married, and what comes next
+lyrics: Is you counting out ones for separate checks
 [section verse2]
 bars: 8
-lyrics: Neighbor from the corner leaned a ladder on the wall
-lyrics: Said, "You're holding that backwards, buddy, you'll fall"
-lyrics: Now we're both on the rooftop with a six-pack of pop
-lyrics: And we shingle till the sunset like a couple of pros
-
+lyrics: I told you I've started to cook for myself
+lyrics: I didn't say most of it comes off a shelf
+lyrics: You told me you're sleeping just fine by the lake
+lyrics: With the look of a woman who's mostly awake
+lyrics: Then you reached for my plate like you've done all your life
+lyrics: And you took all my onions, and stopped with the knife
 [section solo]
 bars: 8
-
 [section bridge]
 bars: 8
-lyrics: It's crooked on the left
-lyrics: It's a little bit wrong
-lyrics: But it keeps out the rain
-lyrics: And it's mine
-
+lyrics: In the lot you were hunting around for your keys
+lyrics: I didn't get clever, I didn't say please
+lyrics: I said, "Friday?" You studied the sky for a while
+lyrics: "You can buy," you said. I grinned for a mile.
 [section outro]
 bars: 4

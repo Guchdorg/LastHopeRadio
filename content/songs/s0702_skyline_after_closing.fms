@@ -1,49 +1,55 @@
-# skyline after closing: batch T
+# shake his hand: 2026-12-25 rewrite
 id: s0702_skyline_after_closing
-title: Skyline After Closing
+title: Shake His Hand
 artist: a069_glass_metro
 year: 1985
 genre: pop80s
-mood: melancholy, peaceful
+mood: melancholy, tense
 energy: 2
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, memory, river
+themes: love, night, loss
 vocal: m
-bpm: 104
+bpm: 76
 seed: 70048
 source: library
-style: new-romantic synth-pop, cold synthesizers, arpeggios, electronic drums, smooth male vocal, 1985 production, shimmering and lonely
+style: slow 1985 synth ballad, minor key, lonely analog pads, sparse gated drums, fretless synth bass, hushed smooth male vocal, crowded-room loneliness, big final chorus
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:55
+# est 3:22
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
 bars: 8
-lyrics: Pulling down the shutters on the final shift
-lyrics: Counting out the drawer and the quarters I sift
-lyrics: Windows full of lights on the river below
-lyrics: Every little office has a story I know
+lyrics: Three hundred people at the Lakeside Club
+lyrics: A punch bowl, a combo, a shoulder, a shove
+lyrics: And through all the dinner jackets and smoke
+lyrics: Your green dress, laughing at somebody's joke
+lyrics: You're bringing him over, you've got him in tow
+lyrics: "Darling, this is someone I used to know"
 [section chorus]
 bars: 8
-lyrics: Skyline after closing, glowing on the water
-lyrics: Skyline after closing, nothing to be taught
-lyrics: Glass and steel are whispering goodnight
-lyrics: Skyline after closing, leave on the light
+lyrics: Shake his hand, smile and shake his hand
+lyrics: Say what a lovely wife to the lucky man
+lyrics: I had her at lunch in a room by the El
+lyrics: Shake his hand, and shake it well
 [section verse2]
 bars: 8
-lyrics: Elevator humming and the lobby's cold
-lyrics: Security guard's reading in the glow of the gold
-lyrics: I'll catch the last bus on the bridge to the coast
-lyrics: With the city shining like a quiet ghost
+lyrics: He's a nice man, that's the worst of the night
+lyrics: He fetches your wrap and he holds it just right
+lyrics: He tells me you've started pottery class
+lyrics: Mondays and Wednesdays, he says with a laugh
+lyrics: Mondays and Wednesdays, I nod and I sweat
+lyrics: He says you have nothing to show him as yet
 [section solo]
-bars: 16
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Some of us are working, some of us are gone
-lyrics: But the skyline's waiting till the dawn
+lyrics: Then "Come out to dinner," he says, "you're alone"
+lyrics: "A man shouldn't eat by himself on his own"
+lyrics: And you watch me over your glass, and you wait
+lyrics: And God help me, I say, "Would Saturday at eight?"
 [section outro]
 bars: 4

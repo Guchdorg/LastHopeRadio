@@ -267,8 +267,9 @@ I still have a notebook like that. It's got a dinosaur on it.
 
 @intro_s0093_w1_01
 #: category=intro for_song=s0093_second_wind
-Second Wind. Brent Ashworth.
-If you've run out of the first wind, we'll just borrow this one.
+Brent Ashworth storms out of the house.
+Twelve Miles of Pride, from eighty-eight.
+That's about my limit too, and I don't own a car.
 
 @intro_s0094_w1_01
 #: category=intro for_song=s0094_slow_dance_in_the_kitchen tod=evening
@@ -747,8 +748,9 @@ If you have a big sister, you know. If you are one, you definitely know.
 
 @intro_s0250_w1_01
 #: category=intro for_song=s0250_dad_dances_anyway tod=evening
-Brent Ashworth, Dad Dances Anyway.
-Every dad has a move. Mine was a slow circle with a spatula.
+Brent Ashworth, with I'm Cutting In.
+He can't dance, and he's going out there regardless.
+I respect it from the chair.
 
 @intro_s0252_w1_01
 #: category=intro for_song=s0252_grandma_still_gets_down

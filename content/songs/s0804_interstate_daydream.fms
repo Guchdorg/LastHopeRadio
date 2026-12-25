@@ -1,59 +1,55 @@
-# sick day: batch W
+# pale stripe: 2026-12-25 rewrite
 id: s0804_interstate_daydream
-title: Sick Day
+title: Pale Stripe
 artist: a072_brent_ashworth
 year: 1987
 genre: pop80s
-mood: upbeat, wry
-energy: 4
-tod: morning
-weather: clear
-season: summer
+mood: tense, wry
+energy: 3
+tod: night
+weather: any
+season: any
 phase: any
-themes: road, freedom, humor
+themes: love, night, work
 vocal: m
-bpm: 118
-style: upbeat pop rock, synth hooks, electric guitar, big snare, clean male vocal, bright and breezy, late 1980s
+bpm: 92
+style: smoky 1987 pop rock, minor key, slow strutting groove, chorused electric guitar, saxophone, big snare, guilty low adult male vocal, soaring chorus
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:43
+# est 2:47
 source: library
 seed: 82228
 
 [section intro]
 bars: 4
 [section verse]
-bars: 16
-lyrics: You've got your work shoes in your hand
-lyrics: I've got a full tank and a plan
-lyrics: There's eighty dollars in my jeans
-lyrics: A corner pay phone and a dime
-lyrics: Your boss can run his own machines
-lyrics: He'll live without you one more time
-lyrics: So hold your nose and dial the floor
-lyrics: And cough like you've never coughed before
+bars: 8
+lyrics: Sales convention, Indianapolis
+lyrics: Third night running, and nobody to miss
+lyrics: That's what I told me, that's what I said
+lyrics: While I slid off the ring by the side of the bed
+lyrics: Down in the lounge there's a woman from Gary
+lyrics: Drinking it neat, and she isn't in a hurry
 [section chorus]
 bars: 8
-lyrics: Sick day, take a sick day
-lyrics: Tell him that it came on quick, hey
-lyrics: You've got a fever and it's me
-lyrics: Sick day, take a sick day
-[section verse2 < verse]
-bars: 16
-lyrics: We're doing sixty past the plant
-lyrics: You want to feel bad, but you can't
-lyrics: Your hair is flying, so's your badge
-lyrics: You tossed it somewhere in the back
-lyrics: We split a basket by the lake
-lyrics: You steal my fries, make no mistake
-lyrics: You say that this could get us canned
-lyrics: With ketchup shining on your hand
+lyrics: You can take off the ring
+lyrics: You can't take off the pale stripe
+lyrics: Fifteen summers, clear as anything
+lyrics: White on your finger in the bar light
+[section verse2]
+bars: 8
+lyrics: I gave her a story, I said I was free
+lyrics: She took up my hand like she's reading for me
+lyrics: She ran her thumb over, she ran it back slow
+lyrics: God, but I wanted her, I want you to know
+lyrics: She said, "I don't mind if you're married, my friend
+lyrics: I mind that you'd lie to me. What's her name, then?"
 [section solo]
 bars: 8
 [section bridge]
 bars: 8
-lyrics: Then at the bait shop, who's in line
-lyrics: In rubber boots at half past nine
-lyrics: It's your own boss, he drops his pole
-lyrics: He coughs, and says, I've got a cold
+lyrics: "Joanne," I said, and it came out all wrong
+lyrics: Like the first couple words of a very old song
+lyrics: I talked about Joanne till they stacked up the chairs
+lyrics: She went up to bed, and I took the back stairs
 [section outro]
 bars: 4

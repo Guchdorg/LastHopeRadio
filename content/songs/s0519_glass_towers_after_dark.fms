@@ -1,48 +1,59 @@
-# glass towers after dark: est 3:00 (180s)
+# friday's list: 2026-12-25 rewrite
 id: s0519_glass_towers_after_dark
-title: Glass Towers After Dark
+title: I've Seen the List
 artist: a069_glass_metro
 year: 1985
 genre: pop80s
 mood: tense, melancholy
-energy: 3
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, work, memory
+themes: work, love, night
 vocal: group
 source: library
 bpm: 112
-style: new-romantic synth-pop, cold synthesizers, pulsing arpeggios, electronic drums, smooth male vocal, sleek and nocturnal, mid 80s
+style: tense 1985 new romantic synth pop, minor key, driving synth bass, hard electronic drums, stabbing strings, smooth guilty male lead, chanted backing voices
 seed: 49921
 form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:09
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: Elevators idle on the thirty-second floor
-lyrics: The cleaners wheel their carts down the corridor
-lyrics: A thousand empty desks with the screens turned gray
-lyrics: And the city's got its jewels on, a million miles away
+bars: 16
+lyrics: Monday they called me up to the top
+lyrics: They shut the door, Jim, and poured me a drop
+lyrics: Twenty-six names on a yellow sheet
+lyrics: Sign it by Friday, be quick, be discreet
+lyrics: Third from the bottom in Marketing Two
+lyrics: There was Carla Reyes, and I signed it through
+lyrics: And Monday night she was there at my door
+lyrics: With Chinese for two and her shoes on the floor
 [section chorus]
 bars: 8
-lyrics: Glass towers after dark, a mirror for the moon
-lyrics: Glass towers after dark, humming a secret tune
-lyrics: Everyone has gone, but the building holds its breath
-lyrics: Glass towers after dark, and I'm the only one awake
+lyrics: I've seen the list
+lyrics: And I kiss you like this
+lyrics: Every night till it's Friday
+lyrics: I've seen the list
 [section verse2]
-bars: 8
-lyrics: Forty floors of silence and a single square of gold
-lyrics: Someone's working late on a deal that's growing old
-lyrics: I stand on the plaza with the fountain turned off
-lyrics: Counting all the windows till the sky turns soft
+bars: 16
+lyrics: Wednesday you tell me you've bought a new place
+lyrics: Thirty-year paper, the joy on your face
+lyrics: You ask if I think that it's too much to owe
+lyrics: I tell you you're gifted, I tell you to go
+lyrics: Thursday you lie with your head on my arm
+lyrics: Saying you've never felt this safe from harm
+lyrics: I could have told you at quarter past one
+lyrics: But you pulled me down, and the telling was done
 [section solo]
-bars: 28
+bars: 8
 [section bridge]
-bars: 4
-lyrics: Nobody's coming up
-lyrics: Nobody's coming down
+bars: 8
+lyrics: Friday you walk with your box to the lift
+lyrics: You stop at my desk and you leave me a gift
+lyrics: A smudged carbon copy, it's dated last week
+lyrics: She saw it on Tuesday. She waited to hear me speak.
 [section outro]
-bars: 4
+bars: 8

@@ -467,8 +467,9 @@ Chip Valentine, Locker Number Seven.
 
 @intro_s0090_02
 #: category=intro for_song=s0090_midnight_platform tod=night
-A flickering departure board and a janitor mopping in lazy arcs. Glass Metro, eighty-five.
-Midnight Platform. Last train's leaving. I'm staying.
+Two people ride home and agree not to trade names.
+Glass Metro, eighty-five, Last Car North.
+I've had that rule with the mailman for years.
 
 @intro_s0091_02
 #: category=intro for_song=s0091_sticker_on_my_notebook
@@ -482,8 +483,8 @@ It's Sparklers, from eighty-five.
 
 @intro_s0093_02
 #: category=intro for_song=s0093_second_wind
-Blown tire at mile marker nine, a diner at the edge of town, and the sun coming up on a county road.
-Brent Ashworth, eighty-eight. Listen for the key change.
+Twelve Miles of Pride. Brent Ashworth.
+If you're slamming a door tonight, check your tail light first.
 
 @intro_s0094_02
 #: category=intro for_song=s0094_slow_dance_in_the_kitchen
@@ -1057,8 +1058,9 @@ Corner Office Someday.
 
 @intro_s0206_02
 #: category=intro for_song=s0206_double_shift_dreams
-Sixteen hours on my feet and a vending machine glowing like a flower. Brent Ashworth, ninety.
-Double Shift Dreams.
+Brent Ashworth, nineteen ninety.
+Her Name on the Door.
+Stick around for the drive home. I'll be busy sorting records.
 
 @intro_s0207_02
 #: category=intro for_song=s0207_fade_and_fix
@@ -1279,8 +1281,9 @@ Big Sister Rules. I'd follow them.
 
 @intro_s0250_02
 #: category=intro for_song=s0250_dad_dances_anyway
-Two left feet, a loose tie, and a month of garage rehearsal. Brent Ashworth, eighty-eight.
-Dad Dances Anyway. Go on, give him a spin.
+Brent Ashworth, I'm Cutting In.
+There's one Rick at every company banquet.
+This one is for the rest of us.
 
 @intro_s0251_02
 #: category=intro for_song=s0251_before_mom_gets_home
@@ -1727,13 +1730,15 @@ Packed the Car at Midnight.
 
 @intro_s0339_02
 #: category=intro for_song=s0339_terminal_nine
-Moving walkways, neon on the runway, and nobody's wave in the glass. Glass Metro, eighty-five.
-Terminal Nine.
+Glass Metro, Don't Ask How It Went.
+If somebody knots your tie for you, tell them the truth.
+I say this as a man with no tie.
 
 @intro_s0340_02
 #: category=intro for_song=s0340_top_down_to_taylorsville
-Daddy's convertible, peeling paint, a scarf in the wind. Brent Ashworth, eighty-eight.
-Top Down to Taylorsville.
+Brent Ashworth, eighty-eight, Keep the Gold Watch.
+Don't quit anything on my say-so.
+I've had the same chair for quite a while.
 
 @intro_s0341_02
 #: category=intro for_song=s0341_bus_station_boy

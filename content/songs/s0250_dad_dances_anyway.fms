@@ -1,51 +1,59 @@
-# dad dances anyway: est 2:58
+# i'm cutting in: 2026-12-25 rewrite
 id: s0250_dad_dances_anyway
-title: Dad Dances Anyway
+title: I'm Cutting In
 artist: a072_brent_ashworth
 year: 1988
 genre: pop80s
-mood: upbeat, tender
+mood: defiant, wry
 energy: 4
 tod: evening
 weather: any
 season: any
 phase: any
-themes: family, love
+themes: love, work, night
 vocal: m
 bpm: 124
 seed: 33250
 source: library
-style: upbeat pop rock, synth hooks, electric guitar, big snare, catchy male vocal, 1980s, warm and celebratory
+style: punchy 1988 pop rock, chugging electric guitar, bright synth brass, big snare, swaggering clean adult male vocal, stomping singalong chorus
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:58
+# est 2:50
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: He's got two left feet and a tie that's coming loose
-lyrics: He's been rehearsing in the garage since August
-lyrics: The band begins a slow one and he takes my hand
-lyrics: He's shaking just a little, but he understands
+bars: 16
+lyrics: Company banquet at the Netherland Hall
+lyrics: Prime rib and speeches, a plaque on the wall
+lyrics: There's Rick from the Dayton office, tan in December
+lyrics: He's had my best account since the first of September
+lyrics: He took my parking space, he took my raise
+lyrics: He calls me "big fella," he's been at it for days
+lyrics: Now he's got one hand on the small of my wife
+lyrics: And she's laughing like she hasn't laughed in my life
 [section chorus]
 bars: 8
-lyrics: Dad dances anyway, dad dances anyway
-lyrics: Doesn't know the steps, but he's gonna have his say
-lyrics: Spinning me around, with a tear he can't hide
-lyrics: Dad dances anyway, with his little girl, with pride
+lyrics: I'm cutting in, I'm cutting in
+lyrics: Take your tan and your teeth, I'm cutting in
+lyrics: You can have the desk and the Dayton men
+lyrics: Not this one, buddy. I'm cutting in.
 [section verse2]
-bars: 8
-lyrics: I was five years old when I stood upon his shoes
-lyrics: He walked me round the den floor with the radio on
-lyrics: Now I'm in white and he's in black, and the room is watching
-lyrics: And he's counting out the beat to himself, so softly
+bars: 16
+lyrics: I don't know a rumba from a hole in the ground
+lyrics: I stepped on her twice on the first time around
+lyrics: She said, "That's my foot," I said, "That's my girl"
+lyrics: I dipped her so low that she lost a pearl
+lyrics: The boss was watching with his fork in the air
+lyrics: My tie in the gravy, I didn't care
+lyrics: Ten years I've been careful and quiet and nice
+lyrics: A careful man stands there and watches them twice
 [section solo]
-bars: 28
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Everybody's clapping and the lights are low and gold
-lyrics: He whispers, "You're worth more than anything I own"
-lyrics: I laugh and cry together, and we spin across the floor
-lyrics: Dad dances anyway, and I want one more
+lyrics: She put her mouth to my ear in the crush
+lyrics: Her cheek hot and pink and her voice in a hush
+lyrics: "I danced with that fool through the whole of one song
+lyrics: And a half of another. What took you so long?"
 [section outro]
 bars: 8

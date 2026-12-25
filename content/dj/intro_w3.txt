@@ -544,9 +544,9 @@ Quarter in the Jukebox Light, by Pastel Riot.
 
 @intro_s0702_01
 #: category=intro for_song=s0702_skyline_after_closing
-The skyline's still lit after closing time.
-Some lights, at least, are still on.
-That's Glass Metro, with Skyline After Closing.
+Glass Metro sounds like a train station in the small hours.
+Nineteen eighty-five, a crowded party, one green dress.
+This is Shake His Hand.
 
 @intro_s0703_01
 #: category=intro for_song=s0703_lunch_bucket_breakdown
@@ -779,9 +779,9 @@ That's Pastel Riot, with Blanket Fort Headquarters.
 
 @intro_s0741_01
 #: category=intro for_song=s0741_postcards_to_grandmother
-Postcards to Grandmother.
-Wish you were here, and I mean it.
-This is Postcards to Grandmother, from Glass Metro.
+Glass Metro got paid, and it did not last the weekend.
+Burn the Bonus, from eighty-five.
+I've never tipped a piano man to leave. Yet.
 
 @intro_s0742_01
 #: category=intro for_song=s0742_pickup_with_his_name_on_it
@@ -916,9 +916,8 @@ Lace up, and go slow around the corners.
 
 @intro_s0764_01
 #: category=intro for_song=s0764_mixtape_monday
-Monday mixtape.
-Everybody has a favorite, and mine always ran too long.
-Mixtape Monday, by Brent Ashworth.
+Some people forgive. Some people buy the building.
+Brent Ashworth, Now You Pay Me Rent.
 
 @intro_s0765_01
 #: category=intro for_song=s0765_last_quarter_in_my_pocket

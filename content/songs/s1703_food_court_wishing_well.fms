@@ -1,50 +1,59 @@
-# food court wishing well: batch B15
+# let that train go: 2026-12-25 rewrite
 id: s1703_food_court_wishing_well
-title: Food Court Wishing Well
+title: Let That Train Go
 artist: a069_glass_metro
 year: 1985
 genre: pop80s
 mood: upbeat, hopeful
-energy: 4
-tod: evening
-weather: hot
-season: summer
+energy: 5
+tod: night
+weather: any
+season: any
 phase: any
-themes: love, friends
+themes: freedom, night, love
 vocal: group
 bpm: 126
-style: bright mid-80s synth-pop, bouncy synth bass, gated drum machine, shimmering keys, catchy group vocals
+style: bright pulsing mid-80s synth pop, pumping sequenced bass, big gated drums, sparkling arpeggios, confident male lead with group shouts, joyful club energy
 seed: 51921
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:02
+# est 2:48
 source: library
 
 [section intro]
-bars: 4
+bars: 8
 [section verse]
-bars: 12
-lyrics: Pennies in the fountain spray
-lyrics: Sneakers squeaking on the tile
-lyrics: You said meet me after play
-lyrics: And I came running with a smile
+bars: 16
+lyrics: You run the front desk for a firm on the Drive
+lyrics: Home by eleven, you've kept it alive
+lyrics: Ten good years with a sensible man
+lyrics: A savings account and a Saturday plan
+lyrics: But tonight on the floor at the Calumet Room
+lyrics: You've kicked off your heels and you're cutting it loose
+lyrics: The clock on the wall says it's twelve thirty-five
+lyrics: And you've never looked so completely alive
 [section chorus]
-bars: 12
-lyrics: Food court wishing well, make one now
-lyrics: Food court wishing well, tell me how
-lyrics: Closing time and the lights go low
-lyrics: Food court wishing well, don't let go
-[section verse2 < verse]
-lyrics: Pretzel stand and the music store
-lyrics: Posters on the wall
-lyrics: You are all I came here for
-lyrics: Over the speaker's call
+bars: 8
+lyrics: Let that train go
+lyrics: Let it rattle on home without you
+lyrics: It's only a train, there's a band and a floor to go
+lyrics: Let that train, let that train go
+[section verse2]
+bars: 16
+lyrics: You say he's asleep with the television on
+lyrics: He won't even notice till quarter to dawn
+lyrics: That isn't my business, I'm only a guy
+lyrics: Who's been dancing beside you and wondering why
+lyrics: A woman who laughs like a window blown wide
+lyrics: Shouldn't be folding that laugh up inside
+lyrics: I'm not asking for Sunday, I'm not asking for June
+lyrics: I'm asking you, honey, to finish this tune
 [section solo]
-bars: 20
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Toss it in, toss it in
-lyrics: One wish, one chance
-lyrics: Toss it in, toss it in
-lyrics: Teach my feet to dance
+lyrics: You looked at the clock and you looked at the door
+lyrics: You looked at your shoes on their side on the floor
+lyrics: Then you lifted your arms and you shouted, "Hey!"
+lyrics: "I've been catching that thing since my wedding day!"
 [section outro]
-bars: 4
+bars: 8

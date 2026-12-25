@@ -1,44 +1,59 @@
-# mixtape monday: batch V
+# now you pay me rent: 2026-12-25 rewrite
 id: s0764_mixtape_monday
-title: Mixtape Monday
+title: Now You Pay Me Rent
 artist: a072_brent_ashworth
 year: 1989
 genre: pop80s
 mood: upbeat, wry
 energy: 4
-tod: morning
+tod: day
 weather: any
 season: any
 phase: any
-themes: friends, humor
+themes: work, humor, hope
 vocal: m
-bpm: 128
-style: upbeat pop rock, synth hooks, electric guitar, big snare, clean male vocal, late 80s, jaunty and catchy
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:45
+bpm: 120
+style: gleeful 1989 pop rock with house piano, big snare, funky electric guitar, synth bass, grinning clean adult male vocal, gang shouts, victory lap chorus
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:56
 source: library
 seed: 82188
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Recorded it off the radio, caught the end of the song
-lyrics: Pushed the buttons with a finger, and it didn't take long
-lyrics: Wrote the titles on the label with a smudgy pen
-lyrics: Made a mixtape Monday, for my friends
+[section verse]
+bars: 16
+lyrics: You fired me, Gordon, the week before Lent
+lyrics: You said I lacked vision, you said I was spent
+lyrics: You wore your suspenders, you ate while you spoke
+lyrics: You gave me a carton, you told me a joke
+lyrics: I sold off my Buick, I mortgaged the place
+lyrics: I bought an old brick on the corner of Race
+lyrics: The roof was a sieve and the pipes were a fright
+lyrics: And guess who just signed for the second floor right
 [section chorus]
 bars: 8
-lyrics: Mixtape Monday, press play
-lyrics: Mixtape Monday, make my day
-lyrics: Thirty minutes on each side
-lyrics: Mixtape Monday, take a ride
-[section verse2 < verse]
-lyrics: Passed it to my buddy in the hall before the bell
-lyrics: He said it's got a crackle, but it's pretty swell
-lyrics: Now it's in his tape deck, going round and round
-lyrics: Mixtape Monday, it's the best I've found
+lyrics: Now you pay me rent
+lyrics: On the first of the month, every dollar and cent
+lyrics: I'm not saying I'm bitter, not one little percent
+lyrics: But Gordy, oh Gordy, now you pay me rent
+[section verse2]
+bars: 16
+lyrics: You called on a Sunday, the heater was dead
+lyrics: I said I'd be over, I went back to bed
+lyrics: You called me "Mister," as sweet as a nun
+lyrics: You never said that when you were the big one
+lyrics: My wife says be gracious, she says be a man
+lyrics: She wore her best earrings to see your new plan
+lyrics: One office, one window, one desk and one chair
+lyrics: And you still wear suspenders, God love you, up there
 [section solo]
-bars: 40
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Friday you're standing with your hat in your hand
+lyrics: Asking a month, and I understand
+lyrics: I've stood where you're standing, I know how it went
+lyrics: So take thirty days. And then pay me my rent!
 [section outro]
-bars: 4
+bars: 8

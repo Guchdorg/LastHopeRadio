@@ -1,49 +1,59 @@
-# top down to taylorsville: batch L
-# est 2:52 (172s, 92 bars)
+# keep the gold watch: 2026-12-25 rewrite
 id: s0340_top_down_to_taylorsville
-title: Top Down to Taylorsville
+title: Keep the Gold Watch
 artist: a072_brent_ashworth
 year: 1988
 genre: pop80s
-mood: upbeat, hopeful
-energy: 4
+mood: upbeat, defiant
+energy: 5
 tod: day
-weather: clear
-season: summer
+weather: any
+season: any
 phase: any
-themes: road, freedom, love
+themes: work, freedom, hope
 vocal: m
 source: library
 bpm: 128
-style: upbeat pop rock, synth hooks, electric guitar, big snare, clean male vocal, sunny and breezy, late 80s
+style: joyful 1988 pop rock, ringing electric guitar, fat synth hooks, big snare, handclaps, clean soaring adult male vocal, stadium singalong chorus
 seed: 6213
 form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:45
 
 [section intro]
-bars: 16
-[section verse]
 bars: 8
-lyrics: Borrowed Daddy's convertible, the paint is peeling thin
-lyrics: A girl in the passenger seat with a scarf in her hair
-lyrics: Nothing but a county road and the wind that's coming in
-lyrics: And a radio that's playing like it hasn't got a care
+[section verse]
+bars: 16
+lyrics: Old Walt got thirty years, a cake and a speech
+lyrics: A watch in a box and a week at the beach
+lyrics: He cried on the icing, he thanked them by name
+lyrics: He asked about Monday, and nobody came
+lyrics: I stood with my paper plate, forty-four
+lyrics: Counting the tiles from my desk to the door
+lyrics: Seventeen years till they'd hand me that watch
+lyrics: Seventeen years of the same coffee and Scotch
 [section chorus]
 bars: 8
-lyrics: Top down to Taylorsville, sun on my arm
-lyrics: Top down to Taylorsville, nothing can do harm
-lyrics: Sixty miles an hour, and it feels like a hundred
-lyrics: Top down to Taylorsville, with you, with you
+lyrics: Keep the gold watch, I've got the time
+lyrics: Keep the gold watch, the rest of it's mine
+lyrics: Give it to Walter, give him two
+lyrics: Keep the gold watch, I'm through, I'm through
 [section verse2]
-bars: 8
-lyrics: We pass a roadside stand with peaches by the sack
-lyrics: An old man on a tractor gives a salute, and we salute
-lyrics: We stop and eat the whole thing and we throw the pits back
-lyrics: And the engine's clicking cool, and the day is absolute
+bars: 16
+lyrics: I walked in on Harmon at a quarter to three
+lyrics: I set down my badge and my company key
+lyrics: He said, "Think of your pension, think of your wife"
+lyrics: I said, "I've been thinking of her all my life"
+lyrics: She's wanted a diner with stools and a pie
+lyrics: She stopped saying so round about eighty-five
+lyrics: I called from the lobby, I said, "Are you sore?"
+lyrics: She said, "What took you? I've looked at a store."
 [section solo]
-bars: 16
+bars: 8
 [section bridge]
-bars: 4
-lyrics: And if it rains, it rains, and if it ends, it ends
-lyrics: But we're right here right now, and we're best of friends
+bars: 8
+lyrics: It might go under, we might lose the car
+lyrics: We might eat our own pie till we come apart
+lyrics: But she's at the counter in paint to her wrist
+lyrics: Looking like someone I'm dying to kiss
 [section outro]
-bars: 16
+bars: 8

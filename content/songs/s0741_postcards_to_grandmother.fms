@@ -1,50 +1,59 @@
+# burn the bonus: 2026-12-25 rewrite
 id: s0741_postcards_to_grandmother
-title: Postcards to Grandmother
+title: Burn the Bonus
 artist: a069_glass_metro
 year: 1985
 genre: pop80s
-mood: tender, hopeful
-energy: 3
-tod: day
+mood: upbeat, defiant
+energy: 5
+tod: night
 weather: any
 season: any
 phase: any
-themes: family, memory
+themes: freedom, night, love
 vocal: group
-bpm: 116
-style: new-romantic synth-pop, cold synthesizers, arpeggios, electronic drums, smooth yearning group vocal, mid 80s production, glossy and wistful
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:02
+bpm: 122
+style: bright driving 1985 synth pop, punchy synth brass, octave bass, big gated drums, bold smooth male lead, shouted group vocals, late night dance floor
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:53
 source: library
 seed: 82009
 
 [section intro]
 bars: 8
 [section verse]
-bars: 12
-lyrics: I send her a postcard from every town
-lyrics: a harbor, a bridge, or a field of grain
-lyrics: she lines them on the mantel, row by row
-lyrics: and reads them to the neighbors when it rains
-lyrics: a pin on her map for each place I've been
-lyrics: so she says she's seen what I've seen
+bars: 16
+lyrics: Nine years of brown bags, never a fuss
+lyrics: Saving for something, not saying too much
+lyrics: Friday they handed me four thousand clear
+lyrics: More than I've seen for the whole of a year
+lyrics: You at the teller's cage, next one in line
+lyrics: Cashing the same kind of envelope as mine
+lyrics: You said, "Are you putting it safe in the bank?"
+lyrics: I looked at your mouth, and my good judgment sank
 [section chorus]
-bars: 12
-lyrics: Postcards to Grandmother, wish you were here
-lyrics: postcards to Grandmother, I'll be home soon
-lyrics: tell her I'm well, and the nights are clear
-lyrics: postcards to Grandmother, under the moon
-[section verse2 < verse]
-lyrics: She writes me back in pencil, shaky and slow
-lyrics: the cat is fine, the garden's coming in
-lyrics: she's keeping supper warm, just so I know
-lyrics: she'd have me home, but she's proud of me
-lyrics: the last line says, wear your coat, it's cold
-lyrics: I fold it small, like I'm ten years old
+bars: 8
+lyrics: Burn the bonus, burn it with me
+lyrics: Oysters at midnight, a cab to the sea
+lyrics: There isn't a sea, so we'll drive till there is
+lyrics: Burn the bonus, burn it like this
+[section verse2]
+bars: 16
+lyrics: You bought a red coat and you left on the tag
+lyrics: I bought us a bottle too big for the bag
+lyrics: We tipped a piano man fifty to stay
+lyrics: We tipped him another to please go away
+lyrics: The top of the Hancock, a table for two
+lyrics: The whole city lit like it owed us one too
+lyrics: You told me you're leaving a man who keeps score
+lyrics: He counts out your carfare. You won't anymore.
+[section solo]
+bars: 8
 [section bridge]
-bars: 12
-lyrics: Stamp it, send it, count the days
-lyrics: there's a light on in her window, always
+bars: 8
+lyrics: Sunday we're down to a dime and a key
+lyrics: You ask if I'm sorry, you're looking at me
+lyrics: I had a down payment, I had a good plan
+lyrics: I never felt rich till I emptied my hand
 [section outro]
 bars: 8
-
