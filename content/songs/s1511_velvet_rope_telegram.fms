@@ -1,6 +1,6 @@
-# not on the list: 2026-12 mainstream rewrite, batch 5
+# keep your invitation: 2026-12 mainstream rewrite, batch 5
 id: s1511_velvet_rope_telegram
-title: Not on the List
+title: Keep Your Invitation
 artist: a222_sapphire_embassy
 year: 1986
 genre: new_wave
@@ -10,47 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: night, freedom
+themes: freedom, friends
 vocal: m
 source: library
 bpm: 131
 key: G major
 style: Mid 1980s glamorous new romantic pop hit single built on fretless bass and lush, wide synthesizer strings. Big, punchy drums in a bouncing, danceable groove, with a bright overdriven guitar line and soft, atmospheric synth pads. A suave young Englishman croons, then soars dramatically. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 5148
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 12
 
 [section verse]
 bars: 12
-lyrics: Gold on the doorman, rain on me
-lyrics: Smiles for the people they came to see
-lyrics: I've got a collar, I've got a shine
-lyrics: I've got no business in this line
+lyrics: You say there is a party
+lyrics: The best people will be there
+lyrics: I've been to those parties
+lyrics: I know the way they stare
 
 [section chorus]
-bars: 16
-lyrics: I'm not on the list
-lyrics: (not on the list)
-lyrics: Lock what you like
-lyrics: I'm coming in
-lyrics: I'll take your drink, I'll take your twin
-lyrics: I'm not on the list
+bars: 12
+lyrics: Keep your invitation
+lyrics: I'm not coming, no
+lyrics: Keep your invitation
+lyrics: Give it to someone who wants to go
 
 [section verse2]
 bars: 12
-lyrics: Dukes of nothing, queens of air
-lyrics: Paying a fortune to stand and stare
-lyrics: I slip the rope, I take the chair
-lyrics: The host is wondering who sat there
+lyrics: They ask you what you're earning
+lyrics: Before they ask your name
+lyrics: They smile across your shoulder
+lyrics: For someone with more fame
+
+[section solo]
+bars: 12
 
 [section bridge]
 bars: 12
-lyrics: By midnight
-lyrics: I'll be the door
-lyrics: By morning
-lyrics: They'll ask for more
+lyrics: I used to wait all week for it
+lyrics: I practiced what to say
+lyrics: I stood there in the corner
+lyrics: And nobody asked me to stay
 
 [section outro]
 bars: 12

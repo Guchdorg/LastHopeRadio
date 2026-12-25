@@ -313,8 +313,9 @@ My own hero is whoever invented the sandwich.
 
 @intro_s0107_w1_01
 #: category=intro for_song=s0107_paper_cut_summer
-Mara Vesper. Leave the Line Open.
-I practiced her name four times just now. Then I almost said Marvin.
+Mara Vesper.
+You Said You Worked Late.
+She isn't shouting. That's how you know he's in trouble.
 
 @intro_s0108_w1_01
 #: category=intro for_song=s0108_the_long_way_to_sleep tod=night

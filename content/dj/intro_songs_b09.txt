@@ -183,13 +183,15 @@ This one is fast. Hold onto something. Not the radio.
 
 @intro_s1470_01
 #: category=intro for_song=s1470_gold_lame_heartbreak
-The Ballroom Is Floating, by Sapphire Embassy.
-My floor stays put. I've checked twice during this introduction.
+Sapphire Embassy, traveling light.
+One Suitcase Left.
+I don't own a suitcase. I've got a pillowcase with real ambition.
 
 @intro_s1471_01
 #: category=intro for_song=s1471_satellite_dish_garden
-Through the Paint, by Plastic Meridian.
-I painted the stairwell once. An old word came right back up. It was "exit."
+Plastic Meridian, slowing down for once.
+Too Proud to Knock.
+If you're on a porch out there, just knock. It's cold.
 
 @intro_s1472_01
 #: category=intro for_song=s1472_cufflink_confidential

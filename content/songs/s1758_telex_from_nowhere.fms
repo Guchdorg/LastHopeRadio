@@ -1,6 +1,6 @@
-# please remain attractive: 2026-12 mainstream rewrite, batch 5
+# thank you for the advice: 2026-12 mainstream rewrite, batch 5
 id: s1758_telex_from_nowhere
-title: Please Remain Attractive
+title: Thank You for the Advice
 artist: a125_vera_lux
 year: 1983
 genre: new_wave
@@ -10,47 +10,48 @@ tod: day
 weather: any
 season: any
 phase: any
-themes: humor, freedom
+themes: freedom, humor
 vocal: f
 source: library
 bpm: 109
 key: G major
 style: Early 1980s new wave synth-pop hit single built on pulsing sequenced synth bass and icy, glassy synthesizers. Big, punchy drums in a bouncing, danceable groove, with clean, clipped rhythm guitar and soft, atmospheric synth pads. A cool, low, smooth-voiced woman sings with clipped, commanding poise. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 44913
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Your number has been noted
-lyrics: Your posture has been scored
-lyrics: Your opinions have been sorted
-lyrics: Kindly do not look bored
+lyrics: You say I ought to marry
+lyrics: You say I ought to save
+lyrics: You say a woman my age
+lyrics: Should know how to behave
 
 [section chorus]
-bars: 12
-lyrics: Please remain attractive
-lyrics: (we are watching)
-lyrics: Please remain attractive
-lyrics: Smile while you wait
-lyrics: Stand up straight
-lyrics: Never be late
-lyrics: Please remain attractive
+bars: 8
+lyrics: Thank you for the advice (thank you)
+lyrics: I'll put it with the rest
+lyrics: Thank you for the advice (thank you)
+lyrics: I'm sure you know what's best
 
 [section verse2]
 bars: 8
-lyrics: The queue is for your comfort
-lyrics: The camera is your friend
-lyrics: A tear is not permitted
-lyrics: Till the quarter's end
+lyrics: Your marriage is a battle
+lyrics: Your money's in a hole
+lyrics: You haven't slept since April
+lyrics: But you want to run my soul
+
+[section solo]
+bars: 8
 
 [section bridge]
-bars: 4
-lyrics: I will not shine
-lyrics: I will not pose
-lyrics: I'll wrinkle my nose
+bars: 8
+lyrics: I might be wrong, I might be
+lyrics: I might fall on my face
+lyrics: But it will be my own face
+lyrics: And my own mistake
 
 [section outro]
 bars: 8

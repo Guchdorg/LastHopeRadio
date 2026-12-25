@@ -1300,8 +1300,8 @@ My desk could stand to hear this.
 
 @intro_s0563_02
 #: category=intro for_song=s0563_frost_on_the_window
-A warm one from a cool customer.
-Mara Vesper, You Melt the North.
+This is Your Plane Lands at Nine.
+Even Mara Vesper gets nervous. That's a comfort to the rest of us.
 
 @intro_s0564_02
 #: category=intro for_song=s0564_snowplow_parade
@@ -1479,8 +1479,8 @@ I'm chairman here. Also secretary. Also the refreshments.
 
 @intro_s0593_02
 #: category=intro for_song=s0593_sodium_streetlight_sunburn
-This is Nobody Waves.
-If you're out there, this is me waving. You can't see it. It's a good one.
+You Talk Like Them Now, by Mara Vesper.
+I talk like the man at the feed store. I've made my peace.
 
 @intro_s0594_02
 #: category=intro for_song=s0594_mile_marker_fifty_five
@@ -1755,8 +1755,8 @@ Read the part at the bottom. That's where people put the truth.
 
 @intro_s0640_02
 #: category=intro for_song=s0640_wallflower_under_the_mirrorball
-Mara Vesper says get Off the Numbers.
-I moved my chair a foot to the left. It's been a lot.
+Here's I Don't Answer to That.
+Mara Vesper means it. I answer to nearly anything, including "hey, you."
 
 @intro_s0641_02
 #: category=intro for_song=s0641_greenhouse_transmission
@@ -1990,8 +1990,8 @@ The Man You Ordered, by Cold Harbor Switch.
 
 @intro_s0680_02
 #: category=intro for_song=s0680_radiator_static
-Mara Vesper again, very close to the ear.
-This one's Take My Pulse.
+This is Go On, Ask Again.
+If Mara Vesper says ask, you ask. You don't stop to fix your hair.
 
 @intro_s0681_02
 #: category=intro for_song=s0681_concrete_aquarium

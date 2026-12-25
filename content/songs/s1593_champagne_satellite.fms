@@ -1,6 +1,6 @@
-# nothing under us: 2026-12 mainstream rewrite, batch 5
+# i forgot to be sad: 2026-12 mainstream rewrite, batch 5
 id: s1593_champagne_satellite
-title: Nothing Under Us
+title: I Forgot to Be Sad
 artist: a222_sapphire_embassy
 year: 1984
 genre: new_wave
@@ -10,47 +10,48 @@ tod: night
 weather: any
 season: summer
 phase: any
-themes: love, night
+themes: hope, rebuilding
 vocal: m
 source: library
 bpm: 141
 key: C major
 style: Mid 1980s glamorous new romantic pop hit single built on fretless bass and lush, wide synthesizer strings. A crisp drum machine in a bouncing, danceable groove, with a bold lead-synth hook. A suave young Englishman croons, then soars dramatically. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 15107
-form: intro verse pre chorus verse2 pre chorus solo chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 12
 
 [section verse]
 bars: 12
-lyrics: Over the railing, forty floors
-lyrics: Music leaking through the doors
-lyrics: Your heel is hanging off the ledge
-lyrics: You like your kisses near the edge
-
-[section pre]
-bars: 4
-lyrics: Don't look down
-lyrics: He's looking up
+lyrics: It was our anniversary
+lyrics: The night you used to dance with me
+lyrics: I went to work, I bought some shoes
+lyrics: I saw a film, I heard the news
 
 [section chorus]
 bars: 12
-lyrics: There's nothing under us
-lyrics: (nothing, nothing)
-lyrics: Nothing but the drop
-lyrics: Kiss me like the band will never stop
-lyrics: There's nothing under us
+lyrics: I forgot to be sad (to be sad)
+lyrics: I forgot about you
+lyrics: I forgot to be sad (to be sad)
+lyrics: Now what do you know, it's true
 
 [section verse2]
 bars: 12
-lyrics: The one you came with has your wrap
-lyrics: He's got your ticket in his lap
-lyrics: The lift is rising, hear it climb
-lyrics: We've got one song, we've got no time
+lyrics: I used to count the days alone
+lyrics: I used to stay beside the phone
+lyrics: Today a friend said, how's your heart
+lyrics: I had to think before I could start
 
 [section solo]
 bars: 12
+
+[section bridge]
+bars: 12
+lyrics: It's a little strange
+lyrics: It's a little sad
+lyrics: That I'm not sad
+lyrics: About the love we had
 
 [section outro]
 bars: 12

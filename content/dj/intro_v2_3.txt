@@ -548,8 +548,8 @@ Friday Night Scoreboard.
 
 @intro_s0777_02
 #: category=intro for_song=s0777_window_display
-Here's Your Side of the Glass.
-Mara Vesper, for two people in one room.
+Here's I'd Rather Tell You Now.
+Mara Vesper doesn't put things off. I've been meaning to learn that.
 
 @intro_s0778_02
 #: category=intro for_song=s0778_backyard_satellite
@@ -1975,8 +1975,8 @@ I admire that. I can't pack until the last sock shows up.
 
 @intro_s1018_02
 #: category=intro for_song=s1018_twenty_four_hour_diner_clock
-Here's Wide Awake for You.
-Plastic Meridian wrote it, I believe, without sitting down.
+Here's I'll Say It First, by Plastic Meridian.
+I'm sorry too. I don't know what for, but I like to be ahead.
 
 @intro_s1019_02
 #: category=intro for_song=s1019_pardon_me_sweet_darlin

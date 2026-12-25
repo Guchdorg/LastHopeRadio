@@ -199,13 +199,15 @@ I love a man who plans his romance around seed corn.
 
 @intro_s1552_01
 #: category=intro for_song=s1552_stranger_on_the_ferry_deck
-A slow one from Sapphire Embassy, The Shape of Your Hand.
-I've got one odd glove myself. Nothing this romantic. It's for the stove.
+Sapphire Embassy, very quietly.
+I Didn't Pick Up.
+That one takes some strength. I pick up on the first ring and say hello twice.
 
 @intro_s1553_01
 #: category=intro for_song=s1553_photocopy_love_letter
-Everybody's Fabulous, by Plastic Meridian.
-I'm doing all right myself. Slightly under fabulous, over fine.
+Plastic Meridian, stuck at a party.
+I Only Know the Host.
+Out here I'm the host and the only guest. It's very relaxed.
 
 @intro_s1554_01
 #: category=intro for_song=s1554_starch_and_satin

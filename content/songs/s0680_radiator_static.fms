@@ -1,6 +1,6 @@
-# take my pulse: 2026-12 mainstream rewrite, batch 5
+# go on, ask again: 2026-12 mainstream rewrite, batch 5
 id: s0680_radiator_static
-title: Take My Pulse
+title: Go On, Ask Again
 artist: a125_vera_lux
 year: 1984
 genre: new_wave
@@ -10,52 +10,48 @@ tod: evening, night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, hope
 vocal: f
 source: library
 bpm: 98
 key: D major
 style: Mid 1980s new wave synth-pop hit single built on pulsing sequenced synth bass and icy, glassy synthesizers. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion and soft, atmospheric synth pads. A cool, low, smooth-voiced woman sings with clipped, commanding poise. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 70026
-form: intro verse pre chorus verse2 pre chorus bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
-bars: 4
+bars: 8
 
 [section verse]
-bars: 4
-lyrics: Your cuff is open
-lyrics: One button gone
-lyrics: The lamp is ticking
-lyrics: Leave it on
-
-[section pre]
-bars: 4
-lyrics: Two fingers
-lyrics: Right there
+bars: 8
+lyrics: You asked me in the springtime
+lyrics: If you could take me out
+lyrics: I said I was too busy
+lyrics: I said it with no doubt
 
 [section chorus]
-bars: 12
-lyrics: Take my pulse
-lyrics: (take it)
-lyrics: Take it slow
-lyrics: Count what you're doing
-lyrics: So you know
-lyrics: Lie to me after
-lyrics: But take my pulse
+bars: 8
+lyrics: Go on, ask again
+lyrics: I might say yes
+lyrics: Go on, ask again
+lyrics: I won't make you guess
 
 [section verse2]
-bars: 4
-lyrics: Your breath arrives
-lyrics: Before your mouth
-lyrics: It moves me north
-lyrics: It moves me south
+bars: 8
+lyrics: You haven't asked me since then
+lyrics: You're friendly and polite
+lyrics: I notice when you come in
+lyrics: I notice every night
+
+[section solo]
+bars: 8
 
 [section bridge]
-bars: 4
-lyrics: Faster
-lyrics: You did that
-lyrics: Faster
+bars: 8
+lyrics: I could ask you myself
+lyrics: I could, I know
+lyrics: But I like it when you're nervous
+lyrics: So go on, go
 
 [section outro]
-bars: 4
+bars: 8

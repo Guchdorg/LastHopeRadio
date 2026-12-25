@@ -1,6 +1,6 @@
-# make another me: 2026-12 mainstream rewrite, batch 5
+# the experts are worried: 2026-12 mainstream rewrite, batch 5
 id: s1262_photocopy_valentine
-title: Make Another Me
+title: The Experts Are Worried
 artist: a201_plastic_meridian
 year: 1983
 genre: new_wave
@@ -10,7 +10,7 @@ tod: evening
 weather: any
 season: winter
 phase: any
-themes: humor, hope
+themes: hope, humor
 vocal: group
 source: library
 bpm: 138
@@ -20,38 +20,35 @@ seed: 62587
 form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 8
+bars: 12
 
 [section verse]
-bars: 8
-lyrics: Face down on the plate
-lyrics: Green light, never late
-lyrics: Out slides number two
-lyrics: Slightly less than new
+bars: 12
+lyrics: I turn it on at dinner
+lyrics: A man in a tie
+lyrics: He says we've got a year left
+lyrics: And then we all will die
 
 [section chorus]
-bars: 16
-lyrics: Make another me
-lyrics: (me, me)
-lyrics: Make another me
-lyrics: One to be polite
-lyrics: One to stay all night
-lyrics: You can have all three
-lyrics: Make another me
+bars: 12
+lyrics: The experts are worried (worried!)
+lyrics: They're worried again
+lyrics: The experts are worried (worried!)
+lyrics: They never say when
 
 [section verse2]
-bars: 8
-lyrics: Number three is pale
-lyrics: Number eight can't fail
-lyrics: Number twelve can dance
-lyrics: I won't get the chance
+bars: 12
+lyrics: Last year it was the water
+lyrics: This year it is the sun
+lyrics: I used to lie there shaking
+lyrics: But now I think I'm done
 
 [section bridge]
-bars: 8
-lyrics: Which is the first?
-lyrics: Who is the worst?
-lyrics: Who gets the kiss?
-lyrics: Not this! Not this!
+bars: 12
+lyrics: I'm gonna plant a tree
+lyrics: A slow one, a slow one
+lyrics: I'm gonna wait and see
+lyrics: I'm gonna wait and see
 
 [section outro]
-bars: 8
+bars: 12

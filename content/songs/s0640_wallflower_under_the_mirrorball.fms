@@ -1,6 +1,6 @@
-# off the numbers: 2026-12 mainstream rewrite, batch 5
+# i don't answer to that: 2026-12 mainstream rewrite, batch 5
 id: s0640_wallflower_under_the_mirrorball
-title: Off the Numbers
+title: I Don't Answer to That
 artist: a125_vera_lux
 year: 1984
 genre: new_wave
@@ -10,47 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: freedom
+themes: freedom, rebuilding
 vocal: f
 source: library
 bpm: 117
 key: C major
 style: Mid 1980s new wave synth-pop hit single built on pulsing sequenced synth bass and icy, glassy synthesizers. Big, punchy drums in a bouncing, danceable groove, with a bold lead-synth hook. A cool, low, smooth-voiced woman sings with clipped, commanding poise. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 60016
-form: intro chorus verse chorus verse2 post chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
-[section chorus]
-bars: 12
-lyrics: Step off the numbers
-lyrics: (off, off)
-lyrics: Kick through the chalk
-lyrics: Don't count, just walk
-lyrics: They can't call your name
-lyrics: If you step off the numbers
-
 [section verse]
 bars: 8
-lyrics: White feet painted
-lyrics: One to nine
-lyrics: A man with a clicker
-lyrics: Walks the line
+lyrics: You see me in the station
+lyrics: You call me by the name
+lyrics: The one you gave me long ago
+lyrics: You think I'm still the same
+
+[section chorus]
+bars: 8
+lyrics: I don't answer to that
+lyrics: Not anymore
+lyrics: I don't answer to that
+lyrics: Who are you looking for?
 
 [section verse2]
 bars: 8
-lyrics: Miss your circle
-lyrics: Lose your face
-lyrics: Someone quiet
-lyrics: Takes your place
+lyrics: I did the things you told me
+lyrics: I laughed when you were cruel
+lyrics: I waited by the window
+lyrics: I followed every rule
 
-[section post]
+[section solo]
 bars: 8
-lyrics: Click, click
-lyrics: He's counting me
-lyrics: Click, click
-lyrics: Let him see
+
+[section bridge]
+bars: 8
+lyrics: That woman's gone forever
+lyrics: I didn't shed a tear
+lyrics: You can call all evening
+lyrics: She doesn't live here
 
 [section outro]
 bars: 8

@@ -1,6 +1,6 @@
-# the shape of your hand: 2026-12 mainstream rewrite, batch 5
+# i didn't pick up: 2026-12 mainstream rewrite, batch 5
 id: s1552_stranger_on_the_ferry_deck
-title: The Shape of Your Hand
+title: I Didn't Pick Up
 artist: a222_sapphire_embassy
 year: 1986
 genre: new_wave
@@ -10,41 +10,45 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: loss, love
+themes: love, loss, night
 vocal: m
 source: library
 bpm: 96
 key: G minor
 style: Mid 1980s glamorous new romantic pop hit single built on fretless bass and lush, wide synthesizer strings. Steady, uncluttered drums in a bouncing, danceable groove, with clean, clipped rhythm guitar and soft, atmospheric synth pads. A suave young Englishman croons, then soars dramatically. The delivery is close and breathy, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 72176
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: You stood beside me, salt and smoke
-lyrics: The engines shook, we never spoke
-lyrics: You bit the finger of your glove
-lyrics: And pulled it free, and that was love
+lyrics: It's been a year since you walked out
+lyrics: Tonight you wrote, I'll call at eight
+lyrics: I sat down by the telephone
+lyrics: And let it ring, and let it wait
 
 [section chorus]
 bars: 8
-lyrics: It keeps the shape of your hand
-lyrics: The glove you left me on the rail
-lyrics: It curls, it beckons, it's still warm
-lyrics: It keeps the shape of your hand
+lyrics: I didn't pick up
+lyrics: I wanted to so much
+lyrics: I didn't pick up
+lyrics: I didn't pick up
 
 [section verse2]
 bars: 8
-lyrics: The ramp came down, you didn't turn
-lyrics: There's lipstick where the white gulls churn
-lyrics: I should have called, I held my breath
-lyrics: I'll hold this little thing to death
+lyrics: Maybe you are lonely
+lyrics: Maybe he has gone
+lyrics: Maybe you just wanted
+lyrics: The sweater that you left
 
-[section solo]
+[section bridge]
 bars: 8
+lyrics: If I hear you say my name
+lyrics: I'll say come over
+lyrics: And we'll do it all again
+lyrics: And you will leave me
 
 [section outro]
 bars: 8

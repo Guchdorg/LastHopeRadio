@@ -1,6 +1,6 @@
-# leave the line open: 2026-12 mainstream rewrite, batch 5
+# you said you worked late: 2026-12 mainstream rewrite, batch 5
 id: s0107_paper_cut_summer
-title: Leave the Line Open
+title: You Said You Worked Late
 artist: a125_vera_lux
 year: 1985
 genre: new_wave
@@ -10,7 +10,7 @@ tod: day
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, loss
 vocal: f
 source: library
 bpm: 129
@@ -20,40 +20,38 @@ seed: 10701
 form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
-bars: 8
+bars: 12
 
 [section verse]
-bars: 8
-lyrics: Say nothing
-lyrics: Breathe in
-lyrics: Distance is
-lyrics: A second skin
+bars: 12
+lyrics: I called you at the office
+lyrics: A man was locking up
+lyrics: He said you left at five o'clock
+lyrics: I put down my cup
 
 [section chorus]
 bars: 12
-lyrics: Leave the line open
-lyrics: Don't put me down
-lyrics: Leave the line open
-lyrics: I want the sound
-lyrics: Of you not speaking
-lyrics: Leave the line open
+lyrics: You said you worked late
+lyrics: You looked me in the eye
+lyrics: You said you worked late
+lyrics: Now tell me, tell me why
 
 [section verse2]
-bars: 8
-lyrics: Your city
-lyrics: My floor
-lyrics: One small click
-lyrics: And nothing more
+bars: 12
+lyrics: You come in after midnight
+lyrics: With flowers from the store
+lyrics: I ask you how your day was
+lyrics: You never lied so well before
 
 [section solo]
-bars: 8
+bars: 12
 
 [section bridge]
-bars: 8
-lyrics: Sleep if you must
-lyrics: I will listen
-lyrics: Sleep if you must
-lyrics: I am listening
+bars: 12
+lyrics: I could scream, I could cry
+lyrics: I could throw you out
+lyrics: I will watch you lie once more
+lyrics: So I never have a doubt
 
 [section outro]
-bars: 8
+bars: 12

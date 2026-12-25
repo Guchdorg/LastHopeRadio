@@ -1409,8 +1409,8 @@ Last Hope Radio, one hundred point four.
 
 @intro_s0563_01
 #: category=intro for_song=s0563_frost_on_the_window
-You Melt the North, by Mara Vesper.
-My feet would like a word with her, if she has a minute.
+Mara Vesper is meeting somebody.
+Your Plane Lands at Nine.
 
 @intro_s0566_01
 #: category=intro for_song=s0566_splitting_kindling_for_two
@@ -1475,8 +1475,8 @@ I keep one lit too. Last Hope Radio, one hundred point four.
 
 @intro_s0593_01
 #: category=intro for_song=s0593_sodium_streetlight_sunburn
-Mara Vesper, Nobody Waves.
-I wave at boats. One honked in August, and I still think about it.
+Mara Vesper, losing a friend.
+You Talk Like Them Now.
 
 @intro_s0596_01
 #: category=intro for_song=s0596_moonlight_on_the_motel_pool

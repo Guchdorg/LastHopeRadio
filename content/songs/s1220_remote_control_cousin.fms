@@ -1,6 +1,6 @@
-# no undo: 2026-12 mainstream rewrite, batch 5
+# i left my desk: 2026-12 mainstream rewrite, batch 5
 id: s1220_remote_control_cousin
-title: No Undo
+title: I Left My Desk
 artist: a201_plastic_meridian
 year: 1984
 genre: new_wave
@@ -10,55 +10,45 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: humor, loss
+themes: work, freedom
 vocal: group
 source: library
 bpm: 117
 key: A major
 style: Mid 1980s jittery new wave hit single built on buzzing synthesizer and angular, choppy guitar. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion and soft, atmospheric synth pads. A biting, nasal young man half shouts, half sings. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 92645
-form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 8
+bars: 12
 
 [section verse]
-bars: 8
-lyrics: Chrome one hums and black one bites
-lyrics: Green one kills the city lights
-lyrics: I had a thumb, I had a whim
-lyrics: I had a button, round and slim
-
-[section pre]
-bars: 4
-lyrics: It said don't
-lyrics: So I did
+bars: 12
+lyrics: Monday at eleven
+lyrics: In the middle of a call
+lyrics: I put the phone down gently
+lyrics: I walked along the hall
 
 [section chorus]
 bars: 12
-lyrics: There's no undo
-lyrics: (no, no)
-lyrics: There's no undo
-lyrics: I pressed it once and out went you
-lyrics: I'm pressing, pressing, nothing new
-lyrics: There's no undo
+lyrics: I left my desk (left my desk)
+lyrics: And I'm not going back
+lyrics: I left my desk (left my desk)
+lyrics: I didn't even pack
 
 [section verse2]
-bars: 8
-lyrics: You were laughing, then a dot
-lyrics: Was that your voice? I think it's not
-lyrics: The little lamp says all is well
-lyrics: It's selling me a new hotel
-
-[section solo]
-bars: 8
+bars: 12
+lyrics: My boss came running after
+lyrics: His face was turning blue
+lyrics: He said, where are you going?
+lyrics: I said, I wish I knew
 
 [section bridge]
-bars: 8
-lyrics: Come back
-lyrics: Click
-lyrics: Come back
-lyrics: Click, click
+bars: 12
+lyrics: I don't know what I'll do now
+lyrics: I don't know how I'll pay
+lyrics: But I know that it's Monday
+lyrics: And I like Monday today
 
 [section outro]
-bars: 8
+bars: 12

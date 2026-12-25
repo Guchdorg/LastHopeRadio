@@ -1,6 +1,6 @@
-# wear my colours: 2026-12 mainstream rewrite, batch 5
+# we talk about the weather: 2026-12 mainstream rewrite, batch 5
 id: s1675_velvet_rope_weather
-title: Wear My Colours
+title: We Talk About the Weather
 artist: a222_sapphire_embassy
 year: 1985
 genre: new_wave
@@ -10,45 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, hope
+themes: love, loss
 vocal: m
 source: library
 bpm: 121
 key: B minor
 style: Mid 1980s glamorous new romantic pop hit single built on fretless bass and lush, wide synthesizer strings. Big, punchy drums in a straight, driving beat, with busy hand percussion, clean, clipped rhythm guitar, sweeping strings, bright horn stabs and soft, atmospheric synth pads. A suave young Englishman croons, then soars dramatically. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 72749
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Crimson ribbon at your throat
-lyrics: Not the diamonds off his boat
-lyrics: I saw him fasten them in place
-lyrics: I saw the boredom on your face
+lyrics: We used to talk till morning
+lyrics: About the life we'd find
+lyrics: Now you ask if I am hungry
+lyrics: I say I don't mind
 
 [section chorus]
-bars: 16
-lyrics: Wear my colours
-lyrics: Wear them where they show
-lyrics: Wear my colours
-lyrics: Let him look and let him know
-lyrics: You can have no other
-lyrics: Wear my colours
+bars: 8
+lyrics: We talk about the weather
+lyrics: Is it cold, will it rain
+lyrics: We talk about the weather
+lyrics: And we don't say a thing
 
 [section verse2]
 bars: 8
-lyrics: He has a yacht, he has a fleet
-lyrics: He has your chair, he has your seat
-lyrics: I have this ribbon, have this nerve
-lyrics: I want much more than I deserve
+lyrics: You're kind to me, I'm kind to you
+lyrics: We never start a fight
+lyrics: You read your book, I watch TV
+lyrics: We say a soft good night
+
+[section solo]
+bars: 8
 
 [section bridge]
-bars: 4
-lyrics: Take his off
-lyrics: Put mine on
+bars: 8
+lyrics: Shout at me, cry at me
+lyrics: Tell me something true
+lyrics: I would rather have a storm
+lyrics: Than one more quiet day with you
 
 [section outro]
 bars: 8

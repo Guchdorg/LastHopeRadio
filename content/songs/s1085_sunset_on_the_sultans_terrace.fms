@@ -1,6 +1,6 @@
-# let the sun wait: 2026-12 mainstream rewrite, batch 5
+# the years look good on you: 2026-12 mainstream rewrite, batch 5
 id: s1085_sunset_on_the_sultans_terrace
-title: Let the Sun Wait
+title: The Years Look Good on You
 artist: a222_sapphire_embassy
 year: 1986
 genre: new_wave
@@ -10,48 +10,48 @@ tod: evening
 weather: any
 season: any
 phase: any
-themes: love, loss
+themes: love, memory
 vocal: m
 source: library
 bpm: 129
 key: F# minor
 style: Mid 1980s glamorous new romantic pop hit single built on fretless bass and lush, wide synthesizer strings. Big, punchy drums in a bouncing, danceable groove, with sweeping strings, a saxophone answering the voice and piano chords. A suave young Englishman croons, then soars dramatically. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 7906
-form: intro verse chorus solo verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
-bars: 8
+bars: 12
 
 [section verse]
-bars: 8
-lyrics: Gold is sliding off the stone
-lyrics: Your trunk is strapped, your gloves are on
-lyrics: A long white car is at the gate
+bars: 12
+lyrics: Of all the airports in the world
+lyrics: You're standing next to me
+lyrics: Your hair is shorter, and you laugh
+lyrics: The way you used to be
 
 [section chorus]
 bars: 12
-lyrics: Let the sun wait
-lyrics: Let it burn slow
-lyrics: When it goes down you go
-lyrics: He's sent the car
-lyrics: He's not so far
-lyrics: Let the sun wait
-
-[section solo]
-bars: 8
+lyrics: The years look good on you
+lyrics: I mean it, yes I do
+lyrics: Whoever made you happy
+lyrics: The years look good on you
 
 [section verse2]
-bars: 8
-lyrics: You twist his ring, you sip my wine
-lyrics: You check the sky, you check the time
-lyrics: You kiss me like you're keeping score
+bars: 12
+lyrics: You show a picture of your son
+lyrics: I tell you where I live
+lyrics: We talk about the little things
+lyrics: There's nothing to forgive
+
+[section solo]
+bars: 12
 
 [section bridge]
-bars: 8
-lyrics: Slower, sun
-lyrics: Slower, please
-lyrics: I have not said it
-lyrics: I have not said it
+bars: 12
+lyrics: I used to think I'd beg you
+lyrics: If I saw you again
+lyrics: But now they call your flight
+lyrics: And I just shake your hand
 
 [section outro]
-bars: 8
+bars: 12

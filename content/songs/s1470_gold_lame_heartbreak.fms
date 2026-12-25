@@ -1,6 +1,6 @@
-# the ballroom is floating: 2026-12 mainstream rewrite, batch 5
+# one suitcase left: 2026-12 mainstream rewrite, batch 5
 id: s1470_gold_lame_heartbreak
-title: The Ballroom Is Floating
+title: One Suitcase Left
 artist: a222_sapphire_embassy
 year: 1985
 genre: new_wave
@@ -10,43 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: night, freedom
+themes: freedom, rebuilding, road
 vocal: m
 source: library
 bpm: 119
 key: Bb major
 style: Mid 1980s glamorous new romantic pop hit single built on fretless bass and lush, wide synthesizer strings. Big, punchy drums in a bouncing, danceable groove, with sweeping strings, bright horn stabs, a saxophone answering the voice, piano chords and soft, atmospheric synth pads. A suave young Englishman croons, then soars dramatically. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 40340
-form: intro chorus verse chorus verse2 chorus solo chorus outro
+form: intro chorus verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section chorus]
-bars: 12
-lyrics: The ballroom is floating
-lyrics: (floating away)
-lyrics: Nobody's steering
-lyrics: Nobody stays
-lyrics: Lift up your glasses, let go of the day
-lyrics: The ballroom is floating away
+bars: 8
+lyrics: One suitcase left (one suitcase left)
+lyrics: And I feel like a king
+lyrics: One suitcase left (one suitcase left)
+lyrics: I don't need anything
 
 [section verse]
 bars: 8
-lyrics: Chandelier swinging
-lyrics: Marble tide
-lyrics: Pearls on the staircase
-lyrics: No outside
+lyrics: I sold the big white sofa
+lyrics: I sold the dinner plates
+lyrics: I gave my ties to strangers
+lyrics: I didn't even wait
 
 [section verse2]
 bars: 8
-lyrics: Water is kissing
-lyrics: The hem of your dress
-lyrics: The captain has vanished
-lyrics: The band couldn't care less
+lyrics: My brother says I'm crazy
+lyrics: My banker says the same
+lyrics: I bought a one-way ticket
+lyrics: I'm leaving on the train
 
 [section solo]
 bars: 8
+
+[section bridge]
+bars: 8
+lyrics: I had it all, I had it all
+lyrics: And I was never glad
+lyrics: Now all I own is in my hand
+lyrics: And I'm not even sad
 
 [section outro]
 bars: 8

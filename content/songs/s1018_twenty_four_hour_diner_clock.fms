@@ -1,6 +1,6 @@
-# wide awake for you: 2026-12 mainstream rewrite, batch 5
+# i'll say it first: 2026-12 mainstream rewrite, batch 5
 id: s1018_twenty_four_hour_diner_clock
-title: Wide Awake for You
+title: I'll Say It First
 artist: a201_plastic_meridian
 year: 1983
 genre: new_wave
@@ -10,46 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, hope
 vocal: group
 source: library
 bpm: 133
 key: E major
 style: Early 1980s jittery new wave hit single built on buzzing synthesizer and angular, choppy guitar. Big, punchy drums in a straight, driving beat, with warm electric piano and soft, atmospheric synth pads. A biting, nasal young man half shouts, half sings. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 82442
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 12
 
 [section verse]
 bars: 12
-lyrics: Three o'clock, my teeth are bright
-lyrics: Swallowed half the electric light
-lyrics: Every nerve's a ringing line
-lyrics: One of them is yours, or mine
+lyrics: Three days and not a word from you
+lyrics: Three days and not from me
+lyrics: We're both so sure that we were right
+lyrics: We're stubborn as can be
 
 [section chorus]
-bars: 16
-lyrics: I'm wide awake for you
-lyrics: (wide awake)
-lyrics: Wide awake for you
-lyrics: Eyes like headlights, heart like a drum
-lyrics: Say the word and here I come
-lyrics: Wide awake for you
+bars: 12
+lyrics: I'll say it first (say it first)
+lyrics: I'm sorry, I was wrong
+lyrics: I'll say it first (say it first)
+lyrics: I waited much too long
 
 [section verse2]
 bars: 12
-lyrics: I dial six numbers, save the last
-lyrics: The second hand is going fast
-lyrics: I hear them talking in the wall
-lyrics: They're betting that I'll never call
+lyrics: I wrote a speech to prove my point
+lyrics: It ran to seven pages
+lyrics: I read it to the bathroom wall
+lyrics: I could have gone for ages
+
+[section solo]
+bars: 12
 
 [section bridge]
-bars: 8
-lyrics: Blink, no
-lyrics: Yawn, no
-lyrics: Lie down, no, no, no
+bars: 12
+lyrics: You can win, you can win
+lyrics: Put it up in lights
+lyrics: I'd rather have you here with me
+lyrics: Than be the one who's right
 
 [section outro]
 bars: 12

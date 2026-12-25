@@ -1,6 +1,6 @@
-# everybody's fabulous: 2026-12 mainstream rewrite, batch 5
+# i only know the host: 2026-12 mainstream rewrite, batch 5
 id: s1553_photocopy_love_letter
-title: Everybody's Fabulous
+title: I Only Know the Host
 artist: a201_plastic_meridian
 year: 1983
 genre: new_wave
@@ -10,7 +10,7 @@ tod: evening
 weather: any
 season: any
 phase: any
-themes: humor, night
+themes: friends, humor
 vocal: group
 source: library
 bpm: 133
@@ -20,40 +20,38 @@ seed: 72189
 form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
-bars: 8
+bars: 12
 
 [section verse]
-bars: 8
-lyrics: Kiss the air on either side
-lyrics: Tell me how you nearly died
-lyrics: Of boredom at the last affair
-lyrics: And weren't you glad that you were there
+bars: 12
+lyrics: Come to my party, Saturday
+lyrics: You'll like my friends, she said
+lyrics: She kissed me once and disappeared
+lyrics: I'm standing by the bread
 
 [section chorus]
-bars: 16
-lyrics: Everybody's fabulous
-lyrics: Everybody's thrilled
-lyrics: Everybody's fabulous
-lyrics: Every glass is filled
-lyrics: Why do I feel small?
-lyrics: Everybody's fabulous
-lyrics: Nobody's happy at all
+bars: 12
+lyrics: I only know the host (the host)
+lyrics: And I can't find the host
+lyrics: I smile at all the strangers
+lyrics: I only know the host
 
 [section verse2]
-bars: 8
-lyrics: Love your jacket, love your friend
-lyrics: Love a thing I can't defend
-lyrics: Call me, darling, never do
-lyrics: I adore whoever you
+bars: 12
+lyrics: A woman asks me what I do
+lyrics: She leaves before I'm through
+lyrics: I look at all the record shelves
+lyrics: Like I have things to do
 
 [section solo]
-bars: 8
+bars: 12
 
 [section bridge]
-bars: 8
-lyrics: Smile, hold it
-lyrics: Smile, hold it
-lyrics: Now let it fall
+bars: 12
+lyrics: Everybody's laughing
+lyrics: Everybody's close
+lyrics: I could leave this minute
+lyrics: And nobody would know
 
 [section outro]
-bars: 8
+bars: 12

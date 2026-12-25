@@ -1,6 +1,6 @@
-# send me the coast: 2026-12 mainstream rewrite, batch 5
+# two cups of coffee: 2026-12 mainstream rewrite, batch 5
 id: s1083_postcard_from_the_riviera
-title: Send Me the Coast
+title: Two Cups of Coffee
 artist: a222_sapphire_embassy
 year: 1982
 genre: new_wave
@@ -10,47 +10,50 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, memory
+themes: love, hope
 vocal: m
 source: library
 bpm: 109
 key: E major
 style: Early 1980s glamorous new romantic pop hit single built on fretless bass and lush, wide synthesizer strings. Big, punchy drums in a straight, driving beat, with clean, clipped rhythm guitar and sharp, robotic synth stabs. A suave young Englishman croons, then soars dramatically. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 7892
-form: intro verse pre chorus verse2 pre chorus solo chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: White hotel, a yellow sail
-lyrics: You in silk against the rail
-lyrics: I read it slowly, twice, again
-lyrics: You never say you're coming when
-
-[section pre]
-bars: 4
-lyrics: And the blue, the blue
-lyrics: It suits you
+lyrics: The kettle sings at seven
+lyrics: I put the radio on
+lyrics: I get the milk you always liked
+lyrics: And then I know you're gone
 
 [section chorus]
 bars: 12
-lyrics: Send me the coast
-lyrics: Fold it up small
-lyrics: Send me the sun on the harbour wall
-lyrics: If I can't have you
-lyrics: Send me the coast
+lyrics: Two cups of coffee
+lyrics: (Two cups of coffee)
+lyrics: Every morning, the same mistake
+lyrics: Two cups of coffee
+lyrics: (Two cups of coffee)
+lyrics: And only one to take
 
 [section verse2]
 bars: 8
-lyrics: Here the evening's thin and grey
-lyrics: You're a thousand miles of play
-lyrics: Kiss the paper, seal it tight
-lyrics: Let me borrow all that light
+lyrics: You've been away since April
+lyrics: You took your books, you took your chair
+lyrics: But my hands have not been told yet
+lyrics: They still think that you are there
 
 [section solo]
 bars: 8
+
+[section bridge]
+bars: 8
+lyrics: One day I'll make just one
+lyrics: And I'll drink it by the door
+lyrics: I'm afraid of that morning
+lyrics: More than I was before
 
 [section outro]
 bars: 8

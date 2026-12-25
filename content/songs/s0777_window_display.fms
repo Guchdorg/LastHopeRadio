@@ -1,6 +1,6 @@
-# your side of the glass: 2026-12 mainstream rewrite, batch 5
+# i'd rather tell you now: 2026-12 mainstream rewrite, batch 5
 id: s0777_window_display
-title: Your Side of the Glass
+title: I'd Rather Tell You Now
 artist: a125_vera_lux
 year: 1984
 genre: new_wave
@@ -10,7 +10,7 @@ tod: any
 weather: any
 season: any
 phase: any
-themes: loss, love
+themes: love, loss
 vocal: f
 source: library
 bpm: 129
@@ -20,37 +20,35 @@ seed: 82201
 form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 8
+bars: 12
 
 [section verse]
-bars: 8
-lyrics: I see you speaking
-lyrics: No words arrive
-lyrics: Perfect and quiet
-lyrics: Barely alive
+bars: 12
+lyrics: You're talking about summer
+lyrics: A house beside the sea
+lyrics: You're making plans for two years
+lyrics: And all of them have me
 
 [section chorus]
-bars: 16
-lyrics: On your side of the glass
-lyrics: It's another day
-lyrics: On your side of the glass
-lyrics: You are far away
-lyrics: I press my hand and ask
-lyrics: What is it like
-lyrics: On your side of the glass
+bars: 12
+lyrics: I'd rather tell you now
+lyrics: Than walk out later on
+lyrics: I'd rather tell you now
+lyrics: The love I had is gone
 
 [section verse2]
-bars: 8
-lyrics: We share a table
-lyrics: We share a bed
-lyrics: I read your lips for
-lyrics: Things never said
+bars: 12
+lyrics: You didn't do a wrong thing
+lyrics: You never made me cry
+lyrics: It went away so slowly
+lyrics: I can't even tell you why
 
 [section bridge]
-bars: 8
-lyrics: Tap once
-lyrics: If you can hear me
-lyrics: Tap once
+bars: 12
+lyrics: I could stay another year
+lyrics: I could play the part
+lyrics: That would be the cruel thing
+lyrics: That would break your heart
 
 [section outro]
-bars: 8
+bars: 12

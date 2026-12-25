@@ -1,6 +1,6 @@
-# which one is you: 2026-12 mainstream rewrite, batch 5
+# that's not your laugh: 2026-12 mainstream rewrite, batch 5
 id: s1086_seven_passports
-title: Which One Is You
+title: That's Not Your Laugh
 artist: a222_sapphire_embassy
 year: 1989
 genre: new_wave
@@ -10,51 +10,46 @@ tod: morning
 weather: cold
 season: winter
 phase: any
-themes: love, night
+themes: friends, work
 vocal: m
 source: library
 bpm: 117
 key: A minor
 style: Late 1980s glamorous new romantic pop hit single built on fretless bass and lush, wide synthesizer strings. A crisp drum machine in a bouncing, danceable groove, with piano chords and soft, atmospheric synth pads. A suave young Englishman croons, then soars dramatically. The delivery is dry and direct, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 7913
-form: intro verse pre chorus verse2 pre chorus bridge chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: A name in Vienna
-lyrics: A name in Rangoon
-lyrics: A different signature
-lyrics: A different perfume
-
-[section pre]
-bars: 4
-lyrics: I've been patient
-lyrics: I've been a fool
+lyrics: We used to split a sandwich
+lyrics: We used to share a room
+lyrics: Now you've got an office
+lyrics: With a window and a view
 
 [section chorus]
 bars: 12
-lyrics: Which one is you?
-lyrics: Which one is true?
-lyrics: The one who danced
-lyrics: Or the one who flew?
-lyrics: I want an answer
-lyrics: Which one is you?
+lyrics: That's not your laugh
+lyrics: Where did you get it?
+lyrics: That's not your laugh
+lyrics: Your boss laughs like that
+lyrics: That's not your laugh
 
 [section verse2]
 bars: 8
-lyrics: Dark hair on Monday
-lyrics: Gold hair by June
-lyrics: You laugh in three accents
-lyrics: And leave before noon
+lyrics: You check your gold watch twice
+lyrics: While I am telling you my news
+lyrics: You say we should do lunch
+lyrics: Like I'm someone you could use
 
 [section bridge]
-bars: 4
-lyrics: Open the case
-lyrics: Show me the face
-lyrics: Show me the face
+bars: 8
+lyrics: I don't want your money
+lyrics: I don't want a favor
+lyrics: I just want to talk to
+lyrics: The guy I knew before
 
 [section outro]
 bars: 8

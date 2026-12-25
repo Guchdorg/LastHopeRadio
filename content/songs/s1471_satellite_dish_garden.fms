@@ -1,6 +1,6 @@
-# through the paint: 2026-12 mainstream rewrite, batch 5
+# too proud to knock: 2026-12 mainstream rewrite, batch 5
 id: s1471_satellite_dish_garden
-title: Through the Paint
+title: Too Proud to Knock
 artist: a201_plastic_meridian
 year: 1983
 genre: new_wave
@@ -10,7 +10,7 @@ tod: evening
 weather: any
 season: any
 phase: any
-themes: love, loss
+themes: love, loss, night
 vocal: group
 source: library
 bpm: 88
@@ -23,30 +23,32 @@ form: intro verse chorus verse2 chorus bridge chorus outro
 bars: 8
 
 [section verse]
-bars: 4
-lyrics: You bought a bucket, bright and white
-lyrics: You rolled me over in one night
+bars: 8
+lyrics: I walk along your street at night
+lyrics: I see you left a light
+lyrics: I get as far as your front door
+lyrics: I've done this twice before
 
 [section chorus]
-bars: 12
-lyrics: I come through the paint
-lyrics: (through, through)
-lyrics: I come through the paint
-lyrics: Put on two coats, put on three
-lyrics: Bring him home, he'll still see me
-lyrics: I come through the paint
+bars: 8
+lyrics: Too proud to knock (too proud)
+lyrics: Too sad to go
+lyrics: Too proud to knock (too proud)
+lyrics: So you will never know
 
 [section verse2]
-bars: 4
-lyrics: My outline, where the picture hung
-lyrics: My number, and the song we sung
+bars: 8
+lyrics: You said that I would come back
+lyrics: I said I never would
+lyrics: I'd hate to prove you right
+lyrics: Although I know I should
 
 [section bridge]
 bars: 8
-lyrics: Scrub
-lyrics: I stay
-lyrics: Scrub
-lyrics: I stay
+lyrics: Open it, open it
+lyrics: Without me asking you
+lyrics: Catch me here, catch me here
+lyrics: So I don't have to choose
 
 [section outro]
 bars: 8

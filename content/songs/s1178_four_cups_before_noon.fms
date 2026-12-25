@@ -1,6 +1,6 @@
-# too much of everything: 2026-12 mainstream rewrite, batch 5
+# broke by saturday: 2026-12 mainstream rewrite, batch 5
 id: s1178_four_cups_before_noon
-title: Too Much of Everything
+title: Broke by Saturday
 artist: a201_plastic_meridian
 year: 1983
 genre: new_wave
@@ -10,47 +10,48 @@ tod: day
 weather: any
 season: any
 phase: any
-themes: humor
+themes: work, humor
 vocal: group
 source: library
 bpm: 111
 key: D major
 style: Early 1980s jittery new wave hit single built on buzzing synthesizer and angular, choppy guitar. Hard programmed drums up front in a bouncing, danceable groove, with sharp, robotic synth stabs. A biting, nasal young man half shouts, half sings. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 96246
-form: intro chorus verse chorus verse2 bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
-[section chorus]
-bars: 12
-lyrics: Too much of everything!
-lyrics: (everything!)
-lyrics: Too much of everything!
-lyrics: I want it, I got it, I can't sit still
-lyrics: Too much of everything
-lyrics: And I can't feel a thing
-
 [section verse]
 bars: 8
-lyrics: Seven flavors, forty shows
-lyrics: Ninety ways to strike a pose
-lyrics: Buy the big one, buy the pair
-lyrics: Rent a stranger, lease the air
+lyrics: Friday I get paid
+lyrics: I feel like a millionaire
+lyrics: I buy the whole room drinks
+lyrics: They love me everywhere
+
+[section chorus]
+bars: 8
+lyrics: Broke by Saturday (hey!)
+lyrics: Where did it go?
+lyrics: Broke by Saturday (hey!)
+lyrics: Don't ask me, I don't know
 
 [section verse2]
 bars: 8
-lyrics: Talking faster, chewing gum
-lyrics: Both my legs are playing drums
-lyrics: Doctor says to take it light
-lyrics: So I took it twice last night
+lyrics: The landlord's at the door
+lyrics: I'm hiding in the bath
+lyrics: He says he wants the rent
+lyrics: I try hard not to laugh
+
+[section solo]
+bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Here comes the bill
-lyrics: Here comes the floor
-lyrics: Here comes the bill
-lyrics: I ordered more
+lyrics: Nobody remembers
+lyrics: The drinks they had on me
+lyrics: Next week I'll be careful
+lyrics: Just you wait and see
 
 [section outro]
 bars: 8

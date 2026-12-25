@@ -1,6 +1,6 @@
-# dressed to leave: 2026-12 mainstream rewrite, batch 5
+# so now you know: 2026-12 mainstream rewrite, batch 5
 id: s1084_stranger_in_the_white_tuxedo
-title: Dressed to Leave
+title: So Now You Know
 artist: a222_sapphire_embassy
 year: 1984
 genre: new_wave
@@ -10,46 +10,45 @@ tod: night
 weather: hot
 season: summer
 phase: any
-themes: love, night
+themes: love, loss
 vocal: m
 source: library
 bpm: 105
 key: A minor
 style: Mid 1980s glamorous new romantic pop hit single built on fretless bass and lush, wide synthesizer strings. A crisp drum machine in a slinky, heavily syncopated groove, with busy hand percussion, a bright overdriven guitar line, bright horn stabs and sharp, robotic synth stabs. A suave young Englishman croons, then soars dramatically. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 7899
-form: intro chorus verse chorus verse2 bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
-[section chorus]
-bars: 12
-lyrics: You came dressed to leave
-lyrics: (dressed to leave)
-lyrics: Coat on your shoulder, ice up your sleeve
-lyrics: I should know better, I still believe
-lyrics: But you came dressed to leave
-
 [section verse]
 bars: 8
-lyrics: White dinner jacket, borrowed grin
-lyrics: You cut across the floor and in
-lyrics: You take my hand like it was owed
-lyrics: One eye on me, one on the road
+lyrics: You opened all my letters
+lyrics: You read the bills I hid
+lyrics: You asked me where the money went
+lyrics: I'll tell you what I did
+
+[section chorus]
+bars: 8
+lyrics: So now you know (so now you know)
+lyrics: I'm not the man I said
+lyrics: So now you know (so now you know)
+lyrics: I borrowed every cent I spent
 
 [section verse2]
 bars: 8
-lyrics: I bought the night, you sold it on
-lyrics: I turn my head and half you're gone
-lyrics: Don't call it charm, don't call it art
-lyrics: You had a taxi from the start
+lyrics: The car was never really mine
+lyrics: The suit is from a friend
+lyrics: I thought you'd never look at me
+lyrics: Without the big weekends
 
 [section bridge]
 bars: 8
-lyrics: Stay
-lyrics: One more number
-lyrics: Stay
-lyrics: Or don't pretend
+lyrics: I'm tired of pretending
+lyrics: I'm almost glad it's through
+lyrics: If you can love a poor man
+lyrics: He's standing here with you
 
 [section outro]
 bars: 8

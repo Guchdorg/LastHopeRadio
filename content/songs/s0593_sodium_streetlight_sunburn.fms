@@ -1,6 +1,6 @@
-# nobody waves: 2026-12 mainstream rewrite, batch 5
+# you talk like them now: 2026-12 mainstream rewrite, batch 5
 id: s0593_sodium_streetlight_sunburn
-title: Nobody Waves
+title: You Talk Like Them Now
 artist: a125_vera_lux
 year: 1984
 genre: new_wave
@@ -10,44 +10,45 @@ tod: any
 weather: any
 season: any
 phase: any
-themes: loss, faith
+themes: friends, loss
 vocal: f
 source: library
 bpm: 98
 key: D major
 style: Mid 1980s new wave synth-pop hit single built on pulsing sequenced synth bass and icy, glassy synthesizers. Big, punchy drums in a slow, swaying pulse, with a bright overdriven guitar line and soft, atmospheric synth pads. A cool, low, smooth-voiced woman sings with clipped, commanding poise. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 59549
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Ten thousand windows
-lyrics: Ten thousand lamps
-lyrics: Faces in transit
-lyrics: Like postage stamps
+lyrics: We used to hate those people
+lyrics: The ones who always know
+lyrics: Who's in and who is nothing
+lyrics: And where you ought to go
 
 [section chorus]
-bars: 12
-lyrics: Nobody waves
-lyrics: (nobody)
-lyrics: Nobody waves
-lyrics: So close we could touch
-lyrics: We don't ask for much
-lyrics: We pass, we behave
-lyrics: And nobody waves
+bars: 8
+lyrics: You talk like them now
+lyrics: You never used to
+lyrics: You talk like them now
+lyrics: I miss my friend
 
 [section verse2]
 bars: 8
-lyrics: I lifted my hand
-lyrics: Halfway, no more
-lyrics: What was it for?
-lyrics: What was it for?
+lyrics: You called a man a loser
+lyrics: Because his coat was old
+lyrics: You said it very lightly
+lyrics: It left me feeling cold
 
-[section solo]
+[section bridge]
 bars: 8
+lyrics: Do you talk about me
+lyrics: When I leave the room?
+lyrics: I think I know the answer
+lyrics: I think I'm leaving soon
 
 [section outro]
 bars: 8

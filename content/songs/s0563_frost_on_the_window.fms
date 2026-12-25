@@ -1,6 +1,6 @@
-# you melt the north: 2026-12 mainstream rewrite, batch 5
+# your plane lands at nine: 2026-12 mainstream rewrite, batch 5
 id: s0563_frost_on_the_window
-title: You Melt the North
+title: Your Plane Lands at Nine
 artist: a125_vera_lux
 year: 1984
 genre: new_wave
@@ -10,49 +10,48 @@ tod: day, evening
 weather: any
 season: any
 phase: any
-themes: love, hope
+themes: love, hope, home
 vocal: f
 source: library
 bpm: 80
 key: Bb major
 style: Mid 1980s new wave synth-pop hit single built on pulsing sequenced synth bass and icy, glassy synthesizers. Big, punchy drums in a bouncing, danceable groove, with clean, clipped rhythm guitar and warm electric piano. A cool, low, smooth-voiced woman sings with clipped, commanding poise. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 43959
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
-bars: 4
+bars: 8
 
 [section verse]
-bars: 4
-lyrics: I was marble
-lyrics: I was snow
-lyrics: I gave the orders
-lyrics: Stay or go
+bars: 8
+lyrics: Eleven months of phone calls
+lyrics: Eleven months in all
+lyrics: Your picture by the window
+lyrics: Do I know you at all?
 
 [section chorus]
 bars: 8
-lyrics: You melt the north
-lyrics: Who said you could?
-lyrics: You melt the north
-lyrics: Stand where you stood
-lyrics: No, come closer
-lyrics: You melt the north
+lyrics: Your plane lands at nine
+lyrics: I'll be there at eight
+lyrics: Your plane lands at nine
+lyrics: And I can hardly wait
 
 [section verse2]
-bars: 4
-lyrics: My floor is shining
-lyrics: Ankle deep
-lyrics: The clocks are swimming
-lyrics: I can't sleep
+bars: 8
+lyrics: I bought another dress
+lyrics: I changed it twice today
+lyrics: I practiced something clever
+lyrics: I forgot what I would say
 
 [section solo]
-bars: 4
+bars: 8
 
 [section bridge]
-bars: 4
-lyrics: I can't stop it
-lyrics: Don't stop
-lyrics: I can't stop it
+bars: 8
+lyrics: What if you are different
+lyrics: What if I am too
+lyrics: Then we'll start all over
+lyrics: I've got time for you
 
 [section outro]
-bars: 4
+bars: 8
