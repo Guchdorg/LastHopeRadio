@@ -1,44 +1,57 @@
-# neon on the horizon: batch Z
+# done singing ooh: 2026-12-25 rewrite
 id: s0924_neon_on_the_horizon
-title: Neon on the Horizon
+title: Done Singing Ooh
 artist: a074_crystal_avenue
 year: 1988
 genre: pop80s
-mood: hopeful, upbeat
-energy: 4
+mood: defiant, hopeful
+energy: 5
 tod: night
-weather: clear
+weather: any
 season: any
 phase: any
-themes: night, freedom, road
+themes: work, freedom, night
 vocal: group
-bpm: 118
-style: polished pop, layered synthesizers, clean guitar, electronic drums, female group harmonies, glossy late 80s pop, shimmering synth, gated drums, bright backing vocals, big chorus
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:07
+bpm: 114
+style: bright sassy 1988 pop, punchy synth horns, clean guitar, gated electronic drums, brassy female lead, call and response female harmonies
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:57
 source: library
 seed: 82348
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Driving down the old county road
-lyrics: Dashboard glowing blue
-lyrics: There's a halo up ahead
-lyrics: Pink and gold and new
+[section verse]
+bars: 12
+lyrics: Ten years on Music Row behind a man
+lyrics: Matching dress and a tambourine in hand
+lyrics: He got the limousine, he got the gold
+lyrics: I got to sway and smile and do as told
+lyrics: I fixed his timing and I wrote his bridge
+lyrics: I kept his brand of mustard in my fridge
 [section chorus]
 bars: 8
-lyrics: Neon on the horizon
-lyrics: Calling out my name
-lyrics: Neon on the horizon
-lyrics: Nothing is the same
-[section verse2 < verse]
-lyrics: I can see the towers rise
-lyrics: Past the soybean fields
-lyrics: Every light's a window
-lyrics: Into somewhere that's real
+lyrics: I'm done singing ooh, done singing aah
+lyrics: Done standing two steps back against the wall
+lyrics: I've got a verse of my own and a high note too
+lyrics: Find another angel, I'm done singing ooh
+[section verse2]
+bars: 16
+lyrics: Tonight he grabbed the microphone and grinned
+lyrics: He reached for the high one, the high one caved in
+lyrics: The band looked at him and the room looked at me
+lyrics: I've nailed that note since eighty-three
+lyrics: So I walked out front in my matching blue
+lyrics: And I held it till the waiters couldn't get through
+lyrics: He mouthed, "You're fired," with his face turning red
+lyrics: I sang, "Too late, sugar," right over his head
 [section solo]
-bars: 44
+bars: 8
+[section bridge]
+bars: 8
+lyrics: All you women humming for a fee
+lyrics: Swaying while some fellow hogs the key
+lyrics: There's room out front, the light is warm and free
+lyrics: Step on up and leave him wondering, "Me?"
 [section outro]
-bars: 4
+bars: 8

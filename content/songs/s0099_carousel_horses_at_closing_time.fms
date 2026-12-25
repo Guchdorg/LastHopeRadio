@@ -1,54 +1,57 @@
-# carousel horses at closing time: batch C song
+# my name is carol: 2026-12-25 rewrite
 id: s0099_carousel_horses_at_closing_time
-title: Carousel Horses at Closing Time
+title: My Name Is Carol
 artist: a066_neon_carousel
 year: 1986
 genre: pop80s
-mood: melancholy, upbeat
-energy: 4
-tod: evening
+mood: melancholy, tender
+energy: 3
+tod: night
 weather: any
-season: fall
+season: any
 phase: any
-themes: memory, small_town, night
+themes: love, night, work
 vocal: group
 source: library
-bpm: 116
-style: shimmering synth-pop, bell-like keyboards, bouncy funky bass, electronic drums, bright yet bittersweet group vocals, 1986 amusement-park glow
+bpm: 94
+style: dark 1986 synth-pop, minor key, slow funky bass, glassy keyboards, gated drums, smoky female lead, mixed group harmonies, late party ache
 seed: 9901
-form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
-# est 2:53
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:14
 
 [section intro]
-bars: 8
-[section verse]
-bars: 8
-lyrics: The lights go out one by one
-lyrics: the barker puts away his sign
-lyrics: the cotton candy's all sold out
-lyrics: and the hour's closing time
-[section pre]
 bars: 4
-lyrics: Painted ponies, painted eyes
+[section verse]
+bars: 16
+lyrics: Three seasons I was Nurse Marie
+lyrics: On Tuesday nights at eight on your TV
+lyrics: Now I'm at a party on Mulholland Drive
+lyrics: A vineyard man says she kept him alive
+lyrics: He begs me for the line about his heart
+lyrics: I breathe it in his ear, I know the part
+lyrics: He shuts his eyes and drifts a mile away
+lyrics: With her, while I'm wearing what I bought today
 [section chorus]
 bars: 8
-lyrics: Carousel horses at closing time
-lyrics: dreaming of the ride that's almost done
-lyrics: carousel horses, going round and round
-lyrics: and the last one's just begun
+lyrics: My name is Carol, my name is Carol
+lyrics: She's a rerun, honey, I'm the one that's here
+lyrics: My name is Carol, my name is Carol
+lyrics: Say it one time, say it in my ear
 [section verse2]
-bars: 8
-lyrics: The ticket girl is counting stubs
-lyrics: the Ferris wheel is slowing down
-lyrics: a kid is crying in his dad's arms
-lyrics: for the end of the little town
-[section solo]
-bars: 8
+bars: 16
+lyrics: His house on stilts, the city down below
+lyrics: He's got her every episode in a row
+lyrics: He kisses like a patient, grateful, slow
+lyrics: And God, I like it, that I hate to know
+lyrics: I could say I'm from Fresno, never held a chart
+lyrics: I faint at needles, couldn't find a heart
+lyrics: But he looks at me so softly when he's asking me to stay
+lyrics: And it's been a year since any man looked that way
 [section bridge]
 bars: 8
-lyrics: We'll come back when the summer comes
-lyrics: we'll ride until we're sore
-lyrics: but tonight we'll stand beside the gate
-lyrics: and watch the horses once more
+lyrics: At five o'clock he's sleeping
+lyrics: I write "Carol" on his hand
+lyrics: Let him scrub it in the shower
+lyrics: Let him try to understand
 [section outro]
-bars: 4
+bars: 8

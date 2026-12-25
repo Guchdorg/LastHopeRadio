@@ -1,47 +1,57 @@
-# packed the car at midnight: batch L
-# est 2:54 (174s, 84 bars)
+# just the ride home: 2026-12-25 rewrite
 id: s0338_packed_the_car_at_midnight
-title: Packed the Car at Midnight
+title: Just the Ride Home
 artist: a066_neon_carousel
 year: 1986
 genre: pop80s
-mood: upbeat, hopeful
-energy: 5
+mood: melancholy, tender
+energy: 3
 tod: night
-weather: clear
-season: summer
+weather: any
+season: any
 phase: any
-themes: road, freedom, friends
+themes: love, night, road
 vocal: group
 source: library
-bpm: 116
-style: upbeat synth-pop, sparkling keyboards, gated drums, funky bass, bright group vocals, bouncy escape anthem, 1980s
+bpm: 100
+style: moody 1986 synth-pop, minor key, rolling funky bass, gated drums, dark sparkling keyboards, yearning male lead, soft female harmonies
 seed: 6107
-form: intro verse chorus verse2 chorus bridge chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:12
 
 [section intro]
-bars: 16
-[section verse]
 bars: 8
-lyrics: Packed the car at midnight, with a cooler and a map
-lyrics: Four of us in sunglasses and nobody had a plan
-lyrics: Radio's on loud and we're drumming on the dash
-lyrics: We're going to the lake, or the next one, if we can
+[section verse]
+bars: 16
+lyrics: You shine at ten, you're loud by twelve
+lyrics: You're on a table by yourself
+lyrics: You kiss a painter, then his wife
+lyrics: It's the best night of your life
+lyrics: I hold your earrings and your purse
+lyrics: I've seen you better, I've seen worse
+lyrics: They ask me who I am to you
+lyrics: I jingle keys, that's what I do
 [section chorus]
 bars: 8
-lyrics: Packed the car at midnight, nowhere left to be
-lyrics: Packed the car at midnight, and the road is wide and free
-lyrics: We'll drive until the morning, sing until we're hoarse
-lyrics: Packed the car at midnight, and the engine says of course
+lyrics: I'm just the ride home, just the ride home
+lyrics: The one who's left when the others have flown
+lyrics: Love who you love till the bottles are gone
+lyrics: I'm just the ride home with the heater on
 [section verse2]
-bars: 8
-lyrics: Somebody's got a cassette with a song that's out of tune
-lyrics: Somebody's got a pillow, and somebody's got the snacks
-lyrics: We're passing every exit like it's glowing in the moon
-lyrics: And nobody is looking at the clock or looking back
-[section bridge]
-bars: 4
-lyrics: Hold on, hold on, we're nearly there
-lyrics: Hold on, hold on, to the summer air
-[section outro]
 bars: 16
+lyrics: You fold up sideways on the seat
+lyrics: You put your stockings and your feet
+lyrics: Across my lap at every light
+lyrics: You tell me I'm the best tonight
+lyrics: And then you murmur in your sleep
+lyrics: So I switch off the news to keep
+lyrics: From missing it. It's Anthony.
+lyrics: And nothing in it sounds like me
+[section bridge]
+bars: 8
+lyrics: I've got a job at eight, I've got a life
+lyrics: I could be in bed, I could have had a wife
+lyrics: Tonight I swore I'd leave you with the fare
+lyrics: Then I saw you looking for me, and I was there
+[section outro]
+bars: 8

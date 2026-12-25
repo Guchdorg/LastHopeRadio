@@ -1,44 +1,57 @@
-# brand new monday: batch X
+# never saw your face: 2026-12-25 rewrite
 id: s0845_brand_new_monday
-title: Brand New Monday
+title: Never Saw Your Face
 artist: a066_neon_carousel
 year: 1986
 genre: pop80s
-mood: upbeat, hopeful
+mood: tense, melancholy
 energy: 4
-tod: morning
-weather: clear
-season: spring
+tod: night
+weather: any
+season: any
 phase: any
-themes: hope, work
+themes: night, love
 vocal: group
-bpm: 126
-style: upbeat synth-pop, sparkling keyboards, gated drums, funky bass, bright group vocals, upbeat synth-pop, sparkling keyboards, gated drums, funky bass, bright group vocals, mid 1980s
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:02
+bpm: 108
+style: dark 1986 club synth-pop, minor key, throbbing funky bass, gated drums, icy keyboard stabs, breathy male lead, whispering female group vocals
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:16
 source: library
 seed: 82269
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Alarm goes off, I roll away
-lyrics: Shake the cobwebs from yesterday
-lyrics: Shower's cold, the toast is burned
-lyrics: But something in me has turned
+[section verse]
+bars: 16
+lyrics: Downtown Saturday, the floor packed tight
+lyrics: I told my wife it's a client night
+lyrics: Somebody's shoulders settle into mine
+lyrics: Somebody's spine is keeping perfect time
+lyrics: You lean, I lean, we don't say a thing
+lyrics: Your hair's on my collar, your hand finds my ring
+lyrics: You turn it, you turn it, you know what it's for
+lyrics: You don't let go, and we sink toward the floor
 [section chorus]
 bars: 8
-lyrics: Brand new Monday, let's go
-lyrics: Brand new Monday, head and toe
-lyrics: Leave the old stuff on the shelf
-lyrics: Brand new Monday, be yourself
-[section verse2 < verse]
-lyrics: Tie's on crooked, but who cares
-lyrics: Sunshine's dancing down the stairs
-lyrics: Boss may frown, the clock may crawl
-lyrics: Still I'm walking proud and tall
+lyrics: Don't turn around, don't turn around
+lyrics: Never saw your face, never heard a sound
+lyrics: If I don't get your name or see your eyes
+lyrics: I can drive on home and I won't have to lie
+[section verse2]
+bars: 16
+lyrics: Nine years married, I'm good at it
+lyrics: I've turned down a neighbor, a waitress, a friend
+lyrics: But this is only shoulders, only heat
+lyrics: A rhythm coming up through my feet
+lyrics: Three songs, four songs, I am still in the clear
+lyrics: It isn't cheating if there's no one here
 [section solo]
-bars: 48
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Then the house lights stutter and the last song dies
+lyrics: I feel you turning and I shut my eyes
+lyrics: You whisper, "Goodnight, Raymond. Drive safe, Ray."
+lyrics: I never gave my name, and you walk away
 [section outro]
-bars: 4
+bars: 8

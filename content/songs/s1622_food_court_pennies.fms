@@ -1,49 +1,59 @@
-# food court pennies: batch B13
+# half of everything: 2026-12-25 rewrite
 id: s1622_food_court_pennies
-title: Food Court Pennies
+title: Half of Everything
 artist: a074_crystal_avenue
 year: 1988
 genre: pop80s
-mood: upbeat, hopeful
+mood: defiant, wry
 energy: 4
 tod: day
 weather: any
-season: summer
+season: any
 phase: any
-themes: friends, small_town, hope
+themes: love, work, freedom
 vocal: group
 source: library
-bpm: 116
-style: late 1980s polished pop, layered synthesizers, clean guitar, electronic drums, female group harmonies, shiny upbeat teenage-mall feel
+bpm: 112
+style: strutting 1988 adult pop, snapping electronic drums, rubbery synth bass, clean guitar stabs, cool cutting female lead, gang female harmonies
 seed: 41622
-form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
-# est 2:53
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:09
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Saturday we met the girls
-lyrics: By the pretzel stand
-lyrics: A penny in my pocket
-lyrics: And a wish in my hand
+[section verse]
+bars: 16
+lyrics: I typed your papers, you crammed for the bar
+lyrics: I sold my piano and I sold my car
+lyrics: You got the breast and I got the neck of the bird
+lyrics: I never once said a discouraging word
+lyrics: Now you've made partner and you've got a tan
+lyrics: A decorator and a five-year plan
+lyrics: You tell me, real kindly, you've grown and I ain't
+lyrics: You offer me the dinette and a gallon of paint
 [section chorus]
 bars: 8
-lyrics: Food court pennies
-lyrics: Tossed up in the light
-lyrics: Food court pennies
-lyrics: Come true by night
-[section verse2 < verse]
-lyrics: We tried on silly sunglasses
-lyrics: Laughed at every sign
-lyrics: Wish for something bigger
-lyrics: Cause the penny feels so fine
+lyrics: I want half, I want half
+lyrics: Go on and sneer, go on and laugh
+lyrics: The house, the boat, the stocks, the swing
+lyrics: I earned it, darling: half of everything
+[section verse2]
+bars: 16
+lyrics: Your lawyer's a man with a soft little voice
+lyrics: He says a lady makes a gracious choice
+lyrics: My lawyer's a woman named Bernadette Shaw
+lyrics: She's had three husbands and she practices law
+lyrics: She read him my ledger, line after line
+lyrics: Twelve years of your lunches, down to the dime
+lyrics: You went kind of yellow and loosened your tie
+lyrics: You asked could we talk, she said, "Don't even try."
 [section solo]
-bars: 20
-[section verse3 < verse]
-lyrics: When the loudspeaker says closing
-lyrics: And the gates are rolling down
-lyrics: We'll toss the very last one
-lyrics: And wave goodbye to town
+bars: 8
+[section bridge]
+bars: 8
+lyrics: I don't want you back, and she's welcome to it all
+lyrics: She can have the snoring and the socks in the hall
+lyrics: The way you clear your throat, the way you chew your steak
+lyrics: She gets all of that, and I'll take the lake
 [section outro]
-bars: 4
+bars: 8

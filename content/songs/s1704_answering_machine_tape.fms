@@ -1,50 +1,59 @@
-# answering machine tape: batch B15
+# nobody call home: 2026-12-25 rewrite
 id: s1704_answering_machine_tape
-title: Answering Machine Tape
+title: Nobody Call Home
 artist: a074_crystal_avenue
 year: 1988
 genre: pop80s
-mood: wry, upbeat
+mood: hopeful, tender
 energy: 4
-tod: night
+tod: any
 weather: any
 season: any
 phase: any
-themes: love, humor
+themes: friends, freedom, road
 vocal: group
-bpm: 118
-style: glossy late 80s dance-pop, pulsing synth, snapping drum machine, bright vocal hooks, sparkling production
+bpm: 112
+style: breezy 1988 adult pop, chiming clean guitar, bright synthesizers, steady electronic drums, warm female lead, big gang harmony chant
 seed: 51928
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:07
+# est 3:09
 source: library
 
 [section intro]
-bars: 4
+bars: 8
 [section verse]
-bars: 12
-lyrics: Beep and I'm out of breath
-lyrics: You said call me back tonight
-lyrics: Four messages and I'm a mess
-lyrics: Rewinding every line
-[section chorus]
-bars: 12
-lyrics: Answering machine tape, say it again
-lyrics: Answering machine tape, are we more than friends
-lyrics: Rewind and rewind and play
-lyrics: Answering machine tape, it made my day
-[section verse2 < verse]
-lyrics: Your voice is crackling on the reel
-lyrics: Your laugh is something fine
-lyrics: The little red light blinks to heal
-lyrics: The silence in this mind
-[section solo]
 bars: 16
+lyrics: Four of us in Bev's old wagon
+lyrics: Headed for the Gulf at dawn
+lyrics: Bev has left her man a casserole
+lyrics: Jo has left a note about the lawn
+lyrics: I said, "Ladies, here's the only law,"
+lyrics: And I put it to a vote
+lyrics: "For three whole days we're no one's wife."
+lyrics: I had practiced, so I cleared my throat
+[section chorus]
+bars: 8
+lyrics: Nobody call home
+lyrics: Nobody, nobody
+lyrics: Nobody call home
+lyrics: Let 'em miss you till Monday
+[section verse2]
+bars: 16
+lyrics: Second night there's Jo out in the hallway
+lyrics: Whispering about a cough
+lyrics: Bev is in the closet with the motel phone
+lyrics: Telling Ray to turn the oven off
+lyrics: Patsy says she's only getting ice
+lyrics: She's been gone an hour and she's done it twice
+lyrics: I call them amateurs and pour a round
+lyrics: And I leave the TV going for the sound
+[section solo]
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Press play, press play
-lyrics: Hear it one more time
-lyrics: Press play, press play
-lyrics: You are always mine
+lyrics: They say, "You're tough, you never fold,
+lyrics: How do you do it? Tell us how."
+lyrics: There's a dark apartment on Eighth Street
+lyrics: And there's no one in it now
 [section outro]
-bars: 4
+bars: 8

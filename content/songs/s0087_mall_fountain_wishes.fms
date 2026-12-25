@@ -1,54 +1,53 @@
-# mall fountain wishes: batch C song
+# him or the house: 2026-12-25 rewrite
 id: s0087_mall_fountain_wishes
-title: Mall Fountain Wishes
+title: Him or the House
 artist: a074_crystal_avenue
 year: 1988
 genre: pop80s
-mood: hopeful, upbeat
+mood: wry, tender
 energy: 4
-tod: day
+tod: night
 weather: any
 season: any
 phase: any
-themes: friends, small_town, hope
+themes: friends, love, home
 vocal: group
 source: library
-bpm: 118
-style: polished 1988 pop, layered synthesizers, clean chiming guitar, electronic drums, female group harmonies, shimmering chorus
+bpm: 104
+style: polished 1988 adult pop, layered synthesizers, clean guitar, electronic drums, close female harmonies, sly lead, big questioning chorus
 seed: 8701
-form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
-# est 2:50
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:46
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: Saturday at half past two
-lyrics: we've got a dollar and a dream
-lyrics: the food court's full of friends we know
-lyrics: and the sun's on every seam
-[section pre]
-bars: 4
-lyrics: Pennies in my open hand
+bars: 12
+lyrics: Five of us in the kitchen the night before
+lyrics: Your dress is on a hanger on the pantry door
+lyrics: He's fifty-one, he did well in tires
+lyrics: A house in Belle Meade with three gas fires
+lyrics: We drew straws to ask you, mine came up short
+lyrics: So raise your hand, this kitchen is a court
 [section chorus]
 bars: 8
-lyrics: Mall fountain wishes, toss them in the air
-lyrics: mall fountain wishes, anyone could be there
-lyrics: make it a good one, make it come true
-lyrics: the water keeps the secrets, so they're safe with you
+lyrics: Is it him, is it him, or is it the house?
+lyrics: Is it his heart or the hardwood in the house?
+lyrics: Go on and fib to the preacher and your spouse
+lyrics: But tell us, honey, is it him or the house?
 [section verse2]
-bars: 8
-lyrics: New shoes in a shiny box
-lyrics: a poster for my wall
-lyrics: a quarter for the carousel
-lyrics: and a lipstick for the fall
-[section solo]
-bars: 8
+bars: 12
+lyrics: You waited doubles till your arches fell
+lyrics: You loved a picker and you loved him well
+lyrics: He sold your silver, left for Santa Fe
+lyrics: You've lived on soup since the second of May
+lyrics: You've said "claw-foot tub," you've said "central heat"
+lyrics: You haven't once said "love," and we've listened, sweet
 [section bridge]
 bars: 8
-lyrics: When the lights go down and the gates come shut
-lyrics: we'll still be wishing on
-lyrics: everything we couldn't buy
-lyrics: but a song to sing along
+lyrics: You set your glass down slowly
+lyrics: You looked us in the eye
+lyrics: "I'm thirty-eight and tired, girls.
+lyrics: It's the house." And God, we cheered
 [section outro]
-bars: 4
+bars: 8

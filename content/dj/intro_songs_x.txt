@@ -125,16 +125,15 @@ I'm staying out of it, over here by the carts.
 
 @intro_s0844_01
 #: category=intro for_song=s0844_polaroid_summer
-Crystal Avenue, with Polaroid Summer.
-A picture that develops while you wait.
-It's patience in a white frame.
-I need more of that.
+Crystal Avenue, with Keep the Motor Running.
+One suitcase, one sewing tin, one good friend.
+Go on, don't look back.
 
 @intro_s0845_01
 #: category=intro for_song=s0845_brand_new_monday
-Neon Carousel sings Brand New Monday.
-Burnt toast, cold shower, hopeful anyway.
-That is the bravest breakfast I know.
+Neon Carousel, Never Saw Your Face.
+A married man, a crowded floor, and a rule.
+I don't think it's a very good rule.
 
 @intro_s0846_01
 #: category=intro for_song=s0846_you_stayed_when_the_lights_went_low

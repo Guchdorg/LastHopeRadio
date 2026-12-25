@@ -447,13 +447,15 @@ Lindsey and Mark Aldridge wrote it kindly. Two Chairs on the Lawn.
 
 @intro_s0086_02
 #: category=intro for_song=s0086_rollerskate_radio
-Mirror ball, laced skates, a DJ with a stack of tunes. It's eighty-five at the rink.
-Neon Carousel, Rollerskate Radio. Backwards spin optional.
+I own this on cassette and on vinyl.
+I'm not ashamed of either.
+Neon Carousel, She Works the Door.
 
 @intro_s0087_02
 #: category=intro for_song=s0087_mall_fountain_wishes
-A dollar and a dream, a food court full of friends. Crystal Avenue knows the mall on a good Saturday.
-Mall Fountain Wishes, eighty-eight.
+Five women, one kitchen, one hard question.
+Crystal Avenue, nineteen eighty-eight.
+Him or the House.
 
 @intro_s0088_02
 #: category=intro for_song=s0088_clock_out_dance
@@ -523,8 +525,9 @@ These days I'd say close the curtains first.
 
 @intro_s0099_02
 #: category=intro for_song=s0099_carousel_horses_at_closing_time
-The barker puts his sign away, the horses stop. Neon Carousel, eighty-six.
-Carousel Horses at Closing Time. Take one more lap.
+My Name Is Carol, Neon Carousel, eighty-six.
+Please try to remember her name.
+I wrote it down, just to be safe.
 
 @intro_s0100_02
 #: category=intro for_song=s0100_static_in_the_stairwell
@@ -1055,8 +1058,9 @@ Gate Eight. It's about an ending that turns into a beginning.
 
 @intro_s0203_02
 #: category=intro for_song=s0203_time_clock_romance
-I punch in at eight, you punch in at nine, and we pass each other by the coffee. Neon Carousel, nineteen eighty-six.
-Time Clock Romance.
+A borrowed bathrobe and a stranger's hat.
+Neon Carousel, nineteen eighty-six.
+Whose House Is This.
 
 @intro_s0204_02
 #: category=intro for_song=s0204_name_tag_summer
@@ -1748,8 +1752,9 @@ Highway Thirty-One.
 
 @intro_s0338_02
 #: category=intro for_song=s0338_packed_the_car_at_midnight tod=night
-A cooler, a map, four pairs of sunglasses, and drumming on the dash. Neon Carousel, eighty-six.
-Packed the Car at Midnight.
+Just the Ride Home, Neon Carousel, eighty-six.
+For whoever's holding the keys tonight.
+I hope somebody says your name.
 
 @intro_s0339_02
 #: category=intro for_song=s0339_terminal_nine

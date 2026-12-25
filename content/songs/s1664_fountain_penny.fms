@@ -1,50 +1,51 @@
-# fountain penny: batch B14
+# you're going back to him: 2026-12-25 rewrite
 id: s1664_fountain_penny
-title: Fountain Penny
+title: You're Going Back to Him
 artist: a074_crystal_avenue
 year: 1989
 genre: pop80s
-mood: hopeful, tender
+mood: melancholy, tender
 energy: 3
-tod: day
-weather: clear
-season: spring
+tod: evening
+weather: any
+season: any
 phase: any
-themes: love, hope, small_town
+themes: friends, love
 vocal: group
 source: library
-bpm: 108
-style: late 1980s polished pop, layered synthesizers, clean guitar, electronic drums, female group vocals, glossy and bright
+bpm: 92
+style: nocturnal 1989 new jack slow groove, minor key, swinging drum machine, deep synth bass, warm synthesizers, pleading female lead, close harmonies
 seed: 72166
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:57
+# est 2:47
 
 [section intro]
 bars: 4
 [section verse]
 bars: 8
-lyrics: Mall fountain, sparkling blue
-lyrics: Pennies on the floor
-lyrics: I tossed one in for you
-lyrics: And wished for something more
+lyrics: Good perfume on a Tuesday night
+lyrics: "Just buying stamps," you say, too bright
+lyrics: You shaved your legs, put earrings on
+lyrics: Last time you wore that, you were gone
 [section chorus]
 bars: 8
-lyrics: Fountain penny, fountain penny
-lyrics: Make my wish come true
-lyrics: Fountain penny, fountain penny
-lyrics: Bring me back to you
-[section verse2 < verse]
-lyrics: Skylight spills a golden hour
-lyrics: Music floats from a shop
-lyrics: I count my change, I count my chance
-lyrics: And hope the wishes won't stop
+lyrics: You're going back to him, you're going back
+lyrics: You've got that look, you've got your overnight sack
+lyrics: We've hid your car keys and we will not give them back
+lyrics: But look at us and say you're not going back
+[section verse2]
+bars: 8
+lyrics: In January you couldn't eat
+lyrics: We took shifts and we rubbed your feet
+lyrics: You made us swear to hold you tight
+lyrics: If he got sweet. Well, he's sweet tonight.
 [section solo]
-bars: 20
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Maybe it's just a coin
-lyrics: Maybe it's just a game
-lyrics: But I believe in little things
-lyrics: And I'll toss it just the same
+lyrics: I'm last to talk, I've got no right
+lyrics: I drove to Ray's on Saturday night
+lyrics: So go if you're going, I'll watch the door
+lyrics: And I'll make the sofa up like before
 [section outro]
-bars: 8
+bars: 4

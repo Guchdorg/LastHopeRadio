@@ -1,50 +1,55 @@
-# pay phone heartbeat: batch B10
+# where the bass is: 2026-12-25 rewrite
 id: s1499_pay_phone_heartbeat
-title: Pay Phone Heartbeat
+title: Where the Bass Is
 artist: a066_neon_carousel
 year: 1985
 genre: pop80s
-mood: tense, upbeat
-energy: 4
-tod: evening
-weather: clear
-season: fall
+mood: tense, defiant
+energy: 5
+tod: night
+weather: any
+season: any
 phase: any
-themes: love, night
+themes: night, love
 vocal: group
 source: library
-bpm: 126
-style: 1980s upbeat synth-pop, sparkling keyboards, gated drums, funky bass, bright group vocals, punchy and danceable
+bpm: 118
+style: sweaty 1985 club groove, minor key, deep rubbery funk bass, pounding gated drums, dark sparkling keyboards, low male and female chants, extended breakdown
 seed: 44283
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:03
+# est 2:43
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Quarter in the slot, dial tone hums
-lyrics: Seven digits on my hand
-lyrics: Heart is racing in my chest
-lyrics: Busy signal, hold on, stand
+[section verse]
+bars: 16
+lyrics: Half past eleven and packed to the door
+lyrics: Three hundred people, one heat, one floor
+lyrics: Somebody's elbow, somebody's hair
+lyrics: Then over all of them, you over there
+lyrics: You've got your white shirt stuck to your skin
+lyrics: You don't even wave, you just breathe in
+lyrics: I can't hear a word and I don't need to try
+lyrics: You point with your chin and I'm pushing by
 [section chorus]
 bars: 8
-lyrics: Pay phone heartbeat
-lyrics: Ring, ring, pick it up
-lyrics: Pay phone heartbeat
-lyrics: Don't hang up
-[section verse2 < verse]
-lyrics: Wrote your number in the dust
-lyrics: On the back of a movie stub
-lyrics: If you answer, I will freeze
-lyrics: If you don't, I will rub
+lyrics: Meet me where the bass is
+lyrics: Down low, down low
+lyrics: Meet me where the bass is
+lyrics: And don't let go
+[section verse2]
+bars: 8
+lyrics: Past the tall fellow who dances all wrong
+lyrics: Squeezing through shoulders, I'm shoving along
+lyrics: Now there's an inch of hot air in between
+lyrics: Your knee is finding the seam of my jeans
 [section solo]
-bars: 40
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Static in the line, counting down
-lyrics: Seven rings, then someone breathes
-lyrics: Hello, hello, is that you
-lyrics: I can't believe
+lyrics: Lights coming up and they're closing the bar
+lyrics: The one that I came with is warming the car
+lyrics: He's leaning on the horn, he's got my key
+lyrics: Say it right now, are you leaving with me?
 [section outro]
-bars: 4
+bars: 8

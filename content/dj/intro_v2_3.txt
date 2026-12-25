@@ -957,15 +957,15 @@ I opened a window. No reason.
 
 @intro_s0844_02
 #: category=intro for_song=s0844_polaroid_summer
-Crystal Avenue is what a mall sounded like on a good Saturday.
-Shake it, shake it, watch the faces float up.
-Polaroid Summer, from nineteen eighty-seven. Salt on the lips, ice cream melting.
+Keep the Motor Running, nineteen eighty-seven.
+Crystal Avenue helps a woman leave.
+He's going to have to find that pie himself.
 
 @intro_s0845_02
 #: category=intro for_song=s0845_brand_new_monday
-I own Neon Carousel on cassette and on vinyl, and I'm not ashamed of either.
-Burnt toast, a crooked tie, and sunshine dancing down the stairs.
-Brand New Monday, nineteen eighty-six.
+Back to back and no names.
+This is Never Saw Your Face, from eighty-six.
+Listen for what she calls him.
 
 @intro_s0846_02
 #: category=intro for_song=s0846_you_stayed_when_the_lights_went_low
@@ -1439,9 +1439,9 @@ I have questions. The song does not stop for them.
 
 @intro_s0924_02
 #: category=intro for_song=s0924_neon_on_the_horizon
-Crystal Avenue is what a mall sounded like on a good Saturday.
-Here's a dashboard glowing blue, and a halo past the soybean fields.
-Neon on the Horizon, from nineteen eighty-eight.
+Done Singing Ooh, nineteen eighty-eight.
+I sing ooh in the booth sometimes.
+Crystal Avenue says I can stop.
 
 @intro_s0925_02
 #: category=intro for_song=s0925_request_line_romance

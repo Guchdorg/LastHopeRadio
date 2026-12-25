@@ -1,48 +1,57 @@
-# prom date roulette: batch N song
-# est 2:56
+# i talked you out of him: 2026-12-25 rewrite
 id: s0430_prom_date_roulette
-title: Prom Date Roulette
+title: I Talked You Out of Him
 artist: a074_crystal_avenue
 year: 1988
 genre: pop80s
-mood: upbeat, wry
-energy: 4
+mood: melancholy, tender
+energy: 2
 tod: evening
 weather: any
-season: spring
+season: any
 phase: any
-themes: love, humor, friends
+themes: friends, love, memory
 vocal: group
 source: library
-bpm: 120
-style: glossy 80s dance-pop, pulsing synth bass, shimmering keys, gated drums, bright female lead with layered harmonies, hand claps
+bpm: 84
+style: aching 1988 pop ballad, minor key, soft layered synthesizers, clean guitar arpeggios, electronic drums, confiding female lead, close harmonies
 seed: 43022
-form: intro verse chorus verse2 chorus bridge chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:26
 
 [section intro]
 bars: 4
 [section verse]
-bars: 20
-lyrics: I asked the quarterback, he said, maybe in a week
-lyrics: I asked the chemistry kid,
-lyrics: who just stared and couldn't speak
-lyrics: I asked my cousin's friend who lives across the river
-lyrics: and he said yes before I'd finished, and I started to shiver
+bars: 16
+lyrics: You saw him Sunday out in Green Hills
+lyrics: With a baby on his arm
+lyrics: You said he'd gotten kind of heavy
+lyrics: And he looked happy, what's the harm
+lyrics: You laughed and poured another
+lyrics: And you asked if I recall
+lyrics: You said, "Thank God you stopped me,
+lyrics: I'd have given him it all."
 [section chorus]
 bars: 8
-lyrics: It's prom date roulette, spin the wheel and see
-lyrics: who'll be waiting at my door with a corsage and a plea
-lyrics: prom date roulette, I'll take whoever's brave
-lyrics: a dance is just a dance, I've got a dress I want to save
+lyrics: I talked you out of him, I talked you out of him
+lyrics: I said he wasn't much, I said his chances were slim
+lyrics: It wasn't for your good and it wasn't on a whim
+lyrics: I couldn't stand you leaving, so I talked you out of him
 [section verse2]
-bars: 20
-lyrics: He showed up in a tux the color of a lime
-lyrics: and the corsage was a cactus, but I laughed the whole time
-lyrics: we danced to every slow song and a few that were too fast
-lyrics: and I think he's the best date that I've ever had at last
+bars: 16
+lyrics: I said he'd never make it
+lyrics: I said he chewed too loud
+lyrics: I said a looker like you
+lyrics: Could do better than that crowd
+lyrics: You believed me, you always do
+lyrics: You gave him back the stone
+lyrics: And we had seven years of Fridays
+lyrics: And I was not alone
 [section bridge]
 bars: 8
-lyrics: The band plays something old, the punch is turning warm
-lyrics: the gym's a galaxy of paper stars in a storm
+lyrics: Now you say you're lucky
+lyrics: There's one who tells you true
+lyrics: And I almost say it
+lyrics: And I swallow it for two
 [section outro]
 bars: 4

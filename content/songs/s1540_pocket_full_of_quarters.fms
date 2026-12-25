@@ -1,49 +1,55 @@
-# pocket full of quarters: batch B11
+# pretend you don't know me: 2026-12-25 rewrite
 id: s1540_pocket_full_of_quarters
-title: Pocket Full of Quarters
+title: Pretend You Don't Know Me
 artist: a066_neon_carousel
 year: 1985
 genre: pop80s
-mood: upbeat, wry
-energy: 5
-tod: evening
-weather: hot
-season: summer
+mood: hopeful, wry
+energy: 4
+tod: night
+weather: any
+season: any
 phase: any
-themes: friends, memory, humor
+themes: love, night, humor
 vocal: group
-bpm: 132
-style: upbeat synth-pop, sparkling keyboards, gated drums, funky bass, bright group vocals, mid-1980s, bouncy and fast
-form: intro verse chorus verse2 chorus solo verse3 chorus outro
-# est 2:55
+bpm: 116
+style: glossy flirtatious 1985 nightclub pop, bouncing funky bass, gated drums, warm sparkling keyboards, sultry male and female vocals, group chorus
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
 source: library
 seed: 72020
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Pocket full of quarters, nowhere to be
-lyrics: Mall arcade is calling me
-lyrics: Neon lights and a blinking screen
-lyrics: Fastest fingers you've ever seen
+[section verse]
+bars: 16
+lyrics: Eight years married, two jobs, one bath
+lyrics: A checkbook that won't ever do the math
+lyrics: You snore, I forget about the garbage can
+lyrics: Come Saturday, I'm a dangerous man
+lyrics: You call a taxi and I take the truck
+lyrics: I spot you at the bar and I try my luck
+lyrics: You check for a ring where a ring ought to be
+lyrics: It's deep in my pocket where no one can see
 [section chorus]
 bars: 8
-lyrics: Pocket full of quarters, spin it round
-lyrics: Pocket full of quarters, hear the sound
-lyrics: Insert one coin and the world goes bright
-lyrics: Pocket full of quarters, Friday night
-[section verse2 < verse]
-lyrics: Highest score on the cabinet's name
-lyrics: Three initials, I'm in the hall of fame
-lyrics: Pizza crust and a cherry cola
-lyrics: Everybody's watching, I'm the one to follow
-[section verse3 < verse]
-lyrics: Mama's honking in the parking lot
-lyrics: Last quarter's gone, I gave it all
-lyrics: One more game is all I need
-lyrics: Pocket full of dreams, indeed
+lyrics: Pretend you don't know me, pretend you don't
+lyrics: Ask what I do, say you will, say you won't
+lyrics: Give me a fake name, one with some class
+lyrics: Pretend you don't know me, I'll buy you a glass
+[section verse2]
+bars: 16
+lyrics: Tonight you're Simone and you're flying to Rome
+lyrics: I'm Dirk, I sell yachts, I've a ten-room home
+lyrics: You've never once seen me in socks on the floor
+lyrics: And you're not the woman who slams our back door
 [section solo]
-bars: 40
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Last week a real stranger slid up to your side
+lyrics: He had Italian shoes and a much better ride
+lyrics: You listened, you smiled, and I couldn't breathe
+lyrics: You pointed at me, said, "That's who I leave with."
 [section outro]
-bars: 4
+bars: 8

@@ -1,48 +1,59 @@
-# skate floor rendezvous: batch B09
+# fifteen percent: 2026-12-25 rewrite
 id: s1458_skate_floor_rendezvous
-title: Skate Floor Rendezvous
+title: Fifteen Percent
 artist: a066_neon_carousel
 year: 1985
 genre: pop80s
-mood: upbeat, hopeful
-energy: 5
-tod: evening
+mood: tense, wry
+energy: 4
+tod: night
 weather: any
-season: summer
+season: any
 phase: any
-themes: love, friends, small_town
+themes: work, love, night
 vocal: group
 source: library
-bpm: 126
-style: upbeat 1980s synth-pop, sparkling keyboards, gated drums, funky bass, bright group vocals, dance floor feel
+bpm: 118
+style: sleek 1985 synth-pop, minor key, strutting funky bass, gated drums, dark sparkling keyboards, sly male lead, sultry female group hook
 seed: 89066
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:02
+# est 2:59
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: Disco ball is spinning slow
-lyrics: Skates are laced up tight
-lyrics: Couples glide beneath the lights
-lyrics: Everything feels right
+bars: 16
+lyrics: She found me singing in a Burbank lounge
+lyrics: For a couple of drinks and what I could scrounge
+lyrics: She had a long black car and a fountain pen
+lyrics: She said, "I've made a lot of pretty men."
+lyrics: She cut my hair, she chose my shoes
+lyrics: She told me which of my friends to lose
+lyrics: I signed on a napkin, then I signed again
+lyrics: In bed at noon with her fountain pen
 [section chorus]
 bars: 8
-lyrics: Skate floor rendezvous, meet me there
-lyrics: Skate floor rendezvous, spin in the air
-lyrics: Wheels are humming, hearts are racing
-lyrics: Skate floor rendezvous, nowhere else to be
-[section verse2 < verse]
-lyrics: Snack bar pizza by the rail
-lyrics: Quarter in the jukebox slot
-lyrics: You hold out your hand to me
-lyrics: Say come on, give it a shot
+lyrics: She takes fifteen percent
+lyrics: Of every dollar, every cent
+lyrics: That's by daylight, that's the rent
+lyrics: At night she takes the other eighty-five
+[section verse2]
+bars: 16
+lyrics: Now there's a billboard on the Strip with my chin
+lyrics: Women at the stage door begging to get in
+lyrics: I smile, I sign, I check the time
+lyrics: Her driver's waiting and the night's not mine
+lyrics: I told her Friday that I'd like to be free
+lyrics: She poured me a drink and she sat on my knee
+lyrics: She said, "Go on, darling, the door's right there.
+lyrics: But who's going to know you with your regular hair?"
 [section solo]
-bars: 32
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Backward, forward, round we go
-lyrics: Round we go
+lyrics: There's a new boy at the lounge, she was there last night
+lyrics: She says it's only business, and I guess she's right
+lyrics: I should be singing, I should be glad
+lyrics: I'm begging her to take a bigger cut than she had
 [section outro]
 bars: 8

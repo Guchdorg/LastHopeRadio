@@ -523,9 +523,9 @@ Dance hard, and if you've got something to say, say it.
 
 @intro_s0430_02
 #: category=intro for_song=s0430_prom_date_roulette
-A dance is just a dance, she says, and she's got a dress she wants to save.
-Crystal Avenue, nineteen eighty-eight, Prom Date Roulette.
-This is what the mall sounded like on a good Saturday.
+Crystal Avenue is here with I Talked You Out of Him.
+She gave her friend some advice.
+It wasn't for the friend's own good.
 
 @intro_s0431_02
 #: category=intro for_song=s0431_grocery_store_choreography
@@ -799,9 +799,9 @@ One Drink, Two Liars.
 
 @intro_s0476_02
 #: category=intro for_song=s0476_landing_on_my_feet
-Lost the job in March, lost the car in May.
-A hundred nights on a friend's couch, and she learned to fix a bicycle.
-Crystal Avenue, nineteen eighty-eight, Landing on My Feet.
+Start With the Earrings, by Crystal Avenue.
+There's a necklace with a stubborn catch.
+I've never been so nervous about jewelry.
 
 @intro_s0477_02
 #: category=intro for_song=s0477_laid_off_but_not_laid_down

@@ -108,8 +108,9 @@ My father is fine, by the way. He sold carpet.
 
 @intro_s1581_01
 #: category=intro for_song=s1581_arcade_token_heart
-Neon Carousel and seven tokens.
-This is Arcade Token Heart. I'll put in a quarter, but I'm not very good.
+Neon Carousel, At Four I Meant It.
+She said something in the dark.
+The trouble is, he was awake.
 
 @intro_s1582_01
 #: category=intro for_song=s1582_second_shift_disco

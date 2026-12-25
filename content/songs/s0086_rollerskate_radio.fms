@@ -1,54 +1,57 @@
-# rollerskate radio: batch C song
+# she works the door: 2026-12-25 rewrite
 id: s0086_rollerskate_radio
-title: Rollerskate Radio
+title: She Works the Door
 artist: a066_neon_carousel
 year: 1985
 genre: pop80s
-mood: upbeat, hopeful
-energy: 5
-tod: day, evening
+mood: wry, defiant
+energy: 4
+tod: night
 weather: any
 season: any
 phase: any
-themes: friends, freedom
+themes: love, night, humor
 vocal: group
 source: library
-bpm: 122
-style: upbeat synth-pop, sparkling keyboards, gated drums, funky slap bass, bright group vocals with call-and-response, glossy 1985 production
+bpm: 112
+style: slinky 1985 nightclub synth-pop, funky bass, gated drums, dark sparkling keyboards, sultry male lead, cool female group answers
 seed: 8601
-form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
-# est 2:45
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:51
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: Laces tight and the rink is bright
-lyrics: a mirror ball spins overhead
-lyrics: the DJ's got a stack of tunes
-lyrics: and I'm skating off my dread
-[section pre]
-bars: 4
-lyrics: Round and round and round we go
+bars: 16
+lyrics: Friday on La Brea, the line's around the block
+lyrics: I told my date that I never have to knock
+lyrics: I know the owner and the man who pours
+lyrics: I didn't know that Dina works the doors
+lyrics: She's cropped her hair, she wears a tux
+lyrics: She reads the list and says, "Tough luck."
+lyrics: Last time I saw her, crying on my stair
+lyrics: Now she looks right through me, nobody there
 [section chorus]
 bars: 8
-lyrics: Rollerskate radio, turn it up and go
-lyrics: we're rolling to the beat of the afternoon
-lyrics: rollerskate radio, never getting slow
-lyrics: sing it to the rafters, sing it to the moon
+lyrics: She works the door, she works the door
+lyrics: And I'm not anybody anymore
+lyrics: I said, "It's me." She said, "What for?"
+lyrics: You don't get in when she works the door
 [section verse2]
-bars: 8
-lyrics: Janie's in a neon vest
-lyrics: Marcus does a backwards spin
-lyrics: the snack bar's selling cherry ice
-lyrics: and everybody's grinning
-[section solo]
-bars: 8
+bars: 16
+lyrics: I tried a fifty, she tucked it in my vest
+lyrics: She waved my dentist in, and that guy's barely dressed
+lyrics: My date went in and never said goodbye
+lyrics: With a drummer who comes up to my tie
+lyrics: I waited till the busboys hit the street
+lyrics: She came out barefoot, counting her receipts
+lyrics: I said I had it coming, she said, "Sure you did, and more.
+lyrics: I waited up two years, you can wait outside a door."
 [section bridge]
 bars: 8
-lyrics: Couple's skate, the lights go low
-lyrics: somebody holds my hand
-lyrics: we glide along the shiny floor
-lyrics: and we hardly understand
+lyrics: I'd love to say I'm angry
+lyrics: I'd love to say I'm through
+lyrics: But nobody in Hollywood
+lyrics: Looks half as good as you
 [section outro]
-bars: 4
+bars: 8

@@ -219,9 +219,9 @@ Check the window. It fits.
 
 @intro_s0086_01
 #: category=intro for_song=s0086_rollerskate_radio
-I own this on cassette and on vinyl.
-I'm not ashamed of either.
-Neon Carousel, Rollerskate Radio.
+Neon Carousel, She Works the Door, from eighty-five.
+He dumped the wrong woman.
+Now she has the clipboard.
 
 @intro_s0089_01
 #: category=intro for_song=s0089_locker_number_seven
@@ -249,9 +249,9 @@ She read the fine print first. I like her so much.
 
 @intro_s0099_01
 #: category=intro for_song=s0099_carousel_horses_at_closing_time days=3-
-Closing time at the carousel.
-Neon Carousel plays Carousel Horses at Closing Time.
-Last Hope Radio never closes.
+Neon Carousel plays My Name Is Carol.
+She played a nurse on television.
+He can't seem to get past it.
 
 @intro_s0100_01
 #: category=intro for_song=s0100_static_in_the_stairwell
@@ -627,9 +627,9 @@ Foreman's Ledger, by Eli Montrose.
 
 @intro_s0203_01
 #: category=intro for_song=s0203_time_clock_romance days=3-
-Love at the punch clock. Only in the eighties.
-Neon Carousel, with Time Clock Romance.
-You're on Last Hope Radio, one hundred point four.
+Neon Carousel, with Whose House Is This.
+Three parties in one night.
+I've been to one, and I left early.
 
 @intro_s0206_01
 #: category=intro for_song=s0206_double_shift_dreams
@@ -925,9 +925,9 @@ One Stoplight, from Margaret Quill.
 
 @intro_s0338_01
 #: category=intro for_song=s0338_packed_the_car_at_midnight days=3-
-Packed the car at midnight, nothing left to be.
-Neon Carousel, with Packed the Car at Midnight.
-Last Hope Radio keeps the road company.
+Neon Carousel, with Just the Ride Home.
+He holds her purse and her earrings all night.
+Nobody has asked how he is.
 
 @intro_s0341_01
 #: category=intro for_song=s0341_bus_station_boy
@@ -1234,8 +1234,9 @@ She'd like a phone call instead.
 
 @intro_s0476_01
 #: category=intro for_song=s0476_landing_on_my_feet
-Landing on my feet, after a long fall.
-Landing on My Feet, from Crystal Avenue.
+Crystal Avenue, Start With the Earrings.
+Nineteen eighty-eight, and in no hurry at all.
+I'm going to turn the lamp down in here.
 
 @intro_s0478_01
 #: category=intro for_song=s0478_we_been_through_worse

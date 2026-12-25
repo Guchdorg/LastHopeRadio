@@ -1,50 +1,60 @@
-# time clock romance: est 2:56
+# whose house is this: 2026-12-25 rewrite
 id: s0203_time_clock_romance
-title: Time Clock Romance
+title: Whose House Is This
 artist: a066_neon_carousel
 year: 1986
 genre: pop80s
 mood: upbeat, wry
-energy: 4
-tod: day
+energy: 5
+tod: night
 weather: any
 season: any
 phase: any
-themes: work, love, humor
+themes: night, love, humor
 vocal: group
-bpm: 120
-style: 1980s synth pop, bright analog synth hook, punchy drum machine, slap bass, shiny guitar stabs, catchy group vocals, handclaps
+bpm: 124
+style: bright 1986 nightclub synth-pop, popping slap bass, gated drums, brassy synth stabs, flirty male and female group vocals, handclaps
 seed: 18420
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 source: library
+# est 2:43
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: I punch in at eight and you punch in at nine
-lyrics: we cross by the coffee and we pass the time line
-lyrics: you smile at the photocopier and I smile at the floor
-lyrics: and neither one says what we came here for
+bars: 16
+lyrics: We started out on Sunset
+lyrics: Then a loft on Vine
+lyrics: Somebody's cousin's birthday
+lyrics: A jug of awful wine
+lyrics: Then eight of us in one car
+lyrics: And you were on my knee
+lyrics: You said you knew a fellow
+lyrics: With a pool and a key
 [section chorus]
 bars: 8
-lyrics: It's a time clock romance, ring ring, clock in
-lyrics: I'm counting every minute till the day begins
-lyrics: it's a time clock romance, ring ring, clock out
-lyrics: I wouldn't know what it was about
+lyrics: Whose house is this? Whose house is this?
+lyrics: Whose gin, whose rug, and who taught you to kiss?
+lyrics: I don't know you, you don't know him
+lyrics: The lights are low, come on in
+lyrics: Whose house is this?
 [section verse2]
-bars: 8
-lyrics: There's a note on the bulletin board in a hand I know
-lyrics: it says, lunch at noon, if you'd like to go
-lyrics: I wrote back, yes, and I pinned it up in pen
-lyrics: and I've been watching the clock since quarter to ten
-[section solo]
 bars: 16
+lyrics: You're in a stranger's bathrobe
+lyrics: I'm in a stranger's hat
+lyrics: You've got a plane at seven
+lyrics: So we'd better skip the chat
+lyrics: There's wedding pictures smiling
+lyrics: Watching us from there
+lyrics: Nice people, never met them
+lyrics: We toast them on the stair
+[section solo]
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Oh, we don't have much, we've got a little time
-lyrics: a half hour for a sandwich and a rhyme
-lyrics: if the boss comes by we'll look away
-lyrics: and we'll do it all again the next day
+lyrics: A light comes on, a man comes down
+lyrics: He's got a golf club and a frown
+lyrics: We say, "Great party!" He says, "Who?
+lyrics: The party was next door, it was done at two."
 [section outro]
-bars: 8
+bars: 4
