@@ -1,51 +1,59 @@
-# the long way to sleep: batch C song
+# kneeling room: 2026-12-25 rewrite, model song
 id: s0108_the_long_way_to_sleep
-title: The Long Way to Sleep
+title: Kneeling Room
 artist: a129_lazlo_kerr
 year: 1987
 genre: new_wave
-mood: melancholy, tender
-energy: 2
+mood: tense, defiant
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, memory, hope
+themes: love, faith, night
 vocal: m
 source: library
-bpm: 84
-style: dark atmospheric new wave, slow synth bass, soft tight drums, chorused guitar, intimate dramatic baritone vocal, 1987 production, insomniac and hushed
+bpm: 100
+style: dark 1987 synth, minor key, slow heavy sequenced bass, sampled metal percussion, church organ pad, low intimate baritone male vocal, brooding and sensual
 seed: 10801
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:51
+# est 3:31
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: I turn the pillow to the cool side
-lyrics: I count the cracks in the ceiling
-lyrics: the neighbor's light is on across the way
-lyrics: and somehow that's a feeling
+[section verse]
+bars: 16
+lyrics: You keep one candle and a wooden chair
+lyrics: You take the pins out and let down your hair
+lyrics: I had a speech, I had it on the stairs
+lyrics: You close the door and I forget my prayers
+lyrics: I was an altar boy at Sacred Heart
+lyrics: I learned the silence, that's the hardest part
+lyrics: Nobody told me there was holy ground
+lyrics: With a coat on the floor and the blinds pulled down
 [section chorus]
 bars: 8
-lyrics: It's a long way to sleep
-lyrics: the road is dark and deep
-lyrics: but somebody's keeping the lamp lit
-lyrics: and I won't let it go
+lyrics: Take me down to the kneeling room
+lyrics: I've got a sin and I'm bringing it to you
+lyrics: I don't want mercy, don't forgive me soon
+lyrics: Leave me on my knees in the kneeling room
 [section verse2]
-bars: 8
-lyrics: The refrigerator hums its tune
-lyrics: a dog is barking, far
-lyrics: I've got a window and a chair
-lyrics: and a sky that has a star
+bars: 16
+lyrics: You ask me questions in a level voice
+lyrics: You say confession has to be a choice
+lyrics: So I confess to every night I drove
+lyrics: Past your window with the headlights low
+lyrics: You say my name as if it's yours to keep
+lyrics: You touch my collar and I cannot speak
+lyrics: The priest would give me twenty beads to count
+lyrics: You give me one look and I lose the amount
 [section solo]
-bars: 4
+bars: 8
 [section bridge]
 bars: 8
-lyrics: When the morning comes at last
-lyrics: I'll stand up in the gray
-lyrics: and say I've made it through the night
-lyrics: one more time today
+lyrics: Sunday morning I am in the pew
+lyrics: Same black suit, and it smells of you
+lyrics: Everybody bows and the organ plays
+lyrics: Two rows up, your husband prays
 [section outro]
-bars: 4
+bars: 8

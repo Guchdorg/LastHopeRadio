@@ -56,9 +56,9 @@ He hits those drums like he's leaving the station.
 
 @intro_s1054_01
 #: category=intro for_song=s1054_midnight_won_t_wait
-This is Midnight Won't Wait, by Cole Prentiss.
-It sounds like the end of a movie I'd rent.
-Tissues are optional. Mine are ready.
+Cole Prentiss, Her Side of the Closet, from eighty-nine.
+He learns to sew in this one.
+I wasn't ready for that. Tissues are by the turntable.
 
 @intro_s1055_01
 #: category=intro for_song=s1055_one_candle_in_the_window

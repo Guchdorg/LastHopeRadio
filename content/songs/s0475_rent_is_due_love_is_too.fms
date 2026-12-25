@@ -1,57 +1,53 @@
-# rent is due, love is too: batch O
-# est 3:00
+# one drink, two liars: 2026-12-25 rewrite, model song
 id: s0475_rent_is_due_love_is_too
-title: Rent Is Due, Love Is Too
+title: One Drink, Two Liars
 artist: a073_jordan_and_vee
 year: 1989
 genre: pop80s
-mood: upbeat, tender
+mood: wry, tender
 energy: 3
-tod: evening
+tod: night
 weather: any
 season: any
 phase: any
-themes: love, home, work
+themes: love, memory, night
 vocal: duet
 source: library
-bpm: 96
+bpm: 98
+style: smoky 1989 pop duet, slow minor groove, late night saxophone, soft synths, snapping drum machine, alternating husky male and female adult vocals, flirtatious and tense
 seed: 45422
-style: romantic pop duet, soft synths, drum machine, saxophone, smooth male and female vocals, late 1980s, bouncy and warm
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:36
 
 [section intro]
 bars: 4
-
 [section verse]
 bars: 8
-lyrics: We split a plate of fries on the last of the wages
-lyrics: Two jobs and a dream and a drawer full of bills
-lyrics: Pennies in the jar and a landlord at the door
-lyrics: But I'd rather be here than anywhere, for sure
-
+lyrics: You look well, I heard you moved
+lyrics: I heard you married, I hoped it was good
+lyrics: He's very kind, he's home by six
+lyrics: That's not an answer, that's a list
 [section chorus]
-bars: 8
-lyrics: Rent is due, love is too
-lyrics: Let the envelopes wait, I'll dance with you
-lyrics: Rent is due, love is too
-lyrics: We'll pay it Friday, but tonight we dance
-
+bars: 16
+lyrics: One drink, two liars
+lyrics: In a hotel bar by a gas log fire
+lyrics: You say you're happy, I say me too
+lyrics: And your knee hasn't moved since a quarter to two
+lyrics: One drink, two liars
+lyrics: Nobody's leaving and nobody's tired
 [section verse2]
 bars: 8
-lyrics: You wear the same old sweater and you make it look brand new
-lyrics: I fix the same old radio and play it just for you
-lyrics: Neighbors bang the ceiling when we dance across the floor
-lyrics: We don't have a lot, but we're not asking for more
-
+lyrics: What about you, is there someone new
+lyrics: There's a girl in Dallas who laughs like you
+lyrics: Then why are you here with your coat still on
+lyrics: In case you said that you had to be gone
 [section solo]
 bars: 8
-
 [section bridge]
 bars: 8
-lyrics: And if the lights go out
-lyrics: I'll light a match for you
-lyrics: I'll hold it up and watch your face
-lyrics: And that will see us through
-
+lyrics: I've got a room and I've got a train
+lyrics: I kept your number, I kept your name
+lyrics: Say it's too late and I'll call you a car
+lyrics: Say it again, but from where you are
 [section outro]
 bars: 4

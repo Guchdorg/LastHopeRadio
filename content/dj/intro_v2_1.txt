@@ -507,8 +507,9 @@ Quarter in the Payphone.
 
 @intro_s0098_02
 #: category=intro for_song=s0098_slow_down_sunrise tod=morning
-Dana Mercer woke before the alarm and caught the sky turning pink. Slow Down, Sunrise, from ninety.
-Same trick tomorrow. Set no alarm. Let's see.
+Dana Mercer has a request about the lamp.
+Leave the Light On, from nineteen ninety.
+These days I'd say close the curtains first.
 
 @intro_s0099_02
 #: category=intro for_song=s0099_carousel_horses_at_closing_time
@@ -557,8 +558,9 @@ Paper Cut Summer. Drink some water. It's hot out there.
 
 @intro_s0108_02
 #: category=intro for_song=s0108_the_long_way_to_sleep
-Count the cracks in the ceiling, flip the pillow, find the cool side. Lazlo Kerr knows the drill.
-The Long Way to Sleep, eighty-seven.
+Lazlo Kerr was an altar boy once, and it shows.
+This is Kneeling Room, from eighty-seven.
+I dusted the record and then I felt judged.
 
 @intro_s0109_02
 #: category=intro for_song=s0109_salt_and_cornbread

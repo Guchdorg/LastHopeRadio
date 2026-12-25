@@ -993,9 +993,9 @@ Friday Night Scoreboard, by Bluff City Drive.
 
 @intro_s0777_01
 #: category=intro for_song=s0777_window_display
-Mara Vesper looks into a window display and sees something else.
-I've done that.
-That's Mara Vesper, with Window Display.
+Mara Vesper has some instructions for you.
+Sit Where I Can See You.
+I'd do what she says.
 
 @intro_s0778_01
 #: category=intro for_song=s0778_backyard_satellite

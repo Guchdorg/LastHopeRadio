@@ -1,50 +1,59 @@
-# fluorescent hours: batch B03
+# wiretap: 2026-12-25 rewrite, model song
 id: s1219_fluorescent_hours
-title: Fluorescent Hours
+title: Wiretap
 artist: a199_cold_fountain
 year: 1983
 genre: new_wave
-mood: melancholy, tense
-energy: 3
+mood: tense, melancholy
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: work, night, loss
+themes: night, work, love
 vocal: group
-bpm: 118
-style: early 80s moody new wave, chorus guitar, driving synth bass, tight drum machine, deadpan male vocal, cold and hypnotic
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
-# est 2:58
 source: library
+bpm: 122
+style: dark early 1980s electronic post-punk, minor key, relentless sequenced synth bass, tape hiss, clanking sampled percussion, chorused guitar, low detached male vocal, paranoid and hypnotic
 seed: 66746
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:53
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Buzzing tube light over the filing cabinet
-lyrics: Coffee going gray in a paper cup
-lyrics: Typewriter clicking like a metronome
-lyrics: Clock says three, I'm not giving up
+[section verse]
+bars: 16
+lyrics: Basement office, two reels turn
+lyrics: Cold black coffee, cigarette burn
+lyrics: They want a name and they want a date
+lyrics: I get the headphones, I get the wait
+lyrics: You call your sister, you call a cab
+lyrics: You tell them you're fine but you sound so sad
+lyrics: I write down nothing, I press rewind
+lyrics: There's one breath in there I need to find
 [section chorus]
 bars: 8
-lyrics: Fluorescent hours, fluorescent hours
-lyrics: Cold light on a quiet floor
-lyrics: Fluorescent hours, fluorescent hours
-lyrics: Who's still here, who's behind the door
-[section verse2 < verse]
-lyrics: Elevator hums to an empty hall
-lyrics: Window shows a city in rain
-lyrics: Stack of forms, I read them in my sleep
-lyrics: Signing my name again
+lyrics: Wiretap, wiretap, I'm on the line
+lyrics: You say goodnight and I think it's mine
+lyrics: Wiretap, wiretap, don't hang up yet
+lyrics: You don't know me and I can't forget
+[section verse2]
+bars: 16
+lyrics: Tuesday a man calls, his voice is low
+lyrics: You say come over, he says he'll go
+lyrics: I hear the ice fall, I hear the door
+lyrics: I hear your zipper, I hear no more
+lyrics: Up in the office they ask what I've got
+lyrics: I say the subject is careful, she's not
+lyrics: I cut the tape with a razor blade
+lyrics: I took you home, all the sounds you made
 [section solo]
-bars: 24
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Maybe the morning will come at last
-lyrics: Maybe the light will go warm
-lyrics: Until then I'm sitting in the hum
-lyrics: Waiting for the storm
+lyrics: Then one night you pick up the phone
+lyrics: No one's calling, there's just the tone
+lyrics: You say it softly, you say it clear
+lyrics: "I know you're lonely. I know you're here."
 [section outro]
-bars: 4
+bars: 8

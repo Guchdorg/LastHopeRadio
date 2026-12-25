@@ -13,7 +13,7 @@
   vocal: f
   hometown: "Louisville, Kentucky"
   active: 1983-1992
-  style: "bright synth-pop, shimmering keys, upbeat drum machine, clear female vocal"
+  style: "sleek synth-pop, shimmering minor-key keys, driving drum machine, clear knowing female vocal"
   dj_note: "Milo says June Halloway is a Louisville girl who made good, and he can't hear her without smiling."
 
 - id: a003_the_mason_street_crew
@@ -589,7 +589,7 @@
   vocal: group
   hometown: "Los Angeles, California"
   active: 1983-1988
-  style: "upbeat synth-pop, sparkling keyboards, gated drums, funky bass, bright group vocals"
+  style: "nightclub synth-pop, dark sparkling keyboards, gated drums, funky bass, sultry mixed group vocals"
   dj_note: "Milo says he owns this on cassette and on vinyl and he's not ashamed of either."
 
 - id: a067_dana_mercer
@@ -607,7 +607,7 @@
   vocal: m
   hometown: "Orlando, Florida"
   active: 1985-1990
-  style: "teen pop, shiny synthesizers, bouncy drum machine, sugary male vocal, big hooks"
+  style: "blue-eyed soul pop, warm synthesizers, deep groove, saxophone, smooth grown-up male vocal"
   dj_note: "Milo says Chip Valentine was on every bedroom wall when he was in school. Not his, he adds."
 
 - id: a069_glass_metro
@@ -634,7 +634,7 @@
   vocal: group
   hometown: "San Jose, California"
   active: 1984-1986
-  style: "bouncy one-hit synth-pop, sparkly keys, handclaps, drum machine, group chant chorus"
+  style: "driving dance-floor synth-pop, big keys, drum machine, sweaty group chant chorus"
   dj_note: "Milo says he's played Rocket Summer Club records into a hundred sunsets."
 
 - id: a072_brent_ashworth
@@ -661,7 +661,7 @@
   vocal: group
   hometown: "Nashville, Tennessee"
   active: 1985-1990
-  style: "polished pop, layered synthesizers, clean guitar, electronic drums, female group harmonies"
+  style: "polished nocturnal pop, layered synthesizers, clean guitar, electronic drums, close female harmonies"
   dj_note: "Milo says Crystal Avenue is what a mall sounded like on a good Saturday."
 
 - id: a075_mandy_kessler
@@ -670,7 +670,7 @@
   vocal: f
   hometown: "Indianapolis, Indiana"
   active: 1988-1993
-  style: "late-eighties pop, bright keyboards, programmed drums, bouncy bass, cheerful female vocal"
+  style: "late-eighties adult pop, moody keyboards, programmed drums, rolling bass, frank warm female vocal"
   dj_note: "Milo says Mandy Kessler's last record has a song he plays when the sun's out."
 
 - id: a076_pastel_riot
@@ -679,7 +679,7 @@
   vocal: group
   hometown: "Louisville, Kentucky"
   active: 1986-1990
-  style: "quirky synth-pop, chirpy keyboards, drum machine, jangly guitar, mixed group vocals"
+  style: "sharp-tongued synth-pop, stabbing keyboards, drum machine, jagged guitar, mixed group vocals"
   dj_note: "Milo says Pastel Riot played his high school dance, and the sound system wasn't great."
 
 - id: a077_leon_whitfield
@@ -1111,7 +1111,7 @@
   vocal: group
   hometown: "Cleveland, Ohio"
   active: 1980-1985
-  style: "angular new wave, jittery guitar, synth stabs, tight drums, deadpan male vocal"
+  style: "dark early industrial synth, sampled metal percussion, sequenced bass, sparse stabs of guitar, low deadpan male vocal"
   dj_note: "Milo says Cold Harbor Switch was the first new wave record that made his father leave the room."
 
 - id: a125_vera_lux
@@ -1120,7 +1120,7 @@
   vocal: f
   hometown: "New York, New York"
   active: 1981-1986
-  style: "stylish new wave, pulsing synthesizer, drum machine, staccato guitar, cool female vocal"
+  style: "cold electronic new wave, pulsing sequencer, stark drum machine, icy synth stabs, cool commanding female vocal"
   dj_note: "Milo says Mara Vesper is the coolest name he's ever read aloud, so he practices it."
 
 - id: a126_the_parallel_aunts
@@ -1129,7 +1129,7 @@
   vocal: group
   hometown: "Chicago, Illinois"
   active: 1979-1984
-  style: "quirky new wave, jerky guitar, wobbly keyboards, tight drums, nasal male group vocals"
+  style: "nervy post-punk art-pop, jerky guitar, wobbly keyboards, tight drums, sardonic male group vocals"
   dj_note: "Milo says The Parallel Aunts is a name that made him buy the record, and it's weird, so good."
 
 - id: a127_mirror_hotel
@@ -1138,7 +1138,7 @@
   vocal: group
   hometown: "Los Angeles, California"
   active: 1981-1987
-  style: "sleek new wave, shimmering synths, driving bass, crisp drums, detached male vocal"
+  style: "nocturnal synth new wave, driving bass, black velvet synths, crisp drums, detached male vocal"
   dj_note: "Milo says Mirror Hotel is the song you hear while pretending to be in a movie."
 
 - id: a128_digital_zoo
@@ -1147,7 +1147,7 @@
   vocal: group
   hometown: "Columbus, Ohio"
   active: 1982-1984
-  style: "robotic synth new wave, sequenced synthesizers, drum machine, playful vocoder-like group vocals"
+  style: "stark robotic electro, sequenced synthesizers, drum machine, vocoder and flat human voices, menacing and funny"
   dj_note: "Milo says Digital Zoo only existed two years, and he's played them on the old computer."
 
 - id: a129_lazlo_kerr
@@ -1156,7 +1156,7 @@
   vocal: m
   hometown: "Boston, Massachusetts"
   active: 1980-1988
-  style: "dark new wave, deep synth bass, tight drums, chorused guitar, dramatic baritone vocal"
+  style: "brooding dark synth, deep sequenced bass, church organ pads, chorused guitar, dramatic baritone vocal"
   dj_note: "Milo says Lazlo Kerr sounds like he lives in a lighthouse and reads science fiction."
 
 - id: a130_angular_sunday
@@ -1165,7 +1165,7 @@
   vocal: group
   hometown: "Louisville, Kentucky"
   active: 1983-1989
-  style: "jangly new wave, bright guitar, bubbling synth, danceable drums, earnest male vocal"
+  style: "moody post-punk, chiming minor-key guitar, melodic bass, danceable drums, yearning male vocal"
   dj_note: "Milo says Angular Sunday was a local favorite, and he used to sneak into their shows."
 
 - id: a131_gloria_winslow
@@ -1615,7 +1615,7 @@
   vocal: m
   hometown: "Louisville, Kentucky"
   active: 1986-1992
-  style: "teen-idol pop, glossy synth pads, drum machine, sparkling guitar riff, smooth male vocal"
+  style: "new jack swing and slow-jam pop, swung drum machine, deep synth bass, smooth sensual adult male vocal"
   dj_note: "Milo says Kyle Brandon had posters on half the bedroom walls in Jefferson County."
 
 - id: a181_moxie_rae
@@ -1786,7 +1786,7 @@
   vocal: group
   hometown: "Columbus, Ohio"
   active: 1980-1986
-  style: "moody new wave, chorus guitar, driving synth bass, tight drum machine, deadpan male vocal"
+  style: "dark post-punk, chorus guitar, relentless synth bass, tight drum machine, low haunted male vocal"
   dj_note: "Milo says Cold Fountain sounds like a pretty sad robot at a bus stop."
 
 - id: a200_marta_lindqvist
@@ -1795,7 +1795,7 @@
   vocal: f
   hometown: "Cleveland, Ohio"
   active: 1981-1987
-  style: "quirky synth new wave, staccato keyboard, bouncy bass, brisk drums, cool female vocal"
+  style: "eerie art-pop, sampled percussion, staccato strings and synth, elastic bass, strange theatrical female vocal"
   dj_note: "Milo says Marta Lindqvist is the odd one in the collection and he's very proud of her."
 
 - id: a201_plastic_meridian
@@ -1804,7 +1804,7 @@
   vocal: group
   hometown: "Louisville, Kentucky"
   active: 1981-1985
-  style: "new wave pop, angular guitar, buzzing synth, electronic drums, nasal male vocal, jittery energy"
+  style: "jittery post-punk satire, angular guitar, buzzing synth, electronic drums, biting nasal male vocal"
   dj_note: "Milo says Plastic Meridian lasted four years and sounded like forty minutes of caffeine."
 
 - id: a202_slate_creek_boys
@@ -1993,7 +1993,7 @@
   vocal: m
   hometown: "Brighton, England"
   active: 1981-1990
-  style: "1980s glamorous British new romantic band, slap bass, shimmering synths, angular guitar, dramatic male vocal"
+  style: "dark glamorous British new romantic, fretless bass, velvet synth strings, angular guitar, dramatic male croon"
   dj_note: "Milo says Sapphire Embassy sing about yachts and mysterious strangers, and that the closest he has come is a canoe and a man named Gary."
 
 - id: a223_rory_whitlock

@@ -1,43 +1,57 @@
-# glitter and gasoline: est 3:30
+# good girls get bored: 2026-12-25 rewrite, model song
 id: s1375_glitter_and_gasoline
-title: Glitter and Gasoline
+title: Good Girls Get Bored
 artist: a220_tavia_sterling
 year: 1989
 genre: pop80s
-mood: defiant, upbeat
+mood: defiant, wry
 energy: 5
 tod: night
 weather: any
-season: summer
+season: any
 phase: any
-themes: road, freedom, night
+themes: night, freedom, love
 vocal: f
 source: library
-bpm: 132
-style: 1980s dance-pop superstar, bold synths, punchy drum machine, funky bass, big hooks, confident female vocal, 1980s dance-pop, bold synths, punchy drum machine, funky bass, big female vocal
+bpm: 120
+style: provocative 1989 dance-pop, minor key, pumping synth bass, hard club drum machine, orchestra hits, funky guitar, bold sultry adult female vocal, spoken asides, nightclub heat
 seed: 18482
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse pre-chorus chorus verse2 pre-chorus chorus solo bridge chorus outro
+# est 3:20
 
 [section intro]
 bars: 8
 [section verse]
-bars: 16
-lyrics: Silver jacket and a rented car
-lyrics: Radio loud and I'm going far
-lyrics: City lights are a long black line
-lyrics: Everything's gonna turn out fine
+bars: 8
+lyrics: Ten years of casseroles, ten years of pearls
+lyrics: Ten years of lunch with the other good girls
+lyrics: He's at a conference, or so he said
+lyrics: I've got a black dress and a half-cold bed
+[section pre-chorus]
+bars: 4
+lyrics: I told the sitter I'd be home by one
+lyrics: I told the mirror I was only having fun
 [section chorus]
 bars: 16
-lyrics: Glitter and gasoline, glitter and gasoline
-lyrics: Burn it all down, I'm a queen
-lyrics: Pedal to the floor, the night is mine
-lyrics: Glitter and gasoline, go
-[section verse2 < verse]
-lyrics: Boys at the light give a whistling cheer
-lyrics: I don't need them, I've got my own gear
-lyrics: Stars in my eyes and a tank that's full
-lyrics: Nothing here could slow me, nothing could pull
-[section solo]
-bars: 20
-[section outro]
+lyrics: Good girls get bored
+lyrics: Good girls get bored
+lyrics: I kept every rule till I couldn't keep score
+lyrics: Good girls get bored
+lyrics: So don't call me angel when I walk through the door
+lyrics: You don't know what an angel has waited for
+[section verse2]
 bars: 8
+lyrics: You're twenty-eight and you move like a dare
+lyrics: You've got one hand on the back of my chair
+lyrics: You ask if I'm married, I ask if you dance
+lyrics: My ring's in the glove box, I'm taking a chance
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: One slow song and I felt my skin
+lyrics: Like somebody turned the power on again
+lyrics: I kissed you once and I called a cab
+lyrics: It's the best bad night that I ever had
+[section outro]
+bars: 4

@@ -27,8 +27,10 @@ The two criteria in brackets count double.
 - **classic_rock** (hook, genre): a chorus to shout, swagger or road or restlessness; attitude over explanation; short strong lines.
 - **heartland_rock** (idea, detail): working people and places with names; hope against the odds; a verse like a short film.
 - **soft_rock** (hook, craft): direct feeling, smooth singable phrases, a tender point of view; warm without being syrupy.
-- **pop80s** (hook, title): an instant title hook, bright present-tense feeling, simple words; depth is a bonus.
-- **new_wave** (genre, hook): an odd angle, cool distance, city or machine images, irony; a clipped, catchy phrase.
+- **pop80s** (hook, title): an instant title hook in simple words, sung by an adult: desire, jealousy, affairs, power, breakups, nerve. The radio version:
+  suggestive, never explicit. Cute or childish subjects (rinks, malls, lockers, arcades, stationery) cost genre points. Bright is fine if grown-up.
+- **new_wave** (genre, hook): dark, edgy, ahead of its time: desire, guilt, power, faith, surveillance, alienation; cool distance; a clipped,
+  catchy phrase. Bubblegum quirk about gadgets and offices costs genre points; satire needs teeth.
 - **alt_rock** (detail, genre): unease, sideways or fragmentary images, understatement; vague gloom scores low.
 - **folk** (detail, idea): a voice telling something true; place, weather, work; a story or a quiet argument; modest refrain.
 - **bluegrass** (genre, craft): home, hills, trains, loss, faith or mischief in short lines that sit on a fast beat, room for harmony.

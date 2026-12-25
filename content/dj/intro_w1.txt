@@ -287,8 +287,9 @@ That's a high school dance if I ever heard one. The punch was always warm.
 
 @intro_s0098_w1_01
 #: category=intro for_song=s0098_slow_down_sunrise tod=morning
-Slow Down, Sunrise, by Dana Mercer.
-I would love for the morning to take its time today, too.
+Leave the Light On, by Dana Mercer.
+I'm going to look at the ceiling for four minutes.
+Don't mind me.
 
 @intro_s0103_w1_01
 #: category=intro for_song=s0103_room_four_twelve tod=night
@@ -312,8 +313,9 @@ Small cuts sting more than they should. So do summers, apparently.
 
 @intro_s0108_w1_01
 #: category=intro for_song=s0108_the_long_way_to_sleep tod=night
-Lazlo Kerr, The Long Way to Sleep.
-I took the long way too, tonight. Hello, fellow insomniacs.
+Kneeling Room, by Lazlo Kerr.
+One candle, one chair, the blinds pulled down.
+That's also how I do the late shift. Less romantic.
 
 @intro_s0110_w1_01
 #: category=intro for_song=s0110_wren_in_the_rafters

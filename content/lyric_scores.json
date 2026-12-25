@@ -1693,21 +1693,25 @@
   "fix": "Settle on one phone state, a busy signal, and end verse 2 on a word that rhymes with 'hum'."
  },
  "s0098_slow_down_sunrise": {
-  "total": 3.0,
+  "total": 3.95,
+  "best": "He was somewhere else and he was calling it me",
+  "worst": "(rewritten since)",
+  "note": "A frank, adult request to be seen, with a good confession in the bridge, undercut by a playground phrase at the end of the chorus.",
+  "fix": "Replace the last chorus line with one about being looked at, keeping the grown-up tone.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 2,
-   "craft": 3,
-   "hook": 3
+   "title": 3.5,
+   "genre": 4.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "the paper boy rides by the gate",
-  "worst": "like he's got a little crowd",
-  "note": "A smooth morning hook with little behind it: greeting-card sentiments, a padded simile and a confused wish not to sleep at daybreak.",
-  "fix": "Say what ends when the day starts, such as someone leaving, so she has a reason to hold back the sun."
+  "ratings": [
+   3.9,
+   4.0
+  ]
  },
  "s0099_carousel_horses_at_closing_time": {
   "total": 3.5,
@@ -1863,21 +1867,25 @@
   "fix": "Make the postcard give her the actual paper cut, joining title, friend and vow."
  },
  "s0108_the_long_way_to_sleep": {
-  "total": 3.0,
+  "total": 4.3,
+  "best": "You give me one look and I lose the amount",
+  "worst": "(rewritten since)",
+  "note": "Altar-boy guilt and desire are fused through concrete images and a title that carries both meanings.",
+  "fix": "Give the bridge a harder turn, such as who else is in the pew, instead of counting hours.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 2
+   "title": 4.0,
+   "genre": 5.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "I turn the pillow to the cool side",
-  "worst": "and somehow that's a feeling",
-  "note": "Honest insomnia details, but the chorus is soft and generic and the writing seems more gentle singer-songwriter than dark new wave.",
-  "fix": "Rhyme and sharpen the chorus's last two lines and bring the title phrase into a stranger nocturnal image."
+  "ratings": [
+   4.4,
+   4.2
+  ]
  },
  "s0109_salt_and_cornbread": {
   "total": 4.0,
@@ -7871,21 +7879,25 @@
   "fix": "Put the crooked roof into the chorus and lose 'and it's going well'."
  },
  "s0475_rent_is_due_love_is_too": {
-  "total": 3.8,
+  "total": 4.4,
+  "best": "And your knee hasn't moved since a quarter to two",
+  "worst": "(rewritten since)",
+  "note": "Sharp back-and-forth between two exes who say one thing and do another gives the duet real tension.",
+  "fix": "Replace the phone's off the wire, a rhyme of convenience, with something visible at the table.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 5.0,
+   "genre": 5.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Let the envelopes wait, I'll dance with you",
-  "worst": "But I'd rather be here than anywhere, for sure",
-  "note": "A neat title hook and homely detail make a likable duet, though the sentiment is very familiar.",
-  "fix": "Give the two voices separate verses that answer each other and cut the 'for sure' padding."
+  "ratings": [
+   4.5,
+   4.3
+  ]
  },
  "s0476_landing_on_my_feet": {
   "total": 3.4,
@@ -12753,21 +12765,25 @@
   ]
  },
  "s0777_window_display": {
-  "total": 3.4,
+  "total": 4.4,
+  "best": "I sit in your chair and I wish you were here",
+  "worst": "(rewritten since)",
+  "note": "Cool, commanding power play with a bridge that cracks the persona open.",
+  "fix": "Trade the fortune-cookie line in the bridge for a concrete detail from her room after he leaves.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.5,
+   "genre": 5.0,
+   "era": 4.0,
+   "artist": 5.0,
+   "idea": 4.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Mannequins frozen in a department store light",
-  "worst": "Just a shadow standing by the dim park",
-  "note": "The mannequin conceit suits cool new wave, but it states its theme outright and the second verse loses the window.",
-  "fix": "Keep verse two at the glass and let her start posing like the dummies, cutting 'what I feel'."
+  "ratings": [
+   4.3,
+   4.5
+  ]
  },
  "s0778_backyard_satellite": {
   "total": 3.7,
@@ -17524,21 +17540,25 @@
   "fix": "Make the final verse or chorus show him stepping off or staying."
  },
  "s1054_midnight_won_t_wait": {
-  "total": 3.0,
+  "total": 4.1,
+  "best": "So I learned how to sew from a library book",
+  "worst": "(rewritten since)",
+  "note": "The mended zipper is a fine, quiet story, but the long wordy chorus reads more like a literary country song than a 1989 pop hook, and \"nothing there but wire\" trips over the dress hanging there.",
+  "fix": "Tighten the chorus around the title and replace \"a dress I used to admire\" with something concrete about the red dress.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 2,
-   "craft": 3,
-   "hook": 3
+   "title": 4.5,
+   "genre": 3.5,
+   "era": 3.5,
+   "artist": 4.0,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "I told you that I am",
-  "worst": "But I know we'll go on",
-  "note": "A clean, singable now-or-never ballad built almost wholly from stock phrases.",
-  "fix": "Name the river, the car or what has to be said before midnight."
+  "ratings": [
+   3.8,
+   4.4
+  ]
  },
  "s1055_one_candle_in_the_window": {
   "total": 4.05,
@@ -20305,21 +20325,25 @@
   ]
  },
  "s1219_fluorescent_hours": {
-  "total": 3.3,
+  "total": 4.5,
+  "best": "I say the subject is careful, she's not",
+  "worst": "(rewritten since)",
+  "note": "Surveillance turned into lonely obsession, period-exact, with a chilling turn when she speaks to him.",
+  "fix": "Fix the vague \"something your mother had\" line with a specific thing overheard.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 4,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 5.0,
+   "era": 5.0,
+   "artist": 4.0,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Typewriter clicking like a metronome",
-  "worst": "Waiting for the storm",
-  "note": "A competent cold office-night mood that suits the band, but it lacks irony or any odd turn and the storm comes from nowhere.",
-  "fix": "Add one uncanny detail, such as a signature on the forms that is not quite his own."
+  "ratings": [
+   4.5,
+   4.5
+  ]
  },
  "s1220_remote_control_cousin": {
   "total": 3.5,
@@ -22866,21 +22890,25 @@
   ]
  },
  "s1375_glitter_and_gasoline": {
-  "total": 3.7,
+  "total": 4.4,
+  "best": "I told the mirror I was only having fun",
+  "worst": "(rewritten since)",
+  "note": "A grown-up title hook and a real night out with stakes make it, though the ring gag sounds like a man's line dropped on a woman in a black dress.",
+  "fix": "Replace the other-pants line with a hiding place she would really use, such as her clutch or the glove box.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 4
+   "title": 5.0,
+   "genre": 5.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.5
   },
-  "best": "Silver jacket and a rented car",
-  "worst": "Nothing here could slow me, nothing could pull",
-  "note": "An instant dance-pop title and confident stance, carried over generic night-drive verses.",
-  "fix": "Use the second verse to say what or whom she is driving away from so 'Burn it all down' has a target."
+  "ratings": [
+   4.5,
+   4.3
+  ]
  },
  "s1376_static_on_the_dial_of_my_heart": {
   "total": 3.0,
@@ -25197,21 +25225,25 @@
   "fix": "Replace 'three' with a natural line and let the second verse be Roscoe's side from the front."
  },
  "s1511_velvet_rope_telegram": {
-  "total": 3.3,
+  "total": 4.2,
+  "best": "And God forgive me, I did the same",
+  "worst": "(rewritten since)",
+  "note": "The wrong-coat plot is decadent, suspicious and turns well, though it tells more story than a clipped new wave single needs.",
+  "fix": "Shorten the second chorus line so the title phrase hits harder, and replace \"company\" with something that names the marriage or affair.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 5.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Eight small words, a hidden name",
-  "worst": "Mystery, mystery",
-  "note": "Stylish spy-club scenery suited to the band, but the eight words are never told and the chorus gives up on the puzzle.",
-  "fix": "Quote the telegram in the bridge and let it turn out to be in his own handwriting."
+  "ratings": [
+   4.2,
+   4.2
+  ]
  },
  "s1512_static_in_my_cereal": {
   "total": 3.75,

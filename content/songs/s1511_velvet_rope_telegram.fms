@@ -1,6 +1,6 @@
-# velvet rope telegram: batch B10
+# another man's coat: 2026-12-25 rewrite, model song
 id: s1511_velvet_rope_telegram
-title: Velvet Rope Telegram
+title: Another Man's Coat
 artist: a222_sapphire_embassy
 year: 1986
 genre: new_wave
@@ -8,43 +8,52 @@ mood: tense, wry
 energy: 4
 tod: night
 weather: any
-season: fall
+season: any
 phase: any
-themes: night, love
+themes: night, love, road
 vocal: m
 source: library
-bpm: 124
-style: 1980s glamorous new romantic, slap bass, shimmering synths, angular guitar, dramatic male vocal, stylish and brooding
+bpm: 118
+style: dark glamorous 1986 British new romantic, minor key, slinking fretless bass, black velvet synth strings, cold drum machine, dramatic low male croon, decadent and suspicious
 seed: 5148
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:06
+# est 2:59
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Black and white in the nightclub hall
-lyrics: Velvet rope and silver chain
-lyrics: A telegram slipped in my glove
-lyrics: Eight small words, a hidden name
+[section verse]
+bars: 16
+lyrics: The lights came up at the embassy ball
+lyrics: I took the wrong coat down from the wall
+lyrics: Same black wool and the same silk seam
+lyrics: I was halfway home in the limousine
+lyrics: I put my hand where my keys should be
+lyrics: And found a room key, two-one-three
+lyrics: A book of matches, a lipstick stain
+lyrics: And a folded letter that spelled your name
 [section chorus]
 bars: 8
-lyrics: Velvet rope telegram
-lyrics: Who sent this to me
-lyrics: Velvet rope telegram
-lyrics: Mystery, mystery
-[section verse2 < verse]
-lyrics: I check the faces by the bar
-lyrics: Everyone looks like a spy
-lyrics: A woman drops her cigarette
-lyrics: And winks me a goodbye
+lyrics: I'm wearing another man's coat
+lyrics: Your perfume's on the collar and it's got me by the throat
+lyrics: It fits me like a rumor, it fits me like a glove
+lyrics: Another man's coat, and I'm warm with your love
+[section verse2]
+bars: 16
+lyrics: So I told the driver to turn around
+lyrics: The Grand Hotel at the edge of town
+lyrics: Two flights up on a crimson stair
+lyrics: I turned the key and you were waiting there
+lyrics: You didn't look up, you were pouring wine
+lyrics: You said, "You're late," and the voice was kind
+lyrics: You never spoke that way to me
+lyrics: Not on our anniversary
 [section solo]
-bars: 40
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Midnight strikes the ballroom clock
-lyrics: Mirrors multiply my face
-lyrics: Whoever wrote the cryptic note
-lyrics: Left no trace
+lyrics: I should have shouted, I should have gone
+lyrics: I kept the light off, I kept it on
+lyrics: You kissed the collar, you said his name
+lyrics: And God forgive me, I did the same
 [section outro]
-bars: 4
+bars: 8

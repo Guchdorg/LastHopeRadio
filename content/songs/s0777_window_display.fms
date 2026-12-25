@@ -1,44 +1,59 @@
-# window display: batch V
+# sit where i can see you: 2026-12-25 rewrite, model song
 id: s0777_window_display
-title: Window Display
+title: Sit Where I Can See You
 artist: a125_vera_lux
 year: 1984
 genre: new_wave
-mood: tense, wry
+mood: tense, defiant
 energy: 4
-tod: night
+tod: any
 weather: any
 season: any
 phase: any
-themes: night, memory
+themes: night, love, work
 vocal: f
-bpm: 118
-style: stylish new wave, pulsing synthesizer, drum machine, staccato guitar, cool female vocal, mid 1980s, sleek and cold
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:59
 source: library
+bpm: 116
+style: cold 1984 synth new wave, minor key, hard pulsing sequencer bass, stark drum machine, icy synth stabs, cool commanding low female vocal, half spoken verses, sleek and dangerous
 seed: 82201
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Mannequins frozen in a department store light
-lyrics: Dressed for a party that won't happen tonight
-lyrics: I press my face against the cold, cold glass
-lyrics: Watching all the shoppers as they pass
+[section verse]
+bars: 16
+lyrics: Leave your card with the girl outside
+lyrics: Leave your watch and leave your pride
+lyrics: I have read your file, I know your name
+lyrics: I know the price and I know the game
+lyrics: You run a floor of forty men
+lyrics: You sign their checks with a golden pen
+lyrics: And every Thursday, ten past eight
+lyrics: You climb my stairs and you hate to wait
 [section chorus]
 bars: 8
-lyrics: Window display, look at me
-lyrics: Window display, pose and be
-lyrics: Everything's perfect, but nothing's real
-lyrics: Window display, what I feel
-[section verse2 < verse]
-lyrics: Someone turns the lights off, and I'm in the dark
-lyrics: Just a shadow standing by the dim park
-lyrics: The mannequins keep smiling, with their painted eyes
-lyrics: Window display, in disguise
+lyrics: Sit where I can see you
+lyrics: Hands where I can see them
+lyrics: You give orders all day long
+lyrics: Tonight you're going to need them
+[section verse2]
+bars: 16
+lyrics: Not that chair, the one by the wall
+lyrics: I didn't ask you to talk at all
+lyrics: Loosen the tie, but leave it on
+lyrics: I'll tell you when the hour is gone
+lyrics: You like the sound of a turning key
+lyrics: You like that no one says no but me
+lyrics: Your hands are shaking, so are the lights
+lyrics: You've been in charge for too many nights
 [section solo]
-bars: 40
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Here is a secret, free of charge
+lyrics: I wear your watch and it's much too large
+lyrics: When you go home and the stairs are clear
+lyrics: I sit in your chair and I wish you were here
 [section outro]
-bars: 4
+bars: 8

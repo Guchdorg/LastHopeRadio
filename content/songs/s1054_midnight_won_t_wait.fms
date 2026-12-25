@@ -1,48 +1,53 @@
-# midnight won't wait: batch AD love ballads
+# her side of the closet: 2026-12-25 rewrite, model song
 id: s1054_midnight_won_t_wait
-title: Midnight Won't Wait
+title: Her Side of the Closet
 artist: a217_cole_prentiss
 year: 1989
 genre: pop80s
-mood: tender, defiant
+mood: melancholy, tender
 energy: 2
 tod: night
-weather: clear
-season: summer
+weather: any
+season: any
 phase: any
-themes: love, night
+themes: loss, memory, home
 vocal: m
-bpm: 78
-style: mid-1980s moody synth ballad, atmospheric synth pads, drum machine, huge gated reverb drums enter late, emotional male vocal, late 1980s, cinematic soundtrack feel
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:52
 source: library
+bpm: 76
+style: dark 1989 synth power ballad, minor key, wide lonely synth pads, sparse drum machine, huge gated drums in the last chorus, aching adult male vocal, intimate and bruised
 seed: 42015
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:44
 
 [section intro]
 bars: 4
 [section verse]
 bars: 8
-lyrics: The city's sleeping, we're awake
-lyrics: The highway hums below
-lyrics: We're parked above the river bend
-lyrics: With nowhere else to go
+lyrics: The movers came Tuesday, they were done by three
+lyrics: They took the piano and they left the key
+lyrics: I'm fine in the kitchen, I'm fine down the hall
+lyrics: I sleep on the sofa with my face to the wall
+lyrics: There's only one door that I haven't been through
+lyrics: It still smells like winter, it still smells like you
 [section chorus]
 bars: 8
-lyrics: Midnight won't wait for us
-lyrics: So say it while we can
-lyrics: Midnight won't wait for us
-lyrics: Take my heart, take my hand
-[section verse2 < verse]
-lyrics: You asked me if I'm scared of this
-lyrics: I told you that I am
-lyrics: But every road that led me here
-lyrics: Was leading to your hand
-[section bridge]
+lyrics: Her side of the closet, forty hangers made of wire
+lyrics: One red dress still hanging like the last thing in a fire
+lyrics: I talk to it nightly, I say what I should
+lyrics: On her side of the closet, I'm finally good
+[section verse2]
 bars: 8
-lyrics: So hold me till the sun comes up
-lyrics: Hold me through the dawn
-lyrics: I don't know what tomorrow brings
-lyrics: But I know we'll go on
+lyrics: You left the red one, the zipper was torn
+lyrics: From the night at your sister's, the night of the storm
+lyrics: We never did make it as far as the bed
+lyrics: You said, "You can fix that." I laughed it off instead
+lyrics: You asked me for two things, a hand and an ear
+lyrics: I gave you a mortgage and I gave you a year
+[section bridge]
+bars: 4
+lyrics: So I learned how to sew from a library book
+lyrics: Eleven bent needles is all that it took
+lyrics: It closes so smoothly, you'd never know
+lyrics: And there's nobody here I can show
 [section outro]
 bars: 4

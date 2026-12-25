@@ -1,54 +1,55 @@
-# slow down, sunrise: batch C song
+# leave the light on: 2026-12-25 rewrite, model song
 id: s0098_slow_down_sunrise
-title: Slow Down, Sunrise
+title: Leave the Light On
 artist: a067_dana_mercer
 year: 1990
 genre: pop80s
-mood: hopeful, peaceful
-energy: 3
-tod: morning
-weather: clear
+mood: defiant, tender
+energy: 4
+tod: night
+weather: any
 season: any
 phase: any
-themes: hope, home, freedom
+themes: love, night
 vocal: f
 source: library
-bpm: 104
-style: mid-tempo dance pop, warm synth pads, steady drum machine, rolling bass, confident soulful female vocal, early 1990s production, rising morning feel
+bpm: 106
+style: sensual 1990 dance pop, new jack swing drum machine, deep rolling synth bass, warm electric piano, breathy confident adult female vocal, stacked harmonies, late night club groove, minor key
 seed: 9801
-form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
-# est 3:13
+form: intro verse pre-chorus chorus verse2 chorus bridge chorus outro
+# est 3:28
 
 [section intro]
 bars: 8
 [section verse]
 bars: 8
-lyrics: I woke before the alarm today
-lyrics: and the sky was turning pink
-lyrics: the house was quiet, the street was still
-lyrics: and I had time to think
-[section pre]
+lyrics: You reach for the switch like you always do
+lyrics: Like the dark's gonna hide what I came here to do
+lyrics: I'm thirty-one, I know what I've got
+lyrics: Some of it's gravity, some of it's not
+[section pre-chorus]
 bars: 4
-lyrics: Hold it, hold it, hold the light
+lyrics: So put down your hand, turn around slow
+lyrics: There's something I want you to know
 [section chorus]
-bars: 8
-lyrics: Slow down, sunrise, don't you run away
-lyrics: slow down, sunrise, give me one more day
-lyrics: every little moment is a gift I want to keep
-lyrics: slow down, sunrise, I'm not ready to sleep
+bars: 16
+lyrics: Leave the light on, I want to see your face
+lyrics: When I find that spot, when I set the pace
+lyrics: Leave the light on, I've got nothing to hide
+lyrics: I want you to look when you're on my side
+lyrics: Leave the light on, baby, take your time
+lyrics: Take a good look, all of this is mine
 [section verse2]
 bars: 8
-lyrics: Steam is rising off the cup
-lyrics: the cardinals are loud
-lyrics: the paper boy rides by the gate
-lyrics: like he's got a little crowd
-[section solo]
-bars: 8
+lyrics: My last man loved me with his eyes shut tight
+lyrics: Six long years and he never got it right
+lyrics: He couldn't have told you the scar on my knee
+lyrics: He was somewhere else and he was calling it me
 [section bridge]
 bars: 8
-lyrics: Nothing's lost and nothing's late
-lyrics: nothing's out of reach
-lyrics: the sun can take its time today
-lyrics: I'll take mine on the beach
+lyrics: Now you've gone quiet, now you've gone shy
+lyrics: A big strong man who can't meet my eye
+lyrics: Here's a little secret, I was scared to death
+lyrics: Look at me, baby, and catch your breath
 [section outro]
-bars: 4
+bars: 8

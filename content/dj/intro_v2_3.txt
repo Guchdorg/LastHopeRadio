@@ -555,9 +555,9 @@ Friday Night Scoreboard.
 
 @intro_s0777_02
 #: category=intro for_song=s0777_window_display
-Mara Vesper is the coolest name I've ever read aloud, so I practice it.
-Mara Vesper, Mara Vesper. Okay.
-Window Display, nineteen eighty-four, with mannequins dressed for a party.
+Mara Vesper is the coolest name I've ever read aloud.
+This one is Sit Where I Can See You, from eighty-four.
+I moved my chair. I don't know why.
 
 @intro_s0778_02
 #: category=intro for_song=s0778_backyard_satellite
