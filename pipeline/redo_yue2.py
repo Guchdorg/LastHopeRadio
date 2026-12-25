@@ -66,6 +66,7 @@ def low_words():
 def waiting(ledger, usual):
     """-> song ids to render, in order"""
     plan = read(Y.OUT / "queue.json", {})     # by hand: "first" = before all others, "hold" = not now (words being rewritten)
+    place = {s: n for n, s in enumerate(plan.get("first", []))}      # "first" is rendered in its own order
     votes, out, off = read(Y.OUT / "votes.json", {}), [], R.DROPPED | R.removed() | set(plan.get("hold", [])) | low_words()
     for p in SONGS.glob("*/info.json"):
         sid, info = p.parent.name, read(p)
@@ -77,7 +78,7 @@ def waiting(ledger, usual):
             vote = None                      # all instrumentals are made anew, the kept ones too
         if vote == "redo" or (r["why"] and vote != "keep" and not e.get("gave_up")):
             tries = 0 if e.get("gave_up") else e.get("tries", 0)
-            out.append((sid not in plan.get("first", []), not solo, -tries if solo else tries, vote != "redo", -r["bad"], sid))
+            out.append((sid not in place, not solo, -tries if solo else tries, vote != "redo", place.get(sid, 0), -r["bad"], sid))
     return [x[-1] for x in sorted(out)]
 
 
