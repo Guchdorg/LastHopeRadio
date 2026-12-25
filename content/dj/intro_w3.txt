@@ -62,9 +62,9 @@ This is Mile Marker Fifty-Five, from Digital Zoo.
 
 @intro_s0595_01
 #: category=intro for_song=s0595_heat_lightning_over_the_lot
-Heat Lightning Over the Lot, by Lazlo Kerr.
-Heat lightning with no rain.
-I watched it from the roof and couldn't tell if it was a sign.
+Lazlo Kerr, Say I Tried.
+A man goes over the side of a boat.
+The fellow with the ring buoy takes his time.
 
 @intro_s0597_01
 #: category=intro for_song=s0597_late_july_lullaby tod=night
@@ -416,9 +416,9 @@ Mara Vesper, with Radiator Static.
 
 @intro_s0681_01
 #: category=intro for_song=s0681_concrete_aquarium
-A whole city made of glass, and one person looking out.
-I've felt that, from the roof.
-Concrete Aquarium. That's Lazlo Kerr.
+Lazlo Kerr has a rival, and it's a big one.
+Jealous of God, from nineteen eighty-five.
+I'd pick a smaller fight.
 
 @intro_s0682_01
 #: category=intro for_song=s0682_overtime_parade
@@ -652,9 +652,9 @@ Smile for the Camera Timer. That's The Parallel Aunts.
 
 @intro_s0720_01
 #: category=intro for_song=s0720_the_room_they_kept_the_same
-The room they kept the same.
-I'd keep mine that way too, if I could.
-The Room They Kept the Same, by Lazlo Kerr.
+What Did I Say, by Lazlo Kerr.
+He talks in his sleep, and she listens.
+I live alone, so I'll never know.
 
 @intro_s0721_01
 #: category=intro for_song=s0721_eleven_kids_and_one_banjo

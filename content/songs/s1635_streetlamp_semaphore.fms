@@ -1,50 +1,59 @@
-# streetlamp semaphore: batch B13
+# ninety days: 2026-12-25 fourth round rewrite
 id: s1635_streetlamp_semaphore
-title: Streetlamp Semaphore
+title: Ninety Days
 artist: a199_cold_fountain
 year: 1984
 genre: new_wave
 mood: tense, melancholy
-energy: 3
+energy: 5
 tod: night
-weather: fog
-season: fall
+weather: rain
+season: any
 phase: any
-themes: night, love, memory
+themes: love, night
 vocal: group
 source: library
-bpm: 118
-style: mid 1980s moody new wave, chorus guitar, driving synth bass, tight drum machine, deadpan male vocal, cold and nocturnal, misty
+bpm: 132
+style: fast dark 1984 post-punk, minor key, driving eighth note synth bass, hard drum machine, slashing chorused guitar, low desperate male vocal, feverish
 seed: 41635
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:50
+# est 2:40
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Fog is thick on Elm Street
-lyrics: Every lamp a muted star
-lyrics: Flicker twice across the block
-lyrics: Are you near or are you far
+[section verse]
+bars: 16
+lyrics: Ninety days without your name
+lyrics: I chewed my gum, I changed my lane
+lyrics: I drank my water, walked my mile
+lyrics: I shook a preacher's hand and smiled
+lyrics: I told the circle I was through
+lyrics: They clapped for me, they meant it too
+lyrics: They pinned a button, made of tin
+lyrics: I wore it over. Let me in.
 [section chorus]
 bars: 8
-lyrics: Streetlamp semaphore
-lyrics: Blinking in the mist
-lyrics: Streetlamp semaphore
-lyrics: Tell me who exists
-[section verse2 < verse]
-lyrics: A window answers faintly
-lyrics: Three short and then a pause
-lyrics: I follow every signal
-lyrics: Without knowing the cause
+lyrics: One more night and I'll be well
+lyrics: One more night, and who's to tell
+lyrics: Put your hand where the fever is
+lyrics: One more night, I'll quit after this
+[section verse2]
+bars: 16
+lyrics: You look me over past the chain
+lyrics: You say, "You're thin." I say, "It's rain."
+lyrics: You say, "You swore." I say, "I know."
+lyrics: You don't say yes, you don't say no
+lyrics: You slide the chain, you turn your back
+lyrics: Your kettle's on, your slip is black
+lyrics: It's in my blood, it's in my knees
+lyrics: I never loved a worse disease
 [section solo]
-bars: 28
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Somebody's out there reading
-lyrics: The same lights in the rain
-lyrics: Spelling out a message
-lyrics: Over and over again
+lyrics: Then from a drawer you showed me, too
+lyrics: A little button, bright and new
+lyrics: You'd held out longer, ninety-three
+lyrics: You dropped it in the sink for me
 [section outro]
-bars: 4
+bars: 8

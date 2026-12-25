@@ -1,50 +1,59 @@
-# inventory man: est 2:40
+# the tithe: 2026-12-25 fourth round rewrite
 id: s0222_inventory_man
-title: Inventory Man
+title: The Tithe
 artist: a129_lazlo_kerr
 year: 1987
 genre: new_wave
-mood: wry, melancholy
+mood: tense, melancholy
 energy: 3
-tod: night
+tod: evening
 weather: any
-season: any
+season: fall
 phase: any
-themes: work, night, humor
+themes: work, love, home
 vocal: m
-bpm: 120
-style: mid 80s synth new wave, stark drum machine, icy analog synth lines, clean chorused guitar, cool detached male vocal, minimal and catchy
+source: library
+bpm: 104
+style: brooding 1987 dark synth, minor key, deep sequenced synth bass, sampled metal percussion, church pads, chorused guitar, grave male baritone, devout and tense
 seed: 18439
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-source: library
+# est 3:23
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: Counting the boxes in the back of the store
-lyrics: twelve hundred widgets and a thousand more
-lyrics: I tick every number on a clipboard sheet
-lyrics: and I whistle a tune with no repeat
+bars: 16
+lyrics: Friday at five at the Charlestown yard
+lyrics: They hand me the envelope, thin as a card
+lyrics: I don't lift the flap and I don't stop for a drink
+lyrics: I walk it home whole and I try not to think
+lyrics: You dry off your hands and you sit yourself down
+lyrics: You wet your thumb and you turn them around
+lyrics: I stand by the stove with my cap in my fist
+lyrics: Nothing in church ever felt like this
 [section chorus]
 bars: 8
-lyrics: I'm the inventory man, I count what's left
-lyrics: the missing, the damaged, the signed-for, the theft
-lyrics: nine, ten, eleven, and I lose my place
-lyrics: I'm the inventory man, with a tired face
+lyrics: Take the tithe, the whole of the tithe
+lyrics: Count it out slow while I'm standing by
+lyrics: Nothing held back for a beer or a bet
+lyrics: Take it and tell me I'm worthy yet
 [section verse2]
-bars: 8
-lyrics: Shelf thirty-one has a ghost in the tin
-lyrics: a broken-down bicycle bell and a pin
-lyrics: I count it, I log it, I seal it up neat
-lyrics: and the numbers go home on my feet
-[section solo]
 bars: 16
+lyrics: Since August the yard has been letting men go
+lyrics: I went in September, and I don't let you know
+lyrics: I leave with my lunch at a quarter to six
+lyrics: I sit by the water and count the bricks
+lyrics: I sold my old man's watch on Washington Street
+lyrics: I sold the car and said I like using my feet
+lyrics: The envelope's brown and it weighs the same
+lyrics: God of my kitchen, don't ask how it came
+[section solo]
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Somebody's got to know what we've got
-lyrics: somebody's got to count it, like it or not
-lyrics: and at the end of the night when the tally is done
-lyrics: I add up myself, and I'm one
+lyrics: Last night you counted and counted again
+lyrics: You looked at my wrist where the watch had been
+lyrics: You folded the flap and you put it away
+lyrics: "Same time next Friday," is all that you say
 [section outro]
 bars: 8

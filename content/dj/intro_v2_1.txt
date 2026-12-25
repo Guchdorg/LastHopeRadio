@@ -543,8 +543,9 @@ Tape Loop Heart, eighty-three.
 
 @intro_s0105_02
 #: category=intro for_song=s0105_lamp_room_radio
-A radio, a thermos, a book, a lamp room on a hill. Lazlo Kerr, nineteen eighty-six.
-Lamp Room Radio. I recognize the setup.
+Forty Nights, by Lazlo Kerr, nineteen eighty-six.
+I once gave up crackers for a week.
+I can't imagine what he's going through.
 
 @intro_s0106_02
 #: category=intro for_song=s0106_bus_stop_on_bardstown_road
@@ -1136,8 +1137,9 @@ Punch Card Sunday. Enjoy the bleeps.
 
 @intro_s0222_02
 #: category=intro for_song=s0222_inventory_man
-Nine, ten, eleven, and I lose my place. Lazlo Kerr counts widgets in the back of the store.
-Inventory Man, eighty-seven. My own count is cans of peaches. Twenty-six.
+The Tithe, from nineteen eighty-seven.
+Lazlo Kerr sells his watch and keeps quiet.
+I counted my peaches again. Out of sympathy.
 
 @intro_s0223_02
 #: category=intro for_song=s0223_coat_check_confessions

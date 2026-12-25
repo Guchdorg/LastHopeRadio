@@ -1,50 +1,53 @@
-# rain falls on chrome boulevard: batch AB
+# bed eleven: 2026-12-25 fourth round rewrite
 id: s1017_rain_falls_on_chrome_boulevard
-title: Rain Falls on Chrome Boulevard
+title: Bed Eleven
 artist: a199_cold_fountain
 year: 1984
 genre: new_wave
-mood: melancholy, wry
-energy: 3
+mood: melancholy, tender
+energy: 2
 tod: night
-weather: rain
-season: fall
+weather: any
+season: winter
 phase: any
-themes: rain, night
+themes: love, loss, night
 vocal: group
-bpm: 118
-style: moody new wave, chorus guitar, driving synth bass, tight drum machine, deadpan male vocal, moody new wave, chorus guitar, driving synth bass, tight drum machine, deadpan male vocal, 1980s
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:58
 source: library
+bpm: 76
+style: slow dark 1984 post-punk, minor key, deep pulsing synth bass, sparse drum machine, cold church pads, chorused guitar, low haunted male vocal, hushed hospital night
 seed: 82441
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:57
 
 [section intro]
 bars: 4
 [section verse]
 bars: 8
-lyrics: Wet pavement, red and blue
-lyrics: Taillights stretch in a line
-lyrics: Phone booth glowing like a lantern
-lyrics: Nobody's picking up
+lyrics: The nurse has a watch that she wears upside down
+lyrics: She says it's past nine and the last bus is downtown
+lyrics: I tell her I'm going, I put on my hat
+lyrics: I stand in the stairwell, my back to the slat
+lyrics: I wait for the shift and the lights to go low
+lyrics: I come back in my socks so the floor doesn't know
 [section chorus]
 bars: 8
-lyrics: Rain falls on Chrome Boulevard
-lyrics: Neon drips like candle wax
-lyrics: Rain falls on Chrome Boulevard
-lyrics: And I'm not coming back
-[section verse2 < verse]
-lyrics: A busker packs his saxophone
-lyrics: A bus sighs at the stop
-lyrics: I check my coat for change and keys
-lyrics: There's nothing in the pocket
-[section solo]
-bars: 32
+lyrics: Don't make me go, don't make me go
+lyrics: I'll sit by the wall and I'll breathe very low
+lyrics: Take my belt, take my shoes, take the coat that I wore
+lyrics: I'll sleep on my feet by bed eleven's door
+[section verse2]
+bars: 8
+lyrics: The green line goes climbing, it falls and it climbs
+lyrics: I've learned it by heart, I have counted the times
+lyrics: Your hand has a needle, it's taped and it's thin
+lyrics: I hold the two fingers that nothing goes in
+lyrics: You wake around two and you ask, did I eat
+lyrics: I tell you a dinner with three kinds of meat
 [section bridge]
 bars: 8
-lyrics: The city never sleeps, they say
-lyrics: But tonight it holds its breath
-lyrics: I'll walk until the morning comes
-lyrics: And the rain forgets
+lyrics: Then you said, "Frankie, get in, it's all right"
+lyrics: I fit on the edge by the rail and the light
+lyrics: The nurse stood a long time, I heard her shoes squeak
+lyrics: She drew round the curtain and she didn't speak
 [section outro]
 bars: 4

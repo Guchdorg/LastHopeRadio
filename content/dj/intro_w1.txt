@@ -661,8 +661,9 @@ The rain's coming, so get a move on. I'd help if I could lift a bale.
 
 @intro_s0222_w1_01
 #: category=intro for_song=s0222_inventory_man tod=night
-Lazlo Kerr, with Inventory Man.
-I counted the carts in the library the other night. Twice. Cheerful stuff.
+Lazlo Kerr, with The Tithe.
+He brings home his pay envelope every Friday.
+Where it comes from is the hard part.
 
 @intro_s0224_w1_01
 #: category=intro for_song=s0224_tuning_the_upright

@@ -1,44 +1,59 @@
-# break room hum: batch B04
+# keep watching: 2026-12-25 fourth round rewrite
 id: s1261_break_room_hum
-title: Break Room Hum
+title: Keep Watching
 artist: a199_cold_fountain
 year: 1983
 genre: new_wave
-mood: tense, wry
-energy: 3
+mood: tense, melancholy
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: work, night
+themes: night, love
 vocal: group
 source: library
 bpm: 128
-style: moody new wave, chorus guitar, driving synth bass, tight drum machine, deadpan male vocal, cold 1983 production
+style: urgent 1983 dark post-punk, minor key, relentless synth bass, tight stark drum machine, sharp chorused guitar, cold synth stabs, low icy male vocal, voyeuristic chant
 seed: 43154
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:08
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:45
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: Break room's got a humming light
-lyrics: Vending machine glows green at night
-lyrics: Clipboard, timecard, empty chair
-lyrics: Somebody left a coat in there
+bars: 16
+lyrics: Third floor back, across the shaft
+lyrics: You think I don't know, that's the laugh
+lyrics: Your lamp goes out at half past eight
+lyrics: You drag your chair, you sit, you wait
+lyrics: So I shave again and I knot a tie
+lyrics: I set two glasses, I pour the rye
+lyrics: I talk to a chair that you can't quite see
+lyrics: You think there's a woman in love with me
 [section chorus]
-bars: 12
-lyrics: Break room hum, break room hum
-lyrics: Everyone's here and no one's come
-lyrics: Break room hum, break room hum
-lyrics: Counting the tiles till the morning comes
-[section verse2 < verse]
-lyrics: Floor's been waxed to a perfect shine
-lyrics: I walk the hall in a straight, straight line
-lyrics: Clock on the wall says three, then three
-lyrics: No one here is watching me
+bars: 8
+lyrics: Keep watching, keep watching
+lyrics: Don't you go to bed
+lyrics: Keep watching, keep watching
+lyrics: I'm alive till you turn your head
+[section verse2]
+bars: 16
+lyrics: I laugh at things that were never said
+lyrics: I kiss my wrist, I turn down the bed
+lyrics: I waltz with my arm round a waist of air
+lyrics: I blush at a woman who isn't there
+lyrics: I've seen your glasses catch the street
+lyrics: I've seen you lean and forget to eat
+lyrics: You sit in your robe with a bowl on your knee
+lyrics: You've nothing else either. You've only got me.
 [section solo]
-bars: 32
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Friday your window was black as tar
+lyrics: I did it all, I played the part
+lyrics: Then halfway through I sat on the floor
+lyrics: I couldn't think who it was for
 [section outro]
 bars: 8

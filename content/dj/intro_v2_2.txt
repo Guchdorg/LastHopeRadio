@@ -1516,9 +1516,9 @@ Two years of band. Good ones.
 
 @intro_s0595_02
 #: category=intro for_song=s0595_heat_lightning_over_the_lot
-A red sign buzzing over cracked white lines, and lightning with no sound.
-Lazlo Kerr, nineteen eighty-six, Heat Lightning Over the Lot.
-He sounds like he lives in a lighthouse and reads science fiction.
+Say I Tried, nineteen eighty-six.
+Lazlo Kerr counts to ten in this one.
+I won't count along. I don't think you should either.
 
 @intro_s0596_02
 #: category=intro for_song=s0596_moonlight_on_the_motel_pool
@@ -2032,9 +2032,9 @@ Try saying her name. It's my favorite thing to read aloud.
 
 @intro_s0681_02
 #: category=intro for_song=s0681_concrete_aquarium
-Platform lights are green on the wet cement, and faces slide by in the windows.
-Lazlo Kerr, nineteen eighty-five, Concrete Aquarium.
-He lives in a lighthouse and reads science fiction. I'm sure of it.
+This is Jealous of God, by Lazlo Kerr.
+She goes to chapel. He follows her there.
+He does not take it well.
 
 @intro_s0682_02
 #: category=intro for_song=s0682_overtime_parade

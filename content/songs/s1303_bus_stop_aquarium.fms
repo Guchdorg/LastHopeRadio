@@ -1,50 +1,59 @@
-# bus stop aquarium: batch B05
+# i salt your street: 2026-12-25 fourth round rewrite
 id: s1303_bus_stop_aquarium
-title: Bus Stop Aquarium
+title: I Salt Your Street
 artist: a199_cold_fountain
 year: 1983
 genre: new_wave
-mood: melancholy, wry
+mood: melancholy, tense
 energy: 3
 tod: night
-weather: rain
-season: any
+weather: any
+season: winter
 phase: any
-themes: night, rain, small_town
+themes: work, love, night
 vocal: group
 source: library
-bpm: 120
-style: moody new wave, chorus guitar, driving synth bass, tight drum machine, deadpan male vocal, early 80s, cold and catchy
+bpm: 100
+style: brooding 1983 synth post-punk, minor key, grinding sequenced synth bass, heavy metallic percussion, drum machine, chorused guitar, low weary male vocal, frozen and obsessive
 seed: 71269
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
-# est 2:56
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:31
 
-[section verse]
+[section intro]
 bars: 8
-lyrics: Plexiglass is dripping
-lyrics: Streetlight makes it green
-lyrics: Waiting for the number nine
-lyrics: Lonelier than I've been
+[section verse]
+bars: 16
+lyrics: I drive for the city from midnight to eight
+lyrics: A ton of rock salt and a blade like a gate
+lyrics: The route they assigned me goes round by the mill
+lyrics: It never went near you, by luck or by will
+lyrics: I traded Kowalski two weekends for yours
+lyrics: I know every drain and the light on your floors
+lyrics: I come every hour, I come with my load
+lyrics: You've got the one perfectly blackened road
 [section chorus]
 bars: 8
-lyrics: Bus stop aquarium
-lyrics: Bubbles on the glass
-lyrics: Bus stop aquarium
-lyrics: Watching the world pass
-[section verse2 < verse]
-lyrics: Headlights swim like jellyfish
-lyrics: Umbrellas drift like rays
-lyrics: I stand here in the tank and breathe
-lyrics: For many, many days
+lyrics: I salt your street, I salt your street
+lyrics: Down to the blacktop, clean and neat
+lyrics: You won't fall, you won't slip on your feet
+lyrics: I can't come in, so I salt your street
+[section verse2]
+bars: 16
+lyrics: At a quarter to two there's a Ford by your curb
+lyrics: It's no one I know, and I'm not to disturb
+lyrics: Your shade is pulled down and it's yellow inside
+lyrics: I lift up my blade so I don't nick his side
+lyrics: At five he is spinning, he's stuck in a rut
+lyrics: He waves to my truck with his overcoat shut
+lyrics: And I get down and push him until he is gone
+lyrics: He says, "You're a saint," and he honks, and drives on
+[section solo]
+bars: 8
 [section bridge]
 bars: 8
-lyrics: The number nine is late
-lyrics: The number nine is late
-lyrics: I count the drops until it comes
-lyrics: And then I count the stops
-[section intro]
-bars: 4
-[section solo]
-bars: 24
+lyrics: The paper says thaw by the end of the week
+lyrics: And I'll be a man with no reason to speak
+lyrics: No call to come by when there's no snow or ice
+lyrics: I'm praying for sleet and I've prayed for it twice
 [section outro]
-bars: 4
+bars: 8

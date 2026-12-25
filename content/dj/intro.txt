@@ -271,10 +271,9 @@ Neither do I.
 
 @intro_s0105_01
 #: category=intro for_song=s0105_lamp_room_radio
-Lazlo Kerr sounds like he lives in a lighthouse.
-Reading science fiction.
-Lamp Room Radio.
-Sounds like my life.
+Lazlo Kerr gave something up for Lent.
+He may have aimed too high.
+This is Forty Nights.
 
 @intro_s0109_01
 #: category=intro for_song=s0109_salt_and_cornbread days=3-

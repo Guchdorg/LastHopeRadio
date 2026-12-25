@@ -1,46 +1,59 @@
+# what did i say: 2026-12-25 fourth round rewrite
 id: s0720_the_room_they_kept_the_same
-title: The Room They Kept the Same
+title: What Did I Say
 artist: a129_lazlo_kerr
 year: 1986
 genre: new_wave
-mood: melancholy, tender
+mood: tense, wry
 energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: home, memory
+themes: love, night, home
 vocal: m
-bpm: 104
-style: dark new wave, deep synth bass, tight drums, chorused guitar, brooding deep male vocal, mid 80s production, cold but yearning
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:55
 source: library
+bpm: 112
+style: nervous 1986 dark synth pop, minor key, ticking sequencer bass, dry drum machine, icy pads, chorused guitar, low anxious male vocal, clipped and guilty
 seed: 80896
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:09
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: The bedspread's the one I hated at ten
-lyrics: my trophy's on the shelf, a little dusty
-lyrics: the desk lamp still flickers now and then
-lyrics: the closet smells of cedar, warm and musty
+bars: 16
+lyrics: I wake up at six and you're already dressed
+lyrics: You're cutting the bread and you haven't had rest
+lyrics: You butter it slowly right out to the crust
+lyrics: You're kind in a way that I don't like to trust
+lyrics: You ask did I dream and I say I did not
+lyrics: You say, "Well, that's funny," and lift up the pot
+lyrics: I married you Catholic, in sickness and health
+lyrics: Nobody warned me I'd tell on myself
 [section chorus]
-bars: 12
-lyrics: They kept the room the same
-lyrics: in case I ever came back through the door
-lyrics: they kept the room the same
-lyrics: I never knew they wanted me home more
-[section verse2 < verse]
-lyrics: Mother cracked the window the way I like it
-lyrics: Father's got a tape from my school play
-lyrics: they stand in the hall, hands in their pockets
-lyrics: trying not to say what they want to say
+bars: 8
+lyrics: What did I say, what did I say
+lyrics: Lying beside you, what did I give away
+lyrics: Was it a number, a street, or a name
+lyrics: What did I say, why do you look that way
+[section verse2]
+bars: 16
+lyrics: I've tried the armchair, I've tried it with gin
+lyrics: I've tied a wool scarf from my skull to my chin
+lyrics: There's a woman in claims down on Devonshire Street
+lyrics: I've never done more than to watch her eat
+lyrics: I've never so much as walked her to the train
+lyrics: But a man when he's sleeping will say any name
+lyrics: I drink coffee black till the window turns gray
+lyrics: You pat the white pillow and ask me to stay
+[section solo]
+bars: 8
 [section bridge]
 bars: 8
-lyrics: You think they've let you go
-lyrics: but they leave the porch light low
+lyrics: Tonight you said, "Darling, there's nothing to fear
+lyrics: You only said one thing, I'm keeping it here"
+lyrics: You tapped on your breastbone, you turned out the light
+lyrics: You slept like a stone and I sat up all night
 [section outro]
 bars: 8
-

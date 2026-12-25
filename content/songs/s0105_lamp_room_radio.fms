@@ -1,51 +1,59 @@
-# lamp room radio: batch C song
+# forty nights: 2026-12-25 fourth round rewrite
 id: s0105_lamp_room_radio
-title: Lamp Room Radio
+title: Forty Nights
 artist: a129_lazlo_kerr
 year: 1986
 genre: new_wave
-mood: tense, tender
-energy: 2
+mood: tense, wry
+energy: 3
 tod: night
-weather: storm, fog
+weather: any
 season: any
 phase: any
-themes: night, nature, memory
+themes: faith, love, night
 vocal: m
 source: library
-bpm: 96
-style: dark new wave, deep brooding synth bass, tight slow drums, chorused guitar, dramatic baritone vocal, 1986 production, windswept and lonely
+bpm: 92
+style: dark 1986 synth new wave, minor key, slow sequenced bass, stark drum machine, church organ pad, deep strained male baritone, sensual and penitent
 seed: 10501
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:00
+# est 2:47
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
 bars: 8
-lyrics: The lamp room hums on the top of the hill
-lyrics: the lens turns slow and gray
-lyrics: I've got a radio, a thermos, a book
-lyrics: and a thousand miles of bay
+lyrics: I swore it Wednesday with the ash still wet
+lyrics: I'd give up the one thing I can't forget
+lyrics: Not beer, not tobacco, that's Lent for a child
+lyrics: I gave up my wife for a holy while
+lyrics: You didn't argue, you folded a sheet
+lyrics: And moved down the hall on your long bare feet
+lyrics: You said, "If it's something your Father requires"
+lyrics: And you smiled like a woman who's good with fires
 [section chorus]
 bars: 8
-lyrics: Lamp room radio, talk to me
-lyrics: I'm up here by myself
-lyrics: lamp room radio, over the sea
-lyrics: turn me into someone else
+lyrics: Forty nights, forty nights
+lyrics: Your door is open and you've left on the light
+lyrics: Lord, I was proud when I made you that vow
+lyrics: Look at me, look at me, look at me now
 [section verse2]
 bars: 8
-lyrics: A ship goes by with its windows lit
-lyrics: a stranger on the deck
-lyrics: I wave and nobody waves back
-lyrics: and I take it as a check
+lyrics: By the third week I was reading of Job
+lyrics: I took the cold showers, I bought a wool robe
+lyrics: You take a long bath and you sing him a hymn
+lyrics: The slow one, the low one, with steam rolling in
+lyrics: You pass me the salt and you don't let it go
+lyrics: You ask me at breakfast why I'm chewing so slow
+lyrics: I say I am nearer to God than before
+lyrics: But he's not who I hear through the bathroom door
 [section solo]
 bars: 8
 [section bridge]
 bars: 8
-lyrics: Somebody out there turns a dial
-lyrics: and finds me in the night
-lyrics: and for a minute I'm not alone
-lyrics: in this circle of light
+lyrics: Night thirty-nine, I'm awake in a chair
+lyrics: You in my shirt and the damp in your hair
+lyrics: "One more," you tell me. "You gave him your word."
+lyrics: That is the cruelest sermon I've heard
 [section outro]
-bars: 8
+bars: 4

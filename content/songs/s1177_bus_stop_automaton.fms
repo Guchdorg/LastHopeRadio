@@ -1,44 +1,59 @@
-# bus stop automaton: batch B02
+# listen longer: 2026-12-25 fourth round rewrite
 id: s1177_bus_stop_automaton
-title: Bus Stop Automaton
+title: Listen Longer
 artist: a199_cold_fountain
 year: 1983
 genre: new_wave
 mood: melancholy, wry
 energy: 3
 tod: morning
-weather: fog
+weather: any
 season: winter
 phase: any
-themes: work, road, humor
+themes: humor, love
 vocal: group
 source: library
-bpm: 118
-style: moody new wave, chorus guitar, driving synth bass, tight drum machine, deadpan male vocal, early 1980s, cold and mechanical
+bpm: 116
+style: cold 1983 electronic post-punk, minor key, relentless sequenced synth bass, clanking sampled percussion, chorused guitar, low deadpan male vocal, hypnotic and needy
 seed: 96239
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:50
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Standing in the same grey spot
-lyrics: Heater in my coat
-lyrics: Brain is on a timer now
-lyrics: Coffee's in my throat
+[section verse]
+bars: 16
+lyrics: I told him on Monday my chest was tight
+lyrics: I told him on Friday I don't sleep at night
+lyrics: I pay him in cash, I'm a regular man
+lyrics: He warms up the metal in the palm of his hand
+lyrics: "Open your shirt now and lean for me, please"
+lyrics: Two of his fingers tap down by degrees
+lyrics: I shut both my eyes and I hold very still
+lyrics: Nobody's touched me since Carol, or will
 [section chorus]
 bars: 8
-lyrics: I'm a bus stop automaton
-lyrics: Waiting for a bus
-lyrics: I'm a bus stop automaton
-lyrics: It's a pity that it's us
-[section verse2 < verse]
-lyrics: Wheels hiss and doors blink open
-lyrics: Nobody looks at me
-lyrics: Same face on the window glass
-lyrics: Just an echo of me
+lyrics: Listen longer, listen longer
+lyrics: Say it's a bad one, say it's getting stronger
+lyrics: Hand on my back while you count up to nine
+lyrics: Listen longer, I've got the time
+[section verse2]
+bars: 16
+lyrics: He's looked in my throat and he's looked in my ear
+lyrics: He says, "Mister Novak, there's nothing in here"
+lyrics: I've taken up limping, I've worked on a cough
+lyrics: I study up symptoms on nights that I'm off
+lyrics: He writes on his paper, his fingers are cold
+lyrics: I'd pay him double to just let them hold
+lyrics: He gave me a card for a talker on Broad
+lyrics: I don't need a talker, I need to be thawed
 [section solo]
-bars: 36
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Last week there's a new one, a woman, gray bun
+lyrics: She listened as if she had only begun
+lyrics: She put down the thing and she looked at me long
+lyrics: Said, "You're only lonely," and left her hand on
 [section outro]
-bars: 4
+bars: 8

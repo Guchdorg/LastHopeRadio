@@ -1816,21 +1816,25 @@
   "fix": "Keep to tape-machine images, such as splices, hiss and a stretched reel, and let the loop say something that cannot stop."
  },
  "s0105_lamp_room_radio": {
-  "total": 3.7,
+  "total": 3.95,
+  "best": "And you smiled like a woman who's good with fires",
+  "worst": "I gave up my wife for a holy while",
+  "note": "A Lenten vow she turns into a siege is witty, sensual and escalates cleanly, though the chorus is softer than the verses.",
+  "fix": "Put the forfeit or the vow into the chorus's last line in place of 'Look at me'.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "and a thousand miles of bay",
-  "worst": "and I take it as a check",
-  "note": "A lonely lighthouse keeper reaching out by radio is a coherent, well-drawn scene tailored to Kerr, spoiled mainly by the 'check' rhyme.",
-  "fix": "Replace 'and I take it as a check' with what the unanswered wave does to him."
+  "ratings": [
+   3.9,
+   4.0
+  ]
  },
  "s0106_bus_stop_on_bardstown_road": {
   "total": 3.2,
@@ -3699,21 +3703,25 @@
   "fix": "Rewrite 'and it's thick' and make the bent-card wish the turn, showing what the machine does when it jams."
  },
  "s0222_inventory_man": {
-  "total": 3.2,
+  "total": 4.05,
+  "best": "You looked at my wrist where the watch had been",
+  "worst": "I went in September, and I don't let you know",
+  "note": "A laid-off man buying his worth with a faked pay envelope is rich and well turned, but the chorus is solemn more than catchy and the cash envelope feels older than 1987.",
+  "fix": "Fix the tense slip in verse two and clip the chorus to a shorter chant.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 4,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 3.5,
+   "artist": 4.0,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "I add up myself, and I'm one",
-  "worst": "and the numbers go home on my feet",
-  "note": "A neat idea with a good bridge payoff, but the verses are whimsical where Kerr's kind of record would be icy and strange.",
-  "fix": "Make verse two colder and more menacing: something on the shelf that should not be counted, or a count that comes out one too many."
+  "ratings": [
+   3.9,
+   4.2
+  ]
  },
  "s0223_coat_check_confessions": {
   "total": 3.8,
@@ -9841,21 +9849,25 @@
   ]
  },
  "s0595_heat_lightning_over_the_lot": {
-  "total": 3.4,
+  "total": 4.1,
+  "best": "I stood there and counted, I counted to ten",
+  "worst": "I thought of you crying one Saturday night",
+  "note": "A man who delayed the life ring and begs to be absolved without telling is dark, controlled and gripping.",
+  "fix": "Make the Saturday night line say what the drowned man did to her.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 5.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Cart left rolling by the closing store",
-  "worst": "Anything but the rumble and the shore",
-  "note": "A moody, well-pictured parking lot, though the missed meeting stays vague and the rumble contradicts silent lightning.",
-  "fix": "Fix the rumble line and give one hard fact about who was supposed to come."
+  "ratings": [
+   4.1,
+   4.1
+  ]
  },
  "s0596_moonlight_on_the_motel_pool": {
   "total": 3.6,
@@ -11133,21 +11145,25 @@
   "fix": "Sharpen the irony by having the noise be the only company she cannot switch off."
  },
  "s0681_concrete_aquarium": {
-  "total": 3.6,
+  "total": 4.6,
+  "best": "Open your eyes, I am jealous of God",
+  "worst": "I'd fight any man who is walking the sod",
+  "note": "Desire against faith in a blunt, huge title line that a dark baritone could own; only the rhyme-driven 'sod' line lets it down.",
+  "fix": "Rewrite the third chorus line so it does not lean on 'walking the sod'.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 5.0,
+   "genre": 5.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 5.0
   },
-  "best": "A bus pulls in like a whale in the deep",
-  "worst": "A soldier with a duffel and a line to demand",
-  "note": "The station-as-fish-tank conceit is strong and suits a dramatic baritone, but nothing happens and some lines are filler.",
-  "fix": "Put the singer behind the glass with one face he watches, and cut the demand line."
+  "ratings": [
+   4.7,
+   4.5
+  ]
  },
  "s0682_overtime_parade": {
   "total": 3.85,
@@ -11772,21 +11788,25 @@
   "fix": "Cut the sentimental asides and let the machine take over, cold and counting, in the bridge."
  },
  "s0720_the_room_they_kept_the_same": {
-  "total": 3.1,
+  "total": 4.2,
+  "best": "You only said one thing, I'm keeping it here",
+  "worst": "Nobody warned me I'd tell on myself",
+  "note": "Sleep-talk paranoia makes a taut guilty song, with her kindness working as the threat, though the title is a flat question.",
+  "fix": "Cut the scarf-round-the-jaw lines or make them less comic so the dread does not slacken.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 2
+   "title": 3.5,
+   "genre": 5.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "The bedspread's the one I hated at ten",
-  "worst": "I never knew they wanted me home more",
-  "note": "Honest, specific and touching, but plain domestic folk-pop with little of the cool distance or odd angle of dark new wave, and a clumsy last chorus line.",
-  "fix": "Make the preserved room eerie, like a museum exhibit of himself, and recast the 'home more' line."
+  "ratings": [
+   4.3,
+   4.1
+  ]
  },
  "s0721_eleven_kids_and_one_banjo": {
   "total": 3.8,
@@ -16912,21 +16932,25 @@
   "fix": "Give the chorus a second couplet that changes on the last pass, when she finally takes the wrench down."
  },
  "s1017_rain_falls_on_chrome_boulevard": {
-  "total": 3.1,
+  "total": 3.55,
+  "best": "I come back in my socks so the floor doesn't know",
+  "worst": "(rewritten since)",
+  "note": "A tender, exact hospital night, but it is a soft ballad more than dark new wave and the chorus payoff is muddy.",
+  "fix": "Rewrite the last chorus line so it says plainly that home is where she is.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 3.0,
+   "genre": 3.0,
+   "era": 4.0,
+   "artist": 3.5,
+   "idea": 4.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 3.0
   },
-  "best": "Phone booth glowing like a lantern",
-  "worst": "And the rain forgets",
-  "note": "Nicely lit city-night pictures, but they are the standard neon-and-rain kit and the deadpan narrator never turns odd or ironic.",
-  "fix": "Say who did not pick up the phone, in one flat strange detail, so the leaving has a reason."
+  "ratings": [
+   3.6,
+   3.5
+  ]
  },
  "s1018_twenty_four_hour_diner_clock": {
   "total": 3.3,
@@ -18963,21 +18987,25 @@
   "fix": "Rewrite the bridge so the singer uses the fork to start the hymn at Grandpa's funeral."
  },
  "s1135_transfer_at_fifth_and_nowhere": {
-  "total": 3.7,
+  "total": 3.9,
+  "best": "And I stood there and waited. I'm still standing there.",
+  "worst": "She asks for her Ellen, she waits for the mail",
+  "note": "A devastating situation with exact detail and a real turn, but it is closer to a narrative ballad than a Cold Fountain post-punk single, and the chorus is gentle rather than gripping.",
+  "fix": "Trim the letter news into shorter, colder lines and make the chorus clip harder on the title phrase.",
   "scores": {
-   "title": 5,
-   "genre": 4,
-   "era": 4,
-   "artist": 5,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.5,
+   "genre": 3.0,
+   "era": 4.0,
+   "artist": 3.5,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "Ticket's soft from the folding it takes",
-  "worst": "Transfer in my pocket, hands in my gums",
-  "note": "A very apt new wave title and deadpan mood, hurt by a ridiculous filler rhyme and images that stay generic.",
-  "fix": "Replace 'hands in my gums' with a cold concrete object from the bus shelter."
+  "ratings": [
+   4.1,
+   3.7
+  ]
  },
  "s1136_digital_watch_panic": {
   "total": 3.5,
@@ -19643,20 +19671,24 @@
  },
  "s1177_bus_stop_automaton": {
   "total": 3.7,
+  "best": "Nobody's touched me since Carol, or will",
+  "worst": "(rewritten since)",
+  "note": "The stethoscope as the only touch he gets is a fine idea, but the jokes lean cozy and take the chill off it.",
+  "fix": "Cut the horse joke and let the need turn uglier in verse two.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 4
+   "title": 3.5,
+   "genre": 3.0,
+   "era": 4.0,
+   "artist": 3.0,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "It's a pity that it's us",
-  "worst": "Coffee's in my throat",
-  "note": "A cool, clipped commuter-as-machine hook with a nice turn to 'us', though verse 1 is thin and verse 2 rhymes 'me' with 'me'.",
-  "fix": "Fix the me/me rhyme with a concrete machine image such as a transfer slip or a punch of the fare box."
+  "ratings": [
+   3.7,
+   3.7
+  ]
  },
  "s1178_four_cups_before_noon": {
   "total": 3.8,
@@ -21012,21 +21044,25 @@
   "fix": "Trade one stock image for something only this family would have by the door."
  },
  "s1261_break_room_hum": {
-  "total": 3.8,
+  "total": 4.5,
+  "best": "You've nothing else either. You've only got me.",
+  "worst": "You think I don't know, that's the laugh",
+  "note": "A lonely man staging a love affair for the watcher across the shaft makes surveillance into need, with a taut chant to match.",
+  "fix": "Sharpen the opening couplet so the watcher is caught in one concrete act.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 4,
-   "hook": 3
+   "title": 4.0,
+   "genre": 5.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 5.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.5
   },
-  "best": "Clock on the wall says three, then three",
-  "worst": "Somebody left a coat in there",
-  "note": "A cool, deadpan night-shift picture that suits the band and the genre closely.",
-  "fix": "Push the second verse toward a stranger machine image and let the chorus change once."
+  "ratings": [
+   4.3,
+   4.7
+  ]
  },
  "s1262_photocopy_valentine": {
   "total": 4.3,
@@ -21687,21 +21723,25 @@
   ]
  },
  "s1303_bus_stop_aquarium": {
-  "total": 3.8,
+  "total": 4.1,
+  "best": "I can't come in, so I salt your street",
+  "worst": "Down to the blacktop, clean and neat",
+  "note": "A plow driver's devotion is a fine, fully worked idea, but it reads as a warm story song more than cold post-punk, and the chorus goes cute on 'clean and neat'.",
+  "fix": "Replace 'clean and neat' with something that lets the obsession show, and cut a little of the friendliness from verse two.",
   "scores": {
-   "title": 5,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 4,
-   "hook": 3
+   "title": 4.5,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 3.5,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Headlights swim like jellyfish",
-  "worst": "For many, many days",
-  "note": "The bus shelter as a fish tank is a fine new wave conceit carried through in cool images, weakened by one childish filler line.",
-  "fix": "Replace 'For many, many days' with a flat deadpan image, such as something tapping on the glass."
+  "ratings": [
+   4.3,
+   3.9
+  ]
  },
  "s1304_call_me_after_the_late_show": {
   "total": 3.15,
@@ -27249,21 +27289,25 @@
   "fix": "Fix the 'reel' and 'Mars' lines so the arithmetic jokes land as cleanly as the chorus."
  },
  "s1635_streetlamp_semaphore": {
-  "total": 3.8,
+  "total": 4.3,
+  "best": "You'd held out longer, ninety-three",
+  "worst": "Then from a drawer you showed me, too",
+  "note": "The sobriety meeting turned on a lover as the habit is sharp, and the bridge revealing her own button is a real turn.",
+  "fix": "Rewrite the first bridge line so it lands without the filler 'too'.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 4,
-   "hook": 3
+   "title": 4.0,
+   "genre": 5.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Three short and then a pause",
-  "worst": "Without knowing the cause",
-  "note": "Cool, coherent signal imagery with the right detached unease for moody new wave.",
-  "fix": "Let the final verse have the signal stop, or answer with something unexpected."
+  "ratings": [
+   4.3,
+   4.3
+  ]
  },
  "s1636_biscuits_and_second_chances": {
   "total": 4.1,
@@ -27890,21 +27934,25 @@
   "fix": "Put the doorman or the stranger behind the glass into the chorus in place of 'Hold me in the rain' and 'Waiting is my game'."
  },
  "s1676_lobby_guppy": {
-  "total": 3.6,
+  "total": 3.95,
+  "best": "You throw the gravy boat at me",
+  "worst": "I say, no, you, you take it, there",
+  "note": "Politeness as cold war is well observed and aptly airless, though the chorus is more flat than catchy.",
+  "fix": "Give the chorus one line that shows the strain cracking through the manners.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "Every face a silver fish",
-  "worst": "The river starts to flow",
-  "note": "The guppy-and-commuters conceit is properly odd and cool, but the bridge drifts off into vague fog.",
-  "fix": "Keep the bridge inside the lobby, with the guppy seen after closing or tapping back at the glass."
+  "ratings": [
+   3.8,
+   4.1
+  ]
  },
  "s1677_barefoot_on_the_linoleum": {
   "total": 3.0,
@@ -28569,21 +28617,25 @@
   "fix": "Cut 'in the groove' and end the chorus on something colder about riding without arriving."
  },
  "s1717_static_in_the_streetlamp": {
-  "total": 3.5,
+  "total": 3.85,
+  "best": "It smells of my radiator, rain and your hair",
+  "worst": "(rewritten since)",
+  "note": "The secret lover at the funeral is sharply seen, but the chorus is long and soft and the title only labels the seat.",
+  "fix": "Shorten the chorus to two hard lines built around 'I'm the man from the office'.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 3.5,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "Static in the streetlamp, buzz and flicker",
-  "worst": "Empty sidewalk, windows quicker",
-  "note": "A good title image and fitting chill, but it states fear and coldness outright with no irony or odd angle.",
-  "fix": "Remove 'I'm afraid' and let the lamp seem to be transmitting something specific to him."
+  "ratings": [
+   3.9,
+   3.8
+  ]
  },
  "s1718_kitchen_radio_slow_dance": {
   "total": 3.2,

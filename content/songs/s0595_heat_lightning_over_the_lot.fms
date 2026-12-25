@@ -1,49 +1,53 @@
-# heat lightning over the lot: batch R
+# say i tried: 2026-12-25 fourth round rewrite
 id: s0595_heat_lightning_over_the_lot
-title: Heat Lightning Over the Lot
+title: Say I Tried
 artist: a129_lazlo_kerr
 year: 1986
 genre: new_wave
 mood: tense, melancholy
-energy: 3
+energy: 2
 tod: night
-weather: hot
-season: summer
+weather: any
+season: any
 phase: any
-themes: night, loss, memory
+themes: loss, love, night
 vocal: m
-bpm: 104
-seed: 58314
 source: library
-style: dark new wave, deep synth bass, tight drums, chorused guitar, dramatic baritone vocal, mid 1980s, moody and cinematic
+bpm: 80
+style: slow dark 1986 synth ballad, minor key, low drone synth bass, stark echoing drum machine, cold church pads, chorused guitar, hushed guilty male baritone
+seed: 58314
 form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:05
+# est 2:48
 
 [section intro]
 bars: 4
 [section verse]
 bars: 8
-lyrics: Empty parking lot at the edge of town
-lyrics: Heat lightning flickers with no sound
-lyrics: Cart left rolling by the closing store
-lyrics: One last car and a closing door
+lyrics: He went off the stern at a quarter past three
+lyrics: The water was March and he looked up at me
+lyrics: I had the ring in my hands, it was light
+lyrics: I thought of you crying one Saturday night
+lyrics: I stood there and counted, I counted to ten
+lyrics: I hollered for help and I threw it then
 [section chorus]
-bars: 12
-lyrics: Heat lightning, heat lightning
-lyrics: Flash and fade away
-lyrics: Heat lightning, heat lightning
-lyrics: Too far to ask it to stay
+bars: 8
+lyrics: Say that I tried, say that I tried
+lyrics: Take my head in your lap and say that I tried
+lyrics: You weren't on the deck, and you don't have to know
+lyrics: Say it, say it, and don't let me go
 [section verse2]
 bars: 8
-lyrics: The sign buzzes red over cracked white lines
-lyrics: Somebody's whistling a tune from before
-lyrics: You said we would meet here but I never find
-lyrics: Anything but the rumble and the shore
+lyrics: You wear the black dress and you pour me a rye
+lyrics: You call me a good man with salt in your eye
+lyrics: You've moved his big boots from the mat by the door
+lyrics: You sleep through the night, which you didn't before
+lyrics: You kiss these two hands that were slow with the line
+lyrics: You tell me they're gentle. I let you. They're mine.
 [section bridge]
-bars: 16
-lyrics: Warm wind carries a smell of rain
-lyrics: That never arrives, that never lands
-lyrics: Still I stand in the painted lane
-lyrics: With a dying light in my hands
-[section outro]
 bars: 8
+lyrics: I'd do it again, so it's no use to pray
+lyrics: I'd count just as far and I'd stand the same way
+lyrics: If you knew what I am, would you still draw the shade
+lyrics: And lie down beside me, or would you be afraid
+[section outro]
+bars: 4
