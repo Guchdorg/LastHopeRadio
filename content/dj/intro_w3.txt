@@ -531,8 +531,8 @@ They can fight each other. You cannot help.
 
 @intro_s0702_01
 #: category=intro for_song=s0702_skyline_after_closing
-Glass Metro, racing the sunrise.
-Running Out of Blue.
+Glass Metro, I Sleep in the Middle.
+I have a very small cot, so there's only the middle. I didn't get a vote.
 
 @intro_s0703_01
 #: category=intro for_song=s0703_lunch_bucket_breakdown
@@ -763,8 +763,8 @@ I have never given anybody one. I manage to lose all on my own.
 
 @intro_s0741_01
 #: category=intro for_song=s0741_postcards_to_grandmother
-Glass Metro, keeping a very straight face.
-It Doesn't Show.
+This is Glass Metro. Let Me Be Sad.
+Friends mean well. They also always want you to put on a clean shirt.
 
 @intro_s0742_01
 #: category=intro for_song=s0742_pickup_with_his_name_on_it

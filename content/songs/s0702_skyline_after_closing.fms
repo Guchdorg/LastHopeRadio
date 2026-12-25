@@ -1,6 +1,6 @@
-# running out of blue: 2026-12 mainstream rewrite, batch 5
+# i sleep in the middle: 2026-12 mainstream rewrite, batch 5
 id: s0702_skyline_after_closing
-title: Running Out of Blue
+title: I Sleep in the Middle
 artist: a069_glass_metro
 year: 1985
 genre: pop80s
@@ -10,49 +10,46 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: freedom, loss, humor
 vocal: m
 source: library
 bpm: 143
 key: G major
 style: Mid 1980s new romantic synth-pop hit single built on glittering arpeggios and cool, wide synthesizers. A crisp drum machine in a bouncing, danceable groove, with a bold lead-synth hook. A smooth, melancholy young man sings high and clear. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 70048
-form: intro verse chorus verse2 chorus solo bridge chorus outro
+form: intro chorus verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 12
 
+[section chorus]
+bars: 16
+lyrics: I sleep in the middle now
+lyrics: (In the middle, in the middle)
+lyrics: The whole bed is mine
+lyrics: I sleep in the middle now
+lyrics: And I'm fine, I'm fine
+
 [section verse]
 bars: 12
-lyrics: The sky is thinning at the edge
-lyrics: The towers catching something gold
-lyrics: We're sitting barefoot on the ledge
-lyrics: Of everything we haven't told
-
-[section chorus]
-bars: 12
-lyrics: We're running out of blue
-lyrics: Running out of blue
-lyrics: One more dance before it's day
-lyrics: I'm not done with you
-lyrics: Running out of blue
+lyrics: I eat cake for my dinner
+lyrics: I play my records loud
+lyrics: I leave my socks just anywhere
+lyrics: You'd hate it, and I'm proud
 
 [section verse2]
 bars: 12
-lyrics: The birds are starting up their noise
-lyrics: The taxis yawning into gear
-lyrics: I'd rather have your sleepy voice
-lyrics: Than any morning coming here
-
-[section solo]
-bars: 12
+lyrics: I really love the quiet
+lyrics: I tell you, it's a treat
+lyrics: I talk about it loudly
+lyrics: To strangers on the street
 
 [section bridge]
 bars: 12
-lyrics: Hold it (hold the dark)
-lyrics: Hold it (hold it down)
-lyrics: Pull the evening
-lyrics: Back across the town
+lyrics: But I wake up on the left side
+lyrics: Every single day
+lyrics: Like I'm saving you some room
+lyrics: In case you want to stay
 
 [section outro]
 bars: 12

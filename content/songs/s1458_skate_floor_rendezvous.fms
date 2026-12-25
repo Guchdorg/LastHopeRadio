@@ -1,6 +1,6 @@
-# under new management: 2026-12 mainstream rewrite, batch 5
+# you can't have the dog: 2026-12 mainstream rewrite, batch 5
 id: s1458_skate_floor_rendezvous
-title: Under New Management
+title: You Can't Have the Dog
 artist: a066_neon_carousel
 year: 1985
 genre: pop80s
@@ -10,46 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, humor, hope
+themes: love, home, humor
 vocal: group
 source: library
 bpm: 108
 key: E minor
 style: Mid 1980s nightclub synth-pop hit single built on dark sparkling keyboards and a funky synth bass. Hard programmed drums up front in a bouncing, danceable groove, with busy hand percussion, a bright overdriven guitar line and a bold lead-synth hook. A sultry woman and a smooth man trade lines and sing the hooks together. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 89066
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: You say you've changed your wicked ways
-lyrics: You say you only stay out twice
-lyrics: You stand for me, you hum my praise
-lyrics: You never used to be this nice
+lyrics: Take the sofa, take the lamp
+lyrics: Take the table and the bed
+lyrics: Take that awful yellow painting
+lyrics: Take the plant, I think it's dead
 
 [section chorus]
-bars: 12
-lyrics: Under new management
-lyrics: Come on in and see
-lyrics: Under new management
-lyrics: Same old face, but a different me
-lyrics: Under new management
+bars: 8
+lyrics: But you can't have the dog
+lyrics: No, you can't have the dog
+lyrics: Take whatever you like
+lyrics: But you can't have the dog
 
 [section verse2]
 bars: 8
-lyrics: I've heard that song, I know the tune
-lyrics: I've seen that eyebrow go before
-lyrics: I'll try you on a month till June
-lyrics: So you can talk outside my door
+lyrics: He sleeps on my side
+lyrics: He cries when you go
+lyrics: He likes you much better
+lyrics: And I think you know
+
+[section solo]
+bars: 8
 
 [section bridge]
 bars: 8
-lyrics: (I'm reformed) Are you, though?
-lyrics: (Try me out) Maybe so
-lyrics: (One week free) Make it three
-lyrics: (Deal) We'll see, we'll see
+lyrics: Or you could stay (stay, stay)
+lyrics: Just for the dog (the dog)
+lyrics: I wouldn't mind it
+lyrics: For the sake of the dog
 
 [section outro]
 bars: 8

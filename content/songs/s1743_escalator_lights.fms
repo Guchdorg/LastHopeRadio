@@ -1,6 +1,6 @@
-# nobody else awake: 2026-12 mainstream rewrite, batch 5
+# tell me i'm wrong: 2026-12 mainstream rewrite, batch 5
 id: s1743_escalator_lights
-title: Nobody Else Awake
+title: Tell Me I'm Wrong
 artist: a069_glass_metro
 year: 1985
 genre: pop80s
@@ -10,49 +10,50 @@ tod: night
 weather: any
 season: fall
 phase: any
-themes: love, night
+themes: love, humor
 vocal: m
 source: library
 bpm: 132
 key: C minor
 style: Mid 1980s new romantic synth-pop hit single built on glittering arpeggios and cool, wide synthesizers. A crisp drum machine in a slinky, heavily syncopated groove, with a bright overdriven guitar line and sharp, robotic synth stabs. A smooth, melancholy young man sings high and clear. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 85955
-form: intro verse chorus verse2 chorus solo bridge chorus outro
+form: intro chorus verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
-[section verse]
-bars: 8
-lyrics: The elevators hang asleep
-lyrics: The avenues have closed their eyes
-lyrics: I've got a secret you can keep
-lyrics: It's warmer than the city skies
-
 [section chorus]
 bars: 12
-lyrics: Nobody else awake
-lyrics: Just the hum of your throat
-lyrics: Nobody else awake
-lyrics: Just the snap of your coat
-lyrics: Nobody else awake
+lyrics: Tell me I'm wrong
+lyrics: Argue with me
+lyrics: Tell me I'm wrong
+lyrics: All night long
+lyrics: I love your angry little frown
+lyrics: So tell me I'm wrong
+
+[section verse]
+bars: 8
+lyrics: I say the movie's awful
+lyrics: You say it's the best you've seen
+lyrics: I never even saw it
+lyrics: I just like it when you're mean
 
 [section verse2]
 bars: 8
-lyrics: You whisper something close to rude
-lyrics: The ice machine applauds downstairs
-lyrics: We've got the planet and the mood
-lyrics: We've got your stockings on the chairs
+lyrics: You say that coffee's better
+lyrics: I stand up for tea
+lyrics: You bang your hand on the table
+lyrics: And you move closer to me
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Softly, softly
-lyrics: Closer to the ear
-lyrics: Softly, softly
-lyrics: No one knows we're here
+lyrics: Don't you dare agree with me
+lyrics: Don't be sweet and mild
+lyrics: If you ever say "You're right"
+lyrics: I'll know that love has died
 
 [section outro]
 bars: 8

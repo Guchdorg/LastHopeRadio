@@ -1,6 +1,6 @@
-# right on the downbeat: 2026-12 mainstream rewrite, batch 5
+# i used to be serious: 2026-12 mainstream rewrite, batch 5
 id: s1052_glass_between_us
-title: Right on the Downbeat
+title: I Used to Be Serious
 artist: a217_cole_prentiss
 year: 1984
 genre: pop80s
@@ -10,46 +10,50 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, humor
 vocal: m
 source: library
 bpm: 111
 key: C major
 style: Mid 1980s moody synth ballad pop hit single built on spacious synth pads and huge gated drums. Steady, uncluttered drums in a slinky, heavily syncopated groove, with busy hand percussion, sweeping strings, bright horn stabs, warm electric piano and sharp, robotic synth stabs. An intense, emotional grown man starts hushed and ends at full voice. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 42013
-form: intro chorus verse chorus verse2 chorus bridge chorus outro
+form: intro chorus verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section chorus]
 bars: 12
-lyrics: Right on the downbeat
-lyrics: You walked in the door
-lyrics: Right on the downbeat
-lyrics: I dropped to the floor
-lyrics: Right on the downbeat
+lyrics: I used to be serious (he did!)
+lyrics: I used to be grim
+lyrics: I used to be serious
+lyrics: Look at me grin
+lyrics: You did this to me
+lyrics: I used to be serious
 
 [section verse]
 bars: 8
-lyrics: I never miss, I never slip
-lyrics: I've got a clock inside my wrist
-lyrics: Then you came swinging from the hip
-lyrics: And there's the only one I missed
+lyrics: I wore a dark gray tie
+lyrics: I read the news at eight
+lyrics: I never tapped my foot
+lyrics: And I was never late
 
 [section verse2]
 bars: 8
-lyrics: My sticks went flying, hit the light
-lyrics: The horns forgot the note and sighed
-lyrics: You caught one, grinned, and held on tight
-lyrics: And kept my time against your side
+lyrics: Now I sing in the elevator
+lyrics: I wave at total strangers
+lyrics: I dance with the man at the desk
+lyrics: And I've missed three trains
+
+[section solo]
+bars: 8
 
 [section bridge]
 bars: 8
-lyrics: One (hey)
-lyrics: Two (hey)
-lyrics: Three, I'm a goner
-lyrics: Four, it's you
+lyrics: They ask me if I'm sick
+lyrics: They want to call a nurse
+lyrics: I only took one look at you
+lyrics: And it's only getting worse
 
 [section outro]
 bars: 8

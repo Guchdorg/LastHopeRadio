@@ -1,6 +1,6 @@
-# cold applause: 2026-12 mainstream rewrite, batch 5
+# i'm leaving first: 2026-12 mainstream rewrite, batch 5
 id: s0845_brand_new_monday
-title: Cold Applause
+title: I'm Leaving First
 artist: a066_neon_carousel
 year: 1986
 genre: pop80s
@@ -10,48 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: loss, love
+themes: love, humor
 vocal: group
 source: library
 bpm: 144
 key: B minor
 style: Mid 1980s nightclub synth-pop hit single built on dark sparkling keyboards and a funky synth bass. A crisp drum machine in a bouncing, danceable groove, with a bright overdriven guitar line and a bold lead-synth hook. A sultry woman and a smooth man trade lines and sing the hooks together. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82269
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 12
 
 [section verse]
 bars: 12
-lyrics: You cried on cue, you hit your mark
-lyrics: You knew exactly where to stand
-lyrics: You saved your sweetness for the dark
-lyrics: And read your sorry off your hand
+lyrics: Oh, you want to walk out?
+lyrics: Well, I was walking first
+lyrics: You say that I'm the problem
+lyrics: I say that you are worse
+lyrics: I've got my shoes on
 
 [section chorus]
 bars: 12
-lyrics: Take your cold applause
-lyrics: I'm walking out before the bow
-lyrics: Take your cold applause
-lyrics: Who's clapping for you now
+lyrics: I'm leaving first
+lyrics: No, I'm leaving first
+lyrics: You can't walk out on me
+lyrics: When I'm walking out on you
+lyrics: I'm leaving first
 
 [section verse2]
 bars: 12
-lyrics: You say I never learned my part
-lyrics: You say I stepped on all your lines
-lyrics: I gave you something from the start
-lyrics: You gave me rehearsed goodbyes
-
-[section solo]
-bars: 12
+lyrics: You're standing at the front door
+lyrics: I'm standing there too
+lyrics: You won't move over
+lyrics: So I can't get through
+lyrics: And you smell so good
 
 [section bridge]
 bars: 12
-lyrics: Curtain (bring it down)
-lyrics: Curtain (bring it down)
-lyrics: No encore
-lyrics: Not for you, not anymore
+lyrics: So go (you go)
+lyrics: No, you go (after you)
+lyrics: We've been here for an hour
+lyrics: Are you hungry? (Yes, I am)
 
 [section outro]
 bars: 12

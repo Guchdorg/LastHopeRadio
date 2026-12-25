@@ -1,6 +1,6 @@
-# it doesn't show: 2026-12 mainstream rewrite, batch 5
+# let me be sad: 2026-12 mainstream rewrite, batch 5
 id: s0741_postcards_to_grandmother
-title: It Doesn't Show
+title: Let Me Be Sad
 artist: a069_glass_metro
 year: 1985
 genre: pop80s
@@ -10,46 +10,47 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: loss
+themes: loss, friends
 vocal: group
 source: library
 bpm: 92
 key: G major
 style: Mid 1980s new romantic synth-pop hit single built on glittering arpeggios and cool, wide synthesizers. Hard programmed drums up front in a bouncing, danceable groove, with busy hand percussion and sharp, robotic synth stabs. A smooth, melancholy young man sings high and clear. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 82009
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: I paint my mouth a perfect bow
-lyrics: I keep my voice as smooth as stone
-lyrics: You ask me how it's going, oh
-lyrics: It's going fine, I'm fine alone
+lyrics: My friends are at the door
+lyrics: They say, "Come out and dance"
+lyrics: They know a pretty stranger
+lyrics: Who would like to take a chance
 
 [section chorus]
 bars: 8
-lyrics: It doesn't show
-lyrics: It doesn't show
-lyrics: All that you did to me
-lyrics: You'll never know
-lyrics: No, it doesn't show
+lyrics: Let me be sad
+lyrics: I'm not finished yet
+lyrics: Let me be sad
+lyrics: I don't want to forget
+lyrics: Go and have your fun
+lyrics: Let me be sad
 
 [section verse2]
 bars: 8
-lyrics: I wear a smile that's pressed and clean
-lyrics: I laugh exactly on the beat
-lyrics: The coldest face you've ever seen
-lyrics: Is burning quietly underneath
+lyrics: You say she wasn't worth it
+lyrics: You never liked her much
+lyrics: You didn't see her laughing
+lyrics: You never felt her touch
 
 [section bridge]
 bars: 8
-lyrics: Look closer
-lyrics: Nothing
-lyrics: Well, maybe
-lyrics: One wet eyelash there
+lyrics: I will get over her
+lyrics: But I will pick the day
+lyrics: It might be next Friday
+lyrics: So take your friend away
 
 [section outro]
 bars: 8

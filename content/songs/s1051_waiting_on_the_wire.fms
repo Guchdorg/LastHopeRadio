@@ -1,6 +1,6 @@
-# iron weather: 2026-12 mainstream rewrite, batch 5
+# where were you in january?: 2026-12 mainstream rewrite, batch 5
 id: s1051_waiting_on_the_wire
-title: Iron Weather
+title: Where Were You in January?
 artist: a217_cole_prentiss
 year: 1986
 genre: pop80s
@@ -10,7 +10,7 @@ tod: any
 weather: any
 season: any
 phase: any
-themes: freedom, rebuilding
+themes: loss, love
 vocal: m
 source: library
 bpm: 120
@@ -24,32 +24,33 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: A painted smile, a marble chair
-lyrics: A hundred hands that never touch
-lyrics: You sell the sky, you rent the air
-lyrics: You promise little, charge so much
+lyrics: Now you come with sorry
+lyrics: With a tear in your eye
+lyrics: Now you want to hold me
+lyrics: Well, that's a nice try
 
 [section chorus]
 bars: 12
-lyrics: Here comes the iron weather
-lyrics: (Iron weather)
-lyrics: Hail on your marble face
-lyrics: Here comes the iron weather
-lyrics: Watch it crack, watch it break
+lyrics: Where were you in January?
+lyrics: (Where were you?)
+lyrics: When I couldn't get out of bed
+lyrics: Where were you in January?
+lyrics: (Where were you?)
+lyrics: Did you hear a word I said?
 
 [section verse2]
 bars: 8
-lyrics: I was your favorite, wore your ring
-lyrics: I clapped whenever you were cruel
-lyrics: You kissed like you were signing things
-lyrics: I'm done with being your best tool
+lyrics: I called your name at midnight
+lyrics: I called it to the wall
+lyrics: I waited for your footsteps
+lyrics: You never came at all
 
 [section bridge]
 bars: 8
-lyrics: Drum on the ceiling
-lyrics: Drum on your name
-lyrics: Drum till the statue
-lyrics: Splits down the frame
+lyrics: I got through it
+lyrics: On my own
+lyrics: I even liked it
+lyrics: Now go home
 
 [section outro]
 bars: 8

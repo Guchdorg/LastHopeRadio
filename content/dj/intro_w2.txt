@@ -147,8 +147,8 @@ A church, a farm supply store, a barn that leans. Everybody has a road like that
 
 @intro_s0339_01
 #: category=intro for_song=s0339_terminal_nine
-Glass Metro wants the whole town to stop for them.
-Every Light Turns Red.
+Glass Metro, I Can't Act Normal.
+A woman once asked me for a match, and I gave her the whole weather report.
 
 @intro_s0340_01
 #: category=intro for_song=s0340_top_down_to_taylorsville
@@ -688,8 +688,8 @@ The corn is cut and standing in tents like a village. Quiet, soft and old. I'd p
 
 @intro_s0519_01
 #: category=intro for_song=s0519_glass_towers_after_dark
-Glass Metro, and All the Clocks Disagree.
-Mine says nine. The other one says Tuesday.
+Here's Glass Metro with I Only Said Thank You.
+Manners will only get a man so far.
 
 @intro_s0520_01
 #: category=intro for_song=s0520_wish_on_a_blinking_plane

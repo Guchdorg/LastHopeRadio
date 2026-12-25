@@ -1,6 +1,6 @@
-# closer than is wise: 2026-12 mainstream rewrite, batch 5
+# everybody can tell: 2026-12 mainstream rewrite, batch 5
 id: s1499_pay_phone_heartbeat
-title: Closer Than Is Wise
+title: Everybody Can Tell
 artist: a066_neon_carousel
 year: 1985
 genre: pop80s
@@ -10,46 +10,47 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, friends, humor
 vocal: group
 source: library
 bpm: 121
 key: A minor
 style: Mid 1980s nightclub synth-pop hit single built on dark sparkling keyboards and a funky synth bass. A crisp drum machine in a bouncing, danceable groove, with sharp, robotic synth stabs. A sultry woman and a smooth man trade lines and sing the hooks together. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 44283
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro chorus verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
-[section verse]
-bars: 8
-lyrics: I know better, so do you
-lyrics: We drew a line across the floor
-lyrics: There's not a thing we ought to do
-lyrics: We've done the ought to do before
-
 [section chorus]
 bars: 12
-lyrics: Closer than is wise
-lyrics: Closer than we planned
-lyrics: I can read your eyes
-lyrics: I can't move my hand
-lyrics: Closer than is wise
+lyrics: Everybody can tell (they can tell!)
+lyrics: Everybody can see
+lyrics: The way I look at you
+lyrics: The way you look at me
+lyrics: We hide it so well
+lyrics: But everybody can tell
+
+[section verse]
+bars: 8
+lyrics: We came in separate doors
+lyrics: We sat on separate sides
+lyrics: I called you "Mister Johnson"
+lyrics: And I nearly died
 
 [section verse2]
 bars: 8
-lyrics: Your mouth is busy at my ear
-lyrics: You're saying we should call it quits
-lyrics: I nod as if I really hear
-lyrics: I only hear your lower lip
+lyrics: You've got my lipstick on you
+lyrics: I've got your tie in my bag
+lyrics: Your boss just asked me nicely
+lyrics: "When's the wedding?" (Ha!)
 
 [section bridge]
 bars: 8
-lyrics: Step back (I can't)
-lyrics: Step back (you first)
-lyrics: Step back (I won't)
-lyrics: So much for that
+lyrics: So kiss me right here
+lyrics: (Right here? Right now!)
+lyrics: They already know it
+lyrics: Let's give them a show
 
 [section outro]
 bars: 8

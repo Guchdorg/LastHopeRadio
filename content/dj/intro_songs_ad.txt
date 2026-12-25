@@ -32,30 +32,28 @@ This is one of my karaoke songs, and I do the strings part too.
 
 @intro_s1050_01
 #: category=intro for_song=s1050_neon_over_the_parking_lot
-Cole Prentiss starts soft. Don't trust it.
-The Quiet Weighs a Ton.
+Cole Prentiss, I Quit Trying First.
+It takes a big man to admit that. He admits it very loudly near the end.
 
 @intro_s1051_01
 #: category=intro for_song=s1051_waiting_on_the_wire
-Cole Prentiss is angry at something large.
-Iron Weather.
-Hold on to your cups.
+Cole Prentiss wants to know something. Where Were You in January?
+I was right here, Cole. I'm always right here.
 
 @intro_s1052_01
 #: category=intro for_song=s1052_glass_between_us
-Cole Prentiss counts you in.
-Right on the Downbeat.
-I came in early. I always do.
+Cole Prentiss, I Used to Be Serious.
+I'm still serious. Ask anybody who's watched me eat crackers.
 
 @intro_s1053_01
 #: category=intro for_song=s1053_last_bus_out_of_your_town
-Cole Prentiss waited until the very last second.
-If You Turn Around.
+Cole Prentiss, He'd Better Treat You Right.
+That's the hardest kind of manners there is.
 
 @intro_s1054_01
 #: category=intro for_song=s1054_midnight_won_t_wait
-A gentle one from a loud man.
-Cole Prentiss, Breathing Next to Me.
+Cole Prentiss, I'd Marry You Twice.
+He waits till she's asleep to say it. I understand that completely.
 
 @intro_s1055_01
 #: category=intro for_song=s1055_one_candle_in_the_window

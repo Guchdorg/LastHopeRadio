@@ -1,6 +1,6 @@
-# i like me like this: 2026-12 mainstream rewrite, batch 5
+# leave your toothbrush: 2026-12 mainstream rewrite, batch 5
 id: s1121_cord_around_my_finger
-title: I Like Me Like This
+title: Leave Your Toothbrush
 artist: a178_nikki_vale
 year: 1987
 genre: pop80s
@@ -10,7 +10,7 @@ tod: evening, night
 weather: any
 season: any
 phase: any
-themes: love
+themes: love, home, hope
 vocal: f
 source: library
 bpm: 100
@@ -24,32 +24,32 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: Morning on the hotel sheet
-lyrics: You're tracing circles on my back
-lyrics: The sun is nibbling at my feet
-lyrics: I've got no wish to hurry that
+lyrics: I said I'd never do this
+lyrics: I like my life alone
+lyrics: I like to have my own soap
+lyrics: And a quiet telephone
 
 [section chorus]
 bars: 12
-lyrics: I like me like this
-lyrics: Lazy in your light
-lyrics: I like me like this
-lyrics: Laughing from your kiss
-lyrics: Oh, I like me like this
+lyrics: But you can leave your toothbrush
+lyrics: Right there next to mine
+lyrics: It doesn't mean I love you
+lyrics: (Well, maybe this time)
+lyrics: Go on, leave your toothbrush
 
 [section verse2]
 bars: 8
-lyrics: I used to fix my face and hair
-lyrics: I used to measure what I said
-lyrics: Now look at me without a care
-lyrics: A crown of pillow on my head
+lyrics: You make a lousy breakfast
+lyrics: You smile the whole way through
+lyrics: I threw out my old rule book
+lyrics: Around a quarter after two
 
 [section bridge]
 bars: 8
-lyrics: A crease across your cheek
-lyrics: Sugar on your thumb
-lyrics: I could lick it off
-lyrics: Look what I've become
+lyrics: Don't make a speech about it
+lyrics: Don't get that happy face
+lyrics: All right, get that happy face
+lyrics: I saved you half the space
 
 [section outro]
 bars: 8

@@ -127,9 +127,8 @@ Don't Feel Sorry for Me. All right. I won't. I'll just sit here.
 
 @intro_s1540_01
 #: category=intro for_song=s1540_pocket_full_of_quarters
-Neon Carousel slows right down for this one.
-Half of Every Song.
-I'll do my half quietly.
+Neon Carousel. Dance Like You're Staying.
+I don't dance. But I'd sway, if somebody asked me like that.
 
 @intro_s1541_01
 #: category=intro for_song=s1541_shoulder_pad_revolution

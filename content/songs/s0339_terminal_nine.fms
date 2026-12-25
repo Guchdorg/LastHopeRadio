@@ -1,6 +1,6 @@
-# every light turns red: 2026-12 mainstream rewrite, batch 5
+# i can't act normal: 2026-12 mainstream rewrite, batch 5
 id: s0339_terminal_nine
-title: Every Light Turns Red
+title: I Can't Act Normal
 artist: a069_glass_metro
 year: 1985
 genre: pop80s
@@ -10,51 +10,55 @@ tod: morning, evening
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, humor
 vocal: m
 source: library
 bpm: 123
 key: G minor
 style: Mid 1980s new romantic synth-pop hit single built on glittering arpeggios and cool, wide synthesizers. Big, punchy drums in a bouncing, danceable groove, with a bright overdriven guitar line, warm electric piano and soft, atmospheric synth pads. A smooth, melancholy young man sings high and clear. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 6160
-form: intro verse pre chorus verse2 pre chorus bridge chorus outro
+form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Your window down, your collar high
-lyrics: The avenue is wide and wet
-lyrics: You haven't said you'll say goodbye
-lyrics: You haven't said you won't, not yet
+lyrics: You only said hello
+lyrics: I said, "You're welcome, too"
+lyrics: You asked me for the time
+lyrics: I told you my middle name
 
 [section pre]
 bars: 4
-lyrics: Slower, driver, slower
-lyrics: Give me one more mile
+lyrics: What is wrong with me?
+lyrics: (What is wrong, what is wrong?)
 
 [section chorus]
 bars: 12
-lyrics: Every light turns red
-lyrics: When I wish it hard enough
-lyrics: Keep you here beside me
-lyrics: In the middle of our love
-lyrics: Every light turns red
+lyrics: I can't act normal (no, no)
+lyrics: When you're standing near
+lyrics: I can't act normal (no, no)
+lyrics: When you're standing here
+lyrics: I want you so much
+lyrics: I can't act normal
 
 [section verse2]
 bars: 8
-lyrics: I count the corners till you're gone
-lyrics: Your fingers drumming close to mine
-lyrics: I'd trade the rising of the sun
-lyrics: To stall forever at a sign
+lyrics: I laugh before you're funny
+lyrics: I lean on things that fall
+lyrics: I practice being quiet
+lyrics: For a second, that's all
+
+[section solo]
+bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Don't turn green
-lyrics: Don't turn green
-lyrics: Stay, stay
-lyrics: In between
+lyrics: And then you took my hand
+lyrics: And you were shaking too
+lyrics: You can't act normal either
+lyrics: Oh, I'm in love with you
 
 [section outro]
 bars: 8

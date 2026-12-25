@@ -446,9 +446,8 @@ Lindsey and Mark Aldridge wrote it kindly. Two Chairs on the Lawn.
 
 @intro_s0086_02
 #: category=intro for_song=s0086_rollerskate_radio
-I own Let Them Look twice.
-Cassette and vinyl.
-Go ahead and look. I'm not sorry.
+Those two confess the whole way through and like each other better for it.
+I Lied When We Met.
 
 @intro_s0087_02
 #: category=intro for_song=s0087_mall_fountain_wishes
@@ -467,8 +466,8 @@ My other name was Sport. I never once did a sport.
 
 @intro_s0090_02
 #: category=intro for_song=s0090_midnight_platform tod=night
-Night owls, don't check your watch.
-Glass Metro says Let the Last Train Go.
+It's late, so you don't have to be doing great for anybody.
+Glass Metro has that covered. I'm Doing Great, Thanks.
 
 @intro_s0091_02
 #: category=intro for_song=s0091_sticker_on_my_notebook
@@ -512,8 +511,8 @@ It takes her a while. Go get your coffee.
 
 @intro_s0099_02
 #: category=intro for_song=s0099_carousel_horses_at_closing_time
-This one's Double or Nothing.
-The last time I tried it, I got nothing. Very consistent.
+She says she taught him. He says he improved it.
+I'm staying out of it, from way over here. I Taught You That Move.
 
 @intro_s0100_02
 #: category=intro for_song=s0100_static_in_the_stairwell
@@ -1040,8 +1039,8 @@ Gate Eight. It's about an ending that turns into a beginning.
 
 @intro_s0203_02
 #: category=intro for_song=s0203_time_clock_romance
-Touch Twice for Yes.
-Much easier than talking, if you ask a shy man. You didn't. I'm telling you.
+They made a rule, and it lasted about an hour and a half.
+Here's So Much for Just Friends.
 
 @intro_s0204_02
 #: category=intro for_song=s0204_name_tag_summer
@@ -1722,13 +1721,13 @@ Highway Thirty-One.
 
 @intro_s0338_02
 #: category=intro for_song=s0338_packed_the_car_at_midnight tod=night
-It's late, and somebody out there won't say goodnight.
-Neon Carousel. Slow to Leave.
+It's night, and somebody finally brought the flowers.
+Neon Carousel, You're One Summer Late.
 
 @intro_s0339_02
 #: category=intro for_song=s0339_terminal_nine
-There's one stoplight I can see from here. It's dark.
-This is Every Light Turns Red.
+This one is for people who have said something strange to somebody pretty.
+I Can't Act Normal.
 
 @intro_s0340_02
 #: category=intro for_song=s0340_top_down_to_taylorsville

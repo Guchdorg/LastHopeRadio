@@ -1,6 +1,6 @@
-# say something, handsome: 2026-12 mainstream rewrite, batch 5
+# i was in the neighborhood: 2026-12 mainstream rewrite, batch 5
 id: s1205_pocket_full_of_tokens
-title: Say Something, Handsome
+title: I Was in the Neighborhood
 artist: a178_nikki_vale
 year: 1987
 genre: pop80s
@@ -10,45 +10,56 @@ tod: evening
 weather: any
 season: any
 phase: any
-themes: love, humor
+themes: love, humor, night
 vocal: f
 source: library
 bpm: 143
 key: E minor
 style: Late 1980s big-hook synth-pop hit single built on sparkling keys and a punchy synth bass. Big, punchy drums in a bouncing, danceable groove, with bright horn stabs, piano chords and soft, atmospheric synth pads. A bright, strong woman belts with joyful bite. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 71743
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
 
 [section intro]
-bars: 12
+bars: 8
 
 [section verse]
-bars: 12
-lyrics: You've been staring half an hour
-lyrics: You've rehearsed it in your drink
-lyrics: You've got eyes of real power
-lyrics: You've got nothing else, I think
+bars: 8
+lyrics: Oh, hi! Is this your door?
+lyrics: What a big surprise
+lyrics: I only put this dress on
+lyrics: To go out and buy some fries
+
+[section pre]
+bars: 4
+lyrics: Don't look at me like that
+lyrics: You're smiling. Stop it now
 
 [section chorus]
-bars: 12
-lyrics: Say something, handsome
-lyrics: Anything will do
-lyrics: Say something, handsome
-lyrics: I'm halfway stuck on you
+bars: 16
+lyrics: I was in the neighborhood
+lyrics: (No, you weren't!)
+lyrics: I just thought that I'd say hi
+lyrics: I was in the neighborhood
+lyrics: (No, you weren't!)
+lyrics: I don't miss you, I don't cry
+lyrics: I was in the neighborhood
 
 [section verse2]
-bars: 12
-lyrics: Tell me that you like my shoes
-lyrics: Tell me what the weather's for
-lyrics: You have nothing left to lose
-lyrics: I'm not waiting anymore
+bars: 8
+lyrics: All right, I live across town
+lyrics: All right, I took a bus
+lyrics: I walked around your block twice
+lyrics: I did it in the rain
+
+[section solo]
+bars: 8
 
 [section bridge]
-bars: 12
-lyrics: Hello? (hello?)
-lyrics: Hello? (hello?)
-lyrics: Fine, I'll do it
-lyrics: Here I go
+bars: 8
+lyrics: Is there someone in there?
+lyrics: No? Nobody at all?
+lyrics: So can I come in, honey?
+lyrics: I'm freezing in the hall
 
 [section outro]
-bars: 12
+bars: 8

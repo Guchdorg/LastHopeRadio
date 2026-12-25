@@ -1,6 +1,6 @@
-# all the clocks disagree: 2026-12 mainstream rewrite, batch 5
+# i only said thank you: 2026-12 mainstream rewrite, batch 5
 id: s0519_glass_towers_after_dark
-title: All the Clocks Disagree
+title: I Only Said Thank You
 artist: a069_glass_metro
 year: 1985
 genre: pop80s
@@ -10,46 +10,46 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, humor
 vocal: group
 source: library
 bpm: 121
 key: G minor
 style: Mid 1980s new romantic synth-pop hit single built on glittering arpeggios and cool, wide synthesizers. Hard programmed drums up front in a bouncing, danceable groove, with sweeping strings and sharp, robotic synth stabs. A smooth, melancholy young man sings high and clear. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 49921
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
-bars: 12
+bars: 8
 
 [section verse]
-bars: 12
-lyrics: A silver hour, a paper moon
-lyrics: The golden hands are spinning free
-lyrics: It's half past you, it's much too soon
-lyrics: It's quarter after you and me
+bars: 8
+lyrics: You said, "I love you"
+lyrics: The first time, in the car
+lyrics: I panicked and said, "Thank you
+lyrics: How very nice you are"
 
 [section chorus]
 bars: 12
-lyrics: All the clocks disagree
-lyrics: Every face in the hall
-lyrics: When you're dancing with me
-lyrics: There's no time, no time at all
-lyrics: All the clocks disagree
+lyrics: I only said thank you
+lyrics: I meant I love you too
+lyrics: I only said thank you
+lyrics: What a stupid thing to do
+lyrics: I love you, I love you too
 
 [section verse2]
-bars: 12
-lyrics: The hours folding into light
-lyrics: The numbers falling like confetti
-lyrics: My sadness waited up all night
-lyrics: You winked at it and it forgot me
+bars: 8
+lyrics: You didn't say a word
+lyrics: You slowly shut the door
+lyrics: Now I'm running up your street
+lyrics: To say what I should have said before
 
 [section bridge]
-bars: 12
-lyrics: Tick (too fast)
-lyrics: Tock (too slow)
-lyrics: Stay (how long?)
-lyrics: I don't know, I don't know
+bars: 8
+lyrics: Open up the window
+lyrics: Let your neighbors hear
+lyrics: I love you, I love you
+lyrics: Is that loud and clear?
 
 [section outro]
-bars: 12
+bars: 8

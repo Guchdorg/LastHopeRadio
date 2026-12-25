@@ -1,6 +1,6 @@
-# the quiet weighs a ton: 2026-12 mainstream rewrite, batch 5
+# i quit trying first: 2026-12 mainstream rewrite, batch 5
 id: s1050_neon_over_the_parking_lot
-title: The Quiet Weighs a Ton
+title: I Quit Trying First
 artist: a217_cole_prentiss
 year: 1985
 genre: pop80s
@@ -24,31 +24,33 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: I used to wish for peace, and so
-lyrics: I got it, wall to wall to floor
-lyrics: I never knew how loud you'd go
-lyrics: By not arriving anymore
+lyrics: I tell them that you left me
+lyrics: I tell it very well
+lyrics: But there's a part about me
+lyrics: That I never tell
 
 [section chorus]
 bars: 8
-lyrics: The quiet weighs a ton
-lyrics: It's sitting on my chest
-lyrics: Since you're gone, the quiet weighs a ton
-lyrics: I can't lift it, I confess
+lyrics: But I quit trying first
+lyrics: Long before you said goodbye
+lyrics: I quit trying first
+lyrics: And I let you wonder why
+lyrics: It was me
+lyrics: I quit trying first
 
 [section verse2]
 bars: 8
-lyrics: I used to drum upon the wall
-lyrics: I used to sing to drive you mad
-lyrics: I'd give the whole of it, and all
-lyrics: To hear you tell me that was bad
+lyrics: You asked me to go dancing
+lyrics: I said my back was sore
+lyrics: You wore the dress I loved
+lyrics: I didn't look up from the floor
 
 [section bridge]
 bars: 8
-lyrics: Make a sound
-lyrics: Slam a door
-lyrics: Call me names
-lyrics: I can't take it anymore
+lyrics: I'm not asking you back
+lyrics: I just want you to know
+lyrics: You were not hard to love
+lyrics: I was lazy, and you had to go
 
 [section outro]
 bars: 8

@@ -1,6 +1,6 @@
-# too much is just enough: 2026-12 mainstream rewrite, batch 5
+# i wasn't finished: 2026-12 mainstream rewrite, batch 5
 id: s0963_neighbor_boy_in_nineteen_eighty_nine
-title: Too Much Is Just Enough
+title: I Wasn't Finished
 artist: a178_nikki_vale
 year: 1989
 genre: pop80s
@@ -10,46 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: freedom, humor
+themes: work, humor, freedom
 vocal: f
 source: library
 bpm: 125
 key: Bb major
 style: Late 1980s big-hook synth-pop hit single built on sparkling keys and a punchy synth bass. Big, punchy drums in a slinky, heavily syncopated groove, with clean, clipped rhythm guitar and sharp, robotic synth stabs. A bright, strong woman belts with joyful bite. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82387
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
-bars: 12
+bars: 8
 
 [section verse]
-bars: 12
-lyrics: They say my laugh could crack a plate
-lyrics: They say my earrings need a permit
-lyrics: They say be small, sit down, and wait
-lyrics: I heard the rule, I don't confirm it
+bars: 8
+lyrics: I had a good idea
+lyrics: I said it nice and slow
+lyrics: You talked right over me
+lyrics: And said, "Here's what I know"
 
 [section chorus]
-bars: 12
-lyrics: Too much is just enough
-lyrics: Turn it up, turn it up
-lyrics: If you can't take the shine
-lyrics: Put your glasses on
-lyrics: Too much is just enough
+bars: 16
+lyrics: Excuse me, I wasn't finished
+lyrics: (She wasn't finished!)
+lyrics: Sit back down, I wasn't finished
+lyrics: (No, no, no!)
+lyrics: You can have your turn
+lyrics: When I am done
+lyrics: I wasn't finished
 
 [section verse2]
-bars: 12
-lyrics: You want me quiet, want me beige
-lyrics: You want me folded like a letter
-lyrics: I'm twice as loud, I'm twice the rage
-lyrics: I wore it all and wore it better
+bars: 8
+lyrics: You said my own idea
+lyrics: You said it twice as loud
+lyrics: They clapped and called you brilliant
+lyrics: And you bowed, you really bowed
 
 [section bridge]
-bars: 12
-lyrics: More gold (more gold)
-lyrics: More noise (more noise)
-lyrics: More me (more me)
-lyrics: You're welcome, everybody
+bars: 8
+lyrics: So I bought a little bell
+lyrics: (Ding!) I ring it when you start
+lyrics: (Ding!) Now everybody's laughing
+lyrics: (Ding!) And I finish my part
 
 [section outro]
-bars: 12
+bars: 8

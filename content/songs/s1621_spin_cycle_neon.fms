@@ -1,6 +1,6 @@
-# faster than goodbye: 2026-12 mainstream rewrite, batch 5
+# are you staying this time?: 2026-12 mainstream rewrite, batch 5
 id: s1621_spin_cycle_neon
-title: Faster Than Goodbye
+title: Are You Staying This Time?
 artist: a069_glass_metro
 year: 1985
 genre: pop80s
@@ -10,45 +10,51 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, freedom
+themes: love, hope
 vocal: group
 source: library
 bpm: 143
 key: A major
 style: Mid 1980s new romantic synth-pop hit single built on glittering arpeggios and cool, wide synthesizers. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion, a bright overdriven guitar line and a bold lead-synth hook. A smooth, melancholy young man sings high and clear. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 41621
-form: intro chorus verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
-bars: 12
-
-[section chorus]
-bars: 12
-lyrics: Run with me, run with me
-lyrics: Faster than goodbye
-lyrics: Sorry can't catch what it can't see
-lyrics: Faster than goodbye
+bars: 8
 
 [section verse]
-bars: 12
-lyrics: I had a ticket, one way out
-lyrics: You had a face that said don't use it
-lyrics: If this is love, then there's no doubt
-lyrics: I'd rather race with you than lose it
+bars: 8
+lyrics: You walk in like you never left
+lyrics: You kick off both your shoes
+lyrics: You ask me what's for dinner
+lyrics: And you tell me all your news
+
+[section chorus]
+bars: 16
+lyrics: Are you staying this time?
+lyrics: (Staying, staying)
+lyrics: Are you staying this time?
+lyrics: (Tell me, tell me)
+lyrics: I can take a no
+lyrics: But I have to know
+lyrics: Are you staying this time?
 
 [section verse2]
-bars: 12
-lyrics: Old Sorry's got a long grey face
-lyrics: He's jogging with our coats in hand
-lyrics: He'll never match your kind of pace
-lyrics: He stops to fold them where he stands
+bars: 8
+lyrics: Last time it was one week
+lyrics: The time before, a day
+lyrics: I learned to love your hello
+lyrics: And to hate to see you wave
+
+[section solo]
+bars: 8
 
 [section bridge]
-bars: 12
-lyrics: Don't look (don't look)
-lyrics: Don't slow (don't slow)
-lyrics: Don't ask (don't ask)
-lyrics: Just go
+bars: 8
+lyrics: I want you, yes, I do
+lyrics: I won't pretend I don't
+lyrics: But don't unpack your suitcase
+lyrics: If you think you won't
 
 [section outro]
-bars: 12
+bars: 8

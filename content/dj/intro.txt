@@ -218,8 +218,8 @@ Check the window. It fits.
 
 @intro_s0086_01
 #: category=intro for_song=s0086_rollerskate_radio
-Neon Carousel, two voices and no shame at all.
-Let Them Look.
+Neon Carousel, I Lied When We Met.
+I told a woman once that I knew horses. Then there was a horse.
 
 @intro_s0089_01
 #: category=intro for_song=s0089_locker_number_seven
@@ -227,8 +227,8 @@ Chip Valentine, hurting very smoothly. Say the Other Name.
 
 @intro_s0090_01
 #: category=intro for_song=s0090_midnight_platform
-Glass Metro, and a very good argument for staying put.
-Let the Last Train Go.
+This is Glass Metro, I'm Doing Great, Thanks.
+I say that a lot. I'm usually holding a spoon and a can of cold soup.
 
 @intro_s0092_01
 #: category=intro for_song=s0092_sparklers
@@ -242,9 +242,8 @@ June Halloway, Don't Turn Over Yet.
 
 @intro_s0099_01
 #: category=intro for_song=s0099_carousel_horses_at_closing_time days=3-
-Neon Carousel wants to raise the stakes.
-I've got eleven crackers and a bottle cap.
-Double or Nothing.
+This is Neon Carousel. I Taught You That Move.
+Nobody ever taught me one. You can tell.
 
 @intro_s0100_01
 #: category=intro for_song=s0100_static_in_the_stairwell
@@ -618,9 +617,8 @@ Foreman's Ledger, by Eli Montrose.
 
 @intro_s0203_01
 #: category=intro for_song=s0203_time_clock_romance days=3-
-A secret code from Neon Carousel.
-Touch Twice for Yes.
-I've been tapping the desk. No reply.
+Neon Carousel, So Much for Just Friends.
+I have several friends. Nobody has ever kissed my hand. I checked.
 
 @intro_s0206_01
 #: category=intro for_song=s0206_double_shift_dreams
@@ -912,8 +910,8 @@ One Stoplight, from Margaret Quill.
 
 @intro_s0338_01
 #: category=intro for_song=s0338_packed_the_car_at_midnight days=3-
-Here's Neon Carousel, hanging on in the doorway.
-Slow to Leave.
+Here's Neon Carousel with You're One Summer Late.
+Say the nice thing early. That's all I've learned, and I learned it late.
 
 @intro_s0341_01
 #: category=intro for_song=s0341_bus_station_boy

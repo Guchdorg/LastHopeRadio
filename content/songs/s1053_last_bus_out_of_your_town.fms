@@ -1,6 +1,6 @@
-# if you turn around: 2026-12 mainstream rewrite, batch 5
+# he'd better treat you right: 2026-12 mainstream rewrite, batch 5
 id: s1053_last_bus_out_of_your_town
-title: If You Turn Around
+title: He'd Better Treat You Right
 artist: a217_cole_prentiss
 year: 1988
 genre: pop80s
@@ -10,49 +10,50 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: loss, love, hope
+themes: loss, love, memory
 vocal: m
 source: library
 bpm: 105
 key: C major
 style: Late 1980s moody synth ballad pop hit single built on spacious synth pads and huge gated drums. Big, punchy drums in a slow, swaying pulse, with a bright overdriven guitar line, warm electric piano and soft, atmospheric synth pads. An intense, emotional grown man starts hushed and ends at full voice. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 42014
-form: intro verse chorus verse2 chorus solo bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: You're getting smaller down the hall
-lyrics: Your suitcase knocking at your knee
-lyrics: I didn't say a thing at all
-lyrics: I had it ready, let it be
+lyrics: I got your invitation
+lyrics: I wore my one good suit
+lyrics: I shook the hand he gave me
+lyrics: I even liked him, too
 
 [section chorus]
-bars: 8
-lyrics: If you turn around
-lyrics: I'll say I was wrong
-lyrics: If you turn around
-lyrics: I've needed you all along
-lyrics: Oh, if you turn around
+bars: 12
+lyrics: He'd better treat you right
+lyrics: (Treat you right)
+lyrics: Better than I used to do
+lyrics: He'd better treat you right
+lyrics: And I'll try to let you be
+lyrics: He'd better treat you right
 
 [section verse2]
 bars: 8
-lyrics: Your heel is clicking past the stair
-lyrics: The suitcase latch has sprung a sleeve
-lyrics: A flash of red is hanging there
-lyrics: It's waving at me as you leave
+lyrics: You looked at him and lit up
+lyrics: The way you did for me
+lyrics: I had to study my shoes then
+lyrics: So nobody would see
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: I was wrong
-lyrics: I was scared
-lyrics: I love you, I love you
-lyrics: There, it's said
+lyrics: I won't stay for the dancing
+lyrics: I won't stand up and talk
+lyrics: Be happy, be so happy
+lyrics: I'm going for a walk
 
 [section outro]
 bars: 8

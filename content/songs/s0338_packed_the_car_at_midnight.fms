@@ -1,6 +1,6 @@
-# slow to leave: 2026-12 mainstream rewrite, batch 5
+# you're one summer late: 2026-12 mainstream rewrite, batch 5
 id: s0338_packed_the_car_at_midnight
-title: Slow to Leave
+title: You're One Summer Late
 artist: a066_neon_carousel
 year: 1986
 genre: pop80s
@@ -10,7 +10,7 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: loss, love
+themes: loss, love, memory
 vocal: group
 source: library
 bpm: 106
@@ -24,34 +24,34 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: The music's over in my head
-lyrics: The chairs are turning upside down
-lyrics: We said the things that must be said
-lyrics: And neither one has left the ground
+lyrics: You're standing in my doorway
+lyrics: With flowers in your hand
+lyrics: You say you finally love me
+lyrics: You say you understand
 
 [section chorus]
 bars: 8
-lyrics: We're slow to leave
-lyrics: So slow to leave
-lyrics: Lipstick on your sleeve
-lyrics: We're slow, so slow to leave
+lyrics: You're one summer late (one summer)
+lyrics: I waited all July
+lyrics: You're one summer late (so late)
+lyrics: And I'm done asking why
 
 [section verse2]
 bars: 8
-lyrics: Your coat is waiting like a friend
-lyrics: My keys are sleeping in my palm
-lyrics: We keep on dancing past the end
-lyrics: On bottle caps and someone's scarf
+lyrics: I would have run to meet you
+lyrics: I would have cried, I guess
+lyrics: But someone else has asked me
+lyrics: And I have told him yes
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Is it gone? (not yet)
-lyrics: Is it gone? (not quite)
-lyrics: Hold the edge of it
-lyrics: Hold the edge of the night
+lyrics: Don't cry (I'm not)
+lyrics: You are (all right, I am)
+lyrics: I loved you very much
+lyrics: I really did back then
 
 [section outro]
 bars: 8

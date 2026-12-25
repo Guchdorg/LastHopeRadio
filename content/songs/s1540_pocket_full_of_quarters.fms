@@ -1,6 +1,6 @@
-# half of every song: 2026-12 mainstream rewrite, batch 5
+# dance like you're staying: 2026-12 mainstream rewrite, batch 5
 id: s1540_pocket_full_of_quarters
-title: Half of Every Song
+title: Dance Like You're Staying
 artist: a066_neon_carousel
 year: 1985
 genre: pop80s
@@ -10,7 +10,7 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: loss, love, memory
+themes: love, loss, night
 vocal: group
 source: library
 bpm: 83
@@ -24,31 +24,32 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: I took the daytime, you the night
-lyrics: We split the summer down the middle
-lyrics: We shook on it, we were polite
-lyrics: I kept a lot, it feels so little
+lyrics: Your plane is in the morning
+lyrics: Your bags are by the door
+lyrics: You're going to the city
+lyrics: You've always waited for
 
 [section chorus]
 bars: 8
-lyrics: You still own half of every song
-lyrics: I can't play one all alone
-lyrics: Half of every song
-lyrics: Come and get it, come on home
+lyrics: Dance like you're staying
+lyrics: Hold me like you'll stay
+lyrics: Don't say a word about it
+lyrics: Don't look that way
+lyrics: Dance like you're staying
 
 [section verse2]
 bars: 8
-lyrics: I hum the low part, wait for you
-lyrics: The high part never does arrive
-lyrics: It's such a foolish thing to do
-lyrics: It keeps a foolish love alive
+lyrics: We'll talk about next weekend
+lyrics: We'll talk about the spring
+lyrics: We'll argue over dinner
+lyrics: And not about this thing
 
 [section bridge]
 bars: 8
-lyrics: You can have the chorus
-lyrics: I can keep the rain
-lyrics: Or we could both be sorry
-lyrics: And sing it through again
+lyrics: I won't ask you not to go
+lyrics: You worked too hard for this
+lyrics: Just give me one more song
+lyrics: And one slow kiss
 
 [section outro]
 bars: 8

@@ -1,6 +1,6 @@
-# let them look: 2026-12 mainstream rewrite, batch 5
+# i lied when we met: 2026-12 mainstream rewrite, batch 5
 id: s0086_rollerskate_radio
-title: Let Them Look
+title: I Lied When We Met
 artist: a066_neon_carousel
 year: 1985
 genre: pop80s
@@ -10,46 +10,51 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, freedom
+themes: love, humor
 vocal: group
 source: library
 bpm: 119
 key: G major
 style: Mid 1980s nightclub synth-pop hit single built on dark sparkling keyboards and a funky synth bass. A crisp drum machine in a bouncing, danceable groove, with clean, clipped rhythm guitar and a bold lead-synth hook. A sultry woman and a smooth man trade lines and sing the hooks together. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 8601
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro chorus verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 12
-
-[section verse]
-bars: 12
-lyrics: You take the left side of the floor
-lyrics: I take whatever's left of you
-lyrics: We never asked what we were for
-lyrics: We only know what we can do
+bars: 8
 
 [section chorus]
 bars: 12
-lyrics: Let them look, let them look
-lyrics: Put your hand where they can see
-lyrics: Let them talk, let them talk
-lyrics: You look good on me
-lyrics: Let them look
+lyrics: I lied when we met
+lyrics: (So did I!)
+lyrics: Just to make you stay
+lyrics: I lied when we met
+lyrics: (So did I!)
+lyrics: I'd do it again today
+lyrics: But I meant it when I kissed you
+
+[section verse]
+bars: 8
+lyrics: I said I loved your music
+lyrics: (You don't?) I never did
+lyrics: I said I'd been to Paris
+lyrics: (You haven't?) Not one bit
 
 [section verse2]
-bars: 12
-lyrics: The ice is melting in their drinks
-lyrics: Their mouths are tight as buttoned gloves
-lyrics: They hate how little either thinks
-lyrics: Of asking them before we love
+bars: 8
+lyrics: I said I'd read that novel
+lyrics: (You didn't?) I read the back
+lyrics: I said I'm never jealous
+lyrics: (Oh, ha!) I'll give you that
 
 [section bridge]
 bars: 12
-lyrics: (Are you shy?) Not anymore
-lyrics: (Are you sure?) I'm very sure
-lyrics: (Do you care?) Not what they say
-lyrics: (Then come here) I'm on my way
+lyrics: Are you really a dancer?
+lyrics: (No)
+lyrics: Is that your real hair?
+lyrics: (No)
+lyrics: Do you really love me?
+lyrics: (Yes)
+lyrics: Then I don't care
 
 [section outro]
-bars: 12
+bars: 8

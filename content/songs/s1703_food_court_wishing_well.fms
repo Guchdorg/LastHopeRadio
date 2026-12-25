@@ -1,6 +1,6 @@
-# capital city: 2026-12 mainstream rewrite, batch 5
+# rich until morning: 2026-12 mainstream rewrite, batch 5
 id: s1703_food_court_wishing_well
-title: Capital City
+title: Rich Until Morning
 artist: a069_glass_metro
 year: 1985
 genre: pop80s
@@ -10,7 +10,7 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love
+themes: love, night, freedom
 vocal: group
 source: library
 bpm: 110
@@ -24,32 +24,33 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: I drew a map of where I've been
-lyrics: The oceans small, the mountains thin
-lyrics: And every road that I begin
-lyrics: Is bending round to let you in
+lyrics: I've got a dollar and a dime
+lyrics: You've got a button and a key
+lyrics: We can't afford a single thing
+lyrics: So come and walk with me
 
 [section chorus]
 bars: 12
-lyrics: You're my capital city
-lyrics: Where the bright lines meet
-lyrics: You're my capital city
-lyrics: Every tower, every street
-lyrics: My capital city
+lyrics: We're rich until morning
+lyrics: (Rich, rich)
+lyrics: We own every light
+lyrics: We're rich until morning
+lyrics: We spend the whole night
+lyrics: Rich until morning
 
 [section verse2]
 bars: 8
-lyrics: Your eyes are harbors, green and wide
-lyrics: Your laughter is the central square
-lyrics: You keep one border locked inside
-lyrics: I camp beside it, and I swear
+lyrics: I'll buy you that hotel
+lyrics: You buy me the moon
+lyrics: We'll pay them all with kisses
+lyrics: And we'll ask for change in June
 
 [section bridge]
 bars: 8
-lyrics: North of you, nothing
-lyrics: South of you, snow
-lyrics: East and west, silence
-lyrics: Nowhere to go
+lyrics: And when the sun comes up
+lyrics: And takes it all away
+lyrics: I've still got you beside me
+lyrics: So I'm rich all day
 
 [section outro]
 bars: 8

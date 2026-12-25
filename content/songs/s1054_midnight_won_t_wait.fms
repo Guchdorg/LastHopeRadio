@@ -1,6 +1,6 @@
-# breathing next to me: 2026-12 mainstream rewrite, batch 5
+# i'd marry you twice: 2026-12 mainstream rewrite, batch 5
 id: s1054_midnight_won_t_wait
-title: Breathing Next to Me
+title: I'd Marry You Twice
 artist: a217_cole_prentiss
 year: 1989
 genre: pop80s
@@ -10,7 +10,7 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, home, memory
 vocal: m
 source: library
 bpm: 82
@@ -24,32 +24,33 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: No trumpet and no marching band
-lyrics: No rockets going off for show
-lyrics: The small warm weight of your left hand
-lyrics: Has got me scared to let it go
+lyrics: You're snoring on my shoulder
+lyrics: Your feet are cold as ice
+lyrics: You'd say you never do that
+lyrics: You've said it once or twice
 
 [section chorus]
 bars: 8
-lyrics: You're breathing next to me
-lyrics: Don't stop, don't stop
-lyrics: Breathing next to me
-lyrics: I'd give all I've got
-lyrics: Just breathing, breathing next to me
+lyrics: I'd marry you twice
+lyrics: I'd do it all again
+lyrics: I'd marry you twice
+lyrics: My love, my friend
+lyrics: Don't let it go to your head
+lyrics: But I'd marry you twice
 
 [section verse2]
 bars: 8
-lyrics: I've kicked the thunder till it bled
-lyrics: I've beaten daylight flat as tin
-lyrics: Now one slow sigh across the bed
-lyrics: Can knock me down and pull me in
+lyrics: We fought about the money
+lyrics: We fought about the car
+lyrics: You threw a shoe in Paris
+lyrics: You didn't throw it far
 
 [section bridge]
 bars: 8
-lyrics: In, and I'm lucky
-lyrics: Out, and I'm afraid
-lyrics: In, and you've got me
-lyrics: Stay, stay, stay
+lyrics: I don't say this much
+lyrics: I get it wrong out loud
+lyrics: So I'll say it while you're sleeping
+lyrics: You still make me proud
 
 [section outro]
 bars: 8

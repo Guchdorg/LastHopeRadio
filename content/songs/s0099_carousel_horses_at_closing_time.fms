@@ -1,6 +1,6 @@
-# double or nothing: 2026-12 mainstream rewrite, batch 5
+# i taught you that move: 2026-12 mainstream rewrite, batch 5
 id: s0099_carousel_horses_at_closing_time
-title: Double or Nothing
+title: I Taught You That Move
 artist: a066_neon_carousel
 year: 1986
 genre: pop80s
@@ -10,48 +10,54 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: humor, night, memory
 vocal: group
 source: library
 bpm: 119
 key: G minor
 style: Mid 1980s nightclub synth-pop hit single built on dark sparkling keyboards and a funky synth bass. Big, punchy drums in a slinky, heavily syncopated groove, with busy hand percussion, strummed acoustic guitar, bright horn stabs and piano chords. A sultry woman and a smooth man trade lines and sing the hooks together. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 9901
-form: intro chorus verse chorus verse2 chorus solo bridge chorus chorus outro
+form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
-[section chorus]
-bars: 8
-lyrics: Double or nothing
-lyrics: My mouth on the line
-lyrics: Double or nothing
-lyrics: Yours against mine
-
 [section verse]
 bars: 8
-lyrics: You've got a grin like a loaded die
-lyrics: I've got a taste for the drop
-lyrics: Bet me your jacket, bet me your tie
-lyrics: Bet me you're able to stop
+lyrics: Look at you out on the floor
+lyrics: With somebody new
+lyrics: Spinning her the way you spin
+lyrics: Who showed that to you?
+
+[section pre]
+bars: 4
+lyrics: (Who, who?) Don't look away
+lyrics: (Who, who?) You know my name
+
+[section chorus]
+bars: 12
+lyrics: I taught you that move (no, you didn't!)
+lyrics: I taught you that move (I made it better!)
+lyrics: Every little turn
+lyrics: Every little groove
+lyrics: Baby, I taught you that move
 
 [section verse2]
 bars: 8
-lyrics: If I say when, you keep my ring
-lyrics: If you say when, I keep your breath
-lyrics: Nobody here has said a thing
-lyrics: We could be dancing to the death
+lyrics: You had two left feet, my friend
+lyrics: You counted out loud
+lyrics: Now you wink across the room
+lyrics: And you work the crowd
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: All in (all in)
-lyrics: Lights up (not yet)
-lyrics: All mine (all yours)
-lyrics: Never say when
+lyrics: All right, you got good
+lyrics: (Say it again)
+lyrics: You got really good
+lyrics: Now dance it with me
 
 [section outro]
 bars: 8

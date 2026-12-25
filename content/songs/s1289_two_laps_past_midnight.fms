@@ -1,6 +1,6 @@
-# kiss me out loud: 2026-12 mainstream rewrite, batch 5
+# i'll ask you myself: 2026-12 mainstream rewrite, batch 5
 id: s1289_two_laps_past_midnight
-title: Kiss Me Out Loud
+title: I'll Ask You Myself
 artist: a178_nikki_vale
 year: 1987
 genre: pop80s
@@ -10,41 +10,50 @@ tod: day, evening
 weather: any
 season: any
 phase: any
-themes: love
+themes: love, humor
 vocal: f
 source: library
 bpm: 121
 key: Bb major
 style: Late 1980s big-hook synth-pop hit single built on sparkling keys and a punchy synth bass. Big, punchy drums in a straight, driving beat, with bright horn stabs, a saxophone answering the voice and warm electric piano. A bright, strong woman belts with joyful bite. The delivery is dry and direct, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 70751
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro chorus verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
-bars: 12
-
-[section verse]
-bars: 12
-lyrics: No more corners, no more codes
-lyrics: No more meeting on the sly
-lyrics: I want your name in capitals
-lyrics: Across the middle of the sky
+bars: 8
 
 [section chorus]
 bars: 12
-lyrics: Kiss me out loud
-lyrics: Right here in the crowd
-lyrics: Don't you whisper, make it proud
-lyrics: Kiss me, kiss me out loud
+lyrics: I'll ask you myself
+lyrics: You just say yes
+lyrics: I'll ask you myself
+lyrics: Forget the rest
+lyrics: Dinner on Friday?
+lyrics: I'll ask you myself
+
+[section verse]
+bars: 8
+lyrics: You've been looking for a month
+lyrics: You open up your mouth
+lyrics: You talk about the traffic
+lyrics: And you hurry out
 
 [section verse2]
-bars: 12
-lyrics: We hid because they laid their bets
-lyrics: We'd burn out like a paper kite
-lyrics: Now let them pay up all their debts
-lyrics: And take my arm into the light
+bars: 8
+lyrics: I like your nervous fingers
+lyrics: I like your crooked tie
+lyrics: I'm not about to sit here
+lyrics: Till you're brave enough to try
 
 [section solo]
-bars: 12
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: And if you want to say no
+lyrics: That's fine, I'll survive
+lyrics: But you're nodding, baby
+lyrics: Pick me up at five
 
 [section outro]
-bars: 12
+bars: 8

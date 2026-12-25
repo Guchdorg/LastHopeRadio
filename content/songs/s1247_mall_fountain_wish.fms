@@ -1,6 +1,6 @@
-# i picked you: 2026-12 mainstream rewrite, batch 5
+# look who wants me now: 2026-12 mainstream rewrite, batch 5
 id: s1247_mall_fountain_wish
-title: I Picked You
+title: Look Who Wants Me Now
 artist: a178_nikki_vale
 year: 1987
 genre: pop80s
@@ -10,46 +10,47 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love
+themes: love, freedom
 vocal: f
 source: library
 bpm: 106
 key: E major
 style: Late 1980s big-hook synth-pop hit single built on sparkling keys and a punchy synth bass. Big, punchy drums in a straight, driving beat, with a bright overdriven guitar line and soft, atmospheric synth pads. A bright, strong woman belts with joyful bite. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 6291
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: There were smoother ones than you
-lyrics: Silver tongues and silver spoons
-lyrics: Not a one could whistle through
-lyrics: A broken tooth and bend the moon
+lyrics: You said I was too much
+lyrics: Too loud and way too bright
+lyrics: You wanted someone quiet
+lyrics: Who'd be home every night
 
 [section chorus]
 bars: 12
-lyrics: I picked you, I picked you
-lyrics: Crooked grin and all
-lyrics: I picked you, and I'd pick you twice
-lyrics: Let the fancy ones fall
-lyrics: I picked you
+lyrics: Look who wants me now
+lyrics: (Look who, look who)
+lyrics: You want me back, and how
+lyrics: Look who wants me now
+lyrics: I wish you well, I do
+lyrics: But I don't want you
 
 [section verse2]
 bars: 8
-lyrics: They send diamonds, I send back
-lyrics: You bring one plum and bite it first
-lyrics: You kiss like you were dying of thirst
-lyrics: I've had the best, I want your worst
+lyrics: You saw me on the dance floor
+lyrics: With people all around
+lyrics: Still too much, still too loud
+lyrics: And I'm not slowing down
 
 [section bridge]
 bars: 8
-lyrics: Not the money
-lyrics: Not the shine
-lyrics: That rough laugh against my spine
-lyrics: Mine, mine, mine
+lyrics: I cried for you, it's true
+lyrics: I'm not too proud to say
+lyrics: But somewhere in the summer
+lyrics: The crying went away
 
 [section outro]
 bars: 8

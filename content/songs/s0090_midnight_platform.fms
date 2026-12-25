@@ -1,6 +1,6 @@
-# let the last train go: 2026-12 mainstream rewrite, batch 5
+# i'm doing great, thanks: 2026-12 mainstream rewrite, batch 5
 id: s0090_midnight_platform
-title: Let the Last Train Go
+title: I'm Doing Great, Thanks
 artist: a069_glass_metro
 year: 1985
 genre: pop80s
@@ -10,42 +10,46 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: loss, humor
 vocal: group
 source: library
 bpm: 110
 key: F major
 style: Mid 1980s new romantic synth-pop hit single built on glittering arpeggios and cool, wide synthesizers. Big, punchy drums in a straight, driving beat, with clean, clipped rhythm guitar and a bold lead-synth hook. A smooth, melancholy young man sings high and clear. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 9001
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: The board is flashing, final call
-lyrics: You're looking at your watch again
-lyrics: I've got no argument at all
-lyrics: Except the way you said my name
+lyrics: If you ask me how I am
+lyrics: I've got my answer planned
+lyrics: I practiced it all morning
+lyrics: With a smile and a shake of the hand
 
 [section chorus]
 bars: 12
-lyrics: Let the last train go
-lyrics: Let it leave without you
-lyrics: Let the last train go
-lyrics: I'd be lost without you
-lyrics: Let it go
+lyrics: I'm doing great, thanks
+lyrics: I'm sleeping fine
+lyrics: I'm doing great, thanks
+lyrics: I hardly cry
+lyrics: (Hardly ever cry)
 
 [section verse2]
 bars: 8
-lyrics: The city doesn't need you there
-lyrics: The morning isn't in a hurry
-lyrics: I'll give you half of all this air
-lyrics: You give me all of half your worry
+lyrics: I'll say I joined a club
+lyrics: I'll say I learned to cook
+lyrics: I burned a pot of water
+lyrics: But you don't need to look
 
-[section solo]
+[section bridge]
 bars: 8
+lyrics: But if you touch my arm
+lyrics: And ask me one more time
+lyrics: I don't think I can do it
+lyrics: So please just walk on by
 
 [section outro]
 bars: 8

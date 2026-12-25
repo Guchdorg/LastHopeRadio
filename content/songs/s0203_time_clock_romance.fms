@@ -1,6 +1,6 @@
-# touch twice for yes: 2026-12 mainstream rewrite, batch 5
+# so much for just friends: 2026-12 mainstream rewrite, batch 5
 id: s0203_time_clock_romance
-title: Touch Twice for Yes
+title: So Much for Just Friends
 artist: a066_neon_carousel
 year: 1986
 genre: pop80s
@@ -10,47 +10,46 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, friends
 vocal: group
 source: library
 bpm: 111
 key: B minor
 style: Mid 1980s nightclub synth-pop hit single built on dark sparkling keyboards and a funky synth bass. A crisp drum machine in a bouncing, danceable groove, with clean, clipped rhythm guitar, bright horn stabs and sharp, robotic synth stabs. A sultry woman and a smooth man trade lines and sing the hooks together. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 18420
-form: intro verse pre chorus verse2 pre chorus solo chorus outro
+form: intro chorus verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
-[section verse]
-bars: 8
-lyrics: The room is full of clever talk
-lyrics: It's much too loud to tell you this
-lyrics: You chew your straw, you watch me walk
-lyrics: You drum your lip, I nearly miss
-
-[section pre]
-bars: 4
-lyrics: No words (no words)
-lyrics: No sound (no sound)
-
 [section chorus]
 bars: 12
-lyrics: Touch twice for yes
-lyrics: Once if you're not sure
-lyrics: Touch twice for yes
-lyrics: And meet me by the door
-lyrics: Touch twice, yes, yes, touch twice for yes
+lyrics: So much for just friends (so much!)
+lyrics: So much for our plan
+lyrics: Friends don't hold on this long
+lyrics: Friends don't kiss your hand
+lyrics: So much for just friends
+
+[section verse]
+bars: 8
+lyrics: We shook on it in August
+lyrics: No calling after ten
+lyrics: You called me at ten thirty
+lyrics: I said, "Come over, then"
 
 [section verse2]
 bars: 8
-lyrics: You brush my shoulder passing by
-lyrics: You leave your perfume like a dare
-lyrics: I tap your wrist and wonder why
-lyrics: You make me wait, you make me stare
+lyrics: You say you left your glasses
+lyrics: You never wear a pair
+lyrics: I say my light is broken
+lyrics: There's nothing wrong up there
 
-[section solo]
+[section bridge]
 bars: 8
+lyrics: I'm bad at this (me too)
+lyrics: I tried a week (I tried a day)
+lyrics: Don't go home (I won't)
+lyrics: Good, then stay
 
 [section outro]
 bars: 8

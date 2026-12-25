@@ -1,6 +1,6 @@
-# every window open: 2026-12 mainstream rewrite, batch 5
+# you said maybe: 2026-12 mainstream rewrite, batch 5
 id: s1662_quarters_in_the_dryer
-title: Every Window Open
+title: You Said Maybe
 artist: a217_cole_prentiss
 year: 1987
 genre: pop80s
@@ -10,45 +10,47 @@ tod: day
 weather: any
 season: any
 phase: any
-themes: love, freedom
+themes: love, hope, humor
 vocal: m
 source: library
 bpm: 133
 key: C major
 style: Late 1980s moody synth ballad pop hit single built on spacious synth pads and huge gated drums. Steady, uncluttered drums in a slinky, heavily syncopated groove, with clean, clipped rhythm guitar, sweeping strings and piano chords. An intense, emotional grown man starts hushed and ends at full voice. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 72060
-form: intro verse chorus verse2 chorus bridge chorus chorus outro
+form: intro chorus verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
-bars: 12
-
-[section verse]
-bars: 12
-lyrics: I was a locked and airless room
-lyrics: I had the curtains pinned and drawn
-lyrics: You walked right in like early June
-lyrics: And tore the curtains down at dawn
+bars: 8
 
 [section chorus]
 bars: 12
-lyrics: Every window open
-lyrics: Let the whole world in
-lyrics: Every window open
-lyrics: I can breathe again
+lyrics: You said maybe (maybe!)
+lyrics: You didn't say no
+lyrics: You said maybe (maybe!)
+lyrics: I'm ready to go
+lyrics: I'm the happiest man alive
+lyrics: You said maybe
+
+[section verse]
+bars: 8
+lyrics: A year ago you told me
+lyrics: "Never call me again"
+lyrics: Today I asked you nicely
+lyrics: And you thought and counted to ten
 
 [section verse2]
-bars: 12
-lyrics: I've got a drumming in my chest
-lyrics: I've got a shout behind my teeth
-lyrics: Sometimes I hear the latches test
-lyrics: I kick the door and dance beneath
+bars: 8
+lyrics: I bought a brand new jacket
+lyrics: I told the man next door
+lyrics: I hired seven trumpets
+lyrics: I couldn't stop at four
 
 [section bridge]
-bars: 12
-lyrics: Wider (wider)
-lyrics: Higher (higher)
-lyrics: Louder (louder)
-lyrics: Love, come on in
+bars: 8
+lyrics: I know it's only coffee
+lyrics: I know, I know, I know
+lyrics: But I was down to nothing
+lyrics: So maybe is a whole lot more
 
 [section outro]
-bars: 12
+bars: 8

@@ -1,6 +1,6 @@
-# hold your nerve: 2026-12 mainstream rewrite, batch 5
+# count me back in: 2026-12 mainstream rewrite, batch 5
 id: s1163_glitter_tax
-title: Hold Your Nerve
+title: Count Me Back In
 artist: a178_nikki_vale
 year: 1988
 genre: pop80s
@@ -10,46 +10,47 @@ tod: morning
 weather: any
 season: any
 phase: any
-themes: hope, freedom
+themes: hope, rebuilding, work
 vocal: f
 source: library
 bpm: 105
 key: E minor
 style: Late 1980s big-hook synth-pop hit single built on sparkling keys and a punchy synth bass. Hard programmed drums up front in a slow, swaying pulse, with a bright overdriven guitar line, sweeping strings and sharp, robotic synth stabs. A bright, strong woman belts with joyful bite. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 96141
-form: intro verse chorus verse2 chorus bridge chorus chorus outro
+form: intro chorus verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
-[section verse]
-bars: 8
-lyrics: The floor is tilting under you
-lyrics: The big chairs tell you to sit down
-lyrics: You came to say a thing that's true
-lyrics: Don't swallow it to please the town
-
 [section chorus]
 bars: 12
-lyrics: Hold your nerve
-lyrics: Say your name
-lyrics: Let them stare, you don't swerve
-lyrics: Strike the truth and watch it flame
-lyrics: Hold, hold your nerve
+lyrics: Count me back in (count her in!)
+lyrics: I'm back on my feet
+lyrics: Count me back in (count her in!)
+lyrics: Give me back my seat
+lyrics: You thought I was done
+lyrics: Count me back in
+
+[section verse]
+bars: 8
+lyrics: I lost my job on Monday
+lyrics: I lost my man that week
+lyrics: I cried for one whole winter
+lyrics: I could hardly speak
 
 [section verse2]
 bars: 8
-lyrics: Your knees can shake, that's quite all right
-lyrics: Your voice can wobble when you start
-lyrics: They've got the table and the light
-lyrics: You've got the word that stops their hearts
+lyrics: I cut my hair on Sunday
+lyrics: I bought a bright red suit
+lyrics: Boss, I'm at your office
+lyrics: And I'm knocking with my boot
 
 [section bridge]
 bars: 8
-lyrics: One breath (one breath)
-lyrics: Chin up (chin up)
-lyrics: Mouth open (open)
-lyrics: Now let them have it
+lyrics: I'm scared (she's scared)
+lyrics: I'll say it, I'm scared
+lyrics: But I'd rather shake and try
+lyrics: Than sit at home and cry
 
 [section outro]
 bars: 8
