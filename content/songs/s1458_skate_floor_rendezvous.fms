@@ -1,59 +1,55 @@
-# fifteen percent: 2026-12-25 rewrite
+# under new management: 2026-12 mainstream rewrite, batch 5
 id: s1458_skate_floor_rendezvous
-title: Fifteen Percent
+title: Under New Management
 artist: a066_neon_carousel
 year: 1985
 genre: pop80s
-mood: tense, wry
+mood: tense, hopeful
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: work, love, night
+themes: love, humor, hope
 vocal: group
 source: library
-bpm: 118
-style: sleek 1985 synth-pop, minor key, strutting funky bass, gated drums, dark sparkling keyboards, sly male lead, sultry female group hook
+bpm: 108
+key: E minor
+style: Mid 1980s nightclub synth-pop hit single built on dark sparkling keyboards and a funky synth bass. Hard programmed drums up front in a bouncing, danceable groove, with busy hand percussion, a bright overdriven guitar line and a bold lead-synth hook. A sultry woman and a smooth man trade lines and sing the hooks together. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 89066
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:59
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: She found me singing in a Burbank lounge
-lyrics: For a couple of drinks and what I could scrounge
-lyrics: She had a long black car and a fountain pen
-lyrics: She said, "I've made a lot of pretty men."
-lyrics: She cut my hair, she chose my shoes
-lyrics: She told me which of my friends to lose
-lyrics: I signed on a napkin, then I signed again
-lyrics: In bed at noon with her fountain pen
+bars: 8
+lyrics: You say you've changed your wicked ways
+lyrics: You say you only stay out twice
+lyrics: You stand for me, you hum my praise
+lyrics: You never used to be this nice
+
 [section chorus]
-bars: 8
-lyrics: She takes fifteen percent
-lyrics: Of every dollar, every cent
-lyrics: That's by daylight, that's the rent
-lyrics: At night she takes the other eighty-five
+bars: 12
+lyrics: Under new management
+lyrics: Come on in and see
+lyrics: Under new management
+lyrics: Same old face, but a different me
+lyrics: Under new management
+
 [section verse2]
-bars: 16
-lyrics: Now there's a billboard on the Strip with my chin
-lyrics: Women at the stage door begging to get in
-lyrics: I smile, I sign, I check the time
-lyrics: Her driver's waiting and the night's not mine
-lyrics: I told her Friday that I'd like to be free
-lyrics: She poured me a drink and she sat on my knee
-lyrics: She said, "Go on, darling, the door's right there.
-lyrics: But who's going to know you with your regular hair?"
-[section solo]
 bars: 8
+lyrics: I've heard that song, I know the tune
+lyrics: I've seen that eyebrow go before
+lyrics: I'll try you on a month till June
+lyrics: So you can talk outside my door
+
 [section bridge]
 bars: 8
-lyrics: There's a new boy at the lounge, she was there last night
-lyrics: She says it's only business, and I guess she's right
-lyrics: I should be singing, I should be glad
-lyrics: I'm begging her to take a bigger cut than she had
+lyrics: (I'm reformed) Are you, though?
+lyrics: (Try me out) Maybe so
+lyrics: (One week free) Make it three
+lyrics: (Deal) We'll see, we'll see
+
 [section outro]
 bars: 8

@@ -1,55 +1,54 @@
-# pretend you don't know me: 2026-12-25 rewrite
+# half of every song: 2026-12 mainstream rewrite, batch 5
 id: s1540_pocket_full_of_quarters
-title: Pretend You Don't Know Me
+title: Half of Every Song
 artist: a066_neon_carousel
 year: 1985
 genre: pop80s
-mood: hopeful, wry
-energy: 4
+mood: melancholy, tender
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night, humor
+themes: loss, love, memory
 vocal: group
-bpm: 116
-style: glossy flirtatious 1985 nightclub pop, bouncing funky bass, gated drums, warm sparkling keyboards, sultry male and female vocals, group chorus
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:02
 source: library
+bpm: 83
+key: C major
+style: Mid 1980s nightclub synth-pop hit single built on dark sparkling keyboards and a funky synth bass. A crisp drum machine in a bouncing, danceable groove, with clean, clipped rhythm guitar, warm electric piano and a bold lead-synth hook. A sultry woman and a smooth man trade lines and sing the hooks together. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 72020
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Eight years married, two jobs, one bath
-lyrics: A checkbook that won't ever do the math
-lyrics: You snore, I forget about the garbage can
-lyrics: Come Saturday, I'm a dangerous man
-lyrics: You call a taxi and I take the truck
-lyrics: I spot you at the bar and I try my luck
-lyrics: You check for a ring where a ring ought to be
-lyrics: It's deep in my pocket where no one can see
+bars: 8
+lyrics: I took the daytime, you the night
+lyrics: We split the summer down the middle
+lyrics: We shook on it, we were polite
+lyrics: I kept a lot, it feels so little
+
 [section chorus]
 bars: 8
-lyrics: Pretend you don't know me, pretend you don't
-lyrics: Ask what I do, say you will, say you won't
-lyrics: Give me a fake name, one with some class
-lyrics: Pretend you don't know me, I'll buy you a glass
+lyrics: You still own half of every song
+lyrics: I can't play one all alone
+lyrics: Half of every song
+lyrics: Come and get it, come on home
+
 [section verse2]
-bars: 16
-lyrics: Tonight you're Simone and you're flying to Rome
-lyrics: I'm Dirk, I sell yachts, I've a ten-room home
-lyrics: You've never once seen me in socks on the floor
-lyrics: And you're not the woman who slams our back door
-[section solo]
 bars: 8
+lyrics: I hum the low part, wait for you
+lyrics: The high part never does arrive
+lyrics: It's such a foolish thing to do
+lyrics: It keeps a foolish love alive
+
 [section bridge]
 bars: 8
-lyrics: Last week a real stranger slid up to your side
-lyrics: He had Italian shoes and a much better ride
-lyrics: You listened, you smiled, and I couldn't breathe
-lyrics: You pointed at me, said, "That's who I leave with."
+lyrics: You can have the chorus
+lyrics: I can keep the rain
+lyrics: Or we could both be sorry
+lyrics: And sing it through again
+
 [section outro]
 bars: 8

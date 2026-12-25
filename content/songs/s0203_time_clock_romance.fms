@@ -1,60 +1,56 @@
-# whose house is this: 2026-12-25 rewrite
+# touch twice for yes: 2026-12 mainstream rewrite, batch 5
 id: s0203_time_clock_romance
-title: Whose House Is This
+title: Touch Twice for Yes
 artist: a066_neon_carousel
 year: 1986
 genre: pop80s
-mood: upbeat, wry
-energy: 5
+mood: tender, tense
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, love, humor
+themes: love, night
 vocal: group
-bpm: 124
-style: bright 1986 nightclub synth-pop, popping slap bass, gated drums, brassy synth stabs, flirty male and female group vocals, handclaps
-seed: 18420
-form: intro verse chorus verse2 chorus solo bridge chorus outro
 source: library
-# est 2:43
+bpm: 111
+key: B minor
+style: Mid 1980s nightclub synth-pop hit single built on dark sparkling keyboards and a funky synth bass. A crisp drum machine in a bouncing, danceable groove, with clean, clipped rhythm guitar, bright horn stabs and sharp, robotic synth stabs. A sultry woman and a smooth man trade lines and sing the hooks together. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
+seed: 18420
+form: intro verse pre chorus verse2 pre chorus solo chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: We started out on Sunset
-lyrics: Then a loft on Vine
-lyrics: Somebody's cousin's birthday
-lyrics: A jug of awful wine
-lyrics: Then eight of us in one car
-lyrics: And you were on my knee
-lyrics: You said you knew a fellow
-lyrics: With a pool and a key
-[section chorus]
 bars: 8
-lyrics: Whose house is this? Whose house is this?
-lyrics: Whose gin, whose rug, and who taught you to kiss?
-lyrics: I don't know you, you don't know him
-lyrics: The lights are low, come on in
-lyrics: Whose house is this?
+lyrics: The room is full of clever talk
+lyrics: It's much too loud to tell you this
+lyrics: You chew your straw, you watch me walk
+lyrics: You drum your lip, I nearly miss
+
+[section pre]
+bars: 4
+lyrics: No words (no words)
+lyrics: No sound (no sound)
+
+[section chorus]
+bars: 12
+lyrics: Touch twice for yes
+lyrics: Once if you're not sure
+lyrics: Touch twice for yes
+lyrics: And meet me by the door
+lyrics: Touch twice, yes, yes, touch twice for yes
+
 [section verse2]
-bars: 16
-lyrics: You're in a stranger's bathrobe
-lyrics: I'm in a stranger's hat
-lyrics: You've got a plane at seven
-lyrics: So we'd better skip the chat
-lyrics: There's wedding pictures smiling
-lyrics: Watching us from there
-lyrics: Nice people, never met them
-lyrics: We toast them on the stair
+bars: 8
+lyrics: You brush my shoulder passing by
+lyrics: You leave your perfume like a dare
+lyrics: I tap your wrist and wonder why
+lyrics: You make me wait, you make me stare
+
 [section solo]
 bars: 8
-[section bridge]
-bars: 8
-lyrics: A light comes on, a man comes down
-lyrics: He's got a golf club and a frown
-lyrics: We say, "Great party!" He says, "Who?
-lyrics: The party was next door, it was done at two."
+
 [section outro]
-bars: 4
+bars: 8

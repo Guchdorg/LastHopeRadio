@@ -1,53 +1,60 @@
-# don't ask how it went: 2026-12-25 rewrite
+# every light turns red: 2026-12 mainstream rewrite, batch 5
 id: s0339_terminal_nine
-title: Don't Ask How It Went
+title: Every Light Turns Red
 artist: a069_glass_metro
 year: 1985
 genre: pop80s
-mood: melancholy, tense
-energy: 3
+mood: tender, tense
+energy: 4
 tod: morning, evening
 weather: any
 season: any
 phase: any
-themes: work, love, loss
+themes: love, night
 vocal: m
 source: library
-bpm: 84
-style: brooding 1985 synth pop, minor key, ticking drum machine, heavy sequenced bass, glassy synth bells, smooth weary male vocal, restrained verses, aching chorus
+bpm: 123
+key: G minor
+style: Mid 1980s new romantic synth-pop hit single built on glittering arpeggios and cool, wide synthesizers. Big, punchy drums in a bouncing, danceable groove, with a bright overdriven guitar line, warm electric piano and soft, atmospheric synth pads. A smooth, melancholy young man sings high and clear. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 6160
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:40
+form: intro verse pre chorus verse2 pre chorus bridge chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: You knot my tie at a quarter to seven
-lyrics: You say I look like a man they can't threaten
-lyrics: I kiss you, I take the Evanston train
-lyrics: It's been since April they cancelled my name
-lyrics: I sit with the old men at Harold's till three
-lyrics: One cup of coffee, the second one's free
+lyrics: Your window down, your collar high
+lyrics: The avenue is wide and wet
+lyrics: You haven't said you'll say goodbye
+lyrics: You haven't said you won't, not yet
+
+[section pre]
+bars: 4
+lyrics: Slower, driver, slower
+lyrics: Give me one more mile
+
 [section chorus]
-bars: 8
-lyrics: Don't ask how it went
-lyrics: Put your mouth on my mouth, don't ask how it went
-lyrics: Pour me a tall one, the money's been spent
-lyrics: Love me like payday, don't ask how it went
+bars: 12
+lyrics: Every light turns red
+lyrics: When I wish it hard enough
+lyrics: Keep you here beside me
+lyrics: In the middle of our love
+lyrics: Every light turns red
+
 [section verse2]
 bars: 8
-lyrics: You've seen a dress in a window on State
-lyrics: You think there's a bonus, you say you can wait
-lyrics: I sold my father's gold watch on the Loop
-lyrics: I bought you the dress and I said it came through
-lyrics: "The fellows upstairs said to send their regards"
-lyrics: You kissed me. It felt like a mouthful of shards
+lyrics: I count the corners till you're gone
+lyrics: Your fingers drumming close to mine
+lyrics: I'd trade the rising of the sun
+lyrics: To stall forever at a sign
+
 [section bridge]
 bars: 8
-lyrics: Tonight there's a matchbook from Harold's by the sink
-lyrics: You're sitting up, and you've poured your own drink
-lyrics: You called at the office at twenty past two
-lyrics: A girl said, "Who?" And she said it to you
+lyrics: Don't turn green
+lyrics: Don't turn green
+lyrics: Stay, stay
+lyrics: In between
+
 [section outro]
-bars: 4
+bars: 8

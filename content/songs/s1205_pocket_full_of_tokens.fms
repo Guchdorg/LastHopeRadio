@@ -1,59 +1,54 @@
-# he told us both: 2026-12-25 rewrite
+# say something, handsome: 2026-12 mainstream rewrite, batch 5
 id: s1205_pocket_full_of_tokens
-title: He Told Us Both
+title: Say Something, Handsome
 artist: a178_nikki_vale
 year: 1987
 genre: pop80s
-mood: upbeat, wry
+mood: tender, tense
 energy: 4
 tod: evening
 weather: any
 season: any
 phase: any
-themes: love, friends, humor
+themes: love, humor
 vocal: f
-bpm: 118
-style: bright 1987 synth pop, snapping gated drums, bouncing synth bass, sparkling keys, two-part female harmonies, spirited adult female lead, triumphant singalong hook
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:43
 source: library
+bpm: 143
+key: E minor
+style: Late 1980s big-hook synth-pop hit single built on sparkling keys and a punchy synth bass. Big, punchy drums in a bouncing, danceable groove, with bright horn stabs, piano chords and soft, atmospheric synth pads. A bright, strong woman belts with joyful bite. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 71743
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 4
+bars: 12
+
 [section verse]
-bars: 16
-lyrics: I found your address on a dry cleaning slip
-lyrics: I put on my pearls and I bit on my lip
-lyrics: I rang at your door with a speech in my head
-lyrics: You answered it barefoot, your nose very red
-lyrics: I'd pictured a tiger, I'd pictured a queen
-lyrics: You clean people's teeth and your bathrobe is green
-lyrics: You said, "You're his sister! Come in from the snow
-lyrics: How was the bus ride from Toledo?"
+bars: 12
+lyrics: You've been staring half an hour
+lyrics: You've rehearsed it in your drink
+lyrics: You've got eyes of real power
+lyrics: You've got nothing else, I think
+
 [section chorus]
-bars: 8
-lyrics: He told us both, he told us both
-lyrics: The same little poem, the same little oath
-lyrics: He's lonely, he's tired, nobody knows
-lyrics: How hard it's been. He told us both
+bars: 12
+lyrics: Say something, handsome
+lyrics: Anything will do
+lyrics: Say something, handsome
+lyrics: I'm halfway stuck on you
+
 [section verse2]
-bars: 16
-lyrics: So we sat on your carpet and opened a jug
-lyrics: I showed you my locket, you spat in your mug
-lyrics: The very same heart with the very same curl
-lyrics: He must buy them in dozens, one heart to a girl
-lyrics: He cries at the anthem, he's frightened of geese
-lyrics: His mother still mails him his socks with a crease
-lyrics: We laughed till your neighbor was pounding the wall
-lyrics: I came there to hate you. I don't, not at all
-[section solo]
-bars: 8
+bars: 12
+lyrics: Tell me that you like my shoes
+lyrics: Tell me what the weather's for
+lyrics: You have nothing left to lose
+lyrics: I'm not waiting anymore
+
 [section bridge]
-bars: 8
-lyrics: He's coming at nine with a rose in his fist
-lyrics: We've pulled up three chairs and we've written a list
-lyrics: He'll ring with that smile and you'll open the door
-lyrics: I'll say, "Brother, darling!" and pour him some more
+bars: 12
+lyrics: Hello? (hello?)
+lyrics: Hello? (hello?)
+lyrics: Fine, I'll do it
+lyrics: Here I go
+
 [section outro]
-bars: 4
+bars: 12

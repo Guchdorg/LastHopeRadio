@@ -1,55 +1,55 @@
-# somebody saw you: 2026-12-25 rewrite
+# too much is just enough: 2026-12 mainstream rewrite, batch 5
 id: s0963_neighbor_boy_in_nineteen_eighty_nine
-title: Somebody Saw You
+title: Too Much Is Just Enough
 artist: a178_nikki_vale
 year: 1989
 genre: pop80s
-mood: tense, wry
+mood: defiant, hopeful
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night, humor
+themes: freedom, humor
 vocal: f
-bpm: 112
-style: gossipy 1989 dance pop, minor key, new jack swing drums, growling synth bass, orchestra stabs, sharp adult female vocal, whispering backing women, accusing hook
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:43
 source: library
+bpm: 125
+key: Bb major
+style: Late 1980s big-hook synth-pop hit single built on sparkling keys and a punchy synth bass. Big, punchy drums in a slinky, heavily syncopated groove, with clean, clipped rhythm guitar and sharp, robotic synth stabs. A bright, strong woman belts with joyful bite. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82387
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 8
+bars: 12
+
 [section verse]
-bars: 16
-lyrics: Darlene does color on North High Street
-lyrics: She hears every sin from that vinyl seat
-lyrics: She tips back my head and she lowers her voice
-lyrics: "Hon, I wouldn't tell you if I had a choice"
-lyrics: The Blue Room on Saturday, quarter to ten
-lyrics: A blonde in white fox and a man I call Ben
-lyrics: The man who had told me he's down with the flu
-lyrics: With a fever, he swore, of a hundred and two
+bars: 12
+lyrics: They say my laugh could crack a plate
+lyrics: They say my earrings need a permit
+lyrics: They say be small, sit down, and wait
+lyrics: I heard the rule, I don't confirm it
+
 [section chorus]
-bars: 8
-lyrics: Somebody saw you, somebody saw
-lyrics: Laughing with her at the end of the bar
-lyrics: Say people are jealous, say people are small
-lyrics: But somebody saw you, somebody saw
+bars: 12
+lyrics: Too much is just enough
+lyrics: Turn it up, turn it up
+lyrics: If you can't take the shine
+lyrics: Put your glasses on
+lyrics: Too much is just enough
+
 [section verse2]
-bars: 16
-lyrics: You come over Sunday with mums in your hand
-lyrics: You ask why I'm quiet, you reach for my hand
-lyrics: I ask how you're feeling, you say, "Pretty weak"
-lyrics: You cough like an actor, I pat at your cheek
-lyrics: I ask did you sleep, and you say like a stone
-lyrics: In bed by nine-thirty, all night and alone
+bars: 12
+lyrics: You want me quiet, want me beige
+lyrics: You want me folded like a letter
+lyrics: I'm twice as loud, I'm twice the rage
+lyrics: I wore it all and wore it better
+
 [section bridge]
-bars: 8
-lyrics: Now Darlene said nothing, I just used her name
-lyrics: I was two booths behind with a dentist named Shane
-lyrics: So cry if you want to, and I'll cry along
-lyrics: We can both be the victim, we can both be wrong
+bars: 12
+lyrics: More gold (more gold)
+lyrics: More noise (more noise)
+lyrics: More me (more me)
+lyrics: You're welcome, everybody
+
 [section outro]
-bars: 4
+bars: 12

@@ -218,9 +218,8 @@ Check the window. It fits.
 
 @intro_s0086_01
 #: category=intro for_song=s0086_rollerskate_radio
-Neon Carousel, She Works the Door, from eighty-five.
-He dumped the wrong woman.
-Now she has the clipboard.
+Neon Carousel, two voices and no shame at all.
+Let Them Look.
 
 @intro_s0089_01
 #: category=intro for_song=s0089_locker_number_seven
@@ -228,9 +227,8 @@ Chip Valentine, hurting very smoothly. Say the Other Name.
 
 @intro_s0090_01
 #: category=intro for_song=s0090_midnight_platform
-Glass Metro sounds like a station at three in the morning.
-My favorite place.
-Last Car North.
+Glass Metro, and a very good argument for staying put.
+Let the Last Train Go.
 
 @intro_s0092_01
 #: category=intro for_song=s0092_sparklers
@@ -245,9 +243,9 @@ I'll stop talking before I say something.
 
 @intro_s0099_01
 #: category=intro for_song=s0099_carousel_horses_at_closing_time days=3-
-Neon Carousel plays My Name Is Carol.
-She played a nurse on television.
-He can't seem to get past it.
+Neon Carousel wants to raise the stakes.
+I've got eleven crackers and a bottle cap.
+Double or Nothing.
 
 @intro_s0100_01
 #: category=intro for_song=s0100_static_in_the_stairwell
@@ -620,9 +618,9 @@ Foreman's Ledger, by Eli Montrose.
 
 @intro_s0203_01
 #: category=intro for_song=s0203_time_clock_romance days=3-
-Neon Carousel, with Whose House Is This.
-Three parties in one night.
-I've been to one, and I left early.
+A secret code from Neon Carousel.
+Touch Twice for Yes.
+I've been tapping the desk. No reply.
 
 @intro_s0206_01
 #: category=intro for_song=s0206_double_shift_dreams
@@ -914,9 +912,8 @@ One Stoplight, from Margaret Quill.
 
 @intro_s0338_01
 #: category=intro for_song=s0338_packed_the_car_at_midnight days=3-
-Neon Carousel, with Just the Ride Home.
-He holds her purse and her earrings all night.
-Nobody has asked how he is.
+Here's Neon Carousel, hanging on in the doorway.
+Slow to Leave.
 
 @intro_s0341_01
 #: category=intro for_song=s0341_bus_station_boy

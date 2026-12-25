@@ -1,61 +1,54 @@
-# sign by the x: 2026-12-25 rewrite
+# the quiet weighs a ton: 2026-12 mainstream rewrite, batch 5
 id: s1050_neon_over_the_parking_lot
-title: Sign by the X
+title: The Quiet Weighs a Ton
 artist: a217_cole_prentiss
 year: 1985
 genre: pop80s
 mood: melancholy, tender
-energy: 2
+energy: 3
 tod: day
 weather: any
 season: any
 phase: any
-themes: love, loss
+themes: loss, love
 vocal: m
 source: library
-bpm: 72
-style: huge lonely 1985 synth power ballad, minor key, cold wide synth pads, sparse drum machine, giant gated drums in the final chorus, aching adult male vocal
+bpm: 83
+key: Eb major
+style: Mid 1980s moody synth ballad pop hit single built on spacious synth pads and huge gated drums. Big, punchy drums in a straight, driving beat, with a bright overdriven guitar line and soft, atmospheric synth pads. An intense, emotional grown man starts hushed and ends at full voice. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 42011
 form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:53
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: The lawyer keeps a candy dish
-lyrics: He keeps a clock that's running fast
-lyrics: You nod at me the way you'd nod
-lyrics: At someone from your distant past
-lyrics: He slides the pages to my side
-lyrics: He shows me with his fingernail
-lyrics: You've signed it with your daddy's name
-lyrics: As easy as you'd sign for mail
+lyrics: I used to wish for peace, and so
+lyrics: I got it, wall to wall to floor
+lyrics: I never knew how loud you'd go
+lyrics: By not arriving anymore
+
 [section chorus]
 bars: 8
-lyrics: "Sign by the X," he says
-lyrics: "Sign by the X"
-lyrics: I've got the pen, I've got it hovering
-lyrics: And what comes next
-lyrics: As long as it's dry, I'm your husband
-lyrics: There's nine more lines to the text
-lyrics: Don't rush me, I'm still reading
-lyrics: Sign by the X
+lyrics: The quiet weighs a ton
+lyrics: It's sitting on my chest
+lyrics: Since you're gone, the quiet weighs a ton
+lyrics: I can't lift it, I confess
+
 [section verse2]
 bars: 8
-lyrics: I ask him what's "the party
-lyrics: Of the second part" to mean
-lyrics: I ask him for a glass of water
-lyrics: I admire his magazine
-lyrics: I ask him who gets Sunday mornings
-lyrics: He says that isn't in the file
-lyrics: I ask if you still sing while driving
-lyrics: You look at him. You almost smile.
+lyrics: I used to drum upon the wall
+lyrics: I used to sing to drive you mad
+lyrics: I'd give the whole of it, and all
+lyrics: To hear you tell me that was bad
+
 [section bridge]
-bars: 4
-lyrics: He's got a two o'clock outside
-lyrics: Your sister's looking for her keys
-lyrics: And then you put your hand on mine
-lyrics: And say, "Go on now. Honey, please."
+bars: 8
+lyrics: Make a sound
+lyrics: Slam a door
+lyrics: Call me names
+lyrics: I can't take it anymore
+
 [section outro]
-bars: 4
+bars: 8

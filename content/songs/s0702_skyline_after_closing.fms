@@ -1,55 +1,58 @@
-# shake his hand: 2026-12-25 rewrite
+# running out of blue: 2026-12 mainstream rewrite, batch 5
 id: s0702_skyline_after_closing
-title: Shake His Hand
+title: Running Out of Blue
 artist: a069_glass_metro
 year: 1985
 genre: pop80s
-mood: melancholy, tense
-energy: 2
+mood: melancholy, upbeat
+energy: 5
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night, loss
+themes: love, night
 vocal: m
-bpm: 76
-seed: 70048
 source: library
-style: slow 1985 synth ballad, minor key, lonely analog pads, sparse gated drums, fretless synth bass, hushed smooth male vocal, crowded-room loneliness, big final chorus
+bpm: 143
+key: G major
+style: Mid 1980s new romantic synth-pop hit single built on glittering arpeggios and cool, wide synthesizers. A crisp drum machine in a bouncing, danceable groove, with a bold lead-synth hook. A smooth, melancholy young man sings high and clear. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
+seed: 70048
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:22
 
 [section intro]
-bars: 4
+bars: 12
+
 [section verse]
-bars: 8
-lyrics: Three hundred people at the Lakeside Club
-lyrics: A punch bowl, a combo, a shoulder, a shove
-lyrics: And through all the dinner jackets and smoke
-lyrics: Your green dress, laughing at somebody's joke
-lyrics: You're bringing him over, you've got him in tow
-lyrics: "Darling, this is someone I used to know"
+bars: 12
+lyrics: The sky is thinning at the edge
+lyrics: The towers catching something gold
+lyrics: We're sitting barefoot on the ledge
+lyrics: Of everything we haven't told
+
 [section chorus]
-bars: 8
-lyrics: Shake his hand, smile and shake his hand
-lyrics: Say what a lovely wife to the lucky man
-lyrics: I had her at lunch in a room by the El
-lyrics: Shake his hand, and shake it well
+bars: 12
+lyrics: We're running out of blue
+lyrics: Running out of blue
+lyrics: One more dance before it's day
+lyrics: I'm not done with you
+lyrics: Running out of blue
+
 [section verse2]
-bars: 8
-lyrics: He's a nice man, that's the worst of the night
-lyrics: He fetches your wrap and he holds it just right
-lyrics: He tells me you've started pottery class
-lyrics: Mondays and Wednesdays, he says with a laugh
-lyrics: Mondays and Wednesdays, I nod and I sweat
-lyrics: He says you have nothing to show him as yet
+bars: 12
+lyrics: The birds are starting up their noise
+lyrics: The taxis yawning into gear
+lyrics: I'd rather have your sleepy voice
+lyrics: Than any morning coming here
+
 [section solo]
-bars: 8
+bars: 12
+
 [section bridge]
-bars: 8
-lyrics: Then "Come out to dinner," he says, "you're alone"
-lyrics: "A man shouldn't eat by himself on his own"
-lyrics: And you watch me over your glass, and you wait
-lyrics: And God help me, I say, "Would Saturday at eight?"
+bars: 12
+lyrics: Hold it (hold the dark)
+lyrics: Hold it (hold it down)
+lyrics: Pull the evening
+lyrics: Back across the town
+
 [section outro]
-bars: 4
+bars: 12

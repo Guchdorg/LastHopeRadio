@@ -1,59 +1,55 @@
-# burn the bonus: 2026-12-25 rewrite
+# it doesn't show: 2026-12 mainstream rewrite, batch 5
 id: s0741_postcards_to_grandmother
-title: Burn the Bonus
+title: It Doesn't Show
 artist: a069_glass_metro
 year: 1985
 genre: pop80s
-mood: upbeat, defiant
-energy: 5
+mood: melancholy, defiant
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: freedom, night, love
+themes: loss
 vocal: group
-bpm: 122
-style: bright driving 1985 synth pop, punchy synth brass, octave bass, big gated drums, bold smooth male lead, shouted group vocals, late night dance floor
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:53
 source: library
+bpm: 92
+key: G major
+style: Mid 1980s new romantic synth-pop hit single built on glittering arpeggios and cool, wide synthesizers. Hard programmed drums up front in a bouncing, danceable groove, with busy hand percussion and sharp, robotic synth stabs. A smooth, melancholy young man sings high and clear. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 82009
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Nine years of brown bags, never a fuss
-lyrics: Saving for something, not saying too much
-lyrics: Friday they handed me four thousand clear
-lyrics: More than I've seen for the whole of a year
-lyrics: You at the teller's cage, next one in line
-lyrics: Cashing the same kind of envelope as mine
-lyrics: You said, "Are you putting it safe in the bank?"
-lyrics: I looked at your mouth, and my good judgment sank
+bars: 8
+lyrics: I paint my mouth a perfect bow
+lyrics: I keep my voice as smooth as stone
+lyrics: You ask me how it's going, oh
+lyrics: It's going fine, I'm fine alone
+
 [section chorus]
 bars: 8
-lyrics: Burn the bonus, burn it with me
-lyrics: Oysters at midnight, a cab to the sea
-lyrics: There isn't a sea, so we'll drive till there is
-lyrics: Burn the bonus, burn it like this
+lyrics: It doesn't show
+lyrics: It doesn't show
+lyrics: All that you did to me
+lyrics: You'll never know
+lyrics: No, it doesn't show
+
 [section verse2]
-bars: 16
-lyrics: You bought a red coat and you left on the tag
-lyrics: I bought us a bottle too big for the bag
-lyrics: We tipped a piano man fifty to stay
-lyrics: We tipped him another to please go away
-lyrics: The top of the Hancock, a table for two
-lyrics: The whole city lit like it owed us one too
-lyrics: You told me you're leaving a man who keeps score
-lyrics: He counts out your carfare. You won't anymore.
-[section solo]
 bars: 8
+lyrics: I wear a smile that's pressed and clean
+lyrics: I laugh exactly on the beat
+lyrics: The coldest face you've ever seen
+lyrics: Is burning quietly underneath
+
 [section bridge]
 bars: 8
-lyrics: Sunday we're down to a dime and a key
-lyrics: You ask if I'm sorry, you're looking at me
-lyrics: I had a down payment, I had a good plan
-lyrics: I never felt rich till I emptied my hand
+lyrics: Look closer
+lyrics: Nothing
+lyrics: Well, maybe
+lyrics: One wet eyelash there
+
 [section outro]
 bars: 8

@@ -1,57 +1,57 @@
-# never saw your face: 2026-12-25 rewrite
+# cold applause: 2026-12 mainstream rewrite, batch 5
 id: s0845_brand_new_monday
-title: Never Saw Your Face
+title: Cold Applause
 artist: a066_neon_carousel
 year: 1986
 genre: pop80s
-mood: tense, melancholy
+mood: defiant, melancholy
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, love
+themes: loss, love
 vocal: group
-bpm: 108
-style: dark 1986 club synth-pop, minor key, throbbing funky bass, gated drums, icy keyboard stabs, breathy male lead, whispering female group vocals
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:16
 source: library
+bpm: 144
+key: B minor
+style: Mid 1980s nightclub synth-pop hit single built on dark sparkling keyboards and a funky synth bass. A crisp drum machine in a bouncing, danceable groove, with a bright overdriven guitar line and a bold lead-synth hook. A sultry woman and a smooth man trade lines and sing the hooks together. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82269
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
-bars: 8
+bars: 12
+
 [section verse]
-bars: 16
-lyrics: Downtown Saturday, the floor packed tight
-lyrics: I told my wife it's a client night
-lyrics: Somebody's shoulders settle into mine
-lyrics: Somebody's spine is keeping perfect time
-lyrics: You lean, I lean, we don't say a thing
-lyrics: Your hair's on my collar, your hand finds my ring
-lyrics: You turn it, you turn it, you know what it's for
-lyrics: You don't let go, and we sink toward the floor
+bars: 12
+lyrics: You cried on cue, you hit your mark
+lyrics: You knew exactly where to stand
+lyrics: You saved your sweetness for the dark
+lyrics: And read your sorry off your hand
+
 [section chorus]
-bars: 8
-lyrics: Don't turn around, don't turn around
-lyrics: Never saw your face, never heard a sound
-lyrics: If I don't get your name or see your eyes
-lyrics: I can drive on home and I won't have to lie
+bars: 12
+lyrics: Take your cold applause
+lyrics: I'm walking out before the bow
+lyrics: Take your cold applause
+lyrics: Who's clapping for you now
+
 [section verse2]
-bars: 16
-lyrics: Nine years married, I'm good at it
-lyrics: I've turned down a neighbor, a waitress, a friend
-lyrics: But this is only shoulders, only heat
-lyrics: A rhythm coming up through my feet
-lyrics: Three songs, four songs, I am still in the clear
-lyrics: It isn't cheating if there's no one here
+bars: 12
+lyrics: You say I never learned my part
+lyrics: You say I stepped on all your lines
+lyrics: I gave you something from the start
+lyrics: You gave me rehearsed goodbyes
+
 [section solo]
-bars: 8
+bars: 12
+
 [section bridge]
-bars: 8
-lyrics: Then the house lights stutter and the last song dies
-lyrics: I feel you turning and I shut my eyes
-lyrics: You whisper, "Goodnight, Raymond. Drive safe, Ray."
-lyrics: I never gave my name, and you walk away
+bars: 12
+lyrics: Curtain (bring it down)
+lyrics: Curtain (bring it down)
+lyrics: No encore
+lyrics: Not for you, not anymore
+
 [section outro]
-bars: 8
+bars: 12

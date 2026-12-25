@@ -1,53 +1,55 @@
-# her side of the closet: 2026-12-25 rewrite, model song
+# breathing next to me: 2026-12 mainstream rewrite, batch 5
 id: s1054_midnight_won_t_wait
-title: Her Side of the Closet
+title: Breathing Next to Me
 artist: a217_cole_prentiss
 year: 1989
 genre: pop80s
-mood: melancholy, tender
+mood: upbeat, tender
 energy: 2
 tod: night
 weather: any
 season: any
 phase: any
-themes: loss, memory, home
+themes: love, night
 vocal: m
 source: library
-bpm: 76
-style: dark 1989 synth power ballad, minor key, wide lonely synth pads, sparse drum machine, huge gated drums in the last chorus, aching adult male vocal, intimate and bruised
+bpm: 82
+key: Bb major
+style: Late 1980s moody synth ballad pop hit single built on spacious synth pads and huge gated drums. Steady, uncluttered drums in a slow, swaying pulse, with clean, clipped rhythm guitar, strummed acoustic guitar, sweeping strings and piano chords. An intense, emotional grown man starts hushed and ends at full voice. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 42015
 form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:44
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: The movers came Tuesday, they were done by three
-lyrics: They took the piano and they left the key
-lyrics: I'm fine in the kitchen, I'm fine down the hall
-lyrics: I sleep on the sofa with my face to the wall
-lyrics: There's only one door that I haven't been through
-lyrics: It still smells like winter, it still smells like you
+lyrics: No trumpet and no marching band
+lyrics: No rockets going off for show
+lyrics: The small warm weight of your left hand
+lyrics: Has got me scared to let it go
+
 [section chorus]
 bars: 8
-lyrics: Her side of the closet, forty hangers made of wire
-lyrics: One red dress still hanging like the last thing in a fire
-lyrics: I talk to it nightly, I say what I should
-lyrics: On her side of the closet, I'm finally good
+lyrics: You're breathing next to me
+lyrics: Don't stop, don't stop
+lyrics: Breathing next to me
+lyrics: I'd give all I've got
+lyrics: Just breathing, breathing next to me
+
 [section verse2]
 bars: 8
-lyrics: You left the red one, the zipper was torn
-lyrics: From the night at your sister's, the night of the storm
-lyrics: We never did make it as far as the bed
-lyrics: You said, "You can fix that." I laughed it off instead
-lyrics: You asked me for two things, a hand and an ear
-lyrics: I gave you a mortgage and I gave you a year
+lyrics: I've kicked the thunder till it bled
+lyrics: I've beaten daylight flat as tin
+lyrics: Now one slow sigh across the bed
+lyrics: Can knock me down and pull me in
+
 [section bridge]
-bars: 4
-lyrics: So I learned how to sew from a library book
-lyrics: Eleven bent needles is all that it took
-lyrics: It closes so smoothly, you'd never know
-lyrics: And there's nobody here I can show
+bars: 8
+lyrics: In, and I'm lucky
+lyrics: Out, and I'm afraid
+lyrics: In, and you've got me
+lyrics: Stay, stay, stay
+
 [section outro]
-bars: 4
+bars: 8

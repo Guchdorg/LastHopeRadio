@@ -1,63 +1,55 @@
-# tell me what i did: 2026-12-25 rewrite
+# hold your nerve: 2026-12 mainstream rewrite, batch 5
 id: s1163_glitter_tax
-title: Tell Me What I Did
+title: Hold Your Nerve
 artist: a178_nikki_vale
 year: 1988
 genre: pop80s
-mood: upbeat, wry
-energy: 5
+mood: tense, hopeful
+energy: 3
 tod: morning
 weather: any
 season: any
 phase: any
-themes: humor, friends, love
+themes: hope, freedom
 vocal: f
 source: library
-bpm: 126
-style: giddy 1988 dance pop, thumping drum machine, octave synth bass, orchestra hits, bright keys, husky laughing adult female vocal, shouted group hook, morning after panic
+bpm: 105
+key: E minor
+style: Late 1980s big-hook synth-pop hit single built on sparkling keys and a punchy synth bass. Hard programmed drums up front in a slow, swaying pulse, with a bright overdriven guitar line, sweeping strings and sharp, robotic synth stabs. A bright, strong woman belts with joyful bite. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 96141
-form: intro verse pre-chorus chorus verse2 pre-chorus chorus solo bridge chorus outro
-# est 3:18
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: Woke up in sequins
-lyrics: Shoes in the sink
-lyrics: Somebody's necktie
-lyrics: Worse than you think
-lyrics: Twelve books of matches
-lyrics: Cake in a glove
-lyrics: Ronnie, it's Nikki
-lyrics: Help me, my love
-[section pre-chorus]
-bars: 8
-lyrics: Start at the top
-lyrics: Don't let me stop you
+lyrics: The floor is tilting under you
+lyrics: The big chairs tell you to sit down
+lyrics: You came to say a thing that's true
+lyrics: Don't swallow it to please the town
+
 [section chorus]
-bars: 16
-lyrics: Tell me what I did, tell me what I did
-lyrics: Did I dance on the bar, did I blow off the lid
-lyrics: If it's awful, go slow, but don't you dare skip
-lyrics: Come on, honey, tell me what I did
+bars: 12
+lyrics: Hold your nerve
+lyrics: Say your name
+lyrics: Let them stare, you don't swerve
+lyrics: Strike the truth and watch it flame
+lyrics: Hold, hold your nerve
+
 [section verse2]
 bars: 8
-lyrics: You say at eleven
-lyrics: I went for the mike
-lyrics: Told the whole party
-lyrics: What marriage was like
-lyrics: At twelve I told Gary
-lyrics: Who signs all my pay
-lyrics: He dances like luggage
-lyrics: And should stay away
-[section solo]
-bars: 8
+lyrics: Your knees can shake, that's quite all right
+lyrics: Your voice can wobble when you start
+lyrics: They've got the table and the light
+lyrics: You've got the word that stops their hearts
+
 [section bridge]
 bars: 8
-lyrics: The man with the dimple who carried me in?
-lyrics: You mean he's still here, and he's shaving his chin?
-lyrics: He's wearing my bathrobe? Well, heaven forbid
-lyrics: Hang up, I'm busy. I'll find out what I did
+lyrics: One breath (one breath)
+lyrics: Chin up (chin up)
+lyrics: Mouth open (open)
+lyrics: Now let them have it
+
 [section outro]
-bars: 4
+bars: 8

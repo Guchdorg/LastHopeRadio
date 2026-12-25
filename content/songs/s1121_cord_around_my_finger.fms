@@ -1,55 +1,55 @@
-# thursday woman: 2026-12-25 rewrite
+# i like me like this: 2026-12 mainstream rewrite, batch 5
 id: s1121_cord_around_my_finger
-title: Thursday Woman
+title: I Like Me Like This
 artist: a178_nikki_vale
 year: 1987
 genre: pop80s
-mood: melancholy, tender
+mood: upbeat, tender
 energy: 3
 tod: evening, night
 weather: any
 season: any
 phase: any
-themes: love, loss, night
+themes: love
 vocal: f
 source: library
 bpm: 100
-style: aching 1987 synth pop, minor key, big gated drums, slow punchy synth bass, chiming keys, full throated adult female vocal, lonely verses, huge chorus
+key: G major
+style: Late 1980s big-hook synth-pop hit single built on sparkling keys and a punchy synth bass. A crisp drum machine in a straight, driving beat, with strummed acoustic guitar and soft, atmospheric synth pads. A bright, strong woman belts with joyful bite. The delivery is close and breathy, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 35965
 form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:53
 
 [section intro]
-bars: 4
-[section verse]
-bars: 16
-lyrics: I broil him the steak that he's not allowed
-lyrics: I get him in stocking feet, far from the crowd
-lyrics: I bought the good glasses, I turn down the sheets
-lyrics: On Thursdays from seven my life is complete
-lyrics: He talks about her when he's had two or three
-lyrics: She's taking a class and she's planted a tree
-lyrics: I nod like a nurse and I rub at his back
-lyrics: And I know that she takes her coffee black
-[section chorus]
 bars: 8
-lyrics: I'm a Thursday woman, I'm a quarter to ten
-lyrics: When he looks at his watch and he's hers again
-lyrics: She's got six days and his name on the door
-lyrics: Thursday woman, what are you waiting for
-[section verse2]
+
+[section verse]
+bars: 8
+lyrics: Morning on the hotel sheet
+lyrics: You're tracing circles on my back
+lyrics: The sun is nibbling at my feet
+lyrics: I've got no wish to hurry that
+
+[section chorus]
 bars: 12
-lyrics: Christmas fell Thursday, I thought I had won
-lyrics: I roasted a bird and I waited till one
-lyrics: He came by on Friday, so sorry, so sweet
-lyrics: With a scarf in a box and no time to eat
-lyrics: The ribbon was curled and the corners were flat
-lyrics: And I knew who had wrapped it. She's good at that
+lyrics: I like me like this
+lyrics: Lazy in your light
+lyrics: I like me like this
+lyrics: Laughing from your kiss
+lyrics: Oh, I like me like this
+
+[section verse2]
+bars: 8
+lyrics: I used to fix my face and hair
+lyrics: I used to measure what I said
+lyrics: Now look at me without a care
+lyrics: A crown of pillow on my head
+
 [section bridge]
 bars: 8
-lyrics: Last week at the market I stood in her line
-lyrics: A tired pretty woman with eyes just like mine
-lyrics: She was buying his razors, I think that she knew
-lyrics: And she smiled at me kindly. The worst she could do
+lyrics: A crease across your cheek
+lyrics: Sugar on your thumb
+lyrics: I could lick it off
+lyrics: Look what I've become
+
 [section outro]
 bars: 8

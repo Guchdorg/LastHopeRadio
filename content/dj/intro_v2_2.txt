@@ -1042,9 +1042,8 @@ I was accused of it once. Turned out they meant somebody else.
 
 @intro_s0519_02
 #: category=intro for_song=s0519_glass_towers_after_dark
-Glass Metro, I've Seen the List.
-Office romance, twenty-six names, one yellow sheet.
-I work alone, and I've never felt so lucky.
+If you don't know what time it is, good.
+All the Clocks Disagree.
 
 @intro_s0520_02
 #: category=intro for_song=s0520_wish_on_a_blinking_plane

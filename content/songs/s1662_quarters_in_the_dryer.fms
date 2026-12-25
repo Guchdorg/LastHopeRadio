@@ -1,58 +1,54 @@
-# he fixed the gate: 2026-12-25 rewrite
+# every window open: 2026-12 mainstream rewrite, batch 5
 id: s1662_quarters_in_the_dryer
-title: He Fixed the Gate
+title: Every Window Open
 artist: a217_cole_prentiss
 year: 1987
 genre: pop80s
-mood: melancholy, wry
-energy: 3
+mood: upbeat, tender
+energy: 4
 tod: day
 weather: any
 season: any
 phase: any
-themes: love, home, loss
+themes: love, freedom
 vocal: m
 source: library
-bpm: 92
-style: driving 1987 synth power ballad, minor key, steady synth bass, chiming chorused guitar, big gated snare, gritty emotional adult male vocal, bitter and wide
+bpm: 133
+key: C major
+style: Late 1980s moody synth ballad pop hit single built on spacious synth pads and huge gated drums. Steady, uncluttered drums in a slinky, heavily syncopated groove, with clean, clipped rhythm guitar, sweeping strings and piano chords. An intense, emotional grown man starts hushed and ends at full voice. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 72060
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:18
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
-bars: 8
+bars: 12
+
 [section verse]
-bars: 16
-lyrics: I don't go by there, I just happen through
-lyrics: It's only nine miles out of my way
-lyrics: I wanted to see if the maple still grew
-lyrics: And I saw what he did Saturday
-lyrics: He had on a tool belt, he had a new level
-lyrics: He had a flat pencil stuck over his ear
-lyrics: He went at that thing like he went at the devil
-lyrics: I'd been meaning to get to it for years
+bars: 12
+lyrics: I was a locked and airless room
+lyrics: I had the curtains pinned and drawn
+lyrics: You walked right in like early June
+lyrics: And tore the curtains down at dawn
+
 [section chorus]
-bars: 8
-lyrics: He fixed the gate
-lyrics: It swings and it latches, it hangs nice and straight
-lyrics: Six years you asked me, I told you to wait
-lyrics: It took him one morning
-lyrics: He fixed the gate
+bars: 12
+lyrics: Every window open
+lyrics: Let the whole world in
+lyrics: Every window open
+lyrics: I can breathe again
+
 [section verse2]
-bars: 16
-lyrics: The porch has been painted, the gutters are clean
-lyrics: The step I stepped over is solid as stone
-lyrics: You came out with two glasses, in faded old jeans
-lyrics: And you laughed in a way I had thought was my own
-lyrics: You put your cold glass to the back of his neck
-lyrics: He jumped and he grabbed you, you let yourself fall
-lyrics: I had the truck running, I had the thing in reverse
-lyrics: And I sat there and couldn't back up at all
+bars: 12
+lyrics: I've got a drumming in my chest
+lyrics: I've got a shout behind my teeth
+lyrics: Sometimes I hear the latches test
+lyrics: I kick the door and dance beneath
+
 [section bridge]
-bars: 8
-lyrics: He saw me there idling, he walked to the truck
-lyrics: A nice enough fellow, not terribly tall
-lyrics: He asked did I know where the water shuts off
-lyrics: And I told him. God help me, I told him it all
+bars: 12
+lyrics: Wider (wider)
+lyrics: Higher (higher)
+lyrics: Louder (louder)
+lyrics: Love, come on in
+
 [section outro]
-bars: 4
+bars: 12

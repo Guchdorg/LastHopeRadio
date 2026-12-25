@@ -1,57 +1,55 @@
-# she works the door: 2026-12-25 rewrite
+# let them look: 2026-12 mainstream rewrite, batch 5
 id: s0086_rollerskate_radio
-title: She Works the Door
+title: Let Them Look
 artist: a066_neon_carousel
 year: 1985
 genre: pop80s
-mood: wry, defiant
+mood: tender, defiant
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night, humor
+themes: love, freedom
 vocal: group
 source: library
-bpm: 112
-style: slinky 1985 nightclub synth-pop, funky bass, gated drums, dark sparkling keyboards, sultry male lead, cool female group answers
+bpm: 119
+key: G major
+style: Mid 1980s nightclub synth-pop hit single built on dark sparkling keyboards and a funky synth bass. A crisp drum machine in a bouncing, danceable groove, with clean, clipped rhythm guitar and a bold lead-synth hook. A sultry woman and a smooth man trade lines and sing the hooks together. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 8601
 form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:51
 
 [section intro]
-bars: 8
+bars: 12
+
 [section verse]
-bars: 16
-lyrics: Friday on La Brea, the line's around the block
-lyrics: I told my date that I never have to knock
-lyrics: I know the owner and the man who pours
-lyrics: I didn't know that Dina works the doors
-lyrics: She's cropped her hair, she wears a tux
-lyrics: She reads the list and says, "Tough luck."
-lyrics: Last time I saw her, crying on my stair
-lyrics: Now she looks right through me, nobody there
+bars: 12
+lyrics: You take the left side of the floor
+lyrics: I take whatever's left of you
+lyrics: We never asked what we were for
+lyrics: We only know what we can do
+
 [section chorus]
-bars: 8
-lyrics: She works the door, she works the door
-lyrics: And I'm not anybody anymore
-lyrics: I said, "It's me." She said, "What for?"
-lyrics: You don't get in when she works the door
+bars: 12
+lyrics: Let them look, let them look
+lyrics: Put your hand where they can see
+lyrics: Let them talk, let them talk
+lyrics: You look good on me
+lyrics: Let them look
+
 [section verse2]
-bars: 16
-lyrics: I tried a fifty, she tucked it in my vest
-lyrics: She waved my dentist in, and that guy's barely dressed
-lyrics: My date went in and never said goodbye
-lyrics: With a drummer who comes up to my tie
-lyrics: I waited till the busboys hit the street
-lyrics: She came out barefoot, counting her receipts
-lyrics: I said I had it coming, she said, "Sure you did, and more.
-lyrics: I waited up two years, you can wait outside a door."
+bars: 12
+lyrics: The ice is melting in their drinks
+lyrics: Their mouths are tight as buttoned gloves
+lyrics: They hate how little either thinks
+lyrics: Of asking them before we love
+
 [section bridge]
-bars: 8
-lyrics: I'd love to say I'm angry
-lyrics: I'd love to say I'm through
-lyrics: But nobody in Hollywood
-lyrics: Looks half as good as you
+bars: 12
+lyrics: (Are you shy?) Not anymore
+lyrics: (Are you sure?) I'm very sure
+lyrics: (Do you care?) Not what they say
+lyrics: (Then come here) I'm on my way
+
 [section outro]
-bars: 8
+bars: 12

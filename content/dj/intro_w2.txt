@@ -147,9 +147,8 @@ A church, a farm supply store, a barn that leans. Everybody has a road like that
 
 @intro_s0339_01
 #: category=intro for_song=s0339_terminal_nine
-Glass Metro, nineteen eighty-five.
-A man puts on a tie every morning with nowhere to take it.
-This is Don't Ask How It Went.
+Glass Metro wants the whole town to stop for them.
+Every Light Turns Red.
 
 @intro_s0340_01
 #: category=intro for_song=s0340_top_down_to_taylorsville
@@ -693,9 +692,8 @@ The corn is cut and standing in tents like a village. Quiet, soft and old. I'd p
 
 @intro_s0519_01
 #: category=intro for_song=s0519_glass_towers_after_dark
-Glass Metro, nineteen eighty-five, I've Seen the List.
-A man knows something she needs to hear before Friday.
-Tell her, Jim. Tell her on Monday.
+Glass Metro, and All the Clocks Disagree.
+Mine says nine. The other one says Tuesday.
 
 @intro_s0520_01
 #: category=intro for_song=s0520_wish_on_a_blinking_plane

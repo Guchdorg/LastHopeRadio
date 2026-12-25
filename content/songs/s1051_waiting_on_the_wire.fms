@@ -1,60 +1,55 @@
-# he never brings it up: 2026-12-25 rewrite
+# iron weather: 2026-12 mainstream rewrite, batch 5
 id: s1051_waiting_on_the_wire
-title: He Never Brings It Up
+title: Iron Weather
 artist: a217_cole_prentiss
 year: 1986
 genre: pop80s
-mood: melancholy, tender
-energy: 2
+mood: defiant, melancholy
+energy: 3
 tod: any
 weather: any
 season: any
 phase: any
-themes: friends, work, loss
+themes: freedom, rebuilding
 vocal: m
 source: library
-bpm: 80
-style: brooding 1986 power ballad, minor key, low synth drone, lonely electric piano, huge gated drums, crying guitar, weathered emotional adult male vocal
+bpm: 120
+key: G minor
+style: Mid 1980s moody synth ballad pop hit single built on spacious synth pads and huge gated drums. Big, punchy drums in a slinky, heavily syncopated groove, with clean, clipped rhythm guitar and a bold lead-synth hook. An intense, emotional grown man starts hushed and ends at full voice. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 42012
-form: intro verse chorus verse2 solo bridge chorus outro
-# est 2:48
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: The winter the foundry cut half of the line
-lyrics: Gil wrote me a check on the hood of his truck
-lyrics: Three thousand dollars. He said, "Take your time."
-lyrics: He folded it over and wished me good luck
-lyrics: That's two years ago on the second of March
-lyrics: I've been working since June and I'm doing all right
-lyrics: And I bought an old boat, and he helped with the parts
-lyrics: And I've sat at his table most Saturday nights
+lyrics: A painted smile, a marble chair
+lyrics: A hundred hands that never touch
+lyrics: You sell the sky, you rent the air
+lyrics: You promise little, charge so much
+
 [section chorus]
-bars: 8
-lyrics: And he never brings it up
-lyrics: He just asks about my mother and he fills my cup
-lyrics: I wish that he would holler, throw me in the dirt
-lyrics: But he's so damn kind, and the kindness hurts
-lyrics: He never brings it up
+bars: 12
+lyrics: Here comes the iron weather
+lyrics: (Iron weather)
+lyrics: Hail on your marble face
+lyrics: Here comes the iron weather
+lyrics: Watch it crack, watch it break
+
 [section verse2]
 bars: 8
-lyrics: There's a blue plastic tarp where his shingles should be
-lyrics: His wife's taken nights at a counter downtown
-lyrics: He still gets the tab when he's eating with me
-lyrics: And I sit there and let him, and look at the ground
-lyrics: I drove there on Sunday with half in my coat
-lyrics: I practiced a speech at the glass of the door
-lyrics: He asked, "Are you hungry?" and passed me the roast
-lyrics: And I ate it, and I couldn't talk any more
-[section solo]
-bars: 8
+lyrics: I was your favorite, wore your ring
+lyrics: I clapped whenever you were cruel
+lyrics: You kissed like you were signing things
+lyrics: I'm done with being your best tool
+
 [section bridge]
 bars: 8
-lyrics: I've crossed the street when I saw him ahead
-lyrics: I've let him keep knocking and sat where I sit
-lyrics: I've told him I'm busy, I've told him I'm dead
-lyrics: I'm losing the one friend I've got over it
+lyrics: Drum on the ceiling
+lyrics: Drum on your name
+lyrics: Drum till the statue
+lyrics: Splits down the frame
+
 [section outro]
-bars: 4
+bars: 8

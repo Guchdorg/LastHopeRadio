@@ -32,33 +32,30 @@ This is one of my karaoke songs, and I do the strings part too.
 
 @intro_s1050_01
 #: category=intro for_song=s1050_neon_over_the_parking_lot
-Cole Prentiss, Sign by the X.
-A man takes a very long time with a pen.
-Big drum at the end. He needs it.
+Cole Prentiss starts soft. Don't trust it.
+The Quiet Weighs a Ton.
 
 @intro_s1051_01
 #: category=intro for_song=s1051_waiting_on_the_wire
-Cole Prentiss owes a friend some money.
-The friend is being very nice about it.
-He Never Brings It Up.
+Cole Prentiss is angry at something large.
+Iron Weather.
+Hold on to your cups.
 
 @intro_s1052_01
 #: category=intro for_song=s1052_glass_between_us
-Cole Prentiss is listening to the neighbors.
-He's rooting for the argument.
-Go On and Fight.
+Cole Prentiss counts you in.
+Right on the Downbeat.
+I came in early. I always do.
 
 @intro_s1053_01
 #: category=intro for_song=s1053_last_bus_out_of_your_town
-Cole Prentiss started out as a drummer.
-This one's for his singer.
-I Still Count Four.
+Cole Prentiss waited until the very last second.
+If You Turn Around.
 
 @intro_s1054_01
 #: category=intro for_song=s1054_midnight_won_t_wait
-Cole Prentiss, Her Side of the Closet, from eighty-nine.
-He learns to sew in this one.
-I wasn't ready for that. Tissues are by the turntable.
+A gentle one from a loud man.
+Cole Prentiss, Breathing Next to Me.
 
 @intro_s1055_01
 #: category=intro for_song=s1055_one_candle_in_the_window

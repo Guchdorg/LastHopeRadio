@@ -122,9 +122,8 @@ Anyway, nice song. Truly.
 
 @intro_s1703_01
 #: category=intro for_song=s1703_food_court_wishing_well
-Glass Metro, and Let That Train Go.
-Somebody sensible is about to miss the last one home.
-I've been sensible. Turn it up.
+Glass Metro draws a map with one place on it.
+Capital City.
 
 @intro_s1704_01
 #: category=intro for_song=s1704_answering_machine_tape

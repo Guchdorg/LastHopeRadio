@@ -1,55 +1,55 @@
-# dressed like her: 2026-12-25 rewrite
+# i picked you: 2026-12 mainstream rewrite, batch 5
 id: s1247_mall_fountain_wish
-title: Dressed Like Her
+title: I Picked You
 artist: a178_nikki_vale
 year: 1987
 genre: pop80s
-mood: tense, melancholy
-energy: 4
+mood: tender, defiant
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night, home
+themes: love
 vocal: f
 source: library
-bpm: 108
-style: jealous 1987 synth pop, minor key, throbbing synth bass, hard gated drums, glassy keyboard arpeggios, intense adult female vocal, breathy verses, belted chorus
+bpm: 106
+key: E major
+style: Late 1980s big-hook synth-pop hit single built on sparkling keys and a punchy synth bass. Big, punchy drums in a straight, driving beat, with a bright overdriven guitar line and soft, atmospheric synth pads. A bright, strong woman belts with joyful bite. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 6291
 form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:49
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: I saw how you watched her at Carol's affair
-lyrics: A woman in green with a twist in her hair
-lyrics: You lost your whole sentence, you held up your fork
-lyrics: A man with your mouth, and you couldn't talk
-lyrics: I didn't get angry, I didn't say a word
-lyrics: I asked who had cut it, as if I preferred
-lyrics: By Tuesday I'd found it, the very same green
-lyrics: A size I can't breathe in, a price that's obscene
-[section chorus]
 bars: 8
-lyrics: Now I'm dressed like her, I'm dressed like her
-lyrics: I turn like she turns and I purr like she'd purr
-lyrics: You're looking at me like you looked at her then
-lyrics: And I don't know how to be me again
-[section verse2]
+lyrics: There were smoother ones than you
+lyrics: Silver tongues and silver spoons
+lyrics: Not a one could whistle through
+lyrics: A broken tooth and bend the moon
+
+[section chorus]
 bars: 12
-lyrics: You've never been better, you're home before six
-lyrics: You bring me gardenias, you're up to old tricks
-lyrics: You pull down the shades in the middle of noon
-lyrics: You haven't been like this since our honeymoon
-lyrics: I sleep with my hair pinned, I practice her laugh
-lyrics: The woman you married is down to a half
+lyrics: I picked you, I picked you
+lyrics: Crooked grin and all
+lyrics: I picked you, and I'd pick you twice
+lyrics: Let the fancy ones fall
+lyrics: I picked you
+
+[section verse2]
+bars: 8
+lyrics: They send diamonds, I send back
+lyrics: You bring one plum and bite it first
+lyrics: You kiss like you were dying of thirst
+lyrics: I've had the best, I want your worst
+
 [section bridge]
 bars: 8
-lyrics: Last night in the dark you were tender and slow
-lyrics: You touched me like someone you wanted to know
-lyrics: You said, "You're a stranger," and pulled me in near
-lyrics: And you sounded so happy that I wasn't here
+lyrics: Not the money
+lyrics: Not the shine
+lyrics: That rough laugh against my spine
+lyrics: Mine, mine, mine
+
 [section outro]
 bars: 8

@@ -1,59 +1,58 @@
-# tip the doorman: 2026-12-25 rewrite
+# nobody else awake: 2026-12 mainstream rewrite, batch 5
 id: s1743_escalator_lights
-title: Tip the Doorman
+title: Nobody Else Awake
 artist: a069_glass_metro
 year: 1985
 genre: pop80s
-mood: tense, wry
+mood: upbeat, tender
 energy: 4
 tod: night
 weather: any
 season: fall
 phase: any
-themes: night, work, love
+themes: love, night
 vocal: m
 source: library
-bpm: 108
-style: sinister sleek 1985 synth pop, minor key, stalking synth bass, dry electronic drums, muted guitar, cold bell synth, sly smooth low male vocal
+bpm: 132
+key: C minor
+style: Mid 1980s new romantic synth-pop hit single built on glittering arpeggios and cool, wide synthesizers. A crisp drum machine in a slinky, heavily syncopated groove, with a bright overdriven guitar line and sharp, robotic synth stabs. A smooth, melancholy young man sings high and clear. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 85955
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:16
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Nine-ninety Lake Shore, I stand by the brass
-lyrics: Gold on my shoulders, I don't miss who'll pass
-lyrics: Mrs. Devereaux comes down at eight
-lyrics: Says, "If he calls, I am working late"
-lyrics: Folds me a twenty as small as a stamp
-lyrics: Steps to a gray sedan under the lamp
-lyrics: Mister comes home on the Wednesday flight
-lyrics: Folds me a fifty: "Who took her tonight?"
-[section chorus]
 bars: 8
-lyrics: Tip the doorman, tip him well
-lyrics: He's got nothing but time and a story to sell
-lyrics: He holds your umbrella, he's holding your life
-lyrics: Tip the doorman, ask your wife
+lyrics: The elevators hang asleep
+lyrics: The avenues have closed their eyes
+lyrics: I've got a secret you can keep
+lyrics: It's warmer than the city skies
+
+[section chorus]
+bars: 12
+lyrics: Nobody else awake
+lyrics: Just the hum of your throat
+lyrics: Nobody else awake
+lyrics: Just the snap of your coat
+lyrics: Nobody else awake
+
 [section verse2]
-bars: 16
-lyrics: I tell the husband she went to her aunt
-lyrics: I tell the lady he asks, but I can't
-lyrics: Lately the boyfriend's been tipping me too
-lyrics: He wants to know if there's somebody new
-lyrics: I have a boat on a lot in Racine
-lyrics: Paid for by people who like to stay clean
-lyrics: All of them call me their very good friend
-lyrics: None of them know what I make in the end
+bars: 8
+lyrics: You whisper something close to rude
+lyrics: The ice machine applauds downstairs
+lyrics: We've got the planet and the mood
+lyrics: We've got your stockings on the chairs
+
 [section solo]
 bars: 8
+
 [section bridge]
 bars: 8
-lyrics: Tonight she came down with no coat in the rain
-lyrics: No car was waiting, she asked me my name
-lyrics: Six years I've carried her parcels upstairs
-lyrics: I said, "It's Louis," and stood there and stared
+lyrics: Softly, softly
+lyrics: Closer to the ear
+lyrics: Softly, softly
+lyrics: No one knows we're here
+
 [section outro]
 bars: 8

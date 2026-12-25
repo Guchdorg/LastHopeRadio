@@ -1,57 +1,50 @@
-# get the story right: 2026-12-25 rewrite
+# kiss me out loud: 2026-12 mainstream rewrite, batch 5
 id: s1289_two_laps_past_midnight
-title: Get the Story Right
+title: Kiss Me Out Loud
 artist: a178_nikki_vale
 year: 1987
 genre: pop80s
-mood: upbeat, defiant
-energy: 5
+mood: upbeat, tender
+energy: 4
 tod: day, evening
 weather: any
 season: any
 phase: any
-themes: love, freedom, humor
+themes: love
 vocal: f
 source: library
-bpm: 124
-style: brassy 1987 synth pop, stomping gated drums, punchy synth bass, synth brass fanfares, bold laughing adult female vocal, chanted backing shouts, victorious hook
+bpm: 121
+key: Bb major
+style: Late 1980s big-hook synth-pop hit single built on sparkling keys and a punchy synth bass. Big, punchy drums in a straight, driving beat, with bright horn stabs, a saxophone answering the voice and warm electric piano. A bright, strong woman belts with joyful bite. The delivery is dry and direct, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 70751
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:35
+form: intro verse chorus verse2 chorus solo chorus outro
 
 [section intro]
-bars: 4
+bars: 12
+
 [section verse]
-bars: 16
-lyrics: I hear I'm a scandal at Trinity Church
-lyrics: I hear I left Harold alone in the lurch
-lyrics: I hear there's a banker, I hear there's a yacht
-lyrics: Girls, this is Columbus. A yacht we have not
-lyrics: You huddle at lunch with your menus up high
-lyrics: And you whisper so loud that the waiters reply
-lyrics: Marlene does the talking, Joanne takes the notes
-lyrics: And Bev adds the parts where I take off my clothes
+bars: 12
+lyrics: No more corners, no more codes
+lyrics: No more meeting on the sly
+lyrics: I want your name in capitals
+lyrics: Across the middle of the sky
+
 [section chorus]
-bars: 8
-lyrics: Get the story right, get the story right
-lyrics: I didn't sneak out, I walked out in daylight
-lyrics: I kept my own car and I sleep fine at night
-lyrics: If you're gonna talk, get the story right
+bars: 12
+lyrics: Kiss me out loud
+lyrics: Right here in the crowd
+lyrics: Don't you whisper, make it proud
+lyrics: Kiss me, kiss me out loud
+
 [section verse2]
-bars: 16
-lyrics: He isn't a banker, he tunes up pianos
-lyrics: He's got patient hands and he knows where each key goes
-lyrics: He's twenty-nine, Joanne, go on, do your math
-lyrics: He laughs at my jokes and he runs me a bath
-lyrics: Harold got the sofa, the mower, the pew
-lyrics: I got back my Saturdays. What about you?
+bars: 12
+lyrics: We hid because they laid their bets
+lyrics: We'd burn out like a paper kite
+lyrics: Now let them pay up all their debts
+lyrics: And take my arm into the light
+
 [section solo]
-bars: 8
-[section bridge]
-bars: 8
-lyrics: Marlene, you look peaked, and I say this with care
-lyrics: It's been a long winter under all of that hair
-lyrics: I'll give you his number, he does uprights and grands
-lyrics: You could use a good tuning. He's good with his hands
+bars: 12
+
 [section outro]
-bars: 4
+bars: 12

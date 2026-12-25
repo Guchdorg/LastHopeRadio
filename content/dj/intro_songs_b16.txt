@@ -122,9 +122,8 @@ Snow on the Ferry Landing, from Evening Harbor.
 
 @intro_s1743_01
 #: category=intro for_song=s1743_escalator_lights
-Glass Metro, eighty-five, Tip the Doorman.
-He holds the door and he holds everybody's secrets.
-I have no doorman. Nobody's missing anything.
+For the last two people up, or the last one.
+Glass Metro, Nobody Else Awake.
 
 @intro_s1744_01
 #: category=intro for_song=s1744_garden_hose_summer

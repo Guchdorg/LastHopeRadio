@@ -1,6 +1,6 @@
-# i still count four: 2026-12-25 rewrite
+# if you turn around: 2026-12 mainstream rewrite, batch 5
 id: s1053_last_bus_out_of_your_town
-title: I Still Count Four
+title: If You Turn Around
 artist: a217_cole_prentiss
 year: 1988
 genre: pop80s
@@ -10,49 +10,49 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: loss, memory, friends
+themes: loss, love, hope
 vocal: m
 source: library
-bpm: 68
-style: vast 1988 power ballad, minor key, mournful synth pads, lone piano, slow huge gated drums, drumstick count in, raw aching adult male vocal, grand final chorus
+bpm: 105
+key: C major
+style: Late 1980s moody synth ballad pop hit single built on spacious synth pads and huge gated drums. Big, punchy drums in a slow, swaying pulse, with a bright overdriven guitar line, warm electric piano and soft, atmospheric synth pads. An intense, emotional grown man starts hushed and ends at full voice. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 42014
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:03
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: Eight years of roadhouses, eight years of vans
-lyrics: You out in front with the mike in your hands
-lyrics: Me at the back on a three-legged stool
-lyrics: Watching your neck, that was always the rule
-lyrics: You never could find your way in on your own
-lyrics: You'd sway there and grin till I gave you the sign
-lyrics: I clicked it off soft so it couldn't be known
-lyrics: And you'd come in like the idea was mine
+lyrics: You're getting smaller down the hall
+lyrics: Your suitcase knocking at your knee
+lyrics: I didn't say a thing at all
+lyrics: I had it ready, let it be
+
 [section chorus]
 bars: 8
-lyrics: And I still count four
-lyrics: One, two, three, four
-lyrics: I leave you a bar like I did before
-lyrics: I know you're not coming through any door
-lyrics: God help me, I still count four
+lyrics: If you turn around
+lyrics: I'll say I was wrong
+lyrics: If you turn around
+lyrics: I've needed you all along
+lyrics: Oh, if you turn around
+
 [section verse2]
 bars: 8
-lyrics: They buried you Monday, Del, in your yellow coat
-lyrics: I drummed on my knee through whatever they read
-lyrics: The band got a new one who hits every note
-lyrics: He's twenty-eight, sober, and sharp as they said
-lyrics: He comes in on time and he doesn't need me
-lyrics: He's never been late and he's never got lost
-lyrics: I play for him clean, just as clean as can be
-lyrics: And I'd pay him to miss one, whatever it cost
+lyrics: Your heel is clicking past the stair
+lyrics: The suitcase latch has sprung a sleeve
+lyrics: A flash of red is hanging there
+lyrics: It's waving at me as you leave
+
+[section solo]
+bars: 8
+
 [section bridge]
-bars: 4
-lyrics: Tonight in the back with the chairs on the floor
-lyrics: I counted it off to a man with a mop
-lyrics: I counted, I waited, I counted some more
-lyrics: He leaned on the handle and asked me to stop
+bars: 8
+lyrics: I was wrong
+lyrics: I was scared
+lyrics: I love you, I love you
+lyrics: There, it's said
+
 [section outro]
-bars: 4
+bars: 8

@@ -1,59 +1,54 @@
-# sign here first: 2026-12-25 rewrite
+# faster than goodbye: 2026-12 mainstream rewrite, batch 5
 id: s1621_spin_cycle_neon
-title: Sign Here First
+title: Faster Than Goodbye
 artist: a069_glass_metro
 year: 1985
 genre: pop80s
-mood: wry, tense
+mood: melancholy, upbeat
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, work, humor
+themes: love, freedom
 vocal: group
 source: library
-bpm: 118
-style: sleek satirical 1985 synth pop, minor key, snapping drum machine, rubbery sequenced bass, cold synth stabs, suave deadpan male lead, clipped group chant
+bpm: 143
+key: A major
+style: Mid 1980s new romantic synth-pop hit single built on glittering arpeggios and cool, wide synthesizers. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion, a bright overdriven guitar line and a bold lead-synth hook. A smooth, melancholy young man sings high and clear. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 41621
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:59
+form: intro chorus verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 8
-[section verse]
-bars: 16
-lyrics: Candles from Denmark, a bottle from France
-lyrics: A folder in leather, you didn't ask me to dance
-lyrics: You slide it across in your black evening glove
-lyrics: "A few little points before we fall in love"
-lyrics: The condo is yours and the sailboat is mine
-lyrics: The dog goes to you if I'm ever past nine
-lyrics: I get the Wednesdays, you get the weekends
-lyrics: Neither one mentions the other one's friends
+bars: 12
+
 [section chorus]
-bars: 8
-lyrics: Sign here first
-lyrics: Sign, sign, then you can kiss me
-lyrics: For better, for better, never for worse
-lyrics: Sign here first
+bars: 12
+lyrics: Run with me, run with me
+lyrics: Faster than goodbye
+lyrics: Sorry can't catch what it can't see
+lyrics: Faster than goodbye
+
+[section verse]
+bars: 12
+lyrics: I had a ticket, one way out
+lyrics: You had a face that said don't use it
+lyrics: If this is love, then there's no doubt
+lyrics: I'd rather race with you than lose it
+
 [section verse2]
-bars: 16
-lyrics: Clause number seven, if one of us grays
-lyrics: Clause number eight, we are bored in three days
-lyrics: Clause number twelve says I'm never to cry
-lyrics: Not at the table, and never ask why
-lyrics: I brought my own lawyer, I brought my own pen
-lyrics: You struck out a line and I struck it again
-lyrics: You liked how I bargained, you loosened your hair
-lyrics: We initialed the margins halfway off the chair
-[section solo]
-bars: 8
+bars: 12
+lyrics: Old Sorry's got a long grey face
+lyrics: He's jogging with our coats in hand
+lyrics: He'll never match your kind of pace
+lyrics: He stops to fold them where he stands
+
 [section bridge]
-bars: 8
-lyrics: Three in the morning you're reading page four
-lyrics: Barefoot and shaking, you sit on the floor
-lyrics: "Is there a paragraph, way at the end
-lyrics: For if I should need you?" I reached for my pen.
+bars: 12
+lyrics: Don't look (don't look)
+lyrics: Don't slow (don't slow)
+lyrics: Don't ask (don't ask)
+lyrics: Just go
+
 [section outro]
-bars: 8
+bars: 12

@@ -1,59 +1,55 @@
-# friday's list: 2026-12-25 rewrite
+# all the clocks disagree: 2026-12 mainstream rewrite, batch 5
 id: s0519_glass_towers_after_dark
-title: I've Seen the List
+title: All the Clocks Disagree
 artist: a069_glass_metro
 year: 1985
 genre: pop80s
-mood: tense, melancholy
+mood: upbeat, tender
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: work, love, night
+themes: love, night
 vocal: group
 source: library
-bpm: 112
-style: tense 1985 new romantic synth pop, minor key, driving synth bass, hard electronic drums, stabbing strings, smooth guilty male lead, chanted backing voices
+bpm: 121
+key: G minor
+style: Mid 1980s new romantic synth-pop hit single built on glittering arpeggios and cool, wide synthesizers. Hard programmed drums up front in a bouncing, danceable groove, with sweeping strings and sharp, robotic synth stabs. A smooth, melancholy young man sings high and clear. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 49921
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:09
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 8
+bars: 12
+
 [section verse]
-bars: 16
-lyrics: Monday they called me up to the top
-lyrics: They shut the door, Jim, and poured me a drop
-lyrics: Twenty-six names on a yellow sheet
-lyrics: Sign it by Friday, be quick, be discreet
-lyrics: Third from the bottom in Marketing Two
-lyrics: There was Carla Reyes, and I signed it through
-lyrics: And Monday night she was there at my door
-lyrics: With Chinese for two and her shoes on the floor
+bars: 12
+lyrics: A silver hour, a paper moon
+lyrics: The golden hands are spinning free
+lyrics: It's half past you, it's much too soon
+lyrics: It's quarter after you and me
+
 [section chorus]
-bars: 8
-lyrics: I've seen the list
-lyrics: And I kiss you like this
-lyrics: Every night till it's Friday
-lyrics: I've seen the list
+bars: 12
+lyrics: All the clocks disagree
+lyrics: Every face in the hall
+lyrics: When you're dancing with me
+lyrics: There's no time, no time at all
+lyrics: All the clocks disagree
+
 [section verse2]
-bars: 16
-lyrics: Wednesday you tell me you've bought a new place
-lyrics: Thirty-year paper, the joy on your face
-lyrics: You ask if I think that it's too much to owe
-lyrics: I tell you you're gifted, I tell you to go
-lyrics: Thursday you lie with your head on my arm
-lyrics: Saying you've never felt this safe from harm
-lyrics: I could have told you at quarter past one
-lyrics: But you pulled me down, and the telling was done
-[section solo]
-bars: 8
+bars: 12
+lyrics: The hours folding into light
+lyrics: The numbers falling like confetti
+lyrics: My sadness waited up all night
+lyrics: You winked at it and it forgot me
+
 [section bridge]
-bars: 8
-lyrics: Friday you walk with your box to the lift
-lyrics: You stop at my desk and you leave me a gift
-lyrics: A smudged carbon copy, it's dated last week
-lyrics: She saw it on Tuesday. She waited to hear me speak.
+bars: 12
+lyrics: Tick (too fast)
+lyrics: Tock (too slow)
+lyrics: Stay (how long?)
+lyrics: I don't know, I don't know
+
 [section outro]
-bars: 8
+bars: 12

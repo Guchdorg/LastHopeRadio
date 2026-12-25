@@ -103,9 +103,8 @@ Pastel Riot, chanting at somebody who talks too much. Present company nervous.
 
 @intro_s0702_02
 #: category=intro for_song=s0702_skyline_after_closing
-That's Glass Metro, with Shake His Hand.
-He has to be polite to her husband.
-I can't watch. Good thing it's radio.
+I've seen a lot of dawns from this chair.
+This one is Running Out of Blue. They do it prettier.
 
 @intro_s0703_02
 #: category=intro for_song=s0703_lunch_bucket_breakdown
@@ -335,9 +334,8 @@ They'll take cash.
 
 @intro_s0741_02
 #: category=intro for_song=s0741_postcards_to_grandmother
-Burn the Bonus.
-Two people, two pay envelopes, no plan at all.
-This is Glass Metro, and don't try it with rent money.
+It Doesn't Show.
+Mine shows. I have the kind of face that files a report.
 
 @intro_s0742_02
 #: category=intro for_song=s0742_pickup_with_his_name_on_it
@@ -954,9 +952,8 @@ He's going to have to find that pie himself.
 
 @intro_s0845_02
 #: category=intro for_song=s0845_brand_new_monday
-Back to back and no names.
-This is Never Saw Your Face, from eighty-six.
-Listen for what she calls him.
+Cold Applause.
+I clapped once, alone in here, to test it. It was very cold.
 
 @intro_s0846_02
 #: category=intro for_song=s0846_you_stayed_when_the_lights_went_low
@@ -1652,9 +1649,8 @@ Mason Jar Moon.
 
 @intro_s0963_02
 #: category=intro for_song=s0963_neighbor_boy_in_nineteen_eighty_nine
-Nikki Vale is pure glitter, and I refuse to feel guilty.
-This one's full of beauty shop gossip.
-It's Somebody Saw You.
+Too Much Is Just Enough.
+I'm wearing two sweaters in solidarity.
 
 @intro_s0964_02
 #: category=intro for_song=s0964_boardwalk_fireworks

@@ -1,57 +1,57 @@
-# my name is carol: 2026-12-25 rewrite
+# double or nothing: 2026-12 mainstream rewrite, batch 5
 id: s0099_carousel_horses_at_closing_time
-title: My Name Is Carol
+title: Double or Nothing
 artist: a066_neon_carousel
 year: 1986
 genre: pop80s
-mood: melancholy, tender
-energy: 3
+mood: upbeat, tense
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night, work
+themes: love, night
 vocal: group
 source: library
-bpm: 94
-style: dark 1986 synth-pop, minor key, slow funky bass, glassy keyboards, gated drums, smoky female lead, mixed group harmonies, late party ache
+bpm: 119
+key: G minor
+style: Mid 1980s nightclub synth-pop hit single built on dark sparkling keyboards and a funky synth bass. Big, punchy drums in a slinky, heavily syncopated groove, with busy hand percussion, strummed acoustic guitar, bright horn stabs and piano chords. A sultry woman and a smooth man trade lines and sing the hooks together. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 9901
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:14
+form: intro chorus verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
-bars: 4
-[section verse]
-bars: 16
-lyrics: Three seasons I was Nurse Marie
-lyrics: On Tuesday nights at eight on your TV
-lyrics: Now I'm at a party on Mulholland Drive
-lyrics: A vineyard man says she kept him alive
-lyrics: He begs me for the line about his heart
-lyrics: I breathe it in his ear, I know the part
-lyrics: He shuts his eyes and drifts a mile away
-lyrics: With her, while I'm wearing what I bought today
+bars: 8
+
 [section chorus]
 bars: 8
-lyrics: My name is Carol, my name is Carol
-lyrics: She's a rerun, honey, I'm the one that's here
-lyrics: My name is Carol, my name is Carol
-lyrics: Say it one time, say it in my ear
+lyrics: Double or nothing
+lyrics: My mouth on the line
+lyrics: Double or nothing
+lyrics: Yours against mine
+
+[section verse]
+bars: 8
+lyrics: You've got a grin like a loaded die
+lyrics: I've got a taste for the drop
+lyrics: Bet me your jacket, bet me your tie
+lyrics: Bet me you're able to stop
+
 [section verse2]
-bars: 16
-lyrics: His house on stilts, the city down below
-lyrics: He's got her every episode in a row
-lyrics: He kisses like a patient, grateful, slow
-lyrics: And God, I like it, that I hate to know
-lyrics: I could say I'm from Fresno, never held a chart
-lyrics: I faint at needles, couldn't find a heart
-lyrics: But he looks at me so softly when he's asking me to stay
-lyrics: And it's been a year since any man looked that way
+bars: 8
+lyrics: If I say when, you keep my ring
+lyrics: If you say when, I keep your breath
+lyrics: Nobody here has said a thing
+lyrics: We could be dancing to the death
+
+[section solo]
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: At five o'clock he's sleeping
-lyrics: I write "Carol" on his hand
-lyrics: Let him scrub it in the shower
-lyrics: Let him try to understand
+lyrics: All in (all in)
+lyrics: Lights up (not yet)
+lyrics: All mine (all yours)
+lyrics: Never say when
+
 [section outro]
 bars: 8

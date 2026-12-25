@@ -1,6 +1,6 @@
-# just the ride home: 2026-12-25 rewrite
+# slow to leave: 2026-12 mainstream rewrite, batch 5
 id: s0338_packed_the_car_at_midnight
-title: Just the Ride Home
+title: Slow to Leave
 artist: a066_neon_carousel
 year: 1986
 genre: pop80s
@@ -10,48 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, night, road
+themes: loss, love
 vocal: group
 source: library
-bpm: 100
-style: moody 1986 synth-pop, minor key, rolling funky bass, gated drums, dark sparkling keyboards, yearning male lead, soft female harmonies
+bpm: 106
+key: A minor
+style: Mid 1980s nightclub synth-pop hit single built on dark sparkling keyboards and a funky synth bass. Big, punchy drums in a straight, driving beat, with a bright overdriven guitar line, piano chords, warm electric piano and a bold lead-synth hook. A sultry woman and a smooth man trade lines and sing the hooks together. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 6107
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:12
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: You shine at ten, you're loud by twelve
-lyrics: You're on a table by yourself
-lyrics: You kiss a painter, then his wife
-lyrics: It's the best night of your life
-lyrics: I hold your earrings and your purse
-lyrics: I've seen you better, I've seen worse
-lyrics: They ask me who I am to you
-lyrics: I jingle keys, that's what I do
+bars: 8
+lyrics: The music's over in my head
+lyrics: The chairs are turning upside down
+lyrics: We said the things that must be said
+lyrics: And neither one has left the ground
+
 [section chorus]
 bars: 8
-lyrics: I'm just the ride home, just the ride home
-lyrics: The one who's left when the others have flown
-lyrics: Love who you love till the bottles are gone
-lyrics: I'm just the ride home with the heater on
+lyrics: We're slow to leave
+lyrics: So slow to leave
+lyrics: Lipstick on your sleeve
+lyrics: We're slow, so slow to leave
+
 [section verse2]
-bars: 16
-lyrics: You fold up sideways on the seat
-lyrics: You put your stockings and your feet
-lyrics: Across my lap at every light
-lyrics: You tell me I'm the best tonight
-lyrics: And then you murmur in your sleep
-lyrics: So I switch off the news to keep
-lyrics: From missing it. It's Anthony.
-lyrics: And nothing in it sounds like me
+bars: 8
+lyrics: Your coat is waiting like a friend
+lyrics: My keys are sleeping in my palm
+lyrics: We keep on dancing past the end
+lyrics: On bottle caps and someone's scarf
+
+[section solo]
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: I've got a job at eight, I've got a life
-lyrics: I could be in bed, I could have had a wife
-lyrics: Tonight I swore I'd leave you with the fare
-lyrics: Then I saw you looking for me, and I was there
+lyrics: Is it gone? (not yet)
+lyrics: Is it gone? (not quite)
+lyrics: Hold the edge of it
+lyrics: Hold the edge of the night
+
 [section outro]
 bars: 8
