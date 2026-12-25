@@ -96,12 +96,15 @@ local candidates = {}
 -- The on-screen radio (sandbox OnScreenRadio, controlled by SRS_RadioPanel): a stand-in for a DeviceData that plays on the
 -- local player's own emitter. While a real radio on the station is audible it keeps running at volume 0, so the two are
 -- never heard together and it takes over without a gap when the real one is out of range or switched off.
+-- Its 100% is twice the level of a real radio's 100% (+6 dB; the user found 1.0 too quiet). FMOD amplifies above 1.0 and
+-- the game does not clamp it; our clips peak at about -2 to -7 dB, so much more than this would distort.
+local VIRTUAL_GAIN = 2.0
 local virtual = { on = false, vol = 0.5, muted = false }
 P.virtual = virtual
 local vdev = {
     getIsTurnedOn = function() return virtual.on end,
     getChannel = function() return P.freq() end,
-    getDeviceVolume = function() return virtual.muted and 0 or virtual.vol end,
+    getDeviceVolume = function() return virtual.muted and 0 or virtual.vol * VIRTUAL_GAIN end,
     isVehicleDevice = function() return false end,
     isInventoryDevice = function() return false end,
     getParent = function() return nil end,

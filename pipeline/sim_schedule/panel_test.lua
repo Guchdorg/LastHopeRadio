@@ -184,11 +184,11 @@ check("turn off: silent, still on screen", player.em:heard() == nil and W.instan
 W.instance.power:click(); run(500)
 air("d1", "dj", 0, 20000); run(1000)
 local s, v = player.em:heard()
-check("plays on the player", s == "D1" and v == 0.5, tostring(s) .. " " .. tostring(v))
+check("plays on the player", s == "D1" and v == 1.0, tostring(s) .. " " .. tostring(v))
 check("caption wrapped to 2 rows", #W.instance.caption == 2, #W.instance.caption)
 run(3000); check("game music ducked", musicVol < 0.2, musicVol)
 W.instance.quieter:click(); run(100)
-check("volume is immediate", select(2, player.em:heard()) == 0.4)
+check("volume is immediate", select(2, player.em:heard()) == 0.8)
 air("s1", "song", 1, 30000); run(500)
 check("next unit follows", player.em:heard() == "S1a")
 run(2000)   -- past the join window, so the real radio has to wait
