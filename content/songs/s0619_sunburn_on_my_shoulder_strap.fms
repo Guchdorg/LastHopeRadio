@@ -1,49 +1,57 @@
-# sunburn on my shoulder strap: batch R
+# go home, martin: 2026-12-25 rewrite
 id: s0619_sunburn_on_my_shoulder_strap
-title: Sunburn on My Shoulder Strap
+title: Go Home, Martin
 artist: a002_june_halloway
 year: 1987
 genre: pop80s
-mood: upbeat, tender
+mood: tense, wry
 energy: 4
-tod: day
-weather: hot
-season: summer
+tod: evening, night
+weather: any
+season: any
 phase: any
-themes: love, friends, freedom
+themes: work, love, night
 vocal: f
-bpm: 122
-seed: 52182
 source: library
-style: bright synth-pop, shimmering keys, upbeat drum machine, clear female vocal, late 1980s, breezy summer day
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:01
+bpm: 106
+style: smoky 1987 synth-pop, minor key, pulsing bass, tight drum machine, muted saxophone, shimmering dark keys, clear knowing adult female vocal, hushed verses, urgent chorus
+seed: 52182
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:19
 
 [section intro]
-bars: 4
+bars: 8
 [section verse]
-bars: 8
-lyrics: Bus to the lake with a towel and a tape
-lyrics: Strap marks on my shoulder, pink as a rose
-lyrics: Your sunglasses cracked and your shorts a mistake
-lyrics: Radio's playing and I'm toes to toes
+bars: 16
+lyrics: Nine o'clock and the cleaners have gone
+lyrics: Twelfth floor, the two of us, one desk lamp on
+lyrics: You've had your tie off since a quarter to eight
+lyrics: You've read me one column, and you read it like a date
+lyrics: There's a woman in Anchorage keeping your plate
+lyrics: You called her at seven, you told her don't wait
 [section chorus]
-bars: 16
-lyrics: I got a sunburn on my shoulder strap
-lyrics: A kiss on the dock and a map to the gap
-lyrics: Sunburn on my shoulder strap
-lyrics: Summer, summer, don't take a nap
-[section verse2]
 bars: 8
-lyrics: Ice cream truck with a tinkling tune
-lyrics: Splashing the shallows at half past two
-lyrics: Skin gets hot as the afternoon
-lyrics: I only want to be here with you
-[section bridge]
+lyrics: Go home, Martin
+lyrics: Get your coat and go
+lyrics: Go home, Martin
+lyrics: Don't make me say no
+lyrics: She's in a frame looking my way
+lyrics: So go home, Martin, before I ask you to stay
+[section verse2]
 bars: 16
-lyrics: Sand in my pockets and the sun is slow
-lyrics: Never wanna wash it away
-lyrics: The evening comes with a rosy glow
-lyrics: And I hold on to the day
+lyrics: I'm up for an office when Kessler retires
+lyrics: And I've read what gets scribbled in stalls about hires
+lyrics: I've seen how it ends, and it ends with one chair
+lyrics: The man keeps his corner, the woman's not there
+lyrics: You've taken your ring off, I saw that first hand
+lyrics: And I've got a career and a shaking right hand
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: You stood with your hand on the switch by the door
+lyrics: You asked me just once, and you won't ask me more
+lyrics: I said good night in my business voice
+lyrics: Then I sat in the dark and I hated my choice
 [section outro]
 bars: 8

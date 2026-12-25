@@ -1,48 +1,57 @@
-# superglue summer: batch B09
+# when the air quit: 2026-12-25 rewrite
 id: s1459_superglue_summer
-title: Superglue Summer
+title: When the Air Quit
 artist: a067_dana_mercer
 year: 1988
 genre: pop80s
-mood: upbeat, defiant
-energy: 5
-tod: day
-weather: hot
-season: summer
+mood: tense, tender
+energy: 4
+tod: night
+weather: any
+season: any
 phase: any
-themes: love, friends, freedom
+themes: night, love, memory
 vocal: f
 source: library
-bpm: 124
-style: dance pop, glossy synthesizers, punchy drum machine, slap bass, confident female vocal, late 80s
+bpm: 100
+style: humid 1988 Latin pop groove, minor key, congas, slow heavy bass, drum machine, smoky saxophone, confident breathy adult female vocal, sweltering and hypnotic
 seed: 54056
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:05
+# est 3:22
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
-bars: 8
-lyrics: Sunburned shoulders, borrowed car
-lyrics: Radio's up and we're going far
-lyrics: Ice cream melting down my wrist
-lyrics: Summer's got us in its fist
+bars: 16
+lyrics: Some time after one the big cooler died
+lyrics: The smart people ran for their cars outside
+lyrics: The windows went blind and the mirrors went gray
+lyrics: The trumpets packed up and they drifted away
+lyrics: I'd meant to be leaving, I had work at eight
+lyrics: But the man on the congas said, "Lady, just wait"
+lyrics: I'd seen him for months and I'd never said hi
+lyrics: He had drops on his chin and a dare in his eye
 [section chorus]
 bars: 8
-lyrics: Superglue summer, stick with me
-lyrics: Superglue summer, wild and free
-lyrics: Never gonna peel it off
-lyrics: Superglue summer, hold it tight
-[section verse2 < verse]
-lyrics: Beach towel flapping out the window
-lyrics: Sunglasses sliding down my nose
-lyrics: Gas station soda, laughing loud
-lyrics: Everyone dances where it goes
+lyrics: When the air quit, we didn't quit
+lyrics: Slow down the drum, but don't you quit
+lyrics: Nobody sane would have stayed in it
+lyrics: When the air quit, we didn't quit
+[section verse2]
+bars: 16
+lyrics: I kicked off my shoes and I knotted my skirt
+lyrics: I danced till my stockings were ribbons and dirt
+lyrics: He slowed down his hands, and I slowed to the beat
+lyrics: There was nothing between us but a yard of wet heat
+lyrics: My dress weighed a ton and my mouth tasted of lime
+lyrics: Not a word had been said, we'd been talking the whole time
 [section solo]
-bars: 32
+bars: 8
 [section bridge]
 bars: 8
-lyrics: When the leaves begin to fall
-lyrics: We'll still have it all
+lyrics: Then the cooler came roaring, the cold hit the room
+lyrics: Like an usher with a flashlight had broken the gloom
+lyrics: He reached for his jacket, I reached for my purse
+lyrics: We said, "Nice to meet you," and nothing was worse
 [section outro]
 bars: 8

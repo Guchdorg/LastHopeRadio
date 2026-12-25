@@ -8,9 +8,9 @@ Iron Road. Turn it up, but not too far.
 
 @intro_s0002_02
 #: category=intro for_song=s0002_satellite_summer
-Somebody in Louisville is humming a synth line right now, I'd bet.
-June Halloway made this in nineteen eighty-six.
-Satellite Summer, and it still sounds like July.
+If you're working on an excuse, do it quietly.
+June Halloway heard every word through the door.
+This one's called Try It Again, Slower.
 
 @intro_s0003_02
 #: category=intro for_song=s0003_brick_by_brick
@@ -457,8 +457,9 @@ Mall Fountain Wishes, eighty-eight.
 
 @intro_s0088_02
 #: category=intro for_song=s0088_clock_out_dance
-Nine to five on a plastic chair, then the parking lot, windows down. Dana Mercer, nineteen eighty-seven.
-Clock-Out Dance. The clock's off. Move.
+She sold a duplex and she'd like to dance.
+Dana Mercer, Put Your Wallet Away.
+Stand up. Shake it out. It's free.
 
 @intro_s0089_02
 #: category=intro for_song=s0089_locker_number_seven
@@ -505,8 +506,9 @@ Gym Floor Confetti.
 
 @intro_s0097_02
 #: category=intro for_song=s0097_quarter_in_the_payphone
-Rain on a corner booth, one quarter in her palm, and a number burned in her head. June Halloway, eighty-nine.
-Quarter in the Payphone.
+This is for anybody trying it a second time.
+June Halloway, With My Eyes Open.
+Socks, snoring and all.
 
 @intro_s0098_02
 #: category=intro for_song=s0098_slow_down_sunrise tod=morning

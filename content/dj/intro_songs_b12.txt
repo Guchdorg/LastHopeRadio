@@ -102,8 +102,9 @@ Postcards from the Laundromat. Please do not leave your wet things in the dryer.
 
 @intro_s1580_01
 #: category=intro for_song=s1580_roller_skate_telegram
-June Halloway on eight little wheels.
-Roller Skate Telegram. I fell down just listening to it.
+June Halloway has a warning from the powder room.
+The Story About His Father, from eighty-seven.
+My father is fine, by the way. He sold carpet.
 
 @intro_s1581_01
 #: category=intro for_song=s1581_arcade_token_heart
@@ -112,8 +113,9 @@ This is Arcade Token Heart. I'll put in a quarter, but I'm not very good.
 
 @intro_s1582_01
 #: category=intro for_song=s1582_second_shift_disco
-Dana Mercer says Monday deserves a party.
-Second Shift Disco. I'm not so sure, but I'll allow it.
+Dana Mercer stepped out for two minutes.
+This is That's Our Song, from eighty-nine.
+I'd have just stayed in the hall and sulked.
 
 @intro_s1583_01
 #: category=intro for_song=s1583_gray_bus_windows

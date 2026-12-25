@@ -1,5 +1,6 @@
+# final at four: 2026-12-25 rewrite
 id: s0660_fresh_start_tonight
-title: Fresh Start Tonight
+title: Final at Four
 artist: a067_dana_mercer
 year: 1989
 genre: pop80s
@@ -7,49 +8,48 @@ mood: upbeat, defiant
 energy: 5
 tod: evening, night
 weather: any
-season: spring
+season: any
 phase: any
-themes: hope, freedom, friends
+themes: freedom, hope, night
 vocal: f
 source: library
-bpm: 124
+bpm: 122
+style: joyful 1989 house pop, pounding house piano, four on the floor drum machine, rolling synth bass, big confident adult female vocal, gospel style backing shouts
 seed: 60036
-style: dance pop, glossy synthesizers, punchy drum machine, slap bass, confident female vocal, late 1980s, bright and energetic
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:05
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:37
 
 [section intro]
-bars: 12
+bars: 8
 [section verse]
-bars: 12
-lyrics: I tore the page out of the book
-lyrics: and I folded it in two
-lyrics: Packed a little suitcase
-lyrics: left the old keys on the shelf
-lyrics: There's a brand new town tonight
-lyrics: and the city's wide and new
-lyrics: And I'm going to be somebody
-lyrics: I'm going to be myself
+bars: 16
+lyrics: The judge had a cold and he hurried it through
+lyrics: He sneezed on the paper that finished off you
+lyrics: Your lawyer was sweating, my lawyer was tan
+lyrics: I thanked them, and then I kissed the bailiff, Stan
+lyrics: I stood in the sun on the courthouse stairs
+lyrics: And I shook ten years of pins out of my hair
 [section chorus]
 bars: 8
-lyrics: Fresh start tonight
-lyrics: Turn on every light
-lyrics: Fresh start tonight
-lyrics: Everything's gonna be all right
-[section verse2 < verse]
-lyrics: I'm wearing my best jacket
-lyrics: and a smile that I can't hide
-lyrics: The subway hums beneath me
-lyrics: and a stranger tips his hat
-lyrics: I don't have a single dollar
-lyrics: but I've got a lot of pride
-lyrics: And I'm certain that tonight
-lyrics: is where it's at
-[section solo]
-bars: 20
+lyrics: Final at four
+lyrics: I was dancing by five
+lyrics: Final at four
+lyrics: Now look who's alive
+lyrics: I got back my name and I got back the floor
+lyrics: I'm nobody's missus, it's final at four
+[section verse2]
+bars: 16
+lyrics: Ten years I was careful, I danced in my chair
+lyrics: You hated my laughing, you said people stare
+lyrics: You drove me home early, you said I'd had two
+lyrics: Tonight I'm not counting, and I'm not with you
+lyrics: There's a drummer from Tampa, a waiter named Paul
+lyrics: I might kiss the one, and I might kiss 'em all
 [section bridge]
 bars: 8
-lyrics: Yesterday is far away
-lyrics: I'm gonna dance till break of day
+lyrics: Then some time round midnight they put on that one
+lyrics: The song from our wedding, and I came undone
+lyrics: I cried for a minute, I'd earned it, it's true
+lyrics: Then I hollered, "All right, now play something new"
 [section outro]
-bars: 12
+bars: 8

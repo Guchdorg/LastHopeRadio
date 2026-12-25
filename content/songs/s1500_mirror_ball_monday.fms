@@ -1,50 +1,57 @@
-# mirror ball monday: batch B10
+# table by the kitchen: 2026-12-25 rewrite
 id: s1500_mirror_ball_monday
-title: Mirror Ball Monday
+title: Table by the Kitchen
 artist: a067_dana_mercer
 year: 1989
 genre: pop80s
-mood: upbeat, defiant
-energy: 5
+mood: defiant, wry
+energy: 4
 tod: night
 weather: any
-season: winter
+season: any
 phase: any
-themes: friends, freedom
+themes: work, freedom, humor
 vocal: f
 source: library
-bpm: 118
-style: late 1980s dance pop, glossy synthesizers, punchy drum machine, slap bass, confident female vocal, big hook
+bpm: 108
+style: swaggering 1989 new jack swing pop, swung drum machine, fat synth bass, orchestra hits, confident adult female vocal, spoken put-downs, gleeful revenge
 seed: 89394
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:59
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:58
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Nobody goes out on a Monday
-lyrics: Except for the ones who dare
-lyrics: Work boots by the door till midnight
-lyrics: Glitter, lipstick, and hair
+[section verse]
+bars: 16
+lyrics: Five years ago in a very nice tie
+lyrics: You looked at my papers and let out a sigh
+lyrics: You said that a woman who sang for her rent
+lyrics: Couldn't borrow a dime and know where it went
+lyrics: You patted my hand and you showed me the street
+lyrics: So I worked double shifts and I stayed on my feet
+lyrics: I saved in a shoe box, I sold my sedan
+lyrics: Now they line round the block for my room and my band
 [section chorus]
 bars: 8
-lyrics: Mirror ball Monday
-lyrics: Spin it all around
-lyrics: Mirror ball Monday
-lyrics: Let's tear the roof down
-[section verse2 < verse]
-lyrics: Foreman can't tell me what to do
-lyrics: Rent is paid for one more week
-lyrics: Dancing in my silver shoes
-lyrics: I feel like I could speak
-[section solo]
-bars: 32
+lyrics: Give him the table by the kitchen
+lyrics: Where the door swings wide
+lyrics: Give him the table by the kitchen
+lyrics: Where the busboys collide
+lyrics: My name's on the awning, my name's on the lease
+lyrics: So give him the table that smells of the grease
+[section verse2]
+bars: 16
+lyrics: I hear that your bank's gotten into a fix
+lyrics: Some fellows with badges are counting the bricks
+lyrics: You're wearing that tie, but it's frayed at the knot
+lyrics: You asked for the owner. Look what you've got
+lyrics: "I remember you fondly," is how you begin
+lyrics: It's funny, I don't, but I'm glad you got in
 [section bridge]
 bars: 8
-lyrics: Light goes round the rolling floor
-lyrics: Everybody's a star tonight
-lyrics: Tomorrow's just a Tuesday
-lyrics: Let me keep this light
+lyrics: You wrote on a napkin, you slid it to me
+lyrics: A few thousand, till spring, possibly
+lyrics: I looked at your figures, I let out a sigh
+lyrics: I said, "Find a nice wife," and I kissed you goodbye
 [section outro]
-bars: 4
+bars: 8

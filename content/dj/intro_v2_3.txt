@@ -471,9 +471,9 @@ Ferry at Dawn.
 
 @intro_s0763_02
 #: category=intro for_song=s0763_roller_rink_heartbeat
-Dana Mercer is for when I need to get up and move around, and get my blood going.
-Lace your skates up tight.
-This is Roller Rink Heartbeat. Go slow in the corners.
+He sat for three years. Now he's doing a mambo.
+Dana Mercer, Now You Want to Dance, eighty-seven.
+You can hold her drink.
 
 @intro_s0764_02
 #: category=intro for_song=s0764_mixtape_monday
@@ -1191,9 +1191,10 @@ Waters Over the Low Bridge.
 
 @intro_s0883_02
 #: category=intro for_song=s0883_postcards_from_the_midnight_express
-June Halloway is a Louisville girl who made good, and I can't hear her without smiling.
-She's writing postcards from a window seat, past telephone poles ticking by.
-Postcards from the Midnight Express, nineteen eighty-nine.
+From eighty-nine, June Halloway.
+After the First of the Year.
+It's the one with the drive past on Christmas Eve.
+I had to sit down for that part.
 
 @intro_s0884_02
 #: category=intro for_song=s0884_scarecrow_disco

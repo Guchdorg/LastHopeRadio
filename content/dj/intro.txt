@@ -7,8 +7,9 @@ This is Iron Road, by Rust County Line.
 
 @intro_s0002_01
 #: category=intro for_song=s0002_satellite_summer
-June Halloway, with Satellite Summer.
-I had this on a cassette single. I wore it out.
+June Halloway, Try It Again, Slower.
+A husband rehearses in the shower here.
+I only rehearse the weather. Still counts.
 
 @intro_s0003_01
 #: category=intro for_song=s0003_brick_by_brick
@@ -241,9 +242,9 @@ Here's Sparklers.
 
 @intro_s0097_01
 #: category=intro for_song=s0097_quarter_in_the_payphone
-June Halloway, a Louisville girl who made good.
-Quarter in the Payphone.
-I could use a payphone about now.
+June Halloway is getting married on her lunch hour.
+It's called With My Eyes Open, from eighty-nine.
+She read the fine print first. I like her so much.
 
 @intro_s0099_01
 #: category=intro for_song=s0099_carousel_horses_at_closing_time days=3-

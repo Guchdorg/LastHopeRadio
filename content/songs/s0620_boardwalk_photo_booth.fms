@@ -1,49 +1,63 @@
-# boardwalk photo booth: batch R
+# slower than that: 2026-12-25 rewrite
 id: s0620_boardwalk_photo_booth
-title: Boardwalk Photo Booth
+title: Slower Than That
 artist: a067_dana_mercer
 year: 1988
 genre: pop80s
-mood: tender, upbeat
+mood: tense, defiant
 energy: 4
-tod: evening
-weather: clear
-season: summer
+tod: night
+weather: any
+season: any
 phase: any
-themes: love, memory, friends
+themes: night, freedom, love
 vocal: f
-bpm: 116
-seed: 54745
 source: library
-style: dance pop, glossy synthesizers, punchy drum machine, slap bass, confident female vocal, late 1980s, carnival lights
+bpm: 108
+style: heavy 1988 Miami club groove, minor key, fat slap bass, congas, booming drum machine, sparse synth stabs, low commanding breathy adult female vocal, chanted hook
+seed: 54745
 form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:02
+# est 2:58
 
 [section intro]
-bars: 4
+bars: 8
 [section verse]
-bars: 8
-lyrics: Four little pictures for a handful of change
-lyrics: Curtain pulled shut and our knees touch
-lyrics: You make a face that is silly and strange
-lyrics: I laugh so hard that it's too much
+bars: 16
+lyrics: You dance like you're late
+lyrics: Like you've got a train
+lyrics: All elbows and hurry
+lyrics: All sugar, no cane
+lyrics: Put your hand on my hip
+lyrics: Let it ride, let it rest
+lyrics: I'll tell you when
+lyrics: I know the tempo best
 [section chorus]
-bars: 16
-lyrics: Boardwalk photo booth, flash, flash
-lyrics: Smile for me and don't be rash
-lyrics: Boardwalk photo booth, one two three
-lyrics: Keep that strip and you'll keep me
-[section verse2]
 bars: 8
-lyrics: Cotton candy in a pink cloud
-lyrics: Neon lights on a Ferris ring
-lyrics: Skee ball tickets and the carnival crowd
-lyrics: Every little thing is a happy thing
-[section bridge]
+lyrics: Slower, slower
+lyrics: Slower than that
+lyrics: Slower, slower
+lyrics: Slick down your back
+lyrics: I've got all night and I know where it's at
+lyrics: Slower, baby, slower than that
+[section verse2]
 bars: 16
-lyrics: Strip comes out in the slot below
-lyrics: Still wet, still warm in my hand
-lyrics: Four small faces in a row
-lyrics: Just the way we always planned
+lyrics: Now you're learning, honey
+lyrics: Now your collar's wet
+lyrics: You think that's heat
+lyrics: You haven't felt it yet
+lyrics: Your knee against my knee
+lyrics: And your breath by my ear
+lyrics: Don't you dare speed up
+lyrics: Just because we're here
+[section bridge]
+bars: 8
+lyrics: Bass, come down
+lyrics: Drummer, take your time
+lyrics: His back to the wall
+lyrics: And his hips to mine
+lyrics: I say when it's over
+lyrics: I say when it's on
+lyrics: You'll be holding the railing
+lyrics: In the Florida dawn
 [section outro]
-bars: 4
+bars: 8

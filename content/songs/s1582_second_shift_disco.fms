@@ -1,44 +1,55 @@
-# second shift disco: batch B12
+# that's our song: 2026-12-25 rewrite
 id: s1582_second_shift_disco
-title: Second Shift Disco
+title: That's Our Song
 artist: a067_dana_mercer
 year: 1989
 genre: pop80s
-mood: defiant, upbeat
-energy: 5
+mood: tense, melancholy
+energy: 4
 tod: night
 weather: any
-season: winter
+season: any
 phase: any
-themes: freedom, night, friends
+themes: love, night, memory
 vocal: f
 source: library
-bpm: 122
-style: dance pop, glossy synthesizers, punchy drum machine, slap bass, confident female vocal, late 1980s, club sheen
+bpm: 102
+style: jealous 1989 slow jam pop, minor key, swung drum machine, deep synth bass, silky keys, confident adult female vocal, simmering verses, belted chorus
 seed: 27997
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:37
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:18
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Everybody says Monday's for sleeping
-lyrics: I put my boots on and I go
-lyrics: Nobody's at the club but me
-lyrics: And the ball turns just for us
+bars: 16
+lyrics: I stepped out for air for a minute or two
+lyrics: And came back to find you with something to do
+lyrics: Green satin cut low and a gold ankle charm
+lyrics: Your hand on her back, and you're looking so calm
+lyrics: But I heard the first chord and I stopped on the floor
+lyrics: That record's not hers, and you know what it's for
 [section chorus]
 bars: 8
-lyrics: Second shift disco, spin it round
-lyrics: Second shift disco, lose the frown
-lyrics: Throw the week out on the floor
-lyrics: Dance like it's Saturday night
-[section verse2 < verse]
-lyrics: The bartender nods and starts the tape
-lyrics: A stranger claps along in time
-lyrics: We own the floor till closing hour
-lyrics: And I don't need a partner
+lyrics: That's our song
+lyrics: She's dancing to our song
+lyrics: That's our song, oh, you know that's our song
+lyrics: Get your arms from around her, that's our song
+[section verse2]
+bars: 16
+lyrics: That song's got the causeway, the top coming down
+lyrics: It's got the gas running out on the far side of town
+lyrics: It's got the first time that you said you would stay
+lyrics: It's got the whole Sunday we threw away
+lyrics: She doesn't know that, she just likes the beat
+lyrics: She's singing the words wrong and thinks it's so sweet
 [section solo]
-bars: 32
+bars: 8
+[section bridge]
+bars: 8
+lyrics: I could throw a drink, I could give you a scene
+lyrics: I could walk out the door, and you know what I mean
+lyrics: But walk out tonight and she gets the last verse
+lyrics: So I beg her to give you back, and nothing feels worse
 [section outro]
-bars: 4
+bars: 8

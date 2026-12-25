@@ -1,49 +1,53 @@
-# mixtape maybe: batch B11
+# smarter than this: 2026-12-25 rewrite
 id: s1539_mixtape_maybe
-title: Mixtape Maybe
+title: Smarter Than This
 artist: a002_june_halloway
 year: 1986
 genre: pop80s
-mood: upbeat, hopeful
+mood: tense, defiant
 energy: 4
-tod: day
-weather: clear
-season: spring
+tod: night
+weather: any
+season: any
 phase: any
-themes: love, friends, memory
+themes: love, night, humor
 vocal: f
-bpm: 124
-style: bright synth-pop, shimmering keys, upbeat drum machine, clear female vocal, mid-1980s, sparkling and danceable
-form: intro verse chorus verse2 chorus solo verse3 chorus outro
-# est 2:58
 source: library
+bpm: 108
+style: dark 1986 synth-pop, minor key, throbbing sequenced bass, gated drum machine, icy keyboard chords, clear knowing adult female vocal, breathless build into a huge hook
 seed: 72007
+form: intro verse pre-chorus chorus verse2 pre-chorus chorus bridge chorus outro
+# est 2:40
 
 [section intro]
-bars: 4
+bars: 8
 [section verse]
 bars: 8
-lyrics: Taped it off the radio
-lyrics: Pressed the buttons, nice and slow
-lyrics: Twelve songs that say what I can't
-lyrics: Slid it in his locker, shaky hand
+lyrics: I've got a degree and a desk with my name
+lyrics: I've got a condo and a head for the game
+lyrics: I read you like a contract, right from the start
+lyrics: I found every clause where you'd take me apart
+[section pre-chorus]
+bars: 4
+lyrics: Then it's one in the morning and I'm warming the car
+lyrics: And I don't need a map to remember where you are
 [section chorus]
 bars: 8
-lyrics: Mixtape, maybe he'll hear
-lyrics: Mixtape, maybe he'll care
-lyrics: Every song is a secret I wrote
-lyrics: Mixtape, maybe, I hope
-[section verse2 < verse]
-lyrics: Wrote the titles in purple pen
-lyrics: Counted the minutes, then again
-lyrics: Side A is bold, side B is shy
-lyrics: Don't let him see me walk by
-[section verse3 < verse]
-lyrics: Monday morning he's at my door
-lyrics: Holding the tape like never before
-lyrics: Says he played it twenty times
-lyrics: Maybe is a word that rhymes
-[section solo]
-bars: 36
+lyrics: I'm smarter than this
+lyrics: I'm so much smarter than this
+lyrics: Then you lean in the doorway and I think of your kiss
+lyrics: And I'm smarter than this
+[section verse2]
+bars: 8
+lyrics: You don't ask me nothing, you just move aside
+lyrics: You've set out two glasses, you don't even hide
+lyrics: There's a stranger's barrette by the bed, and it stays
+lyrics: I see it, I count it, and I look away
+[section bridge]
+bars: 8
+lyrics: At six I'll be leaving with my shoes in my hand
+lyrics: I'll swear on the stairs this was never the plan
+lyrics: I'll be brilliant all day, I'll be sharp, I'll be fine
+lyrics: And I'll have the car warm by a quarter to nine
 [section outro]
-bars: 4
+bars: 8

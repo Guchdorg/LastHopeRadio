@@ -1660,15 +1660,14 @@ I see that dial from where I sit, and I know that voice.
 
 @intro_s0619_02
 #: category=intro for_song=s0619_sunburn_on_my_shoulder_strap
-Bus to the lake with a towel and a tape, and strap marks pink as a rose.
-June Halloway, nineteen eighty-seven, Sunburn on My Shoulder Strap.
-She's a Louisville girl made good. I can't hear her without grinning.
+One desk lamp, one tie off, one woman hanging on.
+June Halloway calls it Go Home, Martin.
 
 @intro_s0620_02
 #: category=intro for_song=s0620_boardwalk_photo_booth
-Four little pictures, a curtain pulled shut, and knees that touch.
-Dana Mercer, nineteen eighty-eight, Boardwalk Photo Booth.
-Good for moving around a little. Get the blood going.
+This one takes its time and means it.
+Dana Mercer, Slower Than That.
+I'm just going to stand by the window a minute.
 
 @intro_s0621_02
 #: category=intro for_song=s0621_cannonball_day
@@ -1900,15 +1899,15 @@ Matching boots, I'm sure.
 
 @intro_s0659_02
 #: category=intro for_song=s0659_corsage_pinned_crooked
-The limousine's a station wagon, the radio is loud, and Mother's got the camera.
-June Halloway, nineteen eighty-seven, Corsage Pinned Crooked.
-Hard to hear her without smiling.
+Somebody is about to come home to an echo.
+June Halloway, Only What I Paid For.
+He gets one fork. I counted.
 
 @intro_s0660_02
 #: category=intro for_song=s0660_fresh_start_tonight
-He tore the page out of the book and folded it in two.
-Dana Mercer, nineteen eighty-nine, Fresh Start Tonight.
-Stand up. Shake a little. Get the blood going.
+From eighty-nine, a woman getting her name back.
+Dana Mercer, Final at Four.
+Stand up. Shake a little. No signature needed.
 
 @intro_s0661_02
 #: category=intro for_song=s0661_buttercup_boulevard

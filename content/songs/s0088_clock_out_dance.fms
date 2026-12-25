@@ -1,54 +1,53 @@
-# clock-out dance: batch C song
+# put your wallet away: 2026-12-25 rewrite
 id: s0088_clock_out_dance
-title: Clock-Out Dance
+title: Put Your Wallet Away
 artist: a067_dana_mercer
 year: 1987
 genre: pop80s
-mood: upbeat, defiant
+mood: defiant, upbeat
 energy: 5
-tod: evening
+tod: evening, night
 weather: any
 season: any
 phase: any
-themes: work, freedom, friends
+themes: freedom, night, humor
 vocal: f
 source: library
-bpm: 126
-style: dance pop, glossy synthesizers, punchy drum machine, slap bass, confident female vocal, handclaps, driving four-on-the-floor, 1987 production
+bpm: 124
+style: strutting 1987 Miami dance-pop, slap bass, punchy drum machine, timbales, brassy synth hits, confident adult female vocal, shouted hook, sassy
 seed: 8801
-form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
-# est 2:55
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:35
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: Nine to five on a plastic chair
-lyrics: coffee gone to cold
-lyrics: the clock above the water cooler
-lyrics: is the slowest thing I know
-[section pre]
-bars: 4
-lyrics: Five o'clock, five o'clock, here it comes
+bars: 16
+lyrics: Friday I got paid and I got paid well
+lyrics: I closed on a duplex they swore wouldn't sell
+lyrics: So when you slide up with your shirt open wide
+lyrics: With a chain in your chest hair, all teeth and pride
+lyrics: And you snap at the barman for two of the same
+lyrics: Save it, sugar, I didn't ask your name
 [section chorus]
 bars: 8
-lyrics: Clock out, dance now, shake the whole week off
-lyrics: clock out, dance now, kick the weekend on
-lyrics: the paper's piled up high but I'm not looking back
-lyrics: clock out, dance now, till the morning comes along
+lyrics: Put your wallet away
+lyrics: I can pay for my own gin
+lyrics: If I want you, I'll say so, and you won't have to pay
+lyrics: So dance if you're dancing, put your wallet away
 [section verse2]
-bars: 8
-lyrics: Parking lot, my windows down
-lyrics: the radio is loud
-lyrics: I'm not the girl who filed those forms
-lyrics: I'm a queen above the crowd
-[section solo]
-bars: 12
+bars: 16
+lyrics: I had a man who bought me every little thing
+lyrics: He bought me my shoes and he bought me a ring
+lyrics: Then he figured that he'd bought my opinions too
+lyrics: And the hours that I kept and the people I knew
+lyrics: I gave back the diamond, I gave back the fur
+lyrics: And I rode home in a taxi I paid for, sir
 [section bridge]
 bars: 8
-lyrics: Monday's got a long long shadow
-lyrics: but it can't reach me tonight
-lyrics: I got my heels and my heart on fire
-lyrics: no wait, I got my heart in flight
+lyrics: Now you look wounded, you don't know what to do
+lyrics: With your money turned down, what's a fellow to do
+lyrics: Well, you've got nice shoulders, you move pretty slow
+lyrics: This round is on me, and we'll see how you go
 [section outro]
 bars: 8

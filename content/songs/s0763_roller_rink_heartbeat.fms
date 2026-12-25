@@ -1,48 +1,57 @@
-# roller rink heartbeat: batch V
+# now you want to dance: 2026-12-25 rewrite
 id: s0763_roller_rink_heartbeat
-title: Roller Rink Heartbeat
+title: Now You Want to Dance
 artist: a067_dana_mercer
 year: 1987
 genre: pop80s
-mood: upbeat, hopeful
-energy: 5
-tod: evening
+mood: tense, wry
+energy: 4
+tod: evening, night
 weather: any
 season: any
 phase: any
-themes: friends, love
+themes: love, memory, freedom
 vocal: f
-bpm: 126
-style: dance pop, glossy synthesizers, punchy drum machine, slap bass, confident female vocal, late 80s production, glittering and fast
-form: intro verse chorus verse2 chorus bridge solo chorus outro
-# est 3:03
 source: library
+bpm: 112
+style: biting 1987 Latin dance-pop, minor key, slap bass, punchy drum machine, cowbell, piano montuno, confident adult female vocal, cool mocking chorus
 seed: 82187
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:09
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Disco ball spinning and the floor's like glass
-lyrics: Skates on my feet and I'm learning to pass
-lyrics: He's by the snack bar with a soda in his hand
-lyrics: I'm gonna glide on over, and I'll make my stand
+[section verse]
+bars: 16
+lyrics: Three years at a table with your back to the band
+lyrics: A drink on your knee and your chin in your hand
+lyrics: I'd ask, and you'd tell me your feet were too sore
+lyrics: I'd ask, and you'd tell me that dancing's a bore
+lyrics: Then you left in the spring for a woman named Joan
+lyrics: Who thought a wild night was a crossword at home
 [section chorus]
 bars: 8
-lyrics: My heart beats on the roller rink
-lyrics: Round and round, I can't even think
-lyrics: Lights go low, the music's loud
-lyrics: Roller rink heartbeat, in the crowd
-[section verse2 < verse]
-lyrics: Backwards, backwards, show him what I got
-lyrics: Couples skate slow, but I'm feeling hot
-lyrics: He takes my hand, and the world just flies
-lyrics: Roller rink heartbeat, in his eyes
+lyrics: Now you want to dance
+lyrics: Now, now, now
+lyrics: Now you've got the moves
+lyrics: Somebody showed you how
+lyrics: A thousand slow numbers, you sat out every one
+lyrics: Now you want to dance, and baby, that one's done
+[section verse2]
+bars: 16
+lyrics: You walk in on Friday in a suit like cream
+lyrics: You've had lessons, you've lost weight, you positively gleam
+lyrics: You're doing a mambo, you're counting it loud
+lyrics: You're stepping on strangers all over the crowd
+lyrics: You tap my new partner and ask to cut in
+lyrics: You give me that sorry, that Sunday-school grin
+[section solo]
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Spin me round, spin me round
-lyrics: Never touch the ground
-[section solo]
-bars: 40
+lyrics: And I won't say it's nothing, I won't play that game
+lyrics: I remember your neck and the way you'd say my name
+lyrics: So I gave you my drink, and I told you to sit
+lyrics: And hold it and watch me, and that's all you get
 [section outro]
-bars: 4
+bars: 8

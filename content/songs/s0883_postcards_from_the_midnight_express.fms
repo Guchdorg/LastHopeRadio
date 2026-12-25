@@ -1,44 +1,56 @@
-# postcards from the midnight express: batch Y
+# after the first of the year: 2026-12-25 rewrite
 id: s0883_postcards_from_the_midnight_express
-title: Postcards from the Midnight Express
+title: After the First of the Year
 artist: a002_june_halloway
 year: 1989
 genre: pop80s
-mood: wry, tender
-energy: 4
+mood: melancholy, defiant
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: road, love
+themes: love, loss, night
 vocal: f
-bpm: 118
-style: bright synth-pop, shimmering keys, upbeat drum machine, clear female vocal, late 1980s synth-pop, shimmering keys, upbeat drum machine, clear female vocal, bright and glossy
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:58
 source: library
+bpm: 92
+style: bruised 1989 pop ballad with new jack swing drums, minor key, heavy synth bass, cold bell keys, clear knowing adult female vocal, restrained then soaring
 seed: 82307
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:37
 
 [section intro]
 bars: 4
 [section verse]
 bars: 8
-lyrics: Wrote you from a window seat
-lyrics: Somewhere past the county line
-lyrics: Telephone poles ticking by
-lyrics: Like a heartbeat, one more sign
+lyrics: In June you said you'd tell her when the lease was through
+lyrics: In August her sister was down with the flu
+lyrics: October was her birthday, now what kind of man
+lyrics: Walks out on a woman with her cake in his hand
+lyrics: Thanksgiving was your mother, and your mother's not strong
+lyrics: And a man doesn't leave with the turkey still on
 [section chorus]
 bars: 8
-lyrics: Postcards from the midnight express
-lyrics: Wish you were here, more or less
-lyrics: Mile by mile I'm coming home
-lyrics: Postcards from the midnight express
-[section verse2 < verse]
-lyrics: Sleeping city, empty street
-lyrics: Neon sign says open late
-lyrics: I can't stop thinking of your hand
-lyrics: On the porch beside the gate
-[section solo]
-bars: 40
+lyrics: After the first of the year
+lyrics: After the first of the year
+lyrics: You'll have your own key and you'll hang your coat here
+lyrics: After the first of the year
+[section verse2]
+bars: 8
+lyrics: I do the books for a firm and I'm nobody's fool
+lyrics: I can smell a bad debt, and I'm cold as a rule
+lyrics: If a client had stalled me the way that you do
+lyrics: I'd have shown him the door by a quarter to two
+lyrics: But you bring me gardenias, you warm my cold feet
+lyrics: You're gone before midnight, you're careful, you're sweet
+[section bridge]
+bars: 8
+lyrics: Christmas Eve I drove by, just to see
+lyrics: A wreath on the door and a very tall tree
+lyrics: You were hanging the star, she was steadying you
+lyrics: No man's leaving a house that he's decorating too
 [section outro]
-bars: 4
+bars: 8
+lyrics: After the first of the year
+lyrics: I've had the lock changed, my dear
+lyrics: After the first of the year

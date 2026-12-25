@@ -1,54 +1,53 @@
-# quarter in the payphone: batch C song
+# with my eyes open: 2026-12-25 rewrite
 id: s0097_quarter_in_the_payphone
-title: Quarter in the Payphone
+title: With My Eyes Open
 artist: a002_june_halloway
 year: 1989
 genre: pop80s
-mood: hopeful, tender
-energy: 4
+mood: tender, melancholy
+energy: 3
 tod: night
-weather: rain
+weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, hope, memory
 vocal: f
 source: library
-bpm: 118
-style: glossy late-80s dance pop, pulsing synth bass, shimmering chords, crisp drum machine, emotive female vocal, bittersweet but danceable
+bpm: 88
+style: warm 1989 slow jam, minor key, deep synth bass, soft swung drum machine, electric piano, clear knowing adult female vocal, layered harmonies, grown and tender
 seed: 9701
-form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
-# est 2:50
+form: intro verse pre-chorus chorus verse2 chorus bridge chorus outro
+# est 2:44
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
 bars: 8
-lyrics: Rain on the glass of the corner booth
-lyrics: a quarter in my palm
-lyrics: the number's burned inside my head
-lyrics: and I'm trying to stay calm
-[section pre]
+lyrics: Friday on my lunch hour at the county clerk
+lyrics: In the navy suit I'm wearing back to work
+lyrics: Last time there were lilies and a twelve-piece band
+lyrics: I shut my eyes and gave that man my hand
+[section pre-chorus]
 bars: 4
-lyrics: Ring, ring, ring, ring
+lyrics: You ask me am I sure, you ask me why I stare
+lyrics: I'm counting every fault, and I am marrying what's there
 [section chorus]
 bars: 8
-lyrics: Quarter in the payphone, I'm calling you
-lyrics: quarter in the payphone, tell me what to do
-lyrics: the line is busy but I'll stay
-lyrics: a quarter in the payphone, night turns into day
+lyrics: This time I do it with my eyes open
+lyrics: I see the temper, I see the thinning hair
+lyrics: This time I know that a thing can get broken
+lyrics: With my eyes open, I'm still standing there
 [section verse2]
 bars: 8
-lyrics: Taxis spray the avenue
-lyrics: a streetlight starts to hum
-lyrics: I'm talking to the dial tone
-lyrics: and saying all I should have said
-[section solo]
-bars: 8
+lyrics: You leave your socks like somebody will come
+lyrics: You tip too little and you chew your thumb
+lyrics: I've kept my lawyer's number, just in case
+lyrics: I can sulk for a week with a stone for a face
 [section bridge]
 bars: 8
-lyrics: If you pick up, I'll say hello
-lyrics: if you don't, I'll understand
-lyrics: I'll hang up softly, hold the line
-lyrics: with the receiver in my hand
+lyrics: Then you said, "Honey, you can shut them if you like
+lyrics: I'll watch the road for both of us tonight"
+lyrics: And I nearly did it, I was halfway gone
+lyrics: And I kissed you, looking, and the kiss went on
 [section outro]
 bars: 4

@@ -1,44 +1,51 @@
-# roller skate telegram: batch B12
+# the story about his father: 2026-12-25 rewrite
 id: s1580_roller_skate_telegram
-title: Roller Skate Telegram
+title: The Story About His Father
 artist: a002_june_halloway
 year: 1987
 genre: pop80s
-mood: upbeat, wry
-energy: 4
-tod: day
-weather: clear
-season: summer
+mood: melancholy, wry
+energy: 3
+tod: night
+weather: any
+season: any
 phase: any
-themes: love, friends, humor
+themes: love, memory, night
 vocal: f
 source: library
-bpm: 124
-style: bright synth-pop, shimmering keys, upbeat drum machine, clear female vocal, late 1980s, bouncy and sparkly
+bpm: 96
+style: after hours 1987 synth-pop, minor key, slow pulsing bass, brushed drum machine, lonely saxophone, clear knowing adult female vocal, confiding verses, aching chorus
 seed: 12159
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:58
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:10
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
-bars: 8
-lyrics: She rolled up to my driveway fast
-lyrics: With a note she wrote in glitter
-lyrics: It said meet me at the rink at nine
-lyrics: And bring your best moves
+bars: 16
+lyrics: You're new, I can tell, you're still clutching your purse
+lyrics: You're fixing your face and you're learning his verse
+lyrics: I had your side of that table last spring
+lyrics: I'm not here to fight you, I don't want a thing
+lyrics: I'm drying my hands and I'm telling you free
+lyrics: He'll do it tonight just the way he did me
 [section chorus]
 bars: 8
-lyrics: Roller skate telegram, come on in
-lyrics: Spin around, let the fun begin
-lyrics: Roller skate telegram, I got the news
-lyrics: Dancing on the wheels, no time to lose
-[section verse2 < verse]
-lyrics: Disco ball is hanging in the dark
-lyrics: Neon laces and a pair of rented skates
-lyrics: I fell twice and she laughed twice
-lyrics: And I asked her if she'd stay
-[section solo]
-bars: 36
+lyrics: He'll tell you the story about his father
+lyrics: The boat and the winter, the watch that he gave
+lyrics: You'll reach for his fingers, and that's when you're through
+lyrics: He'll tell you the story, you'll think it's for you
+[section verse2]
+bars: 16
+lyrics: I met the old man, he is tan, he is well
+lyrics: He sells aluminum siding, and boy, can he sell
+lyrics: He golfs every morning, he cheats on his card
+lyrics: He asked, "Am I drowned yet?" and laughed very hard
+[section bridge]
+bars: 8
+lyrics: Now you're snapping your compact, you think, "I see
+lyrics: She's jealous, she's bitter, she wants him, not me"
+lyrics: Well, maybe I do, or I'd be home in bed
+lyrics: Not stuck by the towels, still hearing it said
 [section outro]
 bars: 8

@@ -21,21 +21,25 @@
   ]
  },
  "s0002_satellite_summer": {
-  "total": 3.7,
+  "total": 3.9,
+  "best": "It sounded better through the bathroom door",
+  "worst": "Then praised a supper that I hadn't made in an age",
+  "note": "Catching him rehearsing his alibi is a witty scene, but the chorus is wordy for a pop hook.",
+  "fix": "Trim the chorus to 'Try it again, slower' plus the bathroom-door payoff.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 4,
-   "hook": 4
+   "title": 4.0,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "Sneakers squeaking on the kitchen floor",
-  "worst": "riding every wave until the summer drops",
-  "note": "A bright, instant title chorus carries it, though the satellite conceit gets muddled and the verses are mostly glow-and-night filler.",
-  "fix": "Make verse 2 and the bridge stick to the orbit idea, with two people circling and not quite touching."
+  "ratings": [
+   4.1,
+   3.7
+  ]
  },
  "s0003_brick_by_brick": {
   "total": 4.2,
@@ -1519,21 +1523,25 @@
   "fix": "Let verse 2 or the bridge say what she wishes for with her last penny."
  },
  "s0088_clock_out_dance": {
-  "total": 3.6,
+  "total": 3.9,
+  "best": "I can pay for my own gin",
+  "worst": "With your money turned down, what's a fellow to do",
+  "note": "A confident, immediate put-down hook with a flirtatious turn, let down by a slack bridge.",
+  "fix": "Rewrite the bridge's second line so it does not repeat 'what to do'.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 2,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 3.5,
+   "detail": 4.0,
+   "craft": 3.5,
+   "hook": 4.0
   },
-  "best": "I'm not the girl who filed those forms",
-  "worst": "no wait, I got my heart in flight",
-  "note": "A punchy after-work dance hook that is spoiled by a bridge that seems to correct itself mid-line.",
-  "fix": "Cut 'no wait' and write one clean image to close the bridge."
+  "ratings": [
+   4.0,
+   3.8
+  ]
  },
  "s0089_locker_number_seven": {
   "total": 4.3,
@@ -1688,21 +1696,25 @@
   "fix": "Replace the principal couplet with a clean rhyme for 'satin' that shows what the principal is doing."
  },
  "s0097_quarter_in_the_payphone": {
-  "total": 3.5,
+  "total": 3.7,
+  "best": "I'm counting every fault, and I am marrying what's there",
+  "worst": "(rewritten since)",
+  "note": "A tender, adult second-marriage song that is well observed but closer to soft rock or country than pop.",
+  "fix": "Tighten the chorus around 'eyes open' so the title lands as the hook.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 3.5,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 3.0
   },
-  "best": "I'm talking to the dial tone",
-  "worst": "and saying all I should have said",
-  "note": "A clear, well-staged late-night call with good rain and taxi images, undercut by a broken rhyme and confusion between a busy line, a ring and a dial tone.",
-  "fix": "Settle on one phone state, a busy signal, and end verse 2 on a word that rhymes with 'hum'."
+  "ratings": [
+   3.9,
+   3.5
+  ]
  },
  "s0098_slow_down_sunrise": {
   "total": 3.95,
@@ -10345,38 +10357,46 @@
   "fix": "Replace 'the dashboard storm' and name the person who is a long way off."
  },
  "s0619_sunburn_on_my_shoulder_strap": {
-  "total": 3.0,
+  "total": 3.8,
+  "best": "And I've got a career and a shaking right hand",
+  "worst": "(rewritten since)",
+  "note": "A tense office temptation with real stakes, held back by a plain chorus.",
+  "fix": "Put the stakes into the chorus with an image from the office.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 2,
-   "hook": 3
+   "title": 3.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 3.0
   },
-  "best": "Strap marks on my shoulder, pink as a rose",
-  "worst": "A kiss on the dock and a map to the gap",
-  "note": "Bright summer snapshots are undone by a clumsy title phrase and chorus lines picked only for the rhyme.",
-  "fix": "Rewrite the chorus around the strap line lasting after the summer love, without 'map to the gap' or 'don't take a nap'."
+  "ratings": [
+   4.0,
+   3.6
+  ]
  },
  "s0620_boardwalk_photo_booth": {
-  "total": 3.9,
+  "total": 3.4,
+  "best": "All sugar, no cane",
+  "worst": "(rewritten since)",
+  "note": "A sultry, commanding club groove with a clear chant, but it has one move and the hat line turns it comic.",
+  "fix": "Replace 'Sweat through your hat' with a body or room detail that keeps the heat.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 3.0,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 3.0,
+   "detail": 3.5,
+   "craft": 3.0,
+   "hook": 3.5
   },
-  "best": "Keep that strip and you'll keep me",
-  "worst": "Smile for me and don't be rash",
-  "note": "A crisp, charming single moment with a title hook and a good closing promise, spoiled a little by the forced 'rash'.",
-  "fix": "Swap 'don't be rash' for a flirtier line that leads into 'one two three'."
+  "ratings": [
+   3.2,
+   3.6
+  ]
  },
  "s0621_cannonball_day": {
   "total": 3.3,
@@ -10972,38 +10992,46 @@
   "fix": "Replace the vague climbing sorrow with a physical action, and let the last chorus turn to what was never said."
  },
  "s0659_corsage_pinned_crooked": {
-  "total": 3.4,
+  "total": 3.8,
+  "best": "A note on the counter, your half of the eggs",
+  "worst": "(rewritten since)",
+  "note": "Lively, specific payback that does its job, with a chorus more serviceable than thrilling.",
+  "fix": "Make the bridge's lost seven years one vivid scene instead of a list.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 2,
-   "hook": 3
+   "title": 4.0,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 3.0
   },
-  "best": "Limousine's a station wagon",
-  "worst": "It's not perfect, and I like it less",
-  "note": "A nicely observed prom night sunk by a chorus line that says the opposite of what it means.",
-  "fix": "Change the line to 'and I wouldn't like it less' or better, 'it's not perfect, I confess'."
+  "ratings": [
+   3.9,
+   3.7
+  ]
  },
  "s0660_fresh_start_tonight": {
-  "total": 3.2,
+  "total": 3.95,
+  "best": "Then I hollered, \"All right, now play something new\"",
+  "worst": "I thanked them, and then I kissed the bailiff, Stan",
+  "note": "A crisp divorce-party hook with a real turn in the wedding-song bridge, though the courthouse verse strains for jokes.",
+  "fix": "Replace the bailiff Stan line with an image that shows her relief instead of a rhyme for tan.",
   "scores": {
-   "title": 3,
-   "genre": 4,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 3.5,
+   "hook": 4.0
   },
-  "best": "I tore the page out of the book",
-  "worst": "Everything's gonna be all right",
-  "note": "A serviceable upbeat new-city anthem built almost entirely from stock phrases.",
-  "fix": "Build the hook on a sharper image from the verses, such as the old keys left on the shelf."
+  "ratings": [
+   4.0,
+   3.9
+  ]
  },
  "s0661_buttercup_boulevard": {
   "total": 3.5,
@@ -12687,21 +12715,25 @@
   "fix": "Rewrite the 'prank' and 'clover' lines and give one passenger a reason to cross."
  },
  "s0763_roller_rink_heartbeat": {
-  "total": 3.6,
+  "total": 4.0,
+  "best": "A thousand slow numbers, you sat out every one",
+  "worst": "Who thought a wild night was a crossword at home",
+  "note": "A clean reversal with a catchy mocking chorus and a bridge that admits she still feels something.",
+  "fix": "Smooth the Joan couplet, which is forced for the rhyme.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "He's by the snack bar with a soda in his hand",
-  "worst": "Round and round, I can't even think",
-  "note": "A bright, immediate dance-pop crush that does its job without a surprising line.",
-  "fix": "Give verse two a rival or a fall so the story moves before he takes her hand."
+  "ratings": [
+   4.0,
+   4.0
+  ]
  },
  "s0764_mixtape_monday": {
   "total": 4.1,
@@ -14771,21 +14803,25 @@
   "fix": "Replace 'Nobody counting the loss' with what a child or the farmer did once across."
  },
  "s0883_postcards_from_the_midnight_express": {
-  "total": 3.3,
+  "total": 4.0,
+  "best": "No man's leaving a house that he's decorating too",
+  "worst": "In August her sister was down with the flu",
+  "note": "The calendar of excuses builds to a devastating Christmas Eve image and a lock-changing payoff.",
+  "fix": "Give the chorus one more melodic, wounded line so it soars rather than only repeats the promise.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 3,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 4,
-   "hook": 3
+   "title": 4.0,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 5.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "Wish you were here, more or less",
-  "worst": "On the porch beside the gate",
-  "note": "A catchy travel hook with one wry phrase, but 'more or less' undercuts the longing and the verses feel more rural folk than glossy 1989 pop.",
-  "fix": "Let the verses read like actual postcards with city lights and a reason she left."
+  "ratings": [
+   4.2,
+   3.8
+  ]
  },
  "s0884_scarecrow_disco": {
   "total": 3.4,
@@ -24617,21 +24653,25 @@
   ]
  },
  "s1457_pocket_calculator_heart": {
-  "total": 3.9,
+  "total": 4.05,
+  "best": "Nobody runs five miles and comes home clean",
+  "worst": "You're eating plain yogurt like it's life or death",
+  "note": "The jogging alibi is a perfect 1984 conceit with a chantable question, though the comedy edges toward novelty.",
+  "fix": "Cut one of the middle-age gags and let a jealous, wounded line show what is at stake.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 5,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 4.0,
+   "genre": 3.5,
+   "era": 4.5,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Carry the one and hesitate",
-  "worst": "Pocket calculator heart, I'm dumb",
-  "note": "A very 1984 title hook with a consistent arithmetic conceit, let down by a chorus that ends on a shrug.",
-  "fix": "Rewrite the last chorus line so it lands the sum, with the answer coming out as the boy or the two of them."
+  "ratings": [
+   4.1,
+   4.0
+  ]
  },
  "s1458_skate_floor_rendezvous": {
   "total": 3.2,
@@ -24651,21 +24691,25 @@
   "fix": "Make verse one a wait or a dare so the held-out hand pays off, and give the last chorus line a true rhyme."
  },
  "s1459_superglue_summer": {
-  "total": 3.5,
+  "total": 3.8,
+  "best": "Not a word had been said, we'd been talking the whole time",
+  "worst": "(rewritten since)",
+  "note": "A sweaty, vivid dance-floor seduction that collapses nicely when the cold comes back.",
+  "fix": "Rewrite the bridge's second line so it does not rhyme 'room' with itself.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 3.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 3.5,
+   "hook": 3.5
   },
-  "best": "Ice cream melting down my wrist",
-  "worst": "Everyone dances where it goes",
-  "note": "A lively title and sticky summer images, weakened by a filler line and a chorus that trails off.",
-  "fix": "Carry the glue conceit into the verses and chorus end, with things that will not come unstuck."
+  "ratings": [
+   3.9,
+   3.7
+  ]
  },
  "s1460_quiet_basement_static": {
   "total": 3.6,
@@ -25316,21 +25360,25 @@
   "fix": "Let one morning go wrong, say she is not at the corner, before the bridge's hello."
  },
  "s1498_food_court_wishes": {
-  "total": 3.2,
+  "total": 3.75,
+  "best": "Who puts on cologne to take a drain pipe down",
+  "worst": "A bat in the attic, a crack in the wall",
+  "note": "Funny and well built, but it plays like a country novelty more than a 1986 synth-pop single.",
+  "fix": "Shorten the chorus to one chantable taunt built on 'her sink again' and drop the back step line.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 2
+   "title": 3.5,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 3.5,
+   "hook": 3.5
   },
-  "best": "A boy in a jean jacket stares",
-  "worst": "Fix my bangs and hair",
-  "note": "Good mall-Saturday detail for 1986, but the chorus drops the title and works as a generic wish chant.",
-  "fix": "Put 'food court' into the chorus and replace the redundant 'bangs and hair'."
+  "ratings": [
+   4.2,
+   3.3
+  ]
  },
  "s1499_pay_phone_heartbeat": {
   "total": 3.5,
@@ -25350,21 +25398,25 @@
   "fix": "Replace 'If you don't, I will rub' with what the caller does with the movie stub if nobody answers."
  },
  "s1500_mirror_ball_monday": {
-  "total": 3.8,
+  "total": 3.65,
+  "best": "It's funny, I don't, but I'm glad you got in",
+  "worst": "Where the busboys collide",
+  "note": "A satisfying comeback story with sharp detail, though the chorus is a seating instruction more than a hook to chase.",
+  "fix": "Give the chorus a third and fourth line that says what she has now, so it crows as well as orders.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 3.5,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.5,
+   "detail": 4.0,
+   "craft": 3.5,
+   "hook": 3.0
   },
-  "best": "Work boots by the door till midnight",
-  "worst": "I feel like I could speak",
-  "note": "A solid working-week dance anthem with a catchy title and a real reason to cut loose, weakened by one limp rhyme.",
-  "fix": "Trade 'I feel like I could speak' for a line that lets her answer the foreman."
+  "ratings": [
+   3.6,
+   3.7
+  ]
  },
  "s1501_gutters_full_of_maybe": {
   "total": 4.0,
@@ -25978,21 +26030,25 @@
   "fix": "Let one neighbor be moving away or newly alone so the lingering means something."
  },
  "s1539_mixtape_maybe": {
-  "total": 4.3,
+  "total": 4.0,
+  "best": "And I'll have the car warm by a quarter to nine",
+  "worst": "You don't ask me nothing, you just move aside",
+  "note": "A smart woman's weakness told tightly, with a self-mocking hook and concrete details that sell it.",
+  "fix": "Change 'You don't ask me nothing' to fit the educated narrator's voice.",
   "scores": {
-   "title": 5,
-   "genre": 4,
-   "era": 5,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 4,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Side A is bold, side B is shy",
-  "worst": "Maybe is a word that rhymes",
-  "note": "A charming, instantly clear teen-pop idea with exact tape details, spoiled at the payoff by a meaningless line.",
-  "fix": "Replace the rhyme line with his answer, perhaps a tape of his own handed back."
+  "ratings": [
+   4.0,
+   4.0
+  ]
  },
  "s1540_pocket_full_of_quarters": {
   "total": 3.8,
@@ -26012,21 +26068,25 @@
   "fix": "Drop 'indeed' and give the player a rival or a crush watching the high score."
  },
  "s1541_shoulder_pad_revolution": {
-  "total": 3.8,
+  "total": 3.45,
+  "best": "I want you there waiting, awake, in my bed",
+  "worst": "(rewritten since)",
+  "note": "Ambition plus desire is a good 1989 stance, but the chorus is generic and verse two stumbles.",
+  "fix": "Fix the 'branch / branch' rhyme with a concrete office detail.",
   "scores": {
-   "title": 5,
-   "genre": 4,
-   "era": 5,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 3.0,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 3.0,
+   "hook": 3.0
   },
-  "best": "Spreadsheet queen with a pencil pen",
-  "worst": "Shoulder pad revolution, no racket",
-  "note": "A witty late-eighties office anthem title and strutting chorus, let down by forced rhymes in verse and bridge.",
-  "fix": "Rebuild the bridge with a real turn, such as the glass ceiling, and lose 'no racket'."
+  "ratings": [
+   3.5,
+   3.4
+  ]
  },
  "s1542_wet_concrete_heart": {
   "total": 3.4,
@@ -26648,21 +26708,25 @@
   "fix": "Let the last verse write one postcard, to a named someone, using what the singer saw."
  },
  "s1580_roller_skate_telegram": {
-  "total": 3.3,
+  "total": 3.65,
+  "best": "He asked, \"Am I drowned yet?\" and laughed very hard",
+  "worst": "(rewritten since)",
+  "note": "A superb washroom warning with a killer reveal, told more like a story song than a pop hook.",
+  "fix": "Fix the 'well / well' rhyme and give the chorus a shorter, punchier title phrase.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 3.0,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 5.0,
+   "detail": 4.5,
+   "craft": 3.5,
+   "hook": 3.0
   },
-  "best": "I fell twice and she laughed twice",
-  "worst": "Spin around, let the fun begin",
-  "note": "The glitter note is a cute setup and the rink verse has a spark, but the chorus is party filler that forgets the telegram.",
-  "fix": "Put the note's actual message in the chorus in place of 'let the fun begin'."
+  "ratings": [
+   3.7,
+   3.6
+  ]
  },
  "s1581_arcade_token_heart": {
   "total": 3.5,
@@ -26682,24 +26746,24 @@
   "fix": "Give verse two a stake, such as spending his last token to play beside her, and end the chorus on a game line."
  },
  "s1582_second_shift_disco": {
-  "total": 3.05,
+  "total": 3.8,
+  "best": "That song's got the causeway, the top coming down",
+  "worst": "(rewritten since)",
+  "note": "A jealous slow jam with an instantly graspable trigger and a verse that fills the song with shared memory.",
+  "fix": "Sharpen the bridge threat and give the chorus one line that varies from the title repeat.",
   "scores": {
    "title": 4.0,
-   "genre": 3.0,
-   "era": 3.0,
-   "artist": 3.0,
-   "idea": 3.0,
-   "detail": 2.5,
-   "craft": 3.0,
-   "hook": 2.5
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 3.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "Nobody's at the club but me",
-  "worst": "Second shift disco, lose the frown",
-  "note": "The second-shift premise is never used: it is a generic dance-floor lyric that contradicts itself about who is in the club.",
-  "fix": "Show the shift ending, with the time clock, work boots and a Monday night that has to stand in for Saturday.",
   "ratings": [
-   2.9,
-   3.2
+   3.8,
+   3.8
   ]
  },
  "s1583_gray_bus_windows": {

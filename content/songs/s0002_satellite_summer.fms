@@ -1,49 +1,57 @@
-# satellite summer: pilot song (rendered in FourierMusic)
+# try it again, slower: 2026-12-25 rewrite
 id: s0002_satellite_summer
-title: Satellite Summer
+title: Try It Again, Slower
 artist: a002_june_halloway
 year: 1986
 genre: pop80s
-mood: upbeat, hopeful
+mood: wry, defiant
 energy: 4
-tod: morning, day
-weather: clear, hot
-season: summer
+tod: evening, night
+weather: any
+season: any
 phase: any
-themes: love, night
+themes: love, humor, home
 vocal: f
 source: library
-bpm: 124
-style: upbeat dance pop, four-on-the-floor kick, punchy synth bass, bright synth chords, catchy female vocal, euphoric chorus, glossy 1980s synth-pop production
+bpm: 118
+style: sly 1986 synth-pop, minor key, snapping drum machine, round synth bass, glassy keys, clear knowing adult female vocal, dry asides, big chorus
 seed: 21
-form: intro verse pre-chorus chorus verse2 pre-chorus chorus bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:59
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: City's humming like a radio
-lyrics: every window's got a golden glow
-lyrics: I've been waiting on a sign from you
-lyrics: now the night is turning electric blue
-[section verse2 < verse]
-lyrics: Sneakers squeaking on the kitchen floor
-lyrics: bass is shaking every bedroom door
-lyrics: you say one more song and we never stop
-lyrics: riding every wave until the summer drops
-[section pre-chorus]
-bars: 4
-lyrics: Hold on, hold on, don't let it fade
-lyrics: we're only getting started, don't be afraid
+[section verse]
+bars: 16
+lyrics: You came in whistling, that was your first mistake
+lyrics: You never whistle, not for heaven's sake
+lyrics: You kissed my forehead like a man on the stage
+lyrics: Then praised a supper that I hadn't made in an age
+lyrics: Then out it came, a buyer from Duluth
+lyrics: A flat on the parkway, and you swore it was truth
 [section chorus]
 bars: 8
-lyrics: We're dancing like satellites, spinning in the summer light
-lyrics: out of orbit, out of time, your heartbeat next to mine
-lyrics: turn it up and let it shine, satellites tonight
-lyrics: we're dancing like satellites, satellites tonight
+lyrics: Try it again, slower
+lyrics: I liked the part about the spare
+lyrics: Try it again, slower
+lyrics: Now do that sad sigh with your hand in your hair
+lyrics: I've heard you practice, I know the score
+lyrics: It sounded better through the bathroom door
+[section verse2]
+bars: 16
+lyrics: You run the water and you think it's loud
+lyrics: You take a little bow for an empty crowd
+lyrics: "A flat tire, Carol," and you try it sweet
+lyrics: "Carol, a flat tire," with a shuffle of your feet
+lyrics: I should be crying, I should throw a shoe
+lyrics: But I can't leave now, I've got to see act two
+[section solo]
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Oh-oh, gravity can't hold us down
-lyrics: oh-oh, we're lifting off the ground
+lyrics: Here's what I practiced while you practiced that
+lyrics: I packed your suitcase and I kept the cat
+lyrics: I don't need a buyer, I don't need a line
+lyrics: Just one little word, and I nailed it first time
 [section outro]
-bars: 4
+bars: 8

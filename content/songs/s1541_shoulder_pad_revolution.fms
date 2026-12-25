@@ -1,50 +1,55 @@
-# shoulder pad revolution: batch B11
+# more than a little: 2026-12-25 rewrite
 id: s1541_shoulder_pad_revolution
-title: Shoulder Pad Revolution
+title: More Than a Little
 artist: a067_dana_mercer
 year: 1989
 genre: pop80s
-mood: defiant, upbeat
+mood: upbeat, defiant
 energy: 5
-tod: day
-weather: clear
+tod: any
+weather: any
 season: any
 phase: any
-themes: work, freedom, humor
+themes: work, freedom, love
 vocal: f
-bpm: 126
-style: dance pop, glossy synthesizers, punchy drum machine, slap bass, confident female vocal, late 1980s, strutting groove
-form: intro verse chorus verse2 chorus bridge solo chorus outro
-# est 3:03
 source: library
+bpm: 126
+style: bright driving 1989 house pop, house piano riff, four on the floor, rubbery synth bass, soaring confident adult female vocal, huge joyful chorus
 seed: 72033
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:32
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Alarm at six and the coffee's strong
-lyrics: Blazer on and the day's not long
-lyrics: Elevator mirror, give me a wink
-lyrics: I've got a meeting, no time to think
+[section verse]
+bars: 16
+lyrics: You worked it all out on the back of a check
+lyrics: A house in Hialeah, a chain for my neck
+lyrics: A week in Key Largo, a bowling league card
+lyrics: A job till the babies, then a fence round the yard
+lyrics: A little allowance for Saturday night
+lyrics: A nice little life with the lid screwed on tight
 [section chorus]
 bars: 8
-lyrics: Shoulder pad revolution, take the floor
-lyrics: Shoulder pad revolution, hear me roar
-lyrics: Big ideas and a bigger stride
-lyrics: Shoulder pad revolution, I won't hide
-[section verse2 < verse]
-lyrics: Boss says no and I say try again
-lyrics: Spreadsheet queen with a pencil pen
-lyrics: Corner office is a dream I own
-lyrics: Heels on tile and I'm not alone
+lyrics: I want more than a little
+lyrics: I was raised not to say
+lyrics: I want the top floor
+lyrics: With a view of the bay
+lyrics: I want you beside me, I want the sky too
+lyrics: I want more than a little, a little won't do
+[section verse2]
+bars: 16
+lyrics: Monday I asked for the Coral Way branch
+lyrics: They laughed, and they told me I hadn't a chance
+lyrics: They offered a plaque and a raise in the fall
+lyrics: I said, "Make me manager, or nothing at all"
+lyrics: I've got me an office, I've got my own key
+lyrics: I get home after nine, and I'm proud as can be
 [section bridge]
 bars: 8
-lyrics: Everybody's got a ladder to climb
-lyrics: Mine's got glitter and perfect timing
-lyrics: Watch me rise in my favorite jacket
-lyrics: Shoulder pad revolution, no racket
-[section solo]
-bars: 40
+lyrics: You asked very softly, "Then what am I for?"
+lyrics: With your shoulders let down and your eyes on the floor
+lyrics: Not money, not shelter, not butter and bread
+lyrics: I want you there waiting, awake, in my bed
 [section outro]
-bars: 4
+bars: 8

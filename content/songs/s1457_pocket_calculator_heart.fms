@@ -1,48 +1,57 @@
-# pocket calculator heart: batch B09
+# since when do you jog: 2026-12-25 rewrite
 id: s1457_pocket_calculator_heart
-title: Pocket Calculator Heart
+title: Since When Do You Jog
 artist: a002_june_halloway
 year: 1984
 genre: pop80s
-mood: upbeat, wry
-energy: 4
-tod: day
+mood: wry, defiant
+energy: 5
+tod: morning, day
 weather: any
-season: spring
+season: any
 phase: any
-themes: love, humor, work
+themes: love, humor, home
 vocal: f
 source: library
-bpm: 122
-style: bright 1980s synth-pop, shimmering keys, upbeat drum machine, clear female vocal, bouncy
+bpm: 126
+style: brash 1984 synth-pop, punchy drum machine, octave synth bass, sharp keyboard stabs, handclaps, clear knowing adult female vocal, teasing spoken asides, chanted hook
 seed: 10191
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:00
+# est 2:48
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: I keep your number in my head
-lyrics: Do the math on every date
-lyrics: Two plus two is you and me
-lyrics: Carry the one and hesitate
+bars: 16
+lyrics: Twelve years of Sundays in a leather chair
+lyrics: Now you're up at dawn and you're combing your hair
+lyrics: Shoes with a stripe and a band on your head
+lyrics: You used to need a crane just to get out of bed
+lyrics: You bought a tight shirt and you're holding your breath
+lyrics: You're eating plain yogurt like it's life or death
 [section chorus]
 bars: 8
-lyrics: Pocket calculator heart, beep beep beep
-lyrics: Pocket calculator heart, can't compute
-lyrics: You add up to a perfect sum
-lyrics: Pocket calculator heart, I'm dumb
-[section verse2 < verse]
-lyrics: Decimal points drift off the screen
-lyrics: Batteries are running low
-lyrics: I tap the keys and write your name
-lyrics: In digits only we know
+lyrics: Since when do you jog
+lyrics: Since when, since when
+lyrics: Since when do you jog
+lyrics: And come home fresher than you went
+lyrics: You're not that healthy, you're not that keen
+lyrics: Nobody runs five miles and comes home clean
+[section verse2]
+bars: 16
+lyrics: There's a redhead on Willow who walks a big dog
+lyrics: Out every morning at the hour that you jog
+lyrics: I'm not a detective, I type for a vet
+lyrics: But I've washed all your socks, and they've never been wet
+lyrics: You stretch on the lawn where the whole street can see
+lyrics: Then you limp round the corner as slow as can be
 [section solo]
-bars: 28
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Divide by zero, time stands still
-lyrics: Multiply by love, and still
+lyrics: So I've taken up French with a man named Luc
+lyrics: Mondays and Fridays, we don't use a book
+lyrics: You ask what I've learned, and you're looking quite pale
+lyrics: I say, "Oui, oui, oui," while I'm painting my nails
 [section outro]
 bars: 8
