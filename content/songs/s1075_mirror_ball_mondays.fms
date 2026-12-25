@@ -1,50 +1,65 @@
-# mirror ball mondays: batch AF tribute acts
+# red to the wedding: 2026-12-25 rewrite
 id: s1075_mirror_ball_mondays
-title: Mirror Ball Mondays
+title: Red to the Wedding
 artist: a220_tavia_sterling
 year: 1983
 genre: pop80s
-mood: upbeat, defiant
+mood: defiant, wry
 energy: 5
-tod: night
+tod: day
 weather: any
 season: any
 phase: any
-themes: freedom, night
+themes: love, freedom
 vocal: f
-bpm: 124
-style: early 1980s dance-pop club track, punchy drum machine, bold analog synths, funky bass, confident female vocal, 1983
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:58
 source: library
+bpm: 124
+style: bold 1983 dance-pop club track, snapping drum machine, bright analog synth brass, popping funk bass, sultry confident adult female vocal, nervy and glamorous
 seed: 7836
+form: intro verse pre-chorus chorus verse2 chorus solo bridge chorus outro
+# est 2:58
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Shift is done
-lyrics: Heels are on
-lyrics: Mondays mine
-lyrics: Till the dawn
+[section verse]
+bars: 16
+lyrics: The card came gold, it came to me
+lyrics: Your mother's taste in calligraphy
+lyrics: Two hundred chairs, a string quartet
+lyrics: And you in tails, all nerves and sweat
+lyrics: You had me Wednesdays for a year
+lyrics: You said, "We can't be seen in here"
+lyrics: It said the ladies wear pastel
+lyrics: I read it over. Very well.
+[section pre-chorus]
+bars: 4
+lyrics: The organ starts, the heads come round
+lyrics: I come in late and walk it down
 [section chorus]
 bars: 8
-lyrics: Mirror ball Monday
-lyrics: I do what I please
-lyrics: Mirror ball Monday
-lyrics: Got the floor on my knees
-[section verse2 < verse]
-lyrics: Bass drops low
-lyrics: Lights go gold
-lyrics: Take my hand
-lyrics: Watch me roll
+lyrics: I wore red to the wedding
+lyrics: Red you couldn't miss
+lyrics: I didn't scream, I didn't cry
+lyrics: I sat up front and caught your eye
+lyrics: Red when you got your kiss
+lyrics: I wore red to the wedding
+[section verse2]
+bars: 16
+lyrics: Your uncle asked me for a dance
+lyrics: Your best man choked and spilled his glass
+lyrics: The bride came by in yards of lace
+lyrics: She has a kind and trusting face
+lyrics: And that's the part I hadn't planned
+lyrics: She thanked me and she took my hand
+lyrics: She said, "That color! You're so brave."
+lyrics: I wished that she had misbehaved
 [section solo]
-bars: 36
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Nobody owns me
-lyrics: Nobody calls
-lyrics: I write the rules
-lyrics: On these four walls
+lyrics: You caught me by the cloakroom door
+lyrics: And slid a room key, same as before
+lyrics: I watched her laughing with the band
+lyrics: And put it back inside your hand
 [section outro]
-bars: 4
+bars: 8

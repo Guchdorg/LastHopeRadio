@@ -1,48 +1,60 @@
-# hairspray alibi: batch B05
+# time served: 2026-12-25 rewrite
 id: s1290_hairspray_alibi
-title: Hairspray Alibi
+title: Time Served
 artist: a181_moxie_rae
 year: 1991
 genre: pop80s
-mood: upbeat, wry
+mood: tense, defiant
 energy: 5
 tod: night
 weather: any
-season: summer
+season: any
 phase: any
-themes: humor, friends, night
+themes: freedom, road
 vocal: f
 source: library
-bpm: 118
-style: pop dance, hip drum machine, bright synth hooks, sassy female vocal, polished late-80s production, four-on-the-floor beat, cheeky and glossy
+bpm: 122
+style: driving 1991 house, minor key, pounding four-on-the-floor, snarling synth bass, sampled steel clank, piano stabs, tough low adult female vocal
 seed: 70788
-form: intro verse prechorus chorus verse2 prechorus chorus solo chorus chorus outro
-# est 2:58
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:37
 
-[section verse]
+[section intro]
 bars: 8
-lyrics: Mirror's got a crowd of cans
-lyrics: Teasing it up high
-lyrics: Mama's yelling from the hall
-lyrics: I'm out the door by nine
-[section prechorus]
-bars: 4
-lyrics: Tell them I'm on my way
-lyrics: Tell them anything
+[section verse]
+bars: 16
+lyrics: It was your car, it was your load
+lyrics: I drove it down the county road
+lyrics: The trooper asked me whose it was
+lyrics: I said, "It's mine, sir," all because
+lyrics: You swore to God that you would wait
+lyrics: You'd have a lawyer at the gate
+lyrics: I did my fourteen months alone
+lyrics: You never wrote, you never phoned
 [section chorus]
 bars: 8
-lyrics: Hairspray alibi
-lyrics: Blame it on the volume
-lyrics: Hairspray alibi
-lyrics: Big hair, big excuse
-[section verse2 < verse]
-lyrics: Boys are at the corner
-lyrics: Leaning on the car
-lyrics: I walk right by, chin up
-lyrics: Like I don't know who they are
-[section intro]
-bars: 4
-[section solo]
-bars: 24
+lyrics: Time served
+lyrics: I paid it, I'm through
+lyrics: Time served
+lyrics: And none of it for you
+lyrics: I did the days, I did the nights
+lyrics: I learned to sleep with the hallway lights
+lyrics: Time served
+[section verse2]
+bars: 16
+lyrics: So here you come in a brand-new tie
+lyrics: With that old look and that old sigh
+lyrics: You say you thought of me each day
+lyrics: It must have been from far away
+lyrics: You've brought a package, taped up tight
+lyrics: Could I just hold it overnight?
+lyrics: A week or two, you'd be so glad
+lyrics: You say I'm the only friend you've had
+[section bridge]
+bars: 8
+lyrics: My officer, a Mrs. Shaw
+lyrics: Says keep from friends outside the law
+lyrics: So hold your package, hold it tight
+lyrics: And hold it somewhere else tonight
 [section outro]
-bars: 4
+bars: 8

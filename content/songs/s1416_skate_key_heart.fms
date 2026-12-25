@@ -1,50 +1,58 @@
-# skate key heart: batch B08
+# i miss her more: 2026-12-25 rewrite
 id: s1416_skate_key_heart
-title: Skate Key Heart
+title: I Miss Her More
 artist: a181_moxie_rae
 year: 1991
 genre: pop80s
-mood: upbeat, hopeful
-energy: 5
-tod: evening
-weather: clear
-season: summer
+mood: melancholy, defiant
+energy: 3
+tod: morning
+weather: any
+season: any
 phase: any
-themes: friends, love, night
+themes: friends, love, loss
 vocal: f
 source: library
-bpm: 126
-style: pop dance, hip drum machine, bright synth hooks, sassy female vocal, polished production, early 1990s, glossy and bouncy
+bpm: 100
+style: moody 1991 house-pop, minor key, steady deep kick, sad piano chords, warm synth bass, plainspoken adult female vocal, swelling harmony chorus
 seed: 64611
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:03
+# est 2:53
 
 [section intro]
 bars: 8
 [section verse]
 bars: 8
-lyrics: Eight wheels on the wooden floor
-lyrics: Disco ball spinning above
-lyrics: Held my hand at the corner turn
-lyrics: That's the first of love
+lyrics: Rhonda and I had a walk-up on Vine
+lyrics: Split down the middle, the rent and the wine
+lyrics: She cut my bangs, I did her books
+lyrics: She knew my moods, she knew my looks
+lyrics: She made my bail in 'eighty-six
+lyrics: She knew which men I couldn't fix
 [section chorus]
 bars: 8
-lyrics: Skate key heart, wind it up
-lyrics: Wind me up and go
-lyrics: Skate key heart, wind it up
-lyrics: Round and round we flow
-[section verse2 < verse]
-lyrics: Organ plays a happy tune
-lyrics: Lights go pink and blue
-lyrics: Everybody's gliding on past
-lyrics: Nobody's thinking of you
+lyrics: It isn't you
+lyrics: I miss her more
+lyrics: You're one pair of boots
+lyrics: On a bedroom floor
+lyrics: She's who I'd call
+lyrics: When a man walked out the door
+lyrics: I miss her more
+[section verse2]
+bars: 8
+lyrics: I found her earring in your sheets
+lyrics: The pair we bought on Second Street
+lyrics: I threw your shirts out in the yard
+lyrics: And whistled. It was not that hard.
+lyrics: Then I came on her reading glasses
+lyrics: And there I sat. It never passes.
 [section solo]
-bars: 32
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Don't fall down just yet
-lyrics: Hold tight to the rail
-lyrics: Every circle's got a start
-lyrics: Every kiss a trail
+lyrics: She called to say you've moved along
+lyrics: A redhead now. She says she was wrong.
+lyrics: Could she come Friday, around nine?
+lyrics: It's Monday and I've bought the wine.
 [section outro]
 bars: 8

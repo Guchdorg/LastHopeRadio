@@ -1920,15 +1920,15 @@ Neon Taxi, Wet Street.
 
 @intro_s1004_02
 #: category=intro for_song=s1004_cash_it_and_dance
-Moxie Rae is trouble in a leather jacket, set to a four-on-the-floor beat.
-Clock out, pay stub in your hand, girls in the parking lot.
-Cash It and Dance, nineteen ninety.
+Moxie Rae is trouble in a leather jacket.
+Nine thousand dollars, a club and a blonde.
+This is I Had Money on You, from nineteen ninety.
 
 @intro_s1005_02
 #: category=intro for_song=s1005_take_back_the_last_goodbye
 Moxie Rae again, nineteen ninety-one.
-She cried on the seventh floor and came back with a sweatshirt.
-Take Back the Last Goodbye.
+She rides over at night with a spare helmet.
+I Kept the Helmet. He'd better hurry up and get on.
 
 @intro_s1006_02
 #: category=intro for_song=s1006_forgive_me_monday_morning

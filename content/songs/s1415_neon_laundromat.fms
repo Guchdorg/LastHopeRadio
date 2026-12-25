@@ -1,50 +1,56 @@
-# neon laundromat: batch B08
+# marry somebody else: 2026-12-25 rewrite
 id: s1415_neon_laundromat
-title: Neon Laundromat
+title: Marry Somebody Else
 artist: a181_moxie_rae
 year: 1989
 genre: pop80s
-mood: upbeat, defiant
-energy: 5
-tod: night
+mood: melancholy, tender
+energy: 2
+tod: evening
 weather: any
-season: summer
+season: any
 phase: any
-themes: night, friends, small_town
+themes: love, loss, freedom
 vocal: f
 source: library
-bpm: 122
-style: pop dance, hip drum machine, bright synth hooks, sassy female vocal, polished late-80s production, four-on-the-floor
+bpm: 78
+style: aching 1989 slow jam ballad, minor key, soft drum machine, long synth pads, mellow electric piano, raw adult female vocal, quiet verses, soaring chorus
 seed: 51462
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:01
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:52
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
 bars: 8
-lyrics: Midnight in the wash and fold
-lyrics: Dryers spinning round like gold
-lyrics: Sign is buzzing pink and green
-lyrics: Everybody's feeling kind of bold
+lyrics: You've got a ring in a little blue box
+lyrics: A house of brick with two good locks
+lyrics: You're a dentist, Paul, you're kind and clean
+lyrics: The nicest man I've ever seen
+lyrics: You drive me home and you kiss me slow
+lyrics: You never ask where else I go
 [section chorus]
 bars: 8
-lyrics: Neon laundromat, spin me tonight
-lyrics: Spin me round tonight
-lyrics: Neon laundromat, spin me tonight
-lyrics: Everything's gonna be alright
-[section verse2 < verse]
-lyrics: Boys on the folding table
-lyrics: Girls in borrowed shoes
-lyrics: Quarters in the jukebox
-lyrics: Nothing left to lose
-[section solo]
-bars: 28
+lyrics: Marry somebody else
+lyrics: Somebody who stays
+lyrics: Who likes a quiet Sunday
+lyrics: Who'll be glad on rainy days
+lyrics: I want it loud, I want it late
+lyrics: I want a man who makes me wait
+lyrics: So marry somebody else
+[section verse2]
+bars: 8
+lyrics: Your mother likes me, that's the shame
+lyrics: She's tried my name out with your name
+lyrics: I'd smile through supper for a year
+lyrics: Then one warm night I'd disappear
+lyrics: You'd wait up with the hall light on
+lyrics: And blame yourself for what was wrong
 [section bridge]
 bars: 8
-lyrics: Clean clothes, dirty dancing
-lyrics: Soap suds on the floor
-lyrics: Cycle after cycle after cycle
-lyrics: Who could ask for more
+lyrics: So why am I crying on your sleeve
+lyrics: When I'm the one who wants to leave
+lyrics: Don't ask again, don't ask me twice
+lyrics: I might say yes, and you're too nice
 [section outro]
-bars: 8
+bars: 4

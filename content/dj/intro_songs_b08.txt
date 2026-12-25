@@ -122,21 +122,21 @@ I check mine daily. It's mostly coupons.
 
 @intro_s1415_01
 #: category=intro for_song=s1415_neon_laundromat
-Moxie Rae, with Neon Laundromat.
-Leather jacket, drum machine, a lot of lint.
-I would absolutely dance at a laundromat.
+Moxie Rae, with Marry Somebody Else.
+There's a perfectly nice dentist in this one.
+Be kind to him. I'm still thinking about him.
 
 @intro_s1416_01
 #: category=intro for_song=s1416_skate_key_heart
-Moxie Rae, with Skate Key Heart.
-Roller rinks smelled like popcorn and bravery.
-I fell twice. It was worth it.
+Moxie Rae, with I Miss Her More.
+She lost a man and a best friend together.
+Only one of them is worth a song, she says.
 
 @intro_s1417_01
 #: category=intro for_song=s1417_photobooth_strip
-Tavia Sterling, with Photobooth Strip.
-She reinvented herself four times in ten years.
-I reinvented my haircut once. It lasted an afternoon.
+Tavia Sterling, What Did They Pay You.
+A man sells her secrets to a magazine.
+I'd never. Also, nobody has made me an offer.
 
 @intro_s1418_01
 #: category=intro for_song=s1418_thrift_store_sweater_weather

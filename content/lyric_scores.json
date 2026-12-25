@@ -16763,41 +16763,45 @@
   "fix": "Use the driver's story, promised in verse two, to give the ride a destination."
  },
  "s1004_cash_it_and_dance": {
-  "total": 3.7,
-  "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 4
-  },
-  "best": "Nobody owns my feet",
-  "worst": "Got a plan, got a plan",
-  "note": "An instant, chantable title with working-week attitude, light on detail.",
-  "fix": "Add a specific detail about the girls, the club or what the check buys."
- },
- "s1005_take_back_the_last_goodbye": {
-  "total": 4.2,
-  "best": "And cried on seven, I swear",
-  "worst": "And a speech I can't get out loud",
-  "note": "A grand exit undone floor by floor suits Moxie's swagger and lands a bright title hook.",
-  "fix": "Make the chorus's middle lines less list-like so the title hits harder.",
+  "total": 4.0,
+  "best": "Nine thousand dollars in a coffee can",
+  "worst": "You win a few, and you dust your clothes",
+  "note": "A racetrack figure carries a money-and-love betrayal, and the lease clause gives her a satisfying last card.",
+  "fix": "Rewrite the second verse's closing couplet so he says something a cad would really say.",
   "scores": {
    "title": 4.0,
-   "genre": 4.5,
-   "era": 4.5,
-   "artist": 5.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
    "idea": 4.0,
    "detail": 4.0,
    "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
-   4.2,
-   4.2
+   4.0,
+   4.0
+  ]
+ },
+ "s1005_take_back_the_last_goodbye": {
+  "total": 3.9,
+  "best": "I am. I also drove out here.",
+  "worst": "I sold your boots to a drummer, Stan",
+  "note": "The one kept helmet is a fine way to admit she is not over him, and the doorstep dialogue has real sass.",
+  "fix": "Replace the Stan line, which is plainly there for the rhyme, with a sharper thing she did to his boots.",
+  "scores": {
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 3.0,
+   "hook": 4.0
+  },
+  "ratings": [
+   3.9,
+   3.9
   ]
  },
  "s1006_forgive_me_monday_morning": {
@@ -18005,84 +18009,88 @@
   ]
  },
  "s1075_mirror_ball_mondays": {
-  "total": 3.45,
+  "total": 4.35,
+  "best": "She thanked me and she took my hand",
+  "worst": "And you in tails, all nerves and sweat",
+  "note": "The bride's innocent thanks complicates the revenge, and the returned room key pays it off like a short film.",
+  "fix": "Let the last chorus change one line to show she is leaving alone after handing back the key.",
   "scores": {
-   "title": 4.0,
-   "genre": 3.5,
+   "title": 4.5,
+   "genre": 5.0,
    "era": 4.0,
-   "artist": 3.5,
-   "idea": 3.5,
-   "detail": 2.5,
-   "craft": 3.5,
-   "hook": 3.0
+   "artist": 4.0,
+   "idea": 5.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Got the floor on my knees",
-  "worst": "On these four walls",
-  "note": "A sharp, instant dance-pop title and clipped confident lines, though the verses are generic club shorthand.",
-  "fix": "Give verse two one detail of the job she is shaking off or the club she rules.",
   "ratings": [
-   3.7,
-   3.2
+   4.3,
+   4.4
   ]
  },
  "s1076_candy_wrapper_crush": {
-  "total": 2.95,
+  "total": 4.1,
+  "best": "You just be the best-looking man in town",
+  "worst": "You tell my friends you're oh so proud",
+  "note": "A very 1985 power-and-money song with a swaggering chorus and a man whose pride gives it a real story.",
+  "fix": "Make the verse two ending as concrete as the soup line, with one thing he does when she pays.",
   "scores": {
-   "title": 3.5,
-   "genre": 3.0,
-   "era": 3.0,
-   "artist": 3.0,
-   "idea": 2.5,
-   "detail": 2.0,
-   "craft": 2.0,
-   "hook": 3.5
+   "title": 4.0,
+   "genre": 4.5,
+   "era": 4.5,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Crinkle, crinkle, sweet",
-  "worst": "You wave hello",
-  "note": "A cute title chant, but the verses are primer sentences and the candy wrapper never becomes a picture of the crush.",
-  "fix": "Let verse two show the wrapper itself (folded into a ring, passed by the pool) so the title has a scene.",
   "ratings": [
-   2.7,
-   3.2
+   4.1,
+   4.1
   ]
  },
  "s1077_every_voice_in_the_house": {
-  "total": 3.25,
+  "total": 4.1,
+  "best": "One calls me a sinner",
+  "worst": "Can you say that, my man?",
+  "note": "The Sunday mouth and Saturday hands conceit carries a bold, grown song about a hypocrite deacon.",
+  "fix": "Replace 'my man' with a line that challenges him by name or by deed.",
   "scores": {
-   "title": 3.5,
-   "genre": 3.5,
-   "era": 3.5,
-   "artist": 3.5,
-   "idea": 3.0,
-   "detail": 2.5,
-   "craft": 3.5,
-   "hook": 3.0
+   "title": 4.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Who held their tongue",
-  "worst": "Lift the roof off the crowd",
-  "note": "A clean arc from shy to singing with a usable choir refrain, though it is generic uplift and 'the roof off the crowd' makes no sense.",
-  "fix": "Change the fourth chorus line so the roof comes off the house, and name one quiet person who finds a voice.",
   "ratings": [
-   2.9,
-   3.6
+   4.2,
+   4.0
   ]
  },
  "s1078_runway_after_midnight": {
-  "total": 3.1,
+  "total": 4.1,
+  "best": "I used to know her. So did you.",
+  "worst": "He says a grown one can't compete",
+  "note": "A cold, pointed reinvention song with a strong title, though the buy-back-my-masters triumph sounds later than 1991.",
+  "fix": "Swap the masters line for a period-sized victory, such as her own label deal or a contract that has run out.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 2,
-   "craft": 3,
-   "hook": 3
+   "title": 4.5,
+   "genre": 4.0,
+   "era": 3.5,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Velvet rope",
-  "worst": "I'm the show tonight",
-  "note": "The clipped spoken images suit a 1991 house-pop strut, but it stays a list of club furniture with no turn.",
-  "fix": "Give the second verse one sharp self-made detail, such as what she is wearing and who said she couldn't."
+  "ratings": [
+   3.9,
+   4.3
+  ]
  },
  "s1079_card_carrying_square": {
   "total": 3.2,
@@ -21558,21 +21566,25 @@
   "fix": "Replace 'We're not trying' with a line that soars, something about not going home."
  },
  "s1290_hairspray_alibi": {
-  "total": 3.2,
+  "total": 3.6,
+  "best": "It must have been from far away",
+  "worst": "(rewritten since)",
+  "note": "A tough, funny ex-con kiss-off with a clear turn when he asks her to hold another package, though it plays more like outlaw country than pop.",
+  "fix": "Replace the bike-and-rights line with something specific she now has that he would cost her.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 2,
-   "detail": 3,
-   "craft": 2,
-   "hook": 3
+   "title": 4.0,
+   "genre": 3.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 3.0,
+   "hook": 3.0
   },
-  "best": "Mirror's got a crowd of cans",
-  "worst": "Big hair, big excuse",
-  "note": "A fun title and sassy pose that never explain what the alibi is for, with a chorus that barely rhymes.",
-  "fix": "Tell the story: where she really was, and how the hairspray covers for her."
+  "ratings": [
+   3.6,
+   3.6
+  ]
  },
  "s1291_sunburn_in_march": {
   "total": 3.3,
@@ -22240,38 +22252,46 @@
   ]
  },
  "s1331_busy_signal_boy": {
-  "total": 3.4,
+  "total": 3.65,
+  "best": "I did. That's why I had to go.",
+  "worst": "(rewritten since)",
+  "note": "A tender one-night rule that nearly breaks, well observed but with a chorus that trails off.",
+  "fix": "Rewrite the last chorus line, which is limp where the hook should bite.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 3,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 2,
-   "hook": 4
+   "title": 4.0,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 3.5,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 3.5,
+   "hook": 3.0
   },
-  "best": "I'm twirling the cord, I'm losing my joy",
-  "worst": "Tape it to the dashboard, to the room",
-  "note": "A sassy phone-era hook with a real grievance, undone by a second verse of filler rhymes that goes nowhere.",
-  "fix": "Rewrite verse two so she finds out who is on the line with him, dropping 'to the room' and 'you're off the track'."
+  "ratings": [
+   3.7,
+   3.6
+  ]
  },
  "s1332_skating_rink_strobe": {
-  "total": 3.0,
+  "total": 3.8,
+  "best": "He loves it when you snore",
+  "worst": "As a gift from up above",
+  "note": "The stolen song and the snoring on the tape give the anger a funny, concrete payoff.",
+  "fix": "Smooth the clipped first chorus lines, especially 'Get it out your mouth', and make verse one's scene easier to follow.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 2,
-   "detail": 4,
-   "craft": 2,
-   "hook": 3
+   "title": 4.0,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 3.5,
+   "craft": 3.0,
+   "hook": 4.0
   },
-  "best": "Rental skates and a carpeted wall",
-  "worst": "Skating rink strobe, I'm on a whim",
-  "note": "The rink details are good, but the chorus and verses bend into nonsense to make rhymes and nothing happens with the couples' skate.",
-  "fix": "Make the last slow song the moment someone asks her to skate, and cut 'homeward bound' and 'on a whim'."
+  "ratings": [
+   3.9,
+   3.7
+  ]
  },
  "s1333_gym_locker_crush": {
   "total": 3.8,
@@ -22956,41 +22976,45 @@
   "fix": "Give 'proof' an object and let verse two hint that the summer is ending, to set up 'nothing lasts forever'."
  },
  "s1373_midnight_at_the_tanning_salon": {
-  "total": 3.2,
+  "total": 3.6,
+  "best": "The deck, the den, the davenport",
+  "worst": "(rewritten since)",
+  "note": "A lively divorce-and-ride-off song with a good chorus, but the house-versus-road trade is familiar and the bike is only hinted at as a 'machine'.",
+  "fix": "Name the motorcycle in the first pre-chorus so 'throttle' and 'She runs' land at once.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 2,
-   "hook": 3
-  },
-  "best": "Two in the morning, my skin's not tan",
-  "worst": "But I'm here for the music and the glow",
-  "note": "A funny, hooky setting that stays a snapshot, and the first verse loses its rhyme at the payoff.",
-  "fix": "Rhyme 'tan' properly and give her a reason to be there, such as someone she means to be seen by."
- },
- "s1374_balloon_animals_of_ohio": {
-  "total": 4.05,
-  "best": "With my jacket folded like a thing",
-  "worst": "And I think he said please",
-  "note": "A sassy, clear dance-floor put-down with a good object for a title, and the bridge and outro give it a second shade.",
-  "fix": "Sharpen the payoff of the hardware-store boy's verse with something funnier than 'said please'.",
-  "scores": {
-   "title": 4.0,
-   "genre": 4.0,
+   "title": 3.0,
+   "genre": 3.5,
    "era": 4.0,
-   "artist": 4.5,
-   "idea": 4.0,
+   "artist": 4.0,
+   "idea": 3.0,
    "detail": 4.0,
-   "craft": 4.0,
+   "craft": 3.5,
    "hook": 4.0
   },
   "ratings": [
-   4.0,
-   4.1
+   3.6,
+   3.6
+  ]
+ },
+ "s1374_balloon_animals_of_ohio": {
+  "total": 3.8,
+  "best": "I'm tired of getting there alone",
+  "worst": "(rewritten since)",
+  "note": "The thrown race is a flirty hook with a tender bridge, but the second verse mostly repeats that she is fast.",
+  "fix": "Use verse two to show what about him made her ease off, and drop the tire-checking filler.",
+  "scores": {
+   "title": 4.0,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 3.5,
+   "detail": 3.5,
+   "craft": 3.5,
+   "hook": 4.0
+  },
+  "ratings": [
+   3.6,
+   4.0
   ]
  },
  "s1375_glitter_and_gasoline": {
@@ -23680,59 +23704,67 @@
   "fix": "Trade the worth-the-ache filler for a detail of how the walk has changed over seventeen years."
  },
  "s1415_neon_laundromat": {
-  "total": 3.2,
-  "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 2,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
-  },
-  "best": "Dryers spinning round like gold",
-  "worst": "Everybody's feeling kind of bold",
-  "note": "A bright, instantly graspable dance-pop setting with a generic party inside it.",
-  "fix": "Give the singer one person she is after and a move she makes while the dryer runs."
- },
- "s1416_skate_key_heart": {
-  "total": 2.9,
+  "total": 3.85,
+  "best": "You never ask where else I go",
+  "worst": "(rewritten since)",
+  "note": "Turning down the nice dentist while crying on his sleeve is a grown, live conflict, but the chorus is softer and more stock than the verses.",
+  "fix": "Replace the picket gate and rainy days lines with something as particular as the dentist and the hall light.",
   "scores": {
    "title": 4.0,
-   "genre": 2.5,
-   "era": 3.0,
-   "artist": 2.5,
-   "idea": 2.5,
-   "detail": 3.0,
-   "craft": 2.5,
-   "hook": 2.5
+   "genre": 4.0,
+   "era": 3.5,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "Held my hand at the corner turn",
-  "worst": "Nobody's thinking of you",
-  "note": "The title conceit never makes sense, since a skate key does not wind anything, and the rink scene drifts without a point.",
-  "fix": "Make the key tighten rather than wind, as in he holds the key to her heart, and keep the story on the one boy.",
   "ratings": [
-   2.5,
-   3.3
+   4.0,
+   3.7
+  ]
+ },
+ "s1416_skate_key_heart": {
+  "total": 4.2,
+  "best": "It's Monday and I've bought the wine.",
+  "worst": "And there I sat. It never passes.",
+  "note": "The lost friendship outweighing the lost man is a fresh idea, proved by glasses, rent and a bottle bought four days early.",
+  "fix": "Trade 'It never passes' for something she does with the reading glasses.",
+  "scores": {
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
+  },
+  "ratings": [
+   4.2,
+   4.2
   ]
  },
  "s1417_photobooth_strip": {
-  "total": 4.0,
+  "total": 4.15,
+  "best": "The trouble is, he told no lie.\"",
+  "worst": "For one mistake. That would be nice.",
+  "note": "The wound is that every intimate detail in the tabloid is true, and the bridge lands it.",
+  "fix": "Fix the compressed second verse couplet about wanting just one mistake so it parses on first hearing.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 4,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 5.0,
+   "detail": 4.5,
+   "craft": 3.5,
+   "hook": 4.0
   },
-  "best": "Creased from every move",
-  "worst": "Making faces, no one's asking",
-  "note": "The four-frame structure and the wallet keepsake give a clear, moving pop story with an easy hook.",
-  "fix": "Let the fourth frame show the first sign of the split so the past tense of the chorus pays off."
+  "ratings": [
+   4.2,
+   4.1
+  ]
  },
  "s1418_thrift_store_sweater_weather": {
   "total": 3.5,

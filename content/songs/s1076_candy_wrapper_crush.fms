@@ -1,50 +1,57 @@
-# candy wrapper crush: batch AF tribute acts
+# i'll get the check: 2026-12-25 rewrite
 id: s1076_candy_wrapper_crush
-title: Candy Wrapper Crush
+title: I'll Get the Check
 artist: a220_tavia_sterling
 year: 1985
 genre: pop80s
-mood: upbeat, hopeful
-energy: 5
-tod: day
-weather: hot
-season: summer
+mood: upbeat, defiant
+energy: 4
+tod: night
+weather: any
+season: any
 phase: any
-themes: love, freedom
+themes: love, work, freedom
 vocal: f
-bpm: 132
-style: mid-1980s bubblegum dance-pop, bright synth hook, handclaps, punchy drum machine, bouncy bass, sassy female vocal, 1985
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:55
 source: library
+bpm: 116
+style: glossy 1985 dance-pop, big synth hook, slap bass, gated drum machine, handclaps, sassy commanding adult female vocal, spoken asides, champagne nightclub swagger
 seed: 7843
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:19
 
 [section intro]
-bars: 4
+bars: 8
 [section verse]
 bars: 8
-lyrics: Pool is blue
-lyrics: Sun is high
-lyrics: You wave hello
-lyrics: I say hi
+lyrics: I closed the Baltimore account
+lyrics: You wouldn't ask me the amount
+lyrics: I booked a table, best they had
+lyrics: You read the menu and looked sad
+lyrics: You saw the prices, lost your nerve
+lyrics: And asked what kind of soup they serve
 [section chorus]
+bars: 16
+lyrics: I'll get the check, I'll get the wine
+lyrics: I worked all week and the night is mine
+lyrics: I'll get the car, you hold my fur
+lyrics: And let the waiter call you "sir"
+lyrics: I'll get the check, put your wallet down
+lyrics: You just be the best-looking man in town
+[section verse2]
 bars: 8
-lyrics: It's a candy wrapper crush
-lyrics: Crinkle, crinkle, sweet
-lyrics: It's a candy wrapper crush
-lyrics: My heart skips a beat
-[section verse2 < verse]
-lyrics: Ice cream drips
-lyrics: Radio's loud
-lyrics: I'm on my own
-lyrics: And I'm proud
+lyrics: You thought I was a darling thing
+lyrics: When you made twice what I could bring
+lyrics: Now there's an office where I sit
+lyrics: And you can't stand a bit of it
+lyrics: You drink it fast, you laugh too loud
+lyrics: You tell my friends you're oh so proud
 [section solo]
-bars: 40
+bars: 8
 [section bridge]
 bars: 8
-lyrics: I'll pick the song
-lyrics: I'll pick the spot
-lyrics: I know what I want
-lyrics: And I want a lot
+lyrics: Last night you packed your shaving case
+lyrics: You said a man should have his place
+lyrics: I could play poor, I could act small
+lyrics: I thought it over. Not at all.
 [section outro]
-bars: 4
+bars: 8

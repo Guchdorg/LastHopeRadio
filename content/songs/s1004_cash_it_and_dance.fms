@@ -1,50 +1,64 @@
-# cash it and dance: batch AB
+# i had money on you: 2026-12-25 rewrite
 id: s1004_cash_it_and_dance
-title: Cash It and Dance
+title: I Had Money on You
 artist: a181_moxie_rae
 year: 1990
 genre: pop80s
-mood: upbeat, defiant
-energy: 5
-tod: evening
-weather: clear
-season: summer
+mood: tense, defiant
+energy: 4
+tod: night
+weather: any
+season: any
 phase: any
-themes: work, freedom, friends
+themes: love, work
 vocal: f
-bpm: 122
-style: pop dance, hip drum machine, bright synth hooks, sassy female vocal, polished late-80s production, pop dance, hip drum machine, bright synth hooks, sassy female vocal, polished late-80s production, shouting hook
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:53
 source: library
+bpm: 104
+style: hard 1990 new jack swing, minor key, swinging drum machine, punchy synth bass, orchestra hits, tough husky adult female vocal, shouted gang hook
 seed: 82428
+form: intro verse pre-chorus chorus verse2 pre-chorus2 chorus solo bridge chorus outro
+# est 2:55
 
 [section intro]
 bars: 4
 [section verse]
 bars: 8
-lyrics: Clock out, shake it loose
-lyrics: Pay stub in my hand
-lyrics: Girls in the parking lot
-lyrics: Got a plan, got a plan
+lyrics: Nine thousand dollars in a coffee can
+lyrics: I dug it up for a singing man
+lyrics: You said a club on Union Street
+lyrics: A little stage and forty seats
+lyrics: I signed the paper, paid the rent
+lyrics: I didn't ask you where it went
+[section pre-chorus]
+bars: 4
+lyrics: My sister said you'd never run
+lyrics: I said, "Just watch him. He's the one."
 [section chorus]
 bars: 8
-lyrics: Cash it and dance, dance, dance
-lyrics: Cash it and dance tonight
-lyrics: Cash it and dance, dance, dance
-lyrics: Friday's feeling right
-[section verse2 < verse]
-lyrics: Spent all week on the line
-lyrics: Smile for the boss, hold on
-lyrics: Now my shoes are shiny
-lyrics: And the night is long
+lyrics: I had money on you
+lyrics: I had money on you
+lyrics: You looked so good coming out of the gate
+lyrics: I bet it early and I bet it late
+lyrics: I had money on you
+[section verse2]
+bars: 8
+lyrics: Now there's a blonde in a sequin vest
+lyrics: She gets your nights and she gets your best
+lyrics: You've got your arm around her chair
+lyrics: You bought those boots out of my share
+lyrics: You tell me, "Darling, that's how it goes"
+lyrics: You win a few, and you dust your clothes
+[section pre-chorus2]
+bars: 4
+lyrics: My sister's being very nice
+lyrics: She hasn't said it more than twice
 [section solo]
-bars: 32
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Nobody owns this evening
-lyrics: Nobody owns my feet
-lyrics: I worked hard for the weekend
-lyrics: And I'm taking it to the street
+lyrics: You never read past the second line
+lyrics: You signed it fast with your eyes on mine
+lyrics: Three months behind and the lease reverts
+lyrics: I own your stage. Go on, say it hurts.
 [section outro]
-bars: 4
+bars: 8

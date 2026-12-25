@@ -1,50 +1,59 @@
-# runway after midnight: batch AF tribute acts
+# she doesn't work here: 2026-12-25 rewrite
 id: s1078_runway_after_midnight
-title: Runway After Midnight
+title: She Doesn't Work Here
 artist: a220_tavia_sterling
 year: 1991
 genre: pop80s
-mood: wry, defiant
+mood: tense, wry
 energy: 4
 tod: night
 weather: any
-season: winter
+season: any
 phase: any
-themes: night, freedom
+themes: work, freedom
 vocal: f
-bpm: 118
-style: early 1990s cool house-pop, deep four-on-the-floor beat, piano stabs, sleek synth bass, spoken-style breathy female vocal, 1991
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:59
 source: library
+bpm: 120
+style: sleek 1991 house-pop, minor key, deep four-on-the-floor kick, stabbing house piano, rubbery synth bass, icy breathy adult female vocal, half spoken verses
 seed: 7857
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:40
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Cold street
-lyrics: Warm door
-lyrics: Velvet rope
-lyrics: Dance floor
+[section verse]
+bars: 16
+lyrics: You want the one from the first LP
+lyrics: Who giggled sweetly on TV
+lyrics: Who let a man in a linen suit
+lyrics: Choose what she wore and what was cute
+lyrics: Who starved herself because he said
+lyrics: Then signed her songs away instead
+lyrics: And curtsied when the tour was through
+lyrics: I used to know her. So did you.
 [section chorus]
 bars: 8
-lyrics: Walk it, walk the runway
-lyrics: After midnight, my way
-lyrics: Walk it, walk the runway
-lyrics: I'm the show tonight
-[section verse2 < verse]
-lyrics: Snow outside
-lyrics: Fire in here
-lyrics: Heels click slow
-lyrics: Crowd draws near
-[section solo]
-bars: 32
+lyrics: She doesn't work here
+lyrics: She turned in her smile
+lyrics: She doesn't work here
+lyrics: She hasn't for a while
+lyrics: You can wave your paper, you can call her name
+lyrics: The woman at the desk is not the same
+[section verse2]
+bars: 16
+lyrics: Now Mister Bell from the seventh floor
+lyrics: Is sweating through his shirt at my door
+lyrics: He says the public wants her sweet
+lyrics: He says a grown one can't compete
+lyrics: He brings me roses, brings me terms
+lyrics: I read the small print while he squirms
+lyrics: I bought my masters back in June
+lyrics: So sit there, sweat, and hum the tune
 [section bridge]
 bars: 8
-lyrics: No one tells me
-lyrics: Who to be
-lyrics: Strike a mood
-lyrics: Wear it free
+lyrics: Some nights I miss her, I confess
+lyrics: The way she trusted, more or less
+lyrics: She really thought you loved her. Sweet.
+lyrics: She'd have believed you. Have a seat.
 [section outro]
-bars: 4
+bars: 8

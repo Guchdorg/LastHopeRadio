@@ -1,48 +1,63 @@
-# busy signal boy: batch B06
+# no last names: 2026-12-25 rewrite
 id: s1331_busy_signal_boy
-title: Busy Signal Boy
+title: No Last Names
 artist: a181_moxie_rae
 year: 1990
 genre: pop80s
-mood: wry, upbeat
-energy: 4
-tod: evening
-weather: clear
-season: spring
+mood: melancholy, tender
+energy: 2
+tod: night
+weather: any
+season: any
 phase: any
-themes: love, humor, small_town
+themes: love, night, road
 vocal: f
 source: library
-bpm: 118
-style: pop dance, hip drum machine, bright synth hooks, sassy female vocal, polished 1990 production, snappy and fun
+bpm: 88
+style: smoky 1990 slow jam, minor key, lazy swung drum machine, round synth bass, soft electric piano, late saxophone, husky intimate adult female vocal
 seed: 72166
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:59
+# est 2:44
 
 [section intro]
 bars: 4
 [section verse]
 bars: 8
-lyrics: I dial your number, nine times in a row
-lyrics: All I get is beep, beep, beep, oh no
-lyrics: Who are you talking to, who?
-lyrics: Is she in the hall, cord in tow
+lyrics: You said you're only here till eight
+lyrics: You drive to Denver, hauling freight
+lyrics: I said that's fine, that works for me
+lyrics: I like a man who has to leave
+lyrics: We laid the rules out in the booth
+lyrics: No promises, but tell the truth
+lyrics: You said you'd been divorced for two
+lyrics: I said I've walked through worse than you
 [section chorus]
 bars: 8
-lyrics: Busy signal boy, busy signal boy
-lyrics: I'm twirling the cord, I'm losing my joy
-lyrics: Hang it up, hang it up, call me back
-lyrics: Busy signal boy, you're off the track
-[section verse2 < verse]
-lyrics: Slip a note in the locker, spray perfume
-lyrics: Tape it to the dashboard, to the room
-lyrics: Sit by the phone, nails in a row
-lyrics: Busy signal boy, don't you know
+lyrics: No last names
+lyrics: Tell me the rest
+lyrics: What keeps you up, who you loved best
+lyrics: No last names
+lyrics: Take off your watch
+lyrics: The clock on the wall is the only one we've got
+[section verse2]
+bars: 8
+lyrics: Your hands were rough, your voice was low
+lyrics: You asked me where I'd like to go
+lyrics: I said the motor lodge, not far
+lyrics: We left the jukebox and the bar
+lyrics: You cried a little in the dark
+lyrics: And showed me where you got that mark
+lyrics: I told you things I've never said
+lyrics: Our jackets sliding off the bed
 [section solo]
-bars: 32
+bars: 4
 [section bridge]
 bars: 8
-lyrics: Ring ring, pick up, pick up
-lyrics: Ring ring, don't give up
+lyrics: At seven, you were half awake
+lyrics: You said, "My name is," my mistake
+lyrics: I kissed you quiet on the mouth
+lyrics: And took the highway heading south
+lyrics: Not that I didn't want to know
+lyrics: I did. That's why I had to go.
 [section outro]
 bars: 4

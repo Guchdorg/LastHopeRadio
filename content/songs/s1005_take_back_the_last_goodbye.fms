@@ -1,68 +1,62 @@
-# take back the last goodbye: batch AB
+# i kept the helmet: 2026-12-25 rewrite
 id: s1005_take_back_the_last_goodbye
-title: Take Back the Last Goodbye
+title: I Kept the Helmet
 artist: a181_moxie_rae
 year: 1991
 genre: pop80s
-mood: upbeat, wry
+mood: hopeful, defiant
 energy: 4
-tod: morning
-weather: clear
-season: spring
+tod: night
+weather: any
+season: any
 phase: any
-themes: love, humor
+themes: love, road
 vocal: f
-bpm: 112
-style: pop dance, bright synth hooks, punchy drum machine, sassy female vocal, glossy early 90s production, bright and bouncy
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:51
 source: library
+bpm: 96
+style: warm 1991 new jack swing slow groove, rolling drum machine, fat synth bass, bright electric piano, raspy adult female vocal, stacked harmonies, open and joyful
 seed: 82429
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:50
 
 [section intro]
 bars: 4
-
 [section verse]
-bars: 16
-lyrics: You should have seen me Saturday night
-lyrics: Earrings swinging, chin up high
-lyrics: Told you, "Baby, lose my number"
-lyrics: Blew a kiss and waved bye-bye
-lyrics: Stepped in the elevator like a queen
-lyrics: Pushed the button, tossed my hair
-lyrics: Rode it down eleven floors
-lyrics: And cried on seven, I swear
-
+bars: 8
+lyrics: I burned your letters in a pan
+lyrics: I sold your boots to a drummer, Stan
+lyrics: I told the girls that I was through
+lyrics: I told them twice to make it true
+lyrics: I hocked your amp, I cut my hair
+lyrics: I even got rid of your chair
+lyrics: There's one thing sitting by the door
+lyrics: I don't know what I kept it for
 [section chorus]
 bars: 8
-lyrics: Take back, take back the last goodbye
-lyrics: It was a great exit, it was a lie
-lyrics: I had the coat, I had the line
-lyrics: I had the door slam right on time
-lyrics: Now I want it back, and you know why
-lyrics: Take back the last goodbye
-
-[section verse2 < verse]
-lyrics: Sunday I was fabulous and free
-lyrics: Monday I was fine till half past two
-lyrics: Tuesday I was calling your machine
-lyrics: Hanging up before the beep was through
-lyrics: Wednesday I am standing in your hall
-lyrics: Same red coat, a whole lot less proud
-lyrics: Got your sweatshirt in a grocery sack
-lyrics: And a speech I can't get out loud
-
+lyrics: I kept the helmet
+lyrics: The black one, just your size
+lyrics: I kept the helmet
+lyrics: So much for all my lies
+lyrics: The tank is full, the road is dry
+lyrics: I'm at your window, don't ask why
+lyrics: I kept the helmet
+[section verse2]
+bars: 8
+lyrics: You step outside in half a shirt
+lyrics: You say, "I heard that you were hurt"
+lyrics: I am. I also drove out here.
+lyrics: You stand there grinning like last year
+lyrics: You ask me if you've been forgiven
+lyrics: I say don't push it, the engine's running
+lyrics: You ask if this means we're okay
+lyrics: I say get on. It's all I'll say.
 [section solo]
 bars: 8
-
 [section bridge]
 bars: 8
-lyrics: You open up, you're leaning in your socks
-lyrics: You say, "That was some exit. Ten out of ten"
-lyrics: Laugh if you've got to, I had it coming
-lyrics: Just don't make me walk it again
-
+lyrics: But here's the rule, and it is new
+lyrics: This time I'm steering, and not you
+lyrics: You hold my waist and sit in tight
+lyrics: You lean the way I lean tonight
 [section outro]
-bars: 4
-lyrics: Is that the chain I hear
-lyrics: Sliding off the door
+bars: 8

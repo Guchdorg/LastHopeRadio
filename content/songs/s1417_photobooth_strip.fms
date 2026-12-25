@@ -1,50 +1,61 @@
-# photobooth strip: batch B08
+# what did they pay you: 2026-12-25 rewrite
 id: s1417_photobooth_strip
-title: Photobooth Strip
+title: What Did They Pay You
 artist: a220_tavia_sterling
 year: 1987
 genre: pop80s
-mood: upbeat, tender
-energy: 4
-tod: day
+mood: melancholy, defiant
+energy: 3
+tod: any
 weather: any
-season: summer
+season: any
 phase: any
-themes: memory, love, friends
+themes: love, loss
 vocal: f
 source: library
-bpm: 118
-style: 1980s dance-pop, bold synths, punchy drum machine, funky bass, big hooks, confident female vocal, glossy 1987 production
+bpm: 92
+style: brooding 1987 pop, minor key, slow heavy drum machine, deep synth bass, glassy electric piano, wounded low adult female vocal, big echoing chorus
 seed: 22415
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:59
+# est 2:47
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
 bars: 8
-lyrics: Four little frames in a row
-lyrics: Dime in the slot, we're laughing
-lyrics: Curtain pulled across our knees
-lyrics: Making faces, no one's asking
+lyrics: I saw my face beside the gum
+lyrics: Across the counter, and went numb
+lyrics: "Her Secret Nights" in yellow print
+lyrics: Page four, a lover drops a hint
+lyrics: A hint? You gave them everything
+lyrics: The way I cry before I sing
+lyrics: The pills, the debt, my mother's ring
 [section chorus]
 bars: 8
-lyrics: Photobooth strip in my hand
-lyrics: Four frames of you and me
-lyrics: Photobooth strip in my hand
-lyrics: Everything we used to be
-[section verse2 < verse]
-lyrics: First one: serious and proud
-lyrics: Second: look at that grin
-lyrics: Third: you're kissing my cheek
-lyrics: Fourth: we both fall in
+lyrics: What did they pay you
+lyrics: For the little things I said
+lyrics: What did they pay you
+lyrics: For the left side of my bed
+lyrics: Did you count it, did you fold it
+lyrics: Were you smiling when you sold it
+lyrics: What did they pay you
+[section verse2]
+bars: 8
+lyrics: The scar, the lie about my age
+lyrics: Were all laid out on the second page
+lyrics: I read it through, I read it twice
+lyrics: For one mistake. That would be nice.
+lyrics: There's nothing wrong, that's what I hate
+lyrics: You even got my coffee straight
+lyrics: You wrote I hum before I wake
+lyrics: You only learn that lying awake
 [section solo]
-bars: 24
+bars: 8
 [section bridge]
 bars: 8
-lyrics: I keep it in my wallet
-lyrics: Creased from every move
-lyrics: Little paper proof that
-lyrics: We were happy, we were two
+lyrics: My lawyer says we'll take him down
+lyrics: We'll say he lied all over town
+lyrics: I said, "You'd better let that lie.
+lyrics: The trouble is, he told no lie."
 [section outro]
-bars: 8
+bars: 4

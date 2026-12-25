@@ -1,71 +1,60 @@
-# you can hold my jacket: rewrite
+# i let you win: 2026-12-25 rewrite
 id: s1374_balloon_animals_of_ohio
-title: You Can Hold My Jacket
+title: I Let You Win
 artist: a181_moxie_rae
 year: 1990
 genre: pop80s
-mood: upbeat, defiant
+mood: hopeful, wry
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, humor, freedom
+themes: love, road, river
 vocal: f
 source: library
-bpm: 128
-style: pop dance, hip drum machine, bright synth hooks, sassy female vocal, polished late-80s production, pop dance, hip drum machine, bright synth hooks, sassy female vocal, playful
+bpm: 110
+style: sultry 1990 new jack swing pop, swaggering drum machine, deep synth bass, muted funk guitar, revving accents, teasing husky adult female vocal, warm hook
 seed: 97019
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:15
+# est 2:37
 
 [section intro]
-bars: 4
-
+bars: 8
 [section verse]
-bars: 16
-lyrics: Look who's by the coat rack
-lyrics: With his hair slicked down
-lyrics: Heard you got real lonesome
-lyrics: Once you'd been around
-lyrics: You want another chance, Lee
-lyrics: You want to talk it through
-lyrics: I want to hear this record
-lyrics: And I don't want it with you
-
+bars: 8
+lyrics: Out on the levee, half past one
+lyrics: You revved your engine just for fun
+lyrics: You said, "Let's race it to the bridge
+lyrics: And if I beat you to the ridge
+lyrics: You come on home and stay the night
+lyrics: And if I don't, I'm out of sight"
 [section chorus]
-bars: 16
-lyrics: You can hold my jacket
-lyrics: While I dance
-lyrics: Don't you spill a thing on it
-lyrics: There's your chance
-lyrics: You can't hold my hand, boy
-lyrics: You can't hold my waist
-lyrics: You had all that one time
-lyrics: And you let it go to waste
-lyrics: You can hold my jacket
-
-[section verse2 < verse]
-lyrics: Last May you needed space, hon
-lyrics: So here's a lot of floor
-lyrics: Watch me use it with the drummer
-lyrics: And the boy from the hardware store
-lyrics: He can't dance a lick, Lee
-lyrics: He's all elbows and knees
-lyrics: But he asked me very nicely
-lyrics: And I think he said please
-
+bars: 8
+lyrics: I let you win
+lyrics: Don't you dare grin
+lyrics: I had you beat by a mile and a half
+lyrics: I eased off the throttle, don't you laugh
+lyrics: I never lose, so take it in
+lyrics: I let you win
+[section verse2]
+bars: 8
+lyrics: I've never lost that river run
+lyrics: Not Eddie Voss, not anyone
+lyrics: I've left good men in clouds of dust
+lyrics: With all their money and their trust
+lyrics: So when I slowed and fell behind
+lyrics: You might have guessed it was designed
+lyrics: But look at you, all out of breath
+lyrics: Grinning like a man who's just raced death
 [section solo]
 bars: 8
-
 [section bridge]
 bars: 8
-lyrics: Two o'clock, the lights come up
-lyrics: You're still standing by the wall
-lyrics: With my jacket folded like a thing
-lyrics: You're afraid to let fall
-
+lyrics: I'm tired of getting there alone
+lyrics: Of winning, and then heading home
+lyrics: With no one's boots beside my own
+lyrics: But if you brag on it in town
+lyrics: We'll run it again, and you're going down
 [section outro]
-bars: 4
-lyrics: All right, take me home, Lee
-lyrics: I'm cold, and you've got my coat
+bars: 8
