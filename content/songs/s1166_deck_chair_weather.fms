@@ -1,6 +1,6 @@
-# where your ring was: 2026-12 mainstream rewrite, batch 5
+# you ordered her my drink: 2026-12 mainstream rewrite, batch 5
 id: s1166_deck_chair_weather
-title: Where Your Ring Was
+title: You Ordered Her My Drink
 artist: a182_pleasure_cruise
 year: 1989
 genre: pop80s
@@ -10,7 +10,7 @@ tod: evening, night
 weather: any
 season: any
 phase: any
-themes: loss, love, memory
+themes: love, loss, night
 vocal: group
 source: library
 bpm: 112
@@ -24,32 +24,32 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: We met again by the water
-lyrics: You ordered something blue
-lyrics: You kept your left hand hidden
-lyrics: The way that people do
+lyrics: I came in for one hour
+lyrics: I wore my happy face
+lyrics: You're sitting with somebody
+lyrics: At our old favorite place
 
 [section chorus]
 bars: 12
-lyrics: There's a pale little line
-lyrics: Where your ring was
-lyrics: A pale little line
-lyrics: In the sun
-lyrics: Where your ring was
+lyrics: You ordered her my drink
+lyrics: With the cherry and the lime
+lyrics: You ordered her my drink
+lyrics: And you got it right this time
+lyrics: You ordered her my drink
 
 [section verse2]
 bars: 8
-lyrics: I shouldn't ask what happened
-lyrics: I shouldn't pull my chair
-lyrics: I shouldn't be this hopeful
-lyrics: With sorrow sitting there
+lyrics: She says that it's too sweet for her
+lyrics: You tell her, "Try it, please"
+lyrics: I used to say I loved it
+lyrics: I was being nice to you
 
 [section bridge]
 bars: 8
-lyrics: Take your time
-lyrics: The tide is slow
-lyrics: Take your time
-lyrics: I won't go
+lyrics: I don't want you back, I think
+lyrics: I don't want to start a scene
+lyrics: I just want to be the only one
+lyrics: Who had to drink that thing
 
 [section outro]
 bars: 8

@@ -1,6 +1,6 @@
-# one seat flies empty: 2026-12 mainstream rewrite, batch 5
+# we paid for sunshine: 2026-12 mainstream rewrite, batch 5
 id: s1291_sunburn_in_march
-title: One Seat Flies Empty
+title: We Paid For Sunshine
 artist: a182_pleasure_cruise
 year: 1988
 genre: pop80s
@@ -10,7 +10,7 @@ tod: day, evening, night
 weather: any
 season: any
 phase: any
-themes: love, hope
+themes: love, rain, humor
 vocal: group
 source: library
 bpm: 109
@@ -24,32 +24,33 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: Your bag is yawning by the door
-lyrics: Your flight's at half past four
-lyrics: You're painting both your little toes
-lyrics: What are you waiting for
+lyrics: We saved all year to get here
+lyrics: We bought a beach ball, too
+lyrics: It's raining since we landed
+lyrics: And I'm in bed with you
 
 [section chorus]
 bars: 12
-lyrics: One seat flies empty
-lyrics: (let it, let it)
-lyrics: Let them call your name
-lyrics: One seat flies empty
-lyrics: And I'll take the blame
+lyrics: We paid for sunshine
+lyrics: (Where's the sun?)
+lyrics: We want our money back
+lyrics: We paid for sunshine
+lyrics: (Where's the sun?)
+lyrics: But let's not hurry back
 
 [section verse2]
 bars: 8
-lyrics: The mangoes aren't done
-lyrics: You haven't had your fill
-lyrics: You never learned to swim
-lyrics: I doubt you ever will
+lyrics: You're reading me the menu
+lyrics: You do it like a play
+lyrics: I never liked the beach much
+lyrics: I hope it rains all day
 
 [section bridge]
 bars: 8
-lyrics: Seven more mornings
-lyrics: Seven more nights
-lyrics: Then we can argue
-lyrics: About seven more
+lyrics: When people ask us how it was
+lyrics: We'll tell them it was grand
+lyrics: We'll say we got a little burned
+lyrics: And never saw the sand
 
 [section outro]
 bars: 8

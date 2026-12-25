@@ -1615,24 +1615,24 @@
   ]
  },
  "s0092_sparklers": {
-  "total": 3.55,
-  "best": "Oh, all right, it's me",
-  "worst": "We'll all pile in",
-  "note": "A charming shy-dance joke that leans toward a school social.",
-  "fix": "Make the room plainly a grown nightclub.",
+  "total": 3.45,
+  "best": "He asked me, \"Prince of where?\"",
+  "worst": "We're very famous men",
+  "note": "A funny door bluff with a shoutable hook but little at stake and a bridge that turns sermon.",
+  "fix": "Give them someone inside they need to reach.",
   "scores": {
-   "title": 4.0,
-   "genre": 3.5,
-   "era": 3.5,
+   "title": 3.5,
+   "genre": 3.0,
+   "era": 4.0,
    "artist": 3.5,
-   "idea": 3.0,
-   "detail": 3.5,
-   "craft": 3.5,
-   "hook": 3.5
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 3.0,
+   "hook": 3.0
   },
   "ratings": [
-   3.3,
-   3.8
+   3.6,
+   3.3
   ]
  },
  "s0093_second_wind": {
@@ -4219,23 +4219,23 @@
   "fix": "Shorten the chorus and end it on one entry from the book."
  },
  "s0248_grounded_till_graduation": {
-  "total": 3.2,
-  "best": "You can muss up all my combing",
-  "worst": "And the night key in my coat",
-  "note": "Pleasant date-night preening with little tension.",
-  "fix": "Fix the coat/coat rhyme.",
+  "total": 3.4,
+  "best": "I'm busy being kissed",
+  "worst": "It keeps me free, you know",
+  "note": "A clear little story of a man breaking his own two-dance rule, with charm but a slight counting hook.",
+  "fix": "Have the second verse show one thing about her that makes him lose count.",
   "scores": {
-   "title": 3.0,
+   "title": 3.5,
    "genre": 3.0,
-   "era": 4.0,
-   "artist": 3.5,
-   "idea": 3.0,
+   "era": 3.5,
+   "artist": 4.0,
+   "idea": 3.5,
    "detail": 3.0,
-   "craft": 3.5,
+   "craft": 4.0,
    "hook": 3.0
   },
   "ratings": [
-   3.1,
+   3.5,
    3.3
   ]
  },
@@ -4986,24 +4986,24 @@
   "fix": "Name an actual song or sleeve in verse 1 in place of the generic dancing and park lines."
  },
  "s0293_skating_rink_slow_song": {
-  "total": 4.2,
-  "best": "Eleven times, poor thing",
-  "worst": "Just ask me, ask me to",
-  "note": "The cool man's denial is undone by comic detail, from the message to the second ironed shirt.",
-  "fix": "Tighten the end of verse two so the last line makes clear sense.",
+  "total": 4.3,
+  "best": "I told you that one first",
+  "worst": "And now he's having all the luck",
+  "note": "Jealousy through a stolen joke is instantly clear and funny, and the bridge turns it on the singer.",
+  "fix": "Tighten the last line of verse two, which is too long for the beat.",
   "scores": {
-   "title": 4.5,
-   "genre": 4.5,
+   "title": 5.0,
+   "genre": 4.0,
    "era": 4.0,
-   "artist": 4.0,
+   "artist": 4.5,
    "idea": 4.5,
    "detail": 4.0,
    "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
-   4.3,
-   4.1
+   4.4,
+   4.2
   ]
  },
  "s0294_i_asked_first": {
@@ -6537,24 +6537,24 @@
   ]
  },
  "s0384_wildflower_highway": {
-  "total": 4.0,
-  "best": "Let's mess up number eight",
-  "worst": "You grumble something to the sheet",
-  "note": "A charming morning-after hook with a witty number payoff.",
-  "fix": "Trim the grumbling and pillow lines to keep him smooth.",
+  "total": 3.95,
+  "best": "I told a total stranger",
+  "worst": "No, she said the date!",
+  "note": "Giddy and clear, with a shouted day that sticks, though it mostly circles one feeling.",
+  "fix": "Sharpen 'she said the date' into a line that shows exactly how he knows.",
   "scores": {
    "title": 4.0,
-   "genre": 4.0,
+   "genre": 3.5,
    "era": 4.0,
    "artist": 4.0,
-   "idea": 3.5,
-   "detail": 4.5,
+   "idea": 4.0,
+   "detail": 4.0,
    "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
-   3.9,
-   4.1
+   4.0,
+   3.9
   ]
  },
  "s0385_ice_on_the_windshield": {
@@ -7299,45 +7299,45 @@
   "fix": "Name the hall and the fiddler and let something actually break by the last verse."
  },
  "s0428_two_quarters_and_a_slice": {
-  "total": 3.5,
-  "best": "They've seen me keep a suitcase",
-  "worst": "I didn't take the car",
-  "note": "A reformed rover's vow, told more like a story than a hit.",
-  "fix": "Cut the blonde-and-tall verse detail for a direct emotional line.",
+  "total": 4.05,
+  "best": "There, I said the last part first",
+  "worst": "I walked it on the floors",
+  "note": "A proposal that falls apart charmingly and arrives anyway.",
+  "fix": "Replace 'I walked it on the floors' with where he practised it.",
   "scores": {
-   "title": 3.5,
-   "genre": 3.5,
+   "title": 4.0,
+   "genre": 4.0,
    "era": 4.0,
    "artist": 4.0,
-   "idea": 3.0,
+   "idea": 4.5,
    "detail": 4.0,
-   "craft": 3.5,
-   "hook": 3.0
+   "craft": 4.0,
+   "hook": 4.0
   },
   "ratings": [
-   3.3,
-   3.7
+   4.0,
+   4.1
   ]
  },
  "s0429_talent_show_tonight": {
-  "total": 3.55,
-  "best": "They bet we'd quit",
-  "worst": "Worth the blisters we'll be in",
-  "note": "A dance-marathon romance is a good setting told flatly and with a crooked chorus line.",
-  "fix": "Rewrite the blisters line so it sings naturally.",
+  "total": 3.8,
+  "best": "I'd rather hear a \"no\" from her",
+  "worst": "Who have better things to do",
+  "note": "A simple nervous-approach song with a good shouted hook and one funny forgotten line.",
+  "fix": "Say where she is tonight so 'here I go' has somewhere to go.",
   "scores": {
    "title": 4.0,
-   "genre": 3.5,
+   "genre": 3.0,
    "era": 4.0,
    "artist": 4.0,
-   "idea": 3.0,
+   "idea": 3.5,
    "detail": 3.5,
-   "craft": 3.5,
-   "hook": 3.0
+   "craft": 4.0,
+   "hook": 4.0
   },
   "ratings": [
    3.7,
-   3.4
+   3.9
   ]
  },
  "s0430_prom_date_roulette": {
@@ -8832,24 +8832,24 @@
   ]
  },
  "s0518_stay_up_past_midnight": {
-  "total": 3.5,
-  "best": "Your honor, I confess",
-  "worst": "You couldn't stand",
-  "note": "A courtroom flirtation that is light and coherent but coy to the point of corny.",
-  "fix": "Give the first verse a tighter rhyme and a less stock list of charms.",
+  "total": 4.05,
+  "best": "I can't remember three",
+  "worst": "As happy as can be",
+  "note": "A happily tamed night owl told with charm, and the bridge earns it, though the chorus payoff line is filler.",
+  "fix": "Replace 'As happy as can be' with something he would actually brag about at home.",
   "scores": {
    "title": 4.0,
-   "genre": 3.5,
+   "genre": 4.0,
    "era": 4.0,
    "artist": 4.0,
-   "idea": 3.0,
-   "detail": 3.0,
-   "craft": 3.5,
-   "hook": 3.0
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
   "ratings": [
-   3.6,
-   3.4
+   4.1,
+   4.0
   ]
  },
  "s0519_glass_towers_after_dark": {
@@ -10519,24 +10519,24 @@
   ]
  },
  "s0621_cannonball_day": {
-  "total": 2.95,
-  "best": "Teach the north to wander south",
-  "worst": "It's not coming down no more",
-  "note": "Energetic but random imagery never gathers into an idea.",
-  "fix": "Give the verses one person and one night to burst out of.",
+  "total": 3.8,
+  "best": "So give me one more hour",
+  "worst": "Ever since you came to town",
+  "note": "A party host who will not let it end, and the bridge shows why.",
+  "fix": "Replace 'Ever since you came to town' with a sharper jab at Eddie.",
   "scores": {
-   "title": 3.0,
-   "genre": 3.0,
+   "title": 3.5,
+   "genre": 4.0,
    "era": 4.0,
-   "artist": 3.0,
-   "idea": 2.5,
-   "detail": 2.5,
-   "craft": 2.5,
-   "hook": 3.0
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
   "ratings": [
-   2.9,
-   3.0
+   3.8,
+   3.8
   ]
  },
  "s0622_sunglasses_and_gasoline": {
@@ -11162,24 +11162,24 @@
   ]
  },
  "s0661_buttercup_boulevard": {
-  "total": 3.2,
-  "best": "Shirt like a flag and you wave it my way",
-  "worst": "Dawn's at the window, let the thing come",
-  "note": "A loud party chant that moves but offers little beyond volume.",
-  "fix": "Make the pre-chorus countdown pay off with a concrete sunrise image.",
+  "total": 3.6,
+  "best": "Don't hug me with that pizza",
+  "worst": "Look, for goodness sake",
+  "note": "The vanity gives way nicely to the girl with ketchup, but the chorus is thin and squeaky clean for a hit.",
+  "fix": "Replace 'Look, for goodness sake' with a line that says who he wants looking.",
   "scores": {
-   "title": 3.0,
+   "title": 3.5,
    "genre": 3.0,
    "era": 4.0,
    "artist": 4.0,
-   "idea": 3.0,
-   "detail": 3.0,
-   "craft": 3.0,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 3.5,
    "hook": 3.0
   },
   "ratings": [
-   3.2,
-   3.2
+   3.8,
+   3.4
   ]
  },
  "s0662_apology_on_thawed_ground": {
@@ -14988,24 +14988,24 @@
   ]
  },
  "s0884_scarecrow_disco": {
-  "total": 3.45,
-  "best": "I've got a mouth you liked last night",
-  "worst": "We both know something's nearly gone",
-  "note": "Urgent station farewell, but it reads more like a story than a party anthem.",
-  "fix": "Make the whistle's threat louder in the verses and shoutable.",
+  "total": 3.65,
+  "best": "You always took the last slice",
+  "worst": "You're staying till we cry",
+  "note": "A farewell to a friend with a likable unsaid speech, more warm than urgent for a dance hit.",
+  "fix": "Make the last chorus line say plainly that nobody lets him leave yet.",
   "scores": {
-   "title": 3.5,
-   "genre": 3.5,
-   "era": 3.5,
+   "title": 4.0,
+   "genre": 3.0,
+   "era": 4.0,
    "artist": 3.5,
-   "idea": 3.0,
-   "detail": 3.5,
+   "idea": 3.5,
+   "detail": 4.0,
    "craft": 3.5,
    "hook": 3.5
   },
   "ratings": [
-   3.0,
-   3.9
+   3.6,
+   3.7
   ]
  },
  "s0885_hayride_slow_dance": {
@@ -15645,24 +15645,24 @@
   "fix": "Give verse 2 something only this singer sees, such as who is being put to bed and what happened that day."
  },
  "s0923_summer_starts_at_three_o_clock": {
-  "total": 4.05,
-  "best": "You used to bite mine just that way",
-  "worst": "The sleeves are short, but he complains",
-  "note": "Jealous questions about the new man are funny, pointed and chantable.",
-  "fix": "Simplify the jacket couplet in verse one.",
+  "total": 4.25,
+  "best": "My tie is on the fan",
+  "worst": "How bad was it, man?",
+  "note": "A hungover man reconstructing the night is vivid, funny and made for lead-and-gang call and response.",
+  "fix": "Let the bridge end on what she said or did next rather than 'Say that again'.",
   "scores": {
    "title": 4.0,
    "genre": 4.0,
    "era": 4.0,
-   "artist": 4.0,
-   "idea": 4.0,
-   "detail": 4.0,
-   "craft": 4.5,
+   "artist": 5.0,
+   "idea": 5.0,
+   "detail": 4.5,
+   "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
-   4.1,
-   4.0
+   4.3,
+   4.2
   ]
  },
  "s0924_neon_on_the_horizon": {
@@ -16393,23 +16393,23 @@
   ]
  },
  "s0965_busy_signal_heart": {
-  "total": 3.9,
-  "best": "Leave that face you wear at home",
-  "worst": "The sun is strong",
-  "note": "A breezy invitation with a neat title and playful particulars in every verse.",
-  "fix": "Replace 'The sun is strong' with a line that pulls harder than a weather report.",
+  "total": 3.75,
+  "best": "So we ordered eggs for him",
+  "worst": "We're not sorry, not a bit",
+  "note": "A breezy, funny missed flight with a real reason revealed in the bridge.",
+  "fix": "Let the chorus echo answer with something more pointed than 'what a shame'.",
   "scores": {
-   "title": 4.0,
-   "genre": 4.0,
+   "title": 3.5,
+   "genre": 3.0,
    "era": 4.0,
-   "artist": 4.0,
+   "artist": 4.5,
    "idea": 4.0,
    "detail": 4.0,
    "craft": 4.0,
    "hook": 3.5
   },
   "ratings": [
-   4.0,
+   3.7,
    3.8
   ]
  },
@@ -17103,45 +17103,45 @@
   ]
  },
  "s1004_cash_it_and_dance": {
-  "total": 3.95,
-  "best": "Give me your Friday, give me your nerve",
-  "worst": "You've got nothing to lose",
-  "note": "A confident flirt-as-negotiation that suits Moxie exactly, with a stock second chorus line.",
-  "fix": "Swap the nothing-to-lose line for a sharper bargaining term.",
+  "total": 4.05,
+  "best": "You kicked a drink, you kicked a guy",
+  "worst": "Don't you dare tell anyone that",
+  "note": "A sassy crush on a terrible dancer with a lively voice and a chorus that turns on its last line.",
+  "fix": "Give the bridge a clean rhyme on its last line.",
   "scores": {
    "title": 4.0,
    "genre": 4.0,
    "era": 4.0,
-   "artist": 4.0,
-   "idea": 4.0,
-   "detail": 3.5,
-   "craft": 4.0,
-   "hook": 4.0
-  },
-  "ratings": [
-   4.0,
-   3.9
-  ]
- },
- "s1005_take_back_the_last_goodbye": {
-  "total": 4.0,
-  "best": "You hold them out like flowers",
-  "worst": "And I just can't begin",
-  "note": "A late apology refused with real wavering underneath, and the hook is instantly sayable.",
-  "fix": "Sharpen verse two's last line to show what she rehearsed and now cannot do.",
-  "scores": {
-   "title": 4.0,
-   "genre": 4.0,
-   "era": 4.0,
-   "artist": 4.0,
+   "artist": 4.5,
    "idea": 4.0,
    "detail": 4.0,
    "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
-   4.0,
+   4.1,
    4.0
+  ]
+ },
+ "s1005_take_back_the_last_goodbye": {
+  "total": 4.4,
+  "best": "Somebody's got to wear this dress",
+  "worst": "She told me she likes my hair",
+  "note": "Holding it together in front of an ex is clear, sharp and exactly this singer.",
+  "fix": "Tighten the hair exchange so the comeback about him is unmistakable.",
+  "scores": {
+   "title": 5.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 5.0,
+   "idea": 4.5,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
+  },
+  "ratings": [
+   4.3,
+   4.5
   ]
  },
  "s1006_forgive_me_monday_morning": {
@@ -19244,24 +19244,24 @@
   ]
  },
  "s1124_ceiling_fan_holiday": {
-  "total": 3.2,
-  "best": "Waving one white shoe",
-  "worst": "The spare in my sleeve",
-  "note": "A story-song of a lost companion with a nice closing image but a soft hook.",
-  "fix": "Fix the repeated \"sleeve\" rhyme.",
+  "total": 4.0,
+  "best": "And you won't write at all",
+  "worst": "The rain against the glass",
+  "note": "A clear holiday goodbye with a bridge that reveals the fear under the refusal.",
+  "fix": "Make verse two's picture of home more particular than rain on glass.",
   "scores": {
-   "title": 3.0,
-   "genre": 3.0,
+   "title": 4.0,
+   "genre": 4.0,
    "era": 4.0,
-   "artist": 4.0,
-   "idea": 3.0,
-   "detail": 3.0,
-   "craft": 3.0,
-   "hook": 3.0
+   "artist": 4.5,
+   "idea": 4.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
   "ratings": [
-   3.2,
-   3.2
+   4.1,
+   3.9
   ]
  },
  "s1125_cashier_number_four": {
@@ -19951,24 +19951,24 @@
   ]
  },
  "s1166_deck_chair_weather": {
-  "total": 4.45,
-  "best": "You kept your left hand hidden",
-  "worst": "With sorrow sitting there",
-  "note": "The pale mark left by a ring is a first-rate image that carries the whole story.",
-  "fix": "Make the third verse line of the second verse as physical as the first verse.",
+  "total": 4.3,
+  "best": "I used to say I loved it",
+  "worst": "She says that it's too sweet for her",
+  "note": "Seeing him order her drink for someone new is a sharp, particular jealousy with a wry bridge.",
+  "fix": "Restore a rhyme at the end of verse two, where 'please' and 'you' fall flat.",
   "scores": {
    "title": 5.0,
    "genre": 4.5,
    "era": 4.0,
-   "artist": 4.5,
+   "artist": 4.0,
    "idea": 4.5,
    "detail": 5.0,
    "craft": 4.0,
-   "hook": 4.0
+   "hook": 3.5
   },
   "ratings": [
-   4.5,
-   4.4
+   4.4,
+   4.2
   ]
  },
  "s1167_dial_tone_apology": {
@@ -20654,24 +20654,24 @@
   ]
  },
  "s1208_siesta_by_the_sprinkler": {
-  "total": 3.6,
-  "best": "And you let the towel stray",
-  "worst": "The trumpet lost his breath",
-  "note": "A light comic picture that says everything in the first chorus.",
-  "fix": "Turn verse two toward what happens once the band gives up.",
+  "total": 3.85,
+  "best": "You look like you do taxes",
+  "worst": "You won't need any words",
+  "note": "Bright, bossy and likeable, though the stakes are only a shirt and the chorus tail is vague.",
+  "fix": "Swap 'You won't need any words' for what happens when she sees him in it.",
   "scores": {
-   "title": 3.5,
+   "title": 4.0,
    "genre": 3.5,
    "era": 4.0,
    "artist": 4.0,
-   "idea": 3.5,
-   "detail": 3.5,
+   "idea": 4.0,
+   "detail": 4.5,
    "craft": 3.5,
    "hook": 3.5
   },
   "ratings": [
-   4.0,
-   3.2
+   4.1,
+   3.6
   ]
  },
  "s1209_dryer_lint_confessions": {
@@ -21362,19 +21362,19 @@
  },
  "s1250_ceiling_fan_island": {
   "total": 3.3,
-  "best": "Kissing the baker on the sand",
-  "worst": "So what are you saving, please",
-  "note": "Sunny loosen-up fun with an awkward tag line.",
-  "fix": "Rewrite the last chorus line so it sings naturally.",
+  "best": "If you can't dance, hold the drinks",
+  "worst": "Though he's really kind of a pain",
+  "note": "An open-door party song with easy warmth and a hinted story about the brother that stays thin.",
+  "fix": "Make the bridge say why the singer cares whether the brother comes.",
   "scores": {
    "title": 3.0,
    "genre": 3.0,
-   "era": 4.0,
+   "era": 3.5,
    "artist": 4.0,
    "idea": 3.0,
-   "detail": 4.0,
-   "craft": 3.0,
-   "hook": 3.0
+   "detail": 3.0,
+   "craft": 3.5,
+   "hook": 3.5
   },
   "ratings": [
    3.3,
@@ -22018,45 +22018,45 @@
   ]
  },
  "s1290_hairspray_alibi": {
-  "total": 3.95,
-  "best": "I'll give you half a yes",
-  "worst": "Is anybody's guess",
-  "note": "A teasing, memorable answer whose verses stay general.",
-  "fix": "Replace 'bring me something slow' with a specific thing he can do to win the other half.",
+  "total": 4.3,
+  "best": "I said I love that song",
+  "worst": "More than a lady should",
+  "note": "The morning-after denial that slowly admits itself is playful, clear and very hooky.",
+  "fix": "Let verse one name where they are so the coffee scene arrives faster.",
   "scores": {
    "title": 4.5,
    "genre": 4.0,
    "era": 4.0,
-   "artist": 4.0,
-   "idea": 3.5,
-   "detail": 3.0,
-   "craft": 4.0,
+   "artist": 4.5,
+   "idea": 5.0,
+   "detail": 4.0,
+   "craft": 4.5,
    "hook": 4.0
   },
   "ratings": [
-   3.8,
+   4.5,
    4.1
   ]
  },
  "s1291_sunburn_in_march": {
-  "total": 3.3,
-  "best": "Then we can argue",
-  "worst": "The mangoes aren't done",
-  "note": "A sunny, sly please-miss-your-flight idea with a fine bridge, but the title phrase is stiff to sing and the mangoes wander.",
-  "fix": "Turn the hook toward a line a crowd can say, such as letting the plane go without you.",
+  "total": 3.85,
+  "best": "And I'm in bed with you",
+  "worst": "We want our money back",
+  "note": "A rained-out holiday that turns happy, clear and tuneful though the hook rhymes 'back' with itself.",
+  "fix": "Change the last chorus line so it does not end on the same word as the second.",
   "scores": {
-   "title": 3.5,
-   "genre": 3.0,
+   "title": 4.0,
+   "genre": 3.5,
    "era": 4.0,
-   "artist": 4.0,
-   "idea": 3.0,
-   "detail": 3.0,
-   "craft": 3.0,
-   "hook": 3.0
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 3.5,
+   "craft": 4.0,
+   "hook": 3.5
   },
   "ratings": [
-   3.2,
-   3.4
+   3.6,
+   4.1
   ]
  },
  "s1292_oatmeal_sky": {
@@ -22708,45 +22708,45 @@
   ]
  },
  "s1331_busy_signal_boy": {
-  "total": 4.15,
-  "best": "Not to dance like you",
-  "worst": "No one turns me",
-  "note": "The dance step as a memory the body will not drop is a fresh, adult way to miss someone.",
-  "fix": "Sharpen the bridge into one image of how he turned her, not only that nobody else does.",
+  "total": 3.6,
+  "best": "Before I take a chance?",
+  "worst": "With my makeup down to here",
+  "note": "Missing your newly married friend is a real adult situation, but the shoe-holding hook needs a second to land.",
+  "fix": "Set up the shoes in verse one so the chorus image arrives already explained, and mend the unrhymed makeup line.",
   "scores": {
-   "title": 4.5,
-   "genre": 4.5,
+   "title": 3.5,
+   "genre": 4.0,
+   "era": 3.5,
+   "artist": 4.5,
+   "idea": 3.5,
+   "detail": 4.5,
+   "craft": 3.0,
+   "hook": 3.0
+  },
+  "ratings": [
+   3.9,
+   3.3
+  ]
+ },
+ "s1332_skating_rink_strobe": {
+  "total": 4.15,
+  "best": "Now here you come with nothing",
+  "worst": "Don't ask me why, don't ask me why",
+  "note": "Turning down the flashy men for the one who asks if she is cold is a complete, warm story with a strong slow hook.",
+  "fix": "Make the bridge's last two lines give away one concrete thing instead of 'You know why'.",
+  "scores": {
+   "title": 4.0,
+   "genre": 4.0,
    "era": 4.0,
-   "artist": 4.0,
-   "idea": 4.0,
+   "artist": 4.5,
+   "idea": 5.0,
    "detail": 4.0,
    "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
-   4.3,
-   4.0
-  ]
- },
- "s1332_skating_rink_strobe": {
-  "total": 3.85,
-  "best": "Two down, and you're biting your lip",
-  "worst": "Something, something, this and that",
-  "note": "A playful, instantly gettable undressing hook let down by a filler verse line.",
-  "fix": "Replace 'Something, something, this and that' with what the man is nervously talking about.",
-  "scores": {
-   "title": 4.0,
-   "genre": 4.0,
-   "era": 4.0,
-   "artist": 4.0,
-   "idea": 3.0,
-   "detail": 3.5,
-   "craft": 4.0,
-   "hook": 4.0
-  },
-  "ratings": [
-   3.8,
-   3.9
+   4.2,
+   4.1
   ]
  },
  "s1333_gym_locker_crush": {
@@ -23436,45 +23436,45 @@
   "fix": "Give 'proof' an object and let verse two hint that the summer is ending, to set up 'nothing lasts forever'."
  },
  "s1373_midnight_at_the_tanning_salon": {
-  "total": 3.95,
-  "best": "My turn to hold the pen",
-  "worst": "You want the sugar",
-  "note": "Crisp contract-themed kiss-off with attitude and a tight hook.",
-  "fix": "Let verse two name one term he set.",
+  "total": 4.2,
+  "best": "All right, it was three",
+  "worst": "And it isn't even true",
+  "note": "A funny, fast situation with a flirtatious turn in the bridge.",
+  "fix": "Let verse 2 show one thing he said on getting up, so the boast has a sting.",
   "scores": {
    "title": 4.0,
    "genre": 4.0,
    "era": 4.0,
-   "artist": 4.0,
-   "idea": 3.5,
+   "artist": 5.0,
+   "idea": 5.0,
    "detail": 4.0,
    "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
-   4.0,
-   3.9
+   4.2,
+   4.2
   ]
  },
  "s1374_balloon_animals_of_ohio": {
-  "total": 3.95,
-  "best": "Funny what you missed",
-  "worst": "To no avail",
-  "note": "A crisp turning-of-the-tables hit with attitude that fits the artist.",
-  "fix": "Replace the stiff 'To no avail' with the way she would actually say it.",
+  "total": 4.1,
+  "best": "You're doing this for me",
+  "worst": "Hold her real tight",
+  "note": "Pride and jealousy are dead clear and the bridge confesses what she really wanted.",
+  "fix": "Give verse one a concrete sight of him dancing and checking.",
   "scores": {
    "title": 4.0,
    "genre": 4.0,
    "era": 4.0,
-   "artist": 4.0,
-   "idea": 4.0,
+   "artist": 4.5,
+   "idea": 5.0,
    "detail": 3.5,
    "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
-   4.0,
-   3.9
+   4.2,
+   4.0
   ]
  },
  "s1375_glitter_and_gasoline": {
@@ -24164,45 +24164,45 @@
   "fix": "Trade the worth-the-ache filler for a detail of how the walk has changed over seventeen years."
  },
  "s1415_neon_laundromat": {
-  "total": 4.05,
-  "best": "I get it halfway up your stair",
-  "worst": "And I'm good at it",
-  "note": "The quit-everything-but-you joke is carried through with wit in both verses.",
-  "fix": "Make the bridge confess something new instead of only counting repeats.",
+  "total": 4.2,
+  "best": "You split your sandwich down the middle",
+  "worst": "Get the bottle with the bow",
+  "note": "A raise, a treat and a debt of kindness make a generous, grown-up single with real personality.",
+  "fix": "Lengthen the chorus payoff so it says she owes him, not only that she is paying.",
   "scores": {
    "title": 4.0,
-   "genre": 4.5,
+   "genre": 4.0,
    "era": 4.0,
-   "artist": 4.0,
-   "idea": 4.0,
-   "detail": 4.0,
+   "artist": 4.5,
+   "idea": 5.0,
+   "detail": 4.5,
    "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
-   4.1,
-   4.0
+   4.3,
+   4.1
   ]
  },
  "s1416_skate_key_heart": {
-  "total": 3.55,
-  "best": "Two toothbrushes leaning",
-  "worst": "I like myself",
-  "note": "A move-in proposal told through objects is charming and grown-up.",
-  "fix": "Fix I like myself so it clearly reads as liking who she is there.",
+  "total": 3.5,
+  "best": "I'm having such a good time",
+  "worst": "(rewritten since)",
+  "note": "The staying-in romance has real attitude, but the chorus ends on a sum ('missing two') and a question that do not quite add up.",
+  "fix": "Replace 'Now I'm missing two' with a plain admission that she would cancel next week too.",
   "scores": {
-   "title": 3.0,
-   "genre": 4.0,
+   "title": 3.5,
+   "genre": 3.0,
    "era": 4.0,
    "artist": 4.0,
    "idea": 4.0,
    "detail": 4.0,
-   "craft": 3.5,
+   "craft": 3.0,
    "hook": 3.0
   },
   "ratings": [
-   3.6,
-   3.5
+   3.4,
+   3.6
   ]
  },
  "s1417_photobooth_strip": {
@@ -29752,23 +29752,23 @@
  },
  "s1744_garden_hose_summer": {
   "total": 3.3,
-  "best": "The man downstairs",
-  "worst": "Try it on this crowd",
-  "note": "A party-defiance chant that works as shout but barely develops.",
-  "fix": "Make the neighbor's surrender the bridge.",
+  "best": "You even got my birthday",
+  "worst": "Go write it in my file",
+  "note": "A clear refusal to work the weekend, shoutable but a familiar office gripe.",
+  "fix": "Make the woman waiting the center of verse two so there is desire in it, not only a boss.",
   "scores": {
-   "title": 3.5,
+   "title": 3.0,
    "genre": 3.0,
    "era": 4.0,
-   "artist": 4.0,
+   "artist": 3.5,
    "idea": 3.0,
    "detail": 3.0,
-   "craft": 3.0,
-   "hook": 3.0
+   "craft": 3.5,
+   "hook": 3.5
   },
   "ratings": [
-   3.4,
-   3.2
+   3.3,
+   3.3
   ]
  },
  "s1745_elevator_kiss": {

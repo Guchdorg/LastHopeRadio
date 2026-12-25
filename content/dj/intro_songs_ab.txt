@@ -108,14 +108,13 @@ I own one jacket. It suits me because it's the one.
 
 @intro_s1004_01
 #: category=intro for_song=s1004_cash_it_and_dance
-Moxie Rae is taking bids. Make Me an Offer.
-All I have is half a sleeve of crackers.
-I don't think she'd go for it.
+Moxie Rae found a man who can't dance.
+Worst Dancer In The Room. I'd like to say it isn't about me.
 
 @intro_s1005_01
 #: category=intro for_song=s1005_take_back_the_last_goodbye
-Moxie Rae, slowing down and standing firm.
-Take Your Sorry Back.
+Too Dressed Up To Cry, from Moxie Rae.
+I've got one good shirt. So far it has not helped.
 
 @intro_s1006_01
 #: category=intro for_song=s1006_forgive_me_monday_morning

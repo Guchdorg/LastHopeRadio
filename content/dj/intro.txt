@@ -232,8 +232,8 @@ Let the Last Train Go.
 
 @intro_s0092_01
 #: category=intro for_song=s0092_sparklers
-Rocket Summer Club, with advice for a room full of shy people.
-Somebody Go First.
+Rocket Summer Club, trying to get in somewhere nice.
+We're On The List. They are not on the list.
 
 @intro_s0097_01
 #: category=intro for_song=s0097_quarter_in_the_payphone
@@ -719,7 +719,8 @@ Harmonies help.
 
 @intro_s0248_01
 #: category=intro for_song=s0248_grounded_till_graduation
-Chip Valentine put real effort in. Dressed Up for You.
+Chip Valentine had a rule.
+That's Five Dances. So much for the rule.
 
 @intro_s0251_01
 #: category=intro for_song=s0251_before_mom_gets_home
@@ -815,8 +816,8 @@ I Asked Her Daddy First, by Amos Tenney.
 
 @intro_s0293_01
 #: category=intro for_song=s0293_skating_rink_slow_song days=3-
-Chip Valentine is completely fine. He'd like that known.
-Too Smooth to Cry.
+Chip Valentine is watching another man get a big laugh.
+He's Not That Funny. Chip, he might be.
 
 @intro_s0296_01
 #: category=intro for_song=s0296_dress_rehearsal_heart
@@ -1107,7 +1108,8 @@ That's a tough job.
 
 @intro_s0428_01
 #: category=intro for_song=s0428_two_quarters_and_a_slice
-Chip Valentine, emptying his pockets. I Gave Back Every Key.
+Chip Valentine, lost for words.
+I Had A Speech. Take your time, Chip. I've got all night.
 
 @intro_s0431_01
 #: category=intro for_song=s0431_grocery_store_choreography
@@ -1305,8 +1307,8 @@ Tell Me What You Dreamed, from Dell and Josie Pardue.
 
 @intro_s0518_01
 #: category=intro for_song=s0518_stay_up_past_midnight
-Chip Valentine pleads Guilty of Charm.
-The evidence is all over the record.
+Chip Valentine has retired from nightlife.
+Home By Ten. He says it like a champion.
 
 @intro_s0521_01
 #: category=intro for_song=s0521_after_midnight_request_line days=3-
@@ -1525,8 +1527,8 @@ Dial Glowing Green, from Bonnie Jean Foxworth.
 
 @intro_s0621_01
 #: category=intro for_song=s0621_cannonball_day days=3-
-Rocket Summer Club doing renovations. Kick the Ceiling Out.
-Ask your landlord. Or don't.
+Rocket Summer Club says Nobody Goes Home.
+Fine by me. I live on this side of the microphone.
 
 @intro_s0623_01
 #: category=intro for_song=s0623_thunder_at_the_drive_in
@@ -1612,7 +1614,8 @@ One hundred point four.
 
 @intro_s0661_01
 #: category=intro for_song=s0661_buttercup_boulevard
-Rocket Summer Club, arguing with the sunrise. Louder Than Morning.
+Rocket Summer Club bought a white suit.
+Look At This Suit. I'd look, but it's radio.
 
 @intro_s0663_01
 #: category=intro for_song=s0663_swept_the_porch_for_nobody

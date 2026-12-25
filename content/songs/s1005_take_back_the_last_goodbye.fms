@@ -1,6 +1,6 @@
-# take your sorry back: 2026-12 mainstream rewrite, batch 5
+# too dressed up to cry: 2026-12 mainstream rewrite, batch 5
 id: s1005_take_back_the_last_goodbye
-title: Take Your Sorry Back
+title: Too Dressed Up To Cry
 artist: a181_moxie_rae
 year: 1991
 genre: pop80s
@@ -10,45 +10,46 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: loss, love
+themes: love, loss, night
 vocal: f
 source: library
 bpm: 86
 key: Bb major
 style: Early 1990s street-smart pop dance hit single built on hard, hip beats and bright synth hooks. Big, punchy drums in a bouncing, danceable groove, with strummed acoustic guitar, sweeping strings and piano chords. A sassy, rhythmic woman snaps the verses and sings the hooks. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 82429
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: You found the words at last
-lyrics: Took you long enough
-lyrics: You hold them out like flowers
-lyrics: A little crushed
+lyrics: I saw you come in with her
+lyrics: You saw me see you, too
+lyrics: I paid too much for this dress
+lyrics: To ruin it on you
 
 [section chorus]
 bars: 8
-lyrics: Take your sorry back
-lyrics: I've got no place for it
-lyrics: Take your sorry back
-lyrics: I waited, then I quit
-lyrics: Take your sorry back
+lyrics: I'm too dressed up to cry
+lyrics: Too good to fall apart
+lyrics: I'll cry in my old T-shirt
+lyrics: Tonight I'm looking sharp
+lyrics: I'm too dressed up to cry
 
 [section verse2]
 bars: 8
-lyrics: I used to practice this
-lyrics: The way I'd fall right in
-lyrics: Now you're really standing here
-lyrics: And I just can't begin
+lyrics: She's nice, I really hate that
+lyrics: She told me she likes my hair
+lyrics: I said, "Thank you, he never did"
+lyrics: And you just stood right there
 
 [section bridge]
-bars: 4
-lyrics: Oh, it sounds so good
-lyrics: Oh, it sounds so late
-lyrics: (so late)
+bars: 8
+lyrics: Ask me tomorrow how I am
+lyrics: Tomorrow I'll be a mess
+lyrics: Tonight I'm gonna dance, my friend
+lyrics: Somebody's got to wear this dress
 
 [section outro]
 bars: 8

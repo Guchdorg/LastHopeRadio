@@ -1,6 +1,6 @@
-# somebody go first: 2026-12 mainstream rewrite, batch 5
+# we're on the list: 2026-12 mainstream rewrite, batch 5
 id: s0092_sparklers
-title: Somebody Go First
+title: We're On The List
 artist: a071_rocket_summer_club
 year: 1985
 genre: pop80s
@@ -10,52 +10,47 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: friends, hope, humor
+themes: friends, night, humor
 vocal: group
 source: library
 bpm: 122
 key: F# minor
 style: Mid 1980s high-energy dance-floor synth-pop hit single built on galloping synth bass and huge stacked keyboards. Hard programmed drums up front in a straight, driving beat, with clean, clipped rhythm guitar and soft, atmospheric synth pads. A powerful man sings lead while the whole group shouts the hook. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 9201
-form: intro verse pre chorus verse2 pre chorus bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: A thousand suits against the wall
-lyrics: All dying to dance, afraid to fall
-lyrics: There's one in green I'd like to ask
-lyrics: I'm hiding bravely in my glass
-
-[section pre]
-bars: 4
-lyrics: After you
-lyrics: No, after you
+lyrics: There's a big man at the door
+lyrics: He's got a little book
+lyrics: We've got our best shoes on
+lyrics: And our most important look
 
 [section chorus]
 bars: 12
-lyrics: Somebody go first
-lyrics: (go first)
-lyrics: Ask her to dance
-lyrics: Somebody go first
-lyrics: We'll all pile in
-lyrics: Somebody go first
+lyrics: We're on the list
+lyrics: (We're on the list!)
+lyrics: Look us up again
+lyrics: We're on the list
+lyrics: (We're on the list!)
+lyrics: We're very famous men
 
 [section verse2]
 bars: 8
-lyrics: The band has played the same song twice
-lyrics: We're all so careful, all so nice
-lyrics: One little step is all it takes
-lyrics: We're thirty-five, for heaven's sakes
+lyrics: I told him I'm a prince
+lyrics: He asked me, "Prince of where?"
+lyrics: I hadn't thought that far ahead
+lyrics: Now we're waiting over there
 
 [section bridge]
 bars: 8
-lyrics: Is it you
-lyrics: (is it you)
-lyrics: Is it me
-lyrics: Oh, all right, it's me
+lyrics: One day they'll let everyone in
+lyrics: The short, the broke, the plain
+lyrics: Until that day, until that day
+lyrics: We'll try a different name
 
 [section outro]
 bars: 8

@@ -1,6 +1,6 @@
-# is he any good: 2026-12 mainstream rewrite, batch 5
+# tell me i didn't sing: 2026-12 mainstream rewrite, batch 5
 id: s0923_summer_starts_at_three_o_clock
-title: Is He Any Good
+title: Tell Me I Didn't Sing
 artist: a071_rocket_summer_club
 year: 1985
 genre: pop80s
@@ -10,45 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, loss
+themes: love, friends, humor
 vocal: group
 source: library
 bpm: 105
 key: D minor
 style: Mid 1980s high-energy dance-floor synth-pop hit single built on galloping synth bass and huge stacked keyboards. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion, piano chords and a bold lead-synth hook. A powerful man sings lead while the whole group shouts the hook. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82347
-form: intro verse chorus verse2 chorus bridge chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: I left you laughing, left you sore
-lyrics: I left my jacket on your floor
-lyrics: I hear he wears it when it rains
-lyrics: The sleeves are short, but he complains
+lyrics: My head is like a hammer
+lyrics: My tie is on the fan
+lyrics: You're all too nice this morning
+lyrics: How bad was it, man?
 
 [section chorus]
 bars: 12
-lyrics: Is he any good
-lyrics: (any good)
-lyrics: Does he get the joke
-lyrics: Is he any good
-lyrics: When you can't sleep
-lyrics: Is he any good
+lyrics: Tell me I didn't sing
+lyrics: (Oh, you sang)
+lyrics: Not in front of her
+lyrics: Tell me I didn't sing
+lyrics: (Oh, you sang)
+lyrics: Every single word
 
 [section verse2]
 bars: 8
-lyrics: You fix his collar at the bar
-lyrics: You let him drive your little car
-lyrics: You bite his earring, so they say
-lyrics: You used to bite mine just that way
+lyrics: I said that I was over her
+lyrics: I said it loud and clear
+lyrics: And then I asked the band to play
+lyrics: That song she loves to hear
 
 [section bridge]
-bars: 4
-lyrics: If he's better, lie to me
-lyrics: If he's worse, here's my door
+bars: 8
+lyrics: Did she laugh?
+lyrics: (She didn't laugh)
+lyrics: Did she leave?
+lyrics: (She stayed to the end)
+lyrics: Say that again
 
 [section outro]
 bars: 8

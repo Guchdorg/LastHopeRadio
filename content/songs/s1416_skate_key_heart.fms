@@ -1,6 +1,6 @@
-# call it ours: 2026-12 mainstream rewrite, batch 5
+# i cancelled my saturday: 2026-12 mainstream rewrite, batch 5
 id: s1416_skate_key_heart
-title: Call It Ours
+title: I Cancelled My Saturday
 artist: a181_moxie_rae
 year: 1991
 genre: pop80s
@@ -10,42 +10,47 @@ tod: morning
 weather: any
 season: any
 phase: any
-themes: love, home, hope
+themes: love, home
 vocal: f
 source: library
 bpm: 88
 key: D minor
 style: Early 1990s street-smart pop dance hit single built on hard, hip beats and bright synth hooks. A crisp drum machine in a straight, driving beat, with clean, clipped rhythm guitar, warm electric piano and soft, atmospheric synth pads. A sassy, rhythmic woman snaps the verses and sings the hooks. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 64611
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: You keep a shirt here
-lyrics: I wear it best
-lyrics: Neither one says it
-lyrics: We skip the rest
+lyrics: I had a party on the list
+lyrics: I had a new dress on the bed
+lyrics: I had three men to dance with me
+lyrics: I told them I've got a cold instead
 
 [section chorus]
-bars: 8
-lyrics: The bed, the chair, the chipped blue cup
-lyrics: The stairs you sing on coming up
-lyrics: The window that we never shut
-lyrics: Why don't we call it ours
-lyrics: (call it ours)
+bars: 12
+lyrics: I cancelled my Saturday
+lyrics: For soup and you
+lyrics: I cancelled my Saturday
+lyrics: What did you do?
+lyrics: I never miss a party
+lyrics: I'm missing two for you
 
 [section verse2]
 bars: 8
-lyrics: Two toothbrushes leaning
-lyrics: On one small shelf
-lyrics: Your awful lampshade
-lyrics: I like myself
+lyrics: You're in your ugly slippers
+lyrics: You're losing us at cards
+lyrics: I'm having such a good time
+lyrics: And that's the scary part
 
-[section solo]
+[section bridge]
 bars: 8
+lyrics: Don't get any big ideas
+lyrics: Don't go and tell your friends
+lyrics: But what are you doing next week
+lyrics: And the week after that?
 
 [section outro]
 bars: 8

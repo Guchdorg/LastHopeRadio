@@ -1,6 +1,6 @@
-# louder than morning: 2026-12 mainstream rewrite, batch 5
+# look at this suit: 2026-12 mainstream rewrite, batch 5
 id: s0661_buttercup_boulevard
-title: Louder Than Morning
+title: Look At This Suit
 artist: a071_rocket_summer_club
 year: 1985
 genre: pop80s
@@ -10,53 +10,47 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: humor, night
 vocal: group
 source: library
 bpm: 133
 key: A major
 style: Mid 1980s high-energy dance-floor synth-pop hit single built on galloping synth bass and huge stacked keyboards. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion and sharp, robotic synth stabs. A powerful man sings lead while the whole group shouts the hook. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 60037
-form: intro verse pre chorus verse2 pre chorus solo chorus post outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Roof coming off in the middle of May
-lyrics: Shirt like a flag and you wave it my way
-lyrics: Sweat on the ceiling, stars on the drum
-
-[section pre]
-bars: 4
-lyrics: Ten, nine
-lyrics: Stay
+lyrics: I saved up since the winter
+lyrics: I ate beans out of a can
+lyrics: I walked in here this evening
+lyrics: A completely different man
 
 [section chorus]
-bars: 12
-lyrics: Louder than morning
-lyrics: (louder, louder)
-lyrics: Louder than the sun
-lyrics: Louder than morning
-lyrics: We have just begun
-lyrics: Louder than morning
+bars: 16
+lyrics: Look at this suit
+lyrics: (Look at that suit!)
+lyrics: White as a wedding cake
+lyrics: Look at this suit
+lyrics: (Look at that suit!)
+lyrics: Look, for goodness sake
 
 [section verse2]
 bars: 8
-lyrics: Lipstick on cuffs and a heel in your hand
-lyrics: Kissing in time to the back of the band
-lyrics: Dawn's at the window, let the thing come
+lyrics: Don't hug me with that pizza
+lyrics: Don't wave that glass of red
+lyrics: You can dance beside me
+lyrics: Three feet away, I said
 
-[section solo]
+[section bridge]
 bars: 8
-
-[section post]
-bars: 8
-lyrics: Go home, moon
-lyrics: (No, no)
-lyrics: Go home, moon
-lyrics: (No, no, no)
+lyrics: But then she asked me for a dance
+lyrics: With ketchup on her hand
+lyrics: And what's a suit, what's a suit
+lyrics: I'm only a man
 
 [section outro]
 bars: 8

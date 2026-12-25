@@ -1,6 +1,6 @@
-# my favorite habit: 2026-12 mainstream rewrite, batch 5
+# put your money away: 2026-12 mainstream rewrite, batch 5
 id: s1415_neon_laundromat
-title: My Favorite Habit
+title: Put Your Money Away
 artist: a181_moxie_rae
 year: 1989
 genre: pop80s
@@ -10,46 +10,48 @@ tod: evening
 weather: any
 season: any
 phase: any
-themes: love, humor
+themes: work, love, night
 vocal: f
 source: library
 bpm: 104
 key: G minor
 style: Late 1980s street-smart pop dance hit single built on hard, hip beats and bright synth hooks. A crisp drum machine in a straight, driving beat, with clean, clipped rhythm guitar, bright horn stabs and a bold lead-synth hook. A sassy, rhythmic woman snaps the verses and sings the hooks. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 51462
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: I gave up sugar, gave up smoke
-lyrics: I gave up laughing at bad jokes
-lyrics: I'm clean, I'm good, I'm doing fine
-lyrics: Except for you at half past nine
+lyrics: I got the job, I got the raise
+lyrics: I got the desk beside the door
+lyrics: You bought me dinner all year long
+lyrics: You don't buy dinner anymore
 
 [section chorus]
 bars: 12
-lyrics: You're my favorite habit
-lyrics: I don't wanna quit
-lyrics: You're my favorite habit
-lyrics: And I'm good at it
-lyrics: (so good at it)
-lyrics: My favorite habit
+lyrics: Put your money away
+lyrics: (Put it away)
+lyrics: Tonight it's all on me
+lyrics: Put your money away
+lyrics: (Put it away)
+lyrics: Order two, order three
+lyrics: Baby, put your money away
 
 [section verse2]
 bars: 8
-lyrics: My doctor says to get some air
-lyrics: I get it halfway up your stair
-lyrics: I swore on Monday I'd be strong
-lyrics: Monday didn't last that long
+lyrics: Get the steak, get the cake
+lyrics: Get the bottle with the bow
+lyrics: I want the waiter calling me "ma'am"
+lyrics: I want the whole room to know
 
 [section bridge]
 bars: 8
-lyrics: Once more
-lyrics: Just once more
-lyrics: Then once more after that
+lyrics: When I had nothing but a dream
+lyrics: You split your sandwich down the middle
+lyrics: You never made me feel small
+lyrics: So let me show off just a little
 
 [section outro]
 bars: 8

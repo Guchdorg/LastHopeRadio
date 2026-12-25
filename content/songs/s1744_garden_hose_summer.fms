@@ -1,6 +1,6 @@
-# you can't turn us down: 2026-12 mainstream rewrite, batch 5
+# not on my saturday: 2026-12 mainstream rewrite, batch 5
 id: s1744_garden_hose_summer
-title: You Can't Turn Us Down
+title: Not On My Saturday
 artist: a071_rocket_summer_club
 year: 1985
 genre: pop80s
@@ -10,53 +10,47 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: freedom, friends
+themes: work, freedom
 vocal: group
 source: library
 bpm: 130
 key: G minor
 style: Mid 1980s high-energy dance-floor synth-pop hit single built on galloping synth bass and huge stacked keyboards. Hard programmed drums up front in a bouncing, danceable groove, with a saxophone answering the voice and a bold lead-synth hook. A powerful man sings lead while the whole group shouts the hook. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 15806
-form: intro verse chorus verse2 chorus solo bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: You tap the ceiling
-lyrics: You tap your watch
-lyrics: You want us smaller
-lyrics: We like it large
+lyrics: It's Friday, boss, it's half past five
+lyrics: You've got that friendly smile
+lyrics: You say, "About tomorrow, son
+lyrics: Could you work for a while?"
 
 [section chorus]
 bars: 12
-lyrics: You can't turn us down
-lyrics: (no, no)
-lyrics: We're already loud
-lyrics: You can't turn us down
-lyrics: Try it on this crowd
-lyrics: You can't turn us down
+lyrics: Not on my Saturday
+lyrics: (No, sir!)
+lyrics: Not on my day
+lyrics: Not on my Saturday
+lyrics: (No, sir!)
+lyrics: Put those papers away
 
 [section verse2]
 bars: 8
-lyrics: You cut the power
-lyrics: We clap our hands
-lyrics: The man downstairs
-lyrics: Is pounding with a broom
-lyrics: He's keeping time
-
-[section solo]
-bars: 8
+lyrics: You get me Monday morning
+lyrics: You get me Friday night
+lyrics: You even got my birthday
+lyrics: And I was so polite
 
 [section bridge]
-bars: 12
-lyrics: Shut it off
-lyrics: (no)
-lyrics: Shut us up
-lyrics: (no)
-lyrics: One more time
-lyrics: (go)
+bars: 8
+lyrics: Go on and frown, go on and shout
+lyrics: Go write it in my file
+lyrics: I've got a woman and a car
+lyrics: And I haven't seen them in a while
 
 [section outro]
 bars: 8

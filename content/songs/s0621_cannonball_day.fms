@@ -1,6 +1,6 @@
-# kick the ceiling out: 2026-12 mainstream rewrite, batch 5
+# nobody goes home: 2026-12 mainstream rewrite, batch 5
 id: s0621_cannonball_day
-title: Kick the Ceiling Out
+title: Nobody Goes Home
 artist: a071_rocket_summer_club
 year: 1985
 genre: pop80s
@@ -10,47 +10,44 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: freedom, hope
+themes: friends, night
 vocal: group
 source: library
 bpm: 117
 key: A major
 style: Mid 1980s high-energy dance-floor synth-pop hit single built on galloping synth bass and huge stacked keyboards. Steady, uncluttered drums in a straight, driving beat, with clean, clipped rhythm guitar, sweeping strings, bright horn stabs and sharp, robotic synth stabs. A powerful man sings lead while the whole group shouts the hook. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 56868
-form: intro chorus verse chorus verse2 chorus bridge chorus outro
-
-[section intro]
-bars: 8
+form: chorus verse chorus verse2 chorus bridge chorus chorus outro
 
 [section chorus]
 bars: 12
-lyrics: Kick the ceiling out
-lyrics: (out, out)
-lyrics: Let the weather in
-lyrics: Kick the ceiling out
-lyrics: Wear it on your chin
+lyrics: Nobody goes home
+lyrics: (Nobody!)
+lyrics: Nobody goes to bed
+lyrics: Nobody goes home
+lyrics: (Nobody!)
+lyrics: You heard what I said
 
 [section verse]
 bars: 8
-lyrics: You've been folding like a chair
-lyrics: Speaking softly to the air
-lyrics: Bite the ribbon, break the seal
-lyrics: Show the planet how you feel
+lyrics: Eddie says he's tired
+lyrics: Eddie, sit back down
+lyrics: Eddie, you've been tired
+lyrics: Ever since you came to town
 
 [section verse2]
 bars: 8
-lyrics: Kiss the compass on the mouth
-lyrics: Teach the north to wander south
-lyrics: Throw your hat and miss the floor
-lyrics: It's not coming down no more
+lyrics: Lisa's got a meeting
+lyrics: Tomorrow, eight o'clock
+lyrics: Lisa's dancing on the table
+lyrics: And she isn't gonna stop
 
 [section bridge]
-bars: 12
-lyrics: Small room, small voice
-lyrics: (bigger)
-lyrics: Small step, small choice
-lyrics: (bigger)
-lyrics: Bigger than the door
+bars: 8
+lyrics: Someday we'll all be sensible
+lyrics: We'll all have things to do
+lyrics: So give me one more hour
+lyrics: While I've still got all of you
 
 [section outro]
 bars: 8

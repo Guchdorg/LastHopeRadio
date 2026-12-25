@@ -1,6 +1,6 @@
-# i still dance like you: 2026-12 mainstream rewrite, batch 5
+# who holds my shoes now: 2026-12 mainstream rewrite, batch 5
 id: s1331_busy_signal_boy
-title: I Still Dance Like You
+title: Who Holds My Shoes Now
 artist: a181_moxie_rae
 year: 1990
 genre: pop80s
@@ -10,51 +10,46 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: loss, love, memory
+themes: friends, memory, night
 vocal: f
 source: library
 bpm: 112
 key: E major
 style: Early 1990s street-smart pop dance hit single built on hard, hip beats and bright synth hooks. A crisp drum machine in a bouncing, danceable groove, with clean, clipped rhythm guitar, bright horn stabs, warm electric piano and a bold lead-synth hook. A sassy, rhythmic woman snaps the verses and sings the hooks. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 72166
-form: intro verse pre chorus verse2 pre chorus bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: You taught me where to put my feet
-lyrics: You taught me how to turn
-lyrics: I never thought I'd keep it
-lyrics: The one thing that I learned
-
-[section pre]
-bars: 4
-lyrics: Left, and slow
-lyrics: Left, and slow
+lyrics: You've got a man, you've got a ring
+lyrics: You go to bed at nine
+lyrics: I'm happy for you, really, hon
+lyrics: I'm happy, most the time
 
 [section chorus]
 bars: 12
-lyrics: I still dance like you
-lyrics: Even when I try
-lyrics: Not to dance like you
-lyrics: With some other guy
-lyrics: I still dance like you
+lyrics: But who holds my shoes now
+lyrics: When I want to dance?
+lyrics: Who says, "He's no good for you"
+lyrics: Before I take a chance?
+lyrics: Who holds my shoes now?
 
 [section verse2]
 bars: 8
-lyrics: He asked me where I got that dip
-lyrics: He asked me who, he asked me when
-lyrics: I told him it was nothing
-lyrics: And then I did it once again
+lyrics: We used to walk home laughing
+lyrics: With french fries in our hands
+lyrics: You'd tell me I looked gorgeous
+lyrics: With my makeup down to here
 
 [section bridge]
 bars: 8
-lyrics: Turn me
-lyrics: No one turns me
-lyrics: Turn me
-lyrics: Like you turned me then
+lyrics: I'm not asking you to leave him
+lyrics: He's all right, I suppose
+lyrics: Just give me one Friday
+lyrics: And wear your dancing clothes
 
 [section outro]
 bars: 8

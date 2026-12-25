@@ -1,6 +1,6 @@
-# too smooth to cry: 2026-12 mainstream rewrite, batch 5
+# he's not that funny: 2026-12 mainstream rewrite, batch 5
 id: s0293_skating_rink_slow_song
-title: Too Smooth to Cry
+title: He's Not That Funny
 artist: a068_chip_valentine
 year: 1987
 genre: pop80s
@@ -10,49 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: loss, humor
+themes: love, humor, night
 vocal: m
 source: library
 bpm: 132
 key: E minor
 style: Late 1980s blue-eyed soul pop hit single built on warm synthesizers and a deep, round groove. Big, punchy drums in a slinky, heavily syncopated groove, with clean, clipped rhythm guitar and sharp, robotic synth stabs. A smooth, soulful grown man sings with easy charm. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 10952
-form: intro chorus verse chorus verse2 chorus solo bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
-[section chorus]
-bars: 12
-lyrics: I'm too smooth to cry
-lyrics: (so smooth)
-lyrics: It's something in my eye
-lyrics: I'm doing fine, just fine
-lyrics: I'm too smooth to cry
-
 [section verse]
 bars: 8
-lyrics: You left at half past two
-lyrics: I took it like a king
-lyrics: I only played your message
-lyrics: Eleven times, poor thing
+lyrics: I see you by the window
+lyrics: With that guy in the vest
+lyrics: You're laughing till you're crying
+lyrics: Your hand is on his chest
+
+[section chorus]
+bars: 12
+lyrics: He's not that funny
+lyrics: (Ha ha ha)
+lyrics: Nobody is, my dear
+lyrics: He's not that funny
+lyrics: (Ha ha ha)
+lyrics: I can hear him from here
 
 [section verse2]
 bars: 8
-lyrics: I ironed all my shirts
-lyrics: I ironed one for you
-lyrics: I'm not the type who's broken
-lyrics: Just ask me, ask me to
-
-[section solo]
-bars: 8
+lyrics: I told you that one first
+lyrics: The one about the duck
+lyrics: You smiled at me politely
+lyrics: And now he's having all the luck
 
 [section bridge]
-bars: 8
-lyrics: Don't look at me
-lyrics: Look over there
-lyrics: Give me a second
-lyrics: Fixing my hair
+bars: 12
+lyrics: All right, I never listened
+lyrics: When you wanted to talk
+lyrics: I bet that he's just nodding
+lyrics: Is that what you want?
+lyrics: Oh, that's what you want
 
 [section outro]
 bars: 8

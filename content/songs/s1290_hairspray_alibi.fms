@@ -1,6 +1,6 @@
-# half a yes: 2026-12 mainstream rewrite, batch 5
+# did i say love: 2026-12 mainstream rewrite, batch 5
 id: s1290_hairspray_alibi
-title: Half a Yes
+title: Did I Say Love
 artist: a181_moxie_rae
 year: 1991
 genre: pop80s
@@ -10,42 +10,53 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, hope, night
+themes: love, humor
 vocal: f
 source: library
 bpm: 94
 key: A major
 style: Early 1990s street-smart pop dance hit single built on hard, hip beats and bright synth hooks. Steady, uncluttered drums in a slow, swaying pulse, with busy hand percussion, clean, clipped rhythm guitar, strummed acoustic guitar and soft, atmospheric synth pads. A sassy, rhythmic woman snaps the verses and sings the hooks. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 70788
-form: intro chorus verse chorus verse2 chorus solo outro
+form: intro verse pre chorus verse2 pre chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
-[section chorus]
-bars: 8
-lyrics: Half a yes
-lyrics: I'll give you half a yes
-lyrics: The other half
-lyrics: Is anybody's guess
-lyrics: (half a yes)
-
 [section verse]
 bars: 8
-lyrics: You ask me will I stay
-lyrics: I like the way you ask
-lyrics: I've given all before
-lyrics: It didn't ever last
+lyrics: You're smiling at your coffee
+lyrics: Like you know something good
+lyrics: I danced a lot, I talked a lot
+lyrics: More than a lady should
+
+[section pre]
+bars: 4
+lyrics: What did I tell you?
+lyrics: Come on, what did I say?
+
+[section chorus]
+bars: 12
+lyrics: Did I say love?
+lyrics: (You said love)
+lyrics: No, I don't think I did
+lyrics: I said I love that song
+lyrics: (You said love)
+lyrics: Did I say love?
+lyrics: Well, maybe just a bit
 
 [section verse2]
 bars: 8
-lyrics: So bring me something slow
-lyrics: And bring it back again
-lyrics: You might just get the rest
-lyrics: I couldn't tell you when
+lyrics: You say I held your face
+lyrics: And said it twice, real slow
+lyrics: I say the band was very loud
+lyrics: So how would you even know?
 
-[section solo]
+[section bridge]
 bars: 8
+lyrics: And if I did, and if I did
+lyrics: Would that be such a crime?
+lyrics: You never said it back to me
+lyrics: You've still got time
 
 [section outro]
 bars: 8

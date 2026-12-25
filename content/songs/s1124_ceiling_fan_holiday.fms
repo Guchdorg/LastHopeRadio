@@ -1,6 +1,6 @@
-# the ferry leaves at ten: 2026-12 mainstream rewrite, batch 5
+# don't say you'll write: 2026-12 mainstream rewrite, batch 5
 id: s1124_ceiling_fan_holiday
-title: The Ferry Leaves at Ten
+title: Don't Say You'll Write
 artist: a182_pleasure_cruise
 year: 1988
 genre: pop80s
@@ -10,55 +10,46 @@ tod: evening, night
 weather: any
 season: any
 phase: any
-themes: loss, love
+themes: love, loss, memory
 vocal: group
 source: library
 bpm: 88
 key: C minor
 style: Late 1980s latin-tinged pop hit single built on congas, timbales and shimmering keyboards. Steady, uncluttered drums in a bouncing, danceable groove, with clean, clipped rhythm guitar, strummed acoustic guitar, sweeping strings, bright horn stabs, piano chords, warm electric piano and a bold lead-synth hook. A breezy mixed group sings in warm, easy unison. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 94790
-form: intro verse chorus verse2 chorus solo bridge chorus post outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: The music's still playing
-lyrics: Down on the pier
-lyrics: You said you'd be coming
-lyrics: I'm still standing here
+lyrics: Your bus goes in the morning
+lyrics: Mine goes at half past three
+lyrics: You're writing down your address
+lyrics: And you're handing it to me
 
 [section chorus]
 bars: 8
-lyrics: The ferry leaves at ten
-lyrics: And you want to stay
-lyrics: The ferry leaves at ten
-lyrics: I'm sailing away
+lyrics: Don't say you'll write
+lyrics: We both know how it goes
+lyrics: Don't say you'll write
+lyrics: Just hold me, then let go
+lyrics: Don't say you'll write
 
 [section verse2]
 bars: 8
-lyrics: He's teaching you dances
-lyrics: You laugh in his sleeve
-lyrics: I'm holding two tickets
-lyrics: The spare in my sleeve
-
-[section solo]
-bars: 8
+lyrics: You'll have your job, your people
+lyrics: The rain against the glass
+lyrics: I'll be the one you mention
+lyrics: From a summer that went fast
 
 [section bridge]
 bars: 8
-lyrics: One horn blowing
-lyrics: Water between
-lyrics: You getting smaller
-lyrics: Small as a dream
-
-[section post]
-bars: 8
-lyrics: Was that you at the rail
-lyrics: Waving one white shoe
-lyrics: Or only someone laughing
-lyrics: Who looked a lot like you
+lyrics: I'll keep the paper anyway
+lyrics: I'll fold it very small
+lyrics: I'm scared that I will write to you
+lyrics: And you won't write at all
 
 [section outro]
 bars: 8

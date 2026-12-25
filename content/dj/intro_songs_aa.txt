@@ -121,8 +121,9 @@ I've been the talk of a room. I had my sweater on inside out.
 
 @intro_s0965_01
 #: category=intro for_song=s0965_busy_signal_heart
-Pleasure Cruise says Pack Nothing.
-Finally, a chore I'm good at.
+Pleasure Cruise did not catch their flight.
+Oops, We Missed Our Flight.
+Sure, oops.
 
 @intro_s0966_01
 #: category=intro for_song=s0966_hand_me_down_the_porch_swing

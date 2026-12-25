@@ -1,6 +1,6 @@
-# gold on everybody: 2026-12 mainstream rewrite, batch 5
+# bring whoever you like: 2026-12 mainstream rewrite, batch 5
 id: s1250_ceiling_fan_island
-title: Gold on Everybody
+title: Bring Whoever You Like
 artist: a182_pleasure_cruise
 year: 1988
 genre: pop80s
@@ -10,47 +10,44 @@ tod: night, evening
 weather: any
 season: any
 phase: any
-themes: hope, friends, love
+themes: friends, night, hope
 vocal: group
 source: library
 bpm: 93
 key: Eb major
 style: Late 1980s latin-tinged pop hit single built on congas, timbales and shimmering keyboards. Big, punchy drums in a bouncing, danceable groove, with clean, clipped rhythm guitar, piano chords and soft, atmospheric synth pads. A breezy mixed group sings in warm, easy unison. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 76355
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: chorus verse chorus verse2 chorus bridge chorus outro
 
-[section intro]
-bars: 8
+[section chorus]
+bars: 12
+lyrics: Bring whoever you like
+lyrics: (Bring them all!)
+lyrics: There's room for one more
+lyrics: Bring whoever you like
+lyrics: (Bring them all!)
+lyrics: We never lock the door
 
 [section verse]
 bars: 8
-lyrics: You, with your collar buttoned tight
-lyrics: Counting your troubles left to right
-lyrics: Look at the banker, shoes in hand
-lyrics: Kissing the baker on the sand
-
-[section chorus]
-bars: 8
-lyrics: Gold on everybody
-lyrics: (everybody)
-lyrics: Gold on the backs of your knees
-lyrics: Gold on everybody
-lyrics: So what are you saving, please
+lyrics: Bring the man who fixed your car
+lyrics: Bring the woman from the train
+lyrics: Bring your cousin with the drums
+lyrics: Though he's really kind of a pain
 
 [section verse2]
 bars: 8
-lyrics: The harbor's throwing coins around
-lyrics: The statue wants to lie right down
-lyrics: I'd share my towel, split my peach
-lyrics: I'd share whatever you can reach
+lyrics: You don't need a fancy name
+lyrics: You don't need the proper shoes
+lyrics: If you can't dance, hold the drinks
+lyrics: If you can't sing, we'll teach you to
 
 [section bridge]
 bars: 8
-lyrics: Unbutton one
-lyrics: (just one)
-lyrics: Unbutton two
-lyrics: The sky's been spending
-lyrics: All day on you
+lyrics: And if you see your brother
+lyrics: The one with the crooked grin
+lyrics: I bought this dress for him, dear
+lyrics: So make sure he comes in
 
 [section outro]
 bars: 8

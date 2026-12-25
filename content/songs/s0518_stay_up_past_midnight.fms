@@ -1,6 +1,6 @@
-# guilty of charm: 2026-12 mainstream rewrite, batch 5
+# home by ten: 2026-12 mainstream rewrite, batch 5
 id: s0518_stay_up_past_midnight
-title: Guilty of Charm
+title: Home By Ten
 artist: a068_chip_valentine
 year: 1987
 genre: pop80s
@@ -10,51 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, humor
+themes: love, home, humor
 vocal: m
 source: library
 bpm: 122
 key: D major
 style: Late 1980s blue-eyed soul pop hit single built on warm synthesizers and a deep, round groove. Steady, uncluttered drums in a slow, swaying pulse, with a bright overdriven guitar line. A smooth, soulful grown man sings with easy charm. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 49920
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Yes, I held the door
-lyrics: Yes, I kissed your hand
-lyrics: Yes, I wore the cologne
-lyrics: You leaned, you swooned
-lyrics: You couldn't stand
+lyrics: I used to close the places
+lyrics: I used to see the dawn
+lyrics: The boys still call me up, babe
+lyrics: They ask me what went wrong
 
 [section chorus]
-bars: 8
-lyrics: Guilty of charm
-lyrics: (guilty)
-lyrics: Lock me in your arms
-lyrics: I meant no harm
-lyrics: I'm guilty of charm
+bars: 16
+lyrics: I'm home by ten
+lyrics: (Home by ten!)
+lyrics: Go on and laugh at me
+lyrics: I'm home by ten
+lyrics: (Home by ten!)
+lyrics: As happy as can be
+lyrics: Home by ten
 
 [section verse2]
 bars: 8
-lyrics: Some may call it tricks
-lyrics: Some may call it style
-lyrics: I call it working hard
-lyrics: For half a smile
-lyrics: From you
-
-[section solo]
-bars: 8
+lyrics: They say you've got me trained now
+lyrics: They say I've lost my touch
+lyrics: They're out there dancing with each other
+lyrics: They don't like it much
 
 [section bridge]
 bars: 8
-lyrics: Your honor, look at her
-lyrics: What would you do
-lyrics: Your honor, I confess
-lyrics: I'd do it too
+lyrics: I had a thousand nights out
+lyrics: I can't remember three
+lyrics: I remember every evening
+lyrics: You put your feet on me
 
 [section outro]
 bars: 8

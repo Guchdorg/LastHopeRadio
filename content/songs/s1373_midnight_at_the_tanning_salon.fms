@@ -1,6 +1,6 @@
-# not on your terms: 2026-12 mainstream rewrite, batch 5
+# you told the whole bar: 2026-12 mainstream rewrite, batch 5
 id: s1373_midnight_at_the_tanning_salon
-title: Not on Your Terms
+title: You Told The Whole Bar
 artist: a181_moxie_rae
 year: 1991
 genre: pop80s
@@ -10,53 +10,47 @@ tod: day
 weather: any
 season: any
 phase: any
-themes: freedom, rebuilding
+themes: love, humor, night
 vocal: f
 source: library
 bpm: 123
 key: A minor
 style: Early 1990s street-smart pop dance hit single built on hard, hip beats and bright synth hooks. Big, punchy drums in a straight, driving beat, with clean, clipped rhythm guitar, strummed acoustic guitar, sweeping strings and sharp, robotic synth stabs. A sassy, rhythmic woman snaps the verses and sings the hooks. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 29369
-form: intro verse pre chorus verse2 pre chorus bridge chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: You want me Mondays
-lyrics: You want me quiet
-lyrics: You want the sugar
-lyrics: Without the riot
-
-[section pre]
-bars: 4
-lyrics: I read the fine print
-lyrics: I read it twice
+lyrics: The man at the door said, "Congrats"
+lyrics: The barman gave me a wink
+lyrics: Some woman I've never met
+lyrics: Said, "Aren't you sweet," and bought a drink
 
 [section chorus]
 bars: 12
-lyrics: Not on your terms
-lyrics: Not on your time
-lyrics: You want it your way
-lyrics: Go get it signed
-lyrics: By someone else
-lyrics: Not on your terms
+lyrics: You told the whole bar
+lyrics: That I'm crazy for you
+lyrics: You told the whole bar
+lyrics: And it isn't even true
+lyrics: (Isn't it?)
+lyrics: It's hardly even true
 
 [section verse2]
 bars: 8
-lyrics: I like your shoulders
-lyrics: I like your mouth
-lyrics: I like it better
-lyrics: When I walk out
+lyrics: So I kissed you one time
+lyrics: All right, it was three
+lyrics: That doesn't give you the right
+lyrics: To get up and talk about me
 
 [section bridge]
 bars: 8
-lyrics: Cross it out
-lyrics: (cross it out)
-lyrics: Start again
-lyrics: (start again)
-lyrics: My turn to hold the pen
+lyrics: You could have told me first
+lyrics: You could have asked me nice
+lyrics: I might have said it's so
+lyrics: Now you'll have to ask me twice
 
 [section outro]
 bars: 8

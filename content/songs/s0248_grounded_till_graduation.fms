@@ -1,6 +1,6 @@
-# dressed up for you: 2026-12 mainstream rewrite, batch 5
+# that's five dances: 2026-12 mainstream rewrite, batch 5
 id: s0248_grounded_till_graduation
-title: Dressed Up for You
+title: That's Five Dances
 artist: a068_chip_valentine
 year: 1988
 genre: pop80s
@@ -10,52 +10,47 @@ tod: evening
 weather: any
 season: any
 phase: any
-themes: love, night, humor
+themes: love, night
 vocal: m
 source: library
 bpm: 124
 key: C major
 style: Late 1980s blue-eyed soul pop hit single built on warm synthesizers and a deep, round groove. Big, punchy drums in a bouncing, danceable groove, with busy hand percussion, clean, clipped rhythm guitar, bright horn stabs, a saxophone answering the voice and piano chords. A smooth, soulful grown man sings with easy charm. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 32988
-form: intro verse pre chorus verse2 pre chorus solo chorus post outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Got my good shoes shining
-lyrics: Got a silk scarf at my throat
-lyrics: Took an hour on my collar
-lyrics: And the night key in my coat
-
-[section pre]
-bars: 4
-lyrics: Look at me
-lyrics: Now look again
+lyrics: I've got a little rule, babe
+lyrics: Two dances, then I go
+lyrics: It keeps the ladies guessing
+lyrics: It keeps me free, you know
 
 [section chorus]
-bars: 8
-lyrics: I got dressed up for you
-lyrics: All dressed up for you
-lyrics: Every button, every crease
-lyrics: Now what are you gonna do
+bars: 12
+lyrics: But that's five dances
+lyrics: (Five!)
+lyrics: Five dances with you
+lyrics: That's five dances
+lyrics: (Five!)
+lyrics: What happened to two?
 
 [section verse2]
 bars: 8
-lyrics: You can spin me on the sidewalk
-lyrics: You can wrinkle up my sleeve
-lyrics: You can ruin all this grooming
-lyrics: I'm not asking you to leave
+lyrics: My friends are by the doorway
+lyrics: They're pointing at their wrists
+lyrics: Go on without me, fellas
+lyrics: I'm busy being kissed
 
-[section solo]
+[section bridge]
 bars: 8
-
-[section post]
-bars: 8
-lyrics: How do I look
-lyrics: (how do I look)
-lyrics: How do I look to you
+lyrics: I'm not the kind to stick around
+lyrics: Ask anyone you see
+lyrics: So why am I still holding you?
+lyrics: And why's it fine with me?
 
 [section outro]
 bars: 8

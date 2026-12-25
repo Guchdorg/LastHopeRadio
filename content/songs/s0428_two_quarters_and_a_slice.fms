@@ -1,6 +1,6 @@
-# i gave back every key: 2026-12 mainstream rewrite, batch 5
+# i had a speech: 2026-12 mainstream rewrite, batch 5
 id: s0428_two_quarters_and_a_slice
-title: I Gave Back Every Key
+title: I Had A Speech
 artist: a068_chip_valentine
 year: 1988
 genre: pop80s
@@ -10,7 +10,7 @@ tod: day
 weather: any
 season: any
 phase: any
-themes: love, faith
+themes: love, hope
 vocal: m
 source: library
 bpm: 109
@@ -24,33 +24,33 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: Your friends are laying money
-lyrics: I'll be gone by spring
-lyrics: They've seen me keep a suitcase
-lyrics: Packed with everything
+lyrics: You know me, I can talk
+lyrics: I talk my way through doors
+lyrics: I practiced this for weeks now
+lyrics: I walked it on the floors
 
 [section chorus]
 bars: 12
-lyrics: I gave back every key
-lyrics: Every door in town
-lyrics: I gave back every key
-lyrics: I put the suitcase down
-lyrics: Yours is all I kept
+lyrics: I had a speech
+lyrics: It was a good one, too
+lyrics: I had a speech
+lyrics: Then I looked at you
+lyrics: All I've got is "Stay"
+lyrics: I had a speech
 
 [section verse2]
 bars: 8
-lyrics: The blonde one and the tall one
-lyrics: The flat above the bar
-lyrics: I walked there in the morning
-lyrics: I didn't take the car
+lyrics: It started with the night we met
+lyrics: It had a joke or two
+lyrics: It ended with me on one knee
+lyrics: Well, that part I can do
 
 [section bridge]
-bars: 12
-lyrics: Let them double
-lyrics: What they bet
-lyrics: Let them wait up
-lyrics: I'm not leaving yet
-lyrics: Or ever
+bars: 8
+lyrics: Don't help me, I can do this
+lyrics: Don't smile, it makes it worse
+lyrics: I want to wake up next to you
+lyrics: There, I said the last part first
 
 [section outro]
 bars: 8

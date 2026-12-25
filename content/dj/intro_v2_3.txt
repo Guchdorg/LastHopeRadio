@@ -1180,8 +1180,8 @@ I always stay too long, so we'd have balanced out.
 
 @intro_s0884_02
 #: category=intro for_song=s0884_scarecrow_disco
-This is Beat the Whistle.
-My goodbyes take forty minutes. I keep remembering things.
+Here's Your Last Friday Here.
+It sounds like a party. Listen close and it's a goodbye.
 
 @intro_s0885_02
 #: category=intro for_song=s0885_hayride_slow_dance
@@ -1411,8 +1411,8 @@ Hush, the Fireflies Are Out.
 
 @intro_s0923_02
 #: category=intro for_song=s0923_summer_starts_at_three_o_clock
-Is He Any Good.
-I wouldn't ask. I'd just sit here wondering for a year.
+This is Tell Me I Didn't Sing.
+I sing alone in here every night, and there's nobody to tell me to stop.
 
 @intro_s0924_02
 #: category=intro for_song=s0924_neon_on_the_horizon
@@ -1658,8 +1658,8 @@ This is Talk Of The Room.
 
 @intro_s0965_02
 #: category=intro for_song=s0965_busy_signal_heart
-This is Pack Nothing.
-I've never owned a suitcase, so in a way I've been ready for years.
+Here's Pleasure Cruise, still on vacation.
+I looked for a way to be jealous quietly. There isn't one.
 
 @intro_s0966_02
 #: category=intro for_song=s0966_hand_me_down_the_porch_swing
@@ -1891,13 +1891,13 @@ Made To My Measure, by Chrome Parade.
 
 @intro_s1004_02
 #: category=intro for_song=s1004_cash_it_and_dance
-This is Make Me an Offer, by Moxie Rae.
-I haggle badly. I usually end up paying extra to leave.
+Here's Moxie Rae.
+If you're dancing alone out there, go ahead and be bad at it.
 
 @intro_s1005_02
 #: category=intro for_song=s1005_take_back_the_last_goodbye
-This one's called Take Your Sorry Back.
-I've apologized to furniture. It never once sent it back.
+Moxie Rae, keeping her chin up.
+That's harder than she makes it sound.
 
 @intro_s1006_02
 #: category=intro for_song=s1006_forgive_me_monday_morning

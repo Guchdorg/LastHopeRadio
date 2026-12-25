@@ -1,6 +1,6 @@
-# make me an offer: 2026-12 mainstream rewrite, batch 5
+# worst dancer in the room: 2026-12 mainstream rewrite, batch 5
 id: s1004_cash_it_and_dance
-title: Make Me an Offer
+title: Worst Dancer In The Room
 artist: a181_moxie_rae
 year: 1990
 genre: pop80s
@@ -10,54 +10,47 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, night, humor
+themes: night, humor
 vocal: f
 source: library
 bpm: 118
 key: E minor
 style: Early 1990s street-smart pop dance hit single built on hard, hip beats and bright synth hooks. Hard programmed drums up front in a slinky, heavily syncopated groove, with busy hand percussion and a bold lead-synth hook. A sassy, rhythmic woman snaps the verses and sings the hooks. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82428
-form: intro verse pre chorus verse2 pre chorus solo chorus post outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: You lean in like you own the floor
-lyrics: Cute, but I've seen that move before
-lyrics: Flash that smile, it's a decent start
-lyrics: What else you got
-
-[section pre]
-bars: 4
-lyrics: Don't be shy
-lyrics: Don't be cheap
+lyrics: Who let you out there on the floor?
+lyrics: You've got no rhythm, that's for sure
+lyrics: You clap too late, you spin too wide
+lyrics: You kicked a drink, you kicked a guy
 
 [section chorus]
 bars: 12
-lyrics: Make me an offer
-lyrics: Something I can't refuse
-lyrics: Make me an offer
-lyrics: You've got nothing to lose
-lyrics: Make me an offer
+lyrics: Worst dancer in the room
+lyrics: (In the room!)
+lyrics: And I can't look away
+lyrics: Worst dancer in the room
+lyrics: (In the room!)
+lyrics: Come step on me again
 
 [section verse2]
 bars: 8
-lyrics: I don't want diamonds, I don't want gold
-lyrics: I don't want stories you've already told
-lyrics: Give me your Friday, give me your nerve
-lyrics: I'll give you just what you deserve
+lyrics: My friends are asking, "Who is that?"
+lyrics: I say, "I've never seen that man"
+lyrics: Then you wave and call my name
+lyrics: And now they're looking. Oh, the shame
 
-[section solo]
+[section bridge]
 bars: 8
-
-[section post]
-bars: 8
-lyrics: Higher, higher
-lyrics: Is that all
-lyrics: Higher, higher
-lyrics: (make me an offer)
+lyrics: The smooth ones stand there looking cool
+lyrics: You don't care if you look a fool
+lyrics: I like that, I like that a lot
+lyrics: Don't you dare tell anyone that
 
 [section outro]
 bars: 8

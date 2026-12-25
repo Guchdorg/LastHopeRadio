@@ -478,8 +478,8 @@ Crisp as a cracker and about as forgiving.
 
 @intro_s0092_02
 #: category=intro for_song=s0092_sparklers
-Somebody Go First.
-I would, but I'm the only one here, and I've been stalling anyway.
+Here's Rocket Summer Club.
+At my door there's no list. There's a chair against it, but no list.
 
 @intro_s0093_02
 #: category=intro for_song=s0093_second_wind
@@ -1270,8 +1270,8 @@ The Ledger in the Barn.
 
 @intro_s0248_02
 #: category=intro for_song=s0248_grounded_till_graduation
-This is Dressed Up for You.
-I'm wearing two socks tonight. Same color, nearly.
+Here's Chip Valentine, losing count.
+I've had one dance in my life. It was with a mop.
 
 @intro_s0249_02
 #: category=intro for_song=s0249_big_sister_rules
@@ -1497,8 +1497,8 @@ Half the Records.
 
 @intro_s0293_02
 #: category=intro for_song=s0293_skating_rink_slow_song
-Too Smooth to Cry.
-I'm not smooth at all, so I've got options.
+He's Not That Funny, from Chip Valentine.
+That's what I say about every other disc jockey.
 
 @intro_s0294_02
 #: category=intro for_song=s0294_i_asked_first

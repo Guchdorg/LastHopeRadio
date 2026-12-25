@@ -1,6 +1,6 @@
-# one button at a time: 2026-12 mainstream rewrite, batch 5
+# you can walk me home: 2026-12 mainstream rewrite, batch 5
 id: s1332_skating_rink_strobe
-title: One Button at a Time
+title: You Can Walk Me Home
 artist: a181_moxie_rae
 year: 1992
 genre: pop80s
@@ -17,33 +17,40 @@ bpm: 82
 key: F major
 style: Early 1990s street-smart pop dance hit single built on hard, hip beats and bright synth hooks. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion, clean, clipped rhythm guitar and a bold lead-synth hook. A sassy, rhythmic woman snaps the verses and sings the hooks. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 62262
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
-bars: 4
-lyrics: Door is closed, the clock can wait
-lyrics: I like you when you hesitate
-lyrics: No hurry in these hands of mine
+bars: 8
+lyrics: I turned down the tall one
+lyrics: I turned down the rich one
+lyrics: I turned down the one who sings
+lyrics: Now here you come with nothing
 
 [section chorus]
 bars: 8
-lyrics: One button at a time
-lyrics: One button at a time
-lyrics: Two down, and you're biting your lip
-lyrics: One button at a time
-lyrics: (one at a time)
+lyrics: You can walk me home
+lyrics: (Walk her home)
+lyrics: Don't make it a big deal
+lyrics: You can walk me home
+lyrics: (Walk her home)
+lyrics: Slow, in these high heels
 
 [section verse2]
-bars: 4
-lyrics: Halfway down, you try to chat
-lyrics: Something, something, this and that
-lyrics: Your earring's caught, your shoe's gone flat
-
-[section solo]
 bars: 8
+lyrics: You didn't use a line on me
+lyrics: You asked me, "Are you cold?"
+lyrics: I've heard a thousand clever things
+lyrics: That one never gets old
+
+[section bridge]
+bars: 8
+lyrics: I live around the corner
+lyrics: We're going the long way
+lyrics: Don't ask me why, don't ask me why
+lyrics: You know why
 
 [section outro]
 bars: 8

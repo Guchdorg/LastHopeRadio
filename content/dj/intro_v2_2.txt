@@ -245,8 +245,8 @@ She sounds very sure. I wouldn't bet against that woman.
 
 @intro_s0384_02
 #: category=intro for_song=s0384_wildflower_highway
-Your Hair Goes Seven Ways.
-Mine goes one way. Away.
+Here's She Said Saturday.
+Chip, it's five days. Breathe. Iron something else.
 
 @intro_s0385_02
 #: category=intro for_song=s0385_ice_on_the_windshield
@@ -504,13 +504,13 @@ Screen door and a long summer. Kick your shoes off.
 
 @intro_s0428_02
 #: category=intro for_song=s0428_two_quarters_and_a_slice
-This is I Gave Back Every Key.
-I have one key. I don't know what it opens.
+This is I Had A Speech.
+I had one too, for this intro. It's gone.
 
 @intro_s0429_02
 #: category=intro for_song=s0429_talent_show_tonight
-This is Last Two Standing.
-I'm the last one standing here, but it's a different sort of thing.
+This one's for anybody working up the nerve.
+She Might Say Yes. She might.
 
 @intro_s0430_02
 #: category=intro for_song=s0430_prom_date_roulette
@@ -1036,8 +1036,8 @@ Granddad's cigarette never gets lit. I like that detail.
 
 @intro_s0518_02
 #: category=intro for_song=s0518_stay_up_past_midnight
-Guilty of Charm.
-I was accused of it once. Turned out they meant somebody else.
+Here's Home By Ten, from Chip Valentine.
+I'm home all the time. Nobody's ever been this impressed.
 
 @intro_s0519_02
 #: category=intro for_song=s0519_glass_towers_after_dark
@@ -1643,8 +1643,8 @@ Clear some floor. Move anything you love that can break.
 
 @intro_s0621_02
 #: category=intro for_song=s0621_cannonball_day
-Kick the Ceiling Out.
-I don't follow all of it, but my chin lifted on its own.
+Here's one for Eddie, whoever you are.
+Sit back down. Nobody Goes Home.
 
 @intro_s0622_02
 #: category=intro for_song=s0622_sunglasses_and_gasoline
@@ -1878,8 +1878,8 @@ I support both, from my chair.
 
 @intro_s0661_02
 #: category=intro for_song=s0661_buttercup_boulevard
-This one's Louder Than Morning.
-I see most mornings from this chair. They're pretty quiet, so it's possible.
+Look At This Suit, Rocket Summer Club.
+I'm broadcasting in a bathrobe, so somebody has to dress up.
 
 @intro_s0662_02
 #: category=intro for_song=s0662_apology_on_thawed_ground

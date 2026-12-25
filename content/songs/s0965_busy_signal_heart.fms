@@ -1,6 +1,6 @@
-# pack nothing: 2026-12 mainstream rewrite, batch 5
+# oops, we missed our flight: 2026-12 mainstream rewrite, batch 5
 id: s0965_busy_signal_heart
-title: Pack Nothing
+title: Oops, We Missed Our Flight
 artist: a182_pleasure_cruise
 year: 1988
 genre: pop80s
@@ -10,7 +10,7 @@ tod: evening, night
 weather: any
 season: any
 phase: any
-themes: freedom, love, humor
+themes: freedom, humor, love
 vocal: group
 source: library
 bpm: 139
@@ -20,37 +20,37 @@ seed: 82389
 form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
-bars: 8
+bars: 12
 
 [section verse]
-bars: 8
-lyrics: You looked so tired at five to eight
-lyrics: I bought two tickets, don't be late
-lyrics: Leave the calendar, leave the phone
-lyrics: Leave that face you wear at home
+bars: 12
+lyrics: Our flight was at eleven
+lyrics: We woke at half past nine
+lyrics: We looked at one another
+lyrics: We said, "There's lots of time"
 
 [section chorus]
-bars: 12
-lyrics: Pack nothing
-lyrics: (nothing at all)
-lyrics: Just come along
-lyrics: Pack nothing
-lyrics: The sun is strong
-lyrics: Pack nothing
+bars: 16
+lyrics: Oops, we missed our flight
+lyrics: (What a shame!)
+lyrics: Don't tell the boss
+lyrics: Oops, we missed our flight
+lyrics: (What a shame!)
+lyrics: We're not sorry, not a bit
 
 [section verse2]
-bars: 8
-lyrics: I'll lend you half a pair of shades
-lyrics: We'll live on limes and lemonades
-lyrics: If you get cold, and you might not
-lyrics: I've got two arms, they run quite hot
+bars: 12
+lyrics: We ordered eggs and pineapple
+lyrics: We took a second swim
+lyrics: The man said, "You should hurry"
+lyrics: So we ordered eggs for him
 
 [section bridge]
-bars: 8
-lyrics: Say you can't
-lyrics: (you can)
-lyrics: Say you won't
-lyrics: (you will)
+bars: 12
+lyrics: Back home it's gray and busy
+lyrics: Back home we hardly speak
+lyrics: Here you hold my hand all day
+lyrics: So give us one more week
 
 [section outro]
-bars: 8
+bars: 12

@@ -1,6 +1,6 @@
-# beat the whistle: 2026-12 mainstream rewrite, batch 5
+# your last friday here: 2026-12 mainstream rewrite, batch 5
 id: s0884_scarecrow_disco
-title: Beat the Whistle
+title: Your Last Friday Here
 artist: a071_rocket_summer_club
 year: 1985
 genre: pop80s
@@ -10,49 +10,47 @@ tod: morning
 weather: any
 season: any
 phase: any
-themes: love, loss
+themes: friends, loss, night
 vocal: group
 source: library
 bpm: 136
 key: E minor
 style: Mid 1980s high-energy dance-floor synth-pop hit single built on galloping synth bass and huge stacked keyboards. Big, punchy drums in a straight, driving beat, with a bright overdriven guitar line, bright horn stabs, warm electric piano and a bold lead-synth hook. A powerful man sings lead while the whole group shouts the hook. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82308
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
-bars: 8
+bars: 12
 
 [section verse]
-bars: 8
-lyrics: Your train is humming on the line
-lyrics: Your eyes keep checking on the time
-lyrics: I've got a joke I haven't tried
-lyrics: I've got a mouth you liked last night
+bars: 12
+lyrics: You've got a job in London
+lyrics: We all said, "Man, that's great"
+lyrics: We slapped your back, we shook your hand
+lyrics: And now it's getting late
 
 [section chorus]
-bars: 12
-lyrics: Beat the whistle
-lyrics: (beat it, beat it)
-lyrics: Get your hands on me
-lyrics: Beat the whistle
-lyrics: One, two, three
+bars: 16
+lyrics: It's your last Friday here
+lyrics: (Your last Friday)
+lyrics: So don't look at the time
+lyrics: It's your last Friday here
+lyrics: (Your last Friday)
+lyrics: You're staying till we cry
 
 [section verse2]
-bars: 8
-lyrics: The porter coughs, we don't let go
-lyrics: You bite my lip to take it slow
-lyrics: You laugh too loud, I talk too long
-lyrics: We both know something's nearly gone
-
-[section solo]
-bars: 8
+bars: 12
+lyrics: You owe me thirty dollars
+lyrics: You never learned to sing
+lyrics: You always took the last slice
+lyrics: I'll miss the whole darn thing
 
 [section bridge]
-bars: 8
-lyrics: Not yet, not yet
-lyrics: The doors are open
-lyrics: Not yet, not yet
-lyrics: I'm still hoping
+bars: 12
+lyrics: I had a speech all ready
+lyrics: It was funny, it was wise
+lyrics: Now all I've got is "Call me"
+lyrics: And something in my eyes
 
 [section outro]
-bars: 8
+bars: 12

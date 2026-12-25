@@ -1,6 +1,6 @@
-# last two standing: 2026-12 mainstream rewrite, batch 5
+# she might say yes: 2026-12 mainstream rewrite, batch 5
 id: s0429_talent_show_tonight
-title: Last Two Standing
+title: She Might Say Yes
 artist: a071_rocket_summer_club
 year: 1985
 genre: pop80s
@@ -10,51 +10,47 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, hope, friends
 vocal: group
 source: library
 bpm: 86
 key: Eb major
 style: Mid 1980s high-energy dance-floor synth-pop hit single built on galloping synth bass and huge stacked keyboards. Hard programmed drums up front in a bouncing, danceable groove, with clean, clipped rhythm guitar, a saxophone answering the voice, warm electric piano and a bold lead-synth hook. A powerful man sings lead while the whole group shouts the hook. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 42921
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
-bars: 4
+bars: 8
 
 [section verse]
-bars: 4
-lyrics: The chairs are up
-lyrics: The crowd has thinned
-lyrics: They dim the lights
-lyrics: We don't give in
+bars: 8
+lyrics: My friends all say forget it
+lyrics: They say, "Look at her, look at you"
+lyrics: They say she dates tall lawyers
+lyrics: Who have better things to do
 
 [section chorus]
 bars: 8
-lyrics: Last two standing
-lyrics: You and me
-lyrics: Last two standing
-lyrics: Sore feet, sweet grin
-lyrics: Worth the blisters we'll be in
-lyrics: Last two standing
+lyrics: But she might say yes
+lyrics: (She might say yes!)
+lyrics: You never know
+lyrics: She might say yes
+lyrics: (She might say yes!)
+lyrics: So here I go
 
 [section verse2]
-bars: 4
-lyrics: They bet we'd quit
-lyrics: By spring, by June
-lyrics: We're swaying still
-lyrics: Without a tune
-
-[section solo]
-bars: 4
+bars: 8
+lyrics: I've got a clean shirt on
+lyrics: I've got one thing to say
+lyrics: It was a really good one
+lyrics: I had it yesterday
 
 [section bridge]
 bars: 8
-lyrics: Hold me up
-lyrics: I'll hold you too
-lyrics: Nobody left
-lyrics: To send us through
-lyrics: The door
+lyrics: And if she laughs, she laughs
+lyrics: I've been laughed at before
+lyrics: I'd rather hear a "no" from her
+lyrics: Than wonder anymore
 
 [section outro]
-bars: 4
+bars: 8
