@@ -1,49 +1,59 @@
-# rental car sunrise: batch L
-# est 2:59 (179s, 88 bars)
+# i didn't stop: 2026-12-25 rewrite
 id: s0357_rental_car_sunrise
-title: Rental Car Sunrise
+title: I Didn't Stop
 artist: a127_mirror_hotel
 year: 1985
 genre: new_wave
-mood: hopeful, peaceful
+mood: tense, melancholy
 energy: 3
-tod: morning
-weather: clear
+tod: night
+weather: any
 season: any
 phase: any
-themes: road, freedom, hope
+themes: road, night
 vocal: group
 source: library
-bpm: 118
-style: sleek new wave, shimmering synths, driving bass, crisp drums, detached male vocal, cool and widescreen, mid-80s
+bpm: 100
+style: dark 1985 night drive synth, minor key, slow motorik sequenced bass, low tom drum machine, wide cold pads, quiet haunted male vocal
 seed: 7114
 form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:31
 
 [section intro]
-bars: 16
-[section verse]
 bars: 8
-lyrics: Shiny little sedan with a smell of plastic new
-lyrics: Seat adjusted twice and the mirror set just so
-lyrics: Nobody knows my name in the town I'm passing through
-lyrics: Nothing in the glove box but a map and a place to go
+[section verse]
+bars: 16
+lyrics: Coldwater Canyon, a little past one
+lyrics: The tape on the second side almost done
+lyrics: Something was pale at the edge of the bend
+lyrics: The front wheel went over it, then the back end
+lyrics: I slowed for a second, I looked in the glass
+lyrics: I told myself, coyote. I stepped on the gas
+lyrics: I washed off the fender at quarter to three
+lyrics: With my good white shirt, so that no one would see
 [section chorus]
 bars: 8
-lyrics: Rental car sunrise, orange on the glass
-lyrics: Rental car sunrise, watching it pass
-lyrics: Not my car, not my road, not my time or place
-lyrics: Rental car sunrise, on my face
+lyrics: I didn't stop
+lyrics: I should have, I know
+lyrics: I didn't stop
+lyrics: And it's still down below
 [section verse2]
-bars: 8
-lyrics: A gas station attendant gives a wave from the pump
-lyrics: A billboard says the next exit has a motel and a view
-lyrics: I turn the dial slowly, and the static starts to hum
-lyrics: And I'm on the open road with the sun and the moon
-[section solo]
 bars: 16
+lyrics: I read every paper, the back pages too
+lyrics: I watch the eleven o'clock all the way through
+lyrics: There's nobody missing, there's nobody dead
+lyrics: There's only the sound of it under my bed
+lyrics: My sister serves Sunday, she says I look thin
+lyrics: Her boy runs his truck on the cloth with a grin
+lyrics: He bumps it up over a spoon by my plate
+lyrics: And I'm sick in her sink, and I blame what I ate
+[section solo]
+bars: 8
 [section bridge]
-bars: 4
-lyrics: Return it by Monday, return it by noon
-lyrics: Nothing here is mine, but all of it is, soon
+bars: 8
+lyrics: I've driven that canyon for twenty-six nights
+lyrics: I can't find the bend, every bend looks right
+lyrics: If there were some flowers, a cross or a shoe
+lyrics: I'd get on my knees, I would know what to do
 [section outro]
-bars: 12
+bars: 8

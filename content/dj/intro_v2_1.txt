@@ -520,8 +520,9 @@ Carousel Horses at Closing Time. Take one more lap.
 
 @intro_s0100_02
 #: category=intro for_song=s0100_static_in_the_stairwell
-Seventh floor, a flickering bulb on every third step. Cold Harbor Switch, nineteen eighty-two.
-Static in the Stairwell. Nothing to see here, I just don't love stairs.
+Cold Harbor Switch, nineteen eighty-two, Guard Off.
+Piecework, a punch press, and a new coat for Irene.
+Please keep your fingers where you found them.
 
 @intro_s0101_02
 #: category=intro for_song=s0101_elevator_weather
@@ -535,8 +536,9 @@ Nobody Mows on Tuesday. I'm adopting that policy.
 
 @intro_s0103_02
 #: category=intro for_song=s0103_room_four_twelve
-Key warm from someone's hand, a red carpet, a neon sign at the window. Mirror Hotel, eighty-four.
-Room Four-Twelve. Lock your door. It's a habit now.
+Two windows across a courtyard, and both people know it.
+Mirror Hotel, eighty-four, Don't Draw the Blind.
+I shut my curtains first. Habit.
 
 @intro_s0104_02
 #: category=intro for_song=s0104_tape_loop_heart
@@ -1137,8 +1139,9 @@ Get the Hay In. Everybody lift.
 
 @intro_s0221_02
 #: category=intro for_song=s0221_punch_card_sunday
-A hole in the card, a hole in the day, and a machine that reads you. Cold Harbor Switch, nineteen eighty-four.
-Punch Card Sunday. Enjoy the bleeps.
+Cold Harbor Switch, nineteen eighty-four.
+Two Thousandths.
+His wife asks what he makes. I'd have asked too.
 
 @intro_s0222_02
 #: category=intro for_song=s0222_inventory_man
@@ -1366,8 +1369,9 @@ Little Sister's Wedding Day.
 
 @intro_s0266_02
 #: category=intro for_song=s0266_mom_before_me
-A shoebox in the closet, a miniskirt photo, a postcard from a sailor. Mirror Hotel, eighty-five.
-Mom Before Me. We all want to peek in that box.
+Mirror Hotel, nineteen eighty-five, Kiss the Double.
+People say I sound like a man on the radio.
+Nobody's paid me two hundred dollars.
 
 @intro_s0267_02
 #: category=intro for_song=s0267_same_birthday_different_sky
@@ -1593,8 +1597,9 @@ Gone to Cincinnati and Back. Home was fine the whole time.
 
 @intro_s0311_02
 #: category=intro for_song=s0311_eye_contact_at_the_coat_check
-Two coats handed over, one second of eye contact, and everything clever forgotten. Mirror Hotel, eighty-four.
-Eye Contact at the Coat Check.
+Mirror Hotel, eighty-four, Say I'm a Pilot.
+For the record, I have never flown anything.
+I wanted to be honest before the chorus.
 
 @intro_s0312_02
 #: category=intro for_song=s0312_reverse_the_polarity_of_us

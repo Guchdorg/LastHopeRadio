@@ -1,49 +1,59 @@
-# dance like a test pattern: batch N song
-# est 3:09
+# happy to be here: 2026-12-25 rewrite
 id: s0446_dance_like_a_test_pattern
-title: Dance Like a Test Pattern
+title: Happy to Be Here
 artist: a124_cold_harbor_switch
 year: 1983
 genre: new_wave
-mood: wry, upbeat
+mood: tense, wry
 energy: 4
-tod: night
+tod: day
 weather: any
 season: any
 phase: any
-themes: humor, night, freedom
+themes: work, humor, home
 vocal: group
 source: library
-bpm: 132
-style: angular early 80s new wave, jerky staccato guitar, pulsing synth bass, tight drum machine, cold keyboard stabs, deadpan male vocal, robotic dance feel
+bpm: 120
+style: sardonic 1983 industrial new wave, minor key, stomping sampled steel, sequenced bass, sour brass synth stabs, deadpan male voice, chanting group
 seed: 44638
 form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:56
 
 [section intro]
-bars: 4
+bars: 8
 [section verse]
-bars: 24
-lyrics: Stand in a row and don't move your head
-lyrics: the colors on the bars are all just red
-lyrics: a signal's coming in from a distant place
-lyrics: and I've got a stiff-legged, robot grace
+bars: 16
+lyrics: My picture's in the lobby in a frame of fake gold
+lyrics: Employee of the Month since I was thirty years old
+lyrics: I never took a sick day when I had the flu
+lyrics: I buried my mother on my lunch hour too
+lyrics: Mister Gaines docked a quarter for the time that I cried
+lyrics: He was right to do it, I was wasting his time
+lyrics: He calls me Eddie, and my name is Paul
+lyrics: It's an honor to think that he calls me at all
 [section chorus]
 bars: 8
-lyrics: Dance like a test pattern, hold still, hold still
-lyrics: dance like a test pattern, it's a thrill
-lyrics: the screen is fuzzy, but the beat is clean
-lyrics: dance like a test pattern, and don't be seen
+lyrics: Happy to be here
+lyrics: Happy to stay
+lyrics: Happy to be here
+lyrics: Take it out of my pay
 [section verse2]
-bars: 24
-lyrics: Check your antenna, adjust your tone
-lyrics: a hum in the wall, you're not alone
-lyrics: the DJ's in the booth with a wiggling hand
-lyrics: we're all of us frequencies in the band
-[section solo]
 bars: 16
+lyrics: At the Christmas party, in front of the floor
+lyrics: He had me bark for my bonus, and I barked a bit more
+lyrics: My wife saw me do it. Took the kids and the pans
+lyrics: She left me a note saying, "Marry the man"
+lyrics: So I set him a place at the table at night
+lyrics: I pour him a drink and I ask was it right
+lyrics: He doesn't say much and he never gets full
+lyrics: But it's only his picture, so I follow the rules
+[section solo]
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Eleven o'clock and the picture fades
-lyrics: but we dance on in the stripes and shades
+lyrics: Today he let me go with a handshake and a pen
+lyrics: A younger man is smiling where my picture had been
+lyrics: I came in this morning, I was early as before
+lyrics: I'm waiting on the sidewalk and I'm smiling at the door
 [section outro]
-bars: 4
+bars: 8

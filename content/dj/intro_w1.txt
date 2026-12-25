@@ -295,8 +295,9 @@ Don't mind me.
 
 @intro_s0103_w1_01
 #: category=intro for_song=s0103_room_four_twelve tod=night
-Mirror Hotel, Room Four-Twelve.
-Pretend you're in a movie. Check the hallway. Okay, it's empty. Good.
+Mirror Hotel, Don't Draw the Blind.
+Pretend you're in a movie. A grown-up one.
+I'll be over here, reading a seed catalog.
 
 @intro_s0104_w1_01
 #: category=intro for_song=s0104_tape_loop_heart

@@ -1,51 +1,59 @@
-# mom before me: est 2:56
+# kiss the double: 2026-12-25 rewrite
 id: s0266_mom_before_me
-title: Mom Before Me
+title: Kiss the Double
 artist: a127_mirror_hotel
 year: 1985
 genre: new_wave
-mood: wry, tender
+mood: tense, wry
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: family, memory
+themes: night, love, work
 vocal: group
-bpm: 120
-seed: 35346
 source: library
-style: sleek new wave, shimmering synths, driving bass, crisp drums, cool detached group vocals, mid-80s, glossy and curious
+bpm: 108
+style: glamorous 1985 dark synth pop, minor key, slinking sequenced bass, gated drums, glassy synth stabs, suave icy male croon, group echo
+seed: 35346
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:56
+# est 3:07
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: Found a shoebox in the closet with a photograph or two
-lyrics: My mother in a miniskirt, with a boy I never knew
-lyrics: She's laughing at the camera with her hair a total mess
-lyrics: She looks about as old as I am now, I guess
+bars: 16
+lyrics: I've got the jaw of a man on a billboard
+lyrics: I've got his eyebrow, I practiced his drawl
+lyrics: He's up in the hills with a wall and a bulldog
+lyrics: I'm the one you can book for a hall
+lyrics: Two hundred a night and I sign you his name
+lyrics: A car and a driver I borrow from a friend
+lyrics: A widow in Encino, a banker in Fresno
+lyrics: They close their eyes tight when it comes to the end
 [section chorus]
 bars: 8
-lyrics: Mom before me, Mom before me
-lyrics: Who was she, who was she
-lyrics: Before the diapers and the dishes and the early alarm
-lyrics: Mom before me, with an unfamiliar charm
+lyrics: Kiss the double
+lyrics: He'll never know
+lyrics: Kiss the double
+lyrics: Head to toe
 [section verse2]
-bars: 8
-lyrics: There's a ticket from a concert and a dried-up corsage
-lyrics: A postcard from a sailor that she hid behind the page
-lyrics: She never talks about it, and I never think to ask
-lyrics: But she had a whole life before us, and I'm asking at last
+bars: 16
+lyrics: Then came a redhead who sells real estate
+lyrics: She laughed at the drawl and she told me to quit
+lyrics: She said, "I don't care for the man on the billboard
+lyrics: I saw you out back, and his shoes didn't fit"
+lyrics: She asked for my name and I stood there, mouth open
+lyrics: Gary from Dayton, who sold on the phone
+lyrics: I hadn't said Gary in five or six summers
+lyrics: It sounded like somebody I'd never known
 [section solo]
-bars: 24
+bars: 8
 [section bridge]
 bars: 8
-lyrics: I show her the photograph and she blushes, then she grins
-lyrics: She says, "That was the summer, and that's where it begins"
-lyrics: And for the first time ever I can see her as she was
-lyrics: A girl with all the world ahead, just because
+lyrics: She waited a while with her hand on my collar
+lyrics: The clock by the bed said a quarter to two
+lyrics: I lifted one eyebrow, I lowered my voice
+lyrics: And she said, "Well, all right. If it's all you can do"
 [section outro]
-bars: 8
+bars: 4

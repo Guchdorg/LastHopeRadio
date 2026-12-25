@@ -1,50 +1,57 @@
-# punch card sunday: est 3:09
+# two thousandths: 2026-12-25 rewrite
 id: s0221_punch_card_sunday
-title: Punch Card Sunday
+title: Two Thousandths
 artist: a124_cold_harbor_switch
 year: 1984
 genre: new_wave
-mood: wry, tense
-energy: 4
-tod: day
+mood: tense, melancholy
+energy: 3
+tod: night
 weather: any
 season: any
 phase: any
-themes: work, humor
+themes: work, family, home
 vocal: group
-bpm: 132
-style: early 80s new wave, angular jittery guitar, pulsing synth bass, tight drum machine, cold analog keyboards, deadpan vocals, robotic precision
-seed: 18438
-form: intro verse chorus verse2 chorus solo bridge chorus solo chorus outro
 source: library
+bpm: 96
+style: cold 1984 industrial synth pop, minor key, slow pounding sampled anvil, deep sequenced bass, bleak pads, low flat male voice
+seed: 18438
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
+# est 3:20
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
-bars: 8
-lyrics: Hole in the card, hole in the day
-lyrics: the machine reads me and it sends me away
-lyrics: column twelve says I'm punctual, column nine says I'm slow
-lyrics: the computer in the basement has a lot to know
+bars: 16
+lyrics: Building Twenty has no sign
+lyrics: I show my badge, I stand in line
+lyrics: I turn a ring of polished brass
+lyrics: I hold it to the gauge and glass
+lyrics: Nobody says what it is for
+lyrics: There is a soldier on the door
+lyrics: And if it's off by half a hair
+lyrics: A man in a necktie takes my chair
 [section chorus]
 bars: 8
-lyrics: Punch card Sunday, nobody home
-lyrics: the building's humming and I'm alone
-lyrics: every pattern is a person, every person is a hole
-lyrics: punch card Sunday, on the roll
+lyrics: Two thousandths, true and clean
+lyrics: Don't ask what it goes between
+lyrics: Two thousandths, make it right
+lyrics: Wash your hands and say goodnight
 [section verse2]
-bars: 8
-lyrics: Somewhere there's a ledger with a number that is me
-lyrics: and a man who never meets me and a drawer with a key
-lyrics: I'm a sequence in a stack, I'm a fold in the stream
-lyrics: and the tape is turning slowly in a dream
-[section solo]
 bars: 16
+lyrics: It bought the house on Fulton Road
+lyrics: It bought the boat, it paid what's owed
+lyrics: My wife says, "Frank, what do you make?"
+lyrics: I say, "A living," and pass the cake
+lyrics: At ten o'clock they ran the news
+lyrics: A big parade, the long review
+lyrics: And on a truck, as long as our street
+lyrics: I saw my ring. It was seated neat
 [section bridge]
 bars: 8
-lyrics: I can hear the reel go round, I can hear the click
-lyrics: there's a rhythm in the system and it's thick
-lyrics: and I'd like to be a bent card, just for once
-lyrics: something the machine can't take at a glance
+lyrics: It wasn't ours. It was the other side
+lyrics: Some other Frank took the same kind of pride
+lyrics: I hope his hand shakes and he's sloppy and slow
+lyrics: I made mine perfect. It's all that I know
 [section outro]
-bars: 8
+bars: 4

@@ -1,50 +1,59 @@
-# night cleaners: est 2:58 (179s)
+# look up, darling: 2026-12-25 rewrite
 id: s0537_night_cleaners
-title: Night Cleaners
+title: Look Up, Darling
 artist: a127_mirror_hotel
 year: 1985
 genre: new_wave
-mood: melancholy, tender
-energy: 3
+mood: tense, wry
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, work, small_town
+themes: night, work
 vocal: group
 source: library
 bpm: 118
-style: sleek new wave, shimmering synths, driving bass, crisp drums, detached male vocal, cool and nocturnal, mid 80s
+style: predatory 1985 dance new wave, minor key, camera shutter percussion, throbbing sequencer bass, icy synth lead, sneering cool male vocal
 seed: 49939
 form: intro verse chorus verse2 chorus solo verse3 chorus outro
+# est 2:51
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: They come when we leave, with their buckets and their carts
-lyrics: They know all our secrets by the notes in our hearts
-lyrics: They empty out the wastebins of the day we've lived through
-lyrics: They polish all the surfaces, and they're gone by the dew
+bars: 16
+lyrics: I've been in the oleander since a quarter to nine
+lyrics: With a lens like your arm and a thermos of wine
+lyrics: My landlord wants eight hundred, my ex wants the rest
+lyrics: And you with your heartbreak are what I do best
+lyrics: Delia Marchetti, three pictures a year
+lyrics: Your husband has left you, the whole town can hear
+lyrics: You'll come to the door for a breath of the night
+lyrics: And I'll have you in focus and locked in my sight
 [section chorus]
 bars: 8
-lyrics: Night cleaners, night cleaners
-lyrics: Wiping off the day, wiping off the day
-lyrics: Night cleaners, night cleaners
-lyrics: They leave it shining, and they slip away
+lyrics: Look up, darling
+lyrics: Give me your eyes
+lyrics: Look up, darling
+lyrics: It pays when you cry
 [section verse2]
-bars: 8
-lyrics: Maria knows the boss's desk by the photographs and gum
-lyrics: Ray hums a song about a place that he's from
-lyrics: They never meet the people whose offices they keep
-lyrics: But they know them all by what they toss, and what they keep
+bars: 16
+lyrics: Then out on the porch in a man's flannel shirt
+lyrics: No paint and no lashes, just you and the hurt
+lyrics: You folded down small on the second stone stair
+lyrics: I had my finger right there, right there
+lyrics: I thought of my mother the week that Dad went
+lyrics: I thought about that, then I thought of the rent
+lyrics: The shutter was louder than I'd ever known
+lyrics: You lifted your face and it wasn't your own
 [section solo]
-bars: 28
+bars: 8
 [section verse3]
 bars: 8
-lyrics: At dawn the first commuter turns the key in the door
-lyrics: Everything is spotless and he doesn't know what for
-lyrics: And across the empty lot, a bus pulls out slow
-lyrics: With the ones who made the morning, and nobody will know
+lyrics: You turned to the left, where the porch light was good
+lyrics: You tipped up your chin like a professional would
+lyrics: You held till I got it, you let the tear fall
+lyrics: Then asked, "Did you catch it? I can't do them all"
 [section outro]
 bars: 4

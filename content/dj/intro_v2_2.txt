@@ -80,14 +80,14 @@ Needle's getting nervous. I can tell.
 @intro_s0356_02
 #: category=intro for_song=s0356_time_zone_line
 Cold Harbor Switch, from nineteen eighty-three.
-Two clocks on the wall of a gas station on the border.
-Time Zone Line. My dad left the room, but you stay.
+Turn When I Turn.
+Dad left the room for this. I think he'd been in one.
 
 @intro_s0357_02
 #: category=intro for_song=s0357_rental_car_sunrise
-Seat adjusted twice, mirror set just so.
-Mirror Hotel, Rental Car Sunrise, nineteen eighty-five.
-Pretend you're in a movie for three minutes. I do it every day.
+Mirror Hotel, I Didn't Stop, nineteen eighty-five.
+A canyon road, late, and a thump under the wheel.
+Drive carefully. I mean it.
 
 @intro_s0358_02
 #: category=intro for_song=s0358_layover
@@ -349,9 +349,9 @@ Imagine them on my front porch. They sound like they are.
 
 @intro_s0401_02
 #: category=intro for_song=s0401_migration_grid
-Ten thousand wings across the county line, and the radar sees them all.
-Mirror Hotel, nineteen eighty-four, Migration Grid.
-Little chirps in the dark. I wish I could hear them from here.
+Mirror Hotel, nineteen eighty-four, Paid by the Mile.
+She folds her fifties into little squares.
+I've been folding can labels. It isn't the same.
 
 @intro_s0402_02
 #: category=intro for_song=s0402_pollen_count
@@ -619,9 +619,9 @@ Hickory Bend String Band, nineteen eighty-eight. Fiddle Contest at Rough River.
 
 @intro_s0446_02
 #: category=intro for_song=s0446_dance_like_a_test_pattern
-Stand in a row, don't move your head, check your antenna and adjust your tone.
 Nineteen eighty-three, Cold Harbor Switch.
-My dad left the room for this one. He was wrong to.
+Happy to Be Here.
+If you had a boss like Mister Gaines, you may skip ahead.
 
 @intro_s0447_02
 #: category=intro for_song=s0447_bowling_shoes_in_orbit
@@ -895,9 +895,9 @@ I snuck into their shows. I never had a number.
 
 @intro_s0492_02
 #: category=intro for_song=s0492_spare_parts_heart
-A cable, a socket, a spark across the gap, and a motor starts to turn.
-Mirror Hotel, nineteen eighty-five, Spare Parts Heart.
-Not a bad description of this whole station.
+Mirror Hotel, nineteen eighty-five.
+You've Got the Wrong Man.
+He says it so often I started to wonder.
 
 @intro_s0493_02
 #: category=intro for_song=s0493_broke_but_elegant
@@ -1160,15 +1160,15 @@ The window stays shut. Don't ask me why.
 
 @intro_s0536_02
 #: category=intro for_song=s0536_sleep_study
-Wires on the forehead, wires on the chest, and they ask him to relax.
-Cold Harbor Switch, nineteen eighty-three, Sleep Study.
-Humming in the cold, bright room. I'd fail too.
+Cold Harbor Switch, nineteen eighty-three, Leave It Running.
+They get twelve minutes.
+This song is shorter than that. I feel bad about it.
 
 @intro_s0537_02
 #: category=intro for_song=s0537_night_cleaners
-Maria knows the boss's desk by the photographs and gum.
-Ray hums a song about a plane.
-Mirror Hotel, nineteen eighty-five, Night Cleaners. Thank the night staff when you can.
+A man with a long lens waits in the oleander.
+Mirror Hotel, nineteen eighty-five, Look Up, Darling.
+Close your blinds if you're famous.
 
 @intro_s0538_02
 #: category=intro for_song=s0538_the_last_set_of_the_night
@@ -2020,9 +2020,9 @@ Quiet band, quiet river, no words.
 
 @intro_s0679_02
 #: category=intro for_song=s0679_time_clock_heart
-Seven fifty-nine, running through the door, card in the slot.
-Cold Harbor Switch, nineteen eighty-three, Time Clock Heart.
-My dad left the room for this band. His loss.
+Cold Harbor Switch, nineteen eighty-three.
+It Has My Hands.
+My dad left the room for this band. Then he came back.
 
 @intro_s0680_02
 #: category=intro for_song=s0680_radiator_static

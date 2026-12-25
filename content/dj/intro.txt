@@ -254,8 +254,8 @@ Last Hope Radio never closes.
 @intro_s0100_01
 #: category=intro for_song=s0100_static_in_the_stairwell
 Cold Harbor Switch made my father walk out of the room.
-Static in the Stairwell.
-Dad, you missed out.
+This one is Guard Off.
+He worked a press. I think that's why.
 
 @intro_s0101_01
 #: category=intro for_song=s0101_elevator_weather
@@ -665,8 +665,8 @@ Last Hope Radio, still here, still talking.
 
 @intro_s0221_01
 #: category=intro for_song=s0221_punch_card_sunday
-Alone in a humming building on a Sunday. I know that one.
-Cold Harbor Switch, with Punch Card Sunday.
+A man makes a brass ring all day and isn't told why.
+Cold Harbor Switch, with Two Thousandths.
 
 @intro_s0223_01
 #: category=intro for_song=s0223_coat_check_confessions
@@ -763,8 +763,8 @@ Last Hope Radio, one hundred point four.
 
 @intro_s0266_01
 #: category=intro for_song=s0266_mom_before_me
-Who was your mother before she was your mother?
-Mirror Hotel, with Mom Before Me.
+He looks just like a movie star, and he rents by the night.
+Mirror Hotel, with Kiss the Double.
 
 @intro_s0268_01
 #: category=intro for_song=s0268_borrowed_lullaby
@@ -861,8 +861,8 @@ That's love.
 
 @intro_s0311_01
 #: category=intro for_song=s0311_eye_contact_at_the_coat_check
-Eye contact at the coat check. I've been there.
-Mirror Hotel, with Eye Contact at the Coat Check.
+A man borrows a blazer and a whole career.
+Mirror Hotel, with Say I'm a Pilot.
 
 @intro_s0313_01
 #: category=intro for_song=s0313_dont_close_the_piano_yet days=3-
@@ -957,9 +957,9 @@ Jubal Frye, with Long Way from the River.
 
 @intro_s0356_01
 #: category=intro for_song=s0356_time_zone_line
-One side of the time zone line is later than the other.
-Cold Harbor Switch, with Time Zone Line.
-Nerds like me get excited about this.
+Two men, two keys, and a room under a field.
+Cold Harbor Switch, with Turn When I Turn.
+I don't sleep great after this one.
 
 @intro_s0358_01
 #: category=intro for_song=s0358_layover
@@ -1057,9 +1057,9 @@ That's the Crawdad Hole Shuffle, from Tin Roof Shuffle.
 
 @intro_s0401_01
 #: category=intro for_song=s0401_migration_grid days=3-
-Where do the birds go? They know.
-Migration Grid, from Mirror Hotel.
-Last Hope Radio, still here, still talking.
+A driver, a rich lady, and no sleep for either one.
+Paid by the Mile, from Mirror Hotel.
+Last Hope Radio, still up, no charge.
 
 @intro_s0403_01
 #: category=intro for_song=s0403_october_smoke
@@ -1158,9 +1158,9 @@ Tin Roof Shuffle, with Parking Ticket Boogie.
 
 @intro_s0446_01
 #: category=intro for_song=s0446_dance_like_a_test_pattern
-Dance like a test pattern. Hold still, hold still.
-Cold Harbor Switch, with Dance Like a Test Pattern.
-I know test patterns well.
+Cold Harbor Switch, with Happy to Be Here.
+He's been Employee of the Month for a very long time.
+It hasn't helped.
 
 @intro_s0448_01
 #: category=intro for_song=s0448_cat_on_the_keys
@@ -1358,9 +1358,9 @@ Haint on the Levee, by Tin Roof Shuffle.
 
 @intro_s0536_01
 #: category=intro for_song=s0536_sleep_study
-Everybody's watching while he tries to be unconscious.
-Cold Harbor Switch, with Sleep Study.
-I'd fail that test too.
+A married couple on opposite shifts, in a parked car.
+Cold Harbor Switch, with Leave It Running.
+I'll just look at my shoes.
 
 @intro_s0538_01
 #: category=intro for_song=s0538_the_last_set_of_the_night

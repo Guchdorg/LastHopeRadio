@@ -210,17 +210,16 @@ It's my favorite kind of building.
 
 @intro_s0897_01
 #: category=intro for_song=s0897_signal_tower_romance
-Cold Harbor Switch, with Signal Tower Romance.
-Cold synths, warm hearts, and a man in a railroad tower.
-I'm not sure who wins.
+Cold Harbor Switch, with Time Me.
+A man on the line, and a woman with a stopwatch.
+I'm not timing anything. I'm just sitting here.
 
 @intro_s0898_01
 #: category=intro for_song=s0898_barometer_falling
 Mirror Hotel.
-Barometer Falling.
-I own a barometer.
-It mostly just says change.
-Which, fair.
+You Know This Face.
+I've been looking at the sleeve for a while.
+I don't, actually. Sorry, fellas.
 
 @intro_s0899_01
 #: category=intro for_song=s0899_fox_in_the_henhouse_breakdown

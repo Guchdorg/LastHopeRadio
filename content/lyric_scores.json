@@ -1739,21 +1739,25 @@
   "fix": "Tie 'the last one's just begun' to a specific couple or child climbing on for the final ride."
  },
  "s0100_static_in_the_stairwell": {
-  "total": 3.3,
+  "total": 4.15,
+  "best": "\"The left one still works,\" is the thing that I said",
+  "worst": "It slows me a second, and I'm paid by the haul",
+  "note": "Piecework greed, the rate cut and the lost hand make a tight story with teeth and a shoutable chorus.",
+  "fix": "Change 'paid by the haul' to a piece-rate phrase that matches the brackets.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.5,
+   "artist": 4.0,
+   "idea": 4.5,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "looking at me like I'm late",
-  "worst": "and walk right up the hill",
-  "note": "Good nervy apartment-house unease with a clipped hook, but the bridge and several rhyme words wander off the stairwell.",
-  "fix": "Keep the bridge indoors and end it on a sharper, stranger choice than walking up a hill."
+  "ratings": [
+   4.2,
+   4.1
+  ]
  },
  "s0101_elevator_weather": {
   "total": 4.0,
@@ -1790,21 +1794,25 @@
   "fix": "Let the last verse show Hale or someone breaking the rule and what the street does about it."
  },
  "s0103_room_four_twelve": {
-  "total": 3.5,
+  "total": 4.05,
+  "best": "A man I don't know pulled his chair up to stay",
+  "worst": "All day taking down, and at night she won't stop",
+  "note": "A sleek, adult window story with a clean rule of consent and a bridge that hands the watcher his own medicine; the chorus is good but quiet.",
+  "fix": "Rework the typist couplet so 'taking down' reads at once as shorthand.",
   "scores": {
-   "title": 3,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "The key is warm from someone's hand",
-  "worst": "and the street is dark and chill",
-  "note": "Cinematic hotel-room stills and a detached voice work, but it stays atmosphere and the chorus says little beyond the room number and the hour.",
-  "fix": "Let the message in the bridge contain one specific, unsettling phrase."
+  "ratings": [
+   4.1,
+   4.0
+  ]
  },
  "s0104_tape_loop_heart": {
   "total": 3.2,
@@ -3706,21 +3714,25 @@
   "fix": "Replace 'it's a gift' with a line that keeps the clock running, such as something about thunder on the ridge."
  },
  "s0221_punch_card_sunday": {
-  "total": 3.7,
+  "total": 4.15,
+  "best": "Some other Frank took the same kind of pride",
+  "worst": "A big parade, the long review",
+  "note": "The machinist finding his perfect ring on the enemy's missile is a strong turn delivered in hard, short lines.",
+  "fix": "Make the parade line as concrete as the truck that follows it.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 3,
-   "artist": 4,
-   "idea": 4,
-   "detail": 3,
-   "craft": 3,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.5,
+   "artist": 4.0,
+   "idea": 4.5,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "every pattern is a person, every person is a hole",
-  "worst": "there's a rhythm in the system and it's thick",
-  "note": "The man-as-punched-card conceit is properly cold and odd, though the bridge goes slack.",
-  "fix": "Rewrite 'and it's thick' and make the bent-card wish the turn, showing what the machine does when it jams."
+  "ratings": [
+   4.2,
+   4.1
+  ]
  },
  "s0222_inventory_man": {
   "total": 4.05,
@@ -4469,21 +4481,25 @@
   "fix": "Fix the chorus's last line so it addresses one person, and end verse three on a concrete gesture."
  },
  "s0266_mom_before_me": {
-  "total": 3.4,
+  "total": 3.65,
+  "best": "It sounded like somebody I'd never known",
+  "worst": "(rewritten since)",
+  "note": "The lookalike escort who has lost his own name is a clever idea, but it plays as a cabaret narrative more than an icy synth hook.",
+  "fix": "Clip the chorus to a shorter chant built on 'Kiss the double'.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 3.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 3.5,
+   "hook": 3.5
   },
-  "best": "My mother in a miniskirt, with a boy I never knew",
-  "worst": "Mom before me, with an unfamiliar charm",
-  "note": "A nice discovered-shoebox story, but it is warm and literal where new wave wants cool distance and a sharper angle.",
-  "fix": "Make the hook stranger and clipped, and end on the photograph without the mother explaining."
+  "ratings": [
+   3.5,
+   3.8
+  ]
  },
  "s0267_same_birthday_different_sky": {
   "total": 3.3,
@@ -5212,21 +5228,25 @@
   "fix": "Tighten the chorus lines and cut 'nothing to do'."
  },
  "s0311_eye_contact_at_the_coat_check": {
-  "total": 3.1,
+  "total": 4.05,
+  "best": "\"It's the brown one you parked for me Tuesday, Captain",
+  "worst": "I show you a landing right there on the rug",
+  "note": "A valet's pilot fantasy with an excellent reveal that she knew all along, playing more witty than uneasy.",
+  "fix": "Avoid repeating 'rug' as its own rhyme in the second verse.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 2,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.5,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "I nodded and I smiled like a man with a clue",
-  "worst": "Eye contact, what the heck",
-  "note": "A neat new wave setup that is too bashful and cute to be cool, with a chorus that gives up on its last rhyme.",
-  "fix": "Swap 'what the heck' for a colder, odder image from the cloakroom, such as hangers or ticket stubs."
+  "ratings": [
+   4.2,
+   3.9
+  ]
  },
  "s0312_reverse_the_polarity_of_us": {
   "total": 3.8,
@@ -5963,38 +5983,46 @@
   "fix": "Say what happens if he misses midnight and pay it off in the last verse."
  },
  "s0356_time_zone_line": {
-  "total": 4.0,
+  "total": 4.35,
+  "best": "And now when I look, I keep looking at him",
+  "worst": "His hand on the key, and it wouldn't go through",
+  "note": "A tense silo story in which one snapshot breaks the training, with a cold, memorable command for a chorus.",
+  "fix": "Fix the bridge's 'through / through' rhyme.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 4,
-   "hook": 4
+   "title": 4.0,
+   "genre": 5.0,
+   "era": 4.5,
+   "artist": 4.0,
+   "idea": 4.5,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "One says half past nine and one says half past ten",
-  "worst": "Clock on the dashboard says I'm out of time",
-  "note": "A neat, odd new wave premise with a deadpan clerk, clipped chorus and ticking bridge.",
-  "fix": "Push the absurdity further in a last verse, such as living one hour twice."
+  "ratings": [
+   4.4,
+   4.3
+  ]
  },
  "s0357_rental_car_sunrise": {
-  "total": 3.3,
+  "total": 3.65,
+  "best": "With my good white shirt, so that no one would see",
+  "worst": "(rewritten since)",
+  "note": "A well-told hit-and-run guilt story with a fine bridge, but the title is only a confession and the chorus deflates on a mild last line.",
+  "fix": "Replace 'So now I drive slow' with a line that has more dread in it, and title the song from it.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 3.5,
+   "genre": 3.5,
+   "era": 4.5,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 3.5,
+   "hook": 3.0
   },
-  "best": "Not my car, not my road, not my time or place",
-  "worst": "And I'm on the open road with the sun and the moon",
-  "note": "The borrowed-life idea is cool and apt, but the verses drift into stock open-road warmth that loses the detachment.",
-  "fix": "Keep every verse on rented objects, like the last driver's station presets or a stranger's receipt."
+  "ratings": [
+   3.5,
+   3.8
+  ]
  },
  "s0358_layover": {
   "total": 3.5,
@@ -6706,21 +6734,25 @@
   "fix": "Shorten the lines and give the chorus a plain shout in place of 'shadows throng'."
  },
  "s0401_migration_grid": {
-  "total": 3.6,
+  "total": 3.45,
+  "best": "I said, \"That's the meter,\" she said, \"Drive on, Ford\"",
+  "worst": "(rewritten since)",
+  "note": "A nicely observed driver and fading star, but the situation drifts to sleep without much edge and the chorus is slight.",
+  "fix": "Let the bridge cost the driver something, such as the wife, rather than simply ending the ride.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 3.0,
+   "genre": 3.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 3.5,
+   "detail": 4.5,
+   "craft": 3.5,
+   "hook": 3.0
   },
-  "best": "it's the loveliest machine that I have ever seen",
-  "worst": "they know where they're going, they know what they did",
-  "note": "Radar and night flight calls give it a fine cool new-wave angle, though the chorus and bridge go soft.",
-  "fix": "Replace 'they know what they did' with a clipped technical image."
+  "ratings": [
+   3.5,
+   3.4
+  ]
  },
  "s0402_pollen_count": {
   "total": 4.0,
@@ -7464,21 +7496,25 @@
   "fix": "Tighten the third verse into short lines and have Hargis hand her something particular, such as his old bow."
  },
  "s0446_dance_like_a_test_pattern": {
-  "total": 4.0,
+  "total": 3.75,
+  "best": "I buried my mother on my lunch hour too",
+  "worst": "(rewritten since)",
+  "note": "The company-man satire has teeth and a great sour chorus, but it stacks similar jokes before the ending moves it.",
+  "fix": "Cut 'and fast' and give the chairs line a consequence instead of another thank-you.",
   "scores": {
-   "title": 5,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 3.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 3.5,
+   "detail": 3.5,
+   "craft": 3.0,
+   "hook": 4.0
   },
-  "best": "Eleven o'clock and the picture fades",
-  "worst": "the colors on the bars are all just red",
-  "note": "A sharp new wave conceit with cold broadcast imagery and a clipped chant, only loosely developed.",
-  "fix": "Fix the all-red bars line and let the sign-off bridge push further, with the dancers going to static."
+  "ratings": [
+   3.8,
+   3.7
+  ]
  },
  "s0447_bowling_shoes_in_orbit": {
   "total": 3.1,
@@ -8232,21 +8268,25 @@
   "fix": "Replace 'it's true' and 'it's not for you' with sharper deadpan lines."
  },
  "s0492_spare_parts_heart": {
-  "total": 3.7,
+  "total": 3.75,
+  "best": "And Paul told her yes, and then Leonard cried",
+  "worst": "(rewritten since)",
+  "note": "A tense double-identity story with a superb last bridge line, though the chorus is plain denial.",
+  "fix": "Sharpen the chorus with an image from Paul's invented life in place of the chair.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 4
+   "title": 3.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.5,
+   "detail": 4.0,
+   "craft": 3.5,
+   "hook": 3.0
   },
-  "best": "I was taken apart on a Tuesday night",
-  "worst": "Every broken piece plays a part",
-  "note": "A consistent machine-heart conceit with a catchy chorus, but it resolves into a greeting-card moral.",
-  "fix": "Keep the cool distance by leaving one part missing at the end."
+  "ratings": [
+   3.7,
+   3.8
+  ]
  },
  "s0493_broke_but_elegant": {
   "total": 3.6,
@@ -8971,37 +9011,45 @@
  },
  "s0536_sleep_study": {
   "total": 4.0,
+  "best": "I lie down in the hollow where you've left your hair",
+  "worst": "Eleven, I'd give them the job that I've got",
+  "note": "A shift-change tryst with vivid, grown-up particulars and a bridge that explains exactly why they cannot have more.",
+  "fix": "Make the 'Eleven' line land as cleanly as the count that leads into it.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 4,
-   "hook": 4
+   "title": 4.0,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "I say, That's the nicest thing a man has told me tonight",
-  "worst": "Counting every breath, and he's counting every pass",
-  "note": "A properly odd new wave premise, clipped and funny, with a chorus that lands its joke about trying to be unconscious.",
-  "fix": "Swap 'counting every pass' for a concrete lab image such as the needle scratching paper."
+  "ratings": [
+   4.1,
+   3.9
+  ]
  },
  "s0537_night_cleaners": {
-  "total": 3.4,
+  "total": 4.0,
+  "best": "Then asked, \"Did you catch it? I can't do them all\"",
+  "worst": "And I'll have you in focus and locked in my sight",
+  "note": "A nasty, sharp paparazzo song with a real twist when the victim proves to be performing.",
+  "fix": "Cut the stock 'locked in my sight' line for something a photographer would say.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Maria knows the boss's desk by the photographs and gum",
-  "worst": "They know all our secrets by the notes in our hearts",
-  "note": "A humane, well-observed idea that reads more like a folk tribute than a cool new wave record.",
-  "fix": "Cut the warmth for detachment: let the singer find his own desk rearranged and not know by whom."
+  "ratings": [
+   4.0,
+   4.0
+  ]
  },
  "s0538_the_last_set_of_the_night": {
   "total": 3.3,
@@ -11183,21 +11231,25 @@
   ]
  },
  "s0679_time_clock_heart": {
-  "total": 3.9,
+  "total": 4.1,
+  "best": "It taps twice for Joey and knows nothing at all",
+  "worst": "A camera was turning, it took down my years",
+  "note": "The machine that inherits his limp and his private tribute is a strong, cold idea that the bridge turns beautifully.",
+  "fix": "Fix the years/years rhyme in the first verse, which sounds like a mistake.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 4,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.5,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.5,
+   "detail": 4.0,
+   "craft": 3.0,
+   "hook": 4.0
   },
-  "best": "I want a Sunday where nobody keeps the time",
-  "worst": "Foreman with a clipboard looking up",
-  "note": "A tight, jittery concept with a ticking hook that fits the band, only the heart half of the title is barely explored.",
-  "fix": "Let a verse show the singer's feelings being punched in and out like the card."
+  "ratings": [
+   3.9,
+   4.3
+  ]
  },
  "s0680_radiator_static": {
   "total": 4.15,
@@ -14941,42 +14993,46 @@
   "fix": "Make this the last harvest before the elevator closes so the last light means something."
  },
  "s0897_signal_tower_romance": {
-  "total": 3.25,
+  "total": 3.95,
+  "best": "And she set the watch going, face up on the floor",
+  "worst": "She said, \"You're the slowest that I've ever been in\"",
+  "note": "Surveillance turning into desire on a factory floor is a fine, odd idea with a chantable hook, though a couple of lines are forced for rhyme.",
+  "fix": "Rewrite the 'slowest that I've ever been in' line so it sounds like something a time-study woman would say.",
   "scores": {
-   "title": 3.5,
-   "genre": 3.5,
-   "era": 3.5,
-   "artist": 3.5,
-   "idea": 3.0,
-   "detail": 2.5,
-   "craft": 3.5,
-   "hook": 3.0
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.5,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 3.0,
+   "hook": 4.0
   },
-  "best": "Red light, green light",
-  "worst": "Keep the engine's spark",
-  "note": "The clipped signal-light phrasing suits the band, but the romance never becomes a situation and the lines are interchangeable.",
-  "fix": "Make the second verse an exchange of blinked signals between the operator and the passing driver.",
   "ratings": [
-   2.9,
-   3.6
+   4.0,
+   3.9
   ]
  },
  "s0898_barometer_falling": {
-  "total": 3.6,
+  "total": 3.7,
+  "best": "I say all his lines, and he beats me each time",
+  "worst": "(rewritten since)",
+  "note": "A vivid washed-up TV actor portrait, closer to a wry barroom story song than to new wave, with a chorus that barely lands.",
+  "fix": "Give the chorus a second line with more bite than 'It's been yours a long time'.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 4,
-   "hook": 4
+   "title": 3.5,
+   "genre": 3.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 3.5,
+   "hook": 3.5
   },
-  "best": "Needle's dropping on the wall",
-  "worst": "We'll wait for it there",
-  "note": "A neat storm-as-dread conceit with a catchy falling chorus, warmer and plainer than a detached new wave record would usually be.",
-  "fix": "Give the second verse one odd, cold image of what the radio voice is actually telling them."
+  "ratings": [
+   3.6,
+   3.8
+  ]
  },
  "s0899_fox_in_the_henhouse_breakdown": {
   "total": 3.3,

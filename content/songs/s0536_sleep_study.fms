@@ -1,48 +1,55 @@
-# sleep study: est 2:54 (175s)
+# leave it running: 2026-12-25 rewrite
 id: s0536_sleep_study
-title: Sleep Study
+title: Leave It Running
 artist: a124_cold_harbor_switch
 year: 1983
 genre: new_wave
-mood: wry, tense
-energy: 4
-tod: night
+mood: tense, melancholy
+energy: 3
+tod: night, morning
 weather: any
 season: any
 phase: any
-themes: night, humor, work
+themes: love, work
 vocal: group
 source: library
-bpm: 132
-style: angular new wave, jittery staccato guitar, synth stabs, tight drums, deadpan male vocal, nervous and clipped, early 80s
+bpm: 92
+style: brooding 1983 synth post-punk, minor key, slow sequenced bass, distant sampled hammers, chorused guitar, low intimate male voice, hushed group refrain
 seed: 49938
 form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:08
 
 [section intro]
 bars: 4
 [section verse]
 bars: 8
-lyrics: Wires on my forehead, wires on my chest
-lyrics: They tell me to relax, and to do my very best
-lyrics: A man in a white coat is watching from the glass
-lyrics: Counting every breath, and he's counting every pass
+lyrics: I'm coming off the furnace, you're going on the line
+lyrics: We've got twelve minutes by the gatehouse sign
+lyrics: You pull up by the slag yard where the lamp is broke
+lyrics: You smell of bath soap and I smell of smoke
 [section chorus]
 bars: 8
-lyrics: Sleep study, sleep study
-lyrics: Everybody's watching while I try to be unconscious
-lyrics: Sleep study, sleep study
-lyrics: Fall asleep on schedule, that's the only thing they want
+lyrics: Leave it running, leave it warm
+lyrics: Twelve minutes till you're in uniform
+lyrics: Leave it running, lock the door
+lyrics: That's what they give us, and I want more
 [section verse2]
-bars: 8
-lyrics: Eleven-forty-five and the room is cold and bright
-lyrics: I am thinking about sleeping and I'm wide awake all night
-lyrics: Doctor says my brain waves are interesting, he sighs
-lyrics: I say, That's the nicest thing a man has told me tonight
+bars: 16
+lyrics: There's a mortgage on the mattress that we never share
+lyrics: I lie down in the hollow where you've left your hair
+lyrics: I talk to you in magnets on the kitchen wall
+lyrics: You write, "We're out of coffee," and I read it all
+lyrics: Your blouse is coming open and the windows cloud
+lyrics: You're watching the dashboard and you count out loud
+lyrics: Nine and you're laughing, ten and you're not
+lyrics: Eleven, I'd give them the job that I've got
 [section solo]
-bars: 44
+bars: 8
 [section bridge]
-bars: 4
-lyrics: Beep, beep, beep, beep
-lyrics: Breathe, breathe, breathe, breathe
+bars: 8
+lyrics: They offered me days for a dollar less
+lyrics: I added your paycheck, I added the rest
+lyrics: We can't afford to sleep in the same bed
+lyrics: I signed up for nights, and I kissed you instead
 [section outro]
 bars: 4

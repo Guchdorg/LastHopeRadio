@@ -204,8 +204,9 @@ A truckload of coal, a hundred miles to go. And a banjo that's trying to beat th
 
 @intro_s0357_01
 #: category=intro for_song=s0357_rental_car_sunrise
-Mirror Hotel, Rental Car Sunrise.
-The seat is adjusted twice and the mirror set just so. Everybody drives a new car like it might yell at them.
+Mirror Hotel, I Didn't Stop.
+He keeps going back to look for the bend.
+I don't have a joke for this one.
 
 @intro_s0359_01
 #: category=intro for_song=s0359_scenic_route
@@ -612,8 +613,9 @@ Ray's been out of work all year and the town passes the hat. That's the kind of 
 
 @intro_s0492_01
 #: category=intro for_song=s0492_spare_parts_heart
-Spare Parts Heart is the Mirror Hotel.
-Every wire loose, every gear out of place, and he's putting himself back together. I know that feeling. I use duct tape.
+You've Got the Wrong Man is by Mirror Hotel.
+A car salesman named Paul gets called Leonard.
+I'd have just sold her the sedan.
 
 @intro_s0494_01
 #: category=intro for_song=s0494_convalescent_swing
@@ -750,8 +752,9 @@ A track that's been dead since nineteen sixty, and every foggy midnight you can 
 
 @intro_s0537_01
 #: category=intro for_song=s0537_night_cleaners
-Night Cleaners, by Mirror Hotel.
-They come when we leave, with buckets and carts, and they know our secrets. I've got a lot of respect for the night staff.
+Look Up, Darling, by Mirror Hotel.
+He needs the rent, and she's had a bad week.
+One of them is very good at this.
 
 @intro_s0539_01
 #: category=intro for_song=s0539_the_blue_hour

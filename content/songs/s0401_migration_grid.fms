@@ -1,53 +1,59 @@
-# migration grid: est 2:57
+# paid by the mile: 2026-12-25 rewrite
 id: s0401_migration_grid
-title: Migration Grid
+title: Paid by the Mile
 artist: a127_mirror_hotel
 year: 1984
 genre: new_wave
-mood: tense, hopeful
-energy: 4
+mood: tense, melancholy
+energy: 3
 tod: night
-weather: clear
-season: fall
+weather: any
+season: any
 phase: any
-themes: nature, night, freedom
+themes: road, night, work
 vocal: m
 source: library
-bpm: 130
-style: sleek new wave, shimmering synths, driving bass, crisp drums, detached male vocal, 1984, cold sequencer pulse, precise and nocturnal, danceable
+bpm: 96
+style: gliding 1984 synth new wave, minor key, steady motorik sequenced bass, dry drum machine, dark string synths, low smooth detached male vocal
 seed: 40132
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:20
 
 [section intro]
 bars: 8
 [section verse]
-bars: 12
-lyrics: Radar shows a haze across the county line
-lyrics: ten thousand wings in formation, in the dark
-lyrics: warblers, thrushes, tanagers, a river in the sky
-lyrics: they're flying by the magnet in the earth and by the stars
-lyrics: On the roof with headphones and a map of where they've been
-lyrics: counting little voices in the static in between
+bars: 16
+lyrics: Mrs. Ostrander comes down in her furs
+lyrics: The long gray sedan and the hours are hers
+lyrics: She has three pictures and two former men
+lyrics: She hasn't slept since I don't know when
+lyrics: "Pico," she says, "and then down to the pier
+lyrics: Don't tell me the time and don't ask why we're here"
+lyrics: She pays me in fifties she folds into squares
+lyrics: And talks to the window as if no one's there
 [section chorus]
 bars: 8
-lyrics: Migration grid, migration grid
-lyrics: they know where they're going, they know what they did
-lyrics: signal in the sky, signal in the blood
-lyrics: migration grid, all the way home
-[section verse2 < verse]
-lyrics: Tonight the sky is crowded with a quiet kind of noise
-lyrics: little chirps in the darkness, a hundred thousand voices
-lyrics: they don't need a passport or a license or a plan
-lyrics: they just need a southward breeze and a coordinated stand
-lyrics: I put a thermos on the rail and I watch the screen go green
-lyrics: it's the loveliest machine that I have ever seen
-[section solo]
+lyrics: Paid by the mile
+lyrics: Round till it's light
+lyrics: Paid by the mile
+lyrics: She's buying the night
+[section verse2]
 bars: 16
+lyrics: By June I had given up sleeping by day
+lyrics: My wife pulled the curtains, I lay where I lay
+lyrics: I'd shine up the chrome about seven or so
+lyrics: And wait by the phone for the lady to go
+lyrics: She poured me a brandy out under the palms
+lyrics: She read me her notices, showed me her arms
+lyrics: She said, "You're the only man I never bored"
+lyrics: I said, "That's the meter," she said, "Drive on, Ford"
+[section solo]
+bars: 8
 [section bridge]
 bars: 8
-lyrics: By morning they'll be gone, past the river and the pines
-lyrics: and the sky will be empty, and my heart will be fine
-lyrics: but tonight they're passing through me like a thread
-lyrics: I'm stitched into the pattern, and I'm glad that I'm here
+lyrics: Then Sunday near Malibu, quarter to five
+lyrics: The old girl was sleeping, I hurried my drive
+lyrics: The curtains my wife used to draw were all gone
+lyrics: Her key on the sill and the porch light still on
 [section outro]
 bars: 8

@@ -1,44 +1,57 @@
-# barometer falling: batch Y
+# you know this face: 2026-12-25 rewrite
 id: s0898_barometer_falling
-title: Barometer Falling
+title: You Know This Face
 artist: a127_mirror_hotel
 year: 1985
 genre: new_wave
-mood: tense
-energy: 3
-tod: day
-weather: storm
+mood: melancholy, wry
+energy: 2
+tod: night
+weather: any
 season: any
 phase: any
-themes: rain, nature
+themes: memory, night, loss
 vocal: group
-bpm: 116
-style: sleek new wave, shimmering synths, driving bass, crisp drums, detached male vocal, mid-1980s new wave, shimmering synths, chorused guitar, steady drums, cool male vocal
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:02
 source: library
+bpm: 76
+style: bleak 1985 synth ballad, minor key, sparse slow drum machine, fretless bass, lonely synth piano, weary deep male vocal, late night decadence
 seed: 82322
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:57
 
 [section intro]
 bars: 4
 [section verse]
 bars: 8
-lyrics: Needle's dropping on the wall
-lyrics: Birds are flying low
-lyrics: Clouds are gathering at the edge
-lyrics: Of everything I know
+lyrics: The stool by the register, Tuesday at two
+lyrics: I'm buying a round for a young navy crew
+lyrics: I turn to the light so they get the left side
+lyrics: I give them the grin that was once nationwide
+lyrics: I did ninety episodes, I had a white car
+lyrics: I had a real trailer, my name on a star
+lyrics: The bartender's heard it, he's wiping a glass
+lyrics: He lets me go on while the twenties go past
 [section chorus]
 bars: 8
-lyrics: Barometer falling, falling
-lyrics: Something's coming, calling
-lyrics: Barometer falling, falling
-lyrics: Hold me while it's falling
-[section verse2 < verse]
-lyrics: Window shutters, window latch
-lyrics: Radio says take care
-lyrics: Leave the lights on in the hall
-lyrics: We'll wait for it there
-[section solo]
-bars: 40
+lyrics: You know this face
+lyrics: Come on, take your time
+lyrics: You know this face
+lyrics: You cried for it, prime time
+[section verse2]
+bars: 8
+lyrics: The sailor says Pittsburgh, he thinks I sold cars
+lyrics: His buddy says no, I played drums in some bars
+lyrics: I hum them the theme and I point to my chin
+lyrics: I'm Lieutenant Jack Steele, and they order more gin
+lyrics: I tell them I kissed every girl on the set
+lyrics: I tell them there's talk of a comeback, not yet
+lyrics: At four they rerun me on channel nine
+lyrics: I say all his lines, and he beats me each time
+[section bridge]
+bars: 8
+lyrics: A woman comes over with rain on her sleeve
+lyrics: She says, "I loved you," and I want to believe
+lyrics: She names a detective from some other show
+lyrics: I sign for him gladly and I don't let her know
 [section outro]
 bars: 4

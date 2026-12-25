@@ -1,57 +1,59 @@
-# spare parts heart: batch O
-# est 2:52
+# you've got the wrong man: 2026-12-25 rewrite
 id: s0492_spare_parts_heart
-title: Spare Parts Heart
+title: You've Got the Wrong Man
 artist: a127_mirror_hotel
 year: 1985
 genre: new_wave
-mood: hopeful, wry
-energy: 3
+mood: tense, defiant
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: hope, love, rebuilding
+themes: family, memory, night
 vocal: group
 source: library
-bpm: 100
+bpm: 112
+style: nervous 1985 dark synth rock, minor key, hard driving bass, gated snare, stabbing keys, clipped cold male vocal, insistent group chorus
 seed: 45439
-style: sleek new wave, shimmering synths, driving bass, crisp drums, detached cool group vocals, 1985, glossy and pulsing
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
 
 [section intro]
-bars: 4
-
-[section verse]
 bars: 8
-lyrics: I was taken apart on a Tuesday night
-lyrics: Every wire loose and every gear out of sight
-lyrics: A sprocket from a clock and a switch from a radio
-lyrics: A little bit of solder and a place to go
-
+[section verse]
+bars: 16
+lyrics: I'm Paul at the car lot on Sunset and Vine
+lyrics: I bought me a tan and some teeth with a shine
+lyrics: I've got a girlfriend who thinks I'm from Maine
+lyrics: I've read up on lobsters to back up the claim
+lyrics: Then in comes a woman in flat canvas shoes
+lyrics: She stares like she's reading a page of bad news
+lyrics: She doesn't want leather, she doesn't want chrome
+lyrics: She says, "Leonard Pruitt, your mother's at home"
 [section chorus]
 bars: 8
-lyrics: I've got a spare parts heart, spare parts heart
-lyrics: Put it back together, make a brand new start
-lyrics: Spare parts heart, spare parts heart
-lyrics: Every broken piece plays a part
-
+lyrics: You've got the wrong man
+lyrics: I was born by the sea
+lyrics: You've got the wrong man
+lyrics: There's no Leonard in me
 [section verse2]
-bars: 8
-lyrics: A cable and a socket and a spark across the gap
-lyrics: Hum and then a flicker, and a motor starts to turn
-lyrics: Waking up the circuits that were silent for so long
-lyrics: And somewhere in the chassis, I begin to learn
-
+bars: 16
+lyrics: She talks about Fresno, a hardware store
+lyrics: A wife with a key that still fits the front door
+lyrics: A kitchen half painted, a ladder still up
+lyrics: Eight years of coffee gone cold in a cup
+lyrics: I laugh for the salesmen, I offer my card
+lyrics: I tell her I'm sorry, I tell her that's hard
+lyrics: She says, "He was gentle, he just couldn't stay"
+lyrics: And I had to look hard at a car far away
 [section solo]
 bars: 8
-
 [section bridge]
 bars: 8
-lyrics: Tick, tick, tick
-lyrics: Put me back together
-lyrics: Tick, tick, tick
-lyrics: Better than before
-
+lyrics: She asked, at the curb, should she say that I'm dead
+lyrics: It might be a kindness, to put it to bed
+lyrics: I stood with the traffic all roaring by
+lyrics: And Paul told her yes, and then Leonard cried
 [section outro]
 bars: 4

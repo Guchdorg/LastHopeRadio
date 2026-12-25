@@ -1,51 +1,59 @@
-# room four-twelve: batch C song
+# don't draw the blind: 2026-12-25 rewrite
 id: s0103_room_four_twelve
-title: Room Four-Twelve
+title: Don't Draw the Blind
 artist: a127_mirror_hotel
 year: 1984
 genre: new_wave
 mood: tense, melancholy
-energy: 3
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, memory, love
+themes: night, love
 vocal: group
 source: library
-bpm: 120
-style: sleek cinematic new wave, shimmering synths, driving pulsing bass, crisp drums, detached male vocal, glossy 1984 production
+bpm: 116
+style: nocturnal 1984 synth new wave, minor key, driving bass, black synth strings, crisp drum machine, cool detached male vocal, voyeuristic and sleek
 seed: 10301
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
-# est 2:48
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: The key is warm from someone's hand
-lyrics: the carpet's worn and red
-lyrics: the curtain frames a neon sign
-lyrics: and a lamp beside the bed
+bars: 16
+lyrics: Across the courtyard, one floor down
+lyrics: She takes off her earrings, she takes off the town
+lyrics: She types for a judge, says the man with the mop
+lyrics: All day taking down, and at night she won't stop
+lyrics: I sit in the dark with my chair to the glass
+lyrics: I swear every night that tonight is the last
+lyrics: Then she looks up and she doesn't pretend
+lyrics: And she raises the blind to the very end
 [section chorus]
 bars: 8
-lyrics: Room four-twelve, room four-twelve
-lyrics: the clock says half past three
-lyrics: room four-twelve, room four-twelve
-lyrics: nobody's here but me
+lyrics: Don't draw the blind
+lyrics: I know that you know
+lyrics: Don't draw the blind
+lyrics: Go slow, go slow
 [section verse2]
-bars: 8
-lyrics: A raincoat on the back of the door
-lyrics: a glass of water, still
-lyrics: the radiator clicks and hums
-lyrics: and the street is dark and chill
+bars: 16
+lyrics: We passed at the mailboxes, Saturday noon
+lyrics: She spoke of the mailman, I answered too soon
+lyrics: Her eyes never told me, her mouth never would
+lyrics: She said, "Are you sleeping?" I said, "Not so good"
+lyrics: At midnight she's back in the yellow light
+lyrics: In a slip the color of the middle of night
+lyrics: She holds up her fingers to show me the hour
+lyrics: It's her window, her blind, and it's all in her power
 [section solo]
 bars: 8
 [section bridge]
 bars: 8
-lyrics: Somebody left a message
-lyrics: somebody called my name
-lyrics: I'm not sure who I'm waiting for
-lyrics: or if they ever came
+lyrics: Friday her window was open and bare
+lyrics: A card for a rental, a nail and a chair
+lyrics: I turned on my lamp, and across the way
+lyrics: A man I don't know pulled his chair up to stay
 [section outro]
-bars: 12
+bars: 8

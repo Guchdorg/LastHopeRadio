@@ -1,49 +1,55 @@
-# time clock heart: batch T
+# it has my hands: 2026-12-25 rewrite
 id: s0679_time_clock_heart
-title: Time Clock Heart
+title: It Has My Hands
 artist: a124_cold_harbor_switch
 year: 1983
 genre: new_wave
-mood: wry, tense
+mood: tense, melancholy
 energy: 4
-tod: day
+tod: any
 weather: any
 season: any
 phase: any
-themes: work, humor
+themes: work, loss
 vocal: m
-bpm: 136
-seed: 70025
 source: library
-style: angular new wave, jittery guitar, synth stabs, tight drums, deadpan male vocal, 1983 production, nervous energy
-form: intro verse chorus verse2 chorus solo bridge chorus chorus chorus outro
-# est 2:49
+bpm: 112
+style: ominous 1983 industrial synth, minor key, mechanical sampled percussion, pulsing sequencer, cold choir pad, low hollow male voice, repetitive and hypnotic
+seed: 70025
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:51
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: Seven fifty-nine, I'm running through the door
-lyrics: Card in the slot and I'm punctual once more
-lyrics: Cardboard in the rack with my name on the top
-lyrics: Little red numbers that never stop
+bars: 16
+lyrics: They taped little lights to my wrists and my thumbs
+lyrics: A kid with a clipboard said, "Work as it comes"
+lyrics: I ran the weld like I'd run it for years
+lyrics: A camera was turning, it took down my years
+lyrics: They paid me a bonus to do it real slow
+lyrics: Show it the corner, the angle, the glow
+lyrics: I was flattered, I'll say it, I stood up straight
+lyrics: Nobody had ever asked what made it great
 [section chorus]
 bars: 8
-lyrics: Tick, tick, time clock heart
-lyrics: Tick, tick, it's tearing me apart
-lyrics: Punch in, punch out, round and round
-lyrics: Time clock heart is the only sound
+lyrics: It has my hands, it has my hands
+lyrics: It doesn't need the rest of the man
+lyrics: It has my hands, it has my hands
+lyrics: It does what I do and it understands
 [section verse2]
 bars: 8
-lyrics: Lunch is a square and a quarter of a cup
-lyrics: Foreman with a clipboard looking up
-lyrics: Count the minutes down till the whistle in the yard
-lyrics: Everything is measured and it's measured hard
+lyrics: In April they bolted it down in my place
+lyrics: An arm and a socket, no shoulders, no face
+lyrics: It dips like I dip with my bad left side
+lyrics: It copied the limp that I once tried to hide
 [section solo]
-bars: 16
+bars: 8
 [section bridge]
 bars: 8
-lyrics: I want a Saturday that never gets a number
-lyrics: I want a Sunday where nobody keeps the time
+lyrics: I used to tap twice with the gun on the frame
+lyrics: For Joey, who fell there. I never said his name
+lyrics: I never told no one. It wasn't their call
+lyrics: It taps twice for Joey and knows nothing at all
 [section outro]
 bars: 8
