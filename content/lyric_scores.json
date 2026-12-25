@@ -6859,24 +6859,24 @@
   ]
  },
  "s0402_pollen_count": {
-  "total": 4.1,
-  "best": "I learned your silence like a language",
-  "worst": "Another night comes falling down",
-  "note": "The twisted title phrase and the silence couplet lift an otherwise familiar wistful guitar-band song.",
-  "fix": "Replace the stock opening two lines with something as particular as verse 2.",
+  "total": 3.8,
+  "best": "I said we used to work together",
+  "worst": "What else was I supposed to do?",
+  "note": "A clear party encounter with a former lover, where the lie to the new man gives it bite.",
+  "fix": "Make the chorus melody phrase the title once more distinctively, since the situation is familiar.",
   "scores": {
    "title": 4.0,
-   "genre": 4.0,
+   "genre": 3.5,
    "era": 4.0,
-   "artist": 5.0,
+   "artist": 4.0,
    "idea": 4.0,
    "detail": 4.0,
    "craft": 4.0,
-   "hook": 4.0
+   "hook": 3.5
   },
   "ratings": [
-   4.1,
-   4.1
+   4.0,
+   3.6
   ]
  },
  "s0403_october_smoke": {

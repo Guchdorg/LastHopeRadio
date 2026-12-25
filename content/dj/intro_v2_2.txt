@@ -349,8 +349,8 @@ Your Job Gets the Best of You. Mirror Hotel says so.
 
 @intro_s0402_02
 #: category=intro for_song=s0402_pollen_count
-Here's one for anybody looking out a window.
-Say It Like You Mean Me, by Angular Sunday.
+For anybody who had to be polite when they did not feel like it.
+Like We Never Met, by Angular Sunday.
 
 @intro_s0403_02
 #: category=intro for_song=s0403_october_smoke

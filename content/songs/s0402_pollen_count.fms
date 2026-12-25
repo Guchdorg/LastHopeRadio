@@ -1,6 +1,6 @@
-# say it like you mean me: 2026-12 mainstream rewrite, batch 5
+# like we never met: 2026-12 mainstream rewrite, batch 5
 id: s0402_pollen_count
-title: Say It Like You Mean Me
+title: Like We Never Met
 artist: a130_angular_sunday
 year: 1986
 genre: new_wave
@@ -10,12 +10,12 @@ tod: day
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, loss
 vocal: m
 source: library
-bpm: 107
-key: G major
-style: Mid 1980s new wave guitar band hit single built on chiming, chorus-drenched electric guitar over a melodic, high-riding bass guitar. A crisp drum machine in a straight, driving beat, with a bold lead-synth hook. A cool, wistful young Englishman sings in a smooth, light, detached tenor with straight, held notes. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
+bpm: 118
+key: E major
+style: Mid 1980s new wave guitar band hit single built on chiming, chorus-drenched electric guitar over a melodic, high-riding bass guitar. Big, punchy drums in a straight, driving beat, with sweeping strings, warm electric piano and a bold lead-synth hook. A cool, wistful young Englishman sings in a smooth, light, detached tenor with straight, held notes. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 40233
 form: intro verse chorus verse2 chorus solo bridge chorus outro
 
@@ -23,36 +23,37 @@ form: intro verse chorus verse2 chorus solo bridge chorus outro
 bars: 8
 
 [section verse]
-bars: 8
-lyrics: Another train, another town
-lyrics: Another night comes falling down
-lyrics: You wear the dark like something borrowed
-lyrics: You won't be here tomorrow
+bars: 12
+lyrics: I saw you at the party
+lyrics: You were standing by the door
+lyrics: You shook my hand politely
+lyrics: Like you'd never seen me before
+lyrics: We were together for two years
+lyrics: You used to call me yours
 
 [section chorus]
-bars: 12
-lyrics: Say it like you mean me
-lyrics: Say it like I'm there
-lyrics: You look right through me
-lyrics: Like a light left on somewhere
-lyrics: Say it like you mean me
+bars: 8
+lyrics: You act like we never met
+lyrics: Like there's nothing to forget
+lyrics: I remember everything
+lyrics: And you act like we never met
 
 [section verse2]
 bars: 8
-lyrics: The room is loud, the room is blue
-lyrics: And every stranger looks like you
-lyrics: I learned your silence like a language
-lyrics: I speak it better than you do
+lyrics: Your new man bought you a drink
+lyrics: He asked me how I know you
+lyrics: I said we used to work together
+lyrics: What else was I supposed to do?
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Closer, closer
-lyrics: Further than before
-lyrics: Closer, closer
-lyrics: I don't know you any more
+lyrics: But you looked back when you were leaving
+lyrics: Just once, across the floor
+lyrics: So I know that you remember
+lyrics: You're just not mine anymore
 
 [section outro]
 bars: 8
