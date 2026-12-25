@@ -1,6 +1,6 @@
-# don't tell me to smile: 2026-12 mainstream rewrite, batch 5
+# get my good side: 2026-12 mainstream rewrite, batch 5
 id: s1219_fluorescent_hours
-title: Don't Tell Me to Smile
+title: Get My Good Side
 artist: a199_cold_fountain
 year: 1983
 genre: new_wave
@@ -10,53 +10,49 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: freedom, work
+themes: night, freedom
 vocal: group
 source: library
 bpm: 119
 key: G minor
 style: Early 1980s dark danceable post-punk hit single built on relentless synth bass and icy, echoing guitar. A crisp drum machine in a straight, driving beat, with sharp, robotic synth stabs. A haunted, breathy young man sings low, close to the microphone. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 66746
-form: intro verse pre chorus verse2 pre chorus solo bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: White white ceiling, white white place
-lyrics: The man in white writes down my face
-lyrics: Little camera swings its eye
-lyrics: Zooms in on my mouth going by
-
-[section pre]
-bars: 4
-lyrics: Show your teeth
-lyrics: Show your teeth
+lyrics: There's a man in a parked car
+lyrics: He's been there for a week
+lyrics: He writes down when I leave
+lyrics: He writes down who I meet
 
 [section chorus]
-bars: 8
-lyrics: Don't tell me to smile
-lyrics: Don't tell me to smile
-lyrics: I've got teeth, I might just use them
-lyrics: Don't tell me to smile
+bars: 12
+lyrics: If you're going to watch me
+lyrics: Get my good side
+lyrics: Take your picture, take it
+lyrics: Get my good side
+lyrics: I've got nothing to hide
 
 [section verse2]
 bars: 8
-lyrics: Everyone is doing fine
-lyrics: Fine is painted on the line
-lyrics: Fine is what they sell by weight
-lyrics: Fine, fine, stand up straight
+lyrics: Somebody's on my phone line
+lyrics: I hear them breathing there
+lyrics: I wave to them each morning
+lyrics: They act like they don't care
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: This is my mouth
-lyrics: This is my own
-lyrics: This is my mouth
-lyrics: Leave it alone
+lyrics: I used to whisper
+lyrics: I used to pull the shade
+lyrics: Now I sing out loud
+lyrics: I will not be afraid
 
 [section outro]
 bars: 8

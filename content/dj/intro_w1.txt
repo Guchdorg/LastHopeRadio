@@ -307,8 +307,9 @@ I tapped on the dial here. Nothing tapped back, which is a relief, mostly.
 
 @intro_s0106_w1_01
 #: category=intro for_song=s0106_bus_stop_on_bardstown_road
-Angular Sunday, Under No Flag.
-I tried making one for the station. It's mostly pillowcase.
+Angular Sunday, with their chin up.
+This is Not My Hero.
+My own hero is whoever invented the sandwich.
 
 @intro_s0107_w1_01
 #: category=intro for_song=s0107_paper_cut_summer
@@ -317,8 +318,8 @@ I practiced her name four times just now. Then I almost said Marvin.
 
 @intro_s0108_w1_01
 #: category=intro for_song=s0108_the_long_way_to_sleep tod=night
-Lazlo Kerr, angry at the heavens. Who Owns the Sky.
-Step outside and look up. No charge. I checked.
+Lazlo Kerr, Every Time I Quit You.
+I quit sugar in July. We are back together.
 
 @intro_s0110_w1_01
 #: category=intro for_song=s0110_wren_in_the_rafters
@@ -665,8 +666,9 @@ The rain's coming, so get a move on. I'd help if I could lift a bale.
 
 @intro_s0222_w1_01
 #: category=intro for_song=s0222_inventory_man tod=night
-Lazlo Kerr, It Knows Our Names.
-If the phone goes tonight, I'm letting it. I'm in my socks and I'm not ready.
+It's late, and Lazlo Kerr has a serious one.
+If Anyone Is Listening.
+I am. That's about the whole job.
 
 @intro_s0224_w1_01
 #: category=intro for_song=s0224_tuning_the_upright
@@ -801,8 +803,9 @@ Static just left the room, so I know it's a high one. Weddings are good news.
 
 @intro_s0267_w1_01
 #: category=intro for_song=s0267_same_birthday_different_sky
-Angular Sunday in serious trouble. Cut the Rope.
-I don't know what they did. I'm rooting for them anyway.
+Angular Sunday, going quick.
+Number on My Hand.
+Nobody has written on me lately, except me, and it said batteries.
 
 @intro_s0269_w1_01
 #: category=intro for_song=s0269_uncle_teddy_at_the_piano tod=evening

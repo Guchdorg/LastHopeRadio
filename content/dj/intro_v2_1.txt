@@ -519,8 +519,8 @@ The last time I tried it, I got nothing. Very consistent.
 
 @intro_s0100_02
 #: category=intro for_song=s0100_static_in_the_stairwell
-Here's Touch the Red Key.
-Cold Harbor Switch daring you. I'd think it over. Then turn it up.
+This is I Am Perfectly Fine.
+Cold Harbor Switch, being very brave with no expression at all.
 
 @intro_s0101_02
 #: category=intro for_song=s0101_elevator_weather
@@ -544,13 +544,14 @@ Tap on the Glass, by Digital Zoo.
 
 @intro_s0105_02
 #: category=intro for_song=s0105_lamp_room_radio
-This is Light Years Late.
-Lazlo Kerr, for anyone who just now understood something somebody said.
+A hotel, two rings and a long conversation.
+This is We Only Talked, by Lazlo Kerr.
 
 @intro_s0106_02
 #: category=intro for_song=s0106_bus_stop_on_bardstown_road
-Here's Under No Flag, by Angular Sunday.
-Stand up if you like. I won't tell anybody which way you faced.
+One fellow stays in his chair while the whole hall stands.
+Not My Hero, by Angular Sunday.
+That takes some nerve.
 
 @intro_s0107_02
 #: category=intro for_song=s0107_paper_cut_summer
@@ -559,8 +560,8 @@ Mara Vesper tells you to, and I wouldn't argue with her.
 
 @intro_s0108_02
 #: category=intro for_song=s0108_the_long_way_to_sleep
-Here's Who Owns the Sky, by Lazlo Kerr.
-I've got a deed to a chicken coop, and that's as far as I go.
+Here's Every Time I Quit You.
+If you're about to make that phone call, wait three minutes. Then see.
 
 @intro_s0109_02
 #: category=intro for_song=s0109_salt_and_cornbread
@@ -1131,13 +1132,15 @@ Get the Hay In. Everybody lift.
 
 @intro_s0221_02
 #: category=intro for_song=s0221_punch_card_sunday
-This one's called Faint Copy.
-If you've got an old picture, go easy with your thumbs.
+Two people being very professional on purpose.
+This is Strangers Until Six.
+I'm watching the clock for them.
 
 @intro_s0222_02
 #: category=intro for_song=s0222_inventory_man
-This is It Knows Our Names.
-Big horns, bad news from above. I'd wait till morning to ring anybody back.
+For anybody talking to the ceiling.
+Lazlo Kerr, If Anyone Is Listening.
+Take your time. I'll keep quiet.
 
 @intro_s0223_02
 #: category=intro for_song=s0223_coat_check_confessions
@@ -1363,8 +1366,9 @@ This one is Invent Me.
 
 @intro_s0267_02
 #: category=intro for_song=s0267_same_birthday_different_sky
-This is Cut the Rope.
-If somebody's holding the boat for you, don't stop to fix your hair.
+A fellow, a phone number and some bad weather.
+This is Number on My Hand.
+I'm nervous for him already.
 
 @intro_s0268_02
 #: category=intro for_song=s0268_borrowed_lullaby tod=night
@@ -1591,8 +1595,8 @@ Sign on the Door. I'll keep my voice down too.
 
 @intro_s0312_02
 #: category=intro for_song=s0312_reverse_the_polarity_of_us
-This one's for a person who's got something of yours.
-Keep the Coat, Angular Sunday.
+A song for the long way home.
+Someone Else Lives There Now.
 
 @intro_s0313_02
 #: category=intro for_song=s0313_dont_close_the_piano_yet

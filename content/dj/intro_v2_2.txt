@@ -79,8 +79,9 @@ Needle's getting nervous. I can tell.
 
 @intro_s0356_02
 #: category=intro for_song=s0356_time_zone_line
-Here's Sign Here.
-Please have your pencil ready. No crayons. I'm looking at myself.
+Here's ambition, played very fast.
+I Want Your Chair.
+If your boss is nearby, hum it quietly.
 
 @intro_s0357_02
 #: category=intro for_song=s0357_rental_car_sunrise
@@ -608,8 +609,9 @@ Hickory Bend String Band, nineteen eighty-eight. Fiddle Contest at Rough River.
 
 @intro_s0446_02
 #: category=intro for_song=s0446_dance_like_a_test_pattern
-Here's a dance with instructions. Step Two Is You.
-Push the chair back. Mind your shins.
+A man who can't let a phone ring.
+This is Only When You're Bored.
+Some calls you could just admire from across the room.
 
 @intro_s0447_02
 #: category=intro for_song=s0447_bowling_shoes_in_orbit
@@ -872,8 +874,9 @@ Rocky Branch Express, nineteen eighty-nine, Pass the Hat Down Main Street.
 
 @intro_s0491_02
 #: category=intro for_song=s0491_take_a_number_forty_two
-The Needle Swings.
-Angular Sunday, for anyone who had a plan until somebody walked past.
+He got invited to the one wedding he can't stand.
+This is The Grey Suit.
+Oh, buddy. Send a nice toaster.
 
 @intro_s0492_02
 #: category=intro for_song=s0492_spare_parts_heart
@@ -1137,8 +1140,9 @@ The window stays shut. Don't ask me why.
 
 @intro_s0536_02
 #: category=intro for_song=s0536_sleep_study
-This is One Red Bar.
-Sounds like a flashlight that misses somebody. I've owned that flashlight.
+He asked a big question and got a polite face.
+This one's Say No If It's No.
+Somebody please help him out.
 
 @intro_s0537_02
 #: category=intro for_song=s0537_night_cleaners
@@ -1485,8 +1489,9 @@ Model Citizen, by Digital Zoo.
 
 @intro_s0595_02
 #: category=intro for_song=s0595_heat_lightning_over_the_lot
-The Water Wants It All.
-Lazlo Kerr sounding like the tide table came with bad news.
+A man who used to get stopped on the street.
+This is You All Knew My Face.
+Say hello to somebody today.
 
 @intro_s0596_02
 #: category=intro for_song=s0596_moonlight_on_the_motel_pool
@@ -1980,8 +1985,8 @@ Quiet band, quiet river, no words.
 
 @intro_s0679_02
 #: category=intro for_song=s0679_time_clock_heart
-Here's Disconnect Me.
-For anyone who kept answering. You know who you are. So do they.
+For anybody who's been improved too much.
+The Man You Ordered, by Cold Harbor Switch.
 
 @intro_s0680_02
 #: category=intro for_song=s0680_radiator_static
@@ -1990,8 +1995,9 @@ This one's Take My Pulse.
 
 @intro_s0681_02
 #: category=intro for_song=s0681_concrete_aquarium
-The Lamp Stays Lit.
-Lazlo Kerr, for whoever's still a long way out. Take your time. I'm up anyway.
+This one's for people who don't take advice.
+I Was Warned About You.
+I'd warn you, but look how that went.
 
 @intro_s0682_02
 #: category=intro for_song=s0682_overtime_parade

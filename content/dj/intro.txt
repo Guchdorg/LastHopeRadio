@@ -249,8 +249,8 @@ Double or Nothing.
 
 @intro_s0100_01
 #: category=intro for_song=s0100_static_in_the_stairwell
-Cold Harbor Switch. Touch the Red Key.
-There's a red one on my console. It has a piece of tape over it for both our sakes.
+Cold Harbor Switch, I Am Perfectly Fine.
+He is not. I know a clean wall when I hear one.
 
 @intro_s0101_01
 #: category=intro for_song=s0101_elevator_weather
@@ -265,8 +265,9 @@ Clap, clap. That's all I've got, I'm one man.
 
 @intro_s0105_01
 #: category=intro for_song=s0105_lamp_room_radio
-Lazlo Kerr, Light Years Late.
-Stars do that. You wave, and they got it wrong back before your grandmother.
+Lazlo Kerr, We Only Talked.
+He says it several times.
+When a man says it that often, I start wondering about the talk.
 
 @intro_s0109_01
 #: category=intro for_song=s0109_salt_and_cornbread days=3-
@@ -657,8 +658,9 @@ Last Hope Radio, still here, still talking.
 
 @intro_s0221_01
 #: category=intro for_song=s0221_punch_card_sunday
-Cold Harbor Switch with Faint Copy.
-Try to remember somebody's eyebrows exactly. You can't. It's awful.
+Cold Harbor Switch, Strangers Until Six.
+An office secret.
+My only coworker is a coffee pot, and we're very open about it.
 
 @intro_s0223_01
 #: category=intro for_song=s0223_coat_check_confessions
@@ -948,8 +950,9 @@ Jubal Frye, with Long Way from the River.
 
 @intro_s0356_01
 #: category=intro for_song=s0356_time_zone_line
-Cold Harbor Switch. Sign Here.
-Romance by paperwork. Finally, something I might be good at.
+Cold Harbor Switch with a job application.
+I Want Your Chair.
+You can't have mine. It squeaks, and we've been through things.
 
 @intro_s0358_01
 #: category=intro for_song=s0358_layover
@@ -1146,8 +1149,9 @@ Tin Roof Shuffle, with Parking Ticket Boogie.
 
 @intro_s0446_01
 #: category=intro for_song=s0446_dance_like_a_test_pattern
-Cold Harbor Switch, Step Two Is You.
-You can dance to it alone. I've checked. Thoroughly.
+Cold Harbor Switch, Only When You're Bored.
+He knows better.
+He goes anyway, and the music is terrific, so here we are.
 
 @intro_s0448_01
 #: category=intro for_song=s0448_cat_on_the_keys
@@ -1246,8 +1250,8 @@ Carrying a Cardboard Box, from Jubal Frye.
 
 @intro_s0491_01
 #: category=intro for_song=s0491_take_a_number_forty_two days=3-
-Here's Angular Sunday with The Needle Swings.
-I own a compass. It points at the refrigerator. We all have somebody.
+Angular Sunday, The Grey Suit.
+I own one brown jacket, so my romantic options are limited.
 
 @intro_s0493_01
 #: category=intro for_song=s0493_broke_but_elegant
@@ -1344,8 +1348,9 @@ Haint on the Levee, by Tin Roof Shuffle.
 
 @intro_s0536_01
 #: category=intro for_song=s0536_sleep_study
-Cold Harbor Switch, One Red Bar.
-Me too, friend. I've had one cracker since supper.
+Cold Harbor Switch, going soft on us.
+Say No If It's No.
+Almost a year is a long time to sit on a maybe.
 
 @intro_s0538_01
 #: category=intro for_song=s0538_the_last_set_of_the_night

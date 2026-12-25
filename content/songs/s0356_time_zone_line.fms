@@ -1,6 +1,6 @@
-# sign here: 2026-12 mainstream rewrite, batch 5
+# i want your chair: 2026-12 mainstream rewrite, batch 5
 id: s0356_time_zone_line
-title: Sign Here
+title: I Want Your Chair
 artist: a124_cold_harbor_switch
 year: 1983
 genre: new_wave
@@ -10,59 +10,47 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, work, humor
+themes: work, humor, hope
 vocal: group
 source: library
 bpm: 144
 key: A minor
 style: Early 1980s early electronic new wave hit single built on analog sequencers and clanking metallic percussion. Big, punchy drums in a straight, driving beat, with clean, clipped rhythm guitar and sharp, robotic synth stabs. A deadpan, icy young man sings low and flat, clipped and mechanical, no vibrato. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 7061
-form: intro verse chorus verse2 chorus solo bridge verse3 chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
-bars: 8
+bars: 12
 
 [section verse]
-bars: 8
-lyrics: State your name
-lyrics: State your aim
-lyrics: List your flaws
-lyrics: Give the cause
+bars: 12
+lyrics: You have the corner office
+lyrics: You have the window view
+lyrics: You have a little button
+lyrics: And people run to you
 
 [section chorus]
-bars: 8
-lyrics: Sign here
-lyrics: (sign here)
-lyrics: If you want to kiss me
-lyrics: If you want to keep me
-lyrics: Sign here
+bars: 16
+lyrics: I want your chair
+lyrics: (your chair)
+lyrics: I want to spin around
+lyrics: I want your chair
+lyrics: (your chair)
+lyrics: I want my feet off the ground
 
 [section verse2]
-bars: 8
-lyrics: Print it twice
-lyrics: Be precise
-lyrics: Do you bite
-lyrics: Every night
-
-[section solo]
-bars: 8
+bars: 12
+lyrics: I laugh at all your stories
+lyrics: I bring you what you drink
+lyrics: I say that's very clever
+lyrics: It isn't what I think
 
 [section bridge]
 bars: 12
-lyrics: Stamp
-lyrics: Stamp
-lyrics: Approved
-lyrics: Denied
-lyrics: Stamp
-lyrics: Stamp
-lyrics: Come inside
-
-[section verse3]
-bars: 8
-lyrics: One for me
-lyrics: One for you
-lyrics: One for the file
-lyrics: Stay a while
+lyrics: You were like me once
+lyrics: You smiled and you said yes
+lyrics: Someone had your chair
+lyrics: You wanted it, I guess
 
 [section outro]
-bars: 8
+bars: 12

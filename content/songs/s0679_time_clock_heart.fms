@@ -1,6 +1,6 @@
-# disconnect me: 2026-12 mainstream rewrite, batch 5
+# the man you ordered: 2026-12 mainstream rewrite, batch 5
 id: s0679_time_clock_heart
-title: Disconnect Me
+title: The Man You Ordered
 artist: a124_cold_harbor_switch
 year: 1983
 genre: new_wave
@@ -10,7 +10,7 @@ tod: any
 weather: any
 season: any
 phase: any
-themes: loss, freedom
+themes: love, freedom
 vocal: m
 source: library
 bpm: 119
@@ -24,36 +24,34 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: You call at four, you're bored
-lyrics: You hum into the cord
-lyrics: I answer like a fool
-lyrics: Your breathing, wet and cruel
+lyrics: You wanted me in neckties
+lyrics: You wanted me polite
+lyrics: You wanted me to like your friends
+lyrics: I tried with all my might
 
 [section chorus]
 bars: 8
-lyrics: Disconnect me
-lyrics: Disconnect me
-lyrics: Pull it from the wall
-lyrics: I don't want your call
-lyrics: Disconnect me
+lyrics: I'm not the man you ordered
+lyrics: Send me back
+lyrics: I'm not the man you ordered
+lyrics: Send me back
 
 [section verse2]
 bars: 8
-lyrics: Your voice is very small
-lyrics: It says it's nothing at all
-lyrics: I've heard that tone before
-lyrics: I don't live there any more
+lyrics: You corrected how I stand
+lyrics: You corrected how I speak
+lyrics: I was someone very nice
+lyrics: For nearly one whole week
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Still here
-lyrics: By the wall
-lyrics: Still here
-lyrics: Waiting
-lyrics: Call
+lyrics: You liked me when we met
+lyrics: I was rude, I was late
+lyrics: Now you want a different man
+lyrics: Go find him, I won't wait
 
 [section outro]
 bars: 8

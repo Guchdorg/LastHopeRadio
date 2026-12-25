@@ -1,6 +1,6 @@
-# wave them off: 2026-12 mainstream rewrite, batch 5
+# everybody got sensible: 2026-12 mainstream rewrite, batch 5
 id: s0938_antenna_friend
-title: Wave Them Off
+title: Everybody Got Sensible
 artist: a130_angular_sunday
 year: 1986
 genre: new_wave
@@ -10,7 +10,7 @@ tod: night
 weather: any
 season: winter
 phase: any
-themes: friends, loss, hope
+themes: friends, memory, work
 vocal: group
 source: library
 bpm: 123
@@ -24,34 +24,34 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: He's gone south to sell his name
-lyrics: She has married money
-lyrics: All the best ones leave the same
-lyrics: Saying, isn't this funny
+lyrics: Danny sells insurance
+lyrics: Louise has bought a house
+lyrics: The man who kicked the door in
+lyrics: Is quiet as a mouse
 
 [section chorus]
 bars: 8
-lyrics: Wave them off, wave them off
-lyrics: Smile until the train is small
-lyrics: Wave them off, wave them off
-lyrics: Who'll be left to wave at all
+lyrics: Everybody got sensible
+lyrics: When did that begin?
+lyrics: Everybody got sensible
+lyrics: And nobody let me in
 
 [section verse2]
 bars: 8
-lyrics: The city keeps the rent and rain
-lyrics: The bright ones keep on going
-lyrics: We drink to them and drink again
-lyrics: And walk home without knowing
+lyrics: We said we'd never do it
+lyrics: We swore it in the street
+lyrics: Now they go home early
+lyrics: They say they're on their feet
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Write to me
-lyrics: You won't, I know
-lyrics: Write to me
-lyrics: And off you go
+lyrics: Maybe they are happy
+lyrics: Maybe I'm the clown
+lyrics: Still dancing by myself
+lyrics: When the chairs are upside down
 
 [section outro]
 bars: 8

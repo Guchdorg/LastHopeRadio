@@ -1,6 +1,6 @@
-# the water wants it all: 2026-12 mainstream rewrite, batch 5
+# you all knew my face: 2026-12 mainstream rewrite, batch 5
 id: s0595_heat_lightning_over_the_lot
-title: The Water Wants It All
+title: You All Knew My Face
 artist: a129_lazlo_kerr
 year: 1986
 genre: new_wave
@@ -10,48 +10,46 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: nature, loss
+themes: loss, memory, work
 vocal: m
 source: library
 bpm: 117
 key: C minor
 style: Mid 1980s dark romantic synth-pop hit single built on deep sequenced bass and cathedral-like synth choirs. Hard programmed drums up front in a straight, driving beat, with sweeping strings, bright horn stabs and sharp, robotic synth stabs. A cool, brooding young Englishman sings low, smooth and even, with long straight notes. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 58314
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: First it took the lower stair
-lyrics: Then the lamps around the square
-lyrics: Quietly it came to call
-lyrics: Cold and patient, over all
+lyrics: I had a song they played
+lyrics: In every shop and bar
+lyrics: I couldn't cross a street alone
+lyrics: The fans were never far
 
 [section chorus]
-bars: 8
-lyrics: The water wants it all
-lyrics: The water wants it all
-lyrics: Every stone and every wall
-lyrics: The water wants it all
+bars: 12
+lyrics: You all knew my face
+lyrics: You all sang my song
+lyrics: You stopped me in the street
+lyrics: You all knew my face
+lyrics: Now you walk along
 
 [section verse2]
 bars: 8
-lyrics: You stand watching from the height
-lyrics: You won't come away tonight
-lyrics: What you loved is going under
-lyrics: You just look at it in wonder
-
-[section solo]
-bars: 8
+lyrics: I wear the same black jacket
+lyrics: I comb my hair the same
+lyrics: I stand beside my poster
+lyrics: It's fading in the rain
 
 [section bridge]
 bars: 8
-lyrics: Leave it
-lyrics: Leave it
-lyrics: Give me your hand
-lyrics: Leave it
+lyrics: I said I hated it
+lyrics: The pictures and the noise
+lyrics: I'd give a lot to hear it
+lyrics: One stranger's happy voice
 
 [section outro]
 bars: 8

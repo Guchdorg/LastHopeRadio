@@ -1,6 +1,6 @@
-# let go of the ground: 2026-12 mainstream rewrite, batch 5
+# stuck between floors: 2026-12 mainstream rewrite, batch 5
 id: s0720_the_room_they_kept_the_same
-title: Let Go of the Ground
+title: Stuck Between Floors
 artist: a129_lazlo_kerr
 year: 1986
 genre: new_wave
@@ -10,48 +10,46 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, freedom
+themes: love, humor, hope
 vocal: m
 source: library
 bpm: 122
 key: E minor
 style: Mid 1980s dark romantic synth-pop hit single built on deep sequenced bass and cathedral-like synth choirs. A crisp drum machine in a straight, driving beat, with busy hand percussion, a bright overdriven guitar line and a bold lead-synth hook. A cool, brooding young Englishman sings low, smooth and even, with long straight notes. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 80896
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Engines shaking in your teeth
-lyrics: You still have your mother's ring
-lyrics: One foot on the world beneath
-lyrics: Are you coming, are you staying
+lyrics: The lift stopped with a shudder
+lyrics: It's only me and you
+lyrics: We've passed for months and never
+lyrics: Said more than how are you
 
 [section chorus]
-bars: 8
-lyrics: Let go of the ground
-lyrics: Let go, let go
-lyrics: I can't turn this thing around
-lyrics: Let go of the ground
+bars: 12
+lyrics: Stuck between floors
+lyrics: And I hope they take all day
+lyrics: Stuck between floors
+lyrics: I've got so much to say
+lyrics: Stuck between floors
 
 [section verse2]
 bars: 8
-lyrics: Leave the garden, leave the sea
-lyrics: Leave the bed we never made
-lyrics: You can have the sky with me
-lyrics: You can't have it and be safe
-
-[section solo]
-bars: 8
+lyrics: You sit down in your best coat
+lyrics: You share an orange with me
+lyrics: You say you hate your neighbor
+lyrics: I live in thirty-three
 
 [section bridge]
 bars: 8
-lyrics: Ten, nine, you're crying
-lyrics: Six, five, decide
-lyrics: Three, two, your fingers
-lyrics: One
+lyrics: I hear them with their tools
+lyrics: They're shouting, are you well?
+lyrics: Don't answer them just yet
+lyrics: Don't ring the little bell
 
 [section outro]
 bars: 8

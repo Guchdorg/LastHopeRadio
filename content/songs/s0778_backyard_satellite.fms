@@ -1,6 +1,6 @@
-# gone by friday: 2026-12 mainstream rewrite, batch 5
+# you actually called: 2026-12 mainstream rewrite, batch 5
 id: s0778_backyard_satellite
-title: Gone by Friday
+title: You Actually Called
 artist: a130_angular_sunday
 year: 1986
 genre: new_wave
@@ -10,42 +10,47 @@ tod: evening
 weather: any
 season: any
 phase: any
-themes: love, nature
+themes: love, hope
 vocal: group
 source: library
 bpm: 129
 key: D major
 style: Mid 1980s new wave guitar band hit single built on chiming, chorus-drenched electric guitar over a melodic, high-riding bass guitar. A crisp drum machine in a straight, driving beat, with strummed acoustic guitar and sharp, robotic synth stabs. A cool, wistful young Englishman sings in a smooth, light, detached tenor with straight, held notes. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 82202
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
-bars: 12
+bars: 8
 
 [section verse]
-bars: 12
-lyrics: You blew in with the windows wide
-lyrics: You ate a peach and kept the stone
-lyrics: You've got a ticket tucked inside
-lyrics: The book you say is just on loan
+bars: 8
+lyrics: I gave you my number
+lyrics: I knew you wouldn't try
+lyrics: People like you don't call me
+lyrics: They say they will, that's a lie
 
 [section chorus]
 bars: 12
-lyrics: You'll be gone by Friday
-lyrics: (Friday, Friday)
-lyrics: Like the blossom off the bough
-lyrics: Gone by Friday
-lyrics: So kiss me now
+lyrics: You actually called
+lyrics: (you called)
+lyrics: I can't believe it at all
+lyrics: You actually called
+lyrics: (you called)
+lyrics: I ran to it down the hall
 
 [section verse2]
-bars: 12
-lyrics: I count the petals on the stairs
-lyrics: I hide your shoes, you find them twice
-lyrics: You've got the April in your hair
-lyrics: And April never asks the price
+bars: 8
+lyrics: You ask if I am busy
+lyrics: I say I'll have to see
+lyrics: I haven't had a plan
+lyrics: Since nineteen eighty-three
 
-[section solo]
-bars: 12
+[section bridge]
+bars: 8
+lyrics: Stay on the line
+lyrics: Talk about your day
+lyrics: Talk about the weather
+lyrics: I like the things you say
 
 [section outro]
-bars: 12
+bars: 8

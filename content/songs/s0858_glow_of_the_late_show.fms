@@ -1,6 +1,6 @@
-# perfectly calm: 2026-12 mainstream rewrite, batch 5
+# tell them i'm big: 2026-12 mainstream rewrite, batch 5
 id: s0858_glow_of_the_late_show
-title: Perfectly Calm
+title: Tell Them I'm Big
 artist: a130_angular_sunday
 year: 1986
 genre: new_wave
@@ -10,7 +10,7 @@ tod: night
 weather: cold
 season: winter
 phase: any
-themes: love, humor
+themes: work, humor, hope
 vocal: group
 source: library
 bpm: 108
@@ -24,34 +24,35 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: You're dancing with a tall admirer
-lyrics: I think it's marvellous, I do
-lyrics: I've only bitten through my collar
-lyrics: I've only snapped a chair in two
+lyrics: When you go back home
+lyrics: And they ask about me
+lyrics: Don't say I wash dishes
+lyrics: Or that my bed's a settee
 
 [section chorus]
 bars: 8
-lyrics: I'm perfectly calm
-lyrics: Perfectly calm
-lyrics: Look at my hands
-lyrics: Perfectly calm
+lyrics: Tell them I'm big
+lyrics: Tell them I'm known
+lyrics: Say I've got a driver
+lyrics: Say I've got a car phone
+lyrics: Tell them I'm big
 
 [section verse2]
 bars: 8
-lyrics: He has a very charming accent
-lyrics: He has a very charming chin
-lyrics: I'm smiling with the whole of my face
-lyrics: I may be smiling till the spring
+lyrics: I did meet someone famous
+lyrics: I took away his plate
+lyrics: He told me I was slow
+lyrics: I told him he was great
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: No, do go on
-lyrics: No, please, enjoy
-lyrics: I'll only stand here
-lyrics: Quietly destroyed
+lyrics: I'm going to make it
+lyrics: I don't know when or how
+lyrics: So lie a little for me
+lyrics: It will be true, just not now
 
 [section outro]
 bars: 8

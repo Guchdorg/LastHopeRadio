@@ -1,6 +1,6 @@
-# faint copy: 2026-12 mainstream rewrite, batch 5
+# strangers until six: 2026-12 mainstream rewrite, batch 5
 id: s0221_punch_card_sunday
-title: Faint Copy
+title: Strangers Until Six
 artist: a124_cold_harbor_switch
 year: 1984
 genre: new_wave
@@ -10,7 +10,7 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: memory, loss, love
+themes: love, work
 vocal: group
 source: library
 bpm: 111
@@ -24,34 +24,36 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: I made a copy of your face
-lyrics: I made a copy of the copy
-lyrics: The mouth is going out of place
-lyrics: The eyes are getting soft and foggy
+lyrics: Your desk is next to mine
+lyrics: We talk about the files
+lyrics: You call me by my last name
+lyrics: We never share a smile
 
 [section chorus]
-bars: 8
-lyrics: Faint copy
-lyrics: (faint, faint)
-lyrics: All I have is a faint copy
-lyrics: Of you
+bars: 12
+lyrics: We're strangers until six
+lyrics: (until six)
+lyrics: Don't look at me that way
+lyrics: We're strangers until six
+lyrics: (until six)
+lyrics: It's such a long day
 
 [section verse2]
 bars: 8
-lyrics: I run it through the light again
-lyrics: It takes a little more each time
-lyrics: I can't remember where or when
-lyrics: I can't remember which was mine
+lyrics: The others must not know it
+lyrics: They like to talk too much
+lyrics: You pass me a report
+lyrics: We're careful not to touch
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Paper white
-lyrics: Paper clean
-lyrics: Paper where
-lyrics: You have been
+lyrics: Today you wore the blue dress
+lyrics: You know what that can do
+lyrics: I read the same page ten times
+lyrics: I'm only watching you
 
 [section outro]
 bars: 8

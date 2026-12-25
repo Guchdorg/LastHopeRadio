@@ -1,6 +1,6 @@
-# cut the rope: 2026-12 mainstream rewrite, batch 5
+# number on my hand: 2026-12 mainstream rewrite, batch 5
 id: s0267_same_birthday_different_sky
-title: Cut the Rope
+title: Number on My Hand
 artist: a130_angular_sunday
 year: 1987
 genre: new_wave
@@ -10,42 +10,45 @@ tod: morning
 weather: cold
 season: fall
 phase: any
-themes: love, freedom
+themes: love, rain, hope
 vocal: group
 source: library
 bpm: 149
 key: E minor
 style: Late 1980s new wave guitar band hit single built on chiming, chorus-drenched electric guitar over a melodic, high-riding bass guitar. Big, punchy drums in a straight, driving beat, with bright horn stabs. A cool, wistful young Englishman sings in a smooth, light, detached tenor with straight, held notes. The delivery is dry and direct, with almost no harmonies. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 35477
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 12
 
 [section verse]
 bars: 12
-lyrics: Sirens up on the hill
-lyrics: They've got your picture, got my name
-lyrics: Drop the bags, we never will
-lyrics: Need a single thing again
+lyrics: You didn't have a paper
+lyrics: You only had a pen
+lyrics: You wrote it on my fingers
+lyrics: And said, now call me then
 
 [section chorus]
-bars: 16
-lyrics: Cut the rope
-lyrics: Cut the rope
-lyrics: Lamps are running down the quay
-lyrics: Cut the rope
-lyrics: And jump with me
+bars: 12
+lyrics: I've got your number on my hand
+lyrics: And it's starting to rain
+lyrics: If I lose the number on my hand
+lyrics: I won't see you again
 
 [section verse2]
 bars: 12
-lyrics: Your lip is bleeding and you grin
-lyrics: The black is widening behind
-lyrics: If they want us they can swim
-lyrics: Kiss me while they make up their mind
+lyrics: I hold it in my pocket
+lyrics: I run from door to door
+lyrics: My coat is wet, my sleeve is wet
+lyrics: I can't read the last four
 
-[section solo]
+[section bridge]
 bars: 12
+lyrics: Is that a one or seven?
+lyrics: Is that a three or eight?
+lyrics: I'll try them all till morning
+lyrics: I don't care if it's late
 
 [section outro]
 bars: 12

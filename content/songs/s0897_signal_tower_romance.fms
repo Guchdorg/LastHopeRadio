@@ -1,6 +1,6 @@
-# not a spare: 2026-12 mainstream rewrite, batch 5
+# who opened my mail: 2026-12 mainstream rewrite, batch 5
 id: s0897_signal_tower_romance
-title: Not a Spare
+title: Who Opened My Mail
 artist: a124_cold_harbor_switch
 year: 1983
 genre: new_wave
@@ -10,48 +10,45 @@ tod: any
 weather: any
 season: any
 phase: any
-themes: freedom, love
+themes: night, freedom
 vocal: group
 source: library
 bpm: 134
 key: G minor
 style: Early 1980s early electronic new wave hit single built on analog sequencers and clanking metallic percussion. Hard programmed drums up front in a straight, driving beat, with a bold lead-synth hook. A deadpan, icy young man sings low and flat, clipped and mechanical, no vibrato. The delivery is dry and direct, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82321
-form: intro verse chorus verse2 chorus solo bridge chorus chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 8
+bars: 12
 
 [section verse]
-bars: 8
-lyrics: You keep a row behind the glass
-lyrics: Men hanging, all the same
-lyrics: You snap another off the rack
-lyrics: You never ask the name
+bars: 12
+lyrics: My letters come in open
+lyrics: They're taped up at the side
+lyrics: Somebody reads the good parts
+lyrics: Somebody likes to pry
 
 [section chorus]
-bars: 8
-lyrics: I'm not a spare
-lyrics: (not a spare)
-lyrics: I'm not the one you keep back there
-lyrics: I'm not a spare
+bars: 12
+lyrics: Who opened my mail?
+lyrics: Who read about my life?
+lyrics: Who opened my mail?
+lyrics: I want a name tonight
 
 [section verse2]
-bars: 8
-lyrics: The city runs on extra men
-lyrics: On extra wives and hands
-lyrics: Wear one out and start again
-lyrics: Nobody understands
-
-[section solo]
-bars: 8
+bars: 12
+lyrics: The woman at the counter
+lyrics: Says nobody has looked
+lyrics: Then she asks about my brother
+lyrics: And the holiday I booked
 
 [section bridge]
-bars: 8
-lyrics: Number one
-lyrics: Or none
-lyrics: Number one
-lyrics: Or gone
+bars: 12
+lyrics: So I write to you, whoever
+lyrics: I hope you read this one
+lyrics: You must be very lonely
+lyrics: To think my life is fun
 
 [section outro]
-bars: 8
+bars: 12

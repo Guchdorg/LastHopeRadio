@@ -1,6 +1,6 @@
-# wrong way up: 2026-12 mainstream rewrite, batch 5
+# lucky wrong number: 2026-12 mainstream rewrite, batch 5
 id: s1261_break_room_hum
-title: Wrong Way Up
+title: Lucky Wrong Number
 artist: a199_cold_fountain
 year: 1983
 genre: new_wave
@@ -17,42 +17,39 @@ bpm: 154
 key: C minor
 style: Early 1980s dark danceable post-punk hit single built on relentless synth bass and icy, echoing guitar. Big, punchy drums in a straight, driving beat, with bright horn stabs. A haunted, breathy young man sings low, close to the microphone. The delivery is dry and direct, with almost no harmonies. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 43154
-form: intro verse chorus verse2 chorus solo bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 12
 
 [section verse]
 bars: 12
-lyrics: Moving stairs are moving down
-lyrics: You are at the top somehow
-lyrics: You yawn, you're turning from me now
-lyrics: I am coming for you now
+lyrics: I tried to call a taxi
+lyrics: I pressed a three, not a two
+lyrics: You said, this is not a taxi
+lyrics: I said, then who are you?
 
 [section chorus]
-bars: 12
-lyrics: Wrong way up
-lyrics: Wrong way up
-lyrics: Running, running
-lyrics: Wrong way up
-lyrics: To you
+bars: 16
+lyrics: My lucky wrong number
+lyrics: Don't put down the phone
+lyrics: My lucky wrong number
+lyrics: Are you all alone?
+lyrics: My lucky wrong number
 
 [section verse2]
 bars: 12
-lyrics: People shouting, let them shout
-lyrics: Your taxi's ticking, one or two
-lyrics: If I slip or slow or doubt
-lyrics: That's the last I'll see of you
-
-[section solo]
-bars: 12
+lyrics: You told me you were painting
+lyrics: You told me what you'd read
+lyrics: I missed my film, I missed my friends
+lyrics: I stayed with you instead
 
 [section bridge]
 bars: 12
-lyrics: Don't you move, don't you move
-lyrics: Stay up there, stay up there
-lyrics: Don't you move, don't you move
-lyrics: Nearly, nearly, nearly there
+lyrics: I don't know your face
+lyrics: I don't know your street
+lyrics: Tell me a corner
+lyrics: And that's where we'll meet
 
 [section outro]
 bars: 12

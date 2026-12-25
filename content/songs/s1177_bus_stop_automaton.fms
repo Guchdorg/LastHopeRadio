@@ -1,6 +1,6 @@
-# doors open for me: 2026-12 mainstream rewrite, batch 5
+# tell me to my face: 2026-12 mainstream rewrite, batch 5
 id: s1177_bus_stop_automaton
-title: Doors Open for Me
+title: Tell Me to My Face
 artist: a199_cold_fountain
 year: 1983
 genre: new_wave
@@ -10,48 +10,48 @@ tod: morning
 weather: any
 season: winter
 phase: any
-themes: freedom, hope
+themes: freedom, friends
 vocal: group
 source: library
 bpm: 112
 key: C major
 style: Early 1980s dark danceable post-punk hit single built on relentless synth bass and icy, echoing guitar. A crisp drum machine in a straight, driving beat. A haunted, breathy young man sings low, close to the microphone. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 96239
-form: intro chorus verse chorus verse2 chorus solo post outro
+form: intro chorus verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section chorus]
 bars: 8
-lyrics: Doors open for me
-lyrics: Doors open wide
-lyrics: I don't have to ask them
-lyrics: I walk right inside
+lyrics: Tell me to my face
+lyrics: I'm standing here
+lyrics: Tell me to my face
+lyrics: Loud and clear
 
 [section verse]
 bars: 8
-lyrics: Silver floor, silver air
-lyrics: You looked through my empty stare
-lyrics: Kissed a stranger standing there
-lyrics: The glass still bows to me
+lyrics: I walked into the party
+lyrics: And everybody stopped
+lyrics: You had your hand up to your mouth
+lyrics: I heard the whisper drop
 
 [section verse2]
 bars: 8
-lyrics: Out again, in again
-lyrics: Twenty times, I count to ten
-lyrics: Push your door, my former friend
-lyrics: Watch them part for me
+lyrics: You told them I was finished
+lyrics: You told them I was through
+lyrics: You told them in my own house
+lyrics: While I poured the wine for you
 
 [section solo]
 bars: 8
 
-[section post]
+[section bridge]
 bars: 8
-lyrics: Hello, hello
-lyrics: Step and go
-lyrics: Hello, hello
-lyrics: They know, they know
+lyrics: Go on, go on
+lyrics: I'm listening
+lyrics: Go on, go on
+lyrics: You don't say a thing
 
 [section outro]
 bars: 8

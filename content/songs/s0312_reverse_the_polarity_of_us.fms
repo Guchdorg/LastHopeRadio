@@ -1,6 +1,6 @@
-# keep the coat: 2026-12 mainstream rewrite, batch 5
+# someone else lives there now: 2026-12 mainstream rewrite, batch 5
 id: s0312_reverse_the_polarity_of_us
-title: Keep the Coat
+title: Someone Else Lives There Now
 artist: a130_angular_sunday
 year: 1987
 genre: new_wave
@@ -10,7 +10,7 @@ tod: night
 weather: any
 season: summer
 phase: any
-themes: loss, love, memory
+themes: love, loss, memory
 vocal: group
 source: library
 bpm: 119
@@ -20,36 +20,35 @@ seed: 11655
 form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 8
+bars: 12
 
 [section verse]
-bars: 8
-lyrics: The long grey one you liked to steal
-lyrics: The sleeves came down below your hands
-lyrics: You wore it so it wasn't mine
-lyrics: You wore it out along the sands
+bars: 12
+lyrics: I walked down to your old street
+lyrics: I don't know what for
+lyrics: They've painted all the windows
+lyrics: There's a new name on the door
 
 [section chorus]
 bars: 12
-lyrics: Keep the coat
-lyrics: Keep the coat
-lyrics: I don't want it coming home
-lyrics: Without you
-lyrics: Keep the coat
+lyrics: Someone else lives there now
+lyrics: Someone else lives there now
+lyrics: The lights are on, but not for me
+lyrics: Someone else lives there now
 
 [section verse2]
-bars: 8
-lyrics: I hear the winter's hard up there
-lyrics: I hear you've someone by the door
-lyrics: If he should ask you where it's from
-lyrics: Say you forget, say nothing more
+bars: 12
+lyrics: I saw them through the window
+lyrics: They had music, they had wine
+lyrics: They were dancing in the corner
+lyrics: That used to be yours and mine
 
 [section bridge]
-bars: 8
-lyrics: I am cold
-lyrics: I am fine
-lyrics: I am cold
-lyrics: It isn't mine
+bars: 12
+lyrics: I nearly rang the bell
+lyrics: What was I going to say?
+lyrics: I used to love a woman here
+lyrics: And then I walked away
 
 [section outro]
-bars: 8
+bars: 12

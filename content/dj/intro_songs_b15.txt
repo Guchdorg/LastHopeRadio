@@ -202,8 +202,9 @@ Rare Species. Hold very still, you might be one.
 
 @intro_s1717_01
 #: category=intro for_song=s1717_static_in_the_streetlamp
-A gentle one from Cold Fountain. It's called Warm Beside Me.
-I don't have anything funny for this one. Just sit with me.
+This one's an honest confession from Cold Fountain.
+I Practice Looking Bored.
+I tried it. People asked if I needed a nap.
 
 @intro_s1718_01
 #: category=intro for_song=s1718_kitchen_radio_slow_dance

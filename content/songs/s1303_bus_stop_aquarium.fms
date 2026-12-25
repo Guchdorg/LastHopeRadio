@@ -1,6 +1,6 @@
-# teach me to float: 2026-12 mainstream rewrite, batch 5
+# you came with my friend: 2026-12 mainstream rewrite, batch 5
 id: s1303_bus_stop_aquarium
-title: Teach Me to Float
+title: You Came With My Friend
 artist: a199_cold_fountain
 year: 1983
 genre: new_wave
@@ -10,41 +10,48 @@ tod: night
 weather: any
 season: winter
 phase: any
-themes: love, nature
+themes: love, friends, night
 vocal: group
 source: library
 bpm: 88
 key: Bb major
 style: Early 1980s dark danceable post-punk hit single built on relentless synth bass and icy, echoing guitar. Big, punchy drums in a straight, driving beat, with sweeping strings. A haunted, breathy young man sings low, close to the microphone. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 71269
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Blue is falling through the room
-lyrics: Slow as anything you say
-lyrics: All the chairs are drifting loose
-lyrics: All the hours swim away
+lyrics: He told me he had met someone
+lyrics: He said, come out and see
+lyrics: Then you walked in beside him
+lyrics: And you smiled right at me
 
 [section chorus]
 bars: 8
-lyrics: Teach me to float
-lyrics: Teach me to float
-lyrics: I have been a stone so long
-lyrics: Teach me, teach me to float
+lyrics: You came with my friend
+lyrics: You'll go home with my friend
+lyrics: I can't say a word
+lyrics: You came with my friend
 
 [section verse2]
 bars: 8
-lyrics: Silver breathing, silver skin
-lyrics: Words go up in little rings
-lyrics: You are where the light gets in
-lyrics: Your wet hair drags me down in rings
+lyrics: He goes to get the coats
+lyrics: You ask me how I've been
+lyrics: You stand a little closer
+lyrics: I step away again
 
 [section solo]
 bars: 8
+
+[section bridge]
+bars: 8
+lyrics: I could love you all my life
+lyrics: I think I will, it's true
+lyrics: But he would give me anything
+lyrics: So I won't ask for you
 
 [section outro]
 bars: 8

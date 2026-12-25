@@ -1,6 +1,6 @@
-# light years late: 2026-12 mainstream rewrite, batch 5
+# we only talked: 2026-12 mainstream rewrite, batch 5
 id: s0105_lamp_room_radio
-title: Light Years Late
+title: We Only Talked
 artist: a129_lazlo_kerr
 year: 1986
 genre: new_wave
@@ -10,47 +10,49 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, loss, night
+themes: love, night
 vocal: m
 source: library
 bpm: 120
 key: Bb major
 style: Mid 1980s dark romantic synth-pop hit single built on deep sequenced bass and cathedral-like synth choirs. A crisp drum machine in a bouncing, danceable groove, with soft, atmospheric synth pads. A cool, brooding young Englishman sings low, smooth and even, with long straight notes. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 10501
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: I see you shining where you were
-lyrics: So clear, so close, so sure
-lyrics: But what arrives is very old
-lyrics: It left you long before
+lyrics: The bar in our hotel
+lyrics: Was closing for the night
+lyrics: You had a ring, I had one
+lyrics: We knew it wasn't right
 
 [section chorus]
-bars: 8
-lyrics: Light years late
-lyrics: Your love comes in light years late
-lyrics: Still I stand here, still I wait
-lyrics: Light years late
+bars: 12
+lyrics: We only talked
+lyrics: That's all we did
+lyrics: We only talked
+lyrics: So why do we hide it?
+lyrics: We only talked
 
 [section verse2]
 bars: 8
-lyrics: Perhaps you've burned away by now
-lyrics: Perhaps you're someone new
-lyrics: I turn my face up anyhow
-lyrics: And take what's coming through
+lyrics: You told me things you want
+lyrics: And never say at home
+lyrics: I told you I feel empty
+lyrics: Even when I'm not alone
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Shine on, shine on
-lyrics: Though you're gone
-lyrics: Shine on
+lyrics: You stood up at five
+lyrics: You almost touched my face
+lyrics: I'll tell my wife we only talked
+lyrics: She'll see it on my face
 
 [section outro]
 bars: 8

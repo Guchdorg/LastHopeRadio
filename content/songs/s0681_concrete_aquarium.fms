@@ -1,6 +1,6 @@
-# the lamp stays lit: 2026-12 mainstream rewrite, batch 5
+# i was warned about you: 2026-12 mainstream rewrite, batch 5
 id: s0681_concrete_aquarium
-title: The Lamp Stays Lit
+title: I Was Warned About You
 artist: a129_lazlo_kerr
 year: 1985
 genre: new_wave
@@ -10,7 +10,7 @@ tod: any
 weather: rain
 season: any
 phase: any
-themes: love, hope, home
+themes: love, night
 vocal: m
 source: library
 bpm: 97
@@ -24,34 +24,34 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: Go as far as you must go
-lyrics: Past the reach of any call
-lyrics: I won't ask you what you know
-lyrics: Shoot the dark a flare and fall
+lyrics: My friend said, don't go near her
+lyrics: My brother said the same
+lyrics: They told me what you do to men
+lyrics: They even gave me names
 
 [section chorus]
 bars: 8
-lyrics: The lamp stays lit
-lyrics: The lamp stays lit
-lyrics: Let the whole black ocean take me
-lyrics: The lamp stays lit
+lyrics: I was warned about you
+lyrics: I heard every word
+lyrics: I was warned about you
+lyrics: And I liked what I heard
 
 [section verse2]
 bars: 8
-lyrics: Let them say you're never coming
-lyrics: Let them say I'm wasting years
-lyrics: I can hear the engine humming
-lyrics: I'm the one who's waiting here
+lyrics: You tell me that it's true
+lyrics: You say you never stay
+lyrics: You give me time to leave
+lyrics: I pull my chair your way
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Turning, turning
-lyrics: Slow and white
-lyrics: Turning, turning
-lyrics: Every night
+lyrics: I know how this will end
+lyrics: I can see it from the start
+lyrics: Go ahead and do it
+lyrics: I came here with my heart
 
 [section outro]
 bars: 8

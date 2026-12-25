@@ -1,6 +1,6 @@
-# under no flag: 2026-12 mainstream rewrite, batch 5
+# not my hero: 2026-12 mainstream rewrite, batch 5
 id: s0106_bus_stop_on_bardstown_road
-title: Under No Flag
+title: Not My Hero
 artist: a130_angular_sunday
 year: 1987
 genre: new_wave
@@ -10,7 +10,7 @@ tod: evening
 weather: any
 season: any
 phase: any
-themes: freedom, hope
+themes: faith, freedom
 vocal: group
 source: library
 bpm: 125
@@ -24,33 +24,34 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: They drew a line across the snow
-lyrics: They told us where the good ones go
-lyrics: We read the map and turned it round
-lyrics: We left our boots, we left the town
+lyrics: They hang his picture high
+lyrics: They say he'll save us all
+lyrics: They want me on my feet
+lyrics: When he walks into the hall
 
 [section chorus]
 bars: 8
-lyrics: Under no flag
-lyrics: Under no name
-lyrics: We walk out under no flag
-lyrics: And we won't walk back the same
+lyrics: He's not my hero
+lyrics: I won't sing his song
+lyrics: He's not my hero
+lyrics: You can all sing along
 
 [section verse2]
 bars: 8
-lyrics: The drums are loud on either side
-lyrics: They want a colour, want a tribe
-lyrics: I only want your open hand
-lyrics: The colour of no promised land
+lyrics: My friends all wear his colors
+lyrics: They ask what's wrong with me
+lyrics: I've heard him talk for hours
+lyrics: I don't see what they see
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Let them wave
-lyrics: Let them wave
-lyrics: We were never theirs to save
+lyrics: I want to believe
+lyrics: In something, I do
+lyrics: But not a man who tells me
+lyrics: What I have to do
 
 [section outro]
 bars: 8

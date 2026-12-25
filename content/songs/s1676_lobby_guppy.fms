@@ -1,6 +1,6 @@
-# hold that minute: 2026-12 mainstream rewrite, batch 5
+# like you never left: 2026-12 mainstream rewrite, batch 5
 id: s1676_lobby_guppy
-title: Hold That Minute
+title: Like You Never Left
 artist: a199_cold_fountain
 year: 1983
 genre: new_wave
@@ -10,49 +10,47 @@ tod: evening
 weather: any
 season: any
 phase: any
-themes: love, hope
+themes: friends, night, memory
 vocal: group
 source: library
 bpm: 106
 key: A major
 style: Early 1980s dark danceable post-punk hit single built on relentless synth bass and icy, echoing guitar. A crisp drum machine in a bouncing, danceable groove, with piano chords and a bold lead-synth hook. A haunted, breathy young man sings low, close to the microphone. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 72802
-form: intro verse chorus verse2 chorus solo bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Your train is breathing at the gate
-lyrics: The big hand twitches like a knife
-lyrics: I'd rob a bank to make it wait
-lyrics: I'd give the thief my only life
+lyrics: Seven years without a word
+lyrics: Then you're ringing my bell
+lyrics: You've lost a little hair
+lyrics: You still tell stories well
 
 [section chorus]
-bars: 8
-lyrics: Hold that minute
-lyrics: (hold it, hold it)
-lyrics: Fit a lifetime in it
-lyrics: Hold that minute
-lyrics: Don't let it go
+bars: 12
+lyrics: It's like you never left
+lyrics: (never left)
+lyrics: Sit down, take my chair
+lyrics: It's like you never left
+lyrics: (never left)
+lyrics: Like you were always there
 
 [section verse2]
 bars: 8
-lyrics: The porter's frozen in mid shout
-lyrics: A pigeon hangs above your hair
-lyrics: If we stop kissing, time gets out
-lyrics: So don't you dare come up for air
-
-[section solo]
-bars: 8
+lyrics: We walk until it's morning
+lyrics: We argue the same way
+lyrics: You still owe me money
+lyrics: You still say you'll pay
 
 [section bridge]
 bars: 8
-lyrics: Tick
-lyrics: No
-lyrics: Tick
-lyrics: Not yet
+lyrics: I was angry for a while
+lyrics: You could have called, you know
+lyrics: Then you did that stupid laugh
+lyrics: And I let it go
 
 [section outro]
 bars: 8

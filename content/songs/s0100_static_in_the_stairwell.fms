@@ -1,6 +1,6 @@
-# touch the red key: 2026-12 mainstream rewrite, batch 5
+# i am perfectly fine: 2026-12 mainstream rewrite, batch 5
 id: s0100_static_in_the_stairwell
-title: Touch the Red Key
+title: I Am Perfectly Fine
 artist: a124_cold_harbor_switch
 year: 1982
 genre: new_wave
@@ -10,49 +10,51 @@ tod: any
 weather: any
 season: any
 phase: any
-themes: freedom, humor
+themes: love, loss, humor
 vocal: group
 source: library
 bpm: 125
 key: F major
 style: Early 1980s early electronic new wave hit single built on analog sequencers and clanking metallic percussion. A crisp drum machine in a straight, driving beat, with soft, atmospheric synth pads. A deadpan, icy young man sings low and flat, clipped and mechanical, no vibrato. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 10001
-form: intro chorus verse chorus verse2 chorus solo bridge chorus chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
-[section chorus]
-bars: 8
-lyrics: Touch the red key
-lyrics: (go on, go on)
-lyrics: I dare your little finger
-lyrics: Touch the red key
-lyrics: You won't get back
-
 [section verse]
 bars: 8
-lyrics: Grey suit
-lyrics: Grey plan
-lyrics: Nice life
-lyrics: Tin can
+lyrics: She left me on a Sunday
+lyrics: I have not cried at all
+lyrics: I ironed seven shirts
+lyrics: And then I washed the wall
+
+[section chorus]
+bars: 12
+lyrics: I am perfectly fine
+lyrics: (Perfectly fine)
+lyrics: I eat, I work, I sleep
+lyrics: I am perfectly fine
+lyrics: (Perfectly fine)
+lyrics: I said it twice this week
 
 [section verse2]
 bars: 8
-lyrics: First touch
-lyrics: Lost my name
-lyrics: Still grin
-lyrics: Still came
+lyrics: My friends say I look tired
+lyrics: My friends say I look thin
+lyrics: They come around on Fridays
+lyrics: I do not let them in
 
 [section solo]
 bars: 8
 
 [section bridge]
-bars: 8
-lyrics: Big flash
-lyrics: Bare wire
-lyrics: You blink
-lyrics: You're a liar
+bars: 12
+lyrics: Why do you ask me?
+lyrics: I told you I'm fine
+lyrics: Did she say something?
+lyrics: (She did not)
+lyrics: Fine
 
 [section outro]
 bars: 8

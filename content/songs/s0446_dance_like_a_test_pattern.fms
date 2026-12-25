@@ -1,6 +1,6 @@
-# step two is you: 2026-12 mainstream rewrite, batch 5
+# only when you're bored: 2026-12 mainstream rewrite, batch 5
 id: s0446_dance_like_a_test_pattern
-title: Step Two Is You
+title: Only When You're Bored
 artist: a124_cold_harbor_switch
 year: 1983
 genre: new_wave
@@ -10,48 +10,46 @@ tod: day
 weather: any
 season: any
 phase: any
-themes: love, loss, memory
+themes: love, night
 vocal: group
 source: library
 bpm: 120
 key: B minor
 style: Early 1980s early electronic new wave hit single built on analog sequencers and clanking metallic percussion. Hard programmed drums up front in a slinky, heavily syncopated groove. A deadpan, icy young man sings low and flat, clipped and mechanical, no vibrato. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 44638
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Step one, I stand alone
-lyrics: Arms held as they were shown
-lyrics: Count four, begin to sway
-lyrics: The next part walked away
+lyrics: He's out of town on business
+lyrics: There's nothing on TV
+lyrics: Your friends have all gone sleeping
+lyrics: And so you call for me
 
 [section chorus]
-bars: 8
-lyrics: Step one is me
-lyrics: Step two is you
-lyrics: Step two is you
-lyrics: What do I do
+bars: 12
+lyrics: You only want me
+lyrics: Only when you're bored
+lyrics: I know it, I know it
+lyrics: I still come to your door
+lyrics: Only when you're bored
 
 [section verse2]
 bars: 8
-lyrics: Step three, I turn around
-lyrics: Nobody to be found
-lyrics: I do it all the same
-lyrics: Each move without a name
-
-[section solo]
-bars: 8
+lyrics: You pour me something cold
+lyrics: You tell me that you care
+lyrics: You're looking at the clock
+lyrics: While your hand is in my hair
 
 [section bridge]
 bars: 8
-lyrics: Left, right
-lyrics: You were here
-lyrics: Left, right
-lyrics: Disappear
+lyrics: I should let it ring
+lyrics: I should let it be
+lyrics: But you sound so lonely
+lyrics: And it works on me
 
 [section outro]
 bars: 8

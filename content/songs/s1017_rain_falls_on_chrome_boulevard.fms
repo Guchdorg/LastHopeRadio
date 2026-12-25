@@ -1,6 +1,6 @@
-# wait for green: 2026-12 mainstream rewrite, batch 5
+# give me till friday: 2026-12 mainstream rewrite, batch 5
 id: s1017_rain_falls_on_chrome_boulevard
-title: Wait for Green
+title: Give Me Till Friday
 artist: a199_cold_fountain
 year: 1984
 genre: new_wave
@@ -10,7 +10,7 @@ tod: night
 weather: any
 season: winter
 phase: any
-themes: hope, love
+themes: love, hope
 vocal: group
 source: library
 bpm: 108
@@ -24,34 +24,34 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: Across the street you stand
-lyrics: A hundred people, one command
-lyrics: Nobody moves a shoe
-lyrics: Nobody looks but you
+lyrics: I asked you to leave with me
+lyrics: I asked you face to face
+lyrics: You didn't laugh, you didn't cry
+lyrics: You just looked around your place
 
 [section chorus]
 bars: 8
-lyrics: Wait for green
-lyrics: Wait for green
-lyrics: All my life I wait for green
-lyrics: Then I'm coming over
+lyrics: Give me till Friday, you said
+lyrics: Give me till Friday
+lyrics: I can't say yes, I can't say no
+lyrics: Give me till Friday
 
 [section verse2]
 bars: 8
-lyrics: They tell us when to go
-lyrics: They tell us what we ought to know
-lyrics: I've been so good so long
-lyrics: Tell me that I'm wrong
+lyrics: Now I jump when the phone rings
+lyrics: It's only someone selling things
+lyrics: I packed my bag on Monday night
+lyrics: I've checked it twice, it's packed all right
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Red, red, how long
-lyrics: Red, red, so long
-lyrics: One foot off the edge
-lyrics: One foot off
+lyrics: If it's no, I'll still go
+lyrics: I'm telling you I will
+lyrics: But I bought two tickets
+lyrics: And I'm hoping still
 
 [section outro]
 bars: 8

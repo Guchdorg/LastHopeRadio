@@ -1,6 +1,6 @@
-# one red bar: 2026-12 mainstream rewrite, batch 5
+# say no if it's no: 2026-12 mainstream rewrite, batch 5
 id: s0536_sleep_study
-title: One Red Bar
+title: Say No If It's No
 artist: a124_cold_harbor_switch
 year: 1983
 genre: new_wave
@@ -10,53 +10,49 @@ tod: night, morning
 weather: any
 season: any
 phase: any
-themes: love, loss
+themes: love, hope
 vocal: group
 source: library
 bpm: 106
 key: C major
 style: Early 1980s early electronic new wave hit single built on analog sequencers and clanking metallic percussion. A crisp drum machine in a slinky, heavily syncopated groove, with sharp, robotic synth stabs. A deadpan, icy young man sings low and flat, clipped and mechanical, no vibrato. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 49938
-form: intro verse chorus verse2 chorus bridge verse3 chorus chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Little red light
-lyrics: Blinking in me
-lyrics: Slower at night
-lyrics: Harder to see
+lyrics: I told you that I love you
+lyrics: You said, that's nice to hear
+lyrics: You said you'd have to think
+lyrics: That was almost a year
 
 [section chorus]
-bars: 8
-lyrics: One red bar
-lyrics: (one, one)
-lyrics: Spend it on me
-lyrics: Or watch me go
-lyrics: One red bar
+bars: 12
+lyrics: Say no if it's no
+lyrics: I can take it, I swear
+lyrics: Say no if it's no
+lyrics: Don't leave me there
+lyrics: Say no if it's no
 
 [section verse2]
 bars: 8
-lyrics: Words coming long
-lyrics: Eyes going dim
-lyrics: Kiss like a plug
-lyrics: Give me your skin
+lyrics: You still meet me for dinner
+lyrics: You still hold on to my arm
+lyrics: You talk about your sister
+lyrics: You think it does no harm
+
+[section solo]
+bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Say no
-lyrics: Say no
-lyrics: And the whole room
-lyrics: Goes slow
-
-[section verse3]
-bars: 8
-lyrics: Now you are bright
-lyrics: Humming with me
-lyrics: You took my light
-lyrics: You keep the key
+lyrics: I don't want to hear it
+lyrics: I'm lying when I say
+lyrics: I can take it, I can take it
+lyrics: Just don't say it today
 
 [section outro]
 bars: 8

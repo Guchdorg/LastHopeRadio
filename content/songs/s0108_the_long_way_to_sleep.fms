@@ -1,6 +1,6 @@
-# who owns the sky: 2026-12 mainstream rewrite, batch 5
+# every time i quit you: 2026-12 mainstream rewrite, batch 5
 id: s0108_the_long_way_to_sleep
-title: Who Owns the Sky
+title: Every Time I Quit You
 artist: a129_lazlo_kerr
 year: 1987
 genre: new_wave
@@ -10,12 +10,12 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: freedom, night
+themes: love, loss
 vocal: m
 source: library
-bpm: 100
-key: A minor
-style: Late 1980s dark romantic synth-pop hit single built on deep sequenced bass and cathedral-like synth choirs. Big, punchy drums in a slow, swaying pulse, with clean, clipped rhythm guitar and soft, atmospheric synth pads. A cool, brooding young Englishman sings low, smooth and even, with long straight notes. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
+bpm: 112
+key: E major
+style: Late 1980s dark romantic synth-pop hit single built on deep sequenced bass and cathedral-like synth choirs. Big, punchy drums in a slow, swaying pulse, with clean, clipped rhythm guitar, warm electric piano and soft, atmospheric synth pads. A cool, brooding young Englishman sings low, smooth and even, with long straight notes. The delivery is dry and direct, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 10801
 form: intro verse chorus verse2 chorus bridge chorus outro
 
@@ -24,32 +24,32 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: They bought the towers and the shore
-lyrics: They put a price upon the rain
-lyrics: They put a camera on the door
-lyrics: They looked above and staked a claim
+lyrics: I told my friends it's over
+lyrics: I threw your key away
+lyrics: I was doing so much better
+lyrics: Till you called me yesterday
 
 [section chorus]
-bars: 8
-lyrics: Who owns the sky
-lyrics: (who owns it)
-lyrics: Who sold the sky
-lyrics: You never asked me
-lyrics: Who owns the sky
+bars: 12
+lyrics: Every time I quit you
+lyrics: You find me in the end
+lyrics: I swear that it's the last time
+lyrics: Then I do it all again
+lyrics: Every time I quit you
 
 [section verse2]
 bars: 8
-lyrics: Their little lamps go sailing round
-lyrics: They read our letters from the height
-lyrics: They want us quiet on the ground
-lyrics: They hear us whisper late at night
+lyrics: You never say you're sorry
+lyrics: You never say you'll stay
+lyrics: You just turn down the lights
+lyrics: And I give myself away
 
 [section bridge]
 bars: 8
-lyrics: Not yours
-lyrics: Not yours
-lyrics: The dark was never
-lyrics: Yours
+lyrics: I don't want to want you
+lyrics: I don't want to need you
+lyrics: I don't want to want you
+lyrics: But I do
 
 [section outro]
 bars: 8

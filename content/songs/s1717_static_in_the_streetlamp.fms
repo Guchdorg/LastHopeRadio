@@ -1,6 +1,6 @@
-# warm beside me: 2026-12 mainstream rewrite, batch 5
+# i practice looking bored: 2026-12 mainstream rewrite, batch 5
 id: s1717_static_in_the_streetlamp
-title: Warm Beside Me
+title: I Practice Looking Bored
 artist: a199_cold_fountain
 year: 1984
 genre: new_wave
@@ -10,47 +10,46 @@ tod: morning
 weather: any
 season: winter
 phase: any
-themes: loss, love, memory
+themes: loss, night, humor
 vocal: group
 source: library
 bpm: 117
 key: Bb major
 style: Mid 1980s dark danceable post-punk hit single built on relentless synth bass and icy, echoing guitar. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion, piano chords and sharp, robotic synth stabs. A haunted, breathy young man sings low, close to the microphone. The delivery is dry and direct, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 52019
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: You stood up without a sound
-lyrics: Took your ticket, took your bag
-lyrics: I was looking at the ground
-lyrics: I was trying not to ask
+lyrics: I lean against the bar
+lyrics: I never clap or cheer
+lyrics: I act like I have somewhere
+lyrics: Much better than here
 
 [section chorus]
-bars: 8
-lyrics: Warm beside me
-lyrics: The place you left is warm beside me
-lyrics: I keep my hand there
-lyrics: While it's warm beside me
+bars: 12
+lyrics: I practice looking bored
+lyrics: I do it very well
+lyrics: I'm lonely as can be
+lyrics: But you could never tell
+lyrics: I practice looking bored
 
 [section verse2]
 bars: 8
-lyrics: Someone wants to take your space
-lyrics: I say no, I say it's taken
-lyrics: All that's left of your embrace
-lyrics: Going cooler while I'm waiting
-
-[section solo]
-bars: 8
+lyrics: You asked if I was all right
+lyrics: I shrugged and looked away
+lyrics: I wanted you to sit down
+lyrics: I didn't know what to say
 
 [section bridge]
 bars: 8
-lyrics: Don't go cold
-lyrics: Not yet, not yet
-lyrics: Don't go cold
+lyrics: I want to laugh out loud
+lyrics: I want to be a fool
+lyrics: I want to say I like you
+lyrics: But I have to be cool
 
 [section outro]
 bars: 8

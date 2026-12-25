@@ -1,6 +1,6 @@
-# it knows our names: 2026-12 mainstream rewrite, batch 5
+# if anyone is listening: 2026-12 mainstream rewrite, batch 5
 id: s0222_inventory_man
-title: It Knows Our Names
+title: If Anyone Is Listening
 artist: a129_lazlo_kerr
 year: 1987
 genre: new_wave
@@ -10,49 +10,47 @@ tod: evening
 weather: any
 season: fall
 phase: any
-themes: hope, night
+themes: faith, hope, night
 vocal: m
 source: library
 bpm: 107
 key: G minor
 style: Late 1980s dark romantic synth-pop hit single built on deep sequenced bass and cathedral-like synth choirs. Hard programmed drums up front in a bouncing, danceable groove, with busy hand percussion, bright horn stabs, piano chords and sharp, robotic synth stabs. A cool, brooding young Englishman sings low, smooth and even, with long straight notes. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 18439
-form: intro verse chorus verse2 chorus solo bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Every phone in every tower
-lyrics: Ringing at the stroke of three
-lyrics: No one dialled it, no one power
-lyrics: Breathing softly, asking me
+lyrics: I don't believe in much
+lyrics: I've said it all my life
+lyrics: I laugh at people praying
+lyrics: But I'm on my knees tonight
 
 [section chorus]
-bars: 8
-lyrics: It knows our names
-lyrics: (it knows)
-lyrics: Up past the weather
-lyrics: It knows our names
-lyrics: And it's calling them in order
+bars: 12
+lyrics: If anyone is listening
+lyrics: (listening)
+lyrics: I need a little sign
+lyrics: If anyone is listening
+lyrics: (listening)
+lyrics: I'm calling down the line
 
 [section verse2]
 bars: 8
-lyrics: On Ninth Street all the windows rise
-lyrics: The sleepers walk out in their sheets
-lyrics: They turn their palms, they close their eyes
-lyrics: A silver humming fills the streets
-
-[section solo]
-bars: 8
+lyrics: My brother's in a hospital
+lyrics: His hand is cold in mine
+lyrics: I'd give up all my clever words
+lyrics: To hear him say he's fine
 
 [section bridge]
 bars: 8
-lyrics: Don't answer
-lyrics: Don't answer
-lyrics: You answered
-lyrics: Too late
+lyrics: I don't know your name
+lyrics: I don't know the way
+lyrics: I'll feel like a fool
+lyrics: I'm asking anyway
 
 [section outro]
 bars: 8

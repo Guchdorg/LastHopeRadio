@@ -1,6 +1,6 @@
-# leave your hand there: 2026-12 mainstream rewrite, batch 5
+# missed it on purpose: 2026-12 mainstream rewrite, batch 5
 id: s1135_transfer_at_fifth_and_nowhere
-title: Leave Your Hand There
+title: Missed It on Purpose
 artist: a199_cold_fountain
 year: 1984
 genre: new_wave
@@ -10,42 +10,49 @@ tod: night
 weather: any
 season: winter
 phase: any
-themes: love, hope
+themes: love, night
 vocal: group
 source: library
 bpm: 135
 key: C major
 style: Mid 1980s dark danceable post-punk hit single built on relentless synth bass and icy, echoing guitar. Big, punchy drums in a straight, driving beat, with strummed acoustic guitar, piano chords and soft, atmospheric synth pads. A haunted, breathy young man sings low, close to the microphone. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 80070
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
-bars: 12
+bars: 8
 
 [section verse]
-bars: 12
-lyrics: I was junk behind a door
-lyrics: Rust where all the talking goes
-lyrics: Then your thumb ran down my cord
-lyrics: Now I'm lit from mouth to toes
+bars: 8
+lyrics: You asked me for a light
+lyrics: I don't even smoke
+lyrics: I bought a box of matches
+lyrics: To stay and hear you joke
 
 [section chorus]
 bars: 12
-lyrics: Leave your hand there
-lyrics: (leave it, leave it)
-lyrics: Take it off and I go black
-lyrics: Leave your hand there
-lyrics: I might not come back
+lyrics: That was my last train
+lyrics: And I missed it on purpose
+lyrics: I watched it go
+lyrics: I missed it on purpose
+lyrics: Don't tell me it's not worth it
 
 [section verse2]
-bars: 12
-lyrics: I can sing and I can spin
-lyrics: I throw sparks across the floor
-lyrics: You look bored, you check the time
-lyrics: Don't you dare walk out that door
+bars: 8
+lyrics: You say you live across town
+lyrics: I say I'm going that way
+lyrics: I'm not going that way
+lyrics: I'd say anything to stay
 
 [section solo]
-bars: 12
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: I have to work at seven
+lyrics: I have a long way to go
+lyrics: I could have run and made it
+lyrics: I just want you to know
 
 [section outro]
-bars: 12
+bars: 8

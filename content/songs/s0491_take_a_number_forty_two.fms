@@ -1,6 +1,6 @@
-# the needle swings: 2026-12 mainstream rewrite, batch 5
+# the grey suit: 2026-12 mainstream rewrite, batch 5
 id: s0491_take_a_number_forty_two
-title: The Needle Swings
+title: The Grey Suit
 artist: a130_angular_sunday
 year: 1986
 genre: new_wave
@@ -10,7 +10,7 @@ tod: day
 weather: any
 season: spring
 phase: any
-themes: love, faith
+themes: love, loss
 vocal: group
 source: library
 bpm: 117
@@ -24,35 +24,35 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: I had a north, I had it fixed
-lyrics: A cold white star, a certain way
-lyrics: Then you walked by me, west of six
-lyrics: And nothing I believed would stay
+lyrics: Your card came in the morning
+lyrics: You're getting married in June
+lyrics: You wrote, please come, it matters
+lyrics: You wrote, I hope to see you soon
 
 [section chorus]
 bars: 12
-lyrics: The needle swings
-lyrics: (swings to you)
-lyrics: The needle swings
-lyrics: Wherever you go
-lyrics: The needle swings
+lyrics: I'll wear the grey suit
+lyrics: The one you liked on me
+lyrics: I'll stand at the back
+lyrics: Where you can see
+lyrics: I'll wear the grey suit
 
 [section verse2]
 bars: 8
-lyrics: You cross the room, it follows round
-lyrics: You leave the town, it leans and shakes
-lyrics: I would be lost, I would be found
-lyrics: I don't know which of these it takes
+lyrics: He seems to be a good man
+lyrics: I wish he was a bore
+lyrics: I don't know why you want me
+lyrics: To stand there by the door
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: North is moving
-lyrics: North has eyes
-lyrics: North is leaving
-lyrics: North replies
+lyrics: If you look at me and stop
+lyrics: If you don't say I do
+lyrics: I'll have the engine running
+lyrics: I'm still waiting for you
 
 [section outro]
 bars: 8
