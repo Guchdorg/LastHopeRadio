@@ -1,44 +1,63 @@
-# glitter tax: batch B02
+# tell me what i did: 2026-12-25 rewrite
 id: s1163_glitter_tax
-title: Glitter Tax
+title: Tell Me What I Did
 artist: a178_nikki_vale
 year: 1988
 genre: pop80s
 mood: upbeat, wry
 energy: 5
-tod: night
+tod: morning
 weather: any
 season: any
 phase: any
-themes: humor, friends, night
+themes: humor, friends, love
 vocal: f
 source: library
 bpm: 126
-style: upbeat synth-pop, gated drums, punchy synth bass, sparkling keys, bright female vocal, big hook, late 1980s dance floor
+style: giddy 1988 dance pop, thumping drum machine, octave synth bass, orchestra hits, bright keys, husky laughing adult female vocal, shouted group hook, morning after panic
 seed: 96141
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:55
+form: intro verse pre-chorus chorus verse2 pre-chorus chorus solo bridge chorus outro
+# est 3:18
 
 [section intro]
 bars: 4
 [section verse]
 bars: 8
-lyrics: Hair spray cloud in the bathroom
-lyrics: Sequins on the floor
-lyrics: Ten more minutes, don't rush me
-lyrics: I'm almost out the door
-[section chorus]
+lyrics: Woke up in sequins
+lyrics: Shoes in the sink
+lyrics: Somebody's necktie
+lyrics: Worse than you think
+lyrics: Twelve books of matches
+lyrics: Cake in a glove
+lyrics: Ronnie, it's Nikki
+lyrics: Help me, my love
+[section pre-chorus]
 bars: 8
-lyrics: Pay the glitter tax
-lyrics: Everything I own sparkles
-lyrics: Pay the glitter tax
-lyrics: Get on the floor
-[section verse2 < verse]
-lyrics: Girls are in the parking lot
-lyrics: Singing at the stars
-lyrics: Someone's got a boom box going
-lyrics: On the hood of a car
+lyrics: Start at the top
+lyrics: Don't let me stop you
+[section chorus]
+bars: 16
+lyrics: Tell me what I did, tell me what I did
+lyrics: Did I dance on the bar, did I blow off the lid
+lyrics: If it's awful, go slow, but don't you dare skip
+lyrics: Come on, honey, tell me what I did
+[section verse2]
+bars: 8
+lyrics: You say at eleven
+lyrics: I went for the mike
+lyrics: Told the whole party
+lyrics: What marriage was like
+lyrics: At twelve I told Gary
+lyrics: Who signs all my pay
+lyrics: He dances like luggage
+lyrics: And should stay away
 [section solo]
-bars: 44
+bars: 8
+[section bridge]
+bars: 8
+lyrics: The man with the dimple who carried me in?
+lyrics: You mean he's still here, and he's shaving his chin?
+lyrics: He's wearing my bathrobe? Well, heaven forbid
+lyrics: Hang up, I'm busy. I'll find out what I did
 [section outro]
 bars: 4

@@ -241,9 +241,9 @@ Nineteen ninety. I'm proud of him, and he's never met me.
 
 @intro_s0383_02
 #: category=intro for_song=s0383_monarch_weather
-Little scraps of sunset, drifting past the schoolyard.
-Kimi Laurent, nineteen ninety, Monarch Weather.
-She was just getting started. Listen to how good it is.
+A porch, a maple, a lawn on a hill.
+She says no, thank you, very nicely.
+Kimi Laurent, nineteen ninety, I Like It Up Here.
 
 @intro_s0384_02
 #: category=intro for_song=s0384_wildflower_highway
@@ -1064,9 +1064,9 @@ I work alone, and I've never felt so lucky.
 
 @intro_s0520_02
 #: category=intro for_song=s0520_wish_on_a_blinking_plane
-On the garage roof with her friend Jo, looking for a star and finding a plane.
-Kimi Laurent, nineteen eighty-nine, Wish on a Blinking Plane.
-The calendar stopped on her, and she was just getting started.
+He's out of town, and she's in his armchair.
+Kimi Laurent, nineteen eighty-nine.
+I Kept the Key. Listen for the stairs.
 
 @intro_s0521_02
 #: category=intro for_song=s0521_after_midnight_request_line

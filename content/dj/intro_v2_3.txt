@@ -723,9 +723,9 @@ This is Pale Stripe.
 
 @intro_s0805_02
 #: category=intro for_song=s0805_umbrella_season
-Kimi Laurent was just getting started when the calendar stopped for everyone.
-It makes me wistful, a little.
-Umbrella Season, nineteen ninety. Everybody's got a leaky roof, so we're even.
+Eight dollars to her name, and she looks rich.
+Kimi Laurent, nineteen ninety.
+Tags Tucked In. I checked my collar.
 
 @intro_s0806_02
 #: category=intro for_song=s0806_double_time_saturday
@@ -1673,8 +1673,8 @@ Mason Jar Moon.
 @intro_s0963_02
 #: category=intro for_song=s0963_neighbor_boy_in_nineteen_eighty_nine
 Nikki Vale is pure glitter, and I refuse to feel guilty.
-Two eggs Monday, butter Tuesday, no cake ever.
-This is I Don't Even Bake.
+This one's full of beauty shop gossip.
+It's Somebody Saw You.
 
 @intro_s0964_02
 #: category=intro for_song=s0964_boardwalk_fireworks

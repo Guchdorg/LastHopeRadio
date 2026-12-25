@@ -1,44 +1,57 @@
-# umbrella season: batch W
+# tags tucked in: 2026-12-25 rewrite
 id: s0805_umbrella_season
-title: Umbrella Season
+title: Tags Tucked In
 artist: a070_kimi_laurent
 year: 1990
 genre: pop80s
-mood: wry, upbeat
-energy: 3
-tod: evening
-weather: rain
-season: spring
+mood: upbeat, wry
+energy: 4
+tod: night
+weather: any
+season: any
 phase: any
-themes: rain, humor, small_town
+themes: humor, love, night
 vocal: f
-bpm: 112
-style: dance pop, bright synths, snappy drums, backing vocals, playful female vocal, light and bouncy, early 1990s
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:09
+bpm: 104
+style: sassy 1990 new jack swing, hard swung drum machine, slap synth bass, orchestra hits, turntable scratches, brassy grown female vocal, half rapped asides, party swagger
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:55
 source: library
 seed: 82229
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: April brings the pouring rain
-lyrics: Puddles on the window pane
-lyrics: Hats and boots and a yellow coat
-lyrics: Splashing past the paper boat
+bars: 16
+lyrics: Three hundred dollars of emerald silk
+lyrics: And I'm living on crackers and powdered milk
+lyrics: It's going back Monday as good as new
+lyrics: So I can't spill a thing and I can't even chew
+lyrics: The cardboard is scratching the small of my spine
+lyrics: I tell them it's Paris, I tell them it's mine
+lyrics: There's a man with a boat and a very nice chin
+lyrics: And I'm smiling like money with the tags tucked in
 [section chorus]
 bars: 8
-lyrics: It's umbrella season
-lyrics: Open up and dance
-lyrics: Umbrella season
-lyrics: Give the clouds a chance
-[section verse2 < verse]
-lyrics: Everybody's got a leaky roof
-lyrics: Everybody's wet, and that's the proof
-lyrics: Share your cover, share your smile
-lyrics: It's umbrella season for a while
-[section solo]
-bars: 40
+lyrics: Tags tucked in, tags tucked in
+lyrics: I've got eight dollars and I look like sin
+lyrics: Don't pour that near me, don't pull that pin
+lyrics: I'm rich till Monday with the tags tucked in
+[section verse2]
+bars: 16
+lyrics: He wants to go dancing, I dance from the knees
+lyrics: He offers spaghetti, I say, "No, please"
+lyrics: He says that he's tired of the girls with a price
+lyrics: He wants something real, and I tell him that's nice
+lyrics: Then he reaches around me to pull me in slow
+lyrics: And there's something that crackles, and now he must know
+lyrics: But he isn't angry, he blushes, he grins
+lyrics: He says, "Easy, lady, I've got mine tucked in"
+[section bridge]
+bars: 8
+lyrics: Two rented people on a Central Park bench
+lyrics: He sells office carpet, I temp and fake French
+lyrics: No boat and no Paris, just us, pretty thin
+lyrics: Kissing so carefully with the tags tucked in
 [section outro]
-bars: 4
+bars: 8

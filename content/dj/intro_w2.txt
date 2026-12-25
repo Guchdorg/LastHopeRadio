@@ -12,8 +12,9 @@ It's called Half the Records. I'd lose that argument. I'd give up the good ones 
 
 @intro_s0294_01
 #: category=intro for_song=s0294_i_asked_first
-Kimi Laurent says somebody has to make the first move, so she does.
-This is I Asked First. Good for you, Kimi.
+Kimi Laurent is shaking hands with the enemy.
+She's met him before. Quite recently.
+This is Nice to Meet You.
 
 @intro_s0295_01
 #: category=intro for_song=s0295_who_blinks_first
@@ -698,8 +699,9 @@ Tell her, Jim. Tell her on Monday.
 
 @intro_s0520_01
 #: category=intro for_song=s0520_wish_on_a_blinking_plane
-Kimi Laurent, Wish on a Blinking Plane.
-Looking for a star, finding an airplane, wishing anyway. I think that's allowed. I think that still works.
+Kimi Laurent, I Kept the Key.
+She gave back everything except one thing.
+I'm not judging. I still have a library book.
 
 @intro_s0522_01
 #: category=intro for_song=s0522_sleep_don_t_come_easy

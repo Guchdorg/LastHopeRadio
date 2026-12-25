@@ -1,53 +1,57 @@
-# big sister rules: est 2:56
+# don't cut in: 2026-12-25 rewrite
 id: s0249_big_sister_rules
-title: Big Sister Rules
+title: Don't Cut In
 artist: a070_kimi_laurent
 year: 1990
 genre: pop80s
-mood: upbeat, defiant
-energy: 5
-tod: day, evening
+mood: melancholy, defiant
+energy: 4
+tod: night
 weather: any
 season: any
 phase: any
-themes: family, freedom
+themes: night, freedom, work
 vocal: f
-bpm: 120
+bpm: 116
 seed: 33119
 source: library
-style: dance pop, bright synths, snappy drums, backing vocals, playful female lead, early 90s, bouncy and confident
-form: intro verse prechorus chorus verse2 prechorus chorus bridge chorus outro
-# est 2:56
+style: hypnotic 1990 deep house pop, minor key, round rolling synth bass, dry drum machine, smoky house piano chords, cool low adult female vocal, late night basement club
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:46
 
 [section intro]
 bars: 8
-[section verse]
-bars: 8
-lyrics: Rule number one: you don't touch my radio
-lyrics: Rule number two: you knock before you go
-lyrics: Rule number three: I'll braid your hair but only on Sundays
-lyrics: Rule number four: nobody messes with you, not on my watch
-[section prechorus]
-bars: 4
-lyrics: I know you think it's bossy
-lyrics: But I'm bossy for a reason
 [section chorus]
 bars: 8
-lyrics: Big sister rules, big sister rules
-lyrics: I'll stand at the school gate and I'll scare away the fools
-lyrics: I'll teach you how to dance and how to cheat at cards
-lyrics: Big sister rules, and I'll always be on guard
+lyrics: Don't cut in, don't cut in
+lyrics: Keep your drink and your line and your grin
+lyrics: Got what I came for right under my skin
+lyrics: This one's mine, don't cut in
+[section verse]
+bars: 16
+lyrics: Friday, I check my briefcase with my coat
+lyrics: Ray on the door doesn't ask for a note
+lyrics: All week I've been nodding, I've smiled till it hurt
+lyrics: At men with opinions on the length of my skirt
+lyrics: Down in the basement the kick drum is low
+lyrics: There's a yard of that floor that is mine, and they know
+lyrics: I shut both my eyes and I don't have a name
+lyrics: I came on my own and I'm leaving the same
 [section verse2]
-bars: 8
-lyrics: Rule number five: you can borrow my best dress
-lyrics: Rule number six: don't tell Mom the mess
-lyrics: Rule number seven: I'll cover for you on the curfew
-lyrics: Rule number eight: I'll be there, and you know it's true
+bars: 16
+lyrics: A tall one in linen says I look sad
+lyrics: Says he's got a cure, and it isn't half bad
+lyrics: I married your cure and I gave it back in June
+lyrics: It snored and it sulked and it hummed out of tune
+lyrics: So go take your cure where the pretty girls are
+lyrics: Or buy yourself something nice at the bar
+lyrics: I'm not playing hard and it isn't a game
+lyrics: So don't waste your cologne and don't ask for my name
 [section bridge]
-bars: 16
-lyrics: When the world gets big and scary, you can hide behind me
-lyrics: I've got elbows and a temper and a loud voice, you see
-lyrics: So take my hand and come on, we've got the whole night
-lyrics: Big sister rules, and it's gonna be all right
+bars: 8
+lyrics: Toward half past three there's a man by the wall
+lyrics: Glasses and shirtsleeves, not dancing at all
+lyrics: He lifts his chin once, then he looks at the floor
+lyrics: He's never come over. God, I like him more
 [section outro]
-bars: 16
+bars: 8

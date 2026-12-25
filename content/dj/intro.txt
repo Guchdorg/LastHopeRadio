@@ -1019,8 +1019,9 @@ Last Hope Radio, one hundred point four.
 
 @intro_s0383_01
 #: category=intro for_song=s0383_monarch_weather
-It's monarch weather, take me with you. I'm light as a feather.
-Monarch Weather, by Kimi Laurent.
+He drew her a house on the back of the bill.
+Kimi Laurent, I Like It Up Here.
+I live on an upper floor too, so I get it.
 
 @intro_s0386_01
 #: category=intro for_song=s0386_bluebird_morning

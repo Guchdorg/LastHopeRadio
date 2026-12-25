@@ -1,50 +1,53 @@
-# kaleidoscope kitchen: batch AE funk
+# till the needle lifts: 2026-12-25 rewrite
 id: s1069_kaleidoscope_kitchen
-title: Kaleidoscope Kitchen
+title: Till the Needle Lifts
 artist: a218_jericho_satin
 year: 1987
 genre: pop80s
-mood: upbeat, hopeful
-energy: 3
-tod: morning, day
-weather: clear
-season: summer
+mood: tender, tense
+energy: 2
+tod: night
+weather: any
+season: any
 phase: any
-themes: humor, home
+themes: love, night
 vocal: m
-bpm: 104
-style: late 1980s psychedelic pop, swirling synths, backwards guitar, sparse funky rhythm guitar, drum machine, dreamy falsetto male vocal, 1987
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:46
+bpm: 76
+style: steamy 1987 Minneapolis slow jam, minor key, sparse drum machine, rubbery synth bass, muted scratch guitar, lush synth pads, aching falsetto male vocal, whispered lines
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:35
 source: library
 seed: 61015
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Breakfast in a dream
-lyrics: Spoons are turning blue
-lyrics: The toaster sings in rhyme
-lyrics: And the sun does too
+bars: 12
+lyrics: You sit on that end and I'll sit over here
+lyrics: I pour us two glasses of something clear
+lyrics: Five songs on this side, and I chose them all slow
+lyrics: I made us a rule, and I want you to know
+lyrics: No finger, no ankle, no innocent kiss
+lyrics: You laugh and you tell me there's nothing to this
 [section chorus]
 bars: 8
-lyrics: Kaleidoscope kitchen
-lyrics: Colors in the cup
-lyrics: Kaleidoscope kitchen
-lyrics: Wake the whole world up
-[section verse2 < verse]
-lyrics: Orange juice is gold
-lyrics: Eggs are drifting by
-lyrics: The clock is playing slow
-lyrics: On a rainbow sky
-[section solo]
-bars: 16
+lyrics: Not till the needle lifts
+lyrics: Ooh, not till the needle lifts
+lyrics: You can look, you can sigh, you can squirm in your seat
+lyrics: Not till the needle lifts
+[section verse2]
+bars: 12
+lyrics: Song number two and you've kicked off a shoe
+lyrics: There's nothing against it, so I kick mine too
+lyrics: Song number three, you're unpinning your hair
+lyrics: You shake it out slow like I'm not even there
+lyrics: Song number four and I'm losing my mind
+lyrics: I'm sitting on both of these fingers of mine
 [section bridge]
 bars: 8
-lyrics: Turn it round
-lyrics: Turn it right
-lyrics: Every morning
-lyrics: Something bright
+lyrics: Last song is long and it goes on and on
+lyrics: I'd like to have words with whoever wrote that song
+lyrics: You kneel by the player, your hand near my knees
+lyrics: "What if I bumped it?" Oh, baby. Yes. Please
 [section outro]
-bars: 4
+bars: 8

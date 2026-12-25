@@ -1,48 +1,57 @@
-# two laps past midnight: batch B05
+# get the story right: 2026-12-25 rewrite
 id: s1289_two_laps_past_midnight
-title: Two Laps Past Midnight
+title: Get the Story Right
 artist: a178_nikki_vale
 year: 1987
 genre: pop80s
-mood: upbeat, hopeful
-energy: 4
-tod: night
+mood: upbeat, defiant
+energy: 5
+tod: day, evening
 weather: any
-season: summer
+season: any
 phase: any
-themes: love, night, friends
+themes: love, freedom, humor
 vocal: f
 source: library
 bpm: 124
-style: upbeat synth-pop, gated drums, punchy synth bass, sparkling keys, bright female vocal, big hook, 1987 production, roller rink dance floor energy
+style: brassy 1987 synth pop, stomping gated drums, punchy synth bass, synth brass fanfares, bold laughing adult female vocal, chanted backing shouts, victorious hook
 seed: 70751
-form: intro verse prechorus chorus verse2 prechorus chorus solo chorus chorus outro
-# est 2:58
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:35
 
-[section verse]
-bars: 8
-lyrics: Disco ball is spinning
-lyrics: Rental skates are tight
-lyrics: Every light is pink and blue
-lyrics: I'm gliding through the night
-[section prechorus]
-bars: 4
-lyrics: One more song
-lyrics: Don't turn on the lights
-[section chorus]
-bars: 8
-lyrics: Two laps past midnight
-lyrics: We're flying
-lyrics: Two laps past midnight
-lyrics: We're not trying
-[section verse2 < verse]
-lyrics: You held my hand around the curve
-lyrics: Sparks are in the air
-lyrics: Everyone is spinning
-lyrics: And we don't care
 [section intro]
 bars: 4
+[section verse]
+bars: 16
+lyrics: I hear I'm a scandal at Trinity Church
+lyrics: I hear I left Harold alone in the lurch
+lyrics: I hear there's a banker, I hear there's a yacht
+lyrics: Girls, this is Columbus. A yacht we have not
+lyrics: You huddle at lunch with your menus up high
+lyrics: And you whisper so loud that the waiters reply
+lyrics: Marlene does the talking, Joanne takes the notes
+lyrics: And Bev adds the parts where I take off my clothes
+[section chorus]
+bars: 8
+lyrics: Get the story right, get the story right
+lyrics: I didn't sneak out, I walked out in daylight
+lyrics: I kept my own car and I sleep fine at night
+lyrics: If you're gonna talk, get the story right
+[section verse2]
+bars: 16
+lyrics: He isn't a banker, he tunes up pianos
+lyrics: He's got patient hands and he knows where each key goes
+lyrics: He's twenty-nine, Joanne, go on, do your math
+lyrics: He laughs at my jokes and he runs me a bath
+lyrics: Harold got the sofa, the mower, the pew
+lyrics: I got back my Saturdays. What about you?
 [section solo]
-bars: 28
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Marlene, you look peaked, and I say this with care
+lyrics: It's been a long winter under all of that hair
+lyrics: I'll give you his number, he does uprights and grands
+lyrics: You could use a good tuning. He's good with his hands
 [section outro]
 bars: 4

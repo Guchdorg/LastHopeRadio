@@ -1,50 +1,55 @@
-# cord around my finger: est 2:58
+# thursday woman: 2026-12-25 rewrite
 id: s1121_cord_around_my_finger
-title: Cord Around My Finger
+title: Thursday Woman
 artist: a178_nikki_vale
 year: 1987
 genre: pop80s
-mood: upbeat, wry
-energy: 4
-tod: day
+mood: melancholy, tender
+energy: 3
+tod: evening, night
 weather: any
-season: spring
+season: any
 phase: any
-themes: love, humor
+themes: love, loss, night
 vocal: f
 source: library
-bpm: 124
-style: upbeat synth-pop, gated drums, punchy synth bass, sparkling keys, bright female vocal, big hook, 1980s synth-pop, gated drums, punchy synth bass, sparkling keys, bright female vocal, big hook, shiny late 80s production
+bpm: 100
+style: aching 1987 synth pop, minor key, big gated drums, slow punchy synth bass, chiming keys, full throated adult female vocal, lonely verses, huge chorus
 seed: 35965
-form: intro verse chorus verse2 chorus bridge solo chorus outro
-# est 2:58
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:53
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Stretched the phone cord across the hall
-lyrics: Hiding in the closet from the wall
-lyrics: He's on the line and he's saying my name
-lyrics: My heart's going wild like a pinball game
+bars: 16
+lyrics: I broil him the steak that he's not allowed
+lyrics: I get him in stocking feet, far from the crowd
+lyrics: I bought the good glasses, I turn down the sheets
+lyrics: On Thursdays from seven my life is complete
+lyrics: He talks about her when he's had two or three
+lyrics: She's taking a class and she's planted a tree
+lyrics: I nod like a nurse and I rub at his back
+lyrics: And I know that she takes her coffee black
 [section chorus]
 bars: 8
-lyrics: Cord around my finger, round and round
-lyrics: Cord around my finger, can't come down
-lyrics: Say it one more time, say it again
-lyrics: Cord around my finger, you're my friend
-[section verse2 < verse]
-lyrics: Mama's calling dinner but I'm in too deep
-lyrics: Little sister's listening, I hear her creep
-lyrics: He asks if I'm busy, I say not at all
-lyrics: Counting the loops along the wall
+lyrics: I'm a Thursday woman, I'm a quarter to ten
+lyrics: When he looks at his watch and he's hers again
+lyrics: She's got six days and his name on the door
+lyrics: Thursday woman, what are you waiting for
+[section verse2]
+bars: 12
+lyrics: Christmas fell Thursday, I thought I had won
+lyrics: I roasted a bird and I waited till one
+lyrics: He came by on Friday, so sorry, so sweet
+lyrics: With a scarf in a box and no time to eat
+lyrics: The ribbon was curled and the corners were flat
+lyrics: And I knew who had wrapped it. She's good at that
 [section bridge]
 bars: 8
-lyrics: Then the line goes quiet and I hold my breath
-lyrics: He says see you Friday, and I'm blessed
-lyrics: Hang up the receiver, spin on my toes
-lyrics: The cord is a ribbon and my heart knows
-[section solo]
-bars: 36
+lyrics: Last week at the market I stood in her line
+lyrics: A tired pretty woman with eyes just like mine
+lyrics: She was buying his razors, I think that she knew
+lyrics: And she smiled at me kindly. The worst she could do
 [section outro]
-bars: 4
+bars: 8

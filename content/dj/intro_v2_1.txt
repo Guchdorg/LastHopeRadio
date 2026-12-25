@@ -473,8 +473,9 @@ I've had that rule with the mailman for years.
 
 @intro_s0091_02
 #: category=intro for_song=s0091_sticker_on_my_notebook
-Initials on the hand, washed off, drawn again. A purple pen that never came back.
-Kimi Laurent, Sticker on My Notebook, ninety.
+A word of advice from Kimi Laurent, ninety.
+Be careful what you say half asleep.
+This is You Quoted Me.
 
 @intro_s0092_02
 #: category=intro for_song=s0092_sparklers
@@ -1054,8 +1055,9 @@ Name Tag Summer. Hello, my name is Milo.
 
 @intro_s0205_02
 #: category=intro for_song=s0205_corner_office_someday
-Taking the stairs at seven forty-five, a briefcase full of nothing, and a plan. Kimi Laurent, ninety-one.
-Corner Office Someday.
+Vice president at a quarter to five,
+and eleven blocks in a four-inch shoe.
+Kimi Laurent, ninety-one. Be Happy for Me.
 
 @intro_s0206_02
 #: category=intro for_song=s0206_double_shift_dreams
@@ -1277,8 +1279,9 @@ Grounded Till Graduation.
 
 @intro_s0249_02
 #: category=intro for_song=s0249_big_sister_rules
-Rule one, don't touch the radio. Rule two, knock first. Kimi Laurent, nineteen ninety.
-Big Sister Rules. I'd follow them.
+A tall man in linen has a cure for her.
+She's already had it, thank you.
+Kimi Laurent, nineteen ninety. Don't Cut In.
 
 @intro_s0250_02
 #: category=intro for_song=s0250_dad_dances_anyway
@@ -1504,8 +1507,9 @@ Skating Rink Slow Song.
 
 @intro_s0294_02
 #: category=intro for_song=s0294_i_asked_first
-Everybody says wait by the wall. She walked up unrehearsed. Kimi Laurent, ninety.
-I Asked First.
+Two rival firms, one dinner, table nine.
+Kimi Laurent, ninety. Nice to Meet You.
+Please don't ask me to pass the salt.
 
 @intro_s0295_02
 #: category=intro for_song=s0295_who_blinks_first

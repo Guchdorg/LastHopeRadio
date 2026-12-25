@@ -122,9 +122,9 @@ Please put a pot on while it plays.
 
 @intro_s1247_01
 #: category=intro for_song=s1247_mall_fountain_wish
-Nikki Vale, with Mall Fountain Wish.
-Everybody threw a penny in the mall fountain, and nobody admitted it.
-I threw nickels. Go big.
+Nikki Vale, Dressed Like Her.
+He stared at a woman in green, so she bought the dress.
+It works, and that's the trouble.
 
 @intro_s1248_01
 #: category=intro for_song=s1248_roller_rink_rewind

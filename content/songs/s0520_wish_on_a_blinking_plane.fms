@@ -1,54 +1,55 @@
-# wish on a blinking plane: est 2:48 (168s)
+# i kept the key: 2026-12-25 rewrite
 id: s0520_wish_on_a_blinking_plane
-title: Wish on a Blinking Plane
+title: I Kept the Key
 artist: a070_kimi_laurent
 year: 1989
 genre: pop80s
-mood: upbeat, hopeful
-energy: 4
-tod: night, evening
-weather: clear
-season: summer
+mood: melancholy, tense
+energy: 3
+tod: night
+weather: any
+season: any
 phase: any
-themes: night, freedom, love
+themes: love, memory, night
 vocal: f
 source: library
-bpm: 120
-style: dance pop, bright synths, snappy drums, backing vocals, playful female vocal, breezy and sparkling, late 80s
+bpm: 96
+style: moody 1989 synth pop ballad, minor key, pulsing muted synth bass, gated snare, lonely saxophone, hushed confessional adult female vocal rising to full voice on the hook
 seed: 49922
-form: intro verse chorus verse2 chorus solo verse3 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:00
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Sitting on the roof of the garage with my best friend Jo
-lyrics: Looking for a star but it's a plane, you know
-lyrics: It's blinking red and white and it's heading somewhere far
-lyrics: Maybe it's a wish, maybe it's a falling star
+bars: 16
+lyrics: You're in Chicago till Friday, it says in the trades
+lyrics: So I walk to West Tenth when the office light fades
+lyrics: The super is sleeping, the third stair complains
+lyrics: I've been here in August, I've been when it rains
+lyrics: I don't light the lamp and I don't touch the mail
+lyrics: I sit in your armchair like someone on bail
+lyrics: I pour a short one from your second-best rye
+lyrics: I wash out the glass and I polish it dry
 [section chorus]
 bars: 8
-lyrics: Make a wish on a blinking plane
-lyrics: Send it up and watch it go
-lyrics: Somebody's heading off to Spain
-lyrics: And they'll never, ever know
+lyrics: I kept the key, I kept the key
+lyrics: Gave back the ring and the records, I kept the key
+lyrics: I'm doing so well, ask anybody but me
+lyrics: I kept the key
 [section verse2]
-bars: 8
-lyrics: Jo wants a boyfriend with a car and a band
-lyrics: I want a ticket and a map in my hand
-lyrics: We don't say what's real, we just say it out loud
-lyrics: And the plane keeps on going over the town
-[section solo]
-bars: 16
-[section verse3]
-bars: 8
-lyrics: Somewhere in seat nine there's a man looking down
-lyrics: Wishing on the lights of our little town
-lyrics: I'm waving with all of my might, and then
-lyrics: The plane tips a wing, or I think it might, again
+bars: 12
+lyrics: There's tea in the cupboard, you never drink tea
+lyrics: And one silver earring where mine used to be
+lyrics: She's got better taste than I thought that you had
+lyrics: She folds up your sweaters. I'm trying to be glad
+lyrics: I hold it a minute, I think of the drain
+lyrics: Then I set it back gently. I'm not that insane
 [section bridge]
-bars: 4
-lyrics: Passengers are sleeping
-lyrics: Dreaming of arriving
+bars: 8
+lyrics: Tonight there's a footstep, it's you on the stair
+lyrics: A day and a half before you should be there
+lyrics: You stop in the doorway, you don't try the light
+lyrics: And you say, very softly, "I hoped that you might"
 [section outro]
-bars: 4
+bars: 8

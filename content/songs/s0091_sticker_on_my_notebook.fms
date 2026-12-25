@@ -1,54 +1,61 @@
-# sticker on my notebook: batch C song
+# you quoted me: 2026-12-25 rewrite
 id: s0091_sticker_on_my_notebook
-title: Sticker on My Notebook
+title: You Quoted Me
 artist: a070_kimi_laurent
 year: 1990
 genre: pop80s
-mood: upbeat, wry
+mood: tense, wry
 energy: 4
 tod: day
 weather: any
 season: any
 phase: any
-themes: love, humor, small_town
+themes: love, work
 vocal: f
 source: library
-bpm: 120
-style: playful dance pop, bright synths, snappy drums, cheerful backing vocals, bubbly female vocal, early 1990s pop sparkle
+bpm: 118
+style: biting 1990 house pop, minor key, stabbing house piano, punchy synth bass, crisp drum machine, sharp confident adult female vocal, gang shouts on the hook
 seed: 9101
-form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
-# est 2:48
+form: intro verse pre-chorus chorus verse2 pre-chorus chorus bridge chorus outro
+# est 2:59
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: I drew your initials on my hand
-lyrics: then washed them off, then drew again
-lyrics: I pasted a star on my notebook cover
-lyrics: just so you'd ask me when
-[section pre]
+bars: 16
+lyrics: Monday at ten in the glass-walled room
+lyrics: Adrian, you stand in your charcoal suit
+lyrics: You clear your throat and you turn the chart
+lyrics: And there is my line, and you've got it by heart
+lyrics: I said it Saturday, half asleep
+lyrics: With your chin on my shoulder under the sheet
+lyrics: You asked what a woman wants from a car
+lyrics: I told you the truth, now it's up on a card
+[section pre-chorus]
 bars: 4
-lyrics: Don't you notice, don't you see
+lyrics: You didn't even change a word
+lyrics: The dirtiest trick I ever heard
 [section chorus]
 bars: 8
-lyrics: Sticker on my notebook, sticker on my heart
-lyrics: every little doodle is a way to start
-lyrics: stick with me, stick with me, we could go so far
-lyrics: sticker on my notebook, shining like a star
+lyrics: You quoted me, you quoted me
+lyrics: Took it off the pillow to the company
+lyrics: They're clapping for you and you're taking a bow
+lyrics: You quoted me, so quote me now
 [section verse2]
-bars: 8
-lyrics: You borrowed my purple pen
-lyrics: and you forgot to give it back
-lyrics: now I have a perfect reason
-lyrics: to follow you down the track
-[section solo]
-bars: 8
+bars: 16
+lyrics: Your roses came up to my desk at two
+lyrics: The card said, "Couldn't have done it without you"
+lyrics: That's the first honest thing you ever wrote
+lyrics: So I sent them to your mother with a little note
+lyrics: You want Friday dinner, you want it the same
+lyrics: The wine and the records, me saying your name
+lyrics: You can have the wine, I'm not made of stone
+lyrics: But my next big idea, I'll be thinking alone
 [section bridge]
 bars: 8
-lyrics: If you tell your friends I like you
-lyrics: I will blush a hundred shades
-lyrics: I will blame the heat, the gym, the sun
-lyrics: and the lemonade
+lyrics: I mumbled you another one, Tuesday in bed
+lyrics: The dumbest thing that I have ever said
+lyrics: You wrote it on your cuff while you thought I slept
+lyrics: Go on and pitch it. I'll sit on your left
 [section outro]
-bars: 4
+bars: 8

@@ -262,8 +262,9 @@ Stand up. Shake it out. I'll wait right here.
 
 @intro_s0091_w1_01
 #: category=intro for_song=s0091_sticker_on_my_notebook
-Kimi Laurent, Sticker on My Notebook.
-I still have a notebook like that. It's got a dinosaur on it.
+Kimi Laurent, You Quoted Me.
+Her boyfriend borrows a line and takes the bow.
+I got that one from nobody. I checked.
 
 @intro_s0093_w1_01
 #: category=intro for_song=s0093_second_wind
@@ -613,8 +614,9 @@ I wore a name tag every day of my first job. Hello, my name is Milo, and I'm sti
 
 @intro_s0205_w1_01
 #: category=intro for_song=s0205_corner_office_someday
-Corner Office Someday, Kimi Laurent.
-I'd settle for a desk without a fan on it.
+Be Happy for Me, Kimi Laurent.
+She got the big job and he's sulking.
+I'm happy for her. Somebody should be.
 
 @intro_s0207_w1_01
 #: category=intro for_song=s0207_fade_and_fix
@@ -744,8 +746,9 @@ Every family has a book somewhere with the numbers nobody wants to look at. Here
 
 @intro_s0249_w1_01
 #: category=intro for_song=s0249_big_sister_rules
-Kimi Laurent, Big Sister Rules.
-If you have a big sister, you know. If you are one, you definitely know.
+Kimi Laurent, Don't Cut In.
+She wants one square yard of floor to herself.
+I respect that. I feel that way about my chair.
 
 @intro_s0250_w1_01
 #: category=intro for_song=s0250_dad_dances_anyway tod=evening

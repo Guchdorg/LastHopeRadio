@@ -1,47 +1,55 @@
-# i asked first: est 3:00
+# nice to meet you: 2026-12-25 rewrite
 id: s0294_i_asked_first
-title: I Asked First
+title: Nice to Meet You
 artist: a070_kimi_laurent
 year: 1990
 genre: pop80s
-mood: upbeat, defiant
-energy: 5
-tod: day, evening
+mood: tense, wry
+energy: 3
+tod: night
 weather: any
 season: any
 phase: any
-themes: love, humor
+themes: love, work, night
 vocal: f
 source: library
-bpm: 122
-style: dance pop, bright synths, snappy drums, backing vocals, playful female vocal, early 1990s dance pop, punchy synth bass, snappy drum machine, bright keyboards, confident female vocal, hand claps, crisp and catchy
+bpm: 88
+style: sly 1990 slow jam, minor key, snapping new jack drum machine, fat synth bass, glassy electric piano, close breathy adult female vocal, whispered asides, secretive heat
 seed: 10989
-form: intro verse chorus verse2 chorus solo bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:16
 
-[section verse]
-bars: 8
-lyrics: Everybody says the boy should make the call
-lyrics: Everybody says just wait by the wall
-lyrics: I've been waiting since the fall
-lyrics: So I figured I'd ask, after all
-[section chorus]
-bars: 8
-lyrics: I asked first, I asked first
-lyrics: Walked up and said it, unrehearsed
-lyrics: I asked first, do you want to go
-lyrics: To the movies, or the mall, or the show
-[section verse2 < verse]
-lyrics: You blushed and you stammered and you stared at your shoe
-lyrics: Then you said yes, and you meant it, too
-lyrics: The best things happen when you don't sit still
-lyrics: So I'm taking a chance, and I will
-[section bridge]
-bars: 8
-lyrics: Seven seconds of courage is all it takes
-lyrics: Then a whole life of whatever it makes
 [section intro]
 bars: 8
-[section solo]
-bars: 28
-[section outro]
+[section verse]
+bars: 16
+lyrics: The trade dinner ballroom, table nine
+lyrics: There's blood between your firm and mine
+lyrics: Your chairman says, "Have you met Mr. Dane?"
+lyrics: And I put out my hand like I don't know your name
+lyrics: You say you have heard I am tough to beat
+lyrics: I say I've heard things, and I take my seat
+lyrics: I know why you're wearing your collar so high
+lyrics: I did that this morning. I look you in the eye
+[section chorus]
 bars: 8
+lyrics: Nice to meet you, Mr. Dane
+lyrics: I hear you're ruthless, what a shame
+lyrics: Shake my hand and let it go
+lyrics: Nice to meet you. No one knows
+[section verse2]
+bars: 12
+lyrics: You toast my president, you praise our year
+lyrics: You ask for the salt and our fingers are near
+lyrics: You tell the whole table you live all alone
+lyrics: That there's no one who calls and there's no one at home
+lyrics: Somebody's wife wants to fix you up
+lyrics: With her sister in Rye, and I nearly stand up
+[section bridge]
+bars: 8
+lyrics: In May there's a merger, it's coming, they say
+lyrics: One of our desks will be carried away
+lyrics: Would you still want me if I got your chair?
+lyrics: You're watching the exit. I'll meet you there
+[section outro]
+bars: 4

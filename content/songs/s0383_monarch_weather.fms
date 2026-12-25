@@ -1,53 +1,57 @@
-# monarch weather: est 2:53
+# i like it up here: 2026-12-25 rewrite
 id: s0383_monarch_weather
-title: Monarch Weather
+title: I Like It Up Here
 artist: a070_kimi_laurent
 year: 1990
 genre: pop80s
-mood: upbeat, hopeful
+mood: defiant, hopeful
 energy: 4
-tod: day
-weather: clear
-season: fall
+tod: night, evening
+weather: any
+season: any
 phase: any
-themes: nature, freedom, love
+themes: work, love, freedom
 vocal: f
 source: library
-bpm: 122
-style: dance pop, bright synths, snappy drums, backing vocals, playful female vocal, early 1990s, sparkling and breezy, hooky chorus
+bpm: 108
+style: gleaming 1990 new jack swing pop, swung drum machine, popping synth bass, bright synth brass stabs, proud assured adult female vocal, stacked harmonies, city night sheen
 seed: 38314
-form: intro verse prechorus chorus verse2 prechorus chorus bridge solo chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:07
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: Orange on the goldenrod, a thousand on the breeze
-lyrics: Drifting past the schoolyard, floating through the trees
-lyrics: Mexico's a long way, but they know it in their wings
-lyrics: They're leaving every autumn like a summer on a string
-[section prechorus]
-bars: 4
-lyrics: Feel it in the air, feel it start to turn
-lyrics: something in me's lifting up, and I don't need to learn
+bars: 16
+lyrics: Paul, you drew a house on the back of the bill
+lyrics: A porch and a maple, a lawn on a hill
+lyrics: You said I'd be happy, you said I could rest
+lyrics: You said that a woman like me must be stressed
+lyrics: Darling, I'm stressed, and I like how it feels
+lyrics: The late elevator, the click of my heels
+lyrics: A man in Osaka who's asking for me
+lyrics: At ten in the evening, and won't let me be
 [section chorus]
 bars: 8
-lyrics: It's monarch weather, take me with you
-lyrics: it's monarch weather, I'm light as a feather
-lyrics: stained glass wings in the afternoon
-lyrics: it's monarch weather, and I'm coming too
-[section verse2 < verse]
-lyrics: Little scraps of sunset on a southbound sunny stream
-lyrics: Nobody drew the map for them, they carry it in dreams
-lyrics: I'm standing in the clover with my arms held to the sun
-lyrics: A hundred fluttering ambers say that anyone can run
+lyrics: I like it up here, I like it up here
+lyrics: I climbed every stair for this view, my dear
+lyrics: You want me downstairs where it's quiet and near
+lyrics: Sorry, I like it up here
+[section verse2]
+bars: 12
+lyrics: You've got a good mouth and you've got a good heart
+lyrics: You iron your own shirts, I thought that was a start
+lyrics: I'd marry you Friday, I'd run to City Hall
+lyrics: If the ring didn't come with a fence and a wall
+lyrics: Somebody's waiting to water that tree
+lyrics: I bet she is lovely. She isn't me
+[section solo]
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Settle on my shoulder, rest a while on me
-lyrics: you've got a thousand miles ahead, and I've got every tree
-lyrics: ooh, ooh, little traveler, don't look back
-lyrics: ooh, ooh, little traveler, you're on track
+lyrics: Some nights around ten when the cleaners come through
+lyrics: I eat from a carton and I think about you
+lyrics: I'd give a whole lot for your mouth on my neck
+lyrics: But not all of this. Then I sign the next check
 [section outro]
 bars: 8
-[section solo]
-bars: 16

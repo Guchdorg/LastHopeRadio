@@ -1574,21 +1574,25 @@
   ]
  },
  "s0091_sticker_on_my_notebook": {
-  "total": 3.8,
+  "total": 4.55,
+  "best": "You quoted me, so quote me now",
+  "worst": "The card said, \"Couldn't have done it without you\"",
+  "note": "Pillow talk stolen for a boardroom pitch is a fresh, grown-up betrayal, and the title pays off as hook and threat.",
+  "fix": "Sharpen the payoff of the roses verse by saying what the note to his mother said.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 5.0,
+   "genre": 4.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.5,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 5.0
   },
-  "best": "I drew your initials on my hand",
-  "worst": "to follow you down the track",
-  "note": "A real schoolyard crush told through doodles and a borrowed pen, with a chorus that sticks, though it reads younger than a club-pop singer and the second verse strains for its rhyme.",
-  "fix": "Swap 'to follow you down the track' for a concrete place she trails him, such as to his locker after sixth period."
+  "ratings": [
+   4.6,
+   4.5
+  ]
  },
  "s0092_sparklers": {
   "total": 3.3,
@@ -3415,20 +3419,24 @@
  },
  "s0205_corner_office_someday": {
   "total": 4.1,
+  "best": "You said, \"That's great,\" in a voice so small",
+  "worst": "I'm not gonna shrink so that you can feel tall",
+  "note": "A strong, plain fight over her promotion with a belting ultimatum, though the chorus leans on familiar empowerment phrasing.",
+  "fix": "Swap the shrink/tall line for something only she would say about that corner office door.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 5,
-   "idea": 4,
-   "detail": 4,
-   "craft": 4,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.5,
+   "era": 4.0,
+   "artist": 3.5,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.5
   },
-  "best": "on a door of frosted glass and a polished frame",
-  "worst": "and the boss is looking past me like a fool",
-  "note": "A bright, instantly singable ambition anthem with good office detail and a playful voice that fits the artist.",
-  "fix": "Sharpen the bridge with a specific put-down she answers instead of 'I just smile and I get it right'."
+  "ratings": [
+   4.3,
+   3.9
+  ]
  },
  "s0206_double_shift_dreams": {
   "total": 4.0,
@@ -4156,21 +4164,25 @@
   "fix": "Replace 'in a very sulky style' with a punchier last line about what he is missing."
  },
  "s0249_big_sister_rules": {
-  "total": 3.6,
+  "total": 3.95,
+  "best": "I married your cure and I gave it back in June",
+  "worst": "He's never come over. God, I like him more",
+  "note": "A grown, specific dance-floor refusal with real bite, though it states one stance and only the late man in glasses turns it.",
+  "fix": "Let the man by the wall put the chorus to the test in the last refrain, so that \"don't cut in\" costs her something.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 2,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 3.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Rule number one: you don't touch my radio",
-  "worst": "Rule number four: nobody messes with you, not on my watch",
-  "note": "The numbered rules are a catchy device, but the verses mostly do not rhyme or scan.",
-  "fix": "Rhyme the rules in couplets and keep each to the length of rule one."
+  "ratings": [
+   3.9,
+   4.0
+  ]
  },
  "s0250_dad_dances_anyway": {
   "total": 4.15,
@@ -4904,20 +4916,24 @@
  },
  "s0294_i_asked_first": {
   "total": 3.7,
+  "best": "I know why you're wearing your collar so high",
+  "worst": "(rewritten since)",
+  "note": "A secret affair across rival firms played with nice poise, but the polite chorus is a little slight.",
+  "fix": "Put a private double meaning into the chorus so the handshake says what they cannot.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 4
+   "title": 3.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "Seven seconds of courage is all it takes",
-  "worst": "So I'm taking a chance, and I will",
-  "note": "A sassy, clear girl-asks-boy hook with thin verses that rhyme by filling space.",
-  "fix": "Sharpen verse 1 with a concrete detail of the waiting, such as sitting by the kitchen phone."
+  "ratings": [
+   3.8,
+   3.6
+  ]
  },
  "s0295_who_blinks_first": {
   "total": 3.6,
@@ -6376,21 +6392,25 @@
   "fix": "Replace 'I would say' with a real rhyme for 'girl' and give the chorus a rhyme on 'nobody shook'."
  },
  "s0383_monarch_weather": {
-  "total": 3.8,
+  "total": 4.0,
+  "best": "But not all of this. Then I sign the next check",
+  "worst": "You said that a woman like me must be stressed",
+  "note": "An ambitious woman's refusal that admits what it costs her, which keeps it from being a slogan.",
+  "fix": "Sharpen the chorus with a more physical picture of what \"up here\" is.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 4,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "stained glass wings in the afternoon",
-  "worst": "ooh, ooh, little traveler, you're on track",
-  "note": "A bright, fresh title hook with a lift that dance pop can use, though the verses are pretty more than pointed.",
-  "fix": "Give the singer a concrete reason to want to leave so 'take me with you' has stakes."
+  "ratings": [
+   4.0,
+   4.0
+  ]
  },
  "s0384_wildflower_highway": {
   "total": 3.7,
@@ -8670,21 +8690,25 @@
   ]
  },
  "s0520_wish_on_a_blinking_plane": {
-  "total": 3.9,
+  "total": 4.15,
+  "best": "I'm doing so well, ask anybody but me",
+  "worst": "Then I set it back gently. I'm not that insane",
+  "note": "Trespass told in exact household details, with a chorus that confesses more than she means to and a bridge that pays it off.",
+  "fix": "Swap \"I'm not that insane\" for an action that shows her holding back.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 3.5,
+   "idea": 4.5,
+   "detail": 5.0,
+   "craft": 4.5,
+   "hook": 4.0
   },
-  "best": "Somewhere in seat nine there's a man looking down",
-  "worst": "The plane tips a wing, or I think it might, again",
-  "note": "A bright, fresh pop idea with a nice reversal to the passenger, marred by some limp line endings.",
-  "fix": "Rewrite the wing-tip line so it lands cleanly, and drop the sleepy bridge for something bouncier."
+  "ratings": [
+   4.1,
+   4.2
+  ]
  },
  "s0521_after_midnight_request_line": {
   "total": 3.3,
@@ -13324,21 +13348,25 @@
   ]
  },
  "s0805_umbrella_season": {
-  "total": 3.3,
+  "total": 4.0,
+  "best": "I'm smiling like money with the tags tucked in",
+  "worst": "He says, \"Easy, lady, I've got mine tucked in\"",
+  "note": "A charming comic story of two people faking wealth, more screwball than pop desire but very well told.",
+  "fix": "Give the chorus one line about wanting him, so the stakes are more than a stained dress.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 3.5,
+   "idea": 4.5,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Share your cover, share your smile",
-  "worst": "Everybody's wet, and that's the proof",
-  "note": "A bright dance-pop conceit with a clean hook, though it stays at nursery level and proves nothing.",
-  "fix": "Turn the shared umbrella into a flirtation with one particular person."
+  "ratings": [
+   4.2,
+   3.8
+  ]
  },
  "s0806_double_time_saturday": {
   "total": 3.0,
@@ -16023,24 +16051,24 @@
   "fix": "Replace the 'gentle rut' line and add a verse showing what became of the two since that summer."
  },
  "s0963_neighbor_boy_in_nineteen_eighty_nine": {
-  "total": 4.35,
-  "best": "I've never in my life produced a cake",
-  "worst": "And I swear I'm baking pie",
-  "note": "A real comic pop premise with a title that is the hook and a bridge that calls her bluff.",
-  "fix": "Fix the pie line in verse one, which muddies the claim that she does not bake.",
+  "total": 4.0,
+  "best": "I was two booths behind with a dentist named Shane",
+  "worst": "You ask why I'm quiet, you reach for my hand",
+  "note": "The accusing hook and salon gossip work well, and the bridge twist that she was cheating too pays off.",
+  "fix": "Fix the hand/hand rhyme in verse 2 with a new image for the second line.",
   "scores": {
-   "title": 5.0,
+   "title": 4.0,
    "genre": 4.0,
    "era": 4.0,
    "artist": 4.0,
-   "idea": 4.5,
-   "detail": 4.0,
-   "craft": 4.0,
-   "hook": 4.5
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 3.5,
+   "hook": 4.0
   },
   "ratings": [
-   4.4,
-   4.3
+   4.1,
+   3.9
   ]
  },
  "s0964_boardwalk_fireworks": {
@@ -17895,21 +17923,25 @@
   "fix": "Sharpen 'Saved by it all' into a more specific testimony."
  },
  "s1069_kaleidoscope_kitchen": {
-  "total": 3.5,
+  "total": 4.0,
+  "best": "You can look, you can sigh, you can squirm in your seat",
+  "worst": "I'd like to have words with whoever wrote that song",
+  "note": "A clever rule-bound tease that builds song by song to her offer to bump the record.",
+  "fix": "Make the chorus more singable than a repeated condition by adding one line of what happens when the needle does lift.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "The toaster sings in rhyme",
-  "worst": "Something bright",
-  "note": "A cheerful psychedelic breakfast with vivid objects but no development beyond the list.",
-  "fix": "Bring a second person into the kitchen in the bridge to give the colors a reason."
+  "ratings": [
+   4.0,
+   4.0
+  ]
  },
  "s1070_monday_is_cancelled": {
   "total": 3.4,
@@ -18809,21 +18841,25 @@
   "fix": "Strengthen the chorus so the moon does something, for example tearing or coming down at midnight."
  },
  "s1121_cord_around_my_finger": {
-  "total": 4.0,
+  "total": 4.15,
+  "best": "And I knew who had wrapped it. She's good at that",
+  "worst": "On Thursdays from seven my life is complete",
+  "note": "The other-woman song done with unusual exactness, and the wife's kind smile is a devastating turn.",
+  "fix": "Make the last chorus line answer the bridge instead of repeating the general question.",
   "scores": {
-   "title": 5,
-   "genre": 4,
-   "era": 5,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.5,
+   "era": 4.0,
+   "artist": 3.5,
+   "idea": 4.5,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Stretched the phone cord across the hall",
-  "worst": "Cord around my finger, you're my friend",
-  "note": "An excellent phone-cord conceit with lively teenage detail, deflated by 'you're my friend' at the hook's climax.",
-  "fix": "End the chorus on a romantic line that rhymes with 'say it again' instead of 'you're my friend'."
+  "ratings": [
+   4.1,
+   4.2
+  ]
  },
  "s1122_roller_rink_rendezvous": {
   "total": 3.4,
@@ -19496,21 +19532,25 @@
   "fix": "Name the last song or what became of the boy, and recast 'Nothing mattered but together'."
  },
  "s1163_glitter_tax": {
-  "total": 3.6,
+  "total": 4.05,
+  "best": "He dances like luggage",
+  "worst": "Well, heaven forbid",
+  "note": "A lively morning-after romp with a shoutable hook that lists mishaps more than it builds a story.",
+  "fix": "Let the last discovery change something real, such as what she said about marriage coming due.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 3.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.5
   },
-  "best": "Hair spray cloud in the bathroom",
-  "worst": "Everything I own sparkles",
-  "note": "Bright getting-ready details and a catchy title, but the tax in it is never explained.",
-  "fix": "Say what the glitter tax is, such as being late, broke or vacuumed for a week."
+  "ratings": [
+   4.2,
+   3.9
+  ]
  },
  "s1164_wear_it_loud": {
   "total": 3.0,
@@ -20179,21 +20219,25 @@
   "fix": "Use the bridge to say what became of him, and drop the 'cape' rhyme."
  },
  "s1205_pocket_full_of_tokens": {
-  "total": 3.3,
+  "total": 4.2,
+  "best": "You clean people's teeth and your bathrobe is green",
+  "worst": "How was the bus ride from Toledo?",
+  "note": "A full comic story in which the rival turns ally, with a title that is the punch line and a bridge that sets the trap.",
+  "fix": "Restress the Toledo line so it sings cleanly, for instance by adding a syllable before \"Toledo\".",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Pizza on a paper plate, soda in a cup",
-  "worst": "Summer never felt so small",
-  "note": "A likeable mall-arcade snapshot whose chorus swaps in stock tags like 'let's dance' instead of building on the tokens.",
-  "fix": "Make the last chorus spend the final token on the person she is singing to."
+  "ratings": [
+   4.2,
+   4.2
+  ]
  },
  "s1206_skate_key_summer": {
   "total": 3.0,
@@ -20870,21 +20914,25 @@
   "fix": "Give each voice its own verse and let the difficult day be something specific."
  },
  "s1247_mall_fountain_wish": {
-  "total": 3.7,
+  "total": 3.95,
+  "best": "And you sounded so happy that I wasn't here",
+  "worst": "A man with your mouth, and you couldn't talk",
+  "note": "A jealous imitation that works too well, with a bridge that turns seduction into real loss.",
+  "fix": "Rewrite \"A man with your mouth, and you couldn't talk\", which is muddy, as a plain image of him going speechless.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 4,
-   "hook": 3
+   "title": 3.0,
+   "genre": 4.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 5.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Fountain by the food court shimmering blue",
-  "worst": "Wondering if you notice what I've got",
-  "note": "A bright, instantly graspable teen wish with right-for-1987 details and a generic back half of the chorus.",
-  "fix": "Fix the unrhymed 'what I've got' and pay off the shoulder pads."
+  "ratings": [
+   3.9,
+   4.0
+  ]
  },
  "s1248_roller_rink_rewind": {
   "total": 3.9,
@@ -21549,21 +21597,25 @@
   "fix": "Rewrite 'You took my hand, my feet' and the lumber-nail line."
  },
  "s1289_two_laps_past_midnight": {
-  "total": 3.6,
+  "total": 4.15,
+  "best": "Girls, this is Columbus. A yacht we have not",
+  "worst": "It's been a long winter under all of that hair",
+  "note": "A sharp, funny comeback to the lunch-table gossips with real names and a swaggering chorus, though the Marlene bridge trades wit for a cruder wink.",
+  "fix": "Make the title line carry more bite in the last chorus, for instance by turning it on the women's own untold story.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 5,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 5.0,
+   "craft": 4.5,
+   "hook": 4.0
   },
-  "best": "Rental skates are tight",
-  "worst": "We're not trying",
-  "note": "A bright roller-rink snapshot, but the chorus loses its lift on a flat rhyme.",
-  "fix": "Replace 'We're not trying' with a line that soars, something about not going home."
+  "ratings": [
+   4.2,
+   4.1
+  ]
  },
  "s1290_hairspray_alibi": {
   "total": 3.6,
