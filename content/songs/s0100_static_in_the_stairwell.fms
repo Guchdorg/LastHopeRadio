@@ -1,59 +1,58 @@
-# guard off: 2026-12-25 rewrite
+# touch the red key: 2026-12 mainstream rewrite, batch 5
 id: s0100_static_in_the_stairwell
-title: Guard Off
+title: Touch the Red Key
 artist: a124_cold_harbor_switch
 year: 1982
 genre: new_wave
-mood: tense, defiant
-energy: 5
+mood: upbeat, defiant
+energy: 3
 tod: any
 weather: any
 season: any
 phase: any
-themes: work, family
+themes: freedom, humor
 vocal: group
 source: library
-bpm: 132
-style: harsh 1982 industrial synth, minor key, hammering sampled metal press, sequenced bass, low deadpan male lead, chanting male group
+bpm: 125
+key: F major
+style: Early 1980s early electronic new wave hit single built on analog sequencers and clanking metallic percussion. A crisp drum machine in a straight, driving beat, with soft, atmospheric synth pads. A deadpan, icy young man sings low and flat, clipped and mechanical, no vibrato. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 10001
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:40
+form: intro chorus verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
-[section verse]
-bars: 16
-lyrics: Nickel a bracket on the number five
-lyrics: Eight hundred brackets to keep us alive
-lyrics: There's a steel gate hanging where the hammer falls
-lyrics: It slows me a second, and I'm paid by the haul
-lyrics: So I took four bolts out with my own two hands
-lyrics: The foreman saw it, and he understands
-lyrics: He looked at the gate and he looked at the floor
-lyrics: He asked me nicely could I make some more
+
 [section chorus]
 bars: 8
-lyrics: Guard off, guard off
-lyrics: Feed it faster, make it pay
-lyrics: Guard off, guard off
-lyrics: Pull your hand away
+lyrics: Touch the red key
+lyrics: (go on, go on)
+lyrics: I dare your little finger
+lyrics: Touch the red key
+lyrics: You won't get back
+
+[section verse]
+bars: 8
+lyrics: Grey suit
+lyrics: Grey plan
+lyrics: Nice life
+lyrics: Tin can
+
 [section verse2]
-bars: 16
-lyrics: Friday my envelope was twice as fat
-lyrics: I bought Irene a coat, I bought her a hat
-lyrics: She said, "What did you do to deserve all this?"
-lyrics: I wiggled ten fingers and gave her a kiss
-lyrics: Now the men on the line have their gates on the floor
-lyrics: And the rate's been cut since the week before
-lyrics: It's three cents a bracket for the same old pay
-lyrics: So we all go faster to stay where we stay
+bars: 8
+lyrics: First touch
+lyrics: Lost my name
+lyrics: Still grin
+lyrics: Still came
+
 [section solo]
 bars: 8
+
 [section bridge]
 bars: 8
-lyrics: Monday it took what it takes from a man
-lyrics: They drove me to County with a rag on my hand
-lyrics: Irene was crying, I was thinking ahead
-lyrics: "The left one still works," is the thing that I said
+lyrics: Big flash
+lyrics: Bare wire
+lyrics: You blink
+lyrics: You're a liar
+
 [section outro]
 bars: 8

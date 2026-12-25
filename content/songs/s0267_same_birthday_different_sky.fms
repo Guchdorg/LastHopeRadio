@@ -1,65 +1,51 @@
-# danny went in: 2026-12-25 rewrite, batch 4
+# cut the rope: 2026-12 mainstream rewrite, batch 5
 id: s0267_same_birthday_different_sky
-title: Danny Went In
+title: Cut the Rope
 artist: a130_angular_sunday
 year: 1987
 genre: new_wave
-mood: tense, melancholy
-energy: 4
+mood: upbeat, tender
+energy: 5
 tod: morning
 weather: cold
 season: fall
 phase: any
-themes: work, friends, loss
+themes: love, freedom
 vocal: group
 source: library
-bpm: 124
-style: hard 1987 post-punk, minor key, pounding toms, clanging metal percussion, urgent melodic bass, ringing minor guitar, yearning male lead, shouted group chorus
+bpm: 149
+key: E minor
+style: Late 1980s new wave guitar band hit single built on chiming, chorus-drenched electric guitar over a melodic, high-riding bass guitar. Big, punchy drums in a straight, driving beat, with bright horn stabs. A cool, wistful young Englishman sings in a smooth, light, detached tenor with straight, held notes. The delivery is dry and direct, with almost no harmonies. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 35477
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:50
+form: intro verse chorus verse2 chorus solo chorus outro
 
 [section intro]
-bars: 8
+bars: 12
 
 [section verse]
-bars: 16
-lyrics: Seventeen weeks at the distillery gate
-lyrics: A fire in a barrel, we stand and we wait
-lyrics: Me and Dan Mudd from the same narrow street
-lyrics: We drank from one thermos, we stood the same heat
-lyrics: His wife had the cancer, they cut off her card
-lyrics: The bills on the table came heavy and hard
-lyrics: On Monday he passed by the place where he stood
-lyrics: He pulled up his collar as high as he could
+bars: 12
+lyrics: Sirens up on the hill
+lyrics: They've got your picture, got my name
+lyrics: Drop the bags, we never will
+lyrics: Need a single thing again
 
 [section chorus]
-bars: 8
-lyrics: Danny went in, Danny went in
-lyrics: Under the whistle, collar to chin
-lyrics: I hollered the word with the rest of the men
-lyrics: I was his brother, and Danny went in
+bars: 16
+lyrics: Cut the rope
+lyrics: Cut the rope
+lyrics: Lamps are running down the quay
+lyrics: Cut the rope
+lyrics: And jump with me
 
 [section verse2]
-bars: 16
-lyrics: We painted the word on the front of his door
-lyrics: The boys brought the paint, I don't know any more
-lyrics: I know that I held up the flashlight all right
-lyrics: I saw her bare head at the window that night
-lyrics: She didn't start screaming, she didn't ask why
-lyrics: She lifted her hand like she always said hi
-lyrics: I had mine halfway up before I could think
-lyrics: I scratched my ear with it and went for a drink
+bars: 12
+lyrics: Your lip is bleeding and you grin
+lyrics: The black is widening behind
+lyrics: If they want us they can swim
+lyrics: Kiss me while they make up their mind
 
 [section solo]
-bars: 8
-
-[section bridge]
-bars: 8
-lyrics: We won in October, a dime and a plan
-lyrics: We buried her Friday, I stood like a man
-lyrics: Way back by the door, and he saw me, he knew
-lyrics: And he waited a minute, and I waited too
+bars: 12
 
 [section outro]
-bars: 8
+bars: 12

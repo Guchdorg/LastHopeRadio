@@ -1,57 +1,57 @@
-# two thousandths: 2026-12-25 rewrite
+# faint copy: 2026-12 mainstream rewrite, batch 5
 id: s0221_punch_card_sunday
-title: Two Thousandths
+title: Faint Copy
 artist: a124_cold_harbor_switch
 year: 1984
 genre: new_wave
-mood: tense, melancholy
+mood: melancholy, tender
 energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: work, family, home
+themes: memory, loss, love
 vocal: group
 source: library
-bpm: 96
-style: cold 1984 industrial synth pop, minor key, slow pounding sampled anvil, deep sequenced bass, bleak pads, low flat male voice
+bpm: 111
+key: B minor
+style: Mid 1980s early electronic new wave hit single built on analog sequencers and clanking metallic percussion. A crisp drum machine in a bouncing, danceable groove, with clean, clipped rhythm guitar, warm electric piano and sharp, robotic synth stabs. A deadpan, icy young man sings low and flat, clipped and mechanical, no vibrato. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 18438
-form: intro verse chorus verse2 chorus bridge chorus chorus outro
-# est 3:20
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
-bars: 16
-lyrics: Building Twenty has no sign
-lyrics: I show my badge, I stand in line
-lyrics: I turn a ring of polished brass
-lyrics: I hold it to the gauge and glass
-lyrics: Nobody says what it is for
-lyrics: There is a soldier on the door
-lyrics: And if it's off by half a hair
-lyrics: A man in a necktie takes my chair
+bars: 8
+lyrics: I made a copy of your face
+lyrics: I made a copy of the copy
+lyrics: The mouth is going out of place
+lyrics: The eyes are getting soft and foggy
+
 [section chorus]
 bars: 8
-lyrics: Two thousandths, true and clean
-lyrics: Don't ask what it goes between
-lyrics: Two thousandths, make it right
-lyrics: Wash your hands and say goodnight
+lyrics: Faint copy
+lyrics: (faint, faint)
+lyrics: All I have is a faint copy
+lyrics: Of you
+
 [section verse2]
-bars: 16
-lyrics: It bought the house on Fulton Road
-lyrics: It bought the boat, it paid what's owed
-lyrics: My wife says, "Frank, what do you make?"
-lyrics: I say, "A living," and pass the cake
-lyrics: At ten o'clock they ran the news
-lyrics: A big parade, the long review
-lyrics: And on a truck, as long as our street
-lyrics: I saw my ring. It was seated neat
+bars: 8
+lyrics: I run it through the light again
+lyrics: It takes a little more each time
+lyrics: I can't remember where or when
+lyrics: I can't remember which was mine
+
+[section solo]
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: It wasn't ours. It was the other side
-lyrics: Some other Frank took the same kind of pride
-lyrics: I hope his hand shakes and he's sloppy and slow
-lyrics: I made mine perfect. It's all that I know
+lyrics: Paper white
+lyrics: Paper clean
+lyrics: Paper where
+lyrics: You have been
+
 [section outro]
-bars: 4
+bars: 8

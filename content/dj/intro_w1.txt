@@ -312,9 +312,8 @@ I'm not judging. I'm standing very still.
 
 @intro_s0106_w1_01
 #: category=intro for_song=s0106_bus_stop_on_bardstown_road
-The Indiana Side, by Angular Sunday.
-Four minutes by car. He still can't get across.
-Some bridges are longer than the sign says.
+Angular Sunday, Under No Flag.
+I tried making one for the station. It's mostly pillowcase.
 
 @intro_s0107_w1_01
 #: category=intro for_song=s0107_paper_cut_summer
@@ -324,9 +323,8 @@ I once returned a sweater. It took me a month.
 
 @intro_s0108_w1_01
 #: category=intro for_song=s0108_the_long_way_to_sleep tod=night
-Kneeling Room, by Lazlo Kerr.
-One candle, one chair, the blinds pulled down.
-That's also how I do the late shift. Less romantic.
+Lazlo Kerr, angry at the heavens. Who Owns the Sky.
+Step outside and look up. No charge. I checked.
 
 @intro_s0110_w1_01
 #: category=intro for_song=s0110_wren_in_the_rafters
@@ -673,9 +671,8 @@ The rain's coming, so get a move on. I'd help if I could lift a bale.
 
 @intro_s0222_w1_01
 #: category=intro for_song=s0222_inventory_man tod=night
-Lazlo Kerr, with The Tithe.
-He brings home his pay envelope every Friday.
-Where it comes from is the hard part.
+Lazlo Kerr, It Knows Our Names.
+If the phone goes tonight, I'm letting it. I'm in my socks and I'm not ready.
 
 @intro_s0224_w1_01
 #: category=intro for_song=s0224_tuning_the_upright
@@ -811,9 +808,8 @@ Static just left the room, so I know it's a high one. Weddings are good news.
 
 @intro_s0267_w1_01
 #: category=intro for_song=s0267_same_birthday_different_sky
-This one's Danny Went In, by Angular Sunday.
-Seventeen weeks at the distillery gate.
-Then one of them walks through it.
+Angular Sunday in serious trouble. Cut the Rope.
+I don't know what they did. I'm rooting for them anyway.
 
 @intro_s0269_w1_01
 #: category=intro for_song=s0269_uncle_teddy_at_the_piano tod=evening

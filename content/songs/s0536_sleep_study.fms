@@ -1,55 +1,62 @@
-# leave it running: 2026-12-25 rewrite
+# one red bar: 2026-12 mainstream rewrite, batch 5
 id: s0536_sleep_study
-title: Leave It Running
+title: One Red Bar
 artist: a124_cold_harbor_switch
 year: 1983
 genre: new_wave
-mood: tense, melancholy
-energy: 3
+mood: melancholy, tender
+energy: 4
 tod: night, morning
 weather: any
 season: any
 phase: any
-themes: love, work
+themes: love, loss
 vocal: group
 source: library
-bpm: 92
-style: brooding 1983 synth post-punk, minor key, slow sequenced bass, distant sampled hammers, chorused guitar, low intimate male voice, hushed group refrain
+bpm: 106
+key: C major
+style: Early 1980s early electronic new wave hit single built on analog sequencers and clanking metallic percussion. A crisp drum machine in a slinky, heavily syncopated groove, with sharp, robotic synth stabs. A deadpan, icy young man sings low and flat, clipped and mechanical, no vibrato. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 49938
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:08
+form: intro verse chorus verse2 chorus bridge verse3 chorus chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: I'm coming off the furnace, you're going on the line
-lyrics: We've got twelve minutes by the gatehouse sign
-lyrics: You pull up by the slag yard where the lamp is broke
-lyrics: You smell of bath soap and I smell of smoke
+lyrics: Little red light
+lyrics: Blinking in me
+lyrics: Slower at night
+lyrics: Harder to see
+
 [section chorus]
 bars: 8
-lyrics: Leave it running, leave it warm
-lyrics: Twelve minutes till you're in uniform
-lyrics: Leave it running, lock the door
-lyrics: That's what they give us, and I want more
+lyrics: One red bar
+lyrics: (one, one)
+lyrics: Spend it on me
+lyrics: Or watch me go
+lyrics: One red bar
+
 [section verse2]
-bars: 16
-lyrics: There's a mortgage on the mattress that we never share
-lyrics: I lie down in the hollow where you've left your hair
-lyrics: I talk to you in magnets on the kitchen wall
-lyrics: You write, "We're out of coffee," and I read it all
-lyrics: Your blouse is coming open and the windows cloud
-lyrics: You're watching the dashboard and you count out loud
-lyrics: Nine and you're laughing, ten and you're not
-lyrics: Eleven, I'd give them the job that I've got
-[section solo]
 bars: 8
+lyrics: Words coming long
+lyrics: Eyes going dim
+lyrics: Kiss like a plug
+lyrics: Give me your skin
+
 [section bridge]
 bars: 8
-lyrics: They offered me days for a dollar less
-lyrics: I added your paycheck, I added the rest
-lyrics: We can't afford to sleep in the same bed
-lyrics: I signed up for nights, and I kissed you instead
+lyrics: Say no
+lyrics: Say no
+lyrics: And the whole room
+lyrics: Goes slow
+
+[section verse3]
+bars: 8
+lyrics: Now you are bright
+lyrics: Humming with me
+lyrics: You took my light
+lyrics: You keep the key
+
 [section outro]
-bars: 4
+bars: 8

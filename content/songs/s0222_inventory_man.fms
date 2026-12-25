@@ -1,59 +1,58 @@
-# the tithe: 2026-12-25 fourth round rewrite
+# it knows our names: 2026-12 mainstream rewrite, batch 5
 id: s0222_inventory_man
-title: The Tithe
+title: It Knows Our Names
 artist: a129_lazlo_kerr
 year: 1987
 genre: new_wave
-mood: tense, melancholy
+mood: tense, hopeful
 energy: 3
 tod: evening
 weather: any
 season: fall
 phase: any
-themes: work, love, home
+themes: hope, night
 vocal: m
 source: library
-bpm: 104
-style: brooding 1987 dark synth, minor key, deep sequenced synth bass, sampled metal percussion, church pads, chorused guitar, grave male baritone, devout and tense
+bpm: 107
+key: G minor
+style: Late 1980s dark romantic synth-pop hit single built on deep sequenced bass and cathedral-like synth choirs. Hard programmed drums up front in a bouncing, danceable groove, with busy hand percussion, bright horn stabs, piano chords and sharp, robotic synth stabs. A cool, brooding young Englishman sings low, smooth and even, with long straight notes. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 18439
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:23
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Friday at five at the Charlestown yard
-lyrics: They hand me the envelope, thin as a card
-lyrics: I don't lift the flap and I don't stop for a drink
-lyrics: I walk it home whole and I try not to think
-lyrics: You dry off your hands and you sit yourself down
-lyrics: You wet your thumb and you turn them around
-lyrics: I stand by the stove with my cap in my fist
-lyrics: Nothing in church ever felt like this
+bars: 8
+lyrics: Every phone in every tower
+lyrics: Ringing at the stroke of three
+lyrics: No one dialled it, no one power
+lyrics: Breathing softly, asking me
+
 [section chorus]
 bars: 8
-lyrics: Take the tithe, the whole of the tithe
-lyrics: Count it out slow while I'm standing by
-lyrics: Nothing held back for a beer or a bet
-lyrics: Take it and tell me I'm worthy yet
+lyrics: It knows our names
+lyrics: (it knows)
+lyrics: Up past the weather
+lyrics: It knows our names
+lyrics: And it's calling them in order
+
 [section verse2]
-bars: 16
-lyrics: Since August the yard has been letting men go
-lyrics: I went in September, and I don't let you know
-lyrics: I leave with my lunch at a quarter to six
-lyrics: I sit by the water and count the bricks
-lyrics: I sold my old man's watch on Washington Street
-lyrics: I sold the car and said I like using my feet
-lyrics: The envelope's brown and it weighs the same
-lyrics: God of my kitchen, don't ask how it came
+bars: 8
+lyrics: On Ninth Street all the windows rise
+lyrics: The sleepers walk out in their sheets
+lyrics: They turn their palms, they close their eyes
+lyrics: A silver humming fills the streets
+
 [section solo]
 bars: 8
+
 [section bridge]
 bars: 8
-lyrics: Last night you counted and counted again
-lyrics: You looked at my wrist where the watch had been
-lyrics: You folded the flap and you put it away
-lyrics: "Same time next Friday," is all that you say
+lyrics: Don't answer
+lyrics: Don't answer
+lyrics: You answered
+lyrics: Too late
+
 [section outro]
 bars: 8

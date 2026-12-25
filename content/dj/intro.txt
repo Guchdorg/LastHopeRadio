@@ -255,9 +255,8 @@ He can't seem to get past it.
 
 @intro_s0100_01
 #: category=intro for_song=s0100_static_in_the_stairwell
-Cold Harbor Switch made my father walk out of the room.
-This one is Guard Off.
-He worked a press. I think that's why.
+Cold Harbor Switch. Touch the Red Key.
+There's a red one on my console. It has a piece of tape over it for both our sakes.
 
 @intro_s0101_01
 #: category=intro for_song=s0101_elevator_weather
@@ -273,9 +272,8 @@ I don't have a lawn. I've never been so relieved.
 
 @intro_s0105_01
 #: category=intro for_song=s0105_lamp_room_radio
-Lazlo Kerr gave something up for Lent.
-He may have aimed too high.
-This is Forty Nights.
+Lazlo Kerr, Light Years Late.
+Stars do that. You wave, and they got it wrong back before your grandmother.
 
 @intro_s0109_01
 #: category=intro for_song=s0109_salt_and_cornbread days=3-
@@ -667,8 +665,8 @@ Last Hope Radio, still here, still talking.
 
 @intro_s0221_01
 #: category=intro for_song=s0221_punch_card_sunday
-A man makes a brass ring all day and isn't told why.
-Cold Harbor Switch, with Two Thousandths.
+Cold Harbor Switch with Faint Copy.
+Try to remember somebody's eyebrows exactly. You can't. It's awful.
 
 @intro_s0223_01
 #: category=intro for_song=s0223_coat_check_confessions
@@ -963,9 +961,8 @@ Jubal Frye, with Long Way from the River.
 
 @intro_s0356_01
 #: category=intro for_song=s0356_time_zone_line
-Two men, two keys, and a room under a field.
-Cold Harbor Switch, with Turn When I Turn.
-I don't sleep great after this one.
+Cold Harbor Switch. Sign Here.
+Romance by paperwork. Finally, something I might be good at.
 
 @intro_s0358_01
 #: category=intro for_song=s0358_layover
@@ -1165,9 +1162,8 @@ Tin Roof Shuffle, with Parking Ticket Boogie.
 
 @intro_s0446_01
 #: category=intro for_song=s0446_dance_like_a_test_pattern
-Cold Harbor Switch, with Happy to Be Here.
-He's been Employee of the Month for a very long time.
-It hasn't helped.
+Cold Harbor Switch, Step Two Is You.
+You can dance to it alone. I've checked. Thoroughly.
 
 @intro_s0448_01
 #: category=intro for_song=s0448_cat_on_the_keys
@@ -1267,9 +1263,8 @@ Carrying a Cardboard Box, from Jubal Frye.
 
 @intro_s0491_01
 #: category=intro for_song=s0491_take_a_number_forty_two days=3-
-Angular Sunday, They're Making It Nice.
-A man with a drawing wants the whole block.
-Watch out for drawings with very thin people.
+Here's Angular Sunday with The Needle Swings.
+I own a compass. It points at the refrigerator. We all have somebody.
 
 @intro_s0493_01
 #: category=intro for_song=s0493_broke_but_elegant
@@ -1367,9 +1362,8 @@ Haint on the Levee, by Tin Roof Shuffle.
 
 @intro_s0536_01
 #: category=intro for_song=s0536_sleep_study
-A married couple on opposite shifts, in a parked car.
-Cold Harbor Switch, with Leave It Running.
-I'll just look at my shoes.
+Cold Harbor Switch, One Red Bar.
+Me too, friend. I've had one cracker since supper.
 
 @intro_s0538_01
 #: category=intro for_song=s0538_the_last_set_of_the_night

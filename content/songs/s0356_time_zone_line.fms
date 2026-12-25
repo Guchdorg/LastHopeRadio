@@ -1,57 +1,68 @@
-# turn when i turn: 2026-12-25 rewrite
+# sign here: 2026-12 mainstream rewrite, batch 5
 id: s0356_time_zone_line
-title: Turn When I Turn
+title: Sign Here
 artist: a124_cold_harbor_switch
 year: 1983
 genre: new_wave
-mood: tense, melancholy
+mood: tense, hopeful
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: work, friends, faith
+themes: love, work, humor
 vocal: group
 source: library
-bpm: 104
-style: stark 1983 cold war synth, minor key, ticking sequencer, clanging metal hits, droning pads, low deadpan male voice, chanted chorus
+bpm: 144
+key: A minor
+style: Early 1980s early electronic new wave hit single built on analog sequencers and clanking metallic percussion. Big, punchy drums in a straight, driving beat, with clean, clipped rhythm guitar and sharp, robotic synth stabs. A deadpan, icy young man sings low and flat, clipped and mechanical, no vibrato. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 7061
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:05
+form: intro verse chorus verse2 chorus solo bridge verse3 chorus chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Sixty feet under a Dakota field
-lyrics: Two steel chairs and a door that's sealed
-lyrics: He has a key and I have one too
-lyrics: One man alone has nothing to do
-lyrics: We drill on Monday, we drill on a Friday
-lyrics: We answer in order, we answer politely
-lyrics: You never are told if the order is real
-lyrics: You're trained not to wonder, you're trained not to feel
+bars: 8
+lyrics: State your name
+lyrics: State your aim
+lyrics: List your flaws
+lyrics: Give the cause
+
 [section chorus]
 bars: 8
-lyrics: Turn when I turn
-lyrics: Don't look at my face
-lyrics: Turn when I turn
-lyrics: Stay in your place
+lyrics: Sign here
+lyrics: (sign here)
+lyrics: If you want to kiss me
+lyrics: If you want to keep me
+lyrics: Sign here
+
 [section verse2]
-bars: 16
-lyrics: I know that he chews on the cap of his pen
-lyrics: I know that he shaves and then shaves again
-lyrics: I don't know his town and I don't know his wife
-lyrics: I know that he'd help me to end a man's life
-lyrics: Then late on a shift when the needles lay still
-lyrics: He showed me a snapshot, a girl on a hill
-lyrics: He said she was seven, she's learning to swim
-lyrics: And now when I look, I keep looking at him
-[section bridge]
 bars: 8
-lyrics: The horn went at three and the voice read it through
-lyrics: His hand on the key, and it wouldn't go through
-lyrics: It was only a drill, and they took him away
-lyrics: And I have a new man who has nothing to say
+lyrics: Print it twice
+lyrics: Be precise
+lyrics: Do you bite
+lyrics: Every night
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 12
+lyrics: Stamp
+lyrics: Stamp
+lyrics: Approved
+lyrics: Denied
+lyrics: Stamp
+lyrics: Stamp
+lyrics: Come inside
+
+[section verse3]
+bars: 8
+lyrics: One for me
+lyrics: One for you
+lyrics: One for the file
+lyrics: Stay a while
+
 [section outro]
 bars: 8

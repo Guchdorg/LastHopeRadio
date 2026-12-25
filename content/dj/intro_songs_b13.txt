@@ -206,9 +206,8 @@ He reads the odometer. Oh, don't read the odometer.
 
 @intro_s1635_01
 #: category=intro for_song=s1635_streetlamp_semaphore
-Cold Fountain, with Ninety Days.
-He swore off somebody and counted.
-He stops counting tonight.
+Cold Fountain, Ring Once.
+If you're out there and can't talk, that's fine. One ring. I'll know. I'll probably cry, but I'll know.
 
 @intro_s1636_01
 #: category=intro for_song=s1636_biscuits_and_second_chances

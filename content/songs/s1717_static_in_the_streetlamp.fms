@@ -1,11 +1,11 @@
-# back row: 2026-12-25 fourth round rewrite
+# warm beside me: 2026-12 mainstream rewrite, batch 5
 id: s1717_static_in_the_streetlamp
-title: Back Row
+title: Warm Beside Me
 artist: a199_cold_fountain
 year: 1984
 genre: new_wave
-mood: melancholy, tense
-energy: 2
+mood: melancholy, tender
+energy: 3
 tod: morning
 weather: any
 season: winter
@@ -13,41 +13,44 @@ phase: any
 themes: loss, love, memory
 vocal: group
 source: library
-bpm: 72
-style: slow funereal 1984 synth post-punk, minor key, heavy synth bass, distant gated drum machine, church organ pads, chorused guitar, low broken male vocal
+bpm: 117
+key: Bb major
+style: Mid 1980s dark danceable post-punk hit single built on relentless synth bass and icy, echoing guitar. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion, piano chords and sharp, robotic synth stabs. A haunted, breathy young man sings low, close to the microphone. The delivery is dry and direct, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 52019
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:07
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: They've dressed you in the blue you'd hate
-lyrics: Your husband's people stand up straight
-lyrics: I sign the book with half my name
-lyrics: I've practiced why it was I came
-lyrics: I say accounts, the second floor
-lyrics: I knew her slightly, nothing more
+lyrics: You stood up without a sound
+lyrics: Took your ticket, took your bag
+lyrics: I was looking at the ground
+lyrics: I was trying not to ask
+
 [section chorus]
 bars: 8
-lyrics: I'm in the back row where I belong
-lyrics: I don't know the words to your mother's song
-lyrics: I can't touch the wood and I can't fall down
-lyrics: I'm the man from the office, I'll drive back to town
+lyrics: Warm beside me
+lyrics: The place you left is warm beside me
+lyrics: I keep my hand there
+lyrics: While it's warm beside me
+
 [section verse2]
 bars: 8
-lyrics: He's crying for real and he's holding my sleeve
-lyrics: He says you were happy, he thanks me, he grieves
-lyrics: He asks did we keep you too long in your chair
-lyrics: Those Tuesdays and Fridays. I say, "We were there."
-lyrics: He says, "She came home on those nights with a glow"
-lyrics: I look at the carpet and tell him, "I know"
+lyrics: Someone wants to take your space
+lyrics: I say no, I say it's taken
+lyrics: All that's left of your embrace
+lyrics: Going cooler while I'm waiting
+
+[section solo]
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: The preacher is saying you've gone to your rest
-lyrics: I've got your green scarf buttoned under my vest
-lyrics: It smells of my radiator, rain and your hair
-lyrics: I'd hold it up to me, but your sister is there
+lyrics: Don't go cold
+lyrics: Not yet, not yet
+lyrics: Don't go cold
+
 [section outro]
-bars: 4
+bars: 8

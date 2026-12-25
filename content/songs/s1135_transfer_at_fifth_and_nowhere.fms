@@ -1,55 +1,51 @@
-# in your handwriting: 2026-12-25 fourth round rewrite
+# leave your hand there: 2026-12 mainstream rewrite, batch 5
 id: s1135_transfer_at_fifth_and_nowhere
-title: In Your Handwriting
+title: Leave Your Hand There
 artist: a199_cold_fountain
 year: 1984
 genre: new_wave
-mood: melancholy, tender
-energy: 2
+mood: upbeat, tender
+energy: 4
 tod: night
 weather: any
 season: winter
 phase: any
-themes: loss, memory, home
+themes: love, hope
 vocal: group
 source: library
-bpm: 88
-style: dark 1984 synth post-punk, minor key, steady deep synth bass, dry drum machine, wide cold pads, chorused guitar, low plain haunted male vocal, grieving
+bpm: 135
+key: C major
+style: Mid 1980s dark danceable post-punk hit single built on relentless synth bass and icy, echoing guitar. Big, punchy drums in a straight, driving beat, with strummed acoustic guitar, piano chords and soft, atmospheric synth pads. A haunted, breathy young man sings low, close to the microphone. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 80070
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:55
+form: intro verse chorus verse2 chorus solo chorus outro
 
 [section intro]
-bars: 4
+bars: 12
+
 [section verse]
-bars: 8
-lyrics: Your mother's in Dayton, she's failing, she's frail
-lyrics: She asks for her Ellen, she waits for the mail
-lyrics: I can't tell her twice what she won't understand
-lyrics: So I sit at your desk and I practice your hand
-lyrics: Your E like a comb and your g with a tail
-lyrics: The circle you drew for a dot without fail
+bars: 12
+lyrics: I was junk behind a door
+lyrics: Rust where all the talking goes
+lyrics: Then your thumb ran down my cord
+lyrics: Now I'm lit from mouth to toes
+
 [section chorus]
-bars: 8
-lyrics: In your handwriting, I'm doing all right
-lyrics: I'm busy, I'm happy, I'm sleeping at night
-lyrics: I sign with your name and I lick the flap
-lyrics: In your handwriting, you're coming back
+bars: 12
+lyrics: Leave your hand there
+lyrics: (leave it, leave it)
+lyrics: Take it off and I go black
+lyrics: Leave your hand there
+lyrics: I might not come back
+
 [section verse2]
-bars: 8
-lyrics: I told her we painted the bedroom in May
-lyrics: I told her you'd cut off your hair, by the way
-lyrics: I told her that Walter is treating you well
-lyrics: I wrote that one slowly. I sat for a spell.
-lyrics: By Christmas I had you, the slant and the loop
-lyrics: You sent her your recipe, barley soup
+bars: 12
+lyrics: I can sing and I can spin
+lyrics: I throw sparks across the floor
+lyrics: You look bored, you check the time
+lyrics: Don't you dare walk out that door
+
 [section solo]
-bars: 8
-[section bridge]
-bars: 8
-lyrics: Last night on the icebox I saw, "We need bread"
-lyrics: In your writing, not mine. "All right, dear," I said
-lyrics: Then I called you to supper, I called up the stairs
-lyrics: And I stood there and waited. I'm still standing there.
+bars: 12
+
 [section outro]
-bars: 4
+bars: 12

@@ -63,9 +63,8 @@ I cannot stress enough how bad an idea this is.
 
 @intro_s0595_01
 #: category=intro for_song=s0595_heat_lightning_over_the_lot
-Lazlo Kerr, Say I Tried.
-A man goes over the side of a boat.
-The fellow with the ring buoy takes his time.
+Lazlo Kerr, The Water Wants It All.
+It can't have my records. I've put them up very high, on a wobbly thing.
 
 @intro_s0597_01
 #: category=intro for_song=s0597_late_july_lullaby tod=night
@@ -402,9 +401,8 @@ I could write a whole letter about it.
 
 @intro_s0679_01
 #: category=intro for_song=s0679_time_clock_heart
-A welder teaches a machine to do his job.
-He's proud of it, for about a month.
-This is It Has My Hands, from Cold Harbor Switch.
+Cold Harbor Switch is finished with somebody. Disconnect Me.
+Good for him. He sounds exactly as upset as a toaster.
 
 @intro_s0680_01
 #: category=intro for_song=s0680_radiator_static
@@ -414,9 +412,8 @@ Try saying her name. It's my favorite thing to read aloud.
 
 @intro_s0681_01
 #: category=intro for_song=s0681_concrete_aquarium
-Lazlo Kerr has a rival, and it's a big one.
-Jealous of God, from nineteen eighty-five.
-I'd pick a smaller fight.
+Here's Lazlo Kerr with The Lamp Stays Lit.
+My porch bulb took that advice. It's mostly a moth club now.
 
 @intro_s0682_01
 #: category=intro for_song=s0682_overtime_parade
@@ -650,9 +647,8 @@ Do not sit next to Ted.
 
 @intro_s0720_01
 #: category=intro for_song=s0720_the_room_they_kept_the_same
-What Did I Say, by Lazlo Kerr.
-He talks in his sleep, and she listens.
-I live alone, so I'll never know.
+Lazlo Kerr, engines running. Let Go of the Ground.
+I'm fond of the ground. We've been close since I was a baby. I fell on it.
 
 @intro_s0721_01
 #: category=intro for_song=s0721_eleven_kids_and_one_banjo
@@ -995,9 +991,8 @@ I'd do what she says.
 
 @intro_s0778_01
 #: category=intro for_song=s0778_backyard_satellite
-Angular Sunday, with Set Her a Place.
-Sunday dinner, and somebody waiting in the car.
-Let the lady in. It's cold out there.
+Something bright and worried from Angular Sunday. Gone by Friday.
+Enjoy it quickly. That's the advice.
 
 @intro_s0779_01
 #: category=intro for_song=s0779_fox_hunt_morning tod=morning

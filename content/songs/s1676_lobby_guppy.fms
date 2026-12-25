@@ -1,59 +1,58 @@
-# so polite: 2026-12-25 fourth round rewrite
+# hold that minute: 2026-12 mainstream rewrite, batch 5
 id: s1676_lobby_guppy
-title: So Polite
+title: Hold That Minute
 artist: a199_cold_fountain
 year: 1983
 genre: new_wave
-mood: tense, melancholy
-energy: 3
+mood: upbeat, tender
+energy: 4
 tod: evening
 weather: any
 season: any
 phase: any
-themes: love, home
+themes: love, hope
 vocal: group
 source: library
-bpm: 108
-style: icy 1983 minimal synth post-punk, minor key, precise sequenced bass, dry stark drum machine, thin cold pads, chorused guitar, flat low male vocal, airless
+bpm: 106
+key: A major
+style: Early 1980s dark danceable post-punk hit single built on relentless synth bass and icy, echoing guitar. A crisp drum machine in a bouncing, danceable groove, with piano chords and a bold lead-synth hook. A haunted, breathy young man sings low, close to the microphone. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 72802
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:16
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: You say the roast was very nice
-lyrics: I say I'm glad, I've made it twice
-lyrics: You ask if I would like the chair
-lyrics: I say, no, you, you take it, there
-lyrics: We haven't shouted since July
-lyrics: Not since the thing. We let it lie.
-lyrics: I hold the door, you say I'm sweet
-lyrics: Our elbows never, ever meet
+bars: 8
+lyrics: Your train is breathing at the gate
+lyrics: The big hand twitches like a knife
+lyrics: I'd rob a bank to make it wait
+lyrics: I'd give the thief my only life
+
 [section chorus]
 bars: 8
-lyrics: Thank you, that's fine
-lyrics: Thank you, that's fine
-lyrics: No trouble at all, take yours, I've got mine
-lyrics: Thank you, that's fine
+lyrics: Hold that minute
+lyrics: (hold it, hold it)
+lyrics: Fit a lifetime in it
+lyrics: Hold that minute
+lyrics: Don't let it go
+
 [section verse2]
-bars: 16
-lyrics: The neighbors say we're quite a pair
-lyrics: They never hear a thing up there
-lyrics: At night you ask me, "May I turn?"
-lyrics: I say of course, it's no concern
-lyrics: You lie along the farther side
-lyrics: A yard of sheet, a county wide
-lyrics: I'd give a month of pay to see
-lyrics: You throw the gravy boat at me
+bars: 8
+lyrics: The porter's frozen in mid shout
+lyrics: A pigeon hangs above your hair
+lyrics: If we stop kissing, time gets out
+lyrics: So don't you dare come up for air
+
 [section solo]
 bars: 8
+
 [section bridge]
 bars: 8
-lyrics: So Sunday I dropped your mother's dish
-lyrics: I did it slow, I made a wish
-lyrics: You watched it break, you got the broom
-lyrics: "No harm," you said, and left the room
+lyrics: Tick
+lyrics: No
+lyrics: Tick
+lyrics: Not yet
+
 [section outro]
 bars: 8

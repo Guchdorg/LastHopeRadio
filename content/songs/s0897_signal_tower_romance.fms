@@ -1,59 +1,57 @@
-# time me: 2026-12-25 rewrite
+# not a spare: 2026-12 mainstream rewrite, batch 5
 id: s0897_signal_tower_romance
-title: Time Me
+title: Not a Spare
 artist: a124_cold_harbor_switch
 year: 1983
 genre: new_wave
-mood: tense, wry
+mood: defiant, melancholy
 energy: 4
 tod: any
 weather: any
 season: any
 phase: any
-themes: love, work
+themes: freedom, love
 vocal: group
 source: library
-bpm: 126
-style: tense 1983 electro post-punk, minor key, stopwatch clicks, clanging sampled pipes, driving sequenced bass, breathless low male lead, barked group chorus
+bpm: 134
+key: G minor
+style: Early 1980s early electronic new wave hit single built on analog sequencers and clanking metallic percussion. Hard programmed drums up front in a straight, driving beat, with a bold lead-synth hook. A deadpan, icy young man sings low and flat, clipped and mechanical, no vibrato. The delivery is dry and direct, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82321
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:48
+form: intro verse chorus verse2 chorus solo bridge chorus chorus chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Miss Novak from Methods came down in gray
-lyrics: She stood right behind me the whole of the day
-lyrics: She's got a silver stopwatch on a cord
-lyrics: She clicks it with her thumb and she writes on a board
-lyrics: She says I waste a second when I turn my head
-lyrics: A second when I swallow, so I don't, she said
-lyrics: I've been a union man since I was twenty-three
-lyrics: I never wanted anybody looking at me
+bars: 8
+lyrics: You keep a row behind the glass
+lyrics: Men hanging, all the same
+lyrics: You snap another off the rack
+lyrics: You never ask the name
+
 [section chorus]
 bars: 8
-lyrics: Time me, time me
-lyrics: Tell me what I'm doing wrong
-lyrics: Time me, time me
-lyrics: Keep your thumb there all day long
+lyrics: I'm not a spare
+lyrics: (not a spare)
+lyrics: I'm not the one you keep back there
+lyrics: I'm not a spare
+
 [section verse2]
-bars: 16
-lyrics: She finished her study, she went back upstairs
-lyrics: I started to fumble, I dropped things in pairs
-lyrics: I put a wheel backward and left it right there
-lyrics: I jammed the conveyor so they'd send her down there
-lyrics: She looked at my numbers, she looked at my grin
-lyrics: She said, "You're the slowest that I've ever been in"
-lyrics: She took off her glasses, she shut the crib door
-lyrics: And she set the watch going, face up on the floor
+bars: 8
+lyrics: The city runs on extra men
+lyrics: On extra wives and hands
+lyrics: Wear one out and start again
+lyrics: Nobody understands
+
 [section solo]
 bars: 8
+
 [section bridge]
 bars: 8
-lyrics: Four minutes, twenty, by the second hand
-lyrics: She wrote it all down in her time-study hand
-lyrics: She said there was waste, there was plenty to trim
-lyrics: Now they say that she's timing a fellow named Jim
+lyrics: Number one
+lyrics: Or none
+lyrics: Number one
+lyrics: Or gone
+
 [section outro]
 bars: 8

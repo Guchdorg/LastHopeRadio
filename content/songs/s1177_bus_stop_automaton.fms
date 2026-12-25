@@ -1,59 +1,57 @@
-# listen longer: 2026-12-25 fourth round rewrite
+# doors open for me: 2026-12 mainstream rewrite, batch 5
 id: s1177_bus_stop_automaton
-title: Listen Longer
+title: Doors Open for Me
 artist: a199_cold_fountain
 year: 1983
 genre: new_wave
-mood: melancholy, wry
+mood: upbeat, defiant
 energy: 3
 tod: morning
 weather: any
 season: winter
 phase: any
-themes: humor, love
+themes: freedom, hope
 vocal: group
 source: library
-bpm: 116
-style: cold 1983 electronic post-punk, minor key, relentless sequenced synth bass, clanking sampled percussion, chorused guitar, low deadpan male vocal, hypnotic and needy
+bpm: 112
+key: C major
+style: Early 1980s dark danceable post-punk hit single built on relentless synth bass and icy, echoing guitar. A crisp drum machine in a straight, driving beat. A haunted, breathy young man sings low, close to the microphone. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 96239
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:02
+form: intro chorus verse chorus verse2 chorus solo post outro
 
 [section intro]
 bars: 8
-[section verse]
-bars: 16
-lyrics: I told him on Monday my chest was tight
-lyrics: I told him on Friday I don't sleep at night
-lyrics: I pay him in cash, I'm a regular man
-lyrics: He warms up the metal in the palm of his hand
-lyrics: "Open your shirt now and lean for me, please"
-lyrics: Two of his fingers tap down by degrees
-lyrics: I shut both my eyes and I hold very still
-lyrics: Nobody's touched me since Carol, or will
+
 [section chorus]
 bars: 8
-lyrics: Listen longer, listen longer
-lyrics: Say it's a bad one, say it's getting stronger
-lyrics: Hand on my back while you count up to nine
-lyrics: Listen longer, I've got the time
+lyrics: Doors open for me
+lyrics: Doors open wide
+lyrics: I don't have to ask them
+lyrics: I walk right inside
+
+[section verse]
+bars: 8
+lyrics: Silver floor, silver air
+lyrics: You looked through my empty stare
+lyrics: Kissed a stranger standing there
+lyrics: The glass still bows to me
+
 [section verse2]
-bars: 16
-lyrics: He's looked in my throat and he's looked in my ear
-lyrics: He says, "Mister Novak, there's nothing in here"
-lyrics: I've taken up limping, I've worked on a cough
-lyrics: I study up symptoms on nights that I'm off
-lyrics: He writes on his paper, his fingers are cold
-lyrics: I'd pay him double to just let them hold
-lyrics: He gave me a card for a talker on Broad
-lyrics: I don't need a talker, I need to be thawed
+bars: 8
+lyrics: Out again, in again
+lyrics: Twenty times, I count to ten
+lyrics: Push your door, my former friend
+lyrics: Watch them part for me
+
 [section solo]
 bars: 8
-[section bridge]
+
+[section post]
 bars: 8
-lyrics: Last week there's a new one, a woman, gray bun
-lyrics: She listened as if she had only begun
-lyrics: She put down the thing and she looked at me long
-lyrics: Said, "You're only lonely," and left her hand on
+lyrics: Hello, hello
+lyrics: Step and go
+lyrics: Hello, hello
+lyrics: They know, they know
+
 [section outro]
 bars: 8

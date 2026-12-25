@@ -1,59 +1,57 @@
-# happy to be here: 2026-12-25 rewrite
+# step two is you: 2026-12 mainstream rewrite, batch 5
 id: s0446_dance_like_a_test_pattern
-title: Happy to Be Here
+title: Step Two Is You
 artist: a124_cold_harbor_switch
 year: 1983
 genre: new_wave
-mood: tense, wry
+mood: melancholy, upbeat
 energy: 4
 tod: day
 weather: any
 season: any
 phase: any
-themes: work, humor, home
+themes: love, loss, memory
 vocal: group
 source: library
 bpm: 120
-style: sardonic 1983 industrial new wave, minor key, stomping sampled steel, sequenced bass, sour brass synth stabs, deadpan male voice, chanting group
+key: B minor
+style: Early 1980s early electronic new wave hit single built on analog sequencers and clanking metallic percussion. Hard programmed drums up front in a slinky, heavily syncopated groove. A deadpan, icy young man sings low and flat, clipped and mechanical, no vibrato. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 44638
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:56
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: My picture's in the lobby in a frame of fake gold
-lyrics: Employee of the Month since I was thirty years old
-lyrics: I never took a sick day when I had the flu
-lyrics: I buried my mother on my lunch hour too
-lyrics: Mister Gaines docked a quarter for the time that I cried
-lyrics: He was right to do it, I was wasting his time
-lyrics: He calls me Eddie, and my name is Paul
-lyrics: It's an honor to think that he calls me at all
+bars: 8
+lyrics: Step one, I stand alone
+lyrics: Arms held as they were shown
+lyrics: Count four, begin to sway
+lyrics: The next part walked away
+
 [section chorus]
 bars: 8
-lyrics: Happy to be here
-lyrics: Happy to stay
-lyrics: Happy to be here
-lyrics: Take it out of my pay
+lyrics: Step one is me
+lyrics: Step two is you
+lyrics: Step two is you
+lyrics: What do I do
+
 [section verse2]
-bars: 16
-lyrics: At the Christmas party, in front of the floor
-lyrics: He had me bark for my bonus, and I barked a bit more
-lyrics: My wife saw me do it. Took the kids and the pans
-lyrics: She left me a note saying, "Marry the man"
-lyrics: So I set him a place at the table at night
-lyrics: I pour him a drink and I ask was it right
-lyrics: He doesn't say much and he never gets full
-lyrics: But it's only his picture, so I follow the rules
+bars: 8
+lyrics: Step three, I turn around
+lyrics: Nobody to be found
+lyrics: I do it all the same
+lyrics: Each move without a name
+
 [section solo]
 bars: 8
+
 [section bridge]
 bars: 8
-lyrics: Today he let me go with a handshake and a pen
-lyrics: A younger man is smiling where my picture had been
-lyrics: I came in this morning, I was early as before
-lyrics: I'm waiting on the sidewalk and I'm smiling at the door
+lyrics: Left, right
+lyrics: You were here
+lyrics: Left, right
+lyrics: Disappear
+
 [section outro]
 bars: 8

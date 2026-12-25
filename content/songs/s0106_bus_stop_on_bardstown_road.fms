@@ -1,65 +1,56 @@
-# the indiana side: 2026-12-25 rewrite, batch 4
+# under no flag: 2026-12 mainstream rewrite, batch 5
 id: s0106_bus_stop_on_bardstown_road
-title: The Indiana Side
+title: Under No Flag
 artist: a130_angular_sunday
 year: 1987
 genre: new_wave
-mood: melancholy, tender
-energy: 3
+mood: defiant, hopeful
+energy: 4
 tod: evening
 weather: any
 season: any
 phase: any
-themes: loss, love, river
+themes: freedom, hope
 vocal: group
 source: library
-bpm: 112
-style: moody 1987 Louisville post-punk, minor key, chiming guitar, high melodic bass, driving danceable drums, cold organ, yearning male lead vocal with group harmonies
+bpm: 125
+key: Bb major
+style: Late 1980s new wave guitar band hit single built on chiming, chorus-drenched electric guitar over a melodic, high-riding bass guitar. Big, punchy drums in a straight, driving beat, with a bold lead-synth hook. A cool, wistful young Englishman sings in a smooth, light, detached tenor with straight, held notes. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 10601
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:08
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
-bars: 16
-lyrics: You took the good lamp and you took the green chair
-lyrics: You signed for a place on the second floor there
-lyrics: One mile of water, a bridge made of steel
-lyrics: Four minutes by car if you're slow at the wheel
-lyrics: I get off at seven, I sit on the wharf
-lyrics: I smoke and I look and I look to the north
-lyrics: I know which is yours, I have counted the floors
-lyrics: I know when it's dark that he's locking the doors
+bars: 8
+lyrics: They drew a line across the snow
+lyrics: They told us where the good ones go
+lyrics: We read the map and turned it round
+lyrics: We left our boots, we left the town
 
 [section chorus]
 bars: 8
-lyrics: On the Indiana side, the Indiana side
-lyrics: The river isn't much, it isn't very wide
-lyrics: I could be there before my cigarette died
-lyrics: And I can't get across to the Indiana side
+lyrics: Under no flag
+lyrics: Under no name
+lyrics: We walk out under no flag
+lyrics: And we won't walk back the same
 
 [section verse2]
-bars: 16
-lyrics: Your mother still calls me, God knows what it's for
-lyrics: She tells me you're working, you're not any more
-lyrics: She says that he's steady, she says that he's tall
-lyrics: She says that he's painting a crib in the hall
-lyrics: I say that I'm happy, I say that it's grand
-lyrics: And I hang up the phone with a glass in my hand
-lyrics: I told you that children could wait for a while
-lyrics: You waited six years with that very same smile
+bars: 8
+lyrics: The drums are loud on either side
+lyrics: They want a colour, want a tribe
+lyrics: I only want your open hand
+lyrics: The colour of no promised land
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Last night I drove over and parked on your street
-lyrics: You stood at the window, my socks on your feet
-lyrics: You held your new belly, your hand on your side
-lyrics: Straight back at Kentucky, and I think you cried
+lyrics: Let them wave
+lyrics: Let them wave
+lyrics: We were never theirs to save
 
 [section outro]
 bars: 8

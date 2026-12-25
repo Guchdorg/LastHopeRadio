@@ -1,55 +1,59 @@
-# it has my hands: 2026-12-25 rewrite
+# disconnect me: 2026-12 mainstream rewrite, batch 5
 id: s0679_time_clock_heart
-title: It Has My Hands
+title: Disconnect Me
 artist: a124_cold_harbor_switch
 year: 1983
 genre: new_wave
-mood: tense, melancholy
+mood: defiant, melancholy
 energy: 4
 tod: any
 weather: any
 season: any
 phase: any
-themes: work, loss
+themes: loss, freedom
 vocal: m
 source: library
-bpm: 112
-style: ominous 1983 industrial synth, minor key, mechanical sampled percussion, pulsing sequencer, cold choir pad, low hollow male voice, repetitive and hypnotic
+bpm: 119
+key: B minor
+style: Early 1980s early electronic new wave hit single built on analog sequencers and clanking metallic percussion. A crisp drum machine in a bouncing, danceable groove, with clean, clipped rhythm guitar and sharp, robotic synth stabs. A deadpan, icy young man sings low and flat, clipped and mechanical, no vibrato. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 70025
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:51
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: They taped little lights to my wrists and my thumbs
-lyrics: A kid with a clipboard said, "Work as it comes"
-lyrics: I ran the weld like I'd run it for years
-lyrics: A camera was turning, it took down my years
-lyrics: They paid me a bonus to do it real slow
-lyrics: Show it the corner, the angle, the glow
-lyrics: I was flattered, I'll say it, I stood up straight
-lyrics: Nobody had ever asked what made it great
+bars: 8
+lyrics: You call at four, you're bored
+lyrics: You hum into the cord
+lyrics: I answer like a fool
+lyrics: Your breathing, wet and cruel
+
 [section chorus]
 bars: 8
-lyrics: It has my hands, it has my hands
-lyrics: It doesn't need the rest of the man
-lyrics: It has my hands, it has my hands
-lyrics: It does what I do and it understands
+lyrics: Disconnect me
+lyrics: Disconnect me
+lyrics: Pull it from the wall
+lyrics: I don't want your call
+lyrics: Disconnect me
+
 [section verse2]
 bars: 8
-lyrics: In April they bolted it down in my place
-lyrics: An arm and a socket, no shoulders, no face
-lyrics: It dips like I dip with my bad left side
-lyrics: It copied the limp that I once tried to hide
+lyrics: Your voice is very small
+lyrics: It says it's nothing at all
+lyrics: I've heard that tone before
+lyrics: I don't live there any more
+
 [section solo]
 bars: 8
+
 [section bridge]
 bars: 8
-lyrics: I used to tap twice with the gun on the frame
-lyrics: For Joey, who fell there. I never said his name
-lyrics: I never told no one. It wasn't their call
-lyrics: It taps twice for Joey and knows nothing at all
+lyrics: Still here
+lyrics: By the wall
+lyrics: Still here
+lyrics: Waiting
+lyrics: Call
+
 [section outro]
 bars: 8

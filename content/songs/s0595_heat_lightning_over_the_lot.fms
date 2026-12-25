@@ -1,53 +1,57 @@
-# say i tried: 2026-12-25 fourth round rewrite
+# the water wants it all: 2026-12 mainstream rewrite, batch 5
 id: s0595_heat_lightning_over_the_lot
-title: Say I Tried
+title: The Water Wants It All
 artist: a129_lazlo_kerr
 year: 1986
 genre: new_wave
-mood: tense, melancholy
-energy: 2
+mood: melancholy, tense
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: loss, love, night
+themes: nature, loss
 vocal: m
 source: library
-bpm: 80
-style: slow dark 1986 synth ballad, minor key, low drone synth bass, stark echoing drum machine, cold church pads, chorused guitar, hushed guilty male baritone
+bpm: 117
+key: C minor
+style: Mid 1980s dark romantic synth-pop hit single built on deep sequenced bass and cathedral-like synth choirs. Hard programmed drums up front in a straight, driving beat, with sweeping strings, bright horn stabs and sharp, robotic synth stabs. A cool, brooding young Englishman sings low, smooth and even, with long straight notes. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 58314
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:48
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: He went off the stern at a quarter past three
-lyrics: The water was March and he looked up at me
-lyrics: I had the ring in my hands, it was light
-lyrics: I thought of you crying one Saturday night
-lyrics: I stood there and counted, I counted to ten
-lyrics: I hollered for help and I threw it then
+lyrics: First it took the lower stair
+lyrics: Then the lamps around the square
+lyrics: Quietly it came to call
+lyrics: Cold and patient, over all
+
 [section chorus]
 bars: 8
-lyrics: Say that I tried, say that I tried
-lyrics: Take my head in your lap and say that I tried
-lyrics: You weren't on the deck, and you don't have to know
-lyrics: Say it, say it, and don't let me go
+lyrics: The water wants it all
+lyrics: The water wants it all
+lyrics: Every stone and every wall
+lyrics: The water wants it all
+
 [section verse2]
 bars: 8
-lyrics: You wear the black dress and you pour me a rye
-lyrics: You call me a good man with salt in your eye
-lyrics: You've moved his big boots from the mat by the door
-lyrics: You sleep through the night, which you didn't before
-lyrics: You kiss these two hands that were slow with the line
-lyrics: You tell me they're gentle. I let you. They're mine.
+lyrics: You stand watching from the height
+lyrics: You won't come away tonight
+lyrics: What you loved is going under
+lyrics: You just look at it in wonder
+
+[section solo]
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: I'd do it again, so it's no use to pray
-lyrics: I'd count just as far and I'd stand the same way
-lyrics: If you knew what I am, would you still draw the shade
-lyrics: And lie down beside me, or would you be afraid
+lyrics: Leave it
+lyrics: Leave it
+lyrics: Give me your hand
+lyrics: Leave it
+
 [section outro]
-bars: 4
+bars: 8

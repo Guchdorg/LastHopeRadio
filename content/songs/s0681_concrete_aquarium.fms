@@ -1,59 +1,57 @@
-# jealous of god: 2026-12-25 fourth round rewrite
+# the lamp stays lit: 2026-12 mainstream rewrite, batch 5
 id: s0681_concrete_aquarium
-title: Jealous of God
+title: The Lamp Stays Lit
 artist: a129_lazlo_kerr
 year: 1985
 genre: new_wave
-mood: tense, defiant
-energy: 4
+mood: tender, defiant
+energy: 3
 tod: any
 weather: rain
 season: any
 phase: any
-themes: faith, love
+themes: love, hope, home
 vocal: m
 source: library
-bpm: 124
-style: driving 1985 post-punk, minor key, urgent sequenced synth bass, hard stark drum machine, church organ stabs, chorused guitar, commanding deep male baritone, fevered
+bpm: 97
+key: C major
+style: Mid 1980s dark romantic synth-pop hit single built on deep sequenced bass and cathedral-like synth choirs. Hard programmed drums up front in a bouncing, danceable groove, with busy hand percussion, bright horn stabs and a bold lead-synth hook. A cool, brooding young Englishman sings low, smooth and even, with long straight notes. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 70027
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:50
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: You used to sleep till the middle of day
-lyrics: Sunday was ours, you would ask me to stay
-lyrics: Now you're up early, you're scrubbed and you're plain
-lyrics: You walk to a chapel on Salem through rain
-lyrics: You hum at the sink and it isn't for me
-lyrics: You shut both your eyes and there's someone you see
-lyrics: He doesn't pay rent and he never comes home
-lyrics: You tell him the things that I've never been told
+bars: 8
+lyrics: Go as far as you must go
+lyrics: Past the reach of any call
+lyrics: I won't ask you what you know
+lyrics: Shoot the dark a flare and fall
+
 [section chorus]
 bars: 8
-lyrics: Open your eyes, open your eyes
-lyrics: Who are you talking to, who gets those sighs
-lyrics: I'd fight any man who is walking the sod
-lyrics: Open your eyes, I am jealous of God
+lyrics: The lamp stays lit
+lyrics: The lamp stays lit
+lyrics: Let the whole black ocean take me
+lyrics: The lamp stays lit
+
 [section verse2]
-bars: 16
-lyrics: I followed you Wednesday, I stood in the back
-lyrics: Folding chairs, candles, a radiator's clack
-lyrics: You lifted your arms and you swayed on your feet
-lyrics: You made the same sound that you made our first week
-lyrics: So I knelt by the coats and I tried it myself
-lyrics: I asked him politely to want someone else
-lyrics: I offered him money, I offered my car
-lyrics: He wouldn't touch either. He likes how things are.
+bars: 8
+lyrics: Let them say you're never coming
+lyrics: Let them say I'm wasting years
+lyrics: I can hear the engine humming
+lyrics: I'm the one who's waiting here
+
 [section solo]
 bars: 8
+
 [section bridge]
 bars: 8
-lyrics: He never talks back and he never gets tired
-lyrics: He doesn't get heavy, he doesn't get fired
-lyrics: He'll have you forever, it says in the book
-lyrics: All that I've got is the way that you look
+lyrics: Turning, turning
+lyrics: Slow and white
+lyrics: Turning, turning
+lyrics: Every night
+
 [section outro]
 bars: 8

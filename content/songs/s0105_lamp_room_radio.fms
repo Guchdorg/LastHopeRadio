@@ -1,59 +1,56 @@
-# forty nights: 2026-12-25 fourth round rewrite
+# light years late: 2026-12 mainstream rewrite, batch 5
 id: s0105_lamp_room_radio
-title: Forty Nights
+title: Light Years Late
 artist: a129_lazlo_kerr
 year: 1986
 genre: new_wave
-mood: tense, wry
+mood: melancholy, upbeat
 energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: faith, love, night
+themes: love, loss, night
 vocal: m
 source: library
-bpm: 92
-style: dark 1986 synth new wave, minor key, slow sequenced bass, stark drum machine, church organ pad, deep strained male baritone, sensual and penitent
+bpm: 120
+key: Bb major
+style: Mid 1980s dark romantic synth-pop hit single built on deep sequenced bass and cathedral-like synth choirs. A crisp drum machine in a bouncing, danceable groove, with soft, atmospheric synth pads. A cool, brooding young Englishman sings low, smooth and even, with long straight notes. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 10501
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:47
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: I swore it Wednesday with the ash still wet
-lyrics: I'd give up the one thing I can't forget
-lyrics: Not beer, not tobacco, that's Lent for a child
-lyrics: I gave up my wife for a holy while
-lyrics: You didn't argue, you folded a sheet
-lyrics: And moved down the hall on your long bare feet
-lyrics: You said, "If it's something your Father requires"
-lyrics: And you smiled like a woman who's good with fires
+lyrics: I see you shining where you were
+lyrics: So clear, so close, so sure
+lyrics: But what arrives is very old
+lyrics: It left you long before
+
 [section chorus]
 bars: 8
-lyrics: Forty nights, forty nights
-lyrics: Your door is open and you've left on the light
-lyrics: Lord, I was proud when I made you that vow
-lyrics: Look at me, look at me, look at me now
+lyrics: Light years late
+lyrics: Your love comes in light years late
+lyrics: Still I stand here, still I wait
+lyrics: Light years late
+
 [section verse2]
 bars: 8
-lyrics: By the third week I was reading of Job
-lyrics: I took the cold showers, I bought a wool robe
-lyrics: You take a long bath and you sing him a hymn
-lyrics: The slow one, the low one, with steam rolling in
-lyrics: You pass me the salt and you don't let it go
-lyrics: You ask me at breakfast why I'm chewing so slow
-lyrics: I say I am nearer to God than before
-lyrics: But he's not who I hear through the bathroom door
+lyrics: Perhaps you've burned away by now
+lyrics: Perhaps you're someone new
+lyrics: I turn my face up anyhow
+lyrics: And take what's coming through
+
 [section solo]
 bars: 8
+
 [section bridge]
 bars: 8
-lyrics: Night thirty-nine, I'm awake in a chair
-lyrics: You in my shirt and the damp in your hair
-lyrics: "One more," you tell me. "You gave him your word."
-lyrics: That is the cruelest sermon I've heard
+lyrics: Shine on, shine on
+lyrics: Though you're gone
+lyrics: Shine on
+
 [section outro]
-bars: 4
+bars: 8

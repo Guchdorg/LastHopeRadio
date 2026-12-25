@@ -1,69 +1,57 @@
-# tell me to go home: 2026-12-25 rewrite, batch 4
+# wave them off: 2026-12 mainstream rewrite, batch 5
 id: s0938_antenna_friend
-title: Tell Me to Go Home
+title: Wave Them Off
 artist: a130_angular_sunday
 year: 1986
 genre: new_wave
-mood: tense, melancholy
+mood: melancholy, upbeat
 energy: 3
 tod: night
 weather: any
 season: winter
 phase: any
-themes: love, friends, night
+themes: friends, loss, hope
 vocal: group
 source: library
-bpm: 76
-style: slow smouldering 1986 post-punk, minor key, deep melodic bass, sparse chiming guitar, brushed drum machine, dark synth, hushed yearning male vocal, close and guilty
+bpm: 123
+key: A major
+style: Mid 1980s new wave guitar band hit single built on chiming, chorus-drenched electric guitar over a melodic, high-riding bass guitar. Big, punchy drums in a bouncing, danceable groove, with a bold lead-synth hook. A cool, wistful young Englishman sings in a smooth, light, detached tenor with straight, held notes. The delivery is dry and direct, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 82362
-form: intro verse chorus verse2 chorus bridge chorus2 outro
-# est 2:44
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
-bars: 4
+bars: 8
 
 [section verse]
 bars: 8
-lyrics: Ray's hauling to Tulsa, he's gone till the third
-lyrics: He asked me to look in, I gave him my word
-lyrics: I've rehung your screen and I've salted your walk
-lyrics: There's nothing left broken, we sit and we talk
-lyrics: You're barefoot, you're wearing his old flannel shirt
-lyrics: You ask if I'm happy, you ask if it hurts
+lyrics: He's gone south to sell his name
+lyrics: She has married money
+lyrics: All the best ones leave the same
+lyrics: Saying, isn't this funny
 
 [section chorus]
 bars: 8
-lyrics: Tell me to go home
-lyrics: One of us has to, it's not gonna be me
-lyrics: Tell me to go home
-lyrics: Get up off that sofa and find me my key
-lyrics: Don't look at the clock and then look at me so
-lyrics: Tell me to go home
-lyrics: I won't if you don't say go
+lyrics: Wave them off, wave them off
+lyrics: Smile until the train is small
+lyrics: Wave them off, wave them off
+lyrics: Who'll be left to wave at all
 
 [section verse2]
 bars: 8
-lyrics: I stood up beside him the day you were wed
-lyrics: I carried the ring and I meant what I said
-lyrics: He pulled me from under a car off its jack
-lyrics: He trusts me so much that he never looks back
-lyrics: Your foot's in my lap and it's been there a while
-lyrics: You know what you're doing, I know by the smile
+lyrics: The city keeps the rent and rain
+lyrics: The bright ones keep on going
+lyrics: We drink to them and drink again
+lyrics: And walk home without knowing
+
+[section solo]
+bars: 8
 
 [section bridge]
-bars: 4
-lyrics: "Go home," you say, steady. I reach for my hat
-lyrics: Then you shut the door and you lean against that
-
-[section chorus2]
 bars: 8
-lyrics: Too late to go home
-lyrics: His truck is in Tulsa, your hand's on my sleeve
-lyrics: Too late to go home
-lyrics: We both know I'm able, we both know I won't leave
-lyrics: God help us on Friday, God help us, but oh
-lyrics: Too late to go home
-lyrics: And you never did mean go
+lyrics: Write to me
+lyrics: You won't, I know
+lyrics: Write to me
+lyrics: And off you go
 
 [section outro]
-bars: 4
+bars: 8

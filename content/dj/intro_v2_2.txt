@@ -79,9 +79,8 @@ Needle's getting nervous. I can tell.
 
 @intro_s0356_02
 #: category=intro for_song=s0356_time_zone_line
-Cold Harbor Switch, from nineteen eighty-three.
-Turn When I Turn.
-Dad left the room for this. I think he'd been in one.
+Here's Sign Here.
+Please have your pencil ready. No crayons. I'm looking at myself.
 
 @intro_s0357_02
 #: category=intro for_song=s0357_rental_car_sunrise
@@ -619,9 +618,8 @@ Hickory Bend String Band, nineteen eighty-eight. Fiddle Contest at Rough River.
 
 @intro_s0446_02
 #: category=intro for_song=s0446_dance_like_a_test_pattern
-Nineteen eighty-three, Cold Harbor Switch.
-Happy to Be Here.
-If you had a boss like Mister Gaines, you may skip ahead.
+Here's a dance with instructions. Step Two Is You.
+Push the chair back. Mind your shins.
 
 @intro_s0447_02
 #: category=intro for_song=s0447_bowling_shoes_in_orbit
@@ -889,9 +887,8 @@ Rocky Branch Express, nineteen eighty-nine, Pass the Hat Down Main Street.
 
 @intro_s0491_02
 #: category=intro for_song=s0491_take_a_number_forty_two
-They're Making It Nice, by Angular Sunday.
-New old bricks, and a mayor with a great haircut.
-Ask him who cut it.
+The Needle Swings.
+Angular Sunday, for anyone who had a plan until somebody walked past.
 
 @intro_s0492_02
 #: category=intro for_song=s0492_spare_parts_heart
@@ -1160,9 +1157,8 @@ The window stays shut. Don't ask me why.
 
 @intro_s0536_02
 #: category=intro for_song=s0536_sleep_study
-Cold Harbor Switch, nineteen eighty-three, Leave It Running.
-They get twelve minutes.
-This song is shorter than that. I feel bad about it.
+This is One Red Bar.
+Sounds like a flashlight that misses somebody. I've owned that flashlight.
 
 @intro_s0537_02
 #: category=intro for_song=s0537_night_cleaners
@@ -1515,9 +1511,8 @@ Did you like it? The needle's watching.
 
 @intro_s0595_02
 #: category=intro for_song=s0595_heat_lightning_over_the_lot
-Say I Tried, nineteen eighty-six.
-Lazlo Kerr counts to ten in this one.
-I won't count along. I don't think you should either.
+The Water Wants It All.
+Lazlo Kerr sounding like the tide table came with bad news.
 
 @intro_s0596_02
 #: category=intro for_song=s0596_moonlight_on_the_motel_pool
@@ -2018,9 +2013,8 @@ Quiet band, quiet river, no words.
 
 @intro_s0679_02
 #: category=intro for_song=s0679_time_clock_heart
-Cold Harbor Switch, nineteen eighty-three.
-It Has My Hands.
-My dad left the room for this band. Then he came back.
+Here's Disconnect Me.
+For anyone who kept answering. You know who you are. So do they.
 
 @intro_s0680_02
 #: category=intro for_song=s0680_radiator_static
@@ -2030,9 +2024,8 @@ Mara Vesper, with On Loan.
 
 @intro_s0681_02
 #: category=intro for_song=s0681_concrete_aquarium
-This is Jealous of God, by Lazlo Kerr.
-She goes to chapel. He follows her there.
-He does not take it well.
+The Lamp Stays Lit.
+Lazlo Kerr, for whoever's still a long way out. Take your time. I'm up anyway.
 
 @intro_s0682_02
 #: category=intro for_song=s0682_overtime_parade

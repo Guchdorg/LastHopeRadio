@@ -1,63 +1,51 @@
-# set her a place: 2026-12-25 rewrite, batch 4
+# gone by friday: 2026-12 mainstream rewrite, batch 5
 id: s0778_backyard_satellite
-title: Set Her a Place
+title: Gone by Friday
 artist: a130_angular_sunday
 year: 1986
 genre: new_wave
-mood: tense, defiant
+mood: upbeat, tender
 energy: 4
 tod: evening
 weather: any
 season: any
 phase: any
-themes: family, love, home
+themes: love, nature
 vocal: group
 source: library
-bpm: 120
-style: driving 1986 post-punk, minor key, chiming minor guitar, leaping melodic bass, hard danceable drums, church organ swell, pleading male lead vocal, group shouts
+bpm: 129
+key: D major
+style: Mid 1980s new wave guitar band hit single built on chiming, chorus-drenched electric guitar over a melodic, high-riding bass guitar. A crisp drum machine in a straight, driving beat, with strummed acoustic guitar and sharp, robotic synth stabs. A cool, wistful young Englishman sings in a smooth, light, detached tenor with straight, held notes. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 82202
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:56
+form: intro verse chorus verse2 chorus solo chorus outro
 
 [section intro]
-bars: 8
+bars: 12
 
 [section verse]
-bars: 16
-lyrics: Sunday at one and the gravy is hot
-lyrics: Jesus looks down from the wall at the pot
-lyrics: You set out a plate for my father, who's dead
-lyrics: You keep one for Jesus, or so you have said
-lyrics: You fold up your hands and you thank him for bread
-lyrics: You won't say her name, you say "that one" instead
-lyrics: The woman I love sits outside in the car
-lyrics: With the heater gone cold and the window ajar
+bars: 12
+lyrics: You blew in with the windows wide
+lyrics: You ate a peach and kept the stone
+lyrics: You've got a ticket tucked inside
+lyrics: The book you say is just on loan
 
 [section chorus]
-bars: 8
-lyrics: Set her a place, set her a place
-lyrics: Look at her, Mama, look in her face
-lyrics: Call her a sinner and then say the grace
-lyrics: But set her a place, set her a place
+bars: 12
+lyrics: You'll be gone by Friday
+lyrics: (Friday, Friday)
+lyrics: Like the blossom off the bough
+lyrics: Gone by Friday
+lyrics: So kiss me now
 
 [section verse2]
-bars: 16
-lyrics: She's twice been divorced and you won't let it lie
-lyrics: The Lord ate with worse, and you know it, so why?
-lyrics: She drives for the county, she's out when it snows
-lyrics: She cleared off your street in that blizzard, God knows
-lyrics: You stood in your bathrobe and waved at the plow
-lyrics: You blew her a kiss, you could open up now
+bars: 12
+lyrics: I count the petals on the stairs
+lyrics: I hide your shoes, you find them twice
+lyrics: You've got the April in your hair
+lyrics: And April never asks the price
 
 [section solo]
-bars: 8
-
-[section bridge]
-bars: 8
-lyrics: I will still mow your yard, I will drive you to Mass
-lyrics: But I won't sit and eat while she's out past the glass
-lyrics: There's an empty chair coming, I'm telling you true
-lyrics: It's mine, and the one who can fill it is you
+bars: 12
 
 [section outro]
-bars: 8
+bars: 12

@@ -1,59 +1,54 @@
-# ninety days: 2026-12-25 fourth round rewrite
+# ring once: 2026-12 mainstream rewrite, batch 5
 id: s1635_streetlamp_semaphore
-title: Ninety Days
+title: Ring Once
 artist: a199_cold_fountain
 year: 1984
 genre: new_wave
-mood: tense, melancholy
-energy: 5
+mood: melancholy, tender
+energy: 4
 tod: night
 weather: rain
 season: any
 phase: any
-themes: love, night
+themes: love, loss
 vocal: group
 source: library
-bpm: 132
-style: fast dark 1984 post-punk, minor key, driving eighth note synth bass, hard drum machine, slashing chorused guitar, low desperate male vocal, feverish
+bpm: 124
+key: C minor
+style: Mid 1980s dark danceable post-punk hit single built on relentless synth bass and icy, echoing guitar. A crisp drum machine in a bouncing, danceable groove, with sweeping strings and sharp, robotic synth stabs. A haunted, breathy young man sings low, close to the microphone. The delivery is close and breathy, with almost no harmonies. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 41635
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:40
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 8
+bars: 12
+
 [section verse]
-bars: 16
-lyrics: Ninety days without your name
-lyrics: I chewed my gum, I changed my lane
-lyrics: I drank my water, walked my mile
-lyrics: I shook a preacher's hand and smiled
-lyrics: I told the circle I was through
-lyrics: They clapped for me, they meant it too
-lyrics: They pinned a button, made of tin
-lyrics: I wore it over. Let me in.
+bars: 12
+lyrics: You don't have to speak to me
+lyrics: You don't have to say you're sorry
+lyrics: Only let me know you're there
+lyrics: Somewhere breathing, anywhere
+
 [section chorus]
-bars: 8
-lyrics: One more night and I'll be well
-lyrics: One more night, and who's to tell
-lyrics: Put your hand where the fever is
-lyrics: One more night, I'll quit after this
+bars: 12
+lyrics: Ring once
+lyrics: Ring once and go
+lyrics: Ring once
+lyrics: So I will know
+
 [section verse2]
-bars: 16
-lyrics: You look me over past the chain
-lyrics: You say, "You're thin." I say, "It's rain."
-lyrics: You say, "You swore." I say, "I know."
-lyrics: You don't say yes, you don't say no
-lyrics: You slide the chain, you turn your back
-lyrics: Your kettle's on, your slip is black
-lyrics: It's in my blood, it's in my knees
-lyrics: I never loved a worse disease
-[section solo]
-bars: 8
+bars: 12
+lyrics: I don't reach, I let it be
+lyrics: One small bell is all I need
+lyrics: Three o'clock and four o'clock
+lyrics: Listening until I drop
+
 [section bridge]
-bars: 8
-lyrics: Then from a drawer you showed me, too
-lyrics: A little button, bright and new
-lyrics: You'd held out longer, ninety-three
-lyrics: You dropped it in the sink for me
+bars: 12
+lyrics: Not twice
+lyrics: Twice is someone else
+lyrics: Not twice
+lyrics: Once is you
+
 [section outro]
-bars: 8
+bars: 12

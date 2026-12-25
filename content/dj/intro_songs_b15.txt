@@ -206,9 +206,8 @@ Please eat the cookie. Eat two.
 
 @intro_s1717_01
 #: category=intro for_song=s1717_static_in_the_streetlamp
-Cold Fountain, with Back Row.
-A man at a funeral who can't say why he's there.
-This one is heavy. I'll be right here.
+A gentle one from Cold Fountain. It's called Warm Beside Me.
+I don't have anything funny for this one. Just sit with me.
 
 @intro_s1718_01
 #: category=intro for_song=s1718_kitchen_radio_slow_dance

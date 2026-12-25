@@ -1,53 +1,57 @@
-# bed eleven: 2026-12-25 fourth round rewrite
+# wait for green: 2026-12 mainstream rewrite, batch 5
 id: s1017_rain_falls_on_chrome_boulevard
-title: Bed Eleven
+title: Wait for Green
 artist: a199_cold_fountain
 year: 1984
 genre: new_wave
-mood: melancholy, tender
-energy: 2
+mood: tense, hopeful
+energy: 4
 tod: night
 weather: any
 season: winter
 phase: any
-themes: love, loss, night
+themes: hope, love
 vocal: group
 source: library
-bpm: 76
-style: slow dark 1984 post-punk, minor key, deep pulsing synth bass, sparse drum machine, cold church pads, chorused guitar, low haunted male vocal, hushed hospital night
+bpm: 108
+key: D minor
+style: Mid 1980s dark danceable post-punk hit single built on relentless synth bass and icy, echoing guitar. A crisp drum machine in a bouncing, danceable groove, with soft, atmospheric synth pads. A haunted, breathy young man sings low, close to the microphone. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82441
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:57
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: The nurse has a watch that she wears upside down
-lyrics: She says it's past nine and the last bus is downtown
-lyrics: I tell her I'm going, I put on my hat
-lyrics: I stand in the stairwell, my back to the slat
-lyrics: I wait for the shift and the lights to go low
-lyrics: I come back in my socks so the floor doesn't know
+lyrics: Across the street you stand
+lyrics: A hundred people, one command
+lyrics: Nobody moves a shoe
+lyrics: Nobody looks but you
+
 [section chorus]
 bars: 8
-lyrics: Don't make me go, don't make me go
-lyrics: I'll sit by the wall and I'll breathe very low
-lyrics: Take my belt, take my shoes, take the coat that I wore
-lyrics: I'll sleep on my feet by bed eleven's door
+lyrics: Wait for green
+lyrics: Wait for green
+lyrics: All my life I wait for green
+lyrics: Then I'm coming over
+
 [section verse2]
 bars: 8
-lyrics: The green line goes climbing, it falls and it climbs
-lyrics: I've learned it by heart, I have counted the times
-lyrics: Your hand has a needle, it's taped and it's thin
-lyrics: I hold the two fingers that nothing goes in
-lyrics: You wake around two and you ask, did I eat
-lyrics: I tell you a dinner with three kinds of meat
+lyrics: They tell us when to go
+lyrics: They tell us what we ought to know
+lyrics: I've been so good so long
+lyrics: Tell me that I'm wrong
+
+[section solo]
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: Then you said, "Frankie, get in, it's all right"
-lyrics: I fit on the edge by the rail and the light
-lyrics: The nurse stood a long time, I heard her shoes squeak
-lyrics: She drew round the curtain and she didn't speak
+lyrics: Red, red, how long
+lyrics: Red, red, so long
+lyrics: One foot off the edge
+lyrics: One foot off
+
 [section outro]
-bars: 4
+bars: 8

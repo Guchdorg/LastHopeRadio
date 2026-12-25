@@ -1,59 +1,55 @@
-# kneeling room: 2026-12-25 rewrite, model song
+# who owns the sky: 2026-12 mainstream rewrite, batch 5
 id: s0108_the_long_way_to_sleep
-title: Kneeling Room
+title: Who Owns the Sky
 artist: a129_lazlo_kerr
 year: 1987
 genre: new_wave
-mood: tense, defiant
-energy: 3
+mood: defiant, melancholy
+energy: 2
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, faith, night
+themes: freedom, night
 vocal: m
 source: library
 bpm: 100
-style: dark 1987 synth, minor key, slow heavy sequenced bass, sampled metal percussion, church organ pad, low intimate baritone male vocal, brooding and sensual
+key: A minor
+style: Late 1980s dark romantic synth-pop hit single built on deep sequenced bass and cathedral-like synth choirs. Big, punchy drums in a slow, swaying pulse, with clean, clipped rhythm guitar and soft, atmospheric synth pads. A cool, brooding young Englishman sings low, smooth and even, with long straight notes. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 10801
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:31
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: You keep one candle and a wooden chair
-lyrics: You take the pins out and let down your hair
-lyrics: I had a speech, I had it on the stairs
-lyrics: You close the door and I forget my prayers
-lyrics: I was an altar boy at Sacred Heart
-lyrics: I learned the silence, that's the hardest part
-lyrics: Nobody told me there was holy ground
-lyrics: With a coat on the floor and the blinds pulled down
+bars: 8
+lyrics: They bought the towers and the shore
+lyrics: They put a price upon the rain
+lyrics: They put a camera on the door
+lyrics: They looked above and staked a claim
+
 [section chorus]
 bars: 8
-lyrics: Take me down to the kneeling room
-lyrics: I've got a sin and I'm bringing it to you
-lyrics: I don't want mercy, don't forgive me soon
-lyrics: Leave me on my knees in the kneeling room
+lyrics: Who owns the sky
+lyrics: (who owns it)
+lyrics: Who sold the sky
+lyrics: You never asked me
+lyrics: Who owns the sky
+
 [section verse2]
-bars: 16
-lyrics: You ask me questions in a level voice
-lyrics: You say confession has to be a choice
-lyrics: So I confess to every night I drove
-lyrics: Past your window with the headlights low
-lyrics: You say my name as if it's yours to keep
-lyrics: You touch my collar and I cannot speak
-lyrics: The priest would give me twenty beads to count
-lyrics: You give me one look and I lose the amount
-[section solo]
 bars: 8
+lyrics: Their little lamps go sailing round
+lyrics: They read our letters from the height
+lyrics: They want us quiet on the ground
+lyrics: They hear us whisper late at night
+
 [section bridge]
 bars: 8
-lyrics: Sunday morning I am in the pew
-lyrics: Same black suit, and it smells of you
-lyrics: Everybody bows and the organ plays
-lyrics: Two rows up, your husband prays
+lyrics: Not yours
+lyrics: Not yours
+lyrics: The dark was never
+lyrics: Yours
+
 [section outro]
 bars: 8

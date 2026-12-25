@@ -1,84 +1,55 @@
-# use the front door: 2026-12-25 rewrite, batch 4
+# keep the coat: 2026-12 mainstream rewrite, batch 5
 id: s0312_reverse_the_polarity_of_us
-title: Use the Front Door
+title: Keep the Coat
 artist: a130_angular_sunday
 year: 1987
 genre: new_wave
-mood: tense, defiant
-energy: 4
+mood: melancholy, tender
+energy: 3
 tod: night
 weather: any
 season: summer
 phase: any
-themes: love, work, night
+themes: loss, love, memory
 vocal: group
 source: library
-bpm: 130
-style: nervy 1987 post-punk, minor key, fast melodic bass, chiming minor guitar, tight danceable drums, dark synth pad, urgent yearning male vocal, group chorus
+bpm: 119
+key: Eb major
+style: Late 1980s new wave guitar band hit single built on chiming, chorus-drenched electric guitar over a melodic, high-riding bass guitar. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion, piano chords and sharp, robotic synth stabs. A cool, wistful young Englishman sings in a smooth, light, detached tenor with straight, held notes. The delivery is dry and direct, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 11655
-form: intro verse chorus verse2 chorus solo bridge chorus2 outro
-# est 3:26
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
-bars: 16
-lyrics: I fixed your slate roof
-lyrics: In the first week of June
-lyrics: You brought me iced tea
-lyrics: In the late afternoon
-lyrics: Now it's half past eleven
-lyrics: Three nights out of four
-lyrics: And I come up the alley
-lyrics: To the little back door
+bars: 8
+lyrics: The long grey one you liked to steal
+lyrics: The sleeves came down below your hands
+lyrics: You wore it so it wasn't mine
+lyrics: You wore it out along the sands
 
 [section chorus]
-bars: 16
-lyrics: Let me use the front door
-lyrics: Not the alley, the bins
-lyrics: With the cat on the drainpipe
-lyrics: To watch me slink in
-lyrics: I've scrubbed both my hands
-lyrics: What are you hiding me for
-lyrics: Just once, just once
-lyrics: Let me use the front door
+bars: 12
+lyrics: Keep the coat
+lyrics: Keep the coat
+lyrics: I don't want it coming home
+lyrics: Without you
+lyrics: Keep the coat
 
 [section verse2]
-bars: 16
-lyrics: You had people to dinner
-lyrics: A judge and his wife
-lyrics: You were carving the roast
-lyrics: With a very long knife
-lyrics: I was out by the roses
-lyrics: With my boots in my hand
-lyrics: While you told the whole table
-lyrics: You can't find a man
-
-[section solo]
 bars: 8
+lyrics: I hear the winter's hard up there
+lyrics: I hear you've someone by the door
+lyrics: If he should ask you where it's from
+lyrics: Say you forget, say nothing more
 
 [section bridge]
 bars: 8
-lyrics: You say they'd be vicious
-lyrics: You say they'd be cruel
-lyrics: You say, "Keep it ours, hon"
-lyrics: You say, "Don't be a fool"
-lyrics: But it's not me they'd laugh at
-lyrics: We both know the score
-lyrics: It's you with the roofer
-lyrics: That you couldn't stand for
-
-[section chorus2]
-bars: 16
-lyrics: I'm not using the back door
-lyrics: I'm out on the walk
-lyrics: I've rung the bell two times
-lyrics: Let them look, let them talk
-lyrics: I've got on a clean shirt
-lyrics: I won't ask any more
-lyrics: It's tonight or it's never
-lyrics: Come and open the front door
+lyrics: I am cold
+lyrics: I am fine
+lyrics: I am cold
+lyrics: It isn't mine
 
 [section outro]
 bars: 8

@@ -1,72 +1,57 @@
-# still warm: 2026-12-25 rewrite, batch 4
+# perfectly calm: 2026-12 mainstream rewrite, batch 5
 id: s0858_glow_of_the_late_show
-title: Still Warm
+title: Perfectly Calm
 artist: a130_angular_sunday
 year: 1986
 genre: new_wave
-mood: melancholy, tender
-energy: 3
+mood: upbeat, tense
+energy: 4
 tod: night
 weather: cold
 season: winter
 phase: any
-themes: love, night, work
+themes: love, humor
 vocal: group
 source: library
 bpm: 108
-style: nocturnal 1986 post-punk, minor key, chiming minor guitar, pulsing melodic bass, steady danceable drums, low synth drone, yearning male lead, chanted group chorus
+key: D minor
+style: Mid 1980s new wave guitar band hit single built on chiming, chorus-drenched electric guitar over a melodic, high-riding bass guitar. Big, punchy drums in a slinky, heavily syncopated groove. A cool, wistful young Englishman sings in a smooth, light, detached tenor with straight, held notes. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 82282
-form: intro verse chorus verse2 chorus solo bridge chorus2 outro
-# est 2:40
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: I set out the dough around one
-lyrics: I work till the windows are steamed
-lyrics: You tap on the glass after three
-lyrics: As pale as a thing that I dreamed
-lyrics: You ask for the first of the rye
-lyrics: You count out the change in my hand
-lyrics: Your fingers are cold as the street
-lyrics: You stay just as long as you can
+lyrics: You're dancing with a tall admirer
+lyrics: I think it's marvellous, I do
+lyrics: I've only bitten through my collar
+lyrics: I've only snapped a chair in two
 
 [section chorus]
 bars: 8
-lyrics: Still warm, still warm
-lyrics: Take it while it's still warm
-lyrics: Still warm, still warm
-lyrics: Don't go, it's still warm
+lyrics: I'm perfectly calm
+lyrics: Perfectly calm
+lyrics: Look at my hands
+lyrics: Perfectly calm
 
 [section verse2]
 bars: 8
-lyrics: I know you've got nights on the ward
-lyrics: I know that there's someone at home
-lyrics: I know that he likes the end piece
-lyrics: I know that you eat yours alone
-lyrics: I've burned a whole tray on the hour
-lyrics: From watching the door for your coat
-lyrics: I've practiced a sentence for weeks
-lyrics: It's caught like a bone in my throat
+lyrics: He has a very charming accent
+lyrics: He has a very charming chin
+lyrics: I'm smiling with the whole of my face
+lyrics: I may be smiling till the spring
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Tonight is the night you don't work
-lyrics: You're standing there, wearing no white
-lyrics: You haven't brought money for bread
-lyrics: You ask if I'm baking all night
-
-[section chorus2]
-bars: 8
-lyrics: Still warm, still warm
-lyrics: And he's up around four
-lyrics: Still warm, still warm
-lyrics: And you're locking my door
+lyrics: No, do go on
+lyrics: No, please, enjoy
+lyrics: I'll only stand here
+lyrics: Quietly destroyed
 
 [section outro]
 bars: 8

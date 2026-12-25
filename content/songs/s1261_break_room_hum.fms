@@ -1,59 +1,58 @@
-# keep watching: 2026-12-25 fourth round rewrite
+# wrong way up: 2026-12 mainstream rewrite, batch 5
 id: s1261_break_room_hum
-title: Keep Watching
+title: Wrong Way Up
 artist: a199_cold_fountain
 year: 1983
 genre: new_wave
-mood: tense, melancholy
-energy: 4
+mood: upbeat, tender
+energy: 5
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, love
+themes: love, humor
 vocal: group
 source: library
-bpm: 128
-style: urgent 1983 dark post-punk, minor key, relentless synth bass, tight stark drum machine, sharp chorused guitar, cold synth stabs, low icy male vocal, voyeuristic chant
+bpm: 154
+key: C minor
+style: Early 1980s dark danceable post-punk hit single built on relentless synth bass and icy, echoing guitar. Big, punchy drums in a straight, driving beat, with bright horn stabs. A haunted, breathy young man sings low, close to the microphone. The delivery is dry and direct, with almost no harmonies. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 43154
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:45
 
 [section intro]
-bars: 8
+bars: 12
+
 [section verse]
-bars: 16
-lyrics: Third floor back, across the shaft
-lyrics: You think I don't know, that's the laugh
-lyrics: Your lamp goes out at half past eight
-lyrics: You drag your chair, you sit, you wait
-lyrics: So I shave again and I knot a tie
-lyrics: I set two glasses, I pour the rye
-lyrics: I talk to a chair that you can't quite see
-lyrics: You think there's a woman in love with me
+bars: 12
+lyrics: Moving stairs are moving down
+lyrics: You are at the top somehow
+lyrics: You yawn, you're turning from me now
+lyrics: I am coming for you now
+
 [section chorus]
-bars: 8
-lyrics: Keep watching, keep watching
-lyrics: Don't you go to bed
-lyrics: Keep watching, keep watching
-lyrics: I'm alive till you turn your head
+bars: 12
+lyrics: Wrong way up
+lyrics: Wrong way up
+lyrics: Running, running
+lyrics: Wrong way up
+lyrics: To you
+
 [section verse2]
-bars: 16
-lyrics: I laugh at things that were never said
-lyrics: I kiss my wrist, I turn down the bed
-lyrics: I waltz with my arm round a waist of air
-lyrics: I blush at a woman who isn't there
-lyrics: I've seen your glasses catch the street
-lyrics: I've seen you lean and forget to eat
-lyrics: You sit in your robe with a bowl on your knee
-lyrics: You've nothing else either. You've only got me.
+bars: 12
+lyrics: People shouting, let them shout
+lyrics: Your taxi's ticking, one or two
+lyrics: If I slip or slow or doubt
+lyrics: That's the last I'll see of you
+
 [section solo]
-bars: 8
+bars: 12
+
 [section bridge]
-bars: 8
-lyrics: Friday your window was black as tar
-lyrics: I did it all, I played the part
-lyrics: Then halfway through I sat on the floor
-lyrics: I couldn't think who it was for
+bars: 12
+lyrics: Don't you move, don't you move
+lyrics: Stay up there, stay up there
+lyrics: Don't you move, don't you move
+lyrics: Nearly, nearly, nearly there
+
 [section outro]
-bars: 8
+bars: 12

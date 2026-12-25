@@ -1,59 +1,50 @@
-# i salt your street: 2026-12-25 fourth round rewrite
+# teach me to float: 2026-12 mainstream rewrite, batch 5
 id: s1303_bus_stop_aquarium
-title: I Salt Your Street
+title: Teach Me to Float
 artist: a199_cold_fountain
 year: 1983
 genre: new_wave
-mood: melancholy, tense
+mood: upbeat, tender
 energy: 3
 tod: night
 weather: any
 season: winter
 phase: any
-themes: work, love, night
+themes: love, nature
 vocal: group
 source: library
-bpm: 100
-style: brooding 1983 synth post-punk, minor key, grinding sequenced synth bass, heavy metallic percussion, drum machine, chorused guitar, low weary male vocal, frozen and obsessive
+bpm: 88
+key: Bb major
+style: Early 1980s dark danceable post-punk hit single built on relentless synth bass and icy, echoing guitar. Big, punchy drums in a straight, driving beat, with sweeping strings. A haunted, breathy young man sings low, close to the microphone. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 71269
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:31
+form: intro verse chorus verse2 chorus solo chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: I drive for the city from midnight to eight
-lyrics: A ton of rock salt and a blade like a gate
-lyrics: The route they assigned me goes round by the mill
-lyrics: It never went near you, by luck or by will
-lyrics: I traded Kowalski two weekends for yours
-lyrics: I know every drain and the light on your floors
-lyrics: I come every hour, I come with my load
-lyrics: You've got the one perfectly blackened road
+bars: 8
+lyrics: Blue is falling through the room
+lyrics: Slow as anything you say
+lyrics: All the chairs are drifting loose
+lyrics: All the hours swim away
+
 [section chorus]
 bars: 8
-lyrics: I salt your street, I salt your street
-lyrics: Down to the blacktop, clean and neat
-lyrics: You won't fall, you won't slip on your feet
-lyrics: I can't come in, so I salt your street
+lyrics: Teach me to float
+lyrics: Teach me to float
+lyrics: I have been a stone so long
+lyrics: Teach me, teach me to float
+
 [section verse2]
-bars: 16
-lyrics: At a quarter to two there's a Ford by your curb
-lyrics: It's no one I know, and I'm not to disturb
-lyrics: Your shade is pulled down and it's yellow inside
-lyrics: I lift up my blade so I don't nick his side
-lyrics: At five he is spinning, he's stuck in a rut
-lyrics: He waves to my truck with his overcoat shut
-lyrics: And I get down and push him until he is gone
-lyrics: He says, "You're a saint," and he honks, and drives on
+bars: 8
+lyrics: Silver breathing, silver skin
+lyrics: Words go up in little rings
+lyrics: You are where the light gets in
+lyrics: Your wet hair drags me down in rings
+
 [section solo]
 bars: 8
-[section bridge]
-bars: 8
-lyrics: The paper says thaw by the end of the week
-lyrics: And I'll be a man with no reason to speak
-lyrics: No call to come by when there's no snow or ice
-lyrics: I'm praying for sleet and I've prayed for it twice
+
 [section outro]
 bars: 8
