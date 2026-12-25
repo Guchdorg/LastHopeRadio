@@ -72,6 +72,17 @@ Then he keeps going, one song at a time, for as long as there's someone listenin
 
 If you start on a later date, you tune in to a station already in progress.
 
+## New in version 1.3: the on-screen radio
+
+A small panel that plays the station wherever you go. It needs no radio, battery or power.
+
+- **Turn it on by right-clicking any radio:** **Last Hope Radio > On-screen radio**. You only need the radio for that one click.
+- **Or in the sandbox options:** set **On-screen radio** to **On from the start**, and new characters begin with it playing.
+  **Off** disables it.
+- Drag it anywhere, change the volume, or close it to stop the sound. A show/hide key can be set under Options > Mods.
+- It goes quiet while a real radio near you plays the station. It does not ease boredom.
+- In multiplayer each player has their own (not tested on a server yet).
+
 ## New in version 1.2.1
 
 **The rest of the new recordings.** 176 songs that were off the air in version 1.2 are back, each with a new recording.
@@ -111,7 +122,7 @@ songs in with its own. Milo and Hal keep their reads, station IDs and stories, a
 **A radio menu.** Right-click any radio and open **Last Hope Radio**, or right-click the radio icon
 on a car's dashboard: **Next**, **DJ talk**, **Overnight**, **True Music mix** and **Info** (song counts, the mix, and
 a scrollable list of the True Music mods found). Menu changes apply at once and stay with the save until the sandbox
-option changes. In multiplayer only admins can change them.
+option changes. In multiplayer only admins can change them; everyone can use Info and the on-screen radio.
 
 **Listening eases boredom**, like the game's own broadcasts (sandbox option, on by default).
 
@@ -132,6 +143,7 @@ Then tune any radio or car stereo to **100.4 FM**.
 | Frequency | The station's frequency (default 100.4 FM) |
 | Talk amount | How much Milo talks between songs: less, normal or more |
 | Overnight mode | What happens while Milo sleeps: automation tape, dead air, or a mix |
+| On-screen radio | Off, players can turn it on by right-clicking a radio (default), or on from the start |
 | Subtitle colour | White or amber for the DJ's on-screen lines |
 | Duck game music | Fades the game's own soundtrack down while you can hear the station |
 | Listening eases boredom | Listening lowers boredom like vanilla broadcasts, for players near the radio or carrying it |
