@@ -1,50 +1,57 @@
-# digital watch panic: est 2:57
+# doctor said two: 2026-12-25 rewrite
 id: s1136_digital_watch_panic
-title: Digital Watch Panic
+title: Doctor Said Two
 artist: a201_plastic_meridian
 year: 1983
 genre: new_wave
-mood: upbeat, wry
+mood: tense, wry
 energy: 5
-tod: morning
+tod: night, morning
 weather: any
 season: any
 phase: any
-themes: humor, work
+themes: work, night
 vocal: group
 source: library
-bpm: 146
-style: new wave pop, angular guitar, buzzing synth, electronic drums, nasal male vocal, jittery energy, jittery new wave pop, angular guitar, buzzing synth, electronic drums, nasal male vocal, caffeine-fueled energy, early 1980s
+bpm: 132
+style: frantic 1983 synth punk, minor key, racing sequencer, hammering electronic drums, sampled metal hits, slashing guitar, tight nasal male lead, clipped male chant
 seed: 4530
-form: intro verse chorus verse2 chorus bridge solo chorus chorus outro
-# est 2:57
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:33
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Beep beep beep, it's half past six
-lyrics: Digital numbers in a hurry fix
-lyrics: Late for the bus and my shoes are gone
-lyrics: Tie's in a knot and the day is on
+[section verse]
+bars: 16
+lyrics: I had a quota, I had a gut
+lyrics: I had a doctor whose pen never shut
+lyrics: Little pink tablet, the size of a tooth
+lyrics: Makes a man handsome and tells him the truth
+lyrics: Monday I sold every policy twice
+lyrics: Tuesday I shaved, and then shaved myself twice
+lyrics: Wednesday I alphabetized all the cans
+lyrics: Thursday I read all the lines on my hands
 [section chorus]
 bars: 8
-lyrics: Digital watch panic
-lyrics: Seconds in a manic
-lyrics: Digital watch panic
-lyrics: Run, run, run, I'm late
-[section verse2 < verse]
-lyrics: Alarm goes off in my left ear
-lyrics: Alarm goes off in my right, and near
-lyrics: Toast is burning and the cat's on the floor
-lyrics: Is it nine or is it more
+lyrics: Doctor said two, I took four
+lyrics: Two for the ceiling and two for the floor
+lyrics: Doctor said stop, I said what for
+lyrics: Doctor said two, I took more
+[section verse2]
+bars: 12
+lyrics: My wife goes to bed and I watch her breathe
+lyrics: I count every one till it's time to leave
+lyrics: My boss says I'm golden, he says I'm a star
+lyrics: He's hung up my picture right over the bar
+lyrics: My belt has new holes and my jaw doesn't rest
+lyrics: There's a bird or a clock going off in my chest
+[section solo]
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Time is a number on a little gray screen
-lyrics: It never stops, it's fast and mean
-lyrics: I take off the watch and throw it in the sea
-lyrics: Now the time is only me
-[section solo]
-bars: 44
+lyrics: Sunday she asked me the name of our street
+lyrics: She asked very gently, she asked me to eat
+lyrics: I gave her my sales for the quarter instead
+lyrics: She hid the brown bottle and cried on the bed
 [section outro]
-bars: 4
+bars: 8

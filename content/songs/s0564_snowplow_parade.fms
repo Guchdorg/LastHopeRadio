@@ -1,45 +1,49 @@
-# snowplow parade: batch Q
+# life table: 2026-12-25 rewrite
 id: s0564_snowplow_parade
-title: Snowplow Parade
+title: Life Table
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
-mood: upbeat, wry
-energy: 4
-tod: morning
-weather: snow
-season: winter
+mood: tense, melancholy
+energy: 3
+tod: night
+weather: any
+season: any
 phase: any
-themes: humor, small_town, work
+themes: love, loss, work
 vocal: group
-bpm: 132
-seed: 43967
 source: library
-style: robotic synth new wave, sequenced synthesizers, drum machine, playful vocoder-like group vocals, bouncy and mechanical, early 80s production
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:01
+bpm: 88
+style: glacial 1983 dark synth, minor key, slow arpeggiated bass, cold string pads, ticking drum machine, vocoder harmony, quiet flat male lead, intimate and fatalistic
+seed: 43967
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:55
 
 [section intro]
-bars: 4
-[section verse]
-bars: 16
-lyrics: Beep beep beep, the plow is on the road
-lyrics: Orange light is spinning in the white
-lyrics: County man is driving with his cap pulled low
-lyrics: Clearing every driveway out of sight
-[section chorus]
-bars: 16
-lyrics: Snowplow, snowplow, push it to the side
-lyrics: Snowplow, snowplow, take it for a ride
-lyrics: Snowplow, snowplow, push it to the side
-lyrics: Everybody waves, it's the morning parade
-[section verse2]
-bars: 16
-lyrics: Kids are on the porch with their mittens held up high
-lyrics: Dogs are barking circles at the blade
-lyrics: Mailbox disappears beneath the berm piled high
-lyrics: The county never sleeps, it's a big parade
-[section solo]
 bars: 8
+[section verse]
+bars: 8
+lyrics: I work for Midwestern Mutual Life
+lyrics: I price how long a man keeps his wife
+lyrics: I know by your weight and the place you were born
+lyrics: The likely December, the hour you'll be mourned
+[section chorus]
+bars: 8
+lyrics: Lie still, lie still, I'm adding you up
+lyrics: The cigarettes, mileage, the drink in your cup
+lyrics: Forty-one winters, the table is clear
+lyrics: Forty-one winters and I won't be here
+[section verse2]
+bars: 8
+lyrics: I run you at midnight when you are asleep
+lyrics: I run you with children, the ones we could keep
+lyrics: I run you remarried, a man with a boat
+lyrics: He buys you three years, and it sticks in my throat
+[section bridge]
+bars: 8
+lyrics: So I took up your smoking, I salted my plate
+lyrics: I drive without glasses, I stay up too late
+lyrics: If I can't go later, I'll meet you halfway
+lyrics: You asked why I'm laughing. I'm closing the space.
 [section outro]
 bars: 8

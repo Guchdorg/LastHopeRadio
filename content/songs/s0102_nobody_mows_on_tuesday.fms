@@ -1,57 +1,59 @@
-# nobody mows on tuesday: batch C song
+# we noticed your grass: 2026-12-25 rewrite
 id: s0102_nobody_mows_on_tuesday
-title: Nobody Mows on Tuesday
+title: We Noticed Your Grass
 artist: a126_the_parallel_aunts
 year: 1981
 genre: new_wave
-mood: wry, upbeat
-energy: 5
+mood: tense, wry
+energy: 4
 tod: day
-weather: clear
+weather: any
 season: summer
 phase: any
-themes: humor, small_town, home
+themes: home, small_town
 vocal: group
 source: library
-bpm: 150
-style: quirky new wave, jerky staccato guitar, wobbly keyboards, tight fast drums, nasal male group vocals with shouted backing, 1981 energy
+bpm: 126
+style: dark 1981 post-punk art pop, minor key, jerky clipped guitar, stark drum machine, queasy organ, icy male lead, cold male gang chorus
 seed: 10201
-form: intro verse chorus verse2 chorus solo bridge verse3 chorus chorus outro
-# est 2:46
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:48
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: Mister Hale has got a rule
-lyrics: he drew it up in blue
-lyrics: no mowing on a Tuesday
-lyrics: that's what the neighbors do
+bars: 16
+lyrics: Good evening, Glen, we're from the block
+lyrics: We brought a ruler and we didn't knock
+lyrics: Your grass is standing at seven inches
+lyrics: Mrs. Doyle can't look, she flinches
+lyrics: We know that Carol took the car
+lyrics: We've seen the sofa moved out to the yard
+lyrics: We're very sorry, we're very fond
+lyrics: But Glen, your dandelions have spawned
 [section chorus]
 bars: 8
-lyrics: Nobody mows on Tuesday
-lyrics: that's the rule, that's all
-lyrics: the grass is up to Hale's knees
-lyrics: and the whole street's standing tall
+lyrics: We noticed, we noticed your grass
+lyrics: We're sure it's a phase and we're sure it'll pass
+lyrics: Cut it by Sunday and wave with a smile
+lyrics: Nobody comes apart on our side of the aisle
 [section verse2]
-bars: 8
-lyrics: Mrs. Keller trims her hedge
-lyrics: she cuts it with her teeth
-lyrics: the postman has a ladder
-lyrics: and he's looking underneath
+bars: 16
+lyrics: You used to edge it on your knees
+lyrics: You used to spray for all of these
+lyrics: You had a wife, you had a border
+lyrics: You had your mulch in perfect order
+lyrics: Now there's a bathrobe on the drive
+lyrics: Now you eat crackers to stay alive
+lyrics: Glen, we have voted, five to four
+lyrics: To send a man to mow your door
 [section solo]
-bars: 20
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Wednesday brings a neighbor
-lyrics: Thursday brings a rake
-lyrics: Friday we all barbecue
-lyrics: and Saturday, a cake
-[section verse3]
-bars: 8
-lyrics: Sunday has a picnic
-lyrics: Monday has a nap
-lyrics: Tuesday we all stay inside
-lyrics: and watch the grass go flap
+lyrics: Speaking for myself, when the others have gone
+lyrics: I've seen my own wife looking past our lawn
+lyrics: If she backs out some Friday and leaves me the shears
+lyrics: I'd let it grow up to the tops of my ears
 [section outro]
-bars: 12
+bars: 8

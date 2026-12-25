@@ -1,56 +1,57 @@
+# resting rate: 2026-12-25 rewrite
 id: s0641_greenhouse_transmission
-title: Greenhouse Transmission
+title: Resting Rate
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
-mood: wry, hopeful
+mood: tense, defiant
 energy: 4
-tod: day
+tod: night
 weather: any
-season: spring
+season: any
 phase: any
-themes: nature, humor
+themes: love, night
 vocal: group
 source: library
-bpm: 126
+bpm: 104
+style: hypnotic 1983 minimal electro, minor key, heartbeat kick drum, one throbbing sequenced bass, sparse cold synth, breathy low male and female voices trading numbers
 seed: 60017
-style: robotic synth new wave, sequenced synthesizers, drum machine, vocoder-like group chant, 1980s, bright and mechanical, playful
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:02
+# est 3:32
 
 [section intro]
 bars: 8
 [section verse]
 bars: 12
-lyrics: Glass walls, warm air, little rows of green
-lyrics: Water the trays at a quarter past ten
-lyrics: Seedlings on the shelf
-lyrics: are the best I've seen
-lyrics: Counting every sprout
-lyrics: and counting them again
+lyrics: Two chairs, knees not touching
+lyrics: Two fingers on my wrist
+lyrics: The big red hand goes round the wall
+lyrics: The rules are just like this
+lyrics: Whoever's pulse gets higher
+lyrics: Does what the other wants
 [section chorus]
 bars: 12
-lyrics: Greenhouse transmission
-lyrics: signal from the soil
-lyrics: Greenhouse transmission, after all the toil
-lyrics: Leaves are sending messages
-lyrics: in a language of light
-lyrics: Greenhouse transmission
-lyrics: tuned to the spring tonight
-[section verse2 < verse]
-lyrics: Thermostat is clicking
-lyrics: sunlight on the glass
-lyrics: Moisture meter reading
-lyrics: and the numbers say it's right
-lyrics: Peppers in their pots
-lyrics: and the tomatoes in a mass
-lyrics: Every little stem
-lyrics: is leaning toward the light
+lyrics: Sixty, sixty-five, seventy
+lyrics: Don't you look at me like that
+lyrics: Eighty, eighty-five, ninety
+lyrics: Tell me what your heart is at
+lyrics: One hundred, and the loser pays
+lyrics: One hundred, pay me back
+[section verse2]
+bars: 12
+lyrics: You slowly take your glasses off
+lyrics: You let one stocking slide
+lyrics: You tell me what you thought about
+lyrics: On the Number Seven ride
+lyrics: I recite my street address
+lyrics: It doesn't help at all
 [section solo]
-bars: 16
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Grow, grow, receiving you
-lyrics: Signal green, coming through
+lyrics: Now it's my turn, I've got your wrist
+lyrics: I only say your name
+lyrics: I say it low, I say it twice
+lyrics: You're losing at your game
 [section outro]
 bars: 8

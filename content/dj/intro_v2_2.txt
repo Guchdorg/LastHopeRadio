@@ -625,9 +625,9 @@ If you had a boss like Mister Gaines, you may skip ahead.
 
 @intro_s0447_02
 #: category=intro for_song=s0447_bowling_shoes_in_orbit
-A gutter ball to Mars, and the stars agree.
-Digital Zoo lasted only two years, and I played them on the old computer.
-Bowling Shoes in Orbit, nineteen eighty-three.
+Here's Thirty-One Percent, from eighty-three.
+I never filled out one of those forms.
+I was afraid of getting a zero.
 
 @intro_s0448_02
 #: category=intro for_song=s0448_cat_on_the_keys
@@ -1316,9 +1316,9 @@ She sang at my cousin's wedding and the roof nearly lifted.
 
 @intro_s0562_02
 #: category=intro for_song=s0562_boiler_pressure
-The janitor whistles, the radiators knock, and the gauge creeps past red.
-The Parallel Aunts, nineteen eighty-two, Boiler Pressure.
-The name made me buy the record. Weird, so good.
+This is The Salad Bowl, from eighty-two.
+Six couples, one bowl, and Gary.
+I don't care for Gary.
 
 @intro_s0563_02
 #: category=intro for_song=s0563_frost_on_the_window
@@ -1328,9 +1328,8 @@ The coolest name I've ever read aloud. I practice it.
 
 @intro_s0564_02
 #: category=intro for_song=s0564_snowplow_parade
-Orange light spinning in the white, and everybody waves.
-Digital Zoo, nineteen eighty-three, Snowplow Parade.
-They lasted two years. I played them on the old computer.
+This is Life Table, from nineteen eighty-three.
+Don't do the math on someone you love.
 
 @intro_s0565_02
 #: category=intro for_song=s0565_eastbound_coal_drag
@@ -1498,9 +1497,9 @@ Keep one on for someone you're waiting for.
 
 @intro_s0592_02
 #: category=intro for_song=s0592_back_row_static
-Cold popcorn, a speaker on the window, moths on the beam.
-The Parallel Aunts, nineteen eighty-two, Back Row Static.
-Great name, weird, and so good.
+From eighty-two, So Glad You Came.
+Nobody raises their voice in this one.
+That's the frightening part.
 
 @intro_s0593_02
 #: category=intro for_song=s0593_sodium_streetlight_sunburn
@@ -1510,9 +1509,9 @@ Try saying her name out loud. Mara Vesper. I practice.
 
 @intro_s0594_02
 #: category=intro for_song=s0594_mile_marker_fifty_five
-Truck stop coffee in a paper cup and radio static between two towns.
-Digital Zoo, nineteen eighty-three, Mile Marker Fifty-Five.
-Two years of band. Good ones.
+Answer quickly now.
+This is Yes or No, from eighty-three.
+Did you like it? The needle's watching.
 
 @intro_s0595_02
 #: category=intro for_song=s0595_heat_lightning_over_the_lot
@@ -1779,9 +1778,9 @@ No words, just a stroll.
 
 @intro_s0639_02
 #: category=intro for_song=s0639_marigolds_by_mail_order
-She circled all the tomatoes in the glossy catalog.
-The Parallel Aunts, nineteen eighty-one, Marigolds by Mail Order.
-Send away for sunshine. I'd stamp that envelope.
+This one's called Fine, Thank You.
+How am I? Well.
+You heard what happened to Dale.
 
 @intro_s0640_02
 #: category=intro for_song=s0640_wallflower_under_the_mirrorball
@@ -1791,9 +1790,9 @@ No More Bets. That's Mara Vesper.
 
 @intro_s0641_02
 #: category=intro for_song=s0641_greenhouse_transmission
-Glass walls, warm air, and little trays of green.
-Digital Zoo, nineteen eighty-three, Greenhouse Transmission.
-Radio's a greenhouse, if you think about it. Mine's mostly tomatoes of static.
+This is Resting Rate, from eighty-three.
+Sixty. Sixty-five.
+I'm going to get a glass of water.
 
 @intro_s0642_02
 #: category=intro for_song=s0642_plowing_day_hymn
@@ -2037,10 +2036,9 @@ He does not take it well.
 
 @intro_s0682_02
 #: category=intro for_song=s0682_overtime_parade
-A boss in a tie, eight hours stretching to a quarter past nine,
-and a lunchbox trumpet.
-The Parallel Aunts, nineteen eighty-two, Overtime Parade.
-Weird name, so good.
+From eighty-two, this is Property Values.
+Kiss on the porch, please.
+Somebody behind a hedge is counting on you.
 
 @intro_s0683_02
 #: category=intro for_song=s0683_short_paycheck_blues

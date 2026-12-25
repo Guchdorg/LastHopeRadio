@@ -1,49 +1,55 @@
-# back row static: batch R
+# so glad you came: 2026-12-25 rewrite
 id: s0592_back_row_static
-title: Back Row Static
+title: So Glad You Came
 artist: a126_the_parallel_aunts
 year: 1982
 genre: new_wave
-mood: wry, upbeat
-energy: 4
-tod: night
-weather: clear
-season: summer
+mood: tense, wry
+energy: 3
+tod: evening
+weather: any
+season: any
 phase: any
-themes: humor, night, friends
+themes: love, home, family
 vocal: group
-bpm: 138
-seed: 55992
 source: library
-style: quirky new wave, jerky guitar, wobbly keyboards, tight drums, nasal male group vocals, early 80s, fast and nervous
+bpm: 96
+style: brittle 1982 post-punk chamber pop, minor key, plucked synth strings, stiff drum machine, muted guitar, clipped polite male lead, hushed male chorus
+seed: 55992
 form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:01
+# est 3:10
 
 [section intro]
 bars: 8
 [section verse]
-bars: 12
-lyrics: Speaker on the window and the popcorn's gone cold
-lyrics: Monster on the screen with a rubber face
-lyrics: Your hair got messy when the car rolled
-lyrics: We missed the whole plot but we saved our place
-[section chorus]
 bars: 16
-lyrics: Back row static, back row static
-lyrics: Back row, back row, back row
-lyrics: Back row static, back row static
-lyrics: Flash the lights and go, go, go
+lyrics: My wife found an earring under the seat
+lyrics: She looked at it once and she went on to eat
+lyrics: She asked me, so nicely, to ask you to dine
+lyrics: She ironed the napkins, she chose the wine
+lyrics: So now it's Friday, the candles are lit
+lyrics: You're on her left where she told you to sit
+lyrics: I'm at the end with the carving knife
+lyrics: Passing the salt to my girl and my wife
+[section chorus]
+bars: 8
+lyrics: So glad you came, so glad you came
+lyrics: Do have some more, and remind me your name
+lyrics: She's never been sweeter, she's never been warm
+lyrics: I'd feel much safer outside in a storm
 [section verse2]
 bars: 12
-lyrics: Snack bar's got a hot dog on a spinning rack
-lyrics: Moths on the beam in a flickering swarm
-lyrics: Honk if you can hear it, honk if you want it back
-lyrics: The screen goes white and the night stays warm
+lyrics: She gives you her chair, the one with the arms
+lyrics: She asks for your secrets, she tends to your charms
+lyrics: She cuts up your meat while you're telling her why
+lyrics: She clips on your earring and looks in your eye
+lyrics: You're laughing together, you're touching her sleeve
+lyrics: I'm the one person you both wish would leave
 [section bridge]
-bars: 16
-lyrics: Credits roll and the gravel starts to crunch
-lyrics: Headlights waking up in a long slow line
-lyrics: Somebody's got a radio, somebody's got a hunch
-lyrics: Everything's all right, it's just closing time
+bars: 8
+lyrics: Then she goes upstairs, and she comes down the hall
+lyrics: With my two brown suitcases, shaving kit and all
+lyrics: She says, "He's no trouble, he's pink when he's fed,"
+lyrics: And kisses your cheek, and she goes up to bed
 [section outro]
 bars: 8

@@ -1,48 +1,53 @@
-# satellite dish garden: batch B09
+# i just mentioned it: 2026-12-25 rewrite
 id: s1471_satellite_dish_garden
-title: Satellite Dish Garden
+title: I Just Mentioned It
 artist: a201_plastic_meridian
 year: 1983
 genre: new_wave
-mood: upbeat, wry
-energy: 4
-tod: day
-weather: clear
-season: summer
+mood: tense, melancholy
+energy: 3
+tod: evening
+weather: any
+season: any
 phase: any
-themes: humor, home, hope
+themes: work, friends
 vocal: group
 source: library
-bpm: 126
-style: new wave pop, angular guitar, buzzing synth, electronic drums, quirky vocal, 1980s, bright and jittery
+bpm: 100
+style: brooding 1983 post-punk, minor key, deep sequenced bass, gated drum machine, chorused guitar, thin cold synth line, low nasal male lead, dry male chorus
 seed: 14474
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:02
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:53
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: Neighbor poured a concrete slab
-lyrics: Mounted up a giant dish
-lyrics: Pointed at the empty sky
-lyrics: Hoping for a single wish
+bars: 12
+lyrics: Phil was the best man the day I was wed
+lyrics: Phil lent me money and never once said
+lyrics: I played golf with Norton, the man with the say
+lyrics: I let him go first and I praised his toupee
+lyrics: Then out on the green, with a putt still to sink
+lyrics: I asked if he'd noticed that Phil likes a drink
 [section chorus]
 bars: 8
-lyrics: Satellite dish garden, grow a show
-lyrics: Satellite dish garden, row on row
-lyrics: Channels bloom in the midday sun
-lyrics: Satellite dish garden, everyone
-[section verse2 < verse]
-lyrics: Rabbits hide beneath the rim
-lyrics: Birdbath sits inside the bowl
-lyrics: Tulips round the bolted base
-lyrics: Reception good, a little cold
-[section solo]
-bars: 32
+lyrics: I just mentioned it
+lyrics: Only mentioned it
+lyrics: Hand on my heart
+lyrics: I just mentioned it
+[section verse2]
+bars: 12
+lyrics: Monday they moved me up next to the clock
+lyrics: Phil got the basement, and then got the walk
+lyrics: I said it's a shame, I said people are low
+lyrics: I said I'd find out who, and I'd let him know
+lyrics: He thanked me for standing so firm by his side
+lyrics: He thanked me so warmly I wanted to hide
 [section bridge]
 bars: 8
-lyrics: Tune it left and tune it right
-lyrics: Catch a signal from the light
+lyrics: I've got the big office, the window, the rug
+lyrics: I've got my own bottle, I drink from a mug
+lyrics: I close the door early, I pour it by three
+lyrics: And young Mister Carter's been looking at me
 [section outro]
 bars: 8

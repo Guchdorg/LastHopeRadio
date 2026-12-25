@@ -1,55 +1,57 @@
+# fine, thank you: 2026-12-25 rewrite
 id: s0639_marigolds_by_mail_order
-title: Marigolds by Mail Order
+title: Fine, Thank You
 artist: a126_the_parallel_aunts
 year: 1981
 genre: new_wave
-mood: wry, upbeat
+mood: tense, wry
 energy: 4
-tod: any
+tod: day
 weather: any
-season: spring
+season: summer
 phase: any
-themes: love, humor
+themes: small_town, friends
 vocal: group
 source: library
-bpm: 138
+bpm: 120
+style: nervy 1981 new wave, minor key, wobbly analog synth, marching drum machine, angular guitar stabs, flat male lead, barked male gang refrain
 seed: 60015
-style: quirky new wave, jerky guitar, wobbly keyboards, tight drums, deadpan group vocals with shouted hooks, 1980s, playful and nervous
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:00
+form: intro chorus verse chorus verse2 chorus bridge chorus outro
+# est 2:56
 
 [section intro]
-bars: 12
-[section verse]
-bars: 12
-lyrics: I circled all the tomatoes
-lyrics: in the glossy catalog
-lyrics: I circled you in my notebook
-lyrics: then I crossed it out
-lyrics: Marigolds by the fence post
-lyrics: a fence post and a dog
-lyrics: And a postcard with your handwriting
-lyrics: I'm reading all about
+bars: 8
 [section chorus]
-bars: 12
-lyrics: Mail-order heart, mail-order heart
-lyrics: Everything's a promise when
-lyrics: you're just getting a start
-lyrics: Mail-order heart, mail-order heart
-lyrics: Send away for sunshine
-lyrics: and hope it plays its part
-[section verse2 < verse]
-lyrics: Twelve cents for a packet, thirty for a rose
-lyrics: I'll order every color
-lyrics: and I'll sort them in a drawer
-lyrics: Nobody has told me how a garden really grows
-lyrics: But I'll dig a hole for hope
-lyrics: and wait to see what's in store
-[section solo]
+bars: 8
+lyrics: How are you? Fine, thank you
+lyrics: How's the wife? Fine, thank you
+lyrics: How's your heart? How's your head?
+lyrics: Fine, thank you, that's what you said
+[section verse]
 bars: 16
+lyrics: Dale Pruitt at the Fourth of July
+lyrics: Holding a plate with a slice of pie
+lyrics: Somebody asked him, only for show
+lyrics: Dale set it down and he said, "Not so."
+lyrics: He said he wakes at a quarter to three
+lyrics: He said the mortgage sits on his knee
+lyrics: He said he hates what he does for pay
+lyrics: The tongs stopped turning, we all looked away
+[section verse2]
+bars: 16
+lyrics: Nobody shouted, nobody swore
+lyrics: We just don't ring at his bell anymore
+lyrics: His name came off of the carpool sheet
+lyrics: His kind should go find them a different street
+lyrics: Joanne was told at the beauty shop
+lyrics: They'd love to have her, if he would stop
+lyrics: She's on the patio, laughing with Bill
+lyrics: Dale's at his window, he's standing there still
 [section bridge]
 bars: 8
-lyrics: Plant it, plant it, row by row
-lyrics: Water, water, wait and go
+lyrics: Last night he saw me taking the trash
+lyrics: He called me "Old buddy," I tried to get past
+lyrics: He asked how I was, and I wanted to say
+lyrics: I wake at three, too. I said, "Fine. Great day."
 [section outro]
-bars: 12
+bars: 8

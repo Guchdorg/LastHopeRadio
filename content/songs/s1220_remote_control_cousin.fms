@@ -1,50 +1,49 @@
-# remote control cousin: batch B03
+# lay your hand there: 2026-12-25 rewrite
 id: s1220_remote_control_cousin
-title: Remote Control Cousin
+title: Lay Your Hand There
 artist: a201_plastic_meridian
 year: 1984
 genre: new_wave
-mood: upbeat, wry
-energy: 4
-tod: evening
+mood: tense, melancholy
+energy: 3
+tod: night
 weather: any
 season: any
 phase: any
-themes: humor, family, home
+themes: faith, home, love
 vocal: group
-bpm: 132
-style: mid 80s new wave pop, angular guitar, buzzing synth, electronic drums, nasal male vocal, jerky danceable beat
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
-# est 2:54
 source: library
+bpm: 84
+style: slow 1984 dark synth, minor key, church organ pad, heavy sequenced bass, tolling sampled metal, sparse drum machine, low grave male lead, solemn male choir
 seed: 92645
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:03
 
 [section intro]
-bars: 4
+bars: 8
 [section verse]
 bars: 8
-lyrics: Cousin Dale's got the clicker in his hand
-lyrics: Cable box is blinking one-two-three
-lyrics: He flips the channel every ten seconds
-lyrics: Nobody's watching, nobody's free
+lyrics: The pastor on Channel Nineteen has a tan
+lyrics: A choir in peach and a ring on his hand
+lyrics: He says there's a sister in Louisville town
+lyrics: And June lays her dish towel carefully down
 [section chorus]
 bars: 8
-lyrics: Remote control cousin, click-click-click
-lyrics: Remote control cousin, make it quick
-lyrics: Change the station, change the show
-lyrics: Remote control cousin, where'd it go
-[section verse2 < verse]
-lyrics: Dinner's on the table and the news is on mute
-lyrics: Grandma's asking what's the score
-lyrics: Dale's got the batteries stashed in his sock
-lyrics: And he's not giving anymore
-[section solo]
-bars: 32
+lyrics: Lay your hand there, lay your hand on the glass
+lyrics: Send what you're able and the sorrow will pass
+lyrics: Sister, I feel you, I know that you care
+lyrics: Lay your hand there, lay your hand there
+[section verse2]
+bars: 8
+lyrics: She sent him the egg money, then the new roof
+lyrics: She sent him my pension, she didn't need proof
+lyrics: She kneels on the carpet in only her slip
+lyrics: She never once touched me with that kind of grip
 [section bridge]
 bars: 8
-lyrics: Hey, let's all take turns
-lyrics: Hey, give the clicker back
-lyrics: Hey, the weather's on at six
-lyrics: Hey, no more cousin attack
+lyrics: I waited till Sunday, she'd fallen asleep
+lyrics: The set was still humming, the carpet was deep
+lyrics: I put my own hand where the print of hers shone
+lyrics: I asked him to send her. He asked for a loan.
 [section outro]
-bars: 4
+bars: 8

@@ -1821,21 +1821,25 @@
   "fix": "Fix the unrhymed 'elsewhere' line with an image that rhymes with 'gum', and push the bridge past floor numbers."
  },
  "s0102_nobody_mows_on_tuesday": {
-  "total": 3.6,
+  "total": 3.9,
+  "best": "If she backs out some Friday and leaves me the shears",
+  "worst": "Now you eat crackers to stay alive",
+  "note": "Neighbourhood committee menace over an abandoned man's lawn is funny and pointed, with a humane bridge.",
+  "fix": "Shorten the chorus and end it on the threat rather than the long aisle line.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "she cuts it with her teeth",
-  "worst": "and watch the grass go flap",
-  "note": "Daft suburban absurdism with a deadpan rule at its center is right for this band, though the days-of-the-week run turns into nursery filler.",
-  "fix": "Let the last verse show Hale or someone breaking the rule and what the street does about it."
+  "ratings": [
+   3.8,
+   4.0
+  ]
  },
  "s0103_room_four_twelve": {
   "total": 4.05,
@@ -1859,21 +1863,25 @@
   ]
  },
  "s0104_tape_loop_heart": {
-  "total": 3.2,
+  "total": 3.8,
+  "best": "I don't know a number that comes after four",
+  "worst": "(rewritten since)",
+  "note": "A dance-floor power game with a fine vulnerable bridge, though the verses lean on general commands.",
+  "fix": "Fix the line that says 'still' again after 'perfectly still' and add a physical detail from the club.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 3,
-   "artist": 3,
-   "idea": 3,
-   "detail": 2,
-   "craft": 3,
-   "hook": 4
+   "title": 3.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 3.0,
+   "craft": 3.5,
+   "hook": 4.0
   },
-  "best": "rewind, play along",
-  "worst": "and a love that's going to last",
-  "note": "The hook is catchy and robot-cute, but the computer words are pasted onto a generic love song and mix up tape, fan and reboot without wit.",
-  "fix": "Keep to tape-machine images, such as splices, hiss and a stretched reel, and let the loop say something that cannot stop."
+  "ratings": [
+   3.8,
+   3.8
+  ]
  },
  "s0105_lamp_room_radio": {
   "total": 3.95,
@@ -7633,21 +7641,25 @@
   ]
  },
  "s0447_bowling_shoes_in_orbit": {
-  "total": 3.1,
+  "total": 3.8,
+  "best": "She'd answered it lying. So had I. Who was fooled?",
+  "worst": "(rewritten since)",
+  "note": "Computer dating against appetite is a neat, period-true conflict with a catchy percentage hook.",
+  "fix": "Fix the garbled 'ninety-four smile' line so the score reads naturally.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 2
+   "title": 3.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 3.5,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "the guy in lane three is a hundred years old",
-  "worst": "we're strikestrikestriking out of the gravity",
-  "note": "Playful space-age bowling with a few nice snapshots, but it is more cheerful than odd and the chorus is a mouthful.",
-  "fix": "Make the gravity line singable and give the orbit image a stranger, cooler angle."
+  "ratings": [
+   3.7,
+   3.9
+  ]
  },
  "s0448_cat_on_the_keys": {
   "total": 3.15,
@@ -9582,21 +9594,25 @@
   "fix": "Aim it at one lonely 'you' and let the chorus call them down the stairs."
  },
  "s0562_boiler_pressure": {
-  "total": 3.6,
+  "total": 4.05,
+  "best": "I drive to our house and there's nobody there",
+  "worst": "So now I'm finding what that's about",
+  "note": "A suburban key party told with dread and exact detail, adult and suggestive without a wasted verse.",
+  "fix": "Retitle it around the keys, since 'The Salad Bowl' alone sounds like a lunch song.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 3.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Janitor is whistling and the radiators knock",
-  "worst": "School is going cold and then it's burning like a trench",
-  "note": "A nicely weird school-boiler panic with a punchy title, though the story muddles and the chorus trails off.",
-  "fix": "Let the boiler do something by the last chorus and cut the trench simile."
+  "ratings": [
+   4.0,
+   4.1
+  ]
  },
  "s0563_frost_on_the_window": {
   "total": 4.45,
@@ -9620,24 +9636,24 @@
   ]
  },
  "s0564_snowplow_parade": {
-  "total": 3.0,
+  "total": 3.95,
+  "best": "You asked why I'm laughing. I'm closing the space.",
+  "worst": "The cigarettes, mileage, the drink in your cup",
+  "note": "An actuary shortening his own life to match hers is a startling, tender and cold idea, one of the best here.",
+  "fix": "Use a title that carries the forty-one winters, since 'Life Table' reads as jargon.",
   "scores": {
    "title": 3.0,
-   "genre": 3.0,
+   "genre": 4.0,
    "era": 4.0,
-   "artist": 3.0,
-   "idea": 3.0,
-   "detail": 3.0,
-   "craft": 3.0,
-   "hook": 2.5
+   "artist": 4.5,
+   "idea": 5.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "Mailbox disappears beneath the berm piled high",
-  "worst": "Snowplow, snowplow, take it for a ride",
-  "note": "Bouncy and picturable but childlike, with none of the irony a synth band would bring.",
-  "fix": "Give the robotic voices a deadpan county-department angle, clearing people's lives to the side.",
   "ratings": [
-   2.9,
-   3.1
+   3.9,
+   4.0
   ]
  },
  "s0565_eastbound_coal_drag": {
@@ -10042,21 +10058,25 @@
   "fix": "Replace 'quiet hub' and say who has gone and why."
  },
  "s0592_back_row_static": {
-  "total": 3.5,
+  "total": 3.45,
+  "best": "She says, \"He's no trouble, he's pink when he's fed,\"",
+  "worst": "(rewritten since)",
+  "note": "The wife handing her husband over to the mistress is a good farce, but the humiliations drift into silliness.",
+  "fix": "Replace the sock and ointment lines with one quieter, more dangerous act of hospitality.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 3.5,
+   "genre": 3.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 3.0,
+   "hook": 3.0
   },
-  "best": "Honk if you can hear it, honk if you want it back",
-  "worst": "Everything's all right, it's just closing time",
-  "note": "Lively drive-in snapshots in a twitchy voice, but it is more nostalgic than odd for new wave.",
-  "fix": "Make the static do something strange, such as the speaker talking back to the couple."
+  "ratings": [
+   3.4,
+   3.5
+  ]
  },
  "s0593_sodium_streetlight_sunburn": {
   "total": 4.15,
@@ -10080,24 +10100,24 @@
   ]
  },
  "s0594_mile_marker_fifty_five": {
-  "total": 3.75,
-  "best": "The sun is parked behind a silo",
-  "worst": "Does not compute. Begin again",
-  "note": "The time loop suits a sequencer band and turns out to be him doubling back so she won't leave, but the chorus is mostly the number.",
-  "fix": "Drop 'Does not compute' and let the bridge hint at his hand on the wheel.",
+  "total": 3.85,
+  "best": "Do I still love you? Yes. Will you stay? No.",
+  "worst": "You said, \"There's no Martin. There's only what you had.",
+  "note": "The lie-detector game and chant are strong, but Martin arrives too late to make sense.",
+  "fix": "Ask about Martin in verse two so the bridge pays off.",
   "scores": {
    "title": 3.5,
    "genre": 4.0,
    "era": 4.0,
    "artist": 4.0,
-   "idea": 4.0,
-   "detail": 3.5,
+   "idea": 3.5,
+   "detail": 4.0,
    "craft": 3.5,
-   "hook": 3.5
+   "hook": 4.0
   },
   "ratings": [
    4.0,
-   3.5
+   3.7
   ]
  },
  "s0595_heat_lightning_over_the_lot": {
@@ -10744,24 +10764,24 @@
   "fix": "Rewrite the frost couplet in natural order and give the bridge a sly lounge turn in place of 'ever been seen'."
  },
  "s0639_marigolds_by_mail_order": {
-  "total": 3.2,
+  "total": 4.25,
+  "best": "He asked how I was, and I wanted to say",
+  "worst": "His kind should go find them a different street",
+  "note": "The polite chorus turns sinister once Dale answers honestly, and the bridge makes the narrator complicit.",
+  "fix": "Make the exile line sound like the neighbors talking; 'His kind should go find them a different street' is stiff.",
   "scores": {
-   "title": 3.0,
-   "genre": 3.0,
-   "era": 3.5,
-   "artist": 3.5,
-   "idea": 3.5,
-   "detail": 3.5,
-   "craft": 3.0,
-   "hook": 3.0
+   "title": 4.0,
+   "genre": 4.5,
+   "era": 4.5,
+   "artist": 4.0,
+   "idea": 4.5,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "I circled you in my notebook",
-  "worst": "Twelve cents for a packet, thirty for a rose",
-  "note": "A charming catalog courtship, but it is too earnest and pastoral for new wave and the title never lands in the chorus.",
-  "fix": "Put the title in the chorus and make the mail-order machinery colder and odder, with order forms, box numbers and 'allow six weeks'.",
   "ratings": [
-   2.8,
-   3.6
+   4.4,
+   4.1
   ]
  },
  "s0640_wallflower_under_the_mirrorball": {
@@ -10786,21 +10806,25 @@
   ]
  },
  "s0641_greenhouse_transmission": {
-  "total": 3.6,
+  "total": 3.95,
+  "best": "I recite my street address",
+  "worst": "The rules are just like this",
+  "note": "A tense, adult pulse game with a counting chorus that suits the machines, though the title only labels it.",
+  "fix": "Replace the fourth line with a concrete rule or object, and work the title phrase into the bridge.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 2,
-   "detail": 3,
-   "craft": 3,
-   "hook": 4
+   "title": 3.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Water the trays at a quarter past ten",
-  "worst": "and the tomatoes in a mass",
-  "note": "The plants-as-radio-signal idea suits a synth band well, but nothing happens between the first tray and the last chorus.",
-  "fix": "In verse 2 let a message actually come through from the leaves, something strange the grower has to answer."
+  "ratings": [
+   4.0,
+   3.9
+  ]
  },
  "s0642_plowing_day_hymn": {
   "total": 3.6,
@@ -11454,24 +11478,24 @@
   ]
  },
  "s0682_overtime_parade": {
-  "total": 3.85,
-  "best": "Time and a half and we can't disband",
+  "total": 3.7,
+  "best": "I kissed her, and neither was acting. What for?",
   "worst": "(rewritten since)",
-  "note": "A silly and well-escalated march that bankrupts the boss, loose in places where the lines only fill the beat.",
-  "fix": "Rewrite the bridge so each 'Left, right' line shows a new absurd sight or cost instead of 'the boss is pale'.",
+  "note": "A divorcing couple ordered to fake affection for the block's sake is witty and ends well, though the chorus is wordy.",
+  "fix": "Clip the chorus to a short slogan the neighbours could bark.",
   "scores": {
-   "title": 4.0,
-   "genre": 4.0,
+   "title": 3.5,
+   "genre": 3.5,
    "era": 4.0,
    "artist": 4.0,
-   "idea": 4.0,
-   "detail": 3.5,
-   "craft": 3.0,
-   "hook": 4.0
+   "idea": 4.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 3.0
   },
   "ratings": [
-   3.9,
-   3.8
+   3.7,
+   3.7
   ]
  },
  "s0683_short_paycheck_blues": {
@@ -12063,21 +12087,25 @@
   "fix": "Swap the 'long road' line for a sharper conceit about what can and cannot be taken in or let out."
  },
  "s0719_smile_for_the_camera_timer": {
-  "total": 3.6,
+  "total": 4.15,
+  "best": "I only want someone to look there with me",
+  "worst": "Click, there's a palm tree, click, coconut sticks",
+  "note": "A slide show that slowly becomes a public accusation, superbly seen.",
+  "fix": "Replace 'coconut sticks' with a real detail and keep the click as the hook.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 4,
-   "craft": 4,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 5.0,
+   "artist": 4.0,
+   "idea": 4.5,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "ten seconds to run before the flash",
-  "worst": "worst picture ever, and we'll love it, oh my",
-  "note": "A jittery countdown hook and lively snapshot chaos, though it is more warm family comedy than cool new-wave oddity.",
-  "fix": "Cut the sentimental asides and let the machine take over, cold and counting, in the bridge."
+  "ratings": [
+   4.2,
+   4.1
+  ]
  },
  "s0720_the_room_they_kept_the_same": {
   "total": 4.2,
@@ -14498,21 +14526,25 @@
   "fix": "Replace 'Furrows deep and now' and 'somehow' with what this crop has to pay off."
  },
  "s0857_strobe_and_shadow": {
-  "total": 3.0,
+  "total": 4.0,
+  "best": "She took off for the exit, she held the door wide",
+  "worst": "It's the office again, with a drum and a clap",
+  "note": "The conformity dance floor is a proper new wave target and the narrator stepping back inside gives it teeth.",
+  "fix": "Replace the clap/clap rhyme and its explaining line with an image from the floor that does not announce the office comparison.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 2,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 3.5,
+   "craft": 3.5,
+   "hook": 4.0
   },
-  "best": "Frozen in a cone of light",
-  "worst": "I can't take any more",
-  "note": "A workable club chant with a snappy title, but generic disco images and none of the robot wit this band promises.",
-  "fix": "Write the dancers as machines being switched on and off by the strobe."
+  "ratings": [
+   4.0,
+   4.0
+  ]
  },
  "s0858_glow_of_the_late_show": {
   "total": 3.75,
@@ -15883,21 +15915,25 @@
   "fix": "Name the plant, the diner and one person still holding on, and drop the line about singing."
  },
  "s0937_skyline_postcards": {
-  "total": 3.7,
+  "total": 4.0,
+  "best": "Don't answer the bell. Don't end up like me.",
+  "worst": "We've got your corners and edges to rub",
+  "note": "The welcome committee as a cult is eerie and well escalated, with a bridge that breaks ranks effectively.",
+  "fix": "Replace the awkward 'corners and edges to rub' with a plainer threat about smoothing her down.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 4,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Tell me about me",
-  "worst": "Of waving as it flies",
-  "note": "The odd request in the chorus gives it a real new wave slant, though the postcard logic gets muddy.",
-  "fix": "Settle who sends the postcards and replace the flying city with a colder machine image."
+  "ratings": [
+   4.0,
+   4.0
+  ]
  },
  "s0938_antenna_friend": {
   "total": 4.0,
@@ -17321,21 +17357,25 @@
   ]
  },
  "s1018_twenty_four_hour_diner_clock": {
-  "total": 3.3,
+  "total": 3.85,
+  "best": "I looked at her neck for a while when I spoke",
+  "worst": "(rewritten since)",
+  "note": "An ad man selling insecurity to his own wife is a clean, sharp story with a real reversal.",
+  "fix": "Recast the 'emptied the fruit' line, which sounds forced for the rhyme.",
   "scores": {
-   "title": 3,
-   "genre": 4,
-   "era": 3,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 3.5,
+   "hook": 3.5
   },
-  "best": "Coffee, coffee, one more cup",
-  "worst": "There's no time to take",
-  "note": "The jittery ticks and 'Eggs and eggs and eggs again' catch the caffeine mood, but the song circles without an angle or an event.",
-  "fix": "Let the clock do something uncanny in the bridge, such as running backward while the singer keeps ordering."
+  "ratings": [
+   3.8,
+   3.9
+  ]
  },
  "s1019_pardon_me_sweet_darlin": {
   "total": 3.7,
@@ -19424,21 +19464,25 @@
   ]
  },
  "s1136_digital_watch_panic": {
-  "total": 3.5,
+  "total": 3.9,
+  "best": "Doctor said two, I took four",
+  "worst": "Tuesday I shaved, and then shaved myself twice",
+  "note": "A frantic, instant chant over a pill spiral, though the verses mostly list symptoms.",
+  "fix": "Fix the 'twice/twice' rhyme with a new Tuesday compulsion.",
   "scores": {
-   "title": 5,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 2,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 3.5,
+   "detail": 4.0,
+   "craft": 3.5,
+   "hook": 4.0
   },
-  "best": "Time is a number on a little gray screen",
-  "worst": "Seconds in a manic",
-  "note": "A nervy, period-perfect title and chant that rely on ordinary running-late business and awkward rhymes.",
-  "fix": "Let the watch turn menacing, beeping or running backward, and fix 'Seconds in a manic'."
+  "ratings": [
+   4.0,
+   3.8
+  ]
  },
  "s1137_say_it_slow_say_it_twice": {
   "total": 3.0,
@@ -20124,20 +20168,24 @@
  },
  "s1178_four_cups_before_noon": {
   "total": 3.8,
+  "best": "He gave me a box and a view of the street",
+  "worst": "(rewritten since)",
+  "note": "The success-seminar satire moves briskly and has teeth, though the target is broad and the chorus states it plainly.",
+  "fix": "Give the chorus one odd concrete image from the ballroom instead of the slogan about friends.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 4,
-   "hook": 4
+   "title": 3.0,
+   "genre": 4.0,
+   "era": 4.5,
+   "artist": 4.0,
+   "idea": 3.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "Cup three, I can see time",
-  "worst": "Look out, here I come",
-  "note": "The counted cups give a twitchy, catchy shape that suits the band, even if the lines are slight.",
-  "fix": "Let the count go further into a crash or a fifth cup so the last chorus changes."
+  "ratings": [
+   3.7,
+   3.9
+  ]
  },
  "s1179_dishes_in_the_sink": {
   "total": 3.3,
@@ -20826,24 +20874,24 @@
   ]
  },
  "s1220_remote_control_cousin": {
-  "total": 3.5,
+  "total": 4.0,
+  "best": "I asked him to send her. He asked for a loan.",
+  "worst": "Sister, I feel you, I know that you care",
+  "note": "A sharp televangelist cuckold story with a superb bridge payoff, told in a lilting narrative meter that is closer to a story song than a clipped new wave record.",
+  "fix": "Cut the chorus to shorter, harder phrases built on 'Lay your hand there' so it lands like a command.",
   "scores": {
    "title": 4.0,
-   "genre": 3.5,
-   "era": 4.0,
+   "genre": 4.0,
+   "era": 4.5,
    "artist": 4.0,
-   "idea": 3.0,
-   "detail": 4.0,
-   "craft": 3.0,
-   "hook": 3.0
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "Dale's got the batteries stashed in his sock",
-  "worst": "Hey, no more cousin attack",
-  "note": "A funny, specific cable-era nuisance with a jittery chant, though it stays a novelty and the bridge fizzles.",
-  "fix": "Give the bridge an odder turn, such as Dale flipping past himself or refusing to leave at sign-off.",
   "ratings": [
-   3.6,
-   3.4
+   3.9,
+   4.1
   ]
  },
  "s1221_answering_machine_valentine": {
@@ -21529,21 +21577,25 @@
   ]
  },
  "s1262_photocopy_valentine": {
-  "total": 4.3,
+  "total": 3.75,
+  "best": "It clinked like a spoon when she hugged the nurse",
+  "worst": "(rewritten since)",
+  "note": "A greedy deathbed farce with a neat reversal, lighter and jauntier than new wave usually is.",
+  "fix": "Rewrite the bridge to avoid rhyming 'page' with 'page'.",
   "scores": {
-   "title": 5,
-   "genre": 4,
-   "era": 5,
-   "artist": 5,
-   "idea": 4,
-   "detail": 4,
-   "craft": 4,
-   "hook": 4
+   "title": 4.0,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 3.5,
+   "hook": 3.5
   },
-  "best": "Made a hundred copies of my heart",
-  "worst": "Maybe she knows, and I'll thank the gods",
-  "note": "A clever, jittery office crush with a title that does all the work.",
-  "fix": "Rewrite the Susan couplet and end with what happens when the intended reads a copy."
+  "ratings": [
+   3.8,
+   3.7
+  ]
  },
  "s1263_ironing_board_dancefloor": {
   "total": 3.3,
@@ -25131,21 +25183,25 @@
   ]
  },
  "s1471_satellite_dish_garden": {
-  "total": 3.7,
+  "total": 3.85,
+  "best": "I asked if he'd noticed that Phil likes a drink",
+  "worst": "(rewritten since)",
+  "note": "A genteel betrayal with a clear moral arc and a paranoid final turn, sly more than hooky.",
+  "fix": "Clarify the 'I would dig' line, which does not parse on first hearing.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 3.0
   },
-  "best": "Reception good, a little cold",
-  "worst": "Satellite dish garden, everyone",
-  "note": "A sharp suburban oddity with tulips and a birdbath, very much of 1983, with a chorus that runs out of words.",
-  "fix": "Replace 'everyone' with an ironic kicker about what the neighbors are watching instead of each other."
+  "ratings": [
+   3.8,
+   3.9
+  ]
  },
  "s1472_cufflink_confidential": {
   "total": 3.2,
@@ -25826,24 +25882,24 @@
   ]
  },
  "s1512_static_in_my_cereal": {
-  "total": 3.75,
+  "total": 3.7,
+  "best": "She said, \"Are you married?\" I said, \"Ask the note.\"",
+  "worst": "(rewritten since)",
+  "note": "A good bitter scene of smiling through a commercial, but the jingle chorus softens the edge.",
+  "fix": "Sharpen the chorus into a shorter director's command built on 'Take forty'.",
   "scores": {
-   "title": 4.5,
-   "genre": 4.0,
-   "era": 4.0,
-   "artist": 3.5,
-   "idea": 3.0,
-   "detail": 3.5,
-   "craft": 3.0,
-   "hook": 4.0
+   "title": 3.0,
+   "genre": 3.5,
+   "era": 4.5,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 3.0
   },
-  "best": "Zap, zap, zap goes my spoon",
-  "worst": "Everything's electric, bad",
-  "note": "A properly odd, jittery title chant that suits a short-lived new wave band, with verses that are mostly a list of bad-morning stock.",
-  "fix": "Make the static do stranger specific things than sour milk and cold coffee.",
   "ratings": [
-   3.6,
-   3.9
+   3.9,
+   3.5
   ]
  },
  "s1513_two_piece_suit_confession": {
@@ -26504,21 +26560,25 @@
   ]
  },
  "s1553_photocopy_love_letter": {
-  "total": 4.0,
+  "total": 3.55,
+  "best": "And I ask my own face, can you bring me five friends",
+  "worst": "(rewritten since)",
+  "note": "A catchy pyramid-scheme chant whose verses list victims more than they develop a situation.",
+  "fix": "Let one relationship, such as the widow, carry through all three sections.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 5,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 3.0,
+   "genre": 3.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 3.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "Toner on my sleeve and my nose",
-  "worst": "Dinner at seven and a moon",
-  "note": "A jittery office comedy that fits Plastic Meridian exactly, with a chantable title hook and a plot that actually moves, though the happy resolution goes soft.",
-  "fix": "Keep the nervous edge in the bridge: have her send back a corrected copy in red pen instead of a moonlit dinner."
+  "ratings": [
+   3.5,
+   3.6
+  ]
  },
  "s1554_starch_and_satin": {
   "total": 3.0,
@@ -27849,20 +27909,24 @@
  },
  "s1634_calculator_romance": {
   "total": 4.0,
+  "best": "I only subtract, and the numbers don't lie",
+  "worst": "Who do you see in your earrings and smiles",
+  "note": "Odometer jealousy is a vivid, tense idea with a moving bridge, but the chorus is weaker than the verses.",
+  "fix": "Rewrite the second chorus line, which is filler for the rhyme, into a direct accusation about mileage.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 5,
-   "idea": 4,
-   "detail": 3,
-   "craft": 4,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.5,
+   "artist": 3.5,
+   "idea": 4.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "You are my decimal point",
-  "worst": "In the plus and minus reel",
-  "note": "Playful, mechanical math flirting that sounds exactly like a short-lived synth act, though some rhymes are nonsense.",
-  "fix": "Fix the 'reel' and 'Mars' lines so the arithmetic jokes land as cleanly as the chorus."
+  "ratings": [
+   4.0,
+   4.0
+  ]
  },
  "s1635_streetlamp_semaphore": {
   "total": 4.3,
@@ -29204,21 +29268,25 @@
   "fix": "Spend the second verse on what Mama did the last night the bird sang."
  },
  "s1716_escalator_daydream": {
-  "total": 3.6,
+  "total": 4.05,
+  "best": "You said, \"Saturday's dancing. Can you manage a bit?\"",
+  "worst": "The nurse never asks if I'm coming to harm",
+  "note": "Selling blood to keep a lover is dark, funny and cruel, and the price makes the hook.",
+  "fix": "Rewrite the nurse line, which bends its phrasing to reach 'harm'.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Mannequins stare at the floor",
-  "worst": "The conveyor never comes",
-  "note": "Mall surfaces and deadpan observation suit early new wave well, even if the chorus settles for 'in the groove'.",
-  "fix": "Cut 'in the groove' and end the chorus on something colder about riding without arriving."
+  "ratings": [
+   4.1,
+   4.0
+  ]
  },
  "s1717_static_in_the_streetlamp": {
   "total": 3.85,

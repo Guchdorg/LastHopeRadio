@@ -1,55 +1,55 @@
-# photocopy love letter: batch B11
+# five friends: 2026-12-25 rewrite
 id: s1553_photocopy_love_letter
-title: Photocopy Love Letter
+title: Five Friends
 artist: a201_plastic_meridian
 year: 1983
 genre: new_wave
-mood: upbeat, wry
+mood: tense, wry
 energy: 5
-tod: day
+tod: evening
 weather: any
 season: any
 phase: any
-themes: love, humor, work
+themes: friends, family, work
 vocal: group
-bpm: 148
-style: jittery new wave pop, angular guitar, buzzing synth, electronic drums, nasal male vocal, early 1980s, nervous and fast
-form: intro verse chorus verse2 chorus bridge solo verse3 chorus outro
-# est 2:49
 source: library
+bpm: 128
+style: relentless 1983 synth new wave, minor key, hard sequencer bass, clanking percussion, sharp guitar, pushy nasal male lead, commanding male gang chant
 seed: 72189
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:30
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Typed it up on the office machine
-lyrics: Copy, copy, nobody's seen
-lyrics: Folded in thirds and slid on her desk
-lyrics: Hope she doesn't think it's grotesque
+[section verse]
+bars: 12
+lyrics: You look like a fellow who's tired of his shift
+lyrics: You look like a fellow who's aching to lift
+lyrics: Come by my apartment, there's Jo with a tray
+lyrics: She's pinned up a chart and she's learning the way
+lyrics: You don't have to sell it, that isn't the trick
+lyrics: You find other people, and find them real quick
 [section chorus]
 bars: 8
-lyrics: Photocopy love letter, copy, copy
-lyrics: Photocopy love letter, nervous and sloppy
-lyrics: Print me twice and print me true
-lyrics: Photocopy love letter, I love you
-[section verse2 < verse]
-lyrics: Boss walks in and I hide the page
-lyrics: Paper jam and a tiny rage
-lyrics: Toner on my sleeve and my nose
-lyrics: Everyone knows, everyone knows
+lyrics: Bring me five friends, bring me five friends
+lyrics: Each of them five, and it never ends
+lyrics: Money flows up to the man at the top
+lyrics: Bring me five friends and you never stop
+[section verse2]
+bars: 12
+lyrics: I signed up my barber, I signed up his niece
+lyrics: I signed up a deacon, I signed the police
+lyrics: I told Jo I loved her, a widow can care
+lyrics: She cashed in his pension and bought my whole share
+lyrics: She's eating cold beans in a room full of soap
+lyrics: She asks when it's coming. I tell her to hope.
+[section solo]
+bars: 8
 [section bridge]
 bars: 8
-lyrics: She reads it twice and raises a brow
-lyrics: Says I like your style, meet me now
-lyrics: Copy machine hums a happy tune
-lyrics: Dinner at seven and a moon
-[section verse3 < verse]
-lyrics: Now the whole floor reads my mail
-lyrics: Boss just smiles and sings the tale
-lyrics: She keeps a copy in her purse
-lyrics: That's the lucky kind of curse
-[section solo]
-bars: 40
+lyrics: There's soap in the bathtub, there's soap on the floor
+lyrics: Jo left me her crates and a note on the door
+lyrics: I sit all alone with my chart and a pen
+lyrics: And I ask my own face, can you bring me five friends
 [section outro]
-bars: 4
+bars: 8

@@ -1,50 +1,59 @@
+# slide thirty-six: 2026-12-25 rewrite
 id: s0719_smile_for_the_camera_timer
-title: Smile for the Camera Timer
+title: Slide Thirty-Six
 artist: a126_the_parallel_aunts
 year: 1982
 genre: new_wave
-mood: wry, upbeat
+mood: tense, wry
 energy: 4
-tod: day
+tod: night
 weather: any
 season: summer
 phase: any
-themes: family, humor
+themes: memory, friends, love
 vocal: group
-bpm: 138
-style: quirky new wave, jerky guitar, wobbly keyboards, tight drums, deadpan group vocal, early 80s, jittery and playful
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:01
 source: library
+bpm: 132
+style: tense 1982 post-punk, minor key, clicking sampled percussion, fast sequenced bass, scratchy guitar, spoken-sung male lead, shouted male refrain
 seed: 80843
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:40
 
 [section intro]
 bars: 8
 [section verse]
 bars: 16
-lyrics: Dad sets the tripod on the lawn
-lyrics: ten seconds to run before the flash
-lyrics: Mom fixes hair while the cousins yawn
-lyrics: he trips on the cord in a mad dash
-lyrics: the dog won't sit, the baby's crying
-lyrics: and the little red light is blinking
+lyrics: Pull down the shades and pass the dip
+lyrics: This is the story of our trip
+lyrics: Here is the airport, here is the plane
+lyrics: Here is my wife with a glass of champagne
+lyrics: Here is the lobby, here is the sand
+lyrics: Here I am boiled with a drink in my hand
+lyrics: Ted from next door had a week off too
+lyrics: Isn't it funny what neighbors will do
 [section chorus]
+bars: 8
+lyrics: Click, next slide, click, next slide
+lyrics: Look at the ocean, look how wide
+lyrics: Click, there's a palm tree, click, coconut sticks
+lyrics: Nobody move at slide thirty-six
+[section verse2]
 bars: 16
-lyrics: Smile for the camera timer, ten, nine, eight
-lyrics: smile for the camera timer, hold it, wait
-lyrics: everybody's blinking, everybody's late
-lyrics: smile for the camera timer, great
-[section verse2 < verse]
-lyrics: Grandma's in the middle, purse on her knee
-lyrics: little brother's bunny ear is up high
-lyrics: the dog's in the frame, chasing a bee
-lyrics: worst picture ever, and we'll love it, oh my
-lyrics: the shutter catches Dad mid-stride
-lyrics: grinning like he's got nothing to hide
+lyrics: I took this one from across the bay
+lyrics: I had the long lens on that day
+lyrics: That is our balcony, third from the end
+lyrics: That is my wife, and that is a friend
+lyrics: He's got her shoulder strap in his teeth
+lyrics: She's got a look that I'd call relief
+lyrics: Ted, you're so quiet, Ted, have a chair
+lyrics: Marge, don't get up, you've got sun in your hair
+[section solo]
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Click, whir, click, whir
-lyrics: forty years from now they'll say, aww
+lyrics: I've had it enlarged to the size of the wall
+lyrics: I've had it in color for one and all
+lyrics: I'm not an angry man, Ted, as you see
+lyrics: I only want someone to look there with me
 [section outro]
 bars: 8
-

@@ -267,9 +267,9 @@ Elevator Weather.
 
 @intro_s0102_01
 #: category=intro for_song=s0102_nobody_mows_on_tuesday
-I bought this record for the name alone.
-The Parallel Aunts, with Nobody Mows on Tuesday.
-Neither do I.
+The Parallel Aunts, We Noticed Your Grass.
+The neighbors pay Glen a visit with a ruler.
+I don't have a lawn. I've never been so relieved.
 
 @intro_s0105_01
 #: category=intro for_song=s0105_lamp_room_radio
@@ -1597,9 +1597,9 @@ Pretty and light.
 
 @intro_s0641_01
 #: category=intro for_song=s0641_greenhouse_transmission days=3-
-A signal from the soil.
-Greenhouse Transmission, from Digital Zoo.
-Last Hope Radio, one hundred point four.
+Digital Zoo, Resting Rate.
+Two people, two chairs, and no touching. At first.
+I checked my pulse. I shouldn't have.
 
 @intro_s0643_01
 #: category=intro for_song=s0643_write_me_back_by_planting_time

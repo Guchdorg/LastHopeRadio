@@ -1,69 +1,53 @@
-# mile marker fifty-five: batch R
+# yes or no: 2026-12-25 rewrite
 id: s0594_mile_marker_fifty_five
-title: Mile Marker Fifty-Five
+title: Yes or No
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
-mood: upbeat, wry
+mood: tense, defiant
 energy: 4
-tod: day, night
-weather: clear
-season: summer
+tod: night
+weather: any
+season: any
 phase: any
-themes: road, love
+themes: love, night
 vocal: group
-bpm: 132
-seed: 50951
 source: library
-style: robotic synth new wave, sequenced synthesizers, drum machine, playful vocoder-like group vocals, early 1980s, road trip energy
-form: intro verse chorus verse2 chorus bridge verse3 chorus outro
-# est 3:09
+bpm: 110
+style: claustrophobic 1983 electro, minor key, pulsing synth, heartbeat drum machine, scratching needle percussion, vocoder refrain, flat interrogating male lead
+seed: 50951
+form: intro chorus verse chorus verse2 chorus bridge chorus outro
+# est 2:55
 
 [section intro]
 bars: 8
-
-[section verse]
-bars: 8
-lyrics: Dottie said at breakfast,
-lyrics: "I get out at the next town"
-lyrics: Truck stop coffee in a paper cup
-lyrics: and she wouldn't put it down
-
 [section chorus]
-bars: 16
-lyrics: Mile marker fifty-five
-lyrics: Fifty-five again
-lyrics: Didn't we just pass it?
-lyrics: Fifty-five again
-lyrics: Mile marker fifty-five
-lyrics: Fifty-five and then
-lyrics: Mile marker fifty-five
-lyrics: Fifty-five again
-
-[section verse2]
 bars: 8
-lyrics: Radio static between two towns
-lyrics: The man says, "Quarter after six"
-lyrics: The sun is parked behind a silo
-lyrics: and he says, "Quarter after six"
-
+lyrics: Yes or no, yes or no
+lyrics: Watch the little needle go
+lyrics: Don't explain and don't go slow
+lyrics: Yes or no, yes or no
+[section verse]
+bars: 12
+lyrics: I said there was Martin, you said there was not
+lyrics: I said that your girlfriends had told me a lot
+lyrics: We rented the box, with a strap for your arm
+lyrics: You rolled up your sleeve and you said, "What's the harm?"
+lyrics: Is your name Ellen? The needle lay flat
+lyrics: Do you want Martin? It stayed just like that
+[section verse2]
+bars: 12
+lyrics: Then you unbuckled and buckled on me
+lyrics: You said fair is fair and I had to agree
+lyrics: Is your name Walter? I passed that one fine
+lyrics: Do you hope Martin is real? Off the line
+lyrics: I said no, I said no, and the thing went berserk
+lyrics: You watched it and nodded and said, "So they work."
 [section bridge]
 bars: 8
-lyrics: Fifty-two, fifty-three
-lyrics: Fifty-four and then
-lyrics: Fifty-five, fifty-five
-lyrics: Does not compute. Begin again
-
-[section verse3]
-bars: 16
-lyrics: She went to sleep at sundown
-lyrics: with her shoes up on the dash
-lyrics: I know a gap across the median
-lyrics: where a car can double back
-lyrics: Now she opens up one eye
-lyrics: says, "I saw you turn the wheel.
-lyrics: Take it slower this time, honey,"
-lyrics: and she kicks off the other heel
-
+lyrics: You packed up the wires, you called me a cab
+lyrics: You said, "There's no Martin. There's only what you had.
+lyrics: You wanted him real so you'd know what you know."
+lyrics: Do I still love you? Yes. Will you stay? No.
 [section outro]
 bars: 8

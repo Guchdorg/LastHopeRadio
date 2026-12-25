@@ -1,50 +1,53 @@
-# escalator daydream: batch B15
+# twelve dollars a pint: 2026-12-25 rewrite
 id: s1716_escalator_daydream
-title: Escalator Daydream
+title: Twelve Dollars a Pint
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
-mood: wry, upbeat
+mood: tense, wry
 energy: 4
-tod: day
+tod: morning, night
 weather: any
 season: any
 phase: any
-themes: humor, small_town
+themes: work, love
 vocal: group
-bpm: 134
-style: jittery early 80s new wave, angular synth, staccato guitar, tight drum machine, deadpan group vocals
-seed: 52012
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:06
 source: library
+bpm: 106
+style: grim 1983 industrial electro, minor key, clanking sampled percussion, throbbing synth bass, hissing drum machine, vocoder numbers, deadpan male lead, hypnotic
+seed: 52012
+form: intro verse pre-chorus chorus verse2 pre-chorus chorus bridge chorus outro
+# est 2:43
 
 [section intro]
-bars: 4
+bars: 8
 [section verse]
-bars: 12
-lyrics: Up and down the department store
-lyrics: Ceiling tiles go by
-lyrics: Mannequins stare at the floor
-lyrics: I wave and say goodbye
+bars: 8
+lyrics: I'm number three thousand and eighty and two
+lyrics: They prick me on Mondays and Wednesdays too
+lyrics: A cot and a cookie, a tube in my arm
+lyrics: The nurse never asks if I'm coming to harm
+[section pre-chorus]
+bars: 4
+lyrics: You like a tall glass and a steak with a bone
+lyrics: You like a man who can pay on his own
 [section chorus]
-bars: 12
-lyrics: Escalator daydream, up we go
-lyrics: Escalator daydream, to and fro
-lyrics: Steel stairs moving, we don't move
-lyrics: Escalator daydream, in the groove
-[section verse2 < verse]
-lyrics: Perfume counter, shoe display
-lyrics: Elevator music hums
-lyrics: Nobody has much to say
-lyrics: The conveyor never comes
-[section solo]
-bars: 28
+bars: 8
+lyrics: Twelve dollars a pint, drain me some more
+lyrics: Dinner for two and a cab to your door
+lyrics: You say I look pale in a glamorous way
+lyrics: Twelve dollars a pint, and you're worth it, you say
+[section verse2]
+bars: 8
+lyrics: I've sold on a Friday with somebody's card
+lyrics: I've sold under two names, the second was hard
+lyrics: I wobble up High Street with cash in my shoe
+lyrics: The sidewalk goes sideways, and sideways to you
 [section bridge]
 bars: 8
-lyrics: Step, step, step
-lyrics: Hold the rail
-lyrics: Step, step, step
-lyrics: Ride it to the end of the mall
+lyrics: You found the small bruises all up on my skin
+lyrics: You counted them slowly, you knew where I'd been
+lyrics: I thought you would cry and you'd tell me to quit
+lyrics: You said, "Saturday's dancing. Can you manage a bit?"
 [section outro]
-bars: 4
+bars: 8

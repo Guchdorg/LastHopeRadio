@@ -207,9 +207,9 @@ Homecoming Waltz. Take your coat off and stay.
 
 @intro_s0719_02
 #: category=intro for_song=s0719_smile_for_the_camera_timer
-The Parallel Aunts is a name that made me buy the record.
-Weird, so good. Ten seconds on the timer, and somebody always blinks.
-Smile for the Camera Timer, from nineteen eighty-two.
+I've sat through some slide shows.
+None like this.
+Slide Thirty-Six, from nineteen eighty-two.
 
 @intro_s0720_02
 #: category=intro for_song=s0720_the_room_they_kept_the_same
@@ -1035,9 +1035,9 @@ Sunrise on the New Plow, nineteen eighty-five.
 
 @intro_s0857_02
 #: category=intro for_song=s0857_strobe_and_shadow
-Digital Zoo only existed for two years, and I've played them on the old computer.
-Synths pulse in the floor, and a mirror ball spins.
-Strobe and Shadow, nineteen eighty-three.
+This is Face the Front, from nineteen eighty-three.
+I'm facing the front.
+It's a wall, but I'm doing it.
 
 @intro_s0858_02
 #: category=intro for_song=s0858_glow_of_the_late_show
@@ -1518,9 +1518,9 @@ Hold the Line on Main Street. Three good years, and I love every one.
 
 @intro_s0937_02
 #: category=intro for_song=s0937_skyline_postcards
-The Parallel Aunts is a name that made me buy the record. It's weird, so good.
-Postcards of a skyline, pinned to a wall, with no reply.
-Skyline Postcards, nineteen eighty-two.
+A warm welcome from nineteen eighty-two.
+We Brought a Pie.
+Listen for the last verse. I got goose bumps.
 
 @intro_s0938_02
 #: category=intro for_song=s0938_antenna_friend
@@ -2006,9 +2006,9 @@ Be nice to a night nurse if you know one.
 
 @intro_s1018_02
 #: category=intro for_song=s1018_twenty_four_hour_diner_clock
-Plastic Meridian lasted four years and sounded like forty minutes of caffeine.
-Tick, tick, order up, booth by the window.
-Twenty-Four Hour Diner Clock, nineteen eighty-three.
+This is Before and After, from eighty-three.
+I looked at my own neck just now.
+I'm not buying anything.
 
 @intro_s1019_02
 #: category=intro for_song=s1019_pardon_me_sweet_darlin

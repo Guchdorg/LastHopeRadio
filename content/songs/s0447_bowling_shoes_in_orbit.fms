@@ -1,45 +1,55 @@
-# bowling shoes in orbit: batch N song
-# est 3:01
+# thirty-one percent: 2026-12-25 rewrite
 id: s0447_bowling_shoes_in_orbit
-title: Bowling Shoes in Orbit
+title: Thirty-One Percent
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
-mood: upbeat, wry
+mood: tense, wry
 energy: 4
 tod: night, evening
 weather: any
 season: any
 phase: any
-themes: humor, friends, night
+themes: love, night
 vocal: group
 source: library
-bpm: 138
-style: quirky early 80s synth new wave, bouncing sequenced synths, thumping drum machine, bleepy keyboard hooks, playful male vocal with robotic backing chants
+bpm: 114
+style: sleek 1983 electro pop, minor key, bubbling sequenced bass, crisp drum machine, cold synth chords, vocoder refrain, flat male lead, detached male harmonies
 seed: 44739
-form: intro verse chorus verse2 chorus solo chorus chorus outro
+form: intro verse pre-chorus chorus verse2 pre-chorus chorus bridge chorus outro
+# est 2:57
 
 [section intro]
-bars: 4
-[section verse]
-bars: 24
-lyrics: Lane number nine, there's a satellite spin
-lyrics: a rented pair of shoes, and my team's gonna win
-lyrics: the pins are all falling in slow motion light
-lyrics: and the disco ball's spinning on bowling night
-[section chorus]
 bars: 8
-lyrics: Bowling shoes in orbit, orbit, orbit
-lyrics: we're strike-strike-striking out of the gravity
-lyrics: bowling shoes in orbit, orbit, orbit
-lyrics: a gutter ball to Mars, and the stars agree
-[section verse2]
-bars: 24
-lyrics: The scoreboard says twenty and the pizza's gone cold
-lyrics: the guy in lane three is a hundred years old
-lyrics: but he rolls it like a rocket and the whole place cheers
-lyrics: and the shoes on his feet have been here for years
-[section solo]
-bars: 16
-[section outro]
+[section verse]
+bars: 8
+lyrics: Name. Age. Sixty dollars. Form.
+lyrics: Likes a clean kitchen. Likes it warm.
+lyrics: The computer on Broad Street went through the file.
+lyrics: Match: one Carol. Ninety-four. Smile.
+[section pre-chorus]
 bars: 4
+lyrics: She's perfect on paper, she's perfect at tea
+lyrics: So what am I doing at Rita's at three
+[section chorus]
+bars: 12
+lyrics: Thirty-one percent!
+lyrics: Late with the rent!
+lyrics: Thirty-one percent!
+lyrics: And still I went!
+lyrics: The machine says run!
+lyrics: I want all thirty-one!
+[section verse2]
+bars: 8
+lyrics: Carol: files taxes. January first.
+lyrics: Rita: throws dishes. Rita is worse.
+lyrics: Carol: says darling. Agrees. Agrees.
+lyrics: Rita: says nothing. Bites on her keys.
+[section bridge]
+bars: 8
+lyrics: I went back to Broad Street, I asked them to check
+lyrics: I said there's a card that's got loose from the deck
+lyrics: They ran it once more and the printer unspooled
+lyrics: She'd answered it lying. So had I. Who was fooled?
+[section outro]
+bars: 8

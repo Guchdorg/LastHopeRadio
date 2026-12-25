@@ -542,8 +542,9 @@ Elevator Weather.
 
 @intro_s0102_02
 #: category=intro for_song=s0102_nobody_mows_on_tuesday
-Mister Hale has a rule, and the grass is up to his knees. The Parallel Aunts, nineteen eighty-one.
-Nobody Mows on Tuesday. I'm adopting that policy.
+Here's a committee with concerns.
+We Noticed Your Grass, from nineteen eighty-one.
+Hang in there, Glen.
 
 @intro_s0103_02
 #: category=intro for_song=s0103_room_four_twelve
@@ -553,8 +554,9 @@ I shut my curtains first. Habit.
 
 @intro_s0104_02
 #: category=intro for_song=s0104_tape_loop_heart
-Digital Zoo lasted two years. They made me want a modem, a real one, back when I had a use for it.
-Tape Loop Heart, eighty-three.
+This is On My Count, from eighty-three.
+One and two. Three.
+I'll wait until you say.
 
 @intro_s0105_02
 #: category=intro for_song=s0105_lamp_room_radio

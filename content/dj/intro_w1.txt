@@ -306,8 +306,9 @@ I'll be over here, reading a seed catalog.
 
 @intro_s0104_w1_01
 #: category=intro for_song=s0104_tape_loop_heart
-Digital Zoo, Tape Loop Heart.
-I've made a tape loop once or twice. It never ended well for the tape.
+Digital Zoo, On My Count.
+Somebody likes being told when to move.
+I'm not judging. I'm standing very still.
 
 @intro_s0106_w1_01
 #: category=intro for_song=s0106_bus_stop_on_bardstown_road

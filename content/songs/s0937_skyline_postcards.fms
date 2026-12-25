@@ -1,44 +1,55 @@
-# skyline postcards: batch Z
+# we brought a pie: 2026-12-25 rewrite
 id: s0937_skyline_postcards
-title: Skyline Postcards
+title: We Brought a Pie
 artist: a126_the_parallel_aunts
 year: 1982
 genre: new_wave
-mood: wry, hopeful
-energy: 4
-tod: night
-weather: clear
+mood: tense, melancholy
+energy: 3
+tod: day
+weather: any
 season: any
 phase: any
-themes: night, freedom
+themes: small_town, home, friends
 vocal: group
-bpm: 126
-style: quirky new wave, jerky guitar, wobbly keyboards, tight drums, nasal male group vocals, angular early 80s new wave, jittery guitar, synth bass, tight drum machine, cool vocal
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:03
 source: library
+bpm: 92
+style: eerie 1982 dark new wave, minor key, church organ pad, slow sequenced bass, dry drum machine, chorused guitar, soft sinister male lead, close male harmonies
 seed: 82361
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:18
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Postcards of the skyline
-lyrics: Pinned up on my wall
-lyrics: Every little window
-lyrics: Lit up like a call
+[section verse]
+bars: 16
+lyrics: You've still got boxes in the hall
+lyrics: You haven't hung a thing on the wall
+lyrics: You came from the city, you lived on your own
+lyrics: You paint in the evenings, you don't have a phone
+lyrics: Tell us your maiden name, tell us your church
+lyrics: Tell us who left you and left you to search
+lyrics: We aren't prying, we're writing it down
+lyrics: Only so no one gets lonely in town
 [section chorus]
 bars: 8
-lyrics: Skyline postcards
-lyrics: Send me what you see
-lyrics: Skyline postcards
-lyrics: Tell me about me
-[section verse2 < verse]
-lyrics: I mail them from the mailbox
-lyrics: Never get a reply
-lyrics: Maybe that's the city's way
-lyrics: Of waving as it flies
-[section solo]
-bars: 48
+lyrics: We brought a pie, we brought a pie
+lyrics: Open the door, it's just to say hi
+lyrics: Sit with us Mondays, be one of the club
+lyrics: We've got your corners and edges to rub
+[section verse2]
+bars: 12
+lyrics: Soon you'll be wanting the curtains we chose
+lyrics: Soon you'll be wearing our sensible clothes
+lyrics: You'll give up the paints for a macrame frond
+lyrics: You'll learn who is shunned and you'll learn to respond
+lyrics: You'll carry a plate that is warm on your palm
+lyrics: You'll speak in our voices, so pleasant and calm
+[section bridge]
+bars: 8
+lyrics: I was like you, I had turpentine nails
+lyrics: I had a ticket for boats and for rails
+lyrics: I'm at your window, the others can't see
+lyrics: Don't answer the bell. Don't end up like me.
 [section outro]
-bars: 4
+bars: 8

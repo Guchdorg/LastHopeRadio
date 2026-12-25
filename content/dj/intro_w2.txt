@@ -483,8 +483,9 @@ Old Man Hargis has won nine years running. A new challenger steps up. Take your 
 
 @intro_s0447_01
 #: category=intro for_song=s0447_bowling_shoes_in_orbit
-Digital Zoo, Bowling Shoes in Orbit.
-Lane nine, rented shoes, a team that thinks it's going to win. I've bowled a one hundred and four. It was a lucky night.
+Digital Zoo has Thirty-One Percent.
+A computer picks him a perfect woman.
+He goes to see the other one.
 
 @intro_s0449_01
 #: category=intro for_song=s0449_my_parakeet_sings_standards
@@ -831,13 +832,15 @@ Fried chicken, greens and cornbread at the lodge. My mother learned to dance in 
 
 @intro_s0562_01
 #: category=intro for_song=s0562_boiler_pressure
-The Parallel Aunts have Boiler Pressure.
-The gauge is creeping past the red and the janitor's whistling. That's a calm janitor. I wish him luck.
+The Parallel Aunts have The Salad Bowl.
+It's a party where you put your car keys in.
+I'd like to say I'd just walk home.
 
 @intro_s0564_01
 #: category=intro for_song=s0564_snowplow_parade
-Digital Zoo, Snowplow Parade.
-Beep, beep, beep. An orange light spinning in the white. The best sound on a snowy morning is a plow that's coming.
+Digital Zoo, Life Table.
+He figures insurance, and then he figures her.
+It's cold and sweet, and it got me a little.
 
 @intro_s0565_01
 #: category=intro for_song=s0565_eastbound_coal_drag

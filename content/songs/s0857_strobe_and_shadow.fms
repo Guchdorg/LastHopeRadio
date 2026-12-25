@@ -1,44 +1,55 @@
-# strobe and shadow: batch X
+# face the front: 2026-12-25 rewrite
 id: s0857_strobe_and_shadow
-title: Strobe and Shadow
+title: Face the Front
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
-mood: upbeat, tense
-energy: 4
+mood: tense, defiant
+energy: 5
 tod: night
-weather: clear
+weather: any
 season: any
 phase: any
 themes: night, freedom
 vocal: group
-bpm: 130
-style: robotic synth new wave, sequenced synthesizers, drum machine, playful vocoder-like group vocals, robotic synth new wave, sequenced synthesizers, drum machine, playful vocoder-like group vocals, early 1980s
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:57
 source: library
+bpm: 126
+style: militant 1983 electro dance, minor key, pounding drum machine, marching sequenced bass, vocoder drill commands, sampled whistle and metal, flat barked male voices
 seed: 82281
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:32
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Strobe light flickers, shadows flip
-lyrics: Hands go up and hips go dip
-lyrics: Synth pulse in the floor
-lyrics: I can't take any more
+[section verse]
+bars: 12
+lyrics: Three hundred people in matching black
+lyrics: Three hundred wrists with a stamp on the back
+lyrics: The man in the booth has a voice like a saw
+lyrics: He says to go left and it's practically law
+lyrics: I bend when they bend and I clap when they clap
+lyrics: It's the office again, with a drum and a clap
 [section chorus]
 bars: 8
-lyrics: Strobe and shadow, flash and gone
-lyrics: Strobe and shadow, dance till dawn
-lyrics: Frozen in a cone of light
-lyrics: Strobe and shadow, midnight
-[section verse2 < verse]
-lyrics: Mirror ball on the ceiling spins
-lyrics: The night is young, the fun begins
-lyrics: Robot moves and laser lights
-lyrics: Dancing through the neon nights
+lyrics: Face the front, face the front
+lyrics: Do what the others do, want what they want
+lyrics: Arms in the air when the red light is on
+lyrics: Face the front till the feeling is gone
+[section verse2]
+bars: 12
+lyrics: Then somewhere past one I got caught in my heel
+lyrics: I spun the wrong way and I saw something real
+lyrics: A woman was facing me, out of the line
+lyrics: Her arms by her sides, and her eyes into mine
+lyrics: She didn't touch me, she didn't need to
+lyrics: She mouthed, "Are you sure that you want what they do?"
 [section solo]
-bars: 48
+bars: 8
+[section bridge]
+bars: 8
+lyrics: The voice from the booth called us out by our shirt
+lyrics: Three hundred turned round and their faces were hurt
+lyrics: She took off for the exit, she held the door wide
+lyrics: I looked at the dark, and I stepped back inside
 [section outro]
-bars: 4
+bars: 8

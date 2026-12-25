@@ -1,49 +1,57 @@
-# calculator romance: batch B13
+# forty-one miles: 2026-12-25 rewrite
 id: s1634_calculator_romance
-title: Calculator Romance
+title: Forty-One Miles
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
-mood: upbeat, wry
+mood: tense, melancholy
 energy: 4
-tod: day
+tod: night
 weather: any
-season: spring
+season: any
 phase: any
-themes: love, humor
+themes: love, road, night
 vocal: group
 source: library
-bpm: 130
-style: early 1980s robotic synth new wave, sequenced synthesizers, drum machine, playful vocoder-like group vocals, quirky and mechanical, bouncy
+bpm: 122
+style: paranoid 1983 electro new wave, minor key, motoric drum machine, relentless sequenced bass, lonely synth lead, vocoder mileage chant, low flat male lead
 seed: 41634
-form: intro verse chorus verse2 chorus solo verse3 chorus chorus outro
-# est 2:49
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:45
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Seven plus eight is fifteen
-lyrics: That is how I feel
-lyrics: You are my decimal point
-lyrics: In the plus and minus reel
+[section verse]
+bars: 16
+lyrics: You said it was cards with the Saturday pack
+lyrics: It's three miles to Joanie's, it's six there and back
+lyrics: I went to the driveway at quarter past two
+lyrics: I read the odometer after you're through
+lyrics: I've got a green notebook, I keep it by date
+lyrics: The gallons, the mileage, the minutes you're late
+lyrics: I never have followed, I never would pry
+lyrics: I only subtract, and the numbers don't lie
 [section chorus]
 bars: 8
-lyrics: Calculator romance
-lyrics: Push the button, take a chance
-lyrics: Calculator romance
-lyrics: Count me in for the dance
-[section verse2 < verse]
-lyrics: Divide the night by two of us
-lyrics: Multiply the stars
-lyrics: Square root of your sweetness
-lyrics: Beats the beeps on Mars
+lyrics: Forty-one miles, forty-one miles
+lyrics: Who do you see in your earrings and smiles
+lyrics: Out on the map I draw circles in red
+lyrics: Forty-one miles and you come to my bed
+[section verse2]
+bars: 12
+lyrics: There's Delaware, Newark, there's Lancaster too
+lyrics: I've driven to each one, I looked there for you
+lyrics: I sat by the water, I sat by the bar
+lyrics: I asked a man softly if he'd seen your car
+lyrics: I come home at sunrise, my shoes full of sand
+lyrics: You're making the coffee, you reach for my hand
 [section solo]
-bars: 28
-[section verse3 < verse]
-lyrics: Clear the screen and start again
-lyrics: Every day brand new
-lyrics: Press the equals button
-lyrics: And it comes out me and you
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Last night you came in and you threw me the keys
+lyrics: You said, "Read it later, but look at me, please.
+lyrics: I drive twenty miles and I turn it around.
+lyrics: I just can't sit here being added and found."
 [section outro]
-bars: 4
+bars: 8

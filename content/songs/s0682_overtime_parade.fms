@@ -1,68 +1,57 @@
-# overtime parade: batch T
+# property values: 2026-12-25 rewrite
 id: s0682_overtime_parade
-title: Overtime Parade
+title: Property Values
 artist: a126_the_parallel_aunts
 year: 1982
 genre: new_wave
-mood: upbeat, wry
-energy: 5
-tod: day
+mood: tense, wry
+energy: 4
+tod: day, evening
 weather: any
 season: any
 phase: any
-themes: work, humor
+themes: home, small_town, love
 vocal: group
-bpm: 152
-seed: 70028
 source: library
-style: quirky new wave, jerky guitar, wobbly keyboards, tight drums, nasal male group vocals, 1982 production, bouncy and silly
-form: intro verse chorus verse2 chorus verse3 bridge verse4 chorus chorus outro
-# est 3:09
+bpm: 112
+style: angular 1982 art pop, minor key, pumping synth bass, sampled metal percussion, chiming guitar, sardonic male lead, stern male chorus
+seed: 70028
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:00
 
 [section intro]
 bars: 8
-
 [section verse]
-bars: 8
-lyrics: Whistle in the morning and a boss in a tie
-lyrics: Eight hours stretching to a quarter past nine
-lyrics: Everybody's marching in a wobbly line
-lyrics: He says keep it moving and we're doing fine
-
+bars: 12
+lyrics: We told the neighbors we were through
+lyrics: They came that night, a dozen or two
+lyrics: A house with a quarrel is hard to sell
+lyrics: A house with a lawyer brings down ours as well
+lyrics: So kindly be married till spring, if you can
+lyrics: And kiss on the porch, like a woman and man
 [section chorus]
-bars: 16
-lyrics: Overtime parade, overtime parade
-lyrics: Left foot, right foot, gotta get paid
-lyrics: Overtime parade, we are the band
-lyrics: Time and a half and we can't disband
-
+bars: 8
+lyrics: Think of the price
+lyrics: Hold her and smile
+lyrics: Think of the price
+lyrics: Stay for a while
 [section verse2]
+bars: 16
+lyrics: At six she comes out in her apron and curls
+lyrics: I swing her around till the whole sidewalk whirls
+lyrics: She whispers, "Your breath is a terrible thing,"
+lyrics: I murmur, "I'm burning your mother's gold ring"
+lyrics: The Hendersons clap from behind their hedge
+lyrics: The widow takes notes from her window ledge
+lyrics: We've had more romance since we started to fake
+lyrics: Than twelve years of meaning it, for heaven's sake
+[section solo]
 bars: 8
-lyrics: Lunchbox trumpets and a gloves-on drum
-lyrics: Shirley from the payroll is popping her gum
-lyrics: Boss yells "Quit it!" but his shoes won't quit
-lyrics: His tie's a-flapping and he's leading it
-
-[section verse3]
-bars: 8
-lyrics: Out through the gate and we're down Route Nine
-lyrics: Past the laundromat and the welfare line
-lyrics: There goes a mailman, a bride and a groom
-lyrics: Grandma's coming with her own vacuum
-
 [section bridge]
 bars: 8
-lyrics: Left, right, it's Sunday now
-lyrics: Left, right, the boss says "Ow!"
-lyrics: Left, right, the boss is pale
-lyrics: Left, right, he owes double scale
-
-[section verse4]
-bars: 8
-lyrics: He dropped to his knees outside city hall
-lyrics: Crying, "Stop, I'm broke, I can't pay you all!"
-lyrics: Couldn't stop marching if we wanted to
-lyrics: So we gave him a lunchbox. He's marching too
-
+lyrics: The sign went up, and it sold in a day
+lyrics: She's got her boxes, she's moving away
+lyrics: One last performance, they're watching the door
+lyrics: I kissed her, and neither was acting. What for?
 [section outro]
 bars: 8

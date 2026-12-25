@@ -1,50 +1,53 @@
-# twenty-four hour diner clock: batch AB
+# before and after: 2026-12-25 rewrite
 id: s1018_twenty_four_hour_diner_clock
-title: Twenty-Four Hour Diner Clock
+title: Before and After
 artist: a201_plastic_meridian
 year: 1983
 genre: new_wave
-mood: wry, tense
+mood: tense, melancholy
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, humor
+themes: love, work, night
 vocal: group
-bpm: 138
-style: new wave pop, angular guitar, buzzing synth, electronic drums, nasal male vocal, jittery energy, new wave pop, angular guitar, buzzing synth, electronic drums, nasal male vocal, jittery energy, 1980s
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:46
 source: library
+bpm: 108
+style: dark 1983 post-punk, minor key, buzzing sequenced synth bass, electronic drums, wiry guitar, biting nasal male lead, deadpan male chorus
 seed: 82442
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:40
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Tick, tick, the clock won't stop
-lyrics: Order up, we never close
-lyrics: Coffee, coffee, one more cup
-lyrics: Eyes are open, nobody knows
+[section verse]
+bars: 12
+lyrics: I write the ads on the seventh floor
+lyrics: I find a thing you weren't ashamed of before
+lyrics: I tried one at home, it was only a joke
+lyrics: I looked at her neck for a while when I spoke
+lyrics: "Have you thought about that?" is all that I said
+lyrics: She sat with her hand there, on the edge of the bed
 [section chorus]
 bars: 8
-lyrics: Twenty-four hour diner clock
-lyrics: Tick-tock, tick-tock
-lyrics: Twenty-four hour diner clock
-lyrics: Keeps on talking
-[section verse2 < verse]
-lyrics: Booth by the window, hold the sugar
-lyrics: Everyone is wide awake
-lyrics: The cook is humming something new
-lyrics: There's no time to take
-[section solo]
-bars: 40
+lyrics: Before and after, before and after
+lyrics: Lose the old you and the lines from your laughter
+lyrics: Six easy payments, a brand new design
+lyrics: Who is the after and is she still mine
+[section verse2]
+bars: 12
+lyrics: She sent for the cream and she sent for the wrap
+lyrics: She sent for the course with the workout map
+lyrics: By August her cheekbones came up through her face
+lyrics: By fall she had shoulders that asked for some space
+lyrics: The men in my office forgot how to speak
+lyrics: She didn't come home till the end of the week
 [section bridge]
 bars: 8
-lyrics: Eggs and eggs and eggs again
-lyrics: Eyes are wide, we're very wide
-lyrics: Sunrise on the parking lot
-lyrics: Nobody's tired inside
+lyrics: She stood at the door in a new tailored gray
+lyrics: With two matching bags and not much to say
+lyrics: She said, "You were right, there was something to fix."
+lyrics: She looked at me long. She was gone before six.
 [section outro]
-bars: 4
+bars: 8

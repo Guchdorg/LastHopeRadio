@@ -1,47 +1,57 @@
-# boiler pressure: batch Q
+# the salad bowl: 2026-12-25 rewrite
 id: s0562_boiler_pressure
-title: Boiler Pressure
+title: The Salad Bowl
 artist: a126_the_parallel_aunts
 year: 1982
 genre: new_wave
-mood: wry, tense
-energy: 4
-tod: day
-weather: cold
+mood: tense, wry
+energy: 3
+tod: night
+weather: any
 season: winter
 phase: any
-themes: work, humor, small_town
+themes: love, friends, night
 vocal: group
-bpm: 138
-seed: 43951
 source: library
-style: quirky new wave, jerky guitar, wobbly keyboards, tight drums, nasal male group vocals, nervous energy, early 80s production
+bpm: 104
+style: slinking 1982 art pop, minor key, sequenced synth bass, brushed drum machine, chorused guitar, woozy electric organ, low dry male voice, male murmured harmonies
+seed: 43951
 form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:00
+# est 3:05
 
 [section intro]
 bars: 8
 [section verse]
 bars: 16
-lyrics: Needle on the gauge is creeping past the red
-lyrics: Janitor is whistling and the radiators knock
-lyrics: Teacher's got her coat on in the back of class
-lyrics: Third-grade science project, it's a ticking clock
+lyrics: The Kowalskis have a finished den
+lyrics: Six married couples, a quarter to ten
+lyrics: My wife said, "Ray, we never go out,"
+lyrics: So now I'm finding what that's about
+lyrics: Gary hangs up his corduroy
+lyrics: Gary has teeth and a voice like a boy
+lyrics: She laughs at a thing that he says about tile
+lyrics: I have not heard that laugh in a while
 [section chorus]
-bars: 16
-lyrics: Boiler pressure, boiler pressure
-lyrics: Hear it hiss, it's rising fast
-lyrics: Boiler pressure, boiler pressure
-lyrics: Everybody's looking past
+bars: 8
+lyrics: Drop your keys in the salad bowl
+lyrics: Smile like a man who is in control
+lyrics: Somebody's going home with somebody's wife
+lyrics: It's only a game and it's only your life
 [section verse2]
 bars: 16
-lyrics: Basement full of pipes and a man with a wrench
-lyrics: Down there since dawn, he's talking to the steam
-lyrics: School is going cold and then it's burning like a trench
-lyrics: All the kids are cheering, it's a kind of a dream
+lyrics: Joan picks a ring with a rabbit's foot
+lyrics: Linda picks Ed, and his shoes stay put
+lyrics: I watch my own wife close her eyes
+lyrics: Stirring the bowl and taking her time
+lyrics: She knows my keys, she bought me the chain
+lyrics: She touches them once, and she lets them remain
+lyrics: She comes up with Gary's, she holds them high
+lyrics: She doesn't look over to say goodbye
 [section bridge]
 bars: 8
-lyrics: Tick, tick, tick, the dial is up
-lyrics: Tick, tick, tick, give it a cup
+lyrics: Midnight, the Kowalskis have gone up to bed
+lyrics: There's one set left, and it's mine, like I said
+lyrics: I rinse out the bowl and I dry it with care
+lyrics: I drive to our house and there's nobody there
 [section outro]
 bars: 8
