@@ -77,6 +77,11 @@ function C.easeBoredom()
     return sv().EaseBoredom ~= false
 end
 
+-- AlwaysOnRadio: the on-screen player may play the station without any radio (default off)
+function C.alwaysOn()
+    return sv().AlwaysOnRadio == true
+end
+
 -- SubtitleColor enum (1 White, 2 Amber) -> r,g,b 0..255 (AddDeviceText uses the int overload; SayRadio wants /255)
 function C.subtitleColor()
     local v = tonumber(sv().SubtitleColor) or 1

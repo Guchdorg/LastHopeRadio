@@ -50,3 +50,8 @@ option LastHopeRadio.TrueMusicVolume
     type = integer, min = 10, max = 100, default = 40, page = LastHopeRadio,
     translation = LastHopeRadio_TrueMusicVolume,
 }
+option LastHopeRadio.AlwaysOnRadio
+{
+    type = boolean, default = false, page = LastHopeRadio,
+    translation = LastHopeRadio_AlwaysOnRadio,
+}
