@@ -250,7 +250,7 @@ def load_songs(ids):
             "id": sid, "path": p, "title": head.get("title", sid), "genre": head.get("genre", "?"),
             "artist": artists.get(head.get("artist"), head.get("artist", "")), "caption": caption, "lyrics": lyrics,
             "bpm": round(bpm), "secs": float(max(10, round(secs))), "seed": seed, "meter": head.get("meter", "4"),
-            "key": key_for(sid, head.get("mood", ""))})
+            "key": head.get("key") or key_for(sid, head.get("mood", ""))})
     # one of each genre in turn, so the first hour already covers the whole station
     out = []
     while any(by_genre.values()):
