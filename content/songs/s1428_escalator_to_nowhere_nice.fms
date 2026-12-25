@@ -1,50 +1,59 @@
-# escalator to nowhere nice: batch B08
+# who is ilse: 2026-12-25 rewrite
 id: s1428_escalator_to_nowhere_nice
-title: Escalator to Nowhere Nice
+title: Who Is Ilse
 artist: a200_marta_lindqvist
 year: 1983
 genre: new_wave
-mood: wry, tense
+mood: tense, melancholy
 energy: 4
-tod: day
+tod: night
 weather: any
 season: any
 phase: any
-themes: small_town, humor, night
+themes: love, night, home
 vocal: f
 source: library
-bpm: 128
-style: quirky synth new wave, staccato keyboard, bouncy bass, brisk drums, cool female vocal, early 1980s, angular and jittery
+bpm: 96
+style: nocturnal 1983 art-pop new wave, minor key, pulsing elastic synth bass, sampled breath and glass percussion, staccato strings, whispering then wild female vocal, feverish and jealous
 seed: 2148
 form: intro verse chorus verse2 chorus solo bridge chorus outro
 # est 3:00
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
-bars: 8
-lyrics: Mall at two in the afternoon
-lyrics: Mannequins in a row
-lyrics: Riding up and riding down
-lyrics: Nowhere left to go
+bars: 16
+lyrics: Three in the morning, he turns on his side
+lyrics: He murmurs a name that I never have heard
+lyrics: I lie very still with my eyes open wide
+lyrics: And wait like a cat for the following word
+lyrics: He's a dentist, he's careful, he buttons his cuffs
+lyrics: He reads me the paper, he's home every night
+lyrics: He's never been sly and he's never been rough
+lyrics: He says, "Ilse, don't go," and he holds the sheet tight
 [section chorus]
 bars: 8
-lyrics: Escalator to nowhere nice
-lyrics: Up and down again
-lyrics: Escalator to nowhere nice
-lyrics: Never reach the end
-[section verse2 < verse]
-lyrics: Fountain full of pennies
-lyrics: Wishes in the drain
-lyrics: Muzak plays a sad tune
-lyrics: Over and over again
+lyrics: Who is Ilse?
+lyrics: What does she do?
+lyrics: Does she laugh in your ear?
+lyrics: Does she wait up for you?
+lyrics: Who is Ilse?
+lyrics: Where does she stay?
+lyrics: You wake and you kiss me
+lyrics: And she goes away
+[section verse2]
+bars: 8
+lyrics: I studied the women who work on his floor
+lyrics: He looked at them all like a man who does not
+lyrics: There's no Ilse in town, there's no Ilse next door
+lyrics: She lives in the one place where she can't be caught
 [section solo]
-bars: 32
+bars: 8
 [section bridge]
 bars: 8
-lyrics: The elevator's broken again
-lyrics: Stairs are blocked with tape
-lyrics: I'll keep on riding upward
-lyrics: There's no other way to escape
+lyrics: So last night I leaned to him, close in the dark
+lyrics: I put on an accent, I said, "I am here"
+lyrics: He held me so hard and he lit like a spark
+lyrics: And I've answered to Ilse since the first of the year
 [section outro]
-bars: 8
+bars: 4

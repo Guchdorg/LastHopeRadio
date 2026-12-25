@@ -309,8 +309,9 @@ I waited at one like it for forty minutes once. Worth it.
 
 @intro_s0107_w1_01
 #: category=intro for_song=s0107_paper_cut_summer
-Mara Vesper, Paper Cut Summer.
-Small cuts sting more than they should. So do summers, apparently.
+Mara Vesper, Send It Back.
+A man keeps sending her presents, and she keeps refusing.
+I once returned a sweater. It took me a month.
 
 @intro_s0108_w1_01
 #: category=intro for_song=s0108_the_long_way_to_sleep tod=night

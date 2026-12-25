@@ -1322,8 +1322,8 @@ The name made me buy the record. Weird, so good.
 
 @intro_s0563_02
 #: category=intro for_song=s0563_frost_on_the_window
-Ferns of ice on the glass, and a heart drawn with a thumb.
-Mara Vesper, nineteen eighty-four, Frost on the Window.
+Mara Vesper, nineteen eighty-four, Quiet Costs Extra.
+Read before you sign. She certainly does.
 The coolest name I've ever read aloud. I practice it.
 
 @intro_s0564_02
@@ -1504,8 +1504,8 @@ Great name, weird, and so good.
 
 @intro_s0593_02
 #: category=intro for_song=s0593_sodium_streetlight_sunburn
-An orange lamp on the pavement and cicadas playing on the sidewalk stage.
-Mara Vesper, nineteen eighty-four, Sodium Streetlight Sunburn.
+The man from the bank has one more question.
+Mara Vesper, nineteen eighty-four, The Needle Stays Flat.
 Try saying her name out loud. Mara Vesper. I practice.
 
 @intro_s0594_02
@@ -1786,9 +1786,9 @@ Send away for sunshine. I'd stamp that envelope.
 
 @intro_s0640_02
 #: category=intro for_song=s0640_wallflower_under_the_mirrorball
-Streamers in the rafters, a tray of paper cups, and somebody walking over.
-Mara Vesper, nineteen eighty-four, Wallflower Under the Mirrorball.
-That's all she wrote. That's all it takes.
+He's lost a warehouse just to get her to look at him.
+I only ever lost a library card.
+No More Bets. That's Mara Vesper.
 
 @intro_s0641_02
 #: category=intro for_song=s0641_greenhouse_transmission
@@ -2026,9 +2026,9 @@ My dad left the room for this band. His loss.
 
 @intro_s0680_02
 #: category=intro for_song=s0680_radiator_static
-Fourth floor walk-up, January wind, pipes knocking like a drum.
-Mara Vesper, nineteen eighty-four, Radiator Static.
-Try saying her name. It's my favorite thing to read aloud.
+Some necklaces have to be home by one o'clock.
+So do some people.
+Mara Vesper, with On Loan.
 
 @intro_s0681_02
 #: category=intro for_song=s0681_concrete_aquarium

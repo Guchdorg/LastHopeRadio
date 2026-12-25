@@ -1,48 +1,58 @@
-# telex from nowhere: batch B16
+# gentlemen, stand up: 2026-12-25 rewrite
 id: s1758_telex_from_nowhere
-title: Telex From Nowhere
+title: Gentlemen, Stand Up
 artist: a125_vera_lux
 year: 1983
 genre: new_wave
-mood: tense, wry
+mood: tense, defiant
 energy: 4
-tod: night
+tod: day
 weather: any
-season: winter
+season: any
 phase: any
-themes: night, loss, road
+themes: work, loss, freedom
 vocal: f
 source: library
-bpm: 116
-style: stylish new wave, early 1980s, pulsing synthesizer, drum machine, staccato guitar, cool female vocal
+bpm: 126
+style: biting 1983 synth new wave, minor key, stabbing sequencer bass, martial drum machine, sampled metal hits, brassy synth, cool commanding female vocal, mocking and severe
 seed: 44913
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:46
+# est 2:32
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Machine is clicking in the dark
-lyrics: Paper curling off the spool
-lyrics: Message says no sender known
-lyrics: I read it twice, I feel the cool
+[section verse]
+bars: 16
+lyrics: He left me the house and he left me the dog
+lyrics: A painting the experts now tell me is fake
+lyrics: He left me just over one half of the stock
+lyrics: And you left me a card and a coffee cake
+lyrics: You patted my hand at the funeral home
+lyrics: You said, "Don't you trouble your head about shares
+lyrics: Just sign where we show you and leave it alone"
+lyrics: So I've come in my black to inspect your chairs
 [section chorus]
 bars: 8
-lyrics: Telex from nowhere, telex from nowhere
-lyrics: Tell me who is standing there
-lyrics: Telex from nowhere, telex from nowhere
-lyrics: Static on the wire
-[section verse2 < verse]
-lyrics: Words are cut in capital letters
-lyrics: Stop is used for every pause
-lyrics: Coming home, don't wait, don't call
-lyrics: Stop. No reason. No cause.
+lyrics: Gentlemen, stand up
+lyrics: Leave your pencils where they lie
+lyrics: Gentlemen, stand up
+lyrics: No, there isn't time to cry
+lyrics: You have had a lovely run
+lyrics: Now the little woman's come
+lyrics: Gentlemen, stand up
+[section verse2]
+bars: 8
+lyrics: Mister Gaines, you have called me Elaine
+lyrics: For nineteen years. Mister Lowe, how's your niece?
+lyrics: I have read every ledger you hid on the plane
+lyrics: And I sign my own name now. The name is Denise.
 [section solo]
-bars: 24
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Send me back a single line
-lyrics: Tell me everything is fine
+lyrics: And you ask did I love him? I did. I did.
+lyrics: I was there that last April, I watched from the door
+lyrics: When you folded his hand round a pen on the bed
+lyrics: And he signed for you things he could not read anymore
 [section outro]
-bars: 4
+bars: 8

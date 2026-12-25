@@ -1,49 +1,59 @@
-# sodium streetlight sunburn: batch R
+# the needle stays flat: 2026-12-25 rewrite
 id: s0593_sodium_streetlight_sunburn
-title: Sodium Streetlight Sunburn
+title: The Needle Stays Flat
 artist: a125_vera_lux
 year: 1984
 genre: new_wave
-mood: tender, wry
-energy: 3
-tod: evening, night
-weather: hot
-season: summer
+mood: tense, wry
+energy: 4
+tod: any
+weather: any
+season: any
 phase: any
-themes: night, love, memory
+themes: work, love
 vocal: f
-bpm: 118
-seed: 59549
 source: library
-style: stylish new wave, pulsing synthesizer, drum machine, staccato guitar, cool female vocal, mid 80s, neon glow
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:59
+bpm: 100
+style: tense 1984 minimal synth new wave, minor key, ticking sequencer pulse, stark drum machine, sampled metal clicks, icy synth drone, cool precise female vocal, clinical and sly
+seed: 59549
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:12
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Orange lamp on the pavement and the heat won't break
-lyrics: Your collar's open and your car is warm
-lyrics: I count the moths and the lines that you make
-lyrics: Sun is gone but the burn won't harm
-[section chorus]
+[section verse]
 bars: 16
-lyrics: Sunburn in the streetlight
-lyrics: Sunburn after dark
-lyrics: Sunburn in the streetlight
-lyrics: Lit up like a spark
+lyrics: Strap on my ribs and a cuff on my arm
+lyrics: A man from the bank with a gray little case
+lyrics: He says, "Just relax, we don't mean any harm"
+lyrics: He watches the paper instead of my face
+lyrics: Did you move the money? I tell him no
+lyrics: Two million to Zurich? I tell him no
+lyrics: Did you sign his name for him? Not that I know
+lyrics: And the needle lies there with nothing to show
+[section chorus]
+bars: 8
+lyrics: Ask what you like
+lyrics: The needle stays flat
+lyrics: I don't even blink
+lyrics: What do you make of that
+lyrics: Ask what you like
+lyrics: Go on, I can wait
+lyrics: The needle stays flat
+lyrics: The needle stays straight
 [section verse2]
 bars: 8
-lyrics: Sidewalk is a stage where the cicadas play
-lyrics: Window fan is turning on a quiet block
-lyrics: I remember you saying let's drive away
-lyrics: Time moves slow on the corner clock
+lyrics: Did he talk of his wife? He would talk of his health
+lyrics: Did he leave you a key? I don't know what you mean
+lyrics: Did he buy you those earrings? I bought them myself
+lyrics: Did you drive him that evening? I read a magazine
+[section solo]
+bars: 8
 [section bridge]
-bars: 16
-lyrics: Cool glass on my forehead, cold drink in my hand
-lyrics: Stars are only dim when the city's on
-lyrics: I keep the radio low and I understand
-lyrics: The summer is a song that is nearly gone
+bars: 8
+lyrics: He is winding his wires, he is calling it a day
+lyrics: He says, by the way, as he reaches his hat
+lyrics: "We found him in Lisbon. He married in May."
+lyrics: You should have seen that needle. So much for flat.
 [section outro]
-bars: 4
+bars: 8

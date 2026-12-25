@@ -1,51 +1,53 @@
-# radiator static: batch T
+# on loan: 2026-12-25 rewrite
 id: s0680_radiator_static
-title: Radiator Static
+title: On Loan
 artist: a125_vera_lux
 year: 1984
 genre: new_wave
-mood: wry, tender
+mood: melancholy, wry
 energy: 2
-tod: night
-weather: cold
-season: winter
+tod: evening, night
+weather: any
+season: any
 phase: any
-themes: night, home, memory
+themes: love, work, night
 vocal: f
-bpm: 112
-seed: 70026
 source: library
-style: stylish new wave, pulsing synthesizer, drum machine, staccato guitar, cool female vocal, 1984 production, icy but intimate
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:51
+bpm: 84
+style: glacial 1984 art new wave, minor key, slow sequenced bass pulse, church-like synth pads, sparse echoing drum machine, cool low female vocal, elegant and hollow
+seed: 70026
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:02
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
-bars: 8
-lyrics: Fourth floor walk-up, January wind
-lyrics: Pipes start knocking like a drum begins
-lyrics: Paint on the window is a thin gray lace
-lyrics: The radiator hisses to a stranger's face
+bars: 16
+lyrics: Forty-two stones on a platinum string
+lyrics: A man from the insurers stands by the stair
+lyrics: He's paid by the hour to look after the thing
+lyrics: So he stares at my throat and he doesn't care
+lyrics: You turn me a little to catch the light
+lyrics: You tell all the gentlemen, "Please, have a look"
+lyrics: They study my neck for the rest of the night
+lyrics: And add up a figure they'll put in a book
 [section chorus]
 bars: 8
-lyrics: Radiator static, clanging in the night
-lyrics: Radiator static, keeping me upright
-lyrics: Can't turn it off and I can't turn it down
-lyrics: Radiator static in a sleepless town
+lyrics: I'm on loan, I'm on loan
+lyrics: I go back in the case at one
+lyrics: I'm on loan, I'm on loan
+lyrics: Look all you like till the night is done
 [section verse2]
 bars: 8
-lyrics: Steam on the glass makes a ghost of the street
-lyrics: The bus goes by and I count the seats
-lyrics: Every tenant's cough through the wall is a tune
-lyrics: The superintendent sleeps till noon
-[section solo]
-bars: 16
+lyrics: You bought me the dress and you bought me the shoes
+lyrics: You paid for the teeth in this beautiful smile
+lyrics: You told me which one of your partners to amuse
+lyrics: I hold very still and I shine for a while
 [section bridge]
 bars: 8
-lyrics: Warm, then too warm, then a shiver
-lyrics: Cold, then too cold, then a quiver
-lyrics: Somebody's up there with a wrench in the dark
-lyrics: Giving us heat like a tiny spark
+lyrics: At one the man comes and he opens the chain
+lyrics: He locks up the diamonds, he nods, and he's through
+lyrics: You look at me there with my neck bare and plain
+lyrics: And you haven't the faintest idea what to do
 [section outro]
-bars: 8
+bars: 4

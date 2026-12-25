@@ -1,43 +1,53 @@
-# zipper fashion show: est 3:29
+# pins in my mouth: 2026-12-25 rewrite
 id: s1387_zipper_fashion_show
-title: Zipper Fashion Show
+title: Pins in My Mouth
 artist: a200_marta_lindqvist
 year: 1985
 genre: new_wave
-mood: upbeat, wry
-energy: 5
-tod: day
+mood: melancholy, tense
+energy: 3
+tod: day, evening
 weather: any
 season: any
 phase: any
-themes: humor, friends, small_town
+themes: love, work
 vocal: f
 source: library
-bpm: 142
-style: quirky synth new wave, staccato keyboard, bouncy bass, brisk drums, cool female vocal, quirky synth new wave, staccato keyboard, bouncy bass, brisk drums, cool detached female vocal, mid 1980s
+bpm: 78
+style: haunted 1985 art-pop ballad, minor key, plucked synth strings, slow elastic bass, sampled scissors and sewing machine percussion, intimate theatrical female vocal, aching and sharp
 seed: 82080
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:52
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
-bars: 16
-lyrics: Parade of coats on a narrow stage
-lyrics: Everything zips and it's all the rage
-lyrics: Silver teeth and a plastic tie
-lyrics: Zipper fashion, give it a try
-[section chorus]
-bars: 16
-lyrics: Zip, zip, zipper show
-lyrics: Zip, zip, and away we go
-lyrics: Pull it up and pull it down
-lyrics: The fanciest coats in the whole wide town
-[section verse2 < verse]
-lyrics: Mannequin spins on a rolling chair
-lyrics: Model's wearing a hat of hair
-lyrics: Buttons are boring and snaps are small
-lyrics: Zippers are the answer to it all
-[section solo]
-bars: 28
-[section outro]
 bars: 8
+lyrics: She comes on a Wednesday to stand on my stool
+lyrics: She's thirty, she teaches the cello, she's kind
+lyrics: I kneel with my chalk and I gather the tulle
+lyrics: She says that he's nervous. I tell her that's fine.
+[section chorus]
+bars: 8
+lyrics: I've got pins in my mouth
+lyrics: So I can't say a word
+lyrics: Hold still, pretty bride
+lyrics: Let me finish my work
+lyrics: I've got pins in my mouth
+lyrics: And his name on my tongue
+lyrics: I've got pins in my mouth
+lyrics: Till the sewing is done
+[section verse2]
+bars: 8
+lyrics: He came on a Monday to settle the bill
+lyrics: He stood in his raincoat, he wouldn't sit down
+lyrics: He said, "After June we could meet, if you will"
+lyrics: I should have said never. I said, "Come around."
+[section bridge]
+bars: 8
+lyrics: It's finished, it's perfect, it hangs by the door
+lyrics: The loveliest thing that these fingers have made
+lyrics: And deep in the hem where it brushes the floor
+lyrics: I've sewn a black hair of my own in the braid
+[section outro]
+bars: 4

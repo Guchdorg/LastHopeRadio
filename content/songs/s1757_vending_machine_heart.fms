@@ -1,48 +1,57 @@
-# vending machine heart: batch B16
+# such a lovely couple: 2026-12-25 rewrite
 id: s1757_vending_machine_heart
-title: Vending Machine Heart
+title: Such a Lovely Couple
 artist: a200_marta_lindqvist
 year: 1984
 genre: new_wave
-mood: wry, tense
+mood: tense, wry
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, love, humor
+themes: love, friends, home
 vocal: f
 source: library
-bpm: 132
-style: quirky synth new wave, mid 1980s, staccato keyboard, bouncy bass, brisk drums, cool female vocal
+bpm: 114
+style: sardonic 1984 cabaret new wave, minor key, strutting synth bass, brittle drum machine, clinking glass percussion, staccato strings, arch theatrical female vocal, glittering and vicious
 seed: 60622
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:47
+# est 2:48
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Quarter in the slot and nothing's moving
-lyrics: Hum of the lights at a quarter to three
-lyrics: You press the button, I press the button
-lyrics: Something is stuck and I can't break free
+[section verse]
+bars: 16
+lyrics: We get there at eight with a bottle of red
+lyrics: You take off my coat and you nuzzle my ear
+lyrics: The whole way in the car there was not a word said
+lyrics: We haven't had one that was real since New Year
+lyrics: You tell them the story of how we first met
+lyrics: I come in on cue with the part about rain
+lyrics: We're so good at the ending, they haven't guessed yet
+lyrics: And the hostess is begging to hear it again
 [section chorus]
 bars: 8
-lyrics: Vending machine heart, no change
-lyrics: Vending machine heart, rearrange
-lyrics: Insert, select, then I wait
-lyrics: Vending machine heart, too late
-[section verse2 < verse]
-lyrics: Buzz of the neon, click of the dial
-lyrics: Candy bars in a perfect row
-lyrics: You put your hand in, I pull it back
-lyrics: Never know what I'll get, I know
+lyrics: Such a lovely couple
+lyrics: Look how she holds his arm
+lyrics: Smile, darling, smile, they're looking
+lyrics: Squeeze my hand until it's numb
+lyrics: Such a lovely couple
+lyrics: Till it's time to drive home
+[section verse2]
+bars: 8
+lyrics: The wives want to know how I hang on to my man
+lyrics: The husbands keep asking you, what is the trick
+lyrics: You put your hand low on my back, where you can
+lyrics: And I lean into it, and I wish it would stick
 [section solo]
-bars: 36
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Press for love, press for more
-lyrics: Press the button, hit the floor
+lyrics: Last week in their hall, when they'd all gone inside
+lyrics: You kissed me, and there wasn't a soul there to see
+lyrics: I waited for you to remember and hide
+lyrics: You never did. Now what do you want from me?
 [section outro]
-bars: 4
+bars: 8

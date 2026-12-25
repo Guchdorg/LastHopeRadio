@@ -1,48 +1,58 @@
-# vending machine valentine: batch B06
+# clean your plate: 2026-12-25 rewrite
 id: s1345_vending_machine_valentine
-title: Vending Machine Valentine
+title: Clean Your Plate
 artist: a200_marta_lindqvist
 year: 1984
 genre: new_wave
-mood: upbeat, wry
+mood: tense, wry
 energy: 4
-tod: day
-weather: clear
-season: winter
+tod: evening, night
+weather: any
+season: any
 phase: any
-themes: humor, love, small_town
+themes: home, love
 vocal: f
 source: library
-bpm: 132
-style: quirky synth new wave, staccato keyboard, bouncy bass, brisk drums, cool deadpan female vocal, mid 1980s, jerky and bright
+bpm: 104
+style: menacing 1984 theatrical new wave, minor key, stalking synth bass, clanking pot-lid percussion, staccato synth strings, dramatic female vocal, sweet verses, hard chanted chorus
 seed: 42952
-form: intro verse chorus solo verse2 chorus solo bridge chorus chorus outro
-# est 2:55
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:46
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Quarter in the slot and the candy drops
-lyrics: Heart-shaped box and a bag of pops
-lyrics: I bought you a valentine from a machine
-lyrics: It's the best thing that I've ever seen
+bars: 16
+lyrics: You're late from the office, you're awfully sorry
+lyrics: You couldn't eat one single thing, you say
+lyrics: I've kept it all warm while you worked, so don't worry
+lyrics: Just loosen your belt and we'll do it my way
+lyrics: There's onion soup and a leg of lamb
+lyrics: With slivers of garlic pushed under the skin
+lyrics: New little potatoes, a jar of mint jam
+lyrics: And a chair I pulled out. Let me tuck you in.
 [section chorus]
 bars: 8
-lyrics: Vending machine valentine
-lyrics: Press the button, you are mine
-lyrics: Vending machine valentine
-lyrics: Exact change, and you're fine
+lyrics: Clean your plate
+lyrics: Don't tell me you ate
+lyrics: Clean your plate
+lyrics: I can see that you're late
+lyrics: One bite for me and one for shame
+lyrics: One for her, what's her name
+lyrics: Clean your plate
+[section verse2]
+bars: 8
+lyrics: She made you spaghetti, I haven't a doubt
+lyrics: There's a spot of her sauce on your collar still wet
+lyrics: I won't throw a dish and I won't start to shout
+lyrics: I'll just pour you the gravy. We're not finished yet.
 [section solo]
-bars: 16
-[section verse2 < verse]
-lyrics: Row B four, a chocolate heart
-lyrics: Row C seven, a paper dart
-lyrics: The coil goes round and the treat comes down
-lyrics: You're the only one in this town
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Beep, beep, boop, beep
-lyrics: Love is cheap, cheap, cheap
+lyrics: Here comes the pie and you're white as the cloth
+lyrics: You put down your fork, you've got something to say
+lyrics: Not with your mouth full. Not while it's hot.
+lyrics: There's breakfast at seven. You're going to stay.
 [section outro]
 bars: 4

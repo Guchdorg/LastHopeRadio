@@ -1858,21 +1858,25 @@
   "fix": "Reveal the errand, for example whose door the tape is meant for."
  },
  "s0107_paper_cut_summer": {
-  "total": 3.6,
+  "total": 4.2,
+  "best": "Damn you, send something that I can not wear",
+  "worst": "Now you keep asking at any price",
+  "note": "Returned gifts give a clear, poised refusal that the bridge turns into longing with real wit.",
+  "fix": "Tighten 'Now you keep asking at any price' so it sings and reads naturally.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.5,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "the magazines are curling",
-  "worst": "who says the shore is thin",
-  "note": "Sharp heat-wave images and a wry title suit Vesper, though the paper cut is never shown and some rhymes are filler.",
-  "fix": "Make the postcard give her the actual paper cut, joining title, friend and vow."
+  "ratings": [
+   4.3,
+   4.1
+  ]
  },
  "s0108_the_long_way_to_sleep": {
   "total": 4.3,
@@ -9387,21 +9391,25 @@
   "fix": "Let the boiler do something by the last chorus and cut the trench simile."
  },
  "s0563_frost_on_the_window": {
-  "total": 3.3,
+  "total": 4.45,
+  "best": "You sent me a lawyer. You could have called.",
+  "worst": "I taught you that pause and that catch, as discussed",
+  "note": "Hush money negotiated page by page, then a bridge that shows the price is really for the insult.",
+  "fix": "Cut 'as discussed', which is there for the rhyme, and end that line on what she coached him to do.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 5.0,
+   "genre": 4.5,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Wrote it twice and tore it up and wrote it all once more",
-  "worst": "Cold outside, but here I glow",
-  "note": "Good private detail in the second verse, but it is more wistful soft pop than cool, odd-angled new wave.",
-  "fix": "Make the chorus chillier, with the name melting before the person arrives."
+  "ratings": [
+   4.4,
+   4.5
+  ]
  },
  "s0564_snowplow_parade": {
   "total": 3.0,
@@ -9843,21 +9851,25 @@
   "fix": "Make the static do something strange, such as the speaker talking back to the couple."
  },
  "s0593_sodium_streetlight_sunburn": {
-  "total": 3.2,
+  "total": 4.15,
+  "best": "You should have seen that needle. So much for flat.",
+  "worst": "What do you make of that",
+  "note": "A polygraph interrogation with a lovely late betrayal that breaks her composure, though the chorus spends two lines saying the same thing.",
+  "fix": "Trade 'The needle stays straight' for a line that hints at what she is protecting.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.5,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.5,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "I count the moths and the lines that you make",
-  "worst": "Sun is gone but the burn won't harm",
-  "note": "A clever title conceit that the verses treat as a soft summer memory instead of something cool and strange.",
-  "fix": "Push the artificial light: orange skin, humming lamps, a tan that will not wash off."
+  "ratings": [
+   4.3,
+   4.0
+  ]
  },
  "s0594_mile_marker_fifty_five": {
   "total": 3.75,
@@ -10533,21 +10545,25 @@
   ]
  },
  "s0640_wallflower_under_the_mirrorball": {
-  "total": 3.3,
+  "total": 4.1,
+  "best": "And God, I spun it. I enjoyed the doubt.",
+  "worst": "I'm not something you win",
+  "note": "The croupier who enjoys spinning a man's marriage is a cold, sharp turn, while the chorus states a plainer refusal than the verses earn.",
+  "fix": "Replace 'I'm not something you win / I don't come with the bet' with a croupier's line that keeps her complicity in it.",
   "scores": {
-   "title": 4,
-   "genre": 2,
-   "era": 4,
-   "artist": 3,
-   "idea": 4,
-   "detail": 3,
-   "craft": 3,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "I say I can't dance, you say neither can I",
-  "worst": "Lessons that we never learn",
-  "note": "A clear little dance-floor story with a good chorus, told too warmly and plainly to have new wave's cool angle.",
-  "fix": "Let the singer watch herself from a distance with some irony, and replace the empty bridge with what the approaching stranger actually looks like."
+  "ratings": [
+   4.2,
+   4.0
+  ]
  },
  "s0641_greenhouse_transmission": {
   "total": 3.6,
@@ -11160,21 +11176,25 @@
   "fix": "Let a verse show the singer's feelings being punched in and out like the card."
  },
  "s0680_radiator_static": {
-  "total": 3.7,
+  "total": 4.15,
+  "best": "And you haven't the faintest idea what to do",
+  "worst": "So he stares at my throat and he doesn't care",
+  "note": "A woman displayed like borrowed diamonds, turned neatly when the stones are gone and the man has nothing to say to her.",
+  "fix": "Make the chorus's second line carry more than 'till the night is done', perhaps naming who she goes back to.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 4,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Every tenant's cough through the wall is a tune",
-  "worst": "The superintendent sleeps till noon",
-  "note": "A real apartment observed with a cool eye and a good title image, though it stays warmer and more literal than icy new wave.",
-  "fix": "Sharpen the irony by having the noise be the only company she cannot switch off."
+  "ratings": [
+   4.2,
+   4.1
+  ]
  },
  "s0681_concrete_aquarium": {
   "total": 4.6,
@@ -16265,21 +16285,25 @@
   ]
  },
  "s0977_lamplight_and_distance": {
-  "total": 3.2,
+  "total": 4.35,
+  "best": "And I'd rather have found any woman in there",
+  "worst": "And that little black one, I beg your pardon,",
+  "note": "A Bluebeard reversal in which the forbidden room holds the husband's private grief, which is a first-rate turn.",
+  "fix": "Replace the 'I beg your pardon' filler with a line that shows him hesitating over the small black key.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 5.0,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Telegraph hum on the cold night line",
-  "worst": "Counting the miles in a staccato resistance",
-  "note": "Cool machine-and-mail imagery suits her, but it is earnest longing more than odd angle and the chorus has a meaningless rhyme.",
-  "fix": "Cut 'staccato resistance' and add an ironic twist, such as the postcard arriving from next door."
+  "ratings": [
+   4.3,
+   4.4
+  ]
  },
  "s0978_wishing_well_waiting": {
   "total": 3.1,
@@ -22470,21 +22494,25 @@
   "fix": "Give one verse to a named picker and a mishap in the curing barn."
  },
  "s1345_vending_machine_valentine": {
-  "total": 4.3,
+  "total": 4.25,
+  "best": "Not with your mouth full. Not while it's hot.",
+  "worst": "She made you spaghetti, I haven't a doubt",
+  "note": "Dinner used as punishment is vivid and menacing, with a chant that lands, though verse 2 mostly repeats the accusation.",
+  "fix": "Replace the spaghetti guess with a detail that proves where he has been.",
   "scores": {
-   "title": 5,
-   "genre": 5,
-   "era": 4,
-   "artist": 5,
-   "idea": 3,
-   "detail": 4,
-   "craft": 4,
-   "hook": 4
+   "title": 4.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 5.0,
+   "idea": 4.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Exact change, and you're fine",
-  "worst": "It's the best thing that I've ever seen",
-  "note": "A crisp, deadpan machine-romance with a clipped hook that is exactly this artist's odd angle.",
-  "fix": "Cut the flat 'best thing that I've ever seen' for another cold detail such as a coin returned."
+  "ratings": [
+   4.3,
+   4.2
+  ]
  },
  "s1346_pocket_full_of_dimes": {
   "total": 3.5,
@@ -23178,21 +23206,25 @@
   ]
  },
  "s1387_zipper_fashion_show": {
-  "total": 3.8,
+  "total": 4.35,
+  "best": "I should have said never. I said, \"Come around.\"",
+  "worst": "I've sewn a black hair of my own in the braid",
+  "note": "A dressmaker with the groom's name behind a mouthful of pins is a title, image and secret in one.",
+  "fix": "Simplify the last bridge line so the hair goes into the hem without the confusing 'braid'.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 4.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.5,
+   "hook": 4.0
   },
-  "best": "Mannequin spins on a rolling chair",
-  "worst": "The fanciest coats in the whole wide town",
-  "note": "A daft, clipped new wave chant that is memorable but more children's song than cool irony.",
-  "fix": "Add a deadpan twist, such as the model zipped shut and unable to leave, and lose 'whole wide town'."
+  "ratings": [
+   4.3,
+   4.4
+  ]
  },
  "s1388_sweet_potato_pie_philosophy": {
   "total": 2.7,
@@ -23885,38 +23917,46 @@
   "fix": "Let something happen on this morning, such as the woodpile running low, and cut the spring biscuits."
  },
  "s1428_escalator_to_nowhere_nice": {
-  "total": 3.9,
+  "total": 4.2,
+  "best": "And I've answered to Ilse since the first of the year",
+  "worst": "He's never been sly and he's never been rough",
+  "note": "A sleep-talked name becomes a role the wife takes on, a strange and excellent turn.",
+  "fix": "Replace the line about never being sly or rough with one more particular habit of the dentist.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 5.0,
+   "idea": 5.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Mannequins in a row",
-  "worst": "There's no other way to escape",
-  "note": "The dead-mall escalator is a sharp, ironic new wave image with a title that sticks.",
-  "fix": "Tighten the bridge's last line to a cooler, clipped phrase instead of explaining the escape."
+  "ratings": [
+   4.2,
+   4.2
+  ]
  },
  "s1429_polaroid_weather": {
-  "total": 3.4,
+  "total": 4.45,
+  "best": "Now you've got a pension and a reading lamp",
+  "worst": "What became of your hair",
+  "note": "The fairy-tale wolf gone domestic is a sharp, funny, hungry idea that turns properly in the bridge.",
+  "fix": "Swap the hair line in the chorus for something with more bite, tied to teeth or hunting.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 4
+   "title": 5.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 5.0,
+   "idea": 4.5,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.5
   },
-  "best": "Table full of squares",
-  "worst": "Slowly coming into clean",
-  "note": "A bright, catchy conceit that stays too cheerful and tidy to have the odd angle this singer needs.",
-  "fix": "Let one photo develop into something she did not expect to see."
+  "ratings": [
+   4.4,
+   4.5
+  ]
  },
  "s1430_payday_promise": {
   "total": 3.6,
@@ -29356,38 +29396,46 @@
   "fix": "Let the last verse show the grown boy holding the bird after the old man is gone."
  },
  "s1757_vending_machine_heart": {
-  "total": 3.7,
+  "total": 4.15,
+  "best": "You never did. Now what do you want from me?",
+  "worst": "The husbands keep asking you, what is the trick",
+  "note": "The act of a happy marriage cracks when he forgets to stop performing, a subtle turn that deepens the glittering chorus.",
+  "fix": "Give verse 2 one concrete party object so it is as sharp as the opening.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 4
+   "title": 4.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 5.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Insert, select, then I wait",
-  "worst": "Press the button, hit the floor",
-  "note": "A sharp machine conceit with a clipped hook that fits new wave, though the verses muddle who is doing what.",
-  "fix": "Keep the machine logic strict, with coins taken and nothing dropped, through both verses and the bridge."
+  "ratings": [
+   4.2,
+   4.1
+  ]
  },
  "s1758_telex_from_nowhere": {
-  "total": 4.0,
+  "total": 4.2,
+  "best": "And he signed for you things he could not read anymore",
+  "worst": "I have read every ledger you hid on the plane",
+  "note": "A widow walking into the boardroom with names and grievances, and the bridge turns mockery into accusation.",
+  "fix": "Make clear where she read the hidden ledgers, since 'on the plane' muddles who hid what where.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 4,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Stop. No reason. No cause.",
-  "worst": "I read it twice, I feel the cool",
-  "note": "A clever, period-exact mystery message written in its own telegraphic style.",
-  "fix": "Replace 'I feel the cool' with a physical detail and let a last telex reveal or deepen who sent it."
+  "ratings": [
+   4.2,
+   4.2
+  ]
  },
  "s1759_let_the_kettle_sing": {
   "total": 4.35,

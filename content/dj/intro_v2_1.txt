@@ -555,8 +555,9 @@ Bus Stop on Bardstown Road. I snuck into their shows, you know.
 
 @intro_s0107_02
 #: category=intro for_song=s0107_paper_cut_summer
-Magazines curling on the sill, the fan on its last spin. Mara Vesper, eighty-five.
-Paper Cut Summer. Drink some water. It's hot out there.
+Pearls, a fur, the key to a car.
+Mara Vesper says no to all of it, nineteen eighty-five.
+This one's called Send It Back.
 
 @intro_s0108_02
 #: category=intro for_song=s0108_the_long_way_to_sleep

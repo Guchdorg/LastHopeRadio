@@ -1,52 +1,59 @@
-# paper cut summer: batch C song
+# send it back: 2026-12-25 rewrite
 id: s0107_paper_cut_summer
-title: Paper Cut Summer
+title: Send It Back
 artist: a125_vera_lux
 year: 1985
 genre: new_wave
-mood: wry, defiant
+mood: tense, defiant
 energy: 4
 tod: day
-weather: hot
-season: summer
+weather: any
+season: any
 phase: any
-themes: freedom, love, memory
+themes: love, freedom
 vocal: f
 source: library
-bpm: 126
-style: cool new wave, pulsing synthesizers, tight drum machine, jagged guitar stabs, deadpan female vocal, 1985 chic minimalism
+bpm: 108
+style: cold 1985 synth new wave, minor key, clipped sequencer bass, sharp gated drum machine, glassy synth stabs, cool commanding low female vocal, poised and cutting
 seed: 10701
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
-# est 2:55
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:15
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: The heat comes up off the sidewalk
-lyrics: the magazines are curling
-lyrics: on every windowsill
-lyrics: I've got a lemon in my glass
-lyrics: and all the time to kill
+bars: 16
+lyrics: Monday morning, a string of pearls
+lyrics: A boy in a uniform at my door
+lyrics: He says, "The gentleman hopes you're well"
+lyrics: I know what he hopes. He's hoped it before
+lyrics: Wednesday, a fur in a long white box
+lyrics: The kind that a senator buys his wife
+lyrics: Friday, a key to a car downstairs
+lyrics: And a card that says, "For a better life"
 [section chorus]
 bars: 8
-lyrics: Paper cut summer, a little pain
-lyrics: paper cut summer, I'll do it again
-lyrics: the sun is on the fire escape
-lyrics: paper cut summer, nowhere to escape
+lyrics: Send it back, send it back
+lyrics: I don't sign for what you send
+lyrics: Send it back, send it back
+lyrics: Tell him I'm not in again
 [section verse2]
-bars: 8
-lyrics: Subway grates are breathing hot
-lyrics: the fan's on its last spin
-lyrics: I got a postcard from a friend
-lyrics: who says the shore is thin
-[section solo]
 bars: 16
+lyrics: You had me once on a quarterly plan
+lyrics: Dinner on Tuesdays, Sundays at three
+lyrics: Somewhere between your accountant and
+lyrics: Your boat, you would find a spare hour for me
+lyrics: You never asked me a thing back then
+lyrics: Now you keep asking at any price
+lyrics: You're not in love, you're a man who lost
+lyrics: And you can't stand losing the same thing twice
+[section solo]
+bars: 8
 [section bridge]
 bars: 8
-lyrics: We swore we'd be so cool this year
-lyrics: we swore we'd stay apart
-lyrics: now I'm sitting on the roof
-lyrics: with a ticking heart
+lyrics: Thursday, nothing. I checked the hall
+lyrics: Saturday, nothing. I checked the stair
+lyrics: I did my face for the boy who calls
+lyrics: Damn you, send something that I can not wear
 [section outro]
-bars: 12
+bars: 8

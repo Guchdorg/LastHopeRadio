@@ -207,9 +207,9 @@ Hold onto something. I'm holding my mug.
 
 @intro_s1345_01
 #: category=intro for_song=s1345_vending_machine_valentine
-Marta Lindqvist, with Vending Machine Valentine.
-She's the odd one in the collection and I'm very proud of her.
-This is a love song for a machine that eats your dollar. I have a history.
+Marta Lindqvist, with Clean Your Plate.
+He says he already ate. That was a mistake.
+I've never been this nervous about lamb.
 
 @intro_s1346_01
 #: category=intro for_song=s1346_pocket_full_of_dimes

@@ -226,9 +226,9 @@ The Parallel Aunts, with Marigolds by Mail Order.
 
 @intro_s0640_01
 #: category=intro for_song=s0640_wallflower_under_the_mirrorball
-Somebody at the edge of the dance floor, hiding in plain sight.
-I have been that person.
-Wallflower Under the Mirrorball. That's Mara Vesper.
+A private club, a roulette wheel, a man who keeps losing.
+Mara Vesper, nineteen eighty-four, No More Bets.
+She runs that table. I wouldn't argue.
 
 @intro_s0642_01
 #: category=intro for_song=s0642_plowing_day_hymn
@@ -409,10 +409,9 @@ This is Time Clock Heart, from Cold Harbor Switch.
 
 @intro_s0680_01
 #: category=intro for_song=s0680_radiator_static
-A radiator knocking in the dark.
-I know that sound well.
-It talks back.
-Mara Vesper, with Radiator Static.
+Forty-two stones, and a guard by the stair.
+Mara Vesper, nineteen eighty-four, On Loan.
+Try saying her name. It's my favorite thing to read aloud.
 
 @intro_s0681_01
 #: category=intro for_song=s0681_concrete_aquarium

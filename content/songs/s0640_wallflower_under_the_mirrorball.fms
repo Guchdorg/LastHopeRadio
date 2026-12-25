@@ -1,54 +1,58 @@
+# no more bets: 2026-12-25 rewrite
 id: s0640_wallflower_under_the_mirrorball
-title: Wallflower Under the Mirrorball
+title: No More Bets
 artist: a125_vera_lux
 year: 1984
 genre: new_wave
-mood: tender, wry
-energy: 3
+mood: tense, defiant
+energy: 4
 tod: night
 weather: any
-season: spring
+season: any
 phase: any
-themes: love, night
+themes: love, work, night
 vocal: f
 source: library
-bpm: 112
+bpm: 120
+style: dark 1984 nightclub new wave, minor key, driving synth bass, hard drum machine, clattering sampled percussion, chorused guitar, cool commanding female vocal, smoky and relentless
 seed: 60016
-style: stylish new wave, pulsing synthesizer, drum machine, staccato guitar, cool detached female vocal, 1980s, glittering and wistful
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:00
+# est 2:40
 
 [section intro]
 bars: 8
 [section verse]
-bars: 12
-lyrics: Streamers in the rafters
-lyrics: and a tray of paper cups
-lyrics: I'm leaning on the bleachers
-lyrics: in a dress that doesn't fit
-lyrics: Everybody's partnered up
-lyrics: and the lights are spinning up
-lyrics: Silver on the floorboards
-lyrics: and I'm taking it bit by bit
+bars: 16
+lyrics: Upstairs on Sixty-First, the blinds are drawn
+lyrics: I wear a black bow tie, I spin the wheel
+lyrics: You come at midnight and you stay till dawn
+lyrics: You lose like it's the only thing you feel
+lyrics: You never look to see where it comes down
+lyrics: You only look at me to hear me call
+lyrics: You've lost a warehouse on the edge of town
+lyrics: And two good ships, and still you want it all
 [section chorus]
 bars: 8
-lyrics: Wallflower under the mirrorball
-lyrics: Waiting for a slow song to call
-lyrics: Wallflower under the mirrorball
-lyrics: Somebody's walking over, that's all
-[section verse2 < verse]
-lyrics: You hold out a hand like
-lyrics: you're asking for the time
-lyrics: I say I can't dance, you say neither can I
-lyrics: The synthesizer's humming
-lyrics: and the room begins to climb
-lyrics: We shuffle in a circle
-lyrics: underneath the spinning sky
+lyrics: No more bets, no more bets
+lyrics: Take your hands off the table
+lyrics: No more bets, no more bets
+lyrics: Go home while you're able
+lyrics: I'm not something you win
+lyrics: I don't come with the bet
+lyrics: No more bets
+[section verse2]
+bars: 8
+lyrics: You offered me a duplex on the park
+lyrics: A car, a driver and a Swiss account
+lyrics: I said I only see you after dark
+lyrics: You pushed your chips and doubled the amount
 [section solo]
-bars: 16
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Turn, turn, silver turn
-lyrics: Lessons that we never learn
+lyrics: Last night you put your wedding ring on black
+lyrics: I had the words, I had them in my mouth
+lyrics: I watched you watching me, I held them back
+lyrics: And God, I spun it. I enjoyed the doubt.
 [section outro]
 bars: 8

@@ -1418,8 +1418,8 @@ Last Hope Radio, one hundred point four.
 
 @intro_s0563_01
 #: category=intro for_song=s0563_frost_on_the_window
-Frost on the window, write your name. It's all the same.
-Mara Vesper sings Frost on the Window.
+A lawyer, a folder, a very round number.
+Mara Vesper sings Quiet Costs Extra.
 
 @intro_s0566_01
 #: category=intro for_song=s0566_splitting_kindling_for_two
@@ -1484,9 +1484,9 @@ I keep one lit too. Last Hope Radio, one hundred point four.
 
 @intro_s0593_01
 #: category=intro for_song=s0593_sodium_streetlight_sunburn
-Sunburn in the streetlight, after dark.
-A glowy new wave one, from Mara Vesper.
-It's called Sodium Streetlight Sunburn.
+She's hooked up to a lie detector and feeling fine.
+This is Mara Vesper.
+It's called The Needle Stays Flat.
 
 @intro_s0596_01
 #: category=intro for_song=s0596_moonlight_on_the_motel_pool
