@@ -72,6 +72,10 @@ Then he keeps going, one song at a time, for as long as there's someone listenin
 
 If you start on a later date, you tune in to a station already in progress.
 
+## New in version 1.3.1
+
+**Works with the Viewpoint mod.** In first person, right-clicking a placed or dropped radio now shows the **Last Hope Radio** menu.
+
 ## New in version 1.3: the on-screen radio
 
 A small panel that plays the station wherever you go. It needs no radio, battery or power.
