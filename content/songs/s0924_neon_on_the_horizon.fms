@@ -1,6 +1,6 @@
-# which way you leaning: 2026-12 mainstream rewrite, batch 5
+# those flowers were from me: 2026-12 mainstream rewrite, batch 5
 id: s0924_neon_on_the_horizon
-title: Which Way You Leaning
+title: Those Flowers Were From Me
 artist: a074_crystal_avenue
 year: 1988
 genre: pop80s
@@ -10,45 +10,46 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, work
 vocal: group
 source: library
 bpm: 99
 key: G minor
 style: Late 1980s nocturnal vocal-group pop hit single built on layered glassy synthesizers and clean, liquid guitar. Steady, uncluttered drums in a bouncing, danceable groove, with soft, atmospheric synth pads. Three women sing in close, silky harmony with one airy lead. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 82348
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: You're half turned to the door
-lyrics: You're half turned to me
-lyrics: Your coat is in your hand
-lyrics: Your eyes don't quite agree
+lyrics: Red roses on your desk
+lyrics: You read the card and grin
+lyrics: You think they're from that blonde
+lyrics: Who works on floor ten
 
 [section chorus]
 bars: 8
-lyrics: Which way you leaning?
-lyrics: Tell me with your feet
-lyrics: Which way you leaning?
-lyrics: Is it stay or retreat?
+lyrics: Those flowers were from me
+lyrics: From me, from me
+lyrics: I didn't sign my name
+lyrics: I was shy as I could be
+lyrics: Those flowers were from me
 
 [section verse2]
 bars: 8
-lyrics: A step, and then you stop
-lyrics: A breath, and then you stall
-lyrics: I'm trying to look easy
-lyrics: I'm not easy at all
+lyrics: You took her out to dinner
+lyrics: To thank her for the rose
+lyrics: She said, "You're very welcome"
+lyrics: That liar! Heaven knows
 
 [section bridge]
 bars: 8
-lyrics: If it's goodbye, go gently
-lyrics: If it's not, come here
-lyrics: If it's goodbye, go gently
-lyrics: If it's not, come here
+lyrics: I could let it go
+lyrics: I could just sit and sigh
+lyrics: But I paid for those roses
+lyrics: I'm telling you, goodbye, shy
 
 [section outro]
 bars: 8

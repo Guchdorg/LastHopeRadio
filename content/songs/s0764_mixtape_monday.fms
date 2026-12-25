@@ -1,6 +1,6 @@
-# who drew the line: 2026-12 mainstream rewrite, batch 5
+# keep your money, mister: 2026-12 mainstream rewrite, batch 5
 id: s0764_mixtape_monday
-title: Who Drew The Line
+title: Keep Your Money, Mister
 artist: a072_brent_ashworth
 year: 1989
 genre: pop80s
@@ -10,45 +10,47 @@ tod: day
 weather: any
 season: any
 phase: any
-themes: freedom
+themes: freedom, work
 vocal: m
 source: library
 bpm: 123
 key: F major
 style: Late 1980s polished radio pop-rock hit single built on ringing electric guitar and wide synth chords. Hard programmed drums up front in a slinky, heavily syncopated groove, with busy hand percussion, warm electric piano and soft, atmospheric synth pads. A clean, strong man sings with open-hearted lift. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82188
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
-bars: 12
+bars: 8
 
 [section verse]
-bars: 12
-lyrics: You sleep on your side
-lyrics: I freeze on mine
-lyrics: A mile of cold cotton
-lyrics: Ruler straight and fine
+bars: 8
+lyrics: You like my song, you like my face
+lyrics: You've only got one doubt
+lyrics: You want to change the words I wrote
+lyrics: And throw my drummer out
 
 [section chorus]
 bars: 12
-lyrics: Who drew the line? (Who drew it?)
-lyrics: Down the middle of the bed
-lyrics: Who drew the line?
-lyrics: Was it something that I said?
+lyrics: Keep your money, mister
+lyrics: (Keep it!)
+lyrics: Keep your shiny pen
+lyrics: Keep your money, mister
+lyrics: I won't be back again
 
 [section verse2]
 bars: 12
-lyrics: You're wearing that perfume
-lyrics: To prove you don't care
-lyrics: I'm flexing by the mirror
-lyrics: To prove I'm not there
+lyrics: "We'll make you big," you tell me
+lyrics: Well, I'm already tall
+lyrics: "We'll give you a new name," you say
+lyrics: My mother likes the old one
+lyrics: And so do I, that's all
 
 [section bridge]
-bars: 12
-lyrics: One toe over
-lyrics: Do you dare?
-lyrics: One toe over
-lyrics: I'm already there
+bars: 8
+lyrics: I want it, oh, I want it
+lyrics: I want it really bad
+lyrics: But I won't sell my own name
+lyrics: For all the cars you have
 
 [section outro]
-bars: 12
+bars: 8

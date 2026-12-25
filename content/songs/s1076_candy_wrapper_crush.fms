@@ -1,6 +1,6 @@
-# after the applause: 2026-12 mainstream rewrite, batch 5
+# i don't ask twice: 2026-12 mainstream rewrite, batch 5
 id: s1076_candy_wrapper_crush
-title: After The Applause
+title: I Don't Ask Twice
 artist: a220_tavia_sterling
 year: 1985
 genre: pop80s
@@ -10,45 +10,49 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, loss
+themes: love, night
 vocal: f
 source: library
 bpm: 75
 key: F major
 style: Mid 1980s superstar dance-pop hit single built on pumping synth bass and dramatic, bold synthesizers. Steady, uncluttered drums in a straight, driving beat, with a bright overdriven guitar line, piano chords and warm electric piano. A bold, magnetic woman sings with cool authority, sometimes just speaking. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 7843
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
-bars: 8
+bars: 4
 
 [section verse]
-bars: 8
-lyrics: I know just how to stand
-lyrics: I know just where to glow
-lyrics: I give them all the woman
-lyrics: They paid to see and know
+bars: 4
+lyrics: You've got your keys in your hand
+lyrics: It's only half past ten
+lyrics: I could say I'm tired
+lyrics: I could say "Goodnight" again
 
 [section chorus]
 bars: 8
-lyrics: But after the applause
-lyrics: Who unpins my hair?
-lyrics: After the applause
-lyrics: I want you there
+lyrics: Stay
+lyrics: I don't ask twice
+lyrics: Stay
+lyrics: I'm being nice
+lyrics: I don't ask twice
 
 [section verse2]
-bars: 8
-lyrics: A thousand hands are clapping
-lyrics: I only count to two
-lyrics: The flowers and the shouting
-lyrics: Were never really you
+bars: 4
+lyrics: I've sent away much better men
+lyrics: Don't let that make you proud
+lyrics: You listened to me talking
+lyrics: And never said, "Too loud"
+
+[section solo]
+bars: 4
 
 [section bridge]
-bars: 8
-lyrics: Lights down, shoes off
-lyrics: Nothing left to sell
-lyrics: Lights down, shoes off
-lyrics: You know me very well
+bars: 4
+lyrics: All right, stay
+lyrics: There, I said it two times
+lyrics: Don't you dare smile
+lyrics: Don't you dare
 
 [section outro]
-bars: 8
+bars: 4

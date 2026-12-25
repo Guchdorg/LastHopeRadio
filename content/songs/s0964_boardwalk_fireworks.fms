@@ -1,6 +1,6 @@
-# talk of the room: 2026-12 mainstream rewrite, batch 5
+# check the list again: 2026-12 mainstream rewrite, batch 5
 id: s0964_boardwalk_fireworks
-title: Talk Of The Room
+title: Check the List Again
 artist: a180_kyle_brandon
 year: 1991
 genre: pop80s
@@ -10,50 +10,46 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: night, love
+themes: night, humor
 vocal: m
 source: library
 bpm: 109
 key: F# minor
 style: Early 1990s new jack swing pop hit single built on swung drum machine and a deep synth bass. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion, clean, clipped rhythm guitar and soft, atmospheric synth pads. A silky, sensual grown man sings with agile runs. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 82388
-form: intro verse pre chorus verse2 pre chorus bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: You came in wearing yellow
-lyrics: The music lost its place
-lyrics: The men forgot their stories
-lyrics: The women watched your face
-
-[section pre]
-bars: 4
-lyrics: I hear them, I hear them
-lyrics: Wondering who you choose
+lyrics: Good evening, my good man
+lyrics: I love the way you stand
+lyrics: You say I'm not invited
+lyrics: But don't you understand?
 
 [section chorus]
-bars: 8
-lyrics: You're the talk of the room (talk, talk)
-lyrics: And I want to be the reason
-lyrics: Talk of the room (talk, talk)
-lyrics: Let them say you left with me
+bars: 12
+lyrics: Check the list again
+lyrics: (Check it!)
+lyrics: I'm sure that I'm on there
+lyrics: Check the list again
+lyrics: Do you see this hair?
 
 [section verse2]
 bars: 8
-lyrics: One says you're a dancer
-lyrics: One says you're from Rome
-lyrics: I only need one answer
-lyrics: Who's taking you home?
+lyrics: There's a lady in the red dress
+lyrics: She's waiting just for me
+lyrics: She doesn't know it yet, my friend
+lyrics: But let me in, you'll see
 
 [section bridge]
 bars: 8
-lyrics: Whisper it to me
-lyrics: Softer than that
-lyrics: Whisper it to me
-lyrics: I'll never give it back
+lyrics: Okay, I'm not a singer
+lyrics: You haven't seen me on TV
+lyrics: But one day you'll tell people
+lyrics: "I made him wait till three"
 
 [section outro]
 bars: 8

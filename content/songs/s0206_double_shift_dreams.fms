@@ -1,6 +1,6 @@
-# thin air: 2026-12 mainstream rewrite, batch 5
+# i never fall this fast: 2026-12 mainstream rewrite, batch 5
 id: s0206_double_shift_dreams
-title: Thin Air
+title: I Never Fall This Fast
 artist: a072_brent_ashworth
 year: 1990
 genre: pop80s
@@ -17,38 +17,42 @@ bpm: 84
 key: Eb major
 style: Early 1990s polished radio pop-rock hit single built on ringing electric guitar and wide synth chords. Big, punchy drums in a straight, driving beat, with sweeping strings. A clean, strong man sings with open-hearted lift. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 18423
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
-bars: 8
+bars: 4
 
 [section verse]
-bars: 8
-lyrics: I used to walk so low
-lyrics: I never raised my eyes
-lyrics: Then you said my name
-lyrics: And I began to rise
+bars: 4
+lyrics: I am a careful man
+lyrics: I look both ways, and twice
+lyrics: I read the label first
+lyrics: I don't take free advice
 
 [section chorus]
 bars: 8
-lyrics: You've got me up in thin air
-lyrics: Where I can hardly breathe
-lyrics: Up in thin air
-lyrics: And I don't want to leave
+lyrics: I never fall this fast
+lyrics: Never, never
+lyrics: But look at me fall
+lyrics: I never fall this fast
+lyrics: Catch me if you're there at all
 
 [section verse2]
-bars: 8
-lyrics: The roofs are little pictures
-lyrics: The clouds are at my knees
-lyrics: You whisper with your teeth
-lyrics: And I forget to breathe
+bars: 4
+lyrics: You laughed on Sunday morning
+lyrics: By noon I was in love
+lyrics: By three I'd named our children
+lyrics: Is that what you're scared of?
+
+[section solo]
+bars: 4
 
 [section bridge]
-bars: 8
-lyrics: Don't bring me down
-lyrics: Not now, not yet
-lyrics: Don't bring me down
-lyrics: To what I was before we met
+bars: 4
+lyrics: I know I should slow down
+lyrics: I know, I know, I should
+lyrics: But I've been careful all my life
+lyrics: And this feels much too good
 
 [section outro]
-bars: 8
+bars: 4

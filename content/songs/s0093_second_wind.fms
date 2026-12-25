@@ -1,6 +1,6 @@
-# before the ground gives: 2026-12 mainstream rewrite, batch 5
+# before i lose my nerve: 2026-12 mainstream rewrite, batch 5
 id: s0093_second_wind
-title: Before The Ground Gives
+title: Before I Lose My Nerve
 artist: a072_brent_ashworth
 year: 1988
 genre: pop80s
@@ -10,46 +10,52 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: hope, love
+themes: love, hope, night
 vocal: m
 source: library
 bpm: 134
 key: C minor
 style: Late 1980s polished radio pop-rock hit single built on ringing electric guitar and wide synth chords. Big, punchy drums in a bouncing, danceable groove, with a bold lead-synth hook. A clean, strong man sings with open-hearted lift. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 9301
-form: intro verse pre chorus verse2 pre chorus solo chorus outro
+form: intro verse pre chorus verse2 pre chorus bridge chorus chorus outro
 
 [section intro]
-bars: 12
+bars: 8
 
 [section verse]
-bars: 12
-lyrics: You haven't said a word since Sunday
-lyrics: I have said too much
-lyrics: A crack across the table
-lyrics: Right between our cups
+bars: 8
+lyrics: I've got a ring inside my coat
+lyrics: I've had it there since May
+lyrics: I practiced on the bathroom door
+lyrics: It never looked away
 
 [section pre]
 bars: 4
-lyrics: I can feel it tilting
-lyrics: Don't think, don't stall
+lyrics: My mouth is dry
+lyrics: My hands are wet
 
 [section chorus]
 bars: 12
-lyrics: Kiss me before the ground gives
-lyrics: Shout it, but stay
-lyrics: Kiss me before the ground gives
-lyrics: Before it gives way
+lyrics: Marry me, marry me
+lyrics: Before I lose my nerve
+lyrics: I'm not the best you'll ever meet
+lyrics: I'm more than you deserve
+lyrics: No! That came out wrong
+lyrics: Before I lose my nerve
 
 [section verse2]
-bars: 12
-lyrics: Throw your glass, I'll throw my pride
-lyrics: Watch them hit the wall
-lyrics: I would rather have you furious
-lyrics: Than not have you at all
+bars: 8
+lyrics: I booked a table by the band
+lyrics: I wore my brother's suit
+lyrics: I had a speech with seven parts
+lyrics: Right now I'm standing mute
 
-[section solo]
-bars: 12
+[section bridge]
+bars: 8
+lyrics: So here I go, down on one knee
+lyrics: I may not get back up
+lyrics: Just nod your head or shake it
+lyrics: Or cry into your cup
 
 [section outro]
-bars: 12
+bars: 8

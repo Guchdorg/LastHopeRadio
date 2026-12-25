@@ -1,6 +1,6 @@
-# do not disturb us: 2026-12 mainstream rewrite, batch 5
+# way too soon for this: 2026-12 mainstream rewrite, batch 5
 id: s0430_prom_date_roulette
-title: Do Not Disturb Us
+title: Way Too Soon for This
 artist: a074_crystal_avenue
 year: 1988
 genre: pop80s
@@ -10,48 +10,46 @@ tod: evening
 weather: any
 season: any
 phase: any
-themes: love
+themes: love, humor
 vocal: group
 source: library
 bpm: 87
 key: F major
 style: Late 1980s nocturnal vocal-group pop hit single built on layered glassy synthesizers and clean, liquid guitar. Big, punchy drums in a slow, swaying pulse, with strummed acoustic guitar, sweeping strings, warm electric piano and soft, atmospheric synth pads. Three women sing in close, silky harmony with one airy lead. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 43022
-form: intro verse chorus verse2 chorus bridge solo chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Card on the handle
-lyrics: Phone off the hook
-lyrics: Breakfast for no one
-lyrics: You give me that look
+lyrics: I've known you since last Tuesday
+lyrics: That's five days, more or less
+lyrics: I've picked a song that's ours now
+lyrics: I've thought about a dress
 
 [section chorus]
 bars: 8
-lyrics: Do not disturb us
-lyrics: Leave the world in the hall
-lyrics: Do not disturb us
-lyrics: We're not here at all
+lyrics: It's way too soon for this
+lyrics: (Way too soon!)
+lyrics: Don't tell me, I know
+lyrics: It's way too soon for this
+lyrics: But I'm not taking it slow
 
 [section verse2]
 bars: 8
-lyrics: Sun through the curtain
-lyrics: Gold on your knee
-lyrics: Honey and paper
-lyrics: And you reading me
+lyrics: I bought a second toothbrush
+lyrics: It's blue, it's just in case
+lyrics: I practice saying "we" a lot
+lyrics: I say it to your face
 
 [section bridge]
 bars: 8
-lyrics: Knock if you want to
-lyrics: Knock all you like
-lyrics: We'll be in heaven
-lyrics: Till Sunday night
-
-[section solo]
-bars: 8
+lyrics: My friends say, "Play it cool, please"
+lyrics: I tried it for an hour
+lyrics: It was the longest hour
+lyrics: Then I sent you a flower
 
 [section outro]
 bars: 8

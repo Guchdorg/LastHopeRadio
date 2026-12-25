@@ -1,6 +1,6 @@
-# your side stays empty: 2026-12 mainstream rewrite, batch 5
+# one quiet voice: 2026-12 mainstream rewrite, batch 5
 id: s1207_stuck_locker_door
-title: Your Side Stays Empty
+title: One Quiet Voice
 artist: a180_kyle_brandon
 year: 1989
 genre: pop80s
@@ -10,38 +10,46 @@ tod: morning
 weather: any
 season: any
 phase: any
-themes: loss, love
+themes: love, loss
 vocal: m
 source: library
 bpm: 70
 key: Bb major
 style: Late 1980s new jack swing pop hit single built on swung drum machine and a deep synth bass. A crisp drum machine in a straight, driving beat, with soft, atmospheric synth pads. A silky, sensual grown man sings with agile runs. The delivery is close and breathy, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 38105
-form: intro verse chorus verse2 chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 8
+bars: 4
 
 [section verse]
-bars: 8
-lyrics: I sleep the way I used to
-lyrics: Way over to the left
-lyrics: I guard a little country
-lyrics: For someone who has left
+bars: 4
+lyrics: They scream my name in every town
+lyrics: They throw me flowers too
+lyrics: I smile and wave and take a bow
+lyrics: I'm looking out for you
 
 [section chorus]
 bars: 8
-lyrics: Your side stays empty
-lyrics: I smooth it with my hand
-lyrics: Your side stays empty
-lyrics: In case you change your plans
+lyrics: Give me one quiet voice
+lyrics: Saying, "Come to bed"
+lyrics: One quiet voice
+lyrics: Not the crowd instead
+lyrics: All I want is one quiet voice
 
 [section verse2]
-bars: 8
-lyrics: The pillow holds its shape
-lyrics: I never turn it round
-lyrics: Some nights I say your name
-lyrics: To hear a friendly sound
+bars: 4
+lyrics: You said, "You love the shouting
+lyrics: You love it more than me"
+lyrics: I told you that was crazy
+lyrics: I'm starting now to see
+
+[section bridge]
+bars: 4
+lyrics: I'd give them back their flowers
+lyrics: I'd give them back the light
+lyrics: To hear you ask me, softly,
+lyrics: "Did you eat tonight?"
 
 [section outro]
-bars: 8
+bars: 4

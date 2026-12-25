@@ -1,6 +1,6 @@
-# lighter without you: 2026-12 mainstream rewrite, batch 5
+# king on twelve dollars: 2026-12 mainstream rewrite, batch 5
 id: s0340_top_down_to_taylorsville
-title: Lighter Without You
+title: King on Twelve Dollars
 artist: a072_brent_ashworth
 year: 1988
 genre: pop80s
@@ -10,48 +10,46 @@ tod: day
 weather: any
 season: any
 phase: any
-themes: freedom, rebuilding
+themes: love, humor, night
 vocal: m
 source: library
 bpm: 107
 key: G major
 style: Late 1980s polished radio pop-rock hit single built on ringing electric guitar and wide synth chords. Steady, uncluttered drums in a slow, swaying pulse, with sharp, robotic synth stabs. A clean, strong man sings with open-hearted lift. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 6213
-form: intro verse chorus verse2 chorus bridge solo chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: You hung around my shoulders
-lyrics: Like a soaking winter coat
-lyrics: I wore you to the table
-lyrics: I wore you like a yoke
+lyrics: I know you've dated money
+lyrics: I know you've dined in style
+lyrics: I've got twelve dollars and a dime
+lyrics: So stay with me a while
 
 [section chorus]
-bars: 8
-lyrics: I'm lighter without you (oh, oh)
-lyrics: Nothing on me but the view
-lyrics: I'm up here like a kite, love
-lyrics: Lighter without you
+bars: 12
+lyrics: I'm a king on twelve dollars
+lyrics: (Twelve dollars!)
+lyrics: The city is mine
+lyrics: I'm a king on twelve dollars
+lyrics: And you're looking fine
 
 [section verse2]
 bars: 8
-lyrics: Last night I danced barefooted
-lyrics: With a stranger dressed in red
-lyrics: I laughed with my whole body
-lyrics: I slept across the bed
+lyrics: We'll share a plate of noodles
+lyrics: I'll let you have the most
+lyrics: We'll walk right past the fancy place
+lyrics: And wave hello to the host
 
 [section bridge]
 bars: 8
-lyrics: Keep the records, keep the ring
-lyrics: Keep the heavy sighs
-lyrics: Keep the way you sulked at me
-lyrics: I'm busy in the skies
-
-[section solo]
-bars: 8
+lyrics: Someday I'll buy you diamonds
+lyrics: Someday, don't ask me when
+lyrics: Tonight it's one ice cream cone
+lyrics: And you can have the end
 
 [section outro]
 bars: 8

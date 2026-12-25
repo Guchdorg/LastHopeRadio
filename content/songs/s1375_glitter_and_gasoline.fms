@@ -1,6 +1,6 @@
-# who owns my face: 2026-12 mainstream rewrite, batch 5
+# the diamonds go back: 2026-12 mainstream rewrite, batch 5
 id: s1375_glitter_and_gasoline
-title: Who Owns My Face
+title: The Diamonds Go Back
 artist: a220_tavia_sterling
 year: 1989
 genre: pop80s
@@ -10,48 +10,46 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: freedom
+themes: freedom, loss
 vocal: f
 source: library
 bpm: 144
 key: D minor
 style: Late 1980s superstar dance-pop hit single built on pumping synth bass and dramatic, bold synthesizers. Hard programmed drums up front in a straight, driving beat, with a bright overdriven guitar line, bright horn stabs, a saxophone answering the voice and sharp, robotic synth stabs. A bold, magnetic woman sings with cool authority, sometimes just speaking. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 18482
-form: intro chorus verse chorus verse2 chorus solo bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 12
 
-[section chorus]
-bars: 12
-lyrics: Who owns my face? (who, who)
-lyrics: You've got it on a wall
-lyrics: Who owns my face?
-lyrics: It isn't me at all
-
 [section verse]
 bars: 12
-lyrics: A man who sells the future
-lyrics: A man who sells the past
-lyrics: They trim me and they light me
-lyrics: They want the pose to last
+lyrics: You bought me a diamond
+lyrics: For every night you lied
+lyrics: The biggest for the weekend
+lyrics: With someone at your side
+
+[section chorus]
+bars: 12
+lyrics: The diamonds go back
+lyrics: (Take them!)
+lyrics: The car goes back, too
+lyrics: The diamonds go back
+lyrics: And so, dear, do you
 
 [section verse2]
 bars: 12
-lyrics: Ten thousand of me smiling
-lyrics: Above the traffic roar
-lyrics: And one of me is crying
-lyrics: Behind a dressing door
-
-[section solo]
-bars: 12
+lyrics: You say, "But look what I gave you!"
+lyrics: I looked. I looked a lot
+lyrics: You gave me lots of shiny things
+lyrics: The truth is what I never got
 
 [section bridge]
 bars: 12
-lyrics: Turn to the left
-lyrics: Now to the right
-lyrics: Give us the eyes
-lyrics: No. Not tonight.
+lyrics: I'll miss the silk, I'm honest
+lyrics: I'll miss the ocean view
+lyrics: I might miss your chef on Sunday
+lyrics: But I won't miss you
 
 [section outro]
 bars: 12

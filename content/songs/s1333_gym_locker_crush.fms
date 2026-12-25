@@ -1,6 +1,6 @@
-# run me ragged: 2026-12 mainstream rewrite, batch 5
+# now i own a plant: 2026-12 mainstream rewrite, batch 5
 id: s1333_gym_locker_crush
-title: Run Me Ragged
+title: Now I Own a Plant
 artist: a180_kyle_brandon
 year: 1988
 genre: pop80s
@@ -10,7 +10,7 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, home, humor
 vocal: m
 source: library
 bpm: 131
@@ -20,35 +20,36 @@ seed: 80600
 form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
-bars: 12
+bars: 8
 
 [section verse]
-bars: 12
-lyrics: You pull me up again
-lyrics: I only just sat down
-lyrics: You've got another spin
-lyrics: You've got another round
+bars: 8
+lyrics: I used to be a wild one
+lyrics: I never made my bed
+lyrics: My fridge had only mustard
+lyrics: I ate it with no bread
 
 [section chorus]
 bars: 12
-lyrics: Run me ragged, baby
-lyrics: Run me till I drop
-lyrics: Run me ragged, baby
-lyrics: Don't you ever stop
+lyrics: Now I own a plant
+lyrics: (A plant!)
+lyrics: I water it for you
+lyrics: Now I own a plant
+lyrics: Look what love can do
 
 [section verse2]
-bars: 12
-lyrics: My shirt is stuck to me
-lyrics: My shoes have given in
-lyrics: I'm begging you for mercy
-lyrics: I'm begging with a grin
+bars: 8
+lyrics: I bought a second pillow
+lyrics: I bought a frying pan
+lyrics: I burned my book of numbers
+lyrics: I'm such a different man
 
 [section bridge]
-bars: 12
-lyrics: One more (one more)
-lyrics: Then the back seat
-lyrics: One more (one more)
-lyrics: Your lipstick and my bare feet
+bars: 8
+lyrics: Don't laugh, I gave it a name
+lyrics: It's doing really well
+lyrics: If you should want to move in
+lyrics: It likes you, I can tell
 
 [section outro]
-bars: 12
+bars: 8

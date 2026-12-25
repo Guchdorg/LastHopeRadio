@@ -1,6 +1,6 @@
-# almost touching: 2026-12 mainstream rewrite, batch 5
+# go and be brilliant: 2026-12 mainstream rewrite, batch 5
 id: s1664_fountain_penny
-title: Almost Touching
+title: Go and Be Brilliant
 artist: a074_crystal_avenue
 year: 1989
 genre: pop80s
@@ -10,45 +10,46 @@ tod: evening
 weather: any
 season: any
 phase: any
-themes: love, memory
+themes: friends, loss, hope
 vocal: group
 source: library
 bpm: 81
 key: Eb major
 style: Late 1980s nocturnal vocal-group pop hit single built on layered glassy synthesizers and clean, liquid guitar. A crisp drum machine in a straight, driving beat, with sharp, robotic synth stabs. Three women sing in close, silky harmony with one airy lead. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 72166
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
-bars: 8
+bars: 4
 
 [section verse]
-bars: 8
-lyrics: Your sleeve beside my sleeve
-lyrics: A table for a while
-lyrics: You stirred and stirred your coffee
-lyrics: I memorized your smile
+bars: 4
+lyrics: You got the job across the sea
+lyrics: The one you wanted so
+lyrics: I said, "That's wonderful," and then
+lyrics: I cried so you would know
 
 [section chorus]
 bars: 8
-lyrics: Almost touching
-lyrics: That's as far as we would go
-lyrics: Almost touching
-lyrics: And I wonder if you know
+lyrics: Go and be brilliant
+lyrics: (Brilliant)
+lyrics: Go and have it all
+lyrics: Go and be brilliant
+lyrics: But you'd better call
 
 [section verse2]
-bars: 8
-lyrics: I could have moved my hand
-lyrics: I could have crossed it then
-lyrics: I play that little moment
-lyrics: Again, and then again
+bars: 4
+lyrics: Who'll tell me that my hair is wrong?
+lyrics: Who'll eat my awful stew?
+lyrics: Who'll say, "He isn't worth it, hon"
+lyrics: The way you always do?
 
 [section bridge]
-bars: 8
-lyrics: Next time (next time)
-lyrics: No table
-lyrics: Next time (next time)
-lyrics: I take your hand and keep it
+bars: 4
+lyrics: I thought of hiding your passport
+lyrics: I thought about it twice
+lyrics: I put it back beside your bag
+lyrics: You see? I can be nice
 
 [section outro]
-bars: 8
+bars: 4

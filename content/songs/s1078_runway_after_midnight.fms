@@ -1,6 +1,6 @@
-# without my armor: 2026-12 mainstream rewrite, batch 5
+# not as cool as i look: 2026-12 mainstream rewrite, batch 5
 id: s1078_runway_after_midnight
-title: Without My Armor
+title: Not as Cool as I Look
 artist: a220_tavia_sterling
 year: 1991
 genre: pop80s
@@ -10,45 +10,46 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, faith
+themes: love, friends
 vocal: f
 source: library
 bpm: 96
 key: Eb major
 style: Early 1990s superstar dance-pop hit single built on pumping synth bass and dramatic, bold synthesizers. Hard programmed drums up front in a bouncing, danceable groove, with busy hand percussion, sweeping strings and soft, atmospheric synth pads. A bold, magnetic woman sings with cool authority, sometimes just speaking. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 7857
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: I took the rings off slowly
-lyrics: I washed away the paint
-lyrics: I'm not the queen of anything
-lyrics: I'm no one's plaster saint
+lyrics: We've been friends for seven years
+lyrics: You've seen me rule a room
+lyrics: You think that nothing shakes me
+lyrics: I've let you all assume
 
 [section chorus]
 bars: 8
-lyrics: Here I am without my armor
-lyrics: Do you like what you see?
-lyrics: Here without my armor
-lyrics: There is only me
+lyrics: I'm not as cool as I look
+lyrics: (Not so cool)
+lyrics: I shake when you're near
+lyrics: I'm not as cool as I look
+lyrics: But don't let them hear
 
 [section verse2]
 bars: 8
-lyrics: You loved the way I ordered
-lyrics: You loved the way I swept
-lyrics: But could you love the woman
-lyrics: Who trembled while you slept?
+lyrics: I helped you pick a present
+lyrics: For someone that you met
+lyrics: I chose the ugly earrings
+lyrics: I'm not sorry yet
 
 [section bridge]
 bars: 8
-lyrics: Say something (say something)
-lyrics: I'm cold
-lyrics: Say something (say something)
-lyrics: Or hold
+lyrics: You ask me why I'm quiet
+lyrics: You ask me, am I ill?
+lyrics: I love you, you big dummy
+lyrics: I have, and always will
 
 [section outro]
 bars: 8

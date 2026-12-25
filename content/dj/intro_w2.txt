@@ -152,8 +152,8 @@ A woman once asked me for a match, and I gave her the whole weather report.
 
 @intro_s0340_01
 #: category=intro for_song=s0340_top_down_to_taylorsville
-Lighter Without You, by Brent Ashworth.
-He sounds thrilled about it. Somebody somewhere is not.
+Brent Ashworth takes a lady out on a budget.
+King on Twelve Dollars.
 
 @intro_s0342_01
 #: category=intro for_song=s0342_cross_that_bridge_tonight
@@ -287,8 +287,8 @@ She Said Saturday. He's taking it very calmly, as you'll hear.
 
 @intro_s0385_01
 #: category=intro for_song=s0385_ice_on_the_windshield
-A gentle one from Brent Ashworth.
-Soft On Purpose.
+Brent Ashworth, being stubborn and gentle.
+I'll Believe for Both of Us.
 
 @intro_s0387_01
 #: category=intro for_song=s0387_sweet_potato_love
@@ -422,8 +422,8 @@ His friends have doubts. I've met friends like that.
 
 @intro_s0430_01
 #: category=intro for_song=s0430_prom_date_roulette
-Do Not Disturb Us, by Crystal Avenue.
-It's a slow one, so I'm swaying. The chair objects.
+Way Too Soon for This, by Crystal Avenue.
+Five days. I take longer than that to open my mail.
 
 @intro_s0432_01
 #: category=intro for_song=s0432_sunday_best_on_saturday_night
@@ -552,8 +552,8 @@ Some nights the words come slow, or they don't come. This is a song for those ni
 
 @intro_s0474_01
 #: category=intro for_song=s0474_weekend_contractor
-Brent Ashworth, coming down the mountain.
-The Long Way Down.
+Brent Ashworth got everything he asked for.
+Nobody to Tell. You can tell me, Brent. I'm up.
 
 @intro_s0475_01
 #: category=intro for_song=s0475_rent_is_due_love_is_too

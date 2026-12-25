@@ -1,6 +1,6 @@
-# everyone looks small: 2026-12 mainstream rewrite, batch 5
+# someday this will be funny: 2026-12 mainstream rewrite, batch 5
 id: s0804_interstate_daydream
-title: Everyone Looks Small
+title: Someday This Will Be Funny
 artist: a072_brent_ashworth
 year: 1987
 genre: pop80s
@@ -10,48 +10,46 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: hope, loss
+themes: love, hope, humor
 vocal: m
 source: library
 bpm: 122
 key: D major
 style: Late 1980s polished radio pop-rock hit single built on ringing electric guitar and wide synth chords. Big, punchy drums in a slinky, heavily syncopated groove, with a saxophone answering the voice. A clean, strong man sings with open-hearted lift. The delivery is dry and direct, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 82228
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: I took the glass elevator
-lyrics: To the top of the town
-lyrics: I wanted to feel mighty
-lyrics: While I was looking down
+lyrics: I lost my job on Monday
+lyrics: The car broke down today
+lyrics: The bank sent us a letter
+lyrics: With nothing nice to say
 
 [section chorus]
-bars: 8
-lyrics: But everyone looks small
-lyrics: From way up here
-lyrics: Everyone looks small
-lyrics: And you're not near
+bars: 12
+lyrics: Someday this will be funny
+lyrics: (Someday!)
+lyrics: Not now, but by and by
+lyrics: Someday this will be funny
+lyrics: So laugh so we don't cry
 
 [section verse2]
 bars: 8
-lyrics: The big shots and their lunches
-lyrics: The sharks in pinstripe vests
-lyrics: Are crumbs upon a tablecloth
-lyrics: I'd brush off with the rest
-
-[section solo]
-bars: 8
+lyrics: We're eating beans by candle
+lyrics: You say it's very chic
+lyrics: I pour some water, call you "Ma'am"
+lyrics: We'll dine like this all week
 
 [section bridge]
 bars: 8
-lyrics: Take me to the street again
-lyrics: Where one face is your size
-lyrics: I'd trade the whole horizon
-lyrics: For the trouble in your eyes
+lyrics: I'm scared, I won't deny it
+lyrics: I don't know what we'll do
+lyrics: But you're still here beside me
+lyrics: So I think we'll get through
 
 [section outro]
 bars: 8

@@ -1,6 +1,6 @@
-# both feet: 2026-12 mainstream rewrite, batch 5
+# a late starter: 2026-12 mainstream rewrite, batch 5
 id: s0250_dad_dances_anyway
-title: Both Feet
+title: A Late Starter
 artist: a072_brent_ashworth
 year: 1988
 genre: pop80s
@@ -10,45 +10,49 @@ tod: evening
 weather: any
 season: any
 phase: any
-themes: hope, freedom
+themes: hope, freedom, humor
 vocal: m
 source: library
 bpm: 104
 key: F major
 style: Late 1980s polished radio pop-rock hit single built on ringing electric guitar and wide synth chords. A crisp drum machine in a straight, driving beat, with strummed acoustic guitar, bright horn stabs, piano chords and soft, atmospheric synth pads. A clean, strong man sings with open-hearted lift. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 33250
-form: intro chorus verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus solo chorus outro
 
 [section intro]
 bars: 8
 
-[section chorus]
-bars: 8
-lyrics: I'm jumping in with both feet
-lyrics: Both feet off the floor
-lyrics: Both feet, both feet
-lyrics: I'm not careful anymore
-
 [section verse]
 bars: 8
-lyrics: I tested every water
-lyrics: I measured every stair
-lyrics: I carried an umbrella
-lyrics: When the sun was everywhere
+lyrics: I sold insurance twelve long years
+lyrics: I wore a sensible tie
+lyrics: Last week I bought a red guitar
+lyrics: Don't ask me, "Brent, but why?"
+
+[section chorus]
+bars: 8
+lyrics: I'm a late starter
+lyrics: (Late starter!)
+lyrics: But watch me when I start
+lyrics: I'm a late starter
+lyrics: With a loud and happy heart
 
 [section verse2]
 bars: 8
-lyrics: You slipped your shoes and stockings
-lyrics: On the back of my chair
-lyrics: You said the water's lovely
-lyrics: Are you coming in there?
+lyrics: I only know two chords so far
+lyrics: I play them really well
+lyrics: My neighbor bangs upon the wall
+lyrics: He's keeping time, I can tell
 
 [section bridge]
 bars: 8
-lyrics: Wait, it's high
-lyrics: Wait, it's deep
-lyrics: Look at you laughing
-lyrics: Catch and keep
+lyrics: Don't tell me that I missed it
+lyrics: Don't tell me it's too late
+lyrics: The best things in my life so far
+lyrics: Were worth the little wait
+
+[section solo]
+bars: 8
 
 [section outro]
 bars: 8

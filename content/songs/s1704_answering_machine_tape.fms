@@ -1,6 +1,6 @@
-# never better: 2026-12 mainstream rewrite, batch 5
+# they're going to love me: 2026-12 mainstream rewrite, batch 5
 id: s1704_answering_machine_tape
-title: Never Better
+title: They're Going to Love Me
 artist: a074_crystal_avenue
 year: 1988
 genre: pop80s
@@ -10,7 +10,7 @@ tod: any
 weather: any
 season: any
 phase: any
-themes: humor, freedom
+themes: hope, humor
 vocal: group
 source: library
 bpm: 148
@@ -24,31 +24,32 @@ bars: 12
 
 [section verse]
 bars: 12
-lyrics: You ask me how I'm doing
-lyrics: You tilt your pretty head
-lyrics: You're hoping for a teardrop
-lyrics: I'll give you this instead
+lyrics: Tomorrow is the big one
+lyrics: I sing for them at three
+lyrics: A hundred more are trying out
+lyrics: Well, poor them, they've got me
 
 [section chorus]
-bars: 12
-lyrics: Never better (never better)
-lyrics: Look how well I glide
-lyrics: Never better (never better)
-lyrics: Ask the other side
+bars: 16
+lyrics: They're going to love me
+lyrics: (Love you!)
+lyrics: They don't know it yet
+lyrics: They're going to love me
+lyrics: How much you want to bet?
 
 [section verse2]
 bars: 12
-lyrics: I sleep like a president
-lyrics: I shine like a spoon
-lyrics: I'm learning seven languages
-lyrics: I'm leasing the moon
+lyrics: My stomach's doing circles
+lyrics: My knees are not my friends
+lyrics: I sang it for the mailman
+lyrics: He asked me when it ends
 
 [section bridge]
 bars: 12
-lyrics: Sorry? Sorry?
-lyrics: Were you saying something?
-lyrics: Sorry? Sorry?
-lyrics: I was busy humming
+lyrics: And if they say, "No, thank you"
+lyrics: If they show me the door
+lyrics: I'll say, "You're very tired"
+lyrics: And I'll sing it some more
 
 [section outro]
 bars: 12

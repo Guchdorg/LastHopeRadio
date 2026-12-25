@@ -1,6 +1,6 @@
-# what do you call me: 2026-12 mainstream rewrite, batch 5
+# we come with her: 2026-12 mainstream rewrite, batch 5
 id: s0844_polaroid_summer
-title: What Do You Call Me
+title: We Come With Her
 artist: a074_crystal_avenue
 year: 1987
 genre: pop80s
@@ -10,50 +10,47 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, friends
+themes: friends, love, humor
 vocal: group
 source: library
 bpm: 125
 key: A minor
 style: Late 1980s nocturnal vocal-group pop hit single built on layered glassy synthesizers and clean, liquid guitar. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion, strummed acoustic guitar, warm electric piano and soft, atmospheric synth pads. Three women sing in close, silky harmony with one airy lead. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 82268
-form: intro verse pre chorus verse2 pre chorus bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
-bars: 12
+bars: 8
 
 [section verse]
-bars: 12
-lyrics: You bring me to the party
-lyrics: Your hand is on my back
-lyrics: Somebody asks you who I am
-lyrics: And you lose the track
-
-[section pre]
-bars: 4
-lyrics: Is it darling?
-lyrics: Is it friend?
+bars: 8
+lyrics: She says that you're a good one
+lyrics: She says you make her laugh
+lyrics: We've heard about you nightly
+lyrics: For a month and a half
 
 [section chorus]
-bars: 12
-lyrics: What do you call me (call me)
-lyrics: When they want to know?
-lyrics: What do you call me (call me)
-lyrics: Say it soft and slow
+bars: 16
+lyrics: We come with her
+lyrics: (All of us, all of us)
+lyrics: You get us with the ring
+lyrics: We come with her
+lyrics: (All of us, all of us)
+lyrics: And we hear everything
 
 [section verse2]
-bars: 12
-lyrics: I know the way you kiss me
-lyrics: I know the way you sleep
-lyrics: I'd like a little something
-lyrics: A word that I can keep
+bars: 8
+lyrics: The last one made her cry, dear
+lyrics: We stayed with her till day
+lyrics: We ate a cake the size of you
+lyrics: And threw his shirts away
 
 [section bridge]
-bars: 12
-lyrics: Not maybe
-lyrics: Not someone
-lyrics: Not nearly
-lyrics: Not for fun
+bars: 8
+lyrics: So sit down here between us
+lyrics: Have a glass of wine
+lyrics: You're shaking just a little
+lyrics: That's a very good sign
 
 [section outro]
-bars: 12
+bars: 8

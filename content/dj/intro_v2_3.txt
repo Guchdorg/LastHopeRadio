@@ -471,8 +471,8 @@ It is some work. Dana Mercer.
 
 @intro_s0764_02
 #: category=intro for_song=s0764_mixtape_monday
-Who Drew The Line, here on the station.
-My bed has no line. That is its whole trouble.
+Keep Your Money, Mister, by Brent Ashworth.
+Nobody's offered me any. I'd like a chance to be noble.
 
 @intro_s0765_02
 #: category=intro for_song=s0765_last_quarter_in_my_pocket
@@ -707,8 +707,8 @@ Somebody's ex just turned his radio down.
 
 @intro_s0804_02
 #: category=intro for_song=s0804_interstate_daydream
-Brent went up high and didn't care for it.
-Everyone Looks Small.
+Someday This Will Be Funny. Brent Ashworth.
+I've been waiting on that someday. It's taking its time.
 
 @intro_s0805_02
 #: category=intro for_song=s0805_umbrella_season
@@ -944,8 +944,8 @@ That's love, or a real stubborn back. They Gave Us a Month.
 
 @intro_s0844_02
 #: category=intro for_song=s0844_polaroid_summer
-For anybody still waiting on the right word.
-What Do You Call Me.
+For anybody with good friends and a nervous new boyfriend.
+We Come With Her, by Crystal Avenue.
 
 @intro_s0845_02
 #: category=intro for_song=s0845_brand_new_monday
@@ -1416,8 +1416,8 @@ I sing alone in here every night, and there's nobody to tell me to stop.
 
 @intro_s0924_02
 #: category=intro for_song=s0924_neon_on_the_horizon
-Which Way You Leaning, on Last Hope Radio.
-Take your time. They won't, but you can.
+Crystal Avenue here. Sign your cards, everybody.
+That's the lesson of Those Flowers Were From Me.
 
 @intro_s0925_02
 #: category=intro for_song=s0925_request_line_romance
@@ -1653,8 +1653,8 @@ I Wasn't Finished. Nikki Vale.
 
 @intro_s0964_02
 #: category=intro for_song=s0964_boardwalk_fireworks
-He's smooth, folks.
-This is Talk Of The Room.
+Check the List Again, by Kyle Brandon.
+I've never been on a list. Except at the dentist.
 
 @intro_s0965_02
 #: category=intro for_song=s0965_busy_signal_heart

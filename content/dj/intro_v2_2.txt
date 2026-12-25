@@ -250,8 +250,8 @@ Chip, it's five days. Breathe. Iron something else.
 
 @intro_s0385_02
 #: category=intro for_song=s0385_ice_on_the_windshield
-Soft On Purpose.
-I'm soft by accident, mostly around the middle.
+Here's Brent Ashworth with I'll Believe for Both of Us.
+I'd take that deal. I'm running low.
 
 @intro_s0386_02
 #: category=intro for_song=s0386_bluebird_morning
@@ -514,9 +514,8 @@ She Might Say Yes. She might.
 
 @intro_s0430_02
 #: category=intro for_song=s0430_prom_date_roulette
-Crystal Avenue hung a sign on the door.
-Do Not Disturb Us.
-I'll just leave the record here and go.
+Here are three women being honest.
+Crystal Avenue, Way Too Soon for This. Nobody hide your toothbrush.
 
 @intro_s0431_02
 #: category=intro for_song=s0431_grocery_store_choreography
@@ -775,8 +774,8 @@ Nobody ever defended me like that. A dog barked at someone once.
 
 @intro_s0474_02
 #: category=intro for_song=s0474_weekend_contractor
-The Long Way Down.
-It's got a bounce to it, for a sad man. I admire that in him.
+This is Nobody to Tell by Brent Ashworth.
+If you got good news today, I'd like to hear it.
 
 @intro_s0475_02
 #: category=intro for_song=s0475_rent_is_due_love_is_too
@@ -785,8 +784,8 @@ That's the whole trip. Our Holiday at Home.
 
 @intro_s0476_02
 #: category=intro for_song=s0476_landing_on_my_feet
-You Let Go First.
-I never know what to do with my hands anyway. This doesn't help.
+She said she'd think about it.
+That's Ask Me One More Time, Crystal Avenue. Just say yes, people.
 
 @intro_s0477_02
 #: category=intro for_song=s0477_laid_off_but_not_laid_down

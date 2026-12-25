@@ -1,6 +1,6 @@
-# watch me walk back in: 2026-12 mainstream rewrite, batch 5
+# watch me open monday: 2026-12 mainstream rewrite, batch 5
 id: s0087_mall_fountain_wishes
-title: Watch Me Walk Back In
+title: Watch Me Open Monday
 artist: a074_crystal_avenue
 year: 1988
 genre: pop80s
@@ -10,45 +10,52 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: hope, night
+themes: work, hope, freedom
 vocal: group
 source: library
 bpm: 125
 key: A major
 style: Late 1980s nocturnal vocal-group pop hit single built on layered glassy synthesizers and clean, liquid guitar. A crisp drum machine in a straight, driving beat, with a bold lead-synth hook. Three women sing in close, silky harmony with one airy lead. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 8701
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse pre chorus verse2 pre chorus bridge chorus chorus outro
 
 [section intro]
-bars: 12
+bars: 8
 
 [section verse]
-bars: 12
-lyrics: You thought I slipped away
-lyrics: You thought the night was through
-lyrics: I fixed my face, I found my nerve
-lyrics: I'm coming back for you
+bars: 8
+lyrics: You said I'd never do it
+lyrics: You said it with a smile
+lyrics: You patted me right on the head
+lyrics: I let you for a while
+
+[section pre]
+bars: 4
+lyrics: Well, I signed the lease today
+lyrics: (She signed it! She signed!)
 
 [section chorus]
 bars: 12
-lyrics: Watch me walk back in (walk back in)
-lyrics: Head up, eyes on you
-lyrics: Watch me walk back in (walk back in)
-lyrics: I'm not done, are you?
+lyrics: Watch me open Monday
+lyrics: My name above the door
+lyrics: I don't need you to clap for me
+lyrics: (Clap, clap)
+lyrics: I've got hands of my own
+lyrics: Watch me open Monday
 
 [section verse2]
-bars: 12
-lyrics: Last time I let it go
-lyrics: Last time I played it small
-lyrics: This time I'll cross the whole wide floor
-lyrics: Or I won't cross at all
+bars: 8
+lyrics: I sold my ring to pay for paint
+lyrics: It was a pretty thing
+lyrics: The walls are yellow now, and wow
+lyrics: They beat a diamond ring
 
 [section bridge]
-bars: 12
-lyrics: Say the word, say the word
-lyrics: Or look away
-lyrics: Say the word, say the word
-lyrics: I'd rather stay
+bars: 8
+lyrics: Okay, I'm scared to death
+lyrics: I haven't slept all week
+lyrics: But I would rather fall on my face
+lyrics: Than sit there, small and meek
 
 [section outro]
-bars: 12
+bars: 8

@@ -1,6 +1,6 @@
-# you let go first: 2026-12 mainstream rewrite, batch 5
+# ask me one more time: 2026-12 mainstream rewrite, batch 5
 id: s0476_landing_on_my_feet
-title: You Let Go First
+title: Ask Me One More Time
 artist: a074_crystal_avenue
 year: 1988
 genre: pop80s
@@ -10,48 +10,49 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: loss, love
+themes: love, loss
 vocal: group
 source: library
 bpm: 97
 key: C minor
 style: Late 1980s nocturnal vocal-group pop hit single built on layered glassy synthesizers and clean, liquid guitar. Hard programmed drums up front in a bouncing, danceable groove, with a saxophone answering the voice, warm electric piano and a bold lead-synth hook. Three women sing in close, silky harmony with one airy lead. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 45423
-form: intro chorus verse chorus verse2 chorus solo bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
-[section chorus]
-bars: 8
-lyrics: You let go first
-lyrics: I felt your fingers leave
-lyrics: You let go first
-lyrics: Now what do I do with me?
-
 [section verse]
 bars: 8
-lyrics: We stood there on the platform
-lyrics: Smiling like we meant it
-lyrics: You said a little something
-lyrics: I pretended that I kept it
+lyrics: You asked me, "Will you stay?"
+lyrics: I wanted to look cool
+lyrics: I said, "I'll think about it"
+lyrics: I'm such a clever fool
+
+[section chorus]
+bars: 8
+lyrics: Ask me one more time
+lyrics: (One more time)
+lyrics: I won't play it cool
+lyrics: Ask me one more time
+lyrics: I'll say yes before you're through
 
 [section verse2]
 bars: 8
-lyrics: My hand is still half open
-lyrics: It hasn't got the news
-lyrics: It's waiting in my pocket
-lyrics: For something it can't use
+lyrics: I see you at the parties
+lyrics: You're friendly and polite
+lyrics: I laugh at nothing, loudly
+lyrics: So you can see I'm all right
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: I would have held on (held on)
-lyrics: I would have held all night
-lyrics: I would have held on (held on)
-lyrics: Till you got it right
+lyrics: I've never been the first to bend
+lyrics: I've never said I'm wrong
+lyrics: I'm saying it, I'm wrong, I'm wrong
+lyrics: I've missed you all along
 
 [section outro]
 bars: 8

@@ -1,6 +1,6 @@
-# no more sitting pretty: 2026-12 mainstream rewrite, batch 5
+# pay me what i'm worth: 2026-12 mainstream rewrite, batch 5
 id: s1622_food_court_pennies
-title: No More Sitting Pretty
+title: Pay Me What I'm Worth
 artist: a074_crystal_avenue
 year: 1988
 genre: pop80s
@@ -10,45 +10,46 @@ tod: day
 weather: any
 season: any
 phase: any
-themes: freedom, friends
+themes: work, freedom, humor
 vocal: group
 source: library
 bpm: 130
 key: C major
 style: Late 1980s nocturnal vocal-group pop hit single built on layered glassy synthesizers and clean, liquid guitar. Steady, uncluttered drums in a bouncing, danceable groove, with busy hand percussion, warm electric piano and soft, atmospheric synth pads. Three women sing in close, silky harmony with one airy lead. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 41622
-form: intro chorus verse chorus verse2 chorus post chorus outro
+form: intro chorus verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
-bars: 12
+bars: 8
 
 [section chorus]
 bars: 12
-lyrics: No more sitting pretty
-lyrics: No more waiting to be asked
-lyrics: No more sitting pretty
-lyrics: Kiss your caution off your glass
+lyrics: Pay me what I'm worth
+lyrics: (Pay her! Pay her!)
+lyrics: I can count, you know
+lyrics: Pay me what I'm worth
+lyrics: Or wave and watch me go
 
 [section verse]
-bars: 12
-lyrics: All you lovely people
-lyrics: Lined up by the door
-lyrics: Guarding someone's handbag
-lyrics: Staring at the floor
+bars: 8
+lyrics: I make your morning coffee
+lyrics: I fix what you forget
+lyrics: I wrote that speech you're proud of
+lyrics: You haven't thanked me yet
 
 [section verse2]
-bars: 12
-lyrics: You say your shoes are pinching
-lyrics: Kick them in the air
-lyrics: You say your ex is watching
-lyrics: Good, then give a stare
+bars: 8
+lyrics: You say the times are hard
+lyrics: You say it from your boat
+lyrics: You send me a nice postcard
+lyrics: "Wish you were here," you wrote
 
-[section post]
-bars: 12
-lyrics: Up, up, everybody up
-lyrics: Up, up, that's enough
-lyrics: Up, up, everybody up
-lyrics: Hey! Hey!
+[section bridge]
+bars: 8
+lyrics: I've got my speech all ready
+lyrics: I've got my box to pack
+lyrics: Say a number, make it big
+lyrics: Or I'm not coming back
 
 [section outro]
-bars: 12
+bars: 8

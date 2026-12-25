@@ -451,8 +451,8 @@ I Lied When We Met.
 
 @intro_s0087_02
 #: category=intro for_song=s0087_mall_fountain_wishes
-Three voices, and all of them braver than me.
-This one's Watch Me Walk Back In.
+Watch Me Open Monday. Crystal Avenue.
+She sold a ring for paint. I once sold a lamp for sandwiches.
 
 @intro_s0088_02
 #: category=intro for_song=s0088_clock_out_dance
@@ -481,8 +481,8 @@ At my door there's no list. There's a chair against it, but no list.
 
 @intro_s0093_02
 #: category=intro for_song=s0093_second_wind
-Hold onto something.
-This is Before The Ground Gives.
+Here's Before I Lose My Nerve by Brent Ashworth.
+I lost mine somewhere in 1987. Still looking.
 
 @intro_s0094_02
 #: category=intro for_song=s0094_slow_dance_in_the_kitchen
@@ -1054,8 +1054,8 @@ Now You Wait. Somebody's standing downstairs, and she knows it.
 
 @intro_s0206_02
 #: category=intro for_song=s0206_double_shift_dreams
-Brent goes way up there on this one.
-Thin Air. Mind your ears, and your heart.
+He named the children by three o'clock.
+That's I Never Fall This Fast, Brent Ashworth. Breathe, buddy.
 
 @intro_s0207_02
 #: category=intro for_song=s0207_fade_and_fix
@@ -1277,8 +1277,8 @@ She is not great. But she's doing a very good job of saying it.
 
 @intro_s0250_02
 #: category=intro for_song=s0250_dad_dances_anyway
-If you've been thinking it over too long,
-here's Both Feet.
+Brent Ashworth knows two chords.
+A Late Starter. That's two more than me.
 
 @intro_s0251_02
 #: category=intro for_song=s0251_before_mom_gets_home
@@ -1731,8 +1731,8 @@ I Can't Act Normal.
 
 @intro_s0340_02
 #: category=intro for_song=s0340_top_down_to_taylorsville
-For anybody who just set somebody down.
-Lighter Without You.
+King on Twelve Dollars, Brent Ashworth.
+Twelve whole dollars. Look at Mister Moneybags.
 
 @intro_s0341_02
 #: category=intro for_song=s0341_bus_station_boy

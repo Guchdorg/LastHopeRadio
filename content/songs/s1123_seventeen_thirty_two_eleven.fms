@@ -1,6 +1,6 @@
-# keep your version: 2026-12 mainstream rewrite, batch 5
+# you believed the talk: 2026-12 mainstream rewrite, batch 5
 id: s1123_seventeen_thirty_two_eleven
-title: Keep Your Version
+title: You Believed the Talk
 artist: a180_kyle_brandon
 year: 1989
 genre: pop80s
@@ -10,45 +10,46 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: loss
+themes: love, loss, friends
 vocal: m
 source: library
 bpm: 92
 key: Eb major
 style: Late 1980s new jack swing pop hit single built on swung drum machine and a deep synth bass. Steady, uncluttered drums in a slow, swaying pulse, with strummed acoustic guitar, piano chords and soft, atmospheric synth pads. A silky, sensual grown man sings with agile runs. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 69103
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: I hear you tell it different
-lyrics: I hear I never tried
-lyrics: I hear you were the lonely one
-lyrics: I hear I'm the one who lied
+lyrics: They say I've got someone uptown
+lyrics: They say I've got two more
+lyrics: They say I never sleep at home
+lyrics: They've never seen me snore
 
 [section chorus]
 bars: 8
-lyrics: Keep your version, baby
-lyrics: Pass it all around
-lyrics: Keep your version, baby
-lyrics: I won't shout it down
+lyrics: And you believed the talk
+lyrics: You believed it all
+lyrics: I was only yours
+lyrics: And you never let me call
+lyrics: You believed the talk
 
 [section verse2]
 bars: 8
-lyrics: I know who called at midnight
-lyrics: I know who didn't call
-lyrics: I know whose arms were open
-lyrics: I'm not telling them at all
+lyrics: I used to be that kind of man
+lyrics: I won't say that I wasn't
+lyrics: But then I met you, and I stopped
+lyrics: A man in love just doesn't
 
 [section bridge]
 bars: 8
-lyrics: You still sleep in my shirt
-lyrics: The blue one, torn
-lyrics: Tell them I was cold, love
-lyrics: You know I was warm
+lyrics: Ask the man who sells me soup
+lyrics: Ask him where I've been
+lyrics: Right there at his counter
+lyrics: Missing you again
 
 [section outro]
 bars: 8

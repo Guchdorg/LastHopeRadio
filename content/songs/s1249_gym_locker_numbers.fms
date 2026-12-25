@@ -1,6 +1,6 @@
-# inch by inch: 2026-12 mainstream rewrite, batch 5
+# you make the first move: 2026-12 mainstream rewrite, batch 5
 id: s1249_gym_locker_numbers
-title: Inch By Inch
+title: You Make the First Move
 artist: a180_kyle_brandon
 year: 1989
 genre: pop80s
@@ -24,34 +24,35 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: Don't move too quickly
-lyrics: The night is paper thin
-lyrics: One look to let me closer
-lyrics: One sigh to let me in
+lyrics: I always make the first move
+lyrics: I'm famous for the line
+lyrics: But you just sit there smiling
+lyrics: And slowly sip your wine
 
 [section chorus]
-bars: 8
-lyrics: Inch by inch (inch by inch)
-lyrics: Tell me if it's right
-lyrics: Inch by inch (inch by inch)
-lyrics: We can take all night
+bars: 12
+lyrics: You make the first move
+lyrics: (Your move, your move)
+lyrics: I'm begging you to
+lyrics: You make the first move
+lyrics: And I'll follow you
 
 [section verse2]
 bars: 8
-lyrics: Your fingers on my collar
-lyrics: Your breathing on my ear
-lyrics: You know what you are doing
-lyrics: Your shoe just disappeared
+lyrics: I fixed my collar twice now
+lyrics: I've flexed, I've tossed my head
+lyrics: You yawned and checked your lipstick
+lyrics: And asked for bread instead
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Stop if you want to
-lyrics: Say if you do
-lyrics: The candle's given up
-lyrics: But we're not through
+lyrics: All right, I'm only human
+lyrics: All right, I want you bad
+lyrics: Just touch my hand, that's all it takes
+lyrics: It's the best night I've had
 
 [section outro]
 bars: 8

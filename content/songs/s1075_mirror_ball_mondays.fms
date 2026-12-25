@@ -1,6 +1,6 @@
-# call me something new: 2026-12 mainstream rewrite, batch 5
+# get my autograph now: 2026-12 mainstream rewrite, batch 5
 id: s1075_mirror_ball_mondays
-title: Call Me Something New
+title: Get My Autograph Now
 artist: a220_tavia_sterling
 year: 1983
 genre: pop80s
@@ -10,45 +10,46 @@ tod: day
 weather: any
 season: any
 phase: any
-themes: freedom, rebuilding
+themes: hope, work
 vocal: f
 source: library
 bpm: 136
 key: E major
 style: Early 1980s superstar dance-pop hit single built on pumping synth bass and dramatic, bold synthesizers. Steady, uncluttered drums in a straight, driving beat, with clean, clipped rhythm guitar and a bold lead-synth hook. A bold, magnetic woman sings with cool authority, sometimes just speaking. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 7836
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro chorus verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
-bars: 12
-
-[section verse]
-bars: 12
-lyrics: I cut off all my yesterdays
-lyrics: I left them on the floor
-lyrics: You're looking for that woman
-lyrics: She isn't here anymore
+bars: 8
 
 [section chorus]
 bars: 12
-lyrics: Call me something new
-lyrics: Something with a shine
-lyrics: Call me something new
-lyrics: The old one isn't mine
+lyrics: Get my autograph now
+lyrics: (Now, now!)
+lyrics: While I still have the time
+lyrics: Get my autograph now
+lyrics: It's only one small line
+
+[section verse]
+bars: 8
+lyrics: Yes, I wait on tables
+lyrics: Yes, I bring you pie
+lyrics: Look at me a little longer
+lyrics: You'll be bragging by July
 
 [section verse2]
-bars: 12
-lyrics: I like the way I'm walking
-lyrics: I like this shade of red
-lyrics: I like the things I'm thinking
-lyrics: Since I got out of my head
+bars: 8
+lyrics: You laugh, you think I'm joking
+lyrics: You want your check, I see
+lyrics: One day you'll pay a lot of cash
+lyrics: To sit this close to me
 
 [section bridge]
-bars: 12
-lyrics: Listen when I say it
-lyrics: No, you may not guess
-lyrics: Listen when I say it
-lyrics: The answer's only yes
+bars: 8
+lyrics: (Spoken) Honey, listen
+lyrics: I have nothing in the bank
+lyrics: But I know who I am
+lyrics: You're welcome. No need to thank.
 
 [section outro]
-bars: 12
+bars: 8

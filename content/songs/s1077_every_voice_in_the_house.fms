@@ -1,6 +1,6 @@
-# you may stay: 2026-12 mainstream rewrite, batch 5
+# i'll take the quiet one: 2026-12 mainstream rewrite, batch 5
 id: s1077_every_voice_in_the_house
-title: You May Stay
+title: I'll Take the Quiet One
 artist: a220_tavia_sterling
 year: 1988
 genre: pop80s
@@ -10,48 +10,46 @@ tod: evening
 weather: any
 season: any
 phase: any
-themes: love
+themes: love, humor
 vocal: f
 source: library
 bpm: 70
 key: D minor
 style: Late 1980s superstar dance-pop hit single built on pumping synth bass and dramatic, bold synthesizers. Steady, uncluttered drums in a straight, driving beat, with piano chords and soft, atmospheric synth pads. A bold, magnetic woman sings with cool authority, sometimes just speaking. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 7850
-form: intro verse chorus verse2 chorus bridge chorus solo chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 4
 
 [section verse]
 bars: 4
-lyrics: I've shown a lot of people
-lyrics: The quickest way outside
-lyrics: I never liked a toothbrush
-lyrics: That wasn't mine inside
+lyrics: The loud ones bought me champagne
+lyrics: They told me who they know
+lyrics: You sat there with one glass of wine
+lyrics: And said you had to go
 
 [section chorus]
-bars: 4
-lyrics: You may stay
-lyrics: I have thought it through
-lyrics: You may stay
-lyrics: I made room for you
+bars: 8
+lyrics: I'll take the quiet one
+lyrics: Yes, you
+lyrics: I'll take the quiet one
+lyrics: Don't look around, it's you
+lyrics: I'll take the quiet one
 
 [section verse2]
 bars: 4
-lyrics: You didn't try to win me
-lyrics: You didn't try to tame
-lyrics: You sat there being gentle
-lyrics: And softly said my name
+lyrics: You blush when I say "darling"
+lyrics: You drop things when I'm near
+lyrics: I talk enough for both of us
+lyrics: You only need to hear
 
 [section bridge]
 bars: 4
-lyrics: Don't look so surprised
-lyrics: I can be kind
-lyrics: Don't look so surprised
-lyrics: I changed my mind
-
-[section solo]
-bars: 4
+lyrics: (Spoken) You like stamps?
+lyrics: You collect them? Really?
+lyrics: Fine
+lyrics: Show me every one
 
 [section outro]
 bars: 4

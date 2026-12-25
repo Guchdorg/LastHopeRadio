@@ -125,8 +125,8 @@ Tell Me I Didn't Sing. I'm sorry, fellas. You sang.
 
 @intro_s0924_01
 #: category=intro for_song=s0924_neon_on_the_horizon
-Crystal Avenue wants to know something.
-Which Way You Leaning. Me, I'm leaning on the desk.
+Those Flowers Were From Me. Crystal Avenue.
+Floor ten, you should be ashamed.
 
 @intro_s0925_01
 #: category=intro for_song=s0925_request_line_romance

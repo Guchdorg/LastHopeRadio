@@ -1,6 +1,6 @@
-# one thing i can't command: 2026-12 mainstream rewrite, batch 5
+# she's nicer than me: 2026-12 mainstream rewrite, batch 5
 id: s1417_photobooth_strip
-title: One Thing I Can't Command
+title: She's Nicer Than Me
 artist: a220_tavia_sterling
 year: 1987
 genre: pop80s
@@ -10,41 +10,45 @@ tod: any
 weather: any
 season: any
 phase: any
-themes: love, loss
+themes: loss, love
 vocal: f
 source: library
 bpm: 86
 key: E major
 style: Late 1980s superstar dance-pop hit single built on pumping synth bass and dramatic, bold synthesizers. Steady, uncluttered drums in a slow, swaying pulse, with a bright overdriven guitar line, piano chords, warm electric piano and soft, atmospheric synth pads. A bold, magnetic woman sings with cool authority, sometimes just speaking. The delivery is dry and direct, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 22415
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: I raise a single eyebrow
-lyrics: The band begins to play
-lyrics: I tap one scarlet fingernail
-lyrics: And waiters run my way
+lyrics: I met your new one Friday
+lyrics: I came to pick a fight
+lyrics: She asked me if I'm doing well
+lyrics: She hoped I slept all right
 
 [section chorus]
 bars: 8
-lyrics: One thing I can't command
-lyrics: I can make a diamond crack
-lyrics: One thing I can't command
-lyrics: I can't make you want me back
+lyrics: She's nicer than me
+lyrics: I hate to agree
+lyrics: She's kind to you, she's kind to me
+lyrics: She's nicer than me
 
 [section verse2]
 bars: 8
-lyrics: I ordered you to miss me
-lyrics: I said it to the door
-lyrics: I sent a car at midnight
-lyrics: It drove home, nothing more
+lyrics: I never asked about your day
+lyrics: I talked about my own
+lyrics: She knows you take your coffee black
+lyrics: I guess I should have known
 
-[section solo]
+[section bridge]
 bars: 8
+lyrics: So keep her, and be happy
+lyrics: I mean it, more or less
+lyrics: I'll be the one who got away
+lyrics: And looked great in that dress
 
 [section outro]
 bars: 8
