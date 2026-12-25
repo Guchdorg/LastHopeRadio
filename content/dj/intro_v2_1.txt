@@ -481,8 +481,9 @@ This is You Quoted Me.
 
 @intro_s0092_02
 #: category=intro for_song=s0092_sparklers
-Lawn chairs, paper hats and dogs barking at the sky. Rocket Summer Club wrote a song about sparklers.
-It's Sparklers, from eighty-five.
+This is Barefoot by Midnight, from eighty-five.
+Rocket Summer Club.
+Loosen something. I've loosened my cardigan.
 
 @intro_s0093_02
 #: category=intro for_song=s0093_second_wind
@@ -498,13 +499,15 @@ I'm rooting for him, against my better judgment.
 
 @intro_s0095_02
 #: category=intro for_song=s0095_sun_through_the_screen_door
-A robin with a worm, a sprinkler spinning, a neighbor waving from the porch. Mandy Kessler, ninety-one.
-Sun Through the Screen Door.
+Mandy Kessler, Four Dollars an Hour.
+It's about what a sitter costs.
+The rest of it I'll let her explain.
 
 @intro_s0096_02
 #: category=intro for_song=s0096_gym_floor_confetti
-Crepe paper on the hoop, a punch bowl with a tiny leak, and Bobby in a rented suit. Pastel Riot, eighty-eight.
-Gym Floor Confetti.
+Pastel Riot, Table Nineteen.
+Every wedding has one, out by the kitchen.
+I usually get it. The beans are fine.
 
 @intro_s0097_02
 #: category=intro for_song=s0097_quarter_in_the_payphone
@@ -1300,8 +1303,9 @@ This one is for the rest of us.
 
 @intro_s0251_02
 #: category=intro for_song=s0251_before_mom_gets_home
-Macaroni on the stove, a dog out of control, and the brother's shoes on the wrong feet. Mandy Kessler, ninety-one.
-Before Mom Gets Home.
+Not That Tired, Mandy Kessler, ninety-one.
+Somebody gets invited over very late.
+Bring the coffee. Don't ask me why.
 
 @intro_s0252_02
 #: category=intro for_song=s0252_grandma_still_gets_down
@@ -1530,8 +1534,9 @@ I'd leave the room, but I'm the one playing it.
 
 @intro_s0296_02
 #: category=intro for_song=s0296_dress_rehearsal_heart
-We practiced every line for months, and the other actor left town. Mandy Kessler, ninety-one.
-Dress Rehearsal Heart.
+This is Till Sunday at Six, by Mandy Kessler.
+A plastic dragon, a painted door, a table for one.
+I'd have sat with her. Quietly.
 
 @intro_s0297_02
 #: category=intro for_song=s0297_take_your_time_with_me
@@ -1760,8 +1765,9 @@ I've had the same chair for quite a while.
 
 @intro_s0341_02
 #: category=intro for_song=s0341_bus_station_boy
-He's got a torn paperback and no idea where he's going. Mandy Kessler, ninety-one.
-Bus Station Boy.
+Mandy Kessler, nineteen ninety-one.
+This one is for Donna at the claims desk, I guess.
+He Can Count.
 
 @intro_s0342_02
 #: category=intro for_song=s0342_cross_that_bridge_tonight tod=evening

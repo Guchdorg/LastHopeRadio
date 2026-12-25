@@ -1,55 +1,53 @@
-# my name on the door: batch W
+# that kitchen chair: 2026-12-25 rewrite
 id: s0803_punching_in
-title: My Name on the Door
+title: That Kitchen Chair
 artist: a075_mandy_kessler
 year: 1991
 genre: pop80s
-mood: upbeat, hopeful
-energy: 4
+mood: melancholy, tender
+energy: 2
 tod: morning
-weather: clear
+weather: any
 season: any
 phase: any
-themes: work, hope, freedom
+themes: love, family, home
 vocal: f
-bpm: 120
-style: late-eighties pop, bright keyboards, programmed drums, bouncy bass, cheerful female vocal, bouncy and shiny, early 1990s
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:40
 source: library
+bpm: 80
+style: 1991 quiet storm slow jam, minor key, brushed drum machine, round synth bass, glassy electric piano, close frank adult female vocal, breathy harmonies, careful and yearning
 seed: 82227
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:48
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
-bars: 12
-lyrics: I gave my notice on a Friday night
-lyrics: Took every dime that I'd been sitting on
-lyrics: Two swivel chairs, a mirror and a light
-lyrics: And just like that the steady job is gone
-lyrics: So I put on my best and bravest face
-lyrics: And painted my gold letters on the door
+bars: 8
+lyrics: Since August you've slipped out at quarter to five
+lyrics: Your boots in your hand so the floorboards stay quiet
+lyrics: This morning you're lazy, you stretch and you yawn
+lyrics: And you hook out a chair like you've always belonged
 [section chorus]
 bars: 8
-lyrics: My name on the door, my name on the door
-lyrics: I don't have to ask for Saturdays no more
-lyrics: I might go broke, but I'll be broke and sure
-lyrics: With my name, my name on the door
-[section verse2 < verse]
-bars: 12
-lyrics: By half past ten I've swept the floor three times
-lyrics: The telephone's as quiet as it's new
-lyrics: I've read my horoscope and counted dimes
-lyrics: And practiced saying, Friday? Full till two
-lyrics: At noon a man came in to use the phone
-lyrics: At two I cut my own bangs, all alone
-[section solo]
-bars: 12
+lyrics: Don't sit in that chair
+lyrics: Unless you can sit there in May
+lyrics: Don't pour him his milk
+lyrics: If you're only just passing this way
+lyrics: I can lose you, I've lost before
+lyrics: He's six, and he'll wait by the door
+lyrics: So think, baby, think, standing there
+lyrics: Before you sit down in that chair
+[section verse2]
+bars: 8
+lyrics: He'll ask if you whistle, he'll show you a scab
+lyrics: He'll want you to watch him, he'll reach out and grab
+lyrics: Your sleeve with his syrup, your heart if he can
+lyrics: He doesn't hold back, he's not that kind of man
 [section bridge]
 bars: 8
-lyrics: Then ten to five, guess who comes walking by
-lyrics: My old boss with a perm gone badly wrong
-lyrics: She says, can you fix this before my date?
-lyrics: I say, Sit down. It's double. And you'll wait.
+lyrics: You're young and you're honest, you mean what you say
+lyrics: But meaning it now isn't meaning to stay
+lyrics: I want you right there with your hair standing up
+lyrics: And God help me, I'm already filling your cup
 [section outro]
 bars: 4

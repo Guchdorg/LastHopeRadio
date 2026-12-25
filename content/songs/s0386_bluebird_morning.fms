@@ -1,53 +1,57 @@
-# bluebird morning: est 2:58
+# the whole bed: 2026-12-25 rewrite
 id: s0386_bluebird_morning
-title: Bluebird Morning
+title: The Whole Bed
 artist: a075_mandy_kessler
 year: 1991
 genre: pop80s
-mood: upbeat, tender
+mood: upbeat, defiant
 energy: 4
-tod: morning
-weather: clear
-season: spring
+tod: any
+weather: any
+season: any
 phase: any
-themes: nature, love, hope
+themes: freedom, home, humor
 vocal: f
 source: library
 bpm: 118
-style: late-eighties pop, bright keyboards, programmed drums, bouncy bass, cheerful female vocal, early 1990s sheen, sunny and bouncy, sweet chorus
+style: bright 1991 house pop, joyful house piano, bouncing synth bass, snapping drum machine, big frank adult female vocal, gospel backing voices, triumphant
 seed: 38617
-form: intro verse prechorus chorus verse2 prechorus chorus bridge solo chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:32
 
 [section intro]
-bars: 8
-[section verse]
-bars: 8
-lyrics: There's a box on a fencepost that my father built last year
-lyrics: and a pair of little visitors have moved in, loud and clear
-lyrics: flash of blue, flash of rust, they're hauling twigs and hay
-lyrics: building up a family on the first of April day
-[section prechorus]
 bars: 4
-lyrics: Watch them, watch them, watch them go
-lyrics: it's the kind of happiness that you can't help but know
+[section verse]
+bars: 16
+lyrics: I dragged our old mattress down two flights of stairs
+lyrics: With the dent on his side and the burns from cigars
+lyrics: I signed for a new one, twelve payments, no less
+lyrics: I lay down in my slip and I said to it, "Yes"
+lyrics: I'm thirty-six years old and I never knew
+lyrics: How far I could stretch if I wanted to
 [section chorus]
+bars: 16
+lyrics: I've got the whole bed
+lyrics: Corner to corner, foot to head
+lyrics: No one to snore and no one to please
+lyrics: Nobody's elbows, nobody's knees
+lyrics: I've got the whole bed
+lyrics: The whole, whole bed
+[section verse2]
+bars: 16
+lyrics: Some Friday a fellow might visit, who knows
+lyrics: I'd lend him a pillow, I'd help with his clothes
+lyrics: He can borrow the left, but it's only a loan
+lyrics: Come morning he goes and it's back to my own
+lyrics: My sister says, "Carol, you'll end up alone"
+lyrics: I was lonelier, honey, with that man at home
+[section solo]
 bars: 8
-lyrics: Bluebird morning, bluebird morning
-lyrics: sing me something, sing me something sweet
-lyrics: bluebird morning, bluebird morning
-lyrics: the whole wide world is at my feet
-[section verse2 < verse]
-lyrics: Five pale eggs of sky are lying in a cup of grass
-lyrics: and I tiptoe by in sneakers so the parents let me pass
-lyrics: I'm waiting for the hatching and I'm counting up the days
-lyrics: In the golden light of morning, through a sparkling haze
 [section bridge]
 bars: 8
-lyrics: Everything is nesting, everything is new
-lyrics: I'm learning from the bluebird what a heart's supposed to do
-lyrics: build it in a small place, fill it up with care
-lyrics: and sing about it daily to the early morning air
+lyrics: Eight years on the edge with one arm to the floor
+lyrics: Giving him room he could snore in, and more
+lyrics: Saying, "I'm fine," with my nose to the wall
+lyrics: I'm done with the edge. I'm the middle. That's all
 [section outro]
-bars: 8
-[section solo]
-bars: 16
+bars: 4

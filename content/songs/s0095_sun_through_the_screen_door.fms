@@ -1,54 +1,59 @@
-# sun through the screen door: batch C song
+# four dollars an hour: 2026-12-25 rewrite
 id: s0095_sun_through_the_screen_door
-title: Sun Through the Screen Door
+title: Four Dollars an Hour
 artist: a075_mandy_kessler
 year: 1991
 genre: pop80s
-mood: upbeat, hopeful
+mood: defiant, wry
 energy: 4
-tod: morning
-weather: clear
-season: summer
+tod: night
+weather: any
+season: any
 phase: any
-themes: home, small_town, hope
+themes: love, night, humor
 vocal: f
 source: library
-bpm: 124
-style: late-eighties-style pop, bright keyboards, programmed drums, bouncy bass, cheerful clear female vocal, handclaps, sunny 1991 production
+bpm: 100
+style: sultry 1991 adult pop, new jack swing drum machine, rolling synth bass, warm electric piano, frank husky adult female vocal, stacked harmonies, grown and teasing
 seed: 9501
-form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
-# est 2:50
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:02
 
 [section intro]
-bars: 8
-[section verse]
-bars: 8
-lyrics: The screen door slaps behind my feet
-lyrics: the grass is wet with dew
-lyrics: the neighbor's waving from his porch
-lyrics: and he's got nothing to do
-[section pre]
 bars: 4
-lyrics: Hey, the day is on its way
+[section verse]
+bars: 16
+lyrics: We're parked two houses down the street
+lyrics: You've got the heater on my feet
+lyrics: I told the sitter half past ten
+lyrics: It's ten fifteen, do that again
+lyrics: Mrs. Dudek knits and waits
+lyrics: She charges extra when I'm late
+lyrics: I've got nine dollars and a dime
+lyrics: Let's see how much that buys in time
 [section chorus]
 bars: 8
-lyrics: Sun through the screen door, light up the floor
-lyrics: sun through the screen door, who could ask for more
-lyrics: the coffee's on, the day is long
-lyrics: sun through the screen door, singing me a song
+lyrics: Four dollars an hour, and worth every cent
+lyrics: Kiss me like I'm not behind on the rent
+lyrics: The windows are fogging, the meter runs on
+lyrics: Four dollars an hour till the money's all gone
 [section verse2]
-bars: 8
-lyrics: A robin's got a worm to fight
-lyrics: the sprinkler spins around
-lyrics: my sister's in her bathing suit
-lyrics: and the dog's begun to bound
+bars: 16
+lyrics: You're twenty-seven, you've got all night
+lyrics: You want to wait till the moment's right
+lyrics: Honey, this moment's on the clock
+lyrics: So hush a minute and check that lock
+lyrics: I haven't folded up like this
+lyrics: Since nineteen eighty, for a lesser kiss
+lyrics: There's a gearshift jabbing into me
+lyrics: And my kid's left sneaker under my knee
 [section solo]
-bars: 8
+bars: 4
 [section bridge]
 bars: 8
-lyrics: Nothing's very big today
-lyrics: nothing's very hard
-lyrics: I'm sitting on the front step
-lyrics: with the sunshine in the yard
+lyrics: The porch light blinks, it blinks again
+lyrics: She's tapping on her watch, and then
+lyrics: I roll the window down and shout
+lyrics: "Another hour! I'm not coming out!"
 [section outro]
-bars: 8
+bars: 4

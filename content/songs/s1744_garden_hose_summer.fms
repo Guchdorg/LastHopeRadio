@@ -1,63 +1,54 @@
-# leave the freezer open: batch B16
+# who taught you that: 2026-12-25 rewrite
 id: s1744_garden_hose_summer
-title: Leave the Freezer Open
+title: Who Taught You That
 artist: a071_rocket_summer_club
 year: 1985
 genre: pop80s
 mood: upbeat, wry
-energy: 5
-tod: day
-weather: hot
-season: summer
+energy: 4
+tod: night
+weather: any
+season: any
 phase: any
-themes: friends, love, humor
+themes: night, love, humor
 vocal: group
 source: library
-bpm: 140
-style: bouncy synth-pop, mid 1980s, sparkly keys, handclaps, drum machine, group chant chorus
+bpm: 108
+style: sultry 1985 dance-floor synth-pop, slinky synth bass, big keyboard stabs, crisp drum machine, hot male lead with sweaty adult group chant, slow burning groove
 seed: 15806
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:31
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:33
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
 bars: 16
-lyrics: The window unit died
-lyrics: It coughed and then it quit
-lyrics: Five of us inside
-lyrics: And nowhere cool to sit
-lyrics: The landlord's out of town
-lyrics: The rent went up in May
-lyrics: Jenny's sitting down
-lyrics: In the kitchen sink all day
+lyrics: You came in straight from the title firm
+lyrics: Glasses on and a sensible perm
+lyrics: Sensible heels and a sensible skirt
+lyrics: Sipping your soda like it might hurt
+lyrics: Then the bass came walking round
+lyrics: And you set those glasses down
 [section chorus]
-bars: 8
-lyrics: Leave the freezer open
-lyrics: Hey! Leave it open wide
-lyrics: Stick your head beside the peas
-lyrics: And bump me with your side
-lyrics: Leave the freezer open
-lyrics: Hey! Let the meter run
-lyrics: We'll worry how to pay it
-lyrics: Sometime when the summer's done
-[section verse2 < verse]
 bars: 16
-lyrics: Danny sold his bed
-lyrics: To buy a window fan
-lyrics: I got ice instead
-lyrics: And held it in my hand
-lyrics: You said, hold it here
-lyrics: And showed me on your neck
-lyrics: Now it's very clear
-lyrics: I'm gonna be a wreck
-[section solo]
-bars: 8
+lyrics: Who taught you that?
+lyrics: Who taught you that?
+lyrics: The way you go low
+lyrics: And you take your time coming back
+lyrics: Not in a class, not off a chart
+lyrics: Who taught you that?
+lyrics: You're stopping my heart
+[section verse2]
+bars: 16
+lyrics: I put roofs on, I've known heights
+lyrics: Never got dizzy on weeknights
+lyrics: You hooked one finger in my belt
+lyrics: And I felt the tar on my roof start to melt
 [section bridge]
 bars: 8
-lyrics: Friday it got fixed
-lyrics: The air is cold and fine
-lyrics: So why'd you pull the cord
-lyrics: And put your knee on mine
+lyrics: Glasses are gone and your perm's come undone
+lyrics: You're counting my buttons, you're down to one
+lyrics: You whisper the lesson's not nearly through
+lyrics: "Come to my place. There's homework to do."
 [section outro]
-bars: 8
+bars: 4

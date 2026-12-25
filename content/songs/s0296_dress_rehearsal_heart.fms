@@ -1,47 +1,52 @@
-# dress rehearsal heart: est 2:57
+# till sunday at six: 2026-12-25 rewrite
 id: s0296_dress_rehearsal_heart
-title: Dress Rehearsal Heart
+title: Till Sunday at Six
 artist: a075_mandy_kessler
 year: 1991
 genre: pop80s
 mood: melancholy, tender
-energy: 3
+energy: 2
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, loss
+themes: family, loss, home
 vocal: f
 source: library
-bpm: 108
-style: late-eighties pop, bright keyboards, programmed drums, bouncy bass, cheerful female vocal, early 1990s pop ballad, glossy synth pads, steady electronic drums, soft bass, emotive female vocal, lush reverb, wistful and polished
+bpm: 76
+style: 1991 slow jam ballad, minor key, soft drum machine, warm synth bass, lonely electric piano, frank aching adult female vocal, intimate and bare
 seed: 11063
-form: intro verse chorus verse2 chorus solo bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:57
 
+[section intro]
+bars: 4
 [section verse]
 bars: 8
-lyrics: We practiced every line for months inside my head
-lyrics: The way you'd say you loved me, and the things I'd said
-lyrics: I thought it was the real thing, I thought we'd begun
-lyrics: But it was only rehearsal, and now it's done
+lyrics: His father pulls up at six on the dot
+lyrics: I zip up his jacket, I check what he's got
+lyrics: One plastic dragon, two pairs of socks
+lyrics: I smile till the taillights are clear of the block
 [section chorus]
 bars: 8
-lyrics: It was a dress rehearsal heart
-lyrics: We never got to the part
-lyrics: Where it's real, where it's true
-lyrics: Where I'm me, and you're you
-[section verse2 < verse]
-lyrics: Now I'm standing in the wings as the curtain comes down
-lyrics: And the other actor's smiling, and he's leaving town
-lyrics: I still know all my lines, and I still know my place
-lyrics: But there's nobody left to say them to, in this space
+lyrics: Till Sunday at six
+lyrics: The quiet comes to call
+lyrics: Till Sunday at six
+lyrics: I hear the clock in the hall
+lyrics: I've been somebody's mother, I've been somebody's wife
+lyrics: Till Sunday at six
+lyrics: I go looking for my life
+[section verse2]
+bars: 8
+lyrics: The first one, I scrubbed every tile in the bath
+lyrics: The next one, I drove by their house, don't laugh
+lyrics: She'd put in petunias, he'd painted the door
+lyrics: He wouldn't paint nothing for me before
 [section bridge]
 bars: 8
-lyrics: Maybe next time I'll get it right
-lyrics: When the stage is real, and the lights are bright
-[section intro]
-bars: 8
-[section solo]
-bars: 16
+lyrics: This Friday I wore something red out to eat
+lyrics: A table for one, and I took the best seat
+lyrics: The waiter looked sorry, I said, "Don't be.
+lyrics: I've been dishing it out for eight years. Feed me."
 [section outro]
-bars: 8
+bars: 4

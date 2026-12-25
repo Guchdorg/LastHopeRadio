@@ -1608,20 +1608,24 @@
  },
  "s0092_sparklers": {
   "total": 3.3,
+  "best": "Dentist dancing with the cook",
+  "worst": "(rewritten since)",
+  "note": "A serviceable dance-floor shout that does its job but is more barn dance than grown-up pop.",
+  "fix": "Give the singer one specific person whose bare feet and lipstick matter.",
   "scores": {
-   "title": 3,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 3.0,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 3.0,
+   "detail": 3.5,
+   "craft": 3.0,
+   "hook": 3.0
   },
-  "best": "the baby points at every spark",
-  "worst": "and claps along real slow",
-  "note": "A tidy, chantable summer snapshot that does the job, but the scene never moves past lawn-chair inventory until a modest bridge.",
-  "fix": "Give verse 2 one person or event that makes this particular summer the one to hold on to."
+  "ratings": [
+   3.3,
+   3.3
+  ]
  },
  "s0093_second_wind": {
   "total": 3.65,
@@ -1666,38 +1670,46 @@
   ]
  },
  "s0095_sun_through_the_screen_door": {
-  "total": 3.1,
+  "total": 4.35,
+  "best": "Kiss me like I'm not behind on the rent",
+  "worst": "Since nineteen eighty, for a lesser kiss",
+  "note": "A metered makeout with a sitter is a vivid, adult and very funny premise that pays off with the shout from the car window.",
+  "fix": "Untangle the 'since nineteen eighty' couplet so it says plainly how long it has been since she was kissed in a car.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 5.0,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.5,
+   "hook": 4.0
   },
-  "best": "The screen door slaps behind my feet",
-  "worst": "and the dog's begun to bound",
-  "note": "Pleasant and singable, but it is a list of sunny things with no stake, and several rhymes are visibly forced.",
-  "fix": "Add someone she hopes will come up the walk, so the sunny day has something to happen in it."
+  "ratings": [
+   4.4,
+   4.3
+  ]
  },
  "s0096_gym_floor_confetti": {
-  "total": 3.6,
+  "total": 4.25,
+  "best": "A florist, an uncle asleep in the beans",
+  "worst": "She wore all my sweaters, I heard what she owed",
+  "note": "Wedding-seating sarcasm that turns into reluctant desire, with a chantable title.",
+  "fix": "Clarify the second half of the opening line pair so the debt to the bride is not a riddle.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.5,
+   "detail": 5.0,
+   "craft": 4.5,
+   "hook": 4.0
   },
-  "best": "the chaperone's checking his watch",
-  "worst": "which is really not what's happening",
-  "note": "The school-dance detail is lively and fits a gang-vocal band well, but a few lines ('the same notch', 'not what's happening') collapse into filler.",
-  "fix": "Replace the principal couplet with a clean rhyme for 'satin' that shows what the principal is doing."
+  "ratings": [
+   4.4,
+   4.1
+  ]
  },
  "s0097_quarter_in_the_payphone": {
   "total": 3.7,
@@ -4242,21 +4254,25 @@
   ]
  },
  "s0251_before_mom_gets_home": {
-  "total": 3.6,
+  "total": 4.15,
+  "best": "And you ask me what kind of tired I've got",
+  "worst": "And roll to the wall with a hurt little face",
+  "note": "A frank, happy desire song for a worn-out nurse with a ready hook and good working-day detail.",
+  "fix": "Replace the face/face rhyme in the bridge with a fresh image of the ex's sulk.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 3,
-   "artist": 4,
-   "idea": 4,
-   "detail": 3,
-   "craft": 3,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 5.0,
+   "idea": 4.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "My little brother's got his shoes on the wrong feet, I think",
-  "worst": "There's a pot of macaroni and a dog who's out of control",
-  "note": "A clear latchkey-kid premise with a title hook that works, though 'control' rhymes with itself and the second half turns dutiful and soft.",
-  "fix": "Rewrite the fourth line of verse one so it does not rhyme 'control' with 'control', and give the bridge a concrete sign that Mom noticed."
+  "ratings": [
+   4.2,
+   4.1
+  ]
  },
  "s0252_grandma_still_gets_down": {
   "total": 3.15,
@@ -5001,21 +5017,25 @@
   ]
  },
  "s0296_dress_rehearsal_heart": {
-  "total": 3.3,
+  "total": 4.3,
+  "best": "I smile till the taillights are clear of the block",
+  "worst": "I've been dishing it out for eight years. Feed me.",
+  "note": "An unsparing custody-weekend portrait with real objects and a brave turn in the bridge.",
+  "fix": "Smooth the restaurant punch line, which strains to be witty.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 5.0,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "I still know all my lines, and I still know my place",
-  "worst": "But there's nobody left to say them to, in this space",
-  "note": "The theatre conceit is promising but the chorus dissolves into empty phrases.",
-  "fix": "Put a stage image in the chorus, such as an empty house or a missed cue, instead of 'Where I'm me, and you're you'."
+  "ratings": [
+   4.3,
+   4.3
+  ]
  },
  "s0297_take_your_time_with_me": {
   "total": 2.95,
@@ -5756,21 +5776,25 @@
   ]
  },
  "s0341_bus_station_boy": {
-  "total": 3.3,
+  "total": 4.05,
+  "best": "I married my own age, and look how that went",
+  "worst": "To Earl and his chair, and she's hardly been glad",
+  "note": "An amused, adult age-gap brag with good office detail and an honest bridge.",
+  "fix": "Make the title line point more clearly at the age joke, and repair the 'won't/went' landing.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 3,
-   "artist": 3,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 3.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 5.0,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "A paperback with the cover torn and a dogeared page",
-  "worst": "I said that's a good answer, and he answered with a laugh",
-  "note": "A cute meeting with decent detail, but the verses barely rhyme and the chorus is stock pop filler.",
-  "fix": "Rhyme the verses and give the chorus one cheeky line that belongs to this boy."
+  "ratings": [
+   4.0,
+   4.1
+  ]
  },
  "s0342_cross_that_bridge_tonight": {
   "total": 4.0,
@@ -6515,21 +6539,25 @@
   ]
  },
  "s0386_bluebird_morning": {
-  "total": 3.6,
+  "total": 4.25,
+  "best": "I was lonelier, honey, with that man at home",
+  "worst": "With the dent on his side and the burns from cigars",
+  "note": "A triumphant, concrete divorce anthem whose bridge about eight years on the edge gives the joy its weight.",
+  "fix": "Fix the stairs/cigars non-rhyme in the opening couplet, which stumbles just when the song should take off.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 5.0,
+   "idea": 4.5,
+   "detail": 4.5,
+   "craft": 4.5,
+   "hook": 4.0
   },
-  "best": "Five pale eggs of sky are lying in a cup of grass",
-  "worst": "In the golden light of morning, through a sparkling haze",
-  "note": "Sweet and well observed, but the chorus is stock sunshine that any bird could carry.",
-  "fix": "Put the box on the fencepost or the father into the chorus so it is this morning and not any."
+  "ratings": [
+   4.4,
+   4.1
+  ]
  },
  "s0387_sweet_potato_love": {
   "total": 3.3,
@@ -7248,21 +7276,25 @@
   ]
  },
  "s0429_talent_show_tonight": {
-  "total": 3.0,
+  "total": 3.75,
+  "best": "She says, \"You idiot, what was April for?\"",
+  "worst": "(rewritten since)",
+  "note": "A sweet farewell party with a lovely late confession, but the chorus is more ordinary than the verses.",
+  "fix": "Put Rudy's unsaid thing into the chorus so the six-ten deadline bites.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 2,
-   "hook": 3
+   "title": 3.5,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "the curtain's made of bedsheets",
-  "worst": "and nobody's got a name for the thrill we all engage",
-  "note": "A list of acts with a plain title chant, warm but generic and with some lines that do not make sense.",
-  "fix": "Pick one performer, such as Danny, and follow him to his big note in the last chorus."
+  "ratings": [
+   3.6,
+   3.9
+  ]
  },
  "s0430_prom_date_roulette": {
   "total": 3.7,
@@ -7282,21 +7314,25 @@
   "fix": "End the chorus on a bright hook about taking the chance rather than saving the dress."
  },
  "s0431_grocery_store_choreography": {
-  "total": 3.3,
+  "total": 3.75,
+  "best": "You used it to get out of Thanksgiving instead",
+  "worst": "(rewritten since)",
+  "note": "A sharp ex-at-the-wedding put-down with real observed gestures, but the title phrase is flat and clunky to chant.",
+  "fix": "Give the chorus a more rhythmic, nastier hook line than the four-times-stressed 'Get new material'.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 4
+   "title": 3.5,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 3.5,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "my cart has got a wheel that wants to move",
-  "worst": "we're buying bread and milk with a style",
-  "note": "A silly dance-craze chant that is fun for one spin but stays at the same joke throughout.",
-  "fix": "Turn the moves into clear shoutable commands and let the manager finally see and join in."
+  "ratings": [
+   3.4,
+   4.1
+  ]
  },
  "s0432_sunday_best_on_saturday_night": {
   "total": 3.4,
@@ -7977,21 +8013,25 @@
   "fix": "Replace the stone and leaf couplet with one concrete thing she used to do in prayer and no longer can."
  },
  "s0473_typed_up_and_ready": {
-  "total": 3.3,
+  "total": 4.4,
+  "best": "Heroes, my darling, go to bed alone",
+  "worst": "Like somebody's sick or like somebody's dead",
+  "note": "Refusing pity and asking to be wanted is a strong, original idea with a warm, pointed hook.",
+  "fix": "Tighten 'There are better things to do' into something more suggestive to close the chorus.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 5.0,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "I pinned the first one on my wall to watch the pile grow",
-  "worst": "I've got a folder in my hand and a resume in the sack",
-  "note": "A lively job-hunt with good objects, but the title is an awkward phrase that does not sing like a hit.",
-  "fix": "Find a chorus phrase with more snap than 'typed up and ready' and drop the 'steady' filler."
+  "ratings": [
+   4.5,
+   4.3
+  ]
  },
  "s0474_weekend_contractor": {
   "total": 4.3,
@@ -8795,21 +8835,25 @@
   ]
  },
  "s0521_after_midnight_request_line": {
-  "total": 3.3,
+  "total": 4.35,
+  "best": "Once at the Speedway, once covered in rice",
+  "worst": "That's a long stretch of thinking for someone like you",
+  "note": "A firm, funny, specific door-shutting song that admits the temptation in the bridge and is unmistakably hers.",
+  "fix": "Let the chorus rest on 'Just honk from the driveway' and cut the list of what he had, which slackens it.",
   "scores": {
-   "title": 3,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 5.0,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.5,
+   "hook": 4.0
   },
-  "best": "Who sang to me on the dock till the summer was done",
-  "worst": "Say what you need, and the song will be fine",
-  "note": "A familiar radio-dedication song that does its job, with a soft chorus line where the hook should bite.",
-  "fix": "Replace 'the song will be fine' with a line about the boy hearing it."
+  "ratings": [
+   4.4,
+   4.3
+  ]
  },
  "s0522_sleep_don_t_come_easy": {
   "total": 3.5,
@@ -10407,21 +10451,25 @@
   ]
  },
  "s0621_cannonball_day": {
-  "total": 3.3,
+  "total": 3.5,
+  "best": "She says, \"Are you covered?\" I say, \"No\"",
+  "worst": "(rewritten since)",
+  "note": "A fun packed-basement scene with a good insurance joke, but the chorus is generic club heat.",
+  "fix": "Tie the chorus to a person so the sweating walls mean desire.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 3,
-   "idea": 2,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 3.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 3.0,
+   "detail": 4.0,
+   "craft": 3.0,
+   "hook": 3.0
   },
-  "best": "Towels on the fence in a rainbow row",
-  "worst": "Tuck your knees up and let it pour",
-  "note": "Exactly the silly pool-party chant it sets out to be, fun to shout but with nothing past the splash.",
-  "fix": "Give one verse a small character and dare, such as a kid finally jumping off the high dive."
+  "ratings": [
+   3.4,
+   3.6
+  ]
  },
  "s0622_sunglasses_and_gasoline": {
   "total": 3.05,
@@ -11042,21 +11090,25 @@
   ]
  },
  "s0661_buttercup_boulevard": {
-  "total": 3.5,
+  "total": 3.85,
+  "best": "I can still see daylight",
+  "worst": "(rewritten since)",
+  "note": "The call-and-response hook and dance-floor teasing work well, but it is one situation that only repeats itself and the hat line is filler.",
+  "fix": "Replace the Sunday hat line with a concrete, sexier measure of the gap, and let the bridge show him finally closing it.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 3,
-   "artist": 4,
-   "idea": 2,
-   "detail": 3,
-   "craft": 3,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 3.5,
+   "detail": 4.0,
+   "craft": 3.0,
+   "hook": 4.0
   },
-  "best": "There's a girl across",
-  "worst": "like a chirpy little tune",
-  "note": "A sugary, instantly chantable one-hit chorus with verses that drift in childish filler and could be from any decade.",
-  "fix": "Let the girl in the yellow dress actually answer in a second half and add an eighties object or two."
+  "ratings": [
+   3.9,
+   3.8
+  ]
  },
  "s0662_apology_on_thawed_ground": {
   "total": 3.2,
@@ -11701,21 +11753,25 @@
   ]
  },
  "s0701_quarter_in_the_jukebox_light": {
-  "total": 3.3,
+  "total": 4.6,
+  "best": "You said it while winding the watch that you'd got",
+  "worst": "And your Sundays somewhere else",
+  "note": "A bitter, sensual other-woman song with a superb title and a bridge that locks him out on his own day.",
+  "fix": "Smooth the 'that you'd got' rhyme so the excellent watch image lands without the strain.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 5.0,
+   "genre": 4.5,
+   "era": 4.0,
+   "artist": 5.0,
+   "idea": 4.5,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.5
   },
-  "best": "Cook with a spatula keeping the key",
-  "worst": "Quarter in the jukebox light, we're in this place",
-  "note": "Sweet and sparkly diner romance, but the title is a jumble of words and the chorus has little to say.",
-  "fix": "Tighten the hook to a phrase that means something, such as one quarter left."
+  "ratings": [
+   4.8,
+   4.4
+  ]
  },
  "s0702_skyline_after_closing": {
   "total": 4.15,
@@ -12324,21 +12380,25 @@
   "fix": "Let the bridge turn on the last coin running out instead of stating a sentiment about love."
  },
  "s0740_blanket_fort_headquarters": {
-  "total": 3.7,
+  "total": 4.05,
+  "best": "She could blow it apart with one word from her chair",
+  "worst": "He wants all the bars shut by ten every night",
+  "note": "Satire with teeth: the two households, the duplicate nightgown and the hairdresser cousin build to a sly election-week suspense.",
+  "fix": "Tighten the chorus's long third and fourth lines so the gang can sing them as cleanly as the title.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 3,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.5,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "the dog's been promoted, he's a general",
-  "worst": "we say, we know, now pay the bounty",
-  "note": "A charming, specific kids' game with a catchy chant, though it leans more novelty record than 1988 pop.",
-  "fix": "Replace the county and bounty couplet with a sharper joke about the big sister trying to get in."
+  "ratings": [
+   4.3,
+   3.8
+  ]
  },
  "s0741_postcards_to_grandmother": {
   "total": 4.05,
@@ -12765,24 +12825,24 @@
   ]
  },
  "s0765_last_quarter_in_my_pocket": {
-  "total": 3.15,
+  "total": 4.2,
+  "best": "You can't fry up sunshine and call it grilled cheese",
+  "worst": "Mine isn't a fern, he's got shoes that he needs",
+  "note": "A sharp office grievance with named details and a real ultimatum in the bridge; it is witty more than it is seductive.",
+  "fix": "Make the fern line say outright that hers is a child, not a plant, in a way that lands on first hearing.",
   "scores": {
    "title": 4.0,
-   "genre": 3.0,
-   "era": 3.5,
-   "artist": 3.5,
-   "idea": 3.0,
-   "detail": 3.0,
-   "craft": 2.5,
-   "hook": 2.5
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 5.0,
+   "idea": 4.5,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Heads, we split a soda, tails, we ride the bus",
-  "worst": "Candy by the register, or the arcade, a theft",
-  "note": "The last-coin dilemma is a neat small pop idea, but forced rhymes like theft and pledge clog it and the chorus never decides anything.",
-  "fix": "Cut the theft and pledge lines and let the last chorus reveal what the quarter was finally spent on.",
   "ratings": [
-   3.2,
-   3.1
+   4.3,
+   4.1
   ]
  },
  "s0766_pay_me_friday": {
@@ -13422,24 +13482,24 @@
   "fix": "Replace And that's all anybody knows with a punch line about the mule that a crowd could shout."
  },
  "s0803_punching_in": {
-  "total": 4.05,
-  "best": "At two I cut my own bangs, all alone",
-  "worst": "So I put on my best and bravest face",
-  "note": "A lively self-employment story whose old-boss bridge pays off the title.",
-  "fix": "Replace the stock brave-face line with another salon object or price.",
+  "total": 4.3,
+  "best": "He's six, and he'll wait by the door",
+  "worst": "He doesn't hold back, he's not that kind of man",
+  "note": "A moving, specific test of a young lover at a single mother's breakfast table.",
+  "fix": "Make verse two's last line less muddled about whether 'that kind of man' is the boy.",
   "scores": {
    "title": 4.0,
    "genre": 4.0,
    "era": 4.0,
-   "artist": 4.0,
-   "idea": 4.0,
-   "detail": 4.5,
+   "artist": 5.0,
+   "idea": 5.0,
+   "detail": 5.0,
    "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
-   4.0,
-   4.1
+   4.3,
+   4.3
   ]
  },
  "s0804_interstate_daydream": {
@@ -14836,21 +14896,25 @@
   ]
  },
  "s0884_scarecrow_disco": {
-  "total": 3.4,
+  "total": 4.05,
+  "best": "Sun comes in like a parking fine",
+  "worst": "Tony forgets where he's from",
+  "note": "The night-shift party at breakfast is a fresh, well-peopled angle with a title that explains itself at once.",
+  "fix": "Give Carla and Tony a stronger fourth line than the one about forgetting where he is from.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 3,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Then asks the crows for more",
-  "worst": "Scarecrow disco, do the stuff",
-  "note": "A goofy novelty with a bright title chant that fits a one-hit act, though disco in 1985 is late and 'do the stuff' is a placeholder.",
-  "fix": "Give the dance a named move in the chorus instead of 'do the stuff'."
+  "ratings": [
+   4.1,
+   4.0
+  ]
  },
  "s0885_hayride_slow_dance": {
   "total": 3.65,
@@ -15489,21 +15553,25 @@
   "fix": "Give verse 2 something only this singer sees, such as who is being put to bed and what happened that day."
  },
  "s0923_summer_starts_at_three_o_clock": {
-  "total": 3.2,
+  "total": 3.75,
+  "best": "Forty-two dollars, a button, and so",
+  "worst": "(rewritten since)",
+  "note": "A lively little closing-time story with a real beginning and end, though its stakes are only one more song.",
+  "fix": "Fix the rough/rough rhyme and let the kiss with the tall stranger ride on whether the record keeps playing.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 2,
-   "craft": 3,
-   "hook": 3
+   "title": 3.5,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "Summer starts at three o'clock",
-  "worst": "Just look at the sun",
-  "note": "The title is a bright, instant idea, but the chorus finishes it with filler.",
-  "fix": "Replace 'Just look at the sun' with something the kids do the minute the bell goes."
+  "ratings": [
+   3.8,
+   3.7
+  ]
  },
  "s0924_neon_on_the_horizon": {
   "total": 3.1,
@@ -15523,21 +15591,25 @@
   "fix": "Say in verse 2 what she left behind or who she means to be when she reaches the towers."
  },
  "s0925_request_line_romance": {
-  "total": 3.8,
+  "total": 4.2,
+  "best": "You can have the couch",
+  "worst": "With a noodle bake and a friendly face?",
+  "note": "A clever divorce twist, keeping the best friend rather than the spouse, told with lively property and grudges.",
+  "fix": "Make the chorus title line land harder by setting up Denise as a surprise in verse one.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 5,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 4,
-   "hook": 3
+   "title": 4.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Busy signal, busy signal",
-  "worst": "Give my heart a chance",
-  "note": "A real little story with a period detail that sings, let down by a generic fourth chorus line.",
-  "fix": "End the chorus on the dedication as the DJ would read it, naming the boy in row two."
+  "ratings": [
+   4.2,
+   4.2
+  ]
  },
  "s0926_suitcase_by_the_door": {
   "total": 3.95,
@@ -28825,21 +28897,25 @@
   "fix": "Rewrite 'blinks to heal / the silence in this mind' as plain talk about the blinking light."
  },
  "s1705_skate_night_slipstream": {
-  "total": 3.3,
+  "total": 4.2,
+  "best": "Your daddy sold mufflers and still does, of course",
+  "worst": "With a woman from Lexington, look what she caught",
+  "note": "A gleefully specific takedown of a sponger gone grand, ending on the unpaid nine hundred and forty.",
+  "fix": "Make the chorus end on the money owed so the gang shout carries the grudge and not just the boat.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.5,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "Rental skates and a glitter ball",
-  "worst": "Skate night slipstream, in this town",
-  "note": "Good rink detail, but the chorus is a string of filler phrases around a title that is more mouthful than hook.",
-  "fix": "Make the chorus about the couples' skate and whose hand is being held."
+  "ratings": [
+   4.5,
+   3.9
+  ]
  },
  "s1706_thrift_store_cardigan": {
   "total": 3.5,
@@ -29495,24 +29571,24 @@
   ]
  },
  "s1744_garden_hose_summer": {
-  "total": 3.95,
-  "best": "Stick your head beside the peas",
+  "total": 3.75,
+  "best": "Not in a class, not off a chart",
   "worst": "(rewritten since)",
-  "note": "Heat-wave flirting with a silly, chantable chorus and a bridge that shows the heat was only the excuse.",
-  "fix": "Rewrite the coy, lumpy line about Jenny so verse one sings as cleanly as the chorus.",
+  "note": "The buttoned-up woman who practised with a broom is a good reveal carried by a catchy, grown-up question.",
+  "fix": "Rewrite the yelp couplet so the man sounds knocked out instead of squeaky.",
   "scores": {
    "title": 4.0,
    "genre": 4.0,
    "era": 4.0,
    "artist": 4.0,
-   "idea": 4.0,
+   "idea": 3.5,
    "detail": 4.0,
-   "craft": 3.5,
-   "hook": 4.0
+   "craft": 4.0,
+   "hook": 3.0
   },
   "ratings": [
-   4.0,
-   3.9
+   3.8,
+   3.7
   ]
  },
  "s1745_elevator_kiss": {
@@ -29537,21 +29613,25 @@
   ]
  },
  "s1746_pennies_in_the_food_court": {
-  "total": 3.3,
+  "total": 3.9,
+  "best": "The one you can't bring up at all",
+  "worst": "There's Tina, Jo and Bonnie too",
+  "note": "A strong, icy anti-friendship hook, with a second verse that goes a bit list-like and soft.",
+  "fix": "Give one of the friendly exes a sharper, more damning image than watering plants.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 3.5,
+   "detail": 3.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Trying not to look this way",
-  "worst": "Mall fountain wishes in the sky",
-  "note": "A likable mall snapshot with teenage glances, but nobody's wish is ever told and the hook ignores the title.",
-  "fix": "Reveal the singer's own wish about one boy by the music store in the bridge."
+  "ratings": [
+   3.8,
+   4.0
+  ]
  },
  "s1747_dishwater_sky": {
   "total": 3.1,

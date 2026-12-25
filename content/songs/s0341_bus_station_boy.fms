@@ -1,47 +1,53 @@
-# bus station boy: batch L
-# est 2:52 (172s, 76 bars)
+# he can count: 2026-12-25 rewrite
 id: s0341_bus_station_boy
-title: Bus Station Boy
+title: He Can Count
 artist: a075_mandy_kessler
 year: 1991
 genre: pop80s
-mood: wry, upbeat
+mood: defiant, wry
 energy: 4
-tod: day
+tod: day, evening
 weather: any
 season: any
 phase: any
-themes: love, humor, road
+themes: love, humor, work
 vocal: f
 source: library
-bpm: 106
-style: late-eighties pop, bright keyboards, programmed drums, bouncy bass, cheerful female vocal, cheeky and catchy, early 90s polish
+bpm: 108
+style: sassy 1991 new jack swing pop, punchy drum machine, synth brass stabs, rolling bass, bright frank adult female vocal, spoken asides, confident and amused
 seed: 6266
 form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:33
 
 [section intro]
-bars: 16
-[section verse]
-bars: 8
-lyrics: Met him at the bus station, he was reading in a chair
-lyrics: A paperback with the cover torn and a dog-eared page
-lyrics: I asked him where he's going and he said, I don't know yet
-lyrics: I said that's a good answer, and he answered with a laugh
-[section chorus]
-bars: 8
-lyrics: Bus station boy, what's your hurry
-lyrics: Bus station boy, don't you worry
-lyrics: Where you going, where you've been
-lyrics: Bus station boy, let me in
-[section verse2]
-bars: 8
-lyrics: We shared a bag of peanuts and a pack of cheesy gum
-lyrics: He told me how he'd always liked to see a big old town
-lyrics: I told him that my sister had a couch in Louisville
-lyrics: And we got on the same bus, and we both sat down
-[section bridge]
 bars: 4
-lyrics: Ticket to anywhere, but I'm staying right here
-lyrics: Next to you
-[section outro]
+[section verse]
 bars: 16
+lyrics: The girls at the claims desk are counting the years
+lyrics: They count them out loud so I'm sure that it's clear
+lyrics: He's twenty-seven, I'm thirty-nine
+lyrics: They say it the way that you'd say "a fine"
+lyrics: Donna's been married since God was a lad
+lyrics: To Earl and his chair, and she's hardly been glad
+[section chorus]
+bars: 16
+lyrics: He can count, girls, he can count
+lyrics: He counted my birthdays, he's fine with the amount
+lyrics: He added it up and he checked it twice
+lyrics: He's back on my porch, so it must add up nice
+[section verse2]
+bars: 16
+lyrics: He fixes transmissions, he pays his own way
+lyrics: He cooks with real garlic, he calls when he'll say
+lyrics: He's got his own lease and he's got his own comb
+lyrics: He knows where I keep things and when to go home
+lyrics: He lets me get all of a sentence through
+lyrics: Donna, when did your Earl do that for you?
+[section bridge]
+bars: 8
+lyrics: Sure, there may come a day when he wants something new
+lyrics: Somebody smoother with no rent overdue
+lyrics: Maybe he will, girls, and maybe he won't
+lyrics: I married my own age, and look how that went
+[section outro]
+bars: 4

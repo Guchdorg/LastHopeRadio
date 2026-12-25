@@ -1,44 +1,57 @@
-# scarecrow disco: batch Y
+# wednesday is our friday: 2026-12-25 rewrite
 id: s0884_scarecrow_disco
-title: Scarecrow Disco
+title: Wednesday Is Our Friday
 artist: a071_rocket_summer_club
 year: 1985
 genre: pop80s
-mood: upbeat
+mood: upbeat, wry
 energy: 5
-tod: evening
-weather: clear
-season: fall
+tod: morning
+weather: any
+season: any
 phase: any
-themes: humor, friends
+themes: work, friends, humor
 vocal: group
-bpm: 128
-style: bouncy one-hit synth-pop, sparkly keys, handclaps, drum machine, group chant chorus, mid-1980s bouncy synth-pop, sparkly keys, handclaps, drum machine, cheerful group vocal
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:00
 source: library
+bpm: 126
+style: rowdy 1985 dance synth-pop, big keyboards, stomping drum machine, octave bass, sweaty adult group chant chorus, night shift party at dawn
 seed: 82308
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:33
 
 [section intro]
-bars: 4
+bars: 8
 [section verse]
-bars: 8
-lyrics: Scarecrow stepped off his pole
-lyrics: Shook the straw from his sleeve
-lyrics: Crows were clapping on the fence line
-lyrics: It's the night before Halloween
+bars: 16
+lyrics: Seven in the morning, the shift lets out
+lyrics: Bakers and porters and nurses pour out
+lyrics: Flour in my eyebrows, grease on his sleeve
+lyrics: Everyone's beat and nobody leaves
+lyrics: Lou runs a bar with the curtains drawn
+lyrics: He keeps it midnight long past dawn
 [section chorus]
-bars: 8
-lyrics: Scarecrow disco, do the stuff
-lyrics: Straw and sparkle, that's enough
-lyrics: Scarecrow disco, one more spin
-lyrics: Let the dance begin
-[section verse2 < verse]
-lyrics: Pumpkins glowing, cornfield beat
-lyrics: Moonlight on the dance floor
-lyrics: Scarecrow does the moonwalk slide
-lyrics: Then asks the crows for more
+bars: 16
+lyrics: Wednesday is our Friday
+lyrics: Morning is our night
+lyrics: Pull down all the window shades
+lyrics: Shut out all that light
+lyrics: Let them go to work, boys
+lyrics: Let them wear a tie
+lyrics: Wednesday is our Friday
+lyrics: Kiss your Thursday goodbye
+[section verse2]
+bars: 16
+lyrics: Carla from the blood bank starts to shake
+lyrics: Tony smells of sugar from the cinnamon cake
+lyrics: She licks the sugar off his thumb
+lyrics: Tony forgets where he's from
 [section solo]
-bars: 48
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Somebody opens the door at nine
+lyrics: Sun comes in like a parking fine
+lyrics: There goes a man with a briefcase and frown
+lyrics: We raise our glasses and boo him down
 [section outro]
-bars: 4
+bars: 8

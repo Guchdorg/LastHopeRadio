@@ -1,49 +1,55 @@
-# quarter in the jukebox light: batch T
+# good enough for tuesdays: 2026-12-25 rewrite
 id: s0701_quarter_in_the_jukebox_light
-title: Quarter in the Jukebox Light
+title: Good Enough for Tuesdays
 artist: a076_pastel_riot
 year: 1988
 genre: pop80s
-mood: upbeat, tender
+mood: melancholy, defiant
 energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, friends, night
+themes: love, night, loss
 vocal: group
-bpm: 120
-seed: 70047
 source: library
-style: quirky synth-pop, chirpy keyboards, drum machine, jangly guitar, mixed group vocals, 1988 production, sparkling and sweet
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
-# est 2:56
+bpm: 100
+style: dark 1988 synth-pop, minor key, throbbing synth bass, cold drum machine, jagged clean guitar, bruised adult female lead with low male group answers, bitter and sensual
+seed: 70047
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:31
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
-bars: 8
-lyrics: Diner on the corner and the night is warm
-lyrics: Checkerboard tiles and a neon storm
-lyrics: You drop in a quarter and you pick a tune
-lyrics: We're dancing at the counter to the light of the moon
+bars: 16
+lyrics: You'd park round the corner and walk to my stair
+lyrics: You'd hang your good jacket with care on a chair
+lyrics: You liked the cracked ceiling, the gin in a cup
+lyrics: The smell of the tire shop drifting on up
+lyrics: You said I was real in a way they were not
+lyrics: You said it while winding the watch that you'd got
 [section chorus]
-bars: 8
-lyrics: Quarter in the jukebox light, shining on your face
-lyrics: Quarter in the jukebox light, we're in this place
-lyrics: One more song and we'll be on our way
-lyrics: Quarter in the jukebox light, let it play
+bars: 16
+lyrics: Good enough for Tuesdays
+lyrics: Never on a Saturday night
+lyrics: Good enough to lie with
+lyrics: Not to stand beside in the light
+lyrics: I was good, I was good
+lyrics: You told me so yourself
+lyrics: Good enough for Tuesdays
+lyrics: And your Sundays somewhere else
 [section verse2]
 bars: 8
-lyrics: Waitress with a pencil humming harmony
-lyrics: Cook with a spatula keeping the key
-lyrics: Windows in the rain with a pink flamingo glow
-lyrics: We don't need to hurry, we've got nowhere to go
-[section solo]
-bars: 16
+lyrics: You're there in the paper, the society spread
+lyrics: With a judge's daughter, a hat on her head
+lyrics: You still ring my buzzer, you say nothing's changed
+lyrics: You're marrying in autumn, but this can be arranged
 [section bridge]
 bars: 8
-lyrics: Spin, spin, the record turns
-lyrics: The little red light just burns and burns
+lyrics: So come around Tuesday, climb up in the rain
+lyrics: Knock on my door and then knock once again
+lyrics: You'll see the lamp burning, you'll hear the song
+lyrics: And you can stand out there all Tuesday long
 [section outro]
-bars: 8
+bars: 4

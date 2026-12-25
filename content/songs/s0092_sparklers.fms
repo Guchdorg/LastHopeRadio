@@ -1,54 +1,57 @@
-# sparklers: batch C song
+# barefoot by midnight: 2026-12-25 rewrite
 id: s0092_sparklers
-title: Sparklers
+title: Barefoot by Midnight
 artist: a071_rocket_summer_club
 year: 1985
 genre: pop80s
-mood: upbeat, hopeful
+mood: upbeat
 energy: 5
-tod: evening, night
-weather: clear
-season: summer
+tod: night
+weather: any
+season: any
 phase: any
-themes: friends, night
+themes: night, freedom, friends
 vocal: group
 source: library
 bpm: 130
-style: bouncy one-hit synth-pop, sparkly keys, handclaps, drum machine, big group chant chorus, 1985 summer-party energy
+style: peak-hour 1985 dance-floor synth-pop, four on the floor drum machine, galloping synth bass, big keyboard riff, handclaps, male lead shouting with sweaty adult group chant
 seed: 9201
-form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
-# est 2:49
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:27
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: Fourth of July and the grass is warm
-lyrics: the neighbors brought the lawn chairs out
-lyrics: the dogs are barking at the sky
-lyrics: and everybody's out and about
-[section pre]
-bars: 4
-lyrics: Light it, light it, here it comes
+bars: 16
+lyrics: Came in buttoned, came in pressed
+lyrics: Came in wearing Sunday best
+lyrics: Now the tie is round my head
+lyrics: Joanie's lipstick's mostly fled
+lyrics: Feel it thumping through the boards
+lyrics: Feel it climbing up the cords
 [section chorus]
-bars: 8
-lyrics: Hey, hey, sparklers in the night
-lyrics: write your name in the dark, make it bright
-lyrics: hey, hey, sparklers in the night
-lyrics: one more summer, hold it tight
+bars: 16
+lyrics: Barefoot by midnight!
+lyrics: Kick them in the pile!
+lyrics: Barefoot by midnight!
+lyrics: Stay down here a while
+lyrics: Joanie, Joanie, don't you go
+lyrics: Barefoot, barefoot by midnight!
 [section verse2]
-bars: 8
-lyrics: Paper hats and the lemonade
-lyrics: somebody's playing a radio
-lyrics: the baby points at every spark
-lyrics: and claps along real slow
+bars: 16
+lyrics: Joanie from accounts kicked free
+lyrics: Rolled her stockings on my knee
+lyrics: Said, "I'm leaving here at two
+lyrics: Unless somebody asks me to"
+lyrics: Now it's five to, and I'm slow
+lyrics: Ten bare toes and a yard to go
 [section solo]
-bars: 12
+bars: 8
 [section bridge]
 bars: 8
-lyrics: When the last one burns down to your hand
-lyrics: shake it, let it go
-lyrics: we'll all be here next year again
-lyrics: at least that's what I know
+lyrics: Clap your hands! Now stamp the ground!
+lyrics: Turn your neighbor round and round!
+lyrics: Whose is this? And whose is that?
+lyrics: I've got one shoe and a stranger's hat
 [section outro]
 bars: 8

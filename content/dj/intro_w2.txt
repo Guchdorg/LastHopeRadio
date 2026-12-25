@@ -424,8 +424,9 @@ Swing your partner, set your feet down on the ground. I'll hold the board steady
 
 @intro_s0429_01
 #: category=intro for_song=s0429_talent_show_tonight
-Rocket Summer Club, Talent Show Tonight.
-Folding chairs, a principal with jokes, and a kid with a dream. I sat in the third row at one of these. I clapped for everyone.
+Rocket Summer Club, Gone at Six-Ten.
+A going-away night with a train at the end of it.
+Somebody has waited too long to speak up.
 
 @intro_s0430_01
 #: category=intro for_song=s0430_prom_date_roulette

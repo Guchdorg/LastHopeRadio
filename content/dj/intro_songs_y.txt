@@ -121,11 +121,9 @@ Check your calendar. Then check him.
 
 @intro_s0884_01
 #: category=intro for_song=s0884_scarecrow_disco
-Rocket Summer Club.
-Scarecrow Disco.
-I realize it's a farm novelty song.
-It's also a banger.
-Both can be true.
+Rocket Summer Club, Wednesday Is Our Friday.
+This one's for everybody who works nights.
+Go on. It's late for you.
 
 @intro_s0885_01
 #: category=intro for_song=s0885_hayride_slow_dance

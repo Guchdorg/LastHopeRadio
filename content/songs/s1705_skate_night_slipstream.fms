@@ -1,50 +1,55 @@
-# skate night slipstream: batch B15
+# look who bought a boat: 2026-12-25 rewrite
 id: s1705_skate_night_slipstream
-title: Skate Night Slipstream
+title: Look Who Bought a Boat
 artist: a076_pastel_riot
 year: 1987
 genre: pop80s
 mood: upbeat, defiant
 energy: 5
-tod: evening
+tod: day, evening
 weather: any
-season: summer
+season: any
 phase: any
-themes: friends, memory
+themes: love, humor, freedom
 vocal: group
+source: library
 bpm: 132
-style: high-energy 80s dance-pop, pumping synths, handclap drum machine, bubbly group vocals, disco-tinged bass
+style: driving 1987 synth-pop, pumping synth bass, cowbell drum machine, stabbing keyboards, jagged guitar, sneering adult male and female vocals, big gang chorus
 seed: 51935
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:09
-source: library
+# est 3:31
 
 [section intro]
 bars: 4
 [section verse]
-bars: 12
-lyrics: Rental skates and a glitter ball
-lyrics: Couples drift the floor
-lyrics: Disc jockey gives the call
-lyrics: Everybody wants one more
+bars: 16
+lyrics: You slept on my floor for a year and a half
+lyrics: You borrowed for smokes and you called it a laugh
+lyrics: I paid for the dentist, I paid for the cab
+lyrics: I paid for the beer and the whole of the tab
+lyrics: Now there you are smiling, all teeth, which I bought
+lyrics: With a woman from Lexington, look what she caught
 [section chorus]
-bars: 12
-lyrics: Skate night slipstream, take me back
-lyrics: Skate night slipstream, find the track
-lyrics: Spin around and don't look down
-lyrics: Skate night slipstream, in this town
-[section verse2 < verse]
-lyrics: Pink and green on the carpet wall
-lyrics: Lace-up laces, tight
-lyrics: Sweet sixteen and the slow song call
-lyrics: Everything feels right
+bars: 16
+lyrics: Look who bought a boat
+lyrics: Look who learned to float
+lyrics: Captain of the river in a brass button coat
+lyrics: Couldn't buy a sandwich, now he's dressed in white
+lyrics: Look who bought a boat
+lyrics: Look who's sailing tonight
+[section verse2]
+bars: 16
+lyrics: You send back the wine with a wave of your hand
+lyrics: You drank out of jars, I was there, understand
+lyrics: You told her your family's in thoroughbred horse
+lyrics: Your daddy sold mufflers and still does, of course
 [section solo]
-bars: 28
-[section bridge]
 bars: 8
-lyrics: Backwards, backwards, glide
-lyrics: Backwards, backwards, glide
-lyrics: Hold my hand and don't let go
-lyrics: Let the music slide
+[section bridge]
+bars: 16
+lyrics: I kept every stub and I kept every slip
+lyrics: Nine hundred and forty, not counting the tip
+lyrics: I don't want you back and I don't want the boat
+lyrics: I just want my money, so reach in that coat
 [section outro]
-bars: 4
+bars: 8

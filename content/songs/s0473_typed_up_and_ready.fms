@@ -1,57 +1,54 @@
-# typed up and ready: batch O
-# est 2:49
+# call me at nine: 2026-12-25 rewrite
 id: s0473_typed_up_and_ready
-title: Typed Up and Ready
+title: Call Me at Nine
 artist: a075_mandy_kessler
 year: 1990
 genre: pop80s
-mood: upbeat, hopeful
-energy: 4
-tod: morning
+mood: defiant, tender
+energy: 3
+tod: evening, night
 weather: any
 season: any
 phase: any
-themes: work, hope, humor
+themes: love, family, night
 vocal: f
 source: library
-bpm: 102
+bpm: 96
+style: smoky 1990 adult dance pop, minor key, slow new jack swing beat, deep synth bass, muted electric piano, low frank female vocal, soft harmonies, knowing and warm
 seed: 45420
-style: late-eighties dance pop, bright keyboards, programmed drums, bouncy bass, confident female vocal, 1990 radio gloss, clap beat
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:00
 
 [section intro]
 bars: 4
-
 [section verse]
-bars: 8
-lyrics: Hair is pinned, the blazer's pressed, the bus is at eight
-lyrics: Thirty-one applications and the interviews are late
-lyrics: I've got a folder in my hand and a resume in the sack
-lyrics: And a pair of borrowed heels that I'm not giving back
-
+bars: 16
+lyrics: The man at the bank says he's awfully impressed
+lyrics: The woman at church says I'm doing my best
+lyrics: They say it so softly, they tilt their heads
+lyrics: Like somebody's sick or like somebody's dead
+lyrics: But you at the lumber yard, sawdust and all
+lyrics: Watched me walk by and walked into a wall
+lyrics: You didn't say "single," you didn't say "mom"
+lyrics: You wrote your own number in ink on my palm
 [section chorus]
 bars: 8
-lyrics: I'm typed up and ready, I'm steady and ready
-lyrics: Somebody's gonna see what I've got
-lyrics: Typed up and ready, I'm steady and ready
-lyrics: Give me a chance, give me a shot
-
+lyrics: Don't call me brave, call me at nine
+lyrics: Talk to me low till you've melted the line
+lyrics: I don't want a medal for making it through
+lyrics: Don't call me brave
+lyrics: There are better things to do
 [section verse2]
-bars: 8
-lyrics: Rejection comes in envelopes, a polite and little no
-lyrics: I pinned the first one on my wall to watch the pile grow
-lyrics: Number thirty-two is waiting in a lobby by a fern
-lyrics: And I'm smiling like it's nothing, and I'm ready for my turn
-
-[section solo]
-bars: 8
-
+bars: 16
+lyrics: Brave is for men who run into a blaze
+lyrics: It isn't for stretching one chicken three days
+lyrics: I've got a laugh that will rattle your spoon
+lyrics: I've got a free Saturday coming in June
 [section bridge]
 bars: 8
-lyrics: It only takes one yes
-lyrics: It only takes one door
-lyrics: One person who looks up and says
-lyrics: "Come in, we've been looking for you"
-
+lyrics: If you say I'm a hero, I'll hang up the phone
+lyrics: Heroes, my darling, go to bed alone
+lyrics: So say I'm a handful, say I'm a mess
+lyrics: Say that you're wondering about this dress
 [section outro]
 bars: 4

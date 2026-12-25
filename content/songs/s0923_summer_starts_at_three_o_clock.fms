@@ -1,44 +1,57 @@
-# summer starts at three o'clock: batch Z
+# pay the dj: 2026-12-25 rewrite
 id: s0923_summer_starts_at_three_o_clock
-title: Summer Starts at Three O'Clock
+title: Pay the DJ
 artist: a071_rocket_summer_club
 year: 1985
 genre: pop80s
-mood: upbeat
+mood: upbeat, wry
 energy: 5
-tod: day
-weather: clear
-season: summer
+tod: night
+weather: any
+season: any
 phase: any
-themes: friends, freedom, humor
+themes: night, friends, humor
 vocal: group
-bpm: 132
-style: bouncy one-hit synth-pop, sparkly keys, handclaps, drum machine, group chant chorus, bright 1980s synth pop, sparkling keyboards, drum machine, handclaps, peppy group vocals
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:55
 source: library
+bpm: 130
+style: frantic 1985 club synth-pop, galloping synth bass, big keyboards, handclap drum machine, shouted adult group chant chorus, closing time riot
 seed: 82347
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:34
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Last bell rings at three
-lyrics: Backpacks in the air
-lyrics: Summer starts right now
-lyrics: Without a single care
+bars: 16
+lyrics: Two o'clock, the lights come up
+lyrics: Barman's taking every cup
+lyrics: Nobody is nearly done
+lyrics: Collars open, ties undone
+lyrics: DJ's winding up his cord
+lyrics: Says he's tired, says he's bored
 [section chorus]
-bars: 8
-lyrics: Summer starts at three o'clock
-lyrics: Everybody run
-lyrics: Summer starts at three o'clock
-lyrics: Just look at the sun
-[section verse2 < verse]
-lyrics: Sneakers on the bus ride
-lyrics: Pool is opening wide
-lyrics: Nothing to do till September
-lyrics: But have fun outside
+bars: 16
+lyrics: Pay him! Pay the man!
+lyrics: Put it in the hat, put in all you can
+lyrics: Five from the plumber, ten from Fran
+lyrics: Don't let the needle up
+lyrics: Pay the man!
+lyrics: Pay him! Pay the man!
+[section verse2]
+bars: 16
+lyrics: Dot threw in her taxi fare
+lyrics: Walt threw in his folding chair
+lyrics: Someone's tossed a wedding ring
+lyrics: And nobody's claiming the thing
+lyrics: I've got a tall one holding tight
+lyrics: Says, "If it stops, I say goodnight."
 [section solo]
-bars: 48
+bars: 8
+[section bridge]
+bars: 16
+lyrics: He looks in the hat and he counts it slow
+lyrics: Forty-two dollars, a button, and so
+lyrics: He licks his thumb and he drops the arm
+lyrics: "One more," he says, "till the fire alarm"
 [section outro]
-bars: 4
+bars: 8

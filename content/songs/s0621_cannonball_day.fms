@@ -1,49 +1,57 @@
-# cannonball day: batch R
+# the walls are sweating: 2026-12-25 rewrite
 id: s0621_cannonball_day
-title: Cannonball Day
+title: The Walls Are Sweating
 artist: a071_rocket_summer_club
 year: 1985
 genre: pop80s
-mood: upbeat, wry
+mood: upbeat
 energy: 5
-tod: day
-weather: hot
-season: summer
+tod: night
+weather: any
+season: any
 phase: any
-themes: friends, humor
+themes: night, friends, humor
 vocal: group
-bpm: 126
-seed: 56868
 source: library
-style: bouncy one-hit synth-pop, sparkly keys, handclaps, drum machine, group chant chorus, mid 1980s, silly pool party
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:03
+bpm: 120
+style: hot 1985 basement club synth-pop, thick synth bass, big keyboards, hard drum machine, cowbell, sweaty adult group chant chorus, packed and steaming
+seed: 56868
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:28
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
-bars: 8
-lyrics: High dive tower and the line is long
-lyrics: Whistle from the guard and a bouncy board
-lyrics: Everybody's yelling the same old song
-lyrics: Tuck your knees up and let it pour
+bars: 16
+lyrics: Basement club on First, no air
+lyrics: Paint is peeling off the stair
+lyrics: Sixty tickets, ninety souls
+lyrics: Shoes that stick and jeans with holes
+lyrics: Lost my jacket, lost my tie
+lyrics: Got somebody's elbow in my eye
 [section chorus]
 bars: 16
-lyrics: Cannonball, cannonball, hey
-lyrics: It's a cannonball day
-lyrics: Cannonball, cannonball, hey
-lyrics: Splash it all away
+lyrics: The walls are sweating
+lyrics: Yvonne's letting go
+lyrics: The pipes are dripping
+lyrics: On the heads below
+lyrics: Hey! The walls are sweating
+lyrics: Me and Yvonne are sweating
 [section verse2]
-bars: 8
-lyrics: Towels on the fence in a rainbow row
-lyrics: Snack bar fries and a cherry cola
-lyrics: Lifeguard's chair and the sun's aglow
-lyrics: Nobody leaves till the closing hour
-[section bridge]
 bars: 16
-lyrics: One, two, three, jump
-lyrics: Down we go, down we go
-lyrics: One, two, three, bump
-lyrics: Make a wave, make it grow
-[section outro]
+lyrics: Yvonne sells insurance nine to five
+lyrics: Tonight she's the loudest woman alive
+lyrics: Her hair's come down, her collar's wide
+lyrics: She's got me steaming, I can't hide
+lyrics: She says, "Are you covered?" I say, "No"
+lyrics: She says, "That's risky," and we go
+[section solo]
 bars: 8
+[section bridge]
+bars: 8
+lyrics: Fire marshal at the door
+lyrics: Counting heads across the floor
+lyrics: Gets to ninety and wipes his eye
+lyrics: Next thing you know, he's dancing by
+[section outro]
+bars: 4

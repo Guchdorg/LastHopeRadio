@@ -535,9 +535,9 @@ Here's Her Daddy Owns the Mill, about a brave man with a broom.
 
 @intro_s0701_01
 #: category=intro for_song=s0701_quarter_in_the_jukebox_light
-A quarter, a jukebox, and somebody standing next to you.
-That's all it ever took.
-Quarter in the Jukebox Light, by Pastel Riot.
+Pastel Riot, Good Enough for Tuesdays.
+He has money and a schedule.
+She has had enough of the schedule.
 
 @intro_s0702_01
 #: category=intro for_song=s0702_skyline_after_closing
@@ -770,9 +770,9 @@ Hold the Line for Me, Mama, by Toni Rae Pickett.
 
 @intro_s0740_01
 #: category=intro for_song=s0740_blanket_fort_headquarters
-A blanket fort is the safest place I know of.
-Four chairs and a flashlight.
-That's Pastel Riot, with Blanket Fort Headquarters.
+Pastel Riot has a candidate for you.
+Such a Family Man.
+He believes in family so much that he doubled it.
 
 @intro_s0741_01
 #: category=intro for_song=s0741_postcards_to_grandmother
@@ -918,10 +918,9 @@ Brent Ashworth, Now You Pay Me Rent.
 
 @intro_s0765_01
 #: category=intro for_song=s0765_last_quarter_in_my_pocket
-The last quarter in my pocket.
-What will you buy?
-I'd get a gumball.
-That's Mandy Kessler, with Last Quarter in My Pocket.
+What Gary Gets, by Mandy Kessler.
+Gary cannot find his own pencils.
+Gary makes four more an hour. You see the problem.
 
 @intro_s0766_01
 #: category=intro for_song=s0766_pay_me_friday

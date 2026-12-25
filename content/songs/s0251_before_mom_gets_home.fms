@@ -1,49 +1,57 @@
-# before mom gets home: est 2:51
+# not that tired: 2026-12-25 rewrite
 id: s0251_before_mom_gets_home
-title: Before Mom Gets Home
+title: Not That Tired
 artist: a075_mandy_kessler
 year: 1991
 genre: pop80s
-mood: upbeat, wry
+mood: defiant, wry
 energy: 4
-tod: day, evening
+tod: night
 weather: any
 season: any
 phase: any
-themes: family, home
+themes: love, night, work
 vocal: f
-bpm: 112
-seed: 33381
 source: library
-style: late-eighties pop, bright keyboards, programmed drums, bouncy female vocal, early 90s, playful and fast
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:51
+bpm: 114
+style: 1991 house pop, pounding house piano, deep synth bass, crisp drum machine, frank warm adult female vocal, gospel backing voices, late night heat
+seed: 33381
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:31
 
 [section intro]
-bars: 8
+bars: 4
 [section verse]
-bars: 8
-lyrics: Five o'clock, I've got a mountain of dishes in the sink
-lyrics: My little brother's got his shoes on the wrong feet, I think
-lyrics: There's a pot of macaroni and a dog who's out of control
-lyrics: Thirty minutes left to make it look like I'm in control
+bars: 16
+lyrics: Ten hours on my feet on the surgical floor
+lyrics: I kicked off my shoes by the kitchen door
+lyrics: I signed for a field trip, I scrubbed out a pan
+lyrics: I ate standing up with a fork from the can
+lyrics: Then you call at nine with your sorry voice
+lyrics: Saying, "Get some sleep," like I've got no choice
 [section chorus]
-bars: 8
-lyrics: Before Mom gets home, before Mom gets home
-lyrics: Hide the mess, turn off the TV, and the phone
-lyrics: Before Mom gets home, I'm the grown-up in the room
-lyrics: Make it look like nothing happened, sweep it with a broom
+bars: 16
+lyrics: I'm tired, but I'm not that tired
+lyrics: Get over here before I'm through
+lyrics: I've still got one live wire
+lyrics: And it runs from me to you
+lyrics: I'm tired
+lyrics: But not that tired
 [section verse2]
-bars: 8
-lyrics: She's been on her feet since six, she's working two jobs
-lyrics: And I know she's coming home with aching, tired feet
-lyrics: So I'm doing what I can, and I'm teaching Tommy letters
-lyrics: Turning chaos into order, making everything better
+bars: 16
+lyrics: I might doze off on your shoulder at first
+lyrics: I've been called boring, I've been called worse
+lyrics: Just rub where it aches and we'll see who is beat
+lyrics: Start at my neck and work down to my feet
+lyrics: The alarm's set for five and it's quarter past one
+lyrics: And there's one thing tonight that I still haven't done
+[section solo]
+bars: 4
 [section bridge]
-bars: 16
-lyrics: When she opens up the door, she'll see the tidy floor
-lyrics: And she'll pull us both in close and ask what we're all for
-lyrics: I'll say nothing, just a hug, and we'll sit down to eat
-lyrics: Before Mom gets home, I'm glad I'm on my feet
+bars: 8
+lyrics: My ex used to sigh when I yawned in his face
+lyrics: And roll to the wall with a hurt little face
+lyrics: But you only laugh, and you put on a pot
+lyrics: And you ask me what kind of tired I've got
 [section outro]
-bars: 16
+bars: 4

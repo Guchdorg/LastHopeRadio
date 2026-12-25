@@ -1,48 +1,59 @@
-# pennies in the food court: batch B16
+# let's not be friends: 2026-12-25 rewrite
 id: s1746_pennies_in_the_food_court
-title: Pennies in the Food Court
+title: Let's Not Be Friends
 artist: a076_pastel_riot
 year: 1988
 genre: pop80s
-mood: upbeat, hopeful
+mood: defiant, wry
 energy: 4
-tod: day
+tod: night
 weather: any
-season: summer
+season: any
 phase: any
-themes: friends, humor, small_town
+themes: love, freedom, night
 vocal: group
 source: library
-bpm: 128
-style: quirky synth-pop, late 1980s, chirpy keyboards, drum machine, jangly guitar, mixed group vocals
+bpm: 116
+style: cool 1988 dance pop, minor key, sequenced synth bass, snapping drum machine, stabbing keyboards, jagged guitar, icy female lead with hard group shouts
 seed: 22923
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:45
+# est 3:27
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Pennies in my pocket, sneakers on the tile
-lyrics: Pretzel stand is smoking, that's the smell
-lyrics: Girls are by the fountain tossing coins
-lyrics: Wishing on a day that's going well
+bars: 16
+lyrics: You've got your grown-up voice tonight
+lyrics: The one that says we did it right
+lyrics: Two civil people, no one's mad
+lyrics: Let's cherish all the things we had
+lyrics: We'll meet for lunch on Market Street
+lyrics: You'll tell me all about who you meet
 [section chorus]
-bars: 8
-lyrics: Mall fountain wishes, shiny and bright
-lyrics: Mall fountain wishes, make it come right
-lyrics: Toss in a penny and close your eyes
-lyrics: Mall fountain wishes in the sky
-[section verse2 < verse]
-lyrics: Boys are by the music store
-lyrics: Trying not to look this way
-lyrics: Fountain sprays a silver curtain
-lyrics: Everybody wants to play
+bars: 16
+lyrics: Let's not be friends
+lyrics: Let's not be nice
+lyrics: I don't want your birthday card
+lyrics: I don't want your advice
+lyrics: You won't keep me on a shelf
+lyrics: For your lonely weekends
+lyrics: Let's not, let's not
+lyrics: Let's not be friends
+[section verse2]
+bars: 16
+lyrics: I've seen your friends, you've got a few
+lyrics: There's Tina, Jo and Bonnie too
+lyrics: They all went friendly, just this way
+lyrics: They water your plants while you're away
+lyrics: They laugh too hard, they fix your tie
+lyrics: They hang around and don't ask why
 [section solo]
-bars: 32
+bars: 4
 [section bridge]
 bars: 8
-lyrics: What do you wish for, what do you pray
-lyrics: Make it quick before we go away
+lyrics: I'd rather be the one you hate
+lyrics: The one who wouldn't sit and wait
+lyrics: The one you can't bring up at all
+lyrics: Than one more number on your wall
 [section outro]
 bars: 4

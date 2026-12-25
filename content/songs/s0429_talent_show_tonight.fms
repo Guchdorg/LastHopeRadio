@@ -1,51 +1,57 @@
-# talent show tonight: batch N song
-# est 3:04
+# gone at six-ten: 2026-12-25 rewrite
 id: s0429_talent_show_tonight
-title: Talent Show Tonight
+title: Gone at Six-Ten
 artist: a071_rocket_summer_club
 year: 1985
 genre: pop80s
-mood: upbeat, hopeful
-energy: 5
-tod: evening
+mood: upbeat, melancholy
+energy: 4
+tod: night
 weather: any
 season: any
 phase: any
-themes: friends, humor, hope
+themes: friends, love, night
 vocal: group
 source: library
-bpm: 136
-style: upbeat mid-80s synth pop, bright keytar leads, bouncy drum machine, handclaps, youthful group vocals, teen sing-along energy
+bpm: 124
+style: bittersweet 1985 dance synth-pop, minor key, big chiming keyboards, steady drum machine, pulsing bass, male lead with sweaty adult group chant, last dance urgency
 seed: 42921
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:29
 
 [section intro]
 bars: 4
 [section verse]
-bars: 20
-lyrics: Gym floor shining, folding chairs in rows
-lyrics: the principal's got jokes and some very bad shows
-lyrics: Danny's got a trumpet and a dream of fame
-lyrics: Sarah's got a hula hoop and nothing left to blame
-[section chorus]
-bars: 8
-lyrics: It's the talent show tonight, everybody's in the light
-lyrics: the curtain's made of bedsheets
-lyrics: but the dream is burning bright
-lyrics: there's a magician with a rabbit,
-lyrics: there's a girl who sings off-key
-lyrics: it's the talent show tonight, and we are all family
-[section verse2]
-bars: 20
-lyrics: The sound guy is a freshman and the mic is squealing loud
-lyrics: Danny hits a note that makes the whole front row go proud
-lyrics: the juggler drops a bowling pin, the dog runs on the stage
-lyrics: and nobody's got a name for the thrill we all engage
-[section solo]
 bars: 16
+lyrics: Gina's got a job back East
+lyrics: Two years at the very least
+lyrics: Suitcase sitting with the coats
+lyrics: We all stand up and clear our throats
+lyrics: Everybody drinks to her
+lyrics: Rudy's words come out a blur
+[section chorus]
+bars: 16
+lyrics: She's gone at six-ten
+lyrics: Rudy, it's now or it's never again
+lyrics: So spin her, spin her, spin her, friend
+lyrics: Say it before the night comes to an end
+lyrics: She's gone, gone
+lyrics: Gone at six-ten
+[section verse2]
+bars: 16
+lyrics: Rudy's loved her since the spring
+lyrics: Never said a single thing
+lyrics: Now he's sweating through his tie
+lyrics: Dancing like a man who'll cry
+lyrics: He buys her one, he buys her two
+lyrics: He tells her nothing that is true
+[section solo]
+bars: 4
 [section bridge]
-bars: 8
-lyrics: Everybody's scared, but everybody's there
-lyrics: that's what makes a talent show a little bit of brave
+bars: 16
+lyrics: Somebody's calling a cab for the train
+lyrics: Rudy says one thing. She says, "Say it again"
+lyrics: He says it louder, she looks at the floor
+lyrics: She says, "You idiot, what was April for?"
 [section outro]
 bars: 4

@@ -237,8 +237,9 @@ Last Car North.
 
 @intro_s0092_01
 #: category=intro for_song=s0092_sparklers
-Rocket Summer Club records have gone into a hundred sunsets here.
-Here's Sparklers.
+Rocket Summer Club, Barefoot by Midnight.
+There's a pile of shoes by the dance floor.
+Nobody's going to find the right pair.
 
 @intro_s0097_01
 #: category=intro for_song=s0097_quarter_in_the_payphone
@@ -732,8 +733,9 @@ Very slowly.
 
 @intro_s0251_01
 #: category=intro for_song=s0251_before_mom_gets_home
-Hide the mess before your mother gets home. I still do that.
-Mandy Kessler, with Before Mom Gets Home.
+Mandy Kessler has ten hours behind her and plans ahead.
+Not That Tired.
+I, personally, am that tired.
 
 @intro_s0253_01
 #: category=intro for_song=s0253_eight_pounds_two_ounces
@@ -830,8 +832,9 @@ Last Hope Radio. Bring a towel.
 
 @intro_s0296_01
 #: category=intro for_song=s0296_dress_rehearsal_heart
-A dress rehearsal heart. Didn't make it to the real show.
-Mandy Kessler, with Dress Rehearsal Heart.
+Mandy Kessler, Till Sunday at Six.
+The house goes quiet, and she has to live in it.
+She does something about it, too.
 
 @intro_s0298_01
 #: category=intro for_song=s0298_down_on_one_knee_in_the_lot
@@ -928,8 +931,9 @@ Last Hope Radio keeps the road company.
 
 @intro_s0341_01
 #: category=intro for_song=s0341_bus_station_boy
-Bus station boy, what's your hurry? Don't you worry.
-A flirty one. Mandy Kessler, with Bus Station Boy.
+He Can Count, by Mandy Kessler.
+Her coworkers have been doing arithmetic.
+So has the young man. He got the same answer.
 
 @intro_s0343_01
 #: category=intro for_song=s0343_checkout_time_at_noon
@@ -1027,9 +1031,9 @@ I live on an upper floor too, so I get it.
 
 @intro_s0386_01
 #: category=intro for_song=s0386_bluebird_morning
-Bluebird morning, bluebird morning. Sing me something sweet.
-Mandy Kessler, with Bluebird Morning.
-Let's hope.
+The Whole Bed, by Mandy Kessler.
+She bought a new mattress on the payment plan.
+I've never heard anyone this happy about springs.
 
 @intro_s0388_01
 #: category=intro for_song=s0388_sparrow_in_the_snow
@@ -1127,9 +1131,9 @@ It goes badly for one person.
 
 @intro_s0431_01
 #: category=intro for_song=s0431_grocery_store_choreography
-Grocery store choreography. Do the cart, do the freeze.
-Pastel Riot, with Grocery Store Choreography.
-One hundred point four.
+Get New Material, by Pastel Riot.
+A man gives a beautiful speech at his wedding.
+Someone in the fourth row knows it by heart.
 
 @intro_s0433_01
 #: category=intro for_song=s0433_boogie_at_the_barbecue
@@ -1224,9 +1228,9 @@ Last Hope Radio.
 
 @intro_s0473_01
 #: category=intro for_song=s0473_typed_up_and_ready
-Typed up and ready for the interview.
-Mandy Kessler, with Typed Up and Ready.
-Wish me luck, I'm applying for the job of surviving.
+Mandy Kessler, Call Me at Nine.
+She's had all the admiration she can use.
+She'd like a phone call instead.
 
 @intro_s0476_01
 #: category=intro for_song=s0476_landing_on_my_feet
@@ -1330,9 +1334,9 @@ Chip Valentine, Those Are My Lies.
 
 @intro_s0521_01
 #: category=intro for_song=s0521_after_midnight_request_line days=3-
-A request line after midnight. I wish I had one.
-Mandy Kessler, with After-Midnight Request Line.
-Last Hope Radio, one hundred point four.
+Mandy Kessler has a message for a man on her porch.
+Honk From the Driveway.
+He doesn't need to get out of the car.
 
 @intro_s0523_01
 #: category=intro for_song=s0523_graveyard_shift_groove
@@ -1547,9 +1551,9 @@ Dial Glowing Green, from Bonnie Jean Foxworth.
 
 @intro_s0621_01
 #: category=intro for_song=s0621_cannonball_day days=3-
-It's a cannonball day.
-Rocket Summer Club, with Cannonball Day.
-Last Hope Radio, one hundred point four.
+Rocket Summer Club, The Walls Are Sweating.
+Sixty tickets, ninety people, no air.
+Crack a door before you turn this up.
 
 @intro_s0623_01
 #: category=intro for_song=s0623_thunder_at_the_drive_in
@@ -1636,9 +1640,9 @@ One hundred point four.
 
 @intro_s0661_01
 #: category=intro for_song=s0661_buttercup_boulevard
-Buttercup Boulevard, where everything is yellow and okay.
-Rocket Summer Club, with Buttercup Boulevard.
-Fun, bright, a little silly.
+Rocket Summer Club, Closer Than That.
+She asks, the whole room answers.
+I answered too. I'm alone in here.
 
 @intro_s0663_01
 #: category=intro for_song=s0663_swept_the_porch_for_nobody

@@ -1,44 +1,57 @@
-# last quarter in my pocket: batch V
+# what gary gets: 2026-12-25 rewrite
 id: s0765_last_quarter_in_my_pocket
-title: Last Quarter in My Pocket
+title: What Gary Gets
 artist: a075_mandy_kessler
 year: 1991
 genre: pop80s
-mood: upbeat, wry
+mood: upbeat, defiant
 energy: 4
 tod: day
 weather: any
-season: summer
+season: any
 phase: any
-themes: friends, humor
+themes: work, humor, freedom
 vocal: f
-bpm: 120
-style: late-eighties pop, bright keyboards, programmed drums, bouncy bass, cheerful female vocal, early 1990s, sparkling and bouncy
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:56
 source: library
+bpm: 118
+style: punchy 1991 office-revolt dance pop, house piano, hard drum machine, synth brass, slap bass, sharp frank adult female vocal, chanted chorus, fed up and grinning
 seed: 82189
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:32
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Mall's about to close and I've got one coin left
-lyrics: Candy by the register, or the arcade, a theft
-lyrics: My best friend's waiting by the fountain's edge
-lyrics: We're debating over lunch like a pledge
+bars: 16
+lyrics: I trained him in April, I showed him the files
+lyrics: I taught him the phones and I taught him to smile
+lyrics: He jammed up the telex, he cried in the can
+lyrics: Come June he's promoted. I guess he's a man
+lyrics: He calls me to ask where his own pencils are
+lyrics: Then signs what I typed and goes out to his car
 [section chorus]
-bars: 8
-lyrics: Last quarter in my pocket, what'll it be
-lyrics: Last quarter in my pocket, you and me
-lyrics: We'll spend it on a game or a song
-lyrics: Last quarter in my pocket, all day long
-[section verse2 < verse]
-lyrics: Shiny silver circle in the palm of my hand
-lyrics: Spin it in the air, and it's perfectly grand
-lyrics: Heads, we split a soda, tails, we ride the bus
-lyrics: Last quarter in my pocket, no fuss
+bars: 16
+lyrics: I want what Gary gets
+lyrics: Every dollar, no regrets
+lyrics: He gets the window, he gets the chair
+lyrics: Gets four more an hour for combing his hair
+lyrics: I'm not asking for the moon just yet
+lyrics: I want what Gary gets
+[section verse2]
+bars: 16
+lyrics: You say Gary's got a family to feed
+lyrics: Mine isn't a fern, he's got shoes that he needs
+lyrics: You call me your sunshine, you call me your doll
+lyrics: I've been your sunshine six winters in all
+lyrics: Sunshine don't cover the gas or the lease
+lyrics: You can't fry up sunshine and call it grilled cheese
 [section solo]
-bars: 40
+bars: 8
+[section bridge]
+bars: 8
+lyrics: There's a firm on Meridian holding a chair
+lyrics: They've seen what I do and they'd like me there
+lyrics: So you've got till Friday to think it through, hon
+lyrics: Or have Gary explain to you how it gets done
 [section outro]
 bars: 4

@@ -1,45 +1,57 @@
-# grocery store choreography: batch N song
-# est 3:00
+# get new material: 2026-12-25 rewrite
 id: s0431_grocery_store_choreography
-title: Grocery Store Choreography
+title: Get New Material
 artist: a076_pastel_riot
 year: 1989
 genre: pop80s
-mood: upbeat, wry
+mood: defiant, wry
 energy: 5
-tod: day
+tod: day, evening
 weather: any
 season: any
 phase: any
-themes: humor, friends, small_town
+themes: love, humor, memory
 vocal: group
 source: library
-bpm: 128
-style: neon late-80s dance-pop, slap bass, punchy synth brass, tight drum machine, shouty playful group vocals, funky guitar scratches
+bpm: 126
+style: biting 1989 dance pop, house piano, stabbing synth brass, hard drum machine, jagged guitar, sharp female lead with mocking group vocals
 seed: 43123
-form: intro verse chorus verse2 chorus solo chorus chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:33
 
 [section intro]
-bars: 4
-[section verse]
-bars: 20
-lyrics: Aisle number four, the speaker plays a groove
-lyrics: my cart has got a wheel that wants to move
-lyrics: the stock boy's nodding, the manager can't see
-lyrics: I'm sliding past the cereal, shopping list and me
-[section chorus]
 bars: 8
-lyrics: Grocery store choreography, do the cart, do the freeze
-lyrics: if you see the frozen peas, give it a spin, and a squeeze
-lyrics: grocery store choreography, everybody's in the aisle
-lyrics: we're buying bread and milk with a style
-[section verse2]
-bars: 20
-lyrics: The cashier taps her foot, she's keeping the beat
-lyrics: there's a grandma doing moves that nobody can beat
-lyrics: the bagger starts to clap and the line starts to sway
-lyrics: and the whole store's rocking on a Saturday
-[section solo]
+[section verse]
 bars: 16
+lyrics: You stood there so solemn in pearly gray
+lyrics: You took her two hands and began to say
+lyrics: That you never saw morning before her face
+lyrics: And I sprayed my champagne in the best man's face
+lyrics: Her mother is weeping, her aunts are impressed
+lyrics: You've got your sincere look on, pressed like your vest
+[section chorus]
+bars: 16
+lyrics: Get new, get new
+lyrics: Get new material!
+lyrics: I had that one, I wore it out
+lyrics: I know what that one's all about
+lyrics: You're serving her my leftovers
+lyrics: Get new material!
+[section verse2]
+bars: 16
+lyrics: You do the same shiver, the same little catch
+lyrics: The thumb on her knuckle, the sigh like a match
+lyrics: The same little crack in your voice on the word
+lyrics: "Forever," the finest forever I've heard
+lyrics: You used it in April, you used it in bed
+lyrics: You used it to get out of Thanksgiving instead
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Then came the bit about going gray
+lyrics: I said that to you on our very last day
+lyrics: You said, "Don't be corny," and hunted a shoe
+lyrics: Now look at you, corny, and crying on cue
 [section outro]
-bars: 4
+bars: 8

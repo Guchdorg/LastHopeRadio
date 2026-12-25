@@ -98,9 +98,9 @@ Her Daddy Owns the Mill. That's The Ohio Fuse.
 
 @intro_s0701_02
 #: category=intro for_song=s0701_quarter_in_the_jukebox_light
-Pastel Riot played my high school dance, and the sound system was not great.
-I stood by the punch bowl. Next to the speaker, so I heard everything.
-Quarter in the Jukebox Light.
+Good Enough for Tuesdays, by Pastel Riot, eighty-eight.
+There's a lamp on upstairs and a man in the rain.
+Let him get wet.
 
 @intro_s0702_02
 #: category=intro for_song=s0702_skyline_after_closing
@@ -333,9 +333,9 @@ If you are on hold with somebody, this is Hold the Line for Me, Mama.
 
 @intro_s0740_02
 #: category=intro for_song=s0740_blanket_fort_headquarters
-Pastel Riot, nineteen eighty-eight, with rain on the roof and a plan.
-Four chairs, a quilt and a flashlight is all a fort needs.
-This is Blanket Fort Headquarters. Nobody gets in without a cracker.
+Such a Family Man, nineteen eighty-eight, Pastel Riot.
+There's a billboard, a spaniel and a hairdresser.
+Watch the hairdresser.
 
 @intro_s0741_02
 #: category=intro for_song=s0741_postcards_to_grandmother
@@ -483,9 +483,9 @@ Gordon, if you're listening, it's due.
 
 @intro_s0765_02
 #: category=intro for_song=s0765_last_quarter_in_my_pocket
-Mandy Kessler's last record has this one on it, and I play it when the sun's out.
-One quarter left at the mall, and a friend by the fountain.
-Last Quarter in My Pocket.
+Mandy Kessler, nineteen ninety-one, What Gary Gets.
+If you ever trained your own boss, turn it up.
+Somebody go check on Gary.
 
 @intro_s0766_02
 #: category=intro for_song=s0766_pay_me_friday
@@ -711,9 +711,9 @@ Old Man Pettit's Mule, nineteen seventy.
 
 @intro_s0803_02
 #: category=intro for_song=s0803_punching_in
-One salon, two chairs, and a phone that will not ring.
-Mandy Kessler, nineteen ninety-one.
-This is My Name on the Door. Cheer for her.
+This is That Kitchen Chair, by Mandy Kessler.
+A man with his boots off has a decision to make.
+I wouldn't rush him. I'd hold my breath.
 
 @intro_s0804_02
 #: category=intro for_song=s0804_interstate_daydream
@@ -1198,9 +1198,9 @@ I had to sit down for that part.
 
 @intro_s0884_02
 #: category=intro for_song=s0884_scarecrow_disco
-I've played Rocket Summer Club into a hundred sunsets.
-A scarecrow steps off his pole, crows clap on the fence line.
-Scarecrow Disco. It's real, and it's glorious.
+Wednesday Is Our Friday, nineteen eighty-five.
+Bakers and nurses dancing with the curtains drawn.
+Rocket Summer Club.
 
 @intro_s0885_02
 #: category=intro for_song=s0885_hayride_slow_dance
@@ -1433,9 +1433,9 @@ Hush, the Fireflies Are Out.
 
 @intro_s0923_02
 #: category=intro for_song=s0923_summer_starts_at_three_o_clock
-Rocket Summer Club has a lot of summer in them, and this is the sunniest.
-Nineteen eighty-five. Backpacks in the air, sneakers on the bus, and the pool opening wide.
-Summer Starts at Three O'Clock.
+This is Pay the DJ, by Rocket Summer Club.
+Somebody put a wedding ring in the hat.
+I have questions. The song does not stop for them.
 
 @intro_s0924_02
 #: category=intro for_song=s0924_neon_on_the_horizon
@@ -1445,9 +1445,9 @@ Neon on the Horizon, from nineteen eighty-eight.
 
 @intro_s0925_02
 #: category=intro for_song=s0925_request_line_romance
-Three tries to get through to the station, and then a busy signal.
-Pastel Riot played my high school dance, with a sound system that wasn't great.
-Request Line Romance, nineteen eighty-nine.
+Pastel Riot, eighty-nine, I Want Denise.
+Breakups have rules about who keeps who.
+Denise, if you're listening, pick a side.
 
 @intro_s0926_02
 #: category=intro for_song=s0926_suitcase_by_the_door
