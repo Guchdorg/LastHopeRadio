@@ -1,6 +1,6 @@
-# dip me low: 2026-12 mainstream rewrite, batch 5
+# watch me not leave: 2026-12 mainstream rewrite, batch 5
 id: s0520_wish_on_a_blinking_plane
-title: Dip Me Low
+title: Watch Me Not Leave
 artist: a070_kimi_laurent
 year: 1989
 genre: pop80s
@@ -10,47 +10,47 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, night, humor
 vocal: f
 source: library
 bpm: 121
 key: D minor
 style: Late 1980s bright dance-pop hit single built on snappy drums and bright synth bells. A crisp drum machine in a bouncing, danceable groove, with piano chords and sharp, robotic synth stabs. A light, sly young woman in her twenties sings with crisp, teasing rhythm. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 49922
-form: intro chorus verse chorus verse2 chorus bridge chorus outro
+form: intro chorus verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section chorus]
 bars: 12
-lyrics: Dip me low
-lyrics: (low, low)
-lyrics: Till my hair sweeps the floor
-lyrics: Dip me low
-lyrics: (low, low)
-lyrics: Hold me there, hold me more
+lyrics: Watch me not leave
+lyrics: (Bye! Bye!)
+lyrics: Look at me go
+lyrics: Watch me not leave
+lyrics: (Bye! Bye!)
+lyrics: Going so slow
 
 [section verse]
 bars: 8
-lyrics: One arm under
-lyrics: All my weight
-lyrics: Your mouth above me
-lyrics: Making me wait
+lyrics: I said one dance and then I'm done
+lyrics: I said I don't like anyone
+lyrics: I got my bag an hour ago
+lyrics: You smiled at me, I didn't go
 
 [section verse2]
 bars: 8
-lyrics: They're stacking chairs
-lyrics: The band's gone home
-lyrics: I've got a sofa
-lyrics: You've got to be shown
+lyrics: I told my friends to take the ride
+lyrics: I told them I'd be right outside
+lyrics: They waved at me, they knew the score
+lyrics: I'm right back on the dancing floor
 
 [section bridge]
 bars: 8
-lyrics: Don't let go
-lyrics: Don't you dare
-lyrics: Upside down
-lyrics: I like it there
+lyrics: I'm a serious woman
+lyrics: I have things to do
+lyrics: I can't name one now
+lyrics: I'm looking at you
 
 [section outro]
 bars: 8

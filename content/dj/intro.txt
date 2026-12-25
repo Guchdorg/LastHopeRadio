@@ -723,9 +723,8 @@ Chip Valentine put real effort in. Dressed Up for You.
 
 @intro_s0251_01
 #: category=intro for_song=s0251_before_mom_gets_home
-Mandy Kessler wants the works.
-The Whole of You.
-Most folks would be happy with my good half. I'm still looking for it.
+Somebody had to say it, and Mandy Kessler did.
+I've been meaning to since about never. I'll Go First.
 
 @intro_s0253_01
 #: category=intro for_song=s0253_eight_pounds_two_ounces
@@ -821,8 +820,8 @@ Too Smooth to Cry.
 
 @intro_s0296_01
 #: category=intro for_song=s0296_dress_rehearsal_heart
-Red Dress in July, from Mandy Kessler.
-Nobody has said that to me. A sweater came close.
+Mandy Kessler caught somebody. You Were Looking.
+I never look. I stare at the floor like a professional.
 
 @intro_s0298_01
 #: category=intro for_song=s0298_down_on_one_knee_in_the_lot
@@ -918,9 +917,8 @@ Slow to Leave.
 
 @intro_s0341_01
 #: category=intro for_song=s0341_bus_station_boy
-Mandy Kessler is playing hot and cold.
-Warmer.
-I'm by the space heater, so I'm way ahead.
+Mandy Kessler, Not Yet, Sugar.
+I have been waiting on things my whole life. Nobody ever called me sugar.
 
 @intro_s0343_01
 #: category=intro for_song=s0343_checkout_time_at_noon
@@ -1012,15 +1010,13 @@ Last Hope Radio, one hundred point four.
 
 @intro_s0383_01
 #: category=intro for_song=s0383_monarch_weather
-Kimi Laurent is losing, and happy about it.
-You're Winning.
-That's the best way to lose I know of.
+Kimi Laurent is taking bets. You'll Call by Noon.
+I'd call by breakfast, and then apologize for the hour.
 
 @intro_s0386_01
 #: category=intro for_song=s0386_bluebird_morning
-Somebody's trying to leave in this one.
-Mandy Kessler says Not Yet.
-I'd have sat right back down.
+Mandy Kessler, This One Scares Me.
+Turns out even she gets scared. That helps me more than you'd think.
 
 @intro_s0388_01
 #: category=intro for_song=s0388_sparrow_in_the_snow
@@ -1115,9 +1111,8 @@ Chip Valentine, emptying his pockets. I Gave Back Every Key.
 
 @intro_s0431_01
 #: category=intro for_song=s0431_grocery_store_choreography
-Pastel Riot, filling out paperwork.
-Initial Here.
-I never read the small print. I just squint at it politely.
+Pastel Riot has a secret at the office. Act Like You Hate Me.
+Some people never had to act.
 
 @intro_s0433_01
 #: category=intro for_song=s0433_boogie_at_the_barbecue
@@ -1212,9 +1207,8 @@ Last Hope Radio.
 
 @intro_s0473_01
 #: category=intro for_song=s0473_typed_up_and_ready
-Mandy Kessler, with her chin up.
-Watch My Mouth.
-I'm on the radio, so I'll have to take her word.
+Mandy Kessler, I Picked Him.
+Somebody's friend has opinions, and Mandy has had about enough.
 
 @intro_s0476_01
 #: category=intro for_song=s0476_landing_on_my_feet
@@ -1316,9 +1310,8 @@ The evidence is all over the record.
 
 @intro_s0521_01
 #: category=intro for_song=s0521_after_midnight_request_line days=3-
-Mandy Kessler noticed something.
-Who Showed You That.
-I'd have an answer ready, whoever you are.
+Mandy Kessler, and somebody at her door. Stand Right There.
+I'd stay put if she told me to. I'd stay put anyway.
 
 @intro_s0523_01
 #: category=intro for_song=s0523_graveyard_shift_groove

@@ -1,6 +1,6 @@
-# not yet: 2026-12 mainstream rewrite, batch 5
+# this one scares me: 2026-12 mainstream rewrite, batch 5
 id: s0386_bluebird_morning
-title: Not Yet
+title: This One Scares Me
 artist: a075_mandy_kessler
 year: 1991
 genre: pop80s
@@ -17,36 +17,39 @@ bpm: 86
 key: B minor
 style: Early 1990s adult pop hit single built on moody electric keyboards and a rolling bass. A crisp drum machine in a slow, swaying pulse, with sweeping strings, a saxophone answering the voice, piano chords and soft, atmospheric synth pads. A warm, frank woman sings with a smoky low register. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 38617
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: You're looking for your shoes
-lyrics: I'm looking at the floor
-lyrics: The window's turning gray
-lyrics: You're halfway to the door
+lyrics: I've had some nights, I've had some men
+lyrics: I always knew the way it ends
+lyrics: I kept it light, I kept it small
+lyrics: I never minded much at all
 
 [section chorus]
 bars: 8
-lyrics: Not yet, not yet
-lyrics: The night's not through with us
-lyrics: Not yet, not yet
-lyrics: I've got your shirt on
-lyrics: Come and get it
-lyrics: Not yet
+lyrics: But this one scares me
+lyrics: You scare me so
+lyrics: This one scares me
+lyrics: Don't let me go
 
 [section verse2]
 bars: 8
-lyrics: I won't ask for always
-lyrics: I won't ask for much
-lyrics: One more slow hour
-lyrics: One more lazy touch
+lyrics: You asked me how I take my tea
+lyrics: You wanted all there is of me
+lyrics: I made a joke, you didn't smile
+lyrics: You said, I'll wait, I've got a while
 
 [section solo]
 bars: 8
+
+[section bridge]
+bars: 4
+lyrics: So here's the thing I never say
+lyrics: I want you here, I want you to stay
 
 [section outro]
 bars: 8

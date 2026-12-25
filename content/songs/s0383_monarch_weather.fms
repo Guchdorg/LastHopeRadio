@@ -1,6 +1,6 @@
-# you're winning: 2026-12 mainstream rewrite, batch 5
+# you'll call by noon: 2026-12 mainstream rewrite, batch 5
 id: s0383_monarch_weather
-title: You're Winning
+title: You'll Call by Noon
 artist: a070_kimi_laurent
 year: 1990
 genre: pop80s
@@ -17,41 +17,40 @@ bpm: 111
 key: E major
 style: Early 1990s bright dance-pop hit single built on snappy drums and bright synth bells. A crisp drum machine in a bouncing, danceable groove, with sweeping strings, warm electric piano and a bold lead-synth hook. A light, sly young woman in her twenties sings with crisp, teasing rhythm. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 38314
-form: intro verse pre chorus verse2 pre chorus solo chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: I had a system
-lyrics: I had a plan
-lyrics: Never get silly
-lyrics: Over any man
-
-[section pre]
-bars: 4
-lyrics: Then you lean in
-lyrics: And raise me again
+lyrics: You're acting like you don't care much
+lyrics: You're acting like you're hard to touch
+lyrics: You say you'll call me in a week
+lyrics: Oh, honey, you can hardly speak
 
 [section chorus]
 bars: 12
-lyrics: You're winning, you're winning
-lyrics: I hate to admit
-lyrics: You're winning, you're winning
-lyrics: I like it a bit
-lyrics: Go on, keep grinning
-lyrics: You're winning
+lyrics: You'll call by noon
+lyrics: (By noon)
+lyrics: I'll bet you five
+lyrics: You'll call by noon
+lyrics: (So soon)
+lyrics: As sure as I'm alive
 
 [section verse2]
 bars: 8
-lyrics: Double the kisses
-lyrics: Raise me a key
-lyrics: Lose and you wake up
-lyrics: Right next to me
+lyrics: You asked me for my number twice
+lyrics: You checked it once, you checked it thrice
+lyrics: You wrote it down to keep it warm
+lyrics: On a napkin, then your arm
 
-[section solo]
+[section bridge]
 bars: 8
+lyrics: And if I lose, if you hold out
+lyrics: If noon goes by and there's some doubt
+lyrics: I'll pay the five, I'll be polite
+lyrics: And then I'll call you up tonight
 
 [section outro]
 bars: 8

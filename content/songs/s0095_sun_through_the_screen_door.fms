@@ -1,6 +1,6 @@
-# come back honest: 2026-12 mainstream rewrite, batch 5
+# i come with a past: 2026-12 mainstream rewrite, batch 5
 id: s0095_sun_through_the_screen_door
-title: Come Back Honest
+title: I Come With a Past
 artist: a075_mandy_kessler
 year: 1991
 genre: pop80s
@@ -17,43 +17,43 @@ bpm: 94
 key: C major
 style: Early 1990s adult pop hit single built on moody electric keyboards and a rolling bass. Big, punchy drums in a straight, driving beat, with clean, clipped rhythm guitar, a saxophone answering the voice, warm electric piano and soft, atmospheric synth pads. A warm, frank woman sings with a smoky low register. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 9501
-form: intro verse chorus verse2 chorus solo bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: You can bring your coat
-lyrics: You can bring that grin
-lyrics: Leave the pretty story
-lyrics: Before you come in
+lyrics: I've been married, I've been left
+lyrics: I've been broke, I've been blue
+lyrics: I'm telling you the first night
+lyrics: So it isn't news to you
 
 [section chorus]
 bars: 8
-lyrics: Come back honest
-lyrics: Or don't come back at all
-lyrics: I still want you
-lyrics: With your coat in my hall
-lyrics: Come back honest
+lyrics: I come with a past
+lyrics: (So do I, so do I)
+lyrics: I'm not brand new
+lyrics: I come with a past
+lyrics: (So do I, so do I)
+lyrics: But I'd like a future, too
 
 [section verse2]
 bars: 8
-lyrics: You called from your pillow
-lyrics: With a band playing loud
-lyrics: Funny, that pillow
-lyrics: Sounded like a crowd
+lyrics: I don't need saving, honey
+lyrics: I do that on my own
+lyrics: But I've got two good coffee cups
+lyrics: And I'm tired of one alone
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Say it plain
-lyrics: (say it plain)
-lyrics: Say it slow
-lyrics: If you're staying
-lyrics: Take your watch off slow
+lyrics: You're still here
+lyrics: You didn't run
+lyrics: I told you everything
+lyrics: Well, nearly. There's one
 
 [section outro]
 bars: 8

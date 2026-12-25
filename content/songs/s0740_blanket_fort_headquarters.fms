@@ -1,6 +1,6 @@
-# expensive nothing: 2026-12 mainstream rewrite, batch 5
+# i gave you that one: 2026-12 mainstream rewrite, batch 5
 id: s0740_blanket_fort_headquarters
-title: Expensive Nothing
+title: I Gave You That One
 artist: a076_pastel_riot
 year: 1988
 genre: pop80s
@@ -10,50 +10,51 @@ tod: any
 weather: any
 season: any
 phase: any
-themes: humor
+themes: humor, love
 vocal: group
 source: library
 bpm: 119
 key: D major
 style: Late 1980s sharp-edged synth-pop hit single built on stabbing keyboards and choppy guitar. Big, punchy drums in a bouncing, danceable groove, with bright horn stabs. A sneering woman and a cool man spit the verses and chant the hooks. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 81956
-form: intro verse chorus verse2 chorus solo bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: A silver chair
-lyrics: You can't sit in
-lyrics: A crystal egg
-lyrics: A golden pin
+lyrics: You won at cards, you beat me twice
+lyrics: (I did, I did, now pay the price)
+lyrics: I wasn't trying, I was tired
+lyrics: (You sweated like your pants caught fire)
 
 [section chorus]
 bars: 12
-lyrics: Expensive nothing
-lyrics: (buy two, buy two)
-lyrics: Expensive nothing
-lyrics: (it's so you, so you)
-lyrics: Wrap it up, ring it through
-lyrics: Expensive nothing
+lyrics: I gave you that one
+lyrics: (You did not!)
+lyrics: I gave you that one
+lyrics: (That's all you've got?)
+lyrics: I like your face when you think you won
+lyrics: I gave you that one
 
 [section verse2]
 bars: 8
-lyrics: A hat for your hat
-lyrics: A key to no door
-lyrics: A very small spoon
-lyrics: You've been waiting for
+lyrics: You owe me dinner and a dance
+lyrics: (I let you win, I took a chance)
+lyrics: You counted cards, you bit your lip
+lyrics: (You're sore because you lost your grip)
 
 [section solo]
 bars: 8
 
 [section bridge]
-bars: 8
-lyrics: Bought her (bought her)
-lyrics: Boxed her (boxed her)
-lyrics: Not me, mister
-lyrics: I'm out of stock
+bars: 12
+lyrics: Best of three
+lyrics: (You're on)
+lyrics: Best of five
+lyrics: (Till dawn)
+lyrics: Loser buys the eggs
 
 [section outro]
 bars: 8

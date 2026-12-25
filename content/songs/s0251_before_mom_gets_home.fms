@@ -1,6 +1,6 @@
-# the whole of you: 2026-12 mainstream rewrite, batch 5
+# i'll go first: 2026-12 mainstream rewrite, batch 5
 id: s0251_before_mom_gets_home
-title: The Whole of You
+title: I'll Go First
 artist: a075_mandy_kessler
 year: 1991
 genre: pop80s
@@ -10,44 +10,45 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love
+themes: love, hope
 vocal: f
 source: library
 bpm: 133
 key: Eb major
 style: Early 1990s adult pop hit single built on moody electric keyboards and a rolling bass. Big, punchy drums in a straight, driving beat, with a bright overdriven guitar line and warm electric piano. A warm, frank woman sings with a smoky low register. The delivery is dry and direct, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 33381
-form: intro verse pre chorus verse2 pre chorus solo chorus outro
+form: intro chorus verse chorus verse2 chorus bridge solo chorus chorus outro
 
 [section intro]
 bars: 8
 
+[section chorus]
+bars: 8
+lyrics: I'll go first
+lyrics: I'm mad about you, there
+lyrics: I'll go first
+lyrics: Somebody has to dare
+
 [section verse]
 bars: 8
-lyrics: Half a smile
-lyrics: Half a yes
-lyrics: What's in your fist?
-lyrics: Go on, confess
-
-[section pre]
-bars: 4
-lyrics: I don't want a taste
-lyrics: I don't want a few
-
-[section chorus]
-bars: 12
-lyrics: I want the whole of you
-lyrics: The whole of you
-lyrics: The bad mood, the big talk
-lyrics: The three a.m. too
-lyrics: I want the whole of you
+lyrics: We've been friends for half a year
+lyrics: You buy the drinks, you stand right here
+lyrics: You start to speak, you lose your nerve
+lyrics: And talk about the food they serve
 
 [section verse2]
 bars: 8
-lyrics: Show me the temper
-lyrics: Show me the doubt
-lyrics: I've got the room
-lyrics: So let it all out
+lyrics: Don't look scared, it's only me
+lyrics: I'm not asking for a guarantee
+lyrics: If I'm wrong, we'll laugh it through
+lyrics: But I don't think I'm wrong, do you
+
+[section bridge]
+bars: 8
+lyrics: Say something
+lyrics: Anything
+lyrics: (Say something)
+lyrics: Or just come here
 
 [section solo]
 bars: 8

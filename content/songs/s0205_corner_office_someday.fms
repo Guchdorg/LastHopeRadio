@@ -1,6 +1,6 @@
-# your loss: 2026-12 mainstream rewrite, batch 5
+# now you wait: 2026-12 mainstream rewrite, batch 5
 id: s0205_corner_office_someday
-title: Your Loss
+title: Now You Wait
 artist: a070_kimi_laurent
 year: 1991
 genre: pop80s
@@ -10,45 +10,50 @@ tod: evening, night
 weather: any
 season: any
 phase: any
-themes: freedom, love
+themes: love, freedom
 vocal: f
 source: library
 bpm: 122
 key: A major
 style: Early 1990s bright dance-pop hit single built on snappy drums and bright synth bells. A crisp drum machine in a straight, driving beat, with sharp, robotic synth stabs. A light, sly young woman in her twenties sings with crisp, teasing rhythm. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 18422
-form: chorus verse chorus verse2 chorus bridge solo chorus chorus outro
+form: intro verse pre chorus verse2 pre chorus bridge chorus chorus outro
 
-[section chorus]
+[section intro]
 bars: 8
-lyrics: Your loss, your loss
-lyrics: I'm the one that got away
-lyrics: Your loss, your loss
-lyrics: And I'm having a lovely day
 
 [section verse]
 bars: 8
-lyrics: You wanted options
-lyrics: You wanted air
-lyrics: Now you want Friday
-lyrics: I won't be there
+lyrics: You said at eight, you came at ten
+lyrics: You said sorry, then late again
+lyrics: I sat there smiling like a fool
+lyrics: Well, I've been thinking of a new rule
+
+[section pre]
+bars: 4
+lyrics: Check your watch
+lyrics: (Tick, tick)
+
+[section chorus]
+bars: 8
+lyrics: Now you wait
+lyrics: Now you wait for me
+lyrics: Now you wait
+lyrics: It's good for you, you'll see
 
 [section verse2]
 bars: 8
-lyrics: You're home on Friday
-lyrics: Counting the cracks
-lyrics: I'm kissing strangers
-lyrics: Who kiss me right back
+lyrics: I'm trying on another shoe
+lyrics: I'm painting every nail for you
+lyrics: I might come down, I might just not
+lyrics: I might just use the time you've got
 
 [section bridge]
 bars: 8
-lyrics: Count it up (count it)
-lyrics: What you had
-lyrics: Count it up (count it)
-lyrics: Ooh, too bad
-
-[section solo]
-bars: 8
+lyrics: Are you mad? Oh, that's a shame
+lyrics: Are you bored? I felt the same
+lyrics: One more hour, maybe two
+lyrics: I learned it all from watching you
 
 [section outro]
 bars: 8

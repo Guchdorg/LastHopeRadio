@@ -1,6 +1,6 @@
-# watch me smile: 2026-12 mainstream rewrite, batch 5
+# not your spare: 2026-12 mainstream rewrite, batch 5
 id: s0294_i_asked_first
-title: Watch Me Smile
+title: Not Your Spare
 artist: a070_kimi_laurent
 year: 1990
 genre: pop80s
@@ -10,47 +10,49 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: loss
+themes: love, freedom
 vocal: f
 source: library
 bpm: 94
 key: C major
 style: Early 1990s bright dance-pop hit single built on snappy drums and bright synth bells. A crisp drum machine in a straight, driving beat, with busy hand percussion, strummed acoustic guitar and a bold lead-synth hook. A light, sly young woman in her twenties sings with crisp, teasing rhythm. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 10989
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: There you are
-lyrics: With someone new
-lyrics: I've got a face
-lyrics: I made for you
+lyrics: She went away, so here you are
+lyrics: You want to hold me in the dark
+lyrics: When she is back, you'll disappear
+lyrics: I've seen it twice, it's very clear
 
 [section chorus]
 bars: 8
-lyrics: Watch me smile
-lyrics: Watch me shine
-lyrics: Not one tear
-lyrics: Out of line
-lyrics: Go on and look a while
-lyrics: Watch me smile
+lyrics: I'm not your spare
+lyrics: (Not your spare)
+lyrics: For when she's not there
+lyrics: I'm not your spare
+lyrics: Go on, I don't care
 
 [section verse2]
 bars: 8
-lyrics: I toss my head
-lyrics: I laugh on cue
-lyrics: I've got on the earrings
-lyrics: I got from you
+lyrics: You say that I'm the one who knows
+lyrics: The way you think, the way it goes
+lyrics: I do know you, and that's the thing
+lyrics: I know you'll run when her phone rings
+
+[section solo]
+bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Oh, don't go
-lyrics: (don't go)
-lyrics: There, I said it
-lyrics: Now you know
+lyrics: I do care
+lyrics: You know I do
+lyrics: That's why I can't
+lyrics: Be number two
 
 [section outro]
 bars: 8

@@ -1,6 +1,6 @@
-# still not sorry: 2026-12 mainstream rewrite, batch 5
+# thrown out again: 2026-12 mainstream rewrite, batch 5
 id: s1705_skate_night_slipstream
-title: Still Not Sorry
+title: Thrown Out Again
 artist: a076_pastel_riot
 year: 1987
 genre: pop80s
@@ -10,41 +10,47 @@ tod: day, evening
 weather: any
 season: any
 phase: any
-themes: humor, freedom
+themes: friends, humor, freedom
 vocal: group
 source: library
 bpm: 118
 key: D major
 style: Late 1980s sharp-edged synth-pop hit single built on stabbing keyboards and choppy guitar. Big, punchy drums in a bouncing, danceable groove, with soft, atmospheric synth pads. A sneering woman and a cool man spit the verses and chant the hooks. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 51935
-form: chorus verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
-[section chorus]
-bars: 12
-lyrics: Still not sorry
-lyrics: (not a bit)
-lyrics: Still not sorry
-lyrics: (cardboard crown)
-lyrics: Burned the bridge, lost the ride
-lyrics: Kept my pride
-lyrics: Still not sorry
+[section intro]
+bars: 8
 
 [section verse]
 bars: 8
-lyrics: I told the boss
-lyrics: Your crown is tin
-lyrics: It cost me plenty
-lyrics: I'd say it again
+lyrics: The rich man's party, very grand
+lyrics: You ate the cake with your bare hand
+lyrics: I told the host his jokes were old
+lyrics: We're on the sidewalk in the cold
+
+[section chorus]
+bars: 12
+lyrics: Thrown out again
+lyrics: (Out! Out!)
+lyrics: Thrown out again
+lyrics: (Out! Out!)
+lyrics: We'd do it all tomorrow
+lyrics: We'd do it all again
 
 [section verse2]
 bars: 8
-lyrics: Rain in my collar
-lyrics: Holes in my plan
-lyrics: I'd do it over
-lyrics: With a marching band
+lyrics: You say it's me, I say it's you
+lyrics: I broke a lamp, then you broke two
+lyrics: Nobody calls, nobody writes
+lyrics: We've got a lot of quiet nights
 
-[section solo]
+[section bridge]
 bars: 8
+lyrics: And it would hurt, I will confess
+lyrics: To be the only one in this mess
+lyrics: But I've got you
+lyrics: (You've got me)
 
 [section outro]
 bars: 8

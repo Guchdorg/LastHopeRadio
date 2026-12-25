@@ -1,6 +1,6 @@
-# i don't behave: 2026-12 mainstream rewrite, batch 5
+# i don't chase: 2026-12 mainstream rewrite, batch 5
 id: s1069_kaleidoscope_kitchen
-title: I Don't Behave
+title: I Don't Chase
 artist: a218_jericho_satin
 year: 1987
 genre: pop80s
@@ -10,48 +10,52 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: humor, love
+themes: love, humor, night
 vocal: m
 source: library
 bpm: 108
 key: E major
 style: Late 1980s minimal funk-pop hit single built on a dry drum machine and scratchy funk guitar. A crisp drum machine in a bouncing, danceable groove, with piano chords and sharp, robotic synth stabs. A man sings in a teasing, airy falsetto. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 61015
-form: intro verse chorus verse2 chorus bridge chorus chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: You patted the sofa
-lyrics: Said, sit like a saint
-lyrics: I'm good at a lot
-lyrics: But that one I ain't
+lyrics: You crossed the floor, I crossed it too
+lyrics: It's just a thing I like to do
+lyrics: You got a drink, I got one next
+lyrics: I'm thirsty, what did you expect
 
 [section chorus]
 bars: 12
-lyrics: I don't behave
-lyrics: (no, no)
-lyrics: Not when you look like that
-lyrics: I don't behave
-lyrics: (oh, no)
-lyrics: So make me pay for that
-lyrics: I don't behave
+lyrics: I don't chase
+lyrics: (Sure you don't)
+lyrics: I don't run
+lyrics: I don't chase
+lyrics: (Sure you don't)
+lyrics: Not for anyone
+lyrics: But wait up, baby
 
 [section verse2]
 bars: 8
-lyrics: I'll spill the champagne
-lyrics: I'll kiss your wrist
-lyrics: You've got a rule
-lyrics: I must have missed
+lyrics: Now women write me, this is true
+lyrics: They send me cakes, a car or two
+lyrics: I never call, I never write
+lyrics: So why'd I wait for you all night
+
+[section solo]
+bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Scold me, scold me
-lyrics: Shake your head
-lyrics: You're smiling at
-lyrics: Every word I said
+lyrics: Okay, I chase
+lyrics: I chase a lot
+lyrics: I chase with everything I've got
+lyrics: If you say stop, I'll stop right here
+lyrics: (Don't you dare stop now, my dear)
 
 [section outro]
 bars: 8

@@ -1,6 +1,6 @@
-# initial here: 2026-12 mainstream rewrite, batch 5
+# act like you hate me: 2026-12 mainstream rewrite, batch 5
 id: s0431_grocery_store_choreography
-title: Initial Here
+title: Act Like You Hate Me
 artist: a076_pastel_riot
 year: 1989
 genre: pop80s
@@ -10,49 +10,48 @@ tod: day, evening
 weather: any
 season: any
 phase: any
-themes: freedom, love
+themes: love, work, humor
 vocal: group
 source: library
 bpm: 119
 key: F# minor
 style: Late 1980s sharp-edged synth-pop hit single built on stabbing keyboards and choppy guitar. Big, punchy drums in a bouncing, danceable groove, with busy hand percussion and a saxophone answering the voice. A sneering woman and a cool man spit the verses and chant the hooks. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 43123
-form: intro verse chorus verse2 chorus solo verse3 chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Stand on the line
-lyrics: Look at the light
-lyrics: Leave us your left
-lyrics: Leave us your right
+lyrics: Monday morning, here they come
+lyrics: They watch us close, they're not so dumb
+lyrics: You smiled at me beside the door
+lyrics: Don't you do that anymore
 
 [section chorus]
-bars: 12
-lyrics: Initial here
-lyrics: Initial there
-lyrics: One for your mouth
-lyrics: One for your hair
-lyrics: Initial here
+bars: 8
+lyrics: Act like you hate me
+lyrics: Roll your eyes
+lyrics: Act like you hate me
+lyrics: Tell them lies
 
 [section verse2]
 bars: 8
-lyrics: You hand in your name
-lyrics: They hand you a nine
-lyrics: Your face in a drawer
-lyrics: Your laugh on a line
+lyrics: I'll say your work is always late
+lyrics: You say I'm someone you can't take
+lyrics: We'll slam a drawer, we'll make it loud
+lyrics: We'll put a show on for the crowd
 
 [section solo]
 bars: 8
 
-[section verse3]
+[section bridge]
 bars: 8
-lyrics: Who is this person
-lyrics: Holding your sleeve
-lyrics: Sign us the lover
-lyrics: Before you leave
+lyrics: One day we'll walk out hand in hand
+lyrics: And let them try to understand
+lyrics: Not today
+lyrics: Not today
 
 [section outro]
 bars: 8

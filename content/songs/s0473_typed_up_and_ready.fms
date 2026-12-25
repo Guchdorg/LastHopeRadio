@@ -1,6 +1,6 @@
-# watch my mouth: 2026-12 mainstream rewrite, batch 5
+# i picked him: 2026-12 mainstream rewrite, batch 5
 id: s0473_typed_up_and_ready
-title: Watch My Mouth
+title: I Picked Him
 artist: a075_mandy_kessler
 year: 1990
 genre: pop80s
@@ -10,51 +10,50 @@ tod: evening, night
 weather: any
 season: any
 phase: any
-themes: freedom
+themes: love, work
 vocal: f
 source: library
 bpm: 82
 key: E major
 style: Early 1990s adult pop hit single built on moody electric keyboards and a rolling bass. Big, punchy drums in a straight, driving beat, with a bright overdriven guitar line, strummed acoustic guitar, piano chords and soft, atmospheric synth pads. A warm, frank woman sings with a smoky low register. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 45420
-form: intro verse pre chorus verse2 pre chorus bridge chorus chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 4
 
 [section verse]
 bars: 4
-lyrics: Your hand on my knee
-lyrics: Means not so loud
-lyrics: So I climb on my chair
-lyrics: And I tell the whole crowd
-
-[section pre]
-bars: 4
-lyrics: Hush now, you tell me
-lyrics: Hush, be nice
+lyrics: You say he doesn't have a dime
+lyrics: You say I'm wasting all my time
+lyrics: You found a banker just for me
+lyrics: He's rich and dull as he can be
 
 [section chorus]
 bars: 8
-lyrics: Watch my mouth
-lyrics: It's painted and it's loaded
-lyrics: Watch my mouth
-lyrics: You can't fold it, you can't hold it
-lyrics: Watch my mouth
+lyrics: I picked him
+lyrics: I picked him, not you
+lyrics: I picked him
+lyrics: There's nothing you can do
+lyrics: He's kind to me, he's good to me
+lyrics: I picked him
 
 [section verse2]
 bars: 4
-lyrics: You cut me off
-lyrics: In the middle of a word
-lyrics: I finish it slow
-lyrics: So the back row heard
+lyrics: He fixes things that aren't his own
+lyrics: He never lets me walk alone
+lyrics: When I am sick, he's at my door
+lyrics: Your banker sends a card. What for?
+
+[section solo]
+bars: 4
 
 [section bridge]
 bars: 4
-lyrics: Kiss it (kiss it)
-lyrics: If you like what it said
-lyrics: Fear it (fear it)
-lyrics: If you don't, instead
+lyrics: I love you, you're my friend
+lyrics: But say one word about him again
+lyrics: And you can drink alone
+lyrics: (All alone)
 
 [section outro]
 bars: 4

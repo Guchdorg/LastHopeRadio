@@ -1,6 +1,6 @@
-# who showed you that: 2026-12 mainstream rewrite, batch 5
+# stand right there: 2026-12 mainstream rewrite, batch 5
 id: s0521_after_midnight_request_line
-title: Who Showed You That
+title: Stand Right There
 artist: a075_mandy_kessler
 year: 1991
 genre: pop80s
@@ -10,44 +10,47 @@ tod: morning, day
 weather: any
 season: any
 phase: any
-themes: love, loss
+themes: love, night, memory
 vocal: f
 source: library
 bpm: 70
 key: E minor
 style: Early 1990s adult pop hit single built on moody electric keyboards and a rolling bass. Steady, uncluttered drums in a slinky, heavily syncopated groove, with busy hand percussion, clean, clipped rhythm guitar, bright horn stabs, warm electric piano and soft, atmospheric synth pads. A warm, frank woman sings with a smoky low register. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 49923
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 4
 
 [section verse]
 bars: 4
-lyrics: You kiss me different
-lyrics: Slower on the end
-lyrics: A brand new habit
-lyrics: From a brand new friend
+lyrics: It's late, and you are at my door
+lyrics: You say you're not that man no more
+lyrics: You still smell good, that isn't fair
+lyrics: So do me a favor
 
 [section chorus]
 bars: 8
-lyrics: Who showed you that
-lyrics: (who, who)
-lyrics: It wasn't me
-lyrics: Who showed you that
-lyrics: (who, who)
-lyrics: Don't say it came for free
-lyrics: Who showed you that
+lyrics: Stand right there
+lyrics: (Right there)
+lyrics: Don't come near
+lyrics: Stand right there
+lyrics: I can hear you from here
 
 [section verse2]
 bars: 4
-lyrics: A turn of the wrist
-lyrics: A word in the dark
-lyrics: Some other perfume
-lyrics: Has left its mark
+lyrics: If you touch me, I'll forget
+lyrics: Every reason I've got left
+lyrics: So say you're sorry, take your time
+lyrics: And keep your hands away from mine
 
 [section solo]
 bars: 4
+
+[section bridge]
+bars: 4
+lyrics: I want to let you in so bad
+lyrics: But that's the way you got me last
 
 [section outro]
 bars: 4

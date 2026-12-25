@@ -1,6 +1,6 @@
-# eyes up: 2026-12 mainstream rewrite, batch 5
+# broke till friday: 2026-12 mainstream rewrite, batch 5
 id: s0765_last_quarter_in_my_pocket
-title: Eyes Up
+title: Broke Till Friday
 artist: a075_mandy_kessler
 year: 1991
 genre: pop80s
@@ -10,50 +10,50 @@ tod: day
 weather: any
 season: any
 phase: any
-themes: love, hope
+themes: work, love, hope
 vocal: f
 source: library
 bpm: 120
 key: D minor
 style: Early 1990s adult pop hit single built on moody electric keyboards and a rolling bass. Big, punchy drums in a bouncing, danceable groove, with busy hand percussion, clean, clipped rhythm guitar, strummed acoustic guitar, bright horn stabs, piano chords and soft, atmospheric synth pads. A warm, frank woman sings with a smoky low register. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82189
-form: intro chorus verse chorus verse2 chorus solo bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
-[section chorus]
-bars: 8
-lyrics: Eyes up, eyes up
-lyrics: I'm right across the car
-lyrics: Eyes up, eyes up
-lyrics: I know how shy you are
-lyrics: I dare you, eyes up
-
 [section verse]
 bars: 8
-lyrics: Elbows and raincoats
-lyrics: A hundred damp men
-lyrics: You read one headline
-lyrics: Again and again
+lyrics: The rent went up, my hours went down
+lyrics: You sold your car to stay in town
+lyrics: You say you can't take me out
+lyrics: Baby, what is that about
+
+[section chorus]
+bars: 12
+lyrics: We're broke till Friday
+lyrics: (Broke till Friday)
+lyrics: So dance with me for free
+lyrics: Broke till Friday
+lyrics: (Broke till Friday)
+lyrics: You're rich enough for me
 
 [section verse2]
 bars: 8
-lyrics: Your ears are burning
-lyrics: Your tie's come loose
-lyrics: You've run out of paper
-lyrics: You've got no excuse
+lyrics: My boss says, wait, the times are tight
+lyrics: He bought a second boat last night
+lyrics: I bet he never counts his change
+lyrics: I bet he'd find our supper strange
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Next stop
-lyrics: (next stop)
-lyrics: Doors open wide
-lyrics: Walk off without me
-lyrics: Or slide to my side
+lyrics: One day we'll have a better place
+lyrics: One day, one day
+lyrics: Till then put that smile on your face
+lyrics: And let the little radio play
 
 [section outro]
 bars: 8

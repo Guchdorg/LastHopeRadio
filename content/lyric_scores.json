@@ -1678,45 +1678,45 @@
   ]
  },
  "s0095_sun_through_the_screen_door": {
-  "total": 3.9,
-  "best": "Sounded like a crowd",
-  "worst": "Take your watch off slow",
-  "note": "A frank ultimatum with a clever pillow-on-the-phone verse.",
-  "fix": "Fix the doubled slow in the bridge.",
-  "scores": {
-   "title": 4.0,
-   "genre": 4.0,
-   "era": 4.0,
-   "artist": 4.0,
-   "idea": 4.0,
-   "detail": 4.0,
-   "craft": 4.0,
-   "hook": 3.5
-  },
-  "ratings": [
-   4.1,
-   3.7
-  ]
- },
- "s0096_gym_floor_confetti": {
-  "total": 3.95,
-  "best": "I love your mouth",
-  "worst": "I say it's not",
-  "note": "A flirtatious quarrel tailor-made for two spitting voices, with an instantly clear title.",
-  "fix": "Make verse one's disagreements less nursery-like than chilly and hot.",
+  "total": 4.05,
+  "best": "Well, nearly. There's one",
+  "worst": "So it isn't news to you",
+  "note": "A frank adult pitch with a sly last confession that suits the smoky voice.",
+  "fix": "Let the bridge's held-back secret get one teasing hint in the last chorus.",
   "scores": {
    "title": 4.0,
    "genre": 4.0,
    "era": 4.0,
    "artist": 4.5,
-   "idea": 3.5,
-   "detail": 3.5,
+   "idea": 4.0,
+   "detail": 4.0,
    "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
-   3.9,
-   4.0
+   4.0,
+   4.1
+  ]
+ },
+ "s0096_gym_floor_confetti": {
+  "total": 4.25,
+  "best": "(With a heart around it? Explain that)",
+  "worst": "(I've heard you're worse)",
+  "note": "Sharp two-voice sparring that could only be Pastel Riot, with a real thaw in the bridge.",
+  "fix": "Make the chorus answer '(I've heard you're worse)' a clearer retort.",
+  "scores": {
+   "title": 4.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 5.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.5,
+   "hook": 4.0
+  },
+  "ratings": [
+   4.4,
+   4.1
   ]
  },
  "s0097_quarter_in_the_payphone": {
@@ -3486,24 +3486,24 @@
   ]
  },
  "s0205_corner_office_someday": {
-  "total": 3.35,
-  "best": "I'm kissing strangers",
-  "worst": "And I'm having a lovely day",
-  "note": "Perky kiss-off that does the job with stock phrases.",
-  "fix": "Give the lovely day one surprising particular.",
+  "total": 3.9,
+  "best": "I learned it all from watching you",
+  "worst": "I might just use the time you've got",
+  "note": "A sly payback song that fits the young singer and is plain from the first verse.",
+  "fix": "Add one more particular detail of the evening he is stuck waiting through.",
   "scores": {
    "title": 3.5,
-   "genre": 3.0,
+   "genre": 4.0,
    "era": 4.0,
-   "artist": 4.0,
-   "idea": 3.0,
-   "detail": 3.0,
-   "craft": 3.5,
-   "hook": 3.0
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 3.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
   "ratings": [
-   3.5,
-   3.2
+   4.0,
+   3.8
   ]
  },
  "s0206_double_shift_dreams": {
@@ -4240,24 +4240,24 @@
   ]
  },
  "s0249_big_sister_rules": {
-  "total": 3.9,
-  "best": "I kept the last word",
-  "worst": "It doesn't mean a thing",
-  "note": "Faking indifference and regretting it is a clean, relatable idea with a good card-game turn.",
-  "fix": "Make verse two show one thing she does once he is gone.",
+  "total": 4.15,
+  "best": "Don't say I made him up, that's all",
+  "worst": "Tell him I'm new",
+  "note": "Coaching a friend to lie to an ex is vivid and gives itself away beautifully.",
+  "fix": "Replace 'I'm new' with a phrase people say.",
   "scores": {
-   "title": 4.0,
+   "title": 4.5,
    "genre": 4.0,
    "era": 4.0,
-   "artist": 4.0,
-   "idea": 3.5,
-   "detail": 3.5,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 4.0,
    "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
-   4.0,
-   3.8
+   3.9,
+   4.4
   ]
  },
  "s0250_dad_dances_anyway": {
@@ -4282,24 +4282,24 @@
   ]
  },
  "s0251_before_mom_gets_home": {
-  "total": 3.7,
-  "best": "The bad mood, the big talk",
-  "worst": "What's in your fist?",
-  "note": "A frank all-of-you chorus that sings well on a well-worn theme.",
-  "fix": "Make verse two show one actual flaw.",
+  "total": 3.2,
+  "best": "And talk about the food they serve",
+  "worst": "I'm mad about you, there",
+  "note": "A plain, clear confession of love that is pleasant but has little personality.",
+  "fix": "Give her one frank, funny detail about him that explains why she is mad about him.",
   "scores": {
-   "title": 3.5,
-   "genre": 4.0,
-   "era": 4.0,
+   "title": 3.0,
+   "genre": 3.5,
+   "era": 3.5,
    "artist": 4.0,
    "idea": 3.0,
-   "detail": 3.5,
-   "craft": 3.5,
-   "hook": 4.0
+   "detail": 3.0,
+   "craft": 3.0,
+   "hook": 3.0
   },
   "ratings": [
-   3.6,
-   3.8
+   3.2,
+   3.2
   ]
  },
  "s0252_grandma_still_gets_down": {
@@ -5007,24 +5007,24 @@
   ]
  },
  "s0294_i_asked_first": {
-  "total": 3.55,
-  "best": "I've got a face",
-  "worst": "I got from you",
-  "note": "The brave-smile act is clear and hummable but long familiar.",
-  "fix": "Give the new partner or the earrings a twist in the bridge.",
+  "total": 3.85,
+  "best": "I know you'll run when her phone rings",
+  "worst": "Go on, I don't care",
+  "note": "Refusing to be the stand-in, with the bridge admitting she does care, is a clean turn.",
+  "fix": "Give verse 1 one concrete moment from the last time he vanished.",
   "scores": {
-   "title": 3.5,
-   "genre": 3.5,
+   "title": 4.0,
+   "genre": 4.0,
    "era": 4.0,
    "artist": 4.0,
    "idea": 3.5,
-   "detail": 3.5,
+   "detail": 3.0,
    "craft": 4.0,
-   "hook": 3.0
+   "hook": 4.0
   },
   "ratings": [
    3.8,
-   3.3
+   3.9
   ]
  },
  "s0295_who_blinks_first": {
@@ -5049,24 +5049,24 @@
   ]
  },
  "s0296_dress_rehearsal_heart": {
-  "total": 3.9,
-  "best": "Like a red dress in July",
-  "worst": "With two left feet",
-  "note": "A bright, confident image that carries the title idea and suits a smoky voice.",
-  "fix": "Call the song by the red dress and keep the shopping conceit going through verse one.",
+  "total": 3.85,
+  "best": "You read the menu upside down",
+  "worst": "So stop pretending, come and dance",
+  "note": "A flirtation caught in the act with good evidence and a fair admission at the end.",
+  "fix": "Keep the bridge in her own plain speech; 'Unless you watched me so' is stiff.",
   "scores": {
    "title": 4.0,
    "genre": 4.0,
    "era": 4.0,
    "artist": 4.0,
-   "idea": 3.0,
+   "idea": 3.5,
    "detail": 4.0,
    "craft": 4.0,
-   "hook": 4.0
+   "hook": 3.5
   },
   "ratings": [
    3.9,
-   3.9
+   3.8
   ]
  },
  "s0297_take_your_time_with_me": {
@@ -5816,24 +5816,24 @@
   ]
  },
  "s0341_bus_station_boy": {
-  "total": 3.8,
-  "best": "Now you're a student",
-  "worst": "And I'll know where you land",
-  "note": "The hot-and-cold game is a sensual, grown conceit.",
-  "fix": "Tighten the bridge's last line.",
+  "total": 3.7,
+  "best": "You're cute when you're counting",
+  "worst": "Keep on trying",
+  "note": "A woman enjoying the wait, teasing and clearly adult.",
+  "fix": "Give the chorus a last line that rhymes or bites harder than 'Keep on trying'.",
   "scores": {
    "title": 4.0,
    "genre": 4.0,
    "era": 4.0,
    "artist": 4.5,
    "idea": 3.5,
-   "detail": 4.0,
+   "detail": 3.0,
    "craft": 4.0,
    "hook": 3.0
   },
   "ratings": [
-   3.8,
-   3.8
+   3.7,
+   3.7
   ]
  },
  "s0342_cross_that_bridge_tonight": {
@@ -6516,24 +6516,24 @@
   "fix": "Replace 'I would say' with a real rhyme for 'girl' and give the chorus a rhyme on 'nobody shook'."
  },
  "s0383_monarch_weather": {
-  "total": 3.65,
-  "best": "Lose and you wake up",
-  "worst": "Go on, keep grinning",
-  "note": "A flirty card-game surrender with a bright hook, though the game is only half drawn.",
-  "fix": "Put one more card-table object in verse one so 'raise' lands at once.",
+  "total": 3.95,
+  "best": "On a napkin, then your arm",
+  "worst": "You checked it once, you checked it thrice",
+  "note": "A confident bet on a man playing cool, with a bridge that turns it neatly.",
+  "fix": "Drop 'thrice' for something she would actually say.",
   "scores": {
-   "title": 3.5,
+   "title": 4.0,
    "genre": 4.0,
    "era": 4.0,
    "artist": 4.0,
-   "idea": 3.0,
-   "detail": 3.0,
-   "craft": 3.5,
+   "idea": 3.5,
+   "detail": 4.0,
+   "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
-   3.5,
-   3.8
+   3.9,
+   4.0
   ]
  },
  "s0384_wildflower_highway": {
@@ -6579,24 +6579,24 @@
   ]
  },
  "s0386_bluebird_morning": {
-  "total": 3.4,
-  "best": "You're halfway to the door",
-  "worst": "I won't ask for much",
-  "note": "A clean, warm plea to stay that covers well-worn ground.",
-  "fix": "Add a particular object from this room that she uses to stall him.",
+  "total": 3.6,
+  "best": "You asked me how I take my tea",
+  "worst": "You scare me so",
+  "note": "A sincere fear-of-love ballad with one lovely detail, otherwise plain to the point of familiar.",
+  "fix": "Put an image in the chorus in place of 'You scare me so'.",
   "scores": {
-   "title": 3.0,
+   "title": 4.0,
    "genre": 3.5,
    "era": 4.0,
-   "artist": 4.0,
+   "artist": 4.5,
    "idea": 3.0,
    "detail": 3.5,
-   "craft": 3.0,
-   "hook": 3.5
+   "craft": 3.5,
+   "hook": 3.0
   },
   "ratings": [
-   3.6,
-   3.2
+   3.8,
+   3.4
   ]
  },
  "s0387_sweet_potato_love": {
@@ -7362,24 +7362,24 @@
   ]
  },
  "s0431_grocery_store_choreography": {
-  "total": 3.85,
-  "best": "Your face in a drawer",
-  "worst": "One for your hair",
-  "note": "A bureaucratic menace that nearly reads as new wave, sharp but cool for pop.",
-  "fix": "Make the chorus items escalate rather than \"hair\".",
+  "total": 4.15,
+  "best": "Act like you hate me",
+  "worst": "They watch us close, they're not so dumb",
+  "note": "A secret affair played as a staged feud: instant title, clear and grown-up.",
+  "fix": "Replace the filler rhyme in line two with a detail that shows who is watching.",
   "scores": {
-   "title": 4.0,
+   "title": 5.0,
    "genre": 4.0,
    "era": 4.0,
    "artist": 4.0,
    "idea": 3.5,
    "detail": 4.0,
    "craft": 4.0,
-   "hook": 3.5
+   "hook": 4.0
   },
   "ratings": [
-   3.8,
-   3.9
+   4.1,
+   4.2
   ]
  },
  "s0432_sunday_best_on_saturday_night": {
@@ -8065,24 +8065,24 @@
   "fix": "Replace the stone and leaf couplet with one concrete thing she used to do in prayer and no longer can."
  },
  "s0473_typed_up_and_ready": {
-  "total": 3.9,
-  "best": "I finish it slow",
-  "worst": "You can't fold it, you can't hold it",
-  "note": "A woman refusing to be hushed, with a bold hook and a sharp verse.",
-  "fix": "Replace the fold-hold filler with a threat of what she will say.",
+  "total": 3.4,
+  "best": "Your banker sends a card. What for?",
+  "worst": "He's kind to me, he's good to me",
+  "note": "Clear defiance of a matchmaking friend with a good bite in the bridge, though the chorus is plain.",
+  "fix": "Trade the stock kind-and-good line for one thing only he does.",
   "scores": {
-   "title": 4.0,
-   "genre": 4.0,
+   "title": 3.5,
+   "genre": 3.0,
    "era": 4.0,
-   "artist": 4.5,
+   "artist": 4.0,
    "idea": 3.5,
-   "detail": 4.0,
-   "craft": 4.0,
-   "hook": 3.5
+   "detail": 3.0,
+   "craft": 3.5,
+   "hook": 3.0
   },
   "ratings": [
-   4.0,
-   3.8
+   3.2,
+   3.6
   ]
  },
  "s0474_weekend_contractor": {
@@ -8874,44 +8874,44 @@
   ]
  },
  "s0520_wish_on_a_blinking_plane": {
-  "total": 3.7,
-  "best": "Till my hair sweeps the floor",
-  "worst": "You've got to be shown",
-  "note": "A clear physical image turns a dance dip into grown flirtation.",
-  "fix": "Rework the \"sofa\" couplet so it sings naturally.",
-  "scores": {
-   "title": 4.0,
-   "genre": 3.5,
-   "era": 4.0,
-   "artist": 4.0,
-   "idea": 3.0,
-   "detail": 4.0,
-   "craft": 3.5,
-   "hook": 3.5
-  },
-  "ratings": [
-   3.6,
-   3.8
-  ]
- },
- "s0521_after_midnight_request_line": {
   "total": 4.05,
-  "best": "A brand new habit",
-  "worst": "Don't say it came for free",
-  "note": "Suspicion read from a changed kiss is a strong grown-up idea with a clear hook.",
-  "fix": "Make the came-for-free line say plainly that someone taught him.",
+  "best": "I got my bag an hour ago",
+  "worst": "Going so slow",
+  "note": "A charming, immediately readable picture of failing to leave.",
+  "fix": "Replace 'Going so slow' with a livelier tag.",
   "scores": {
-   "title": 4.0,
+   "title": 4.5,
    "genre": 4.0,
    "era": 4.0,
    "artist": 4.0,
-   "idea": 4.0,
-   "detail": 4.5,
+   "idea": 3.5,
+   "detail": 4.0,
    "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
-   4.1,
+   3.9,
+   4.2
+  ]
+ },
+ "s0521_after_midnight_request_line": {
+  "total": 3.9,
+  "best": "I can hear you from here",
+  "worst": "But that's the way you got me last",
+  "note": "Keeping an old lover at arm's length while wanting him is tense and adult.",
+  "fix": "Smooth the last line of the bridge.",
+  "scores": {
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 3.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 3.5
+  },
+  "ratings": [
+   3.8,
    4.0
   ]
  },
@@ -11825,23 +11825,23 @@
   ]
  },
  "s0701_quarter_in_the_jukebox_light": {
-  "total": 4.1,
-  "best": "To pull out a chair",
-  "worst": "I want to touch",
-  "note": "A lively challenge to a big talker, with a funny, concrete first verse made for this duo.",
-  "fix": "Give the man an answering boast so both voices fight.",
+  "total": 3.9,
+  "best": "It's true he cannot park a car",
+  "worst": "Say one bad word and that is all",
+  "note": "A couple who insult each other but close ranks is a strong idea with character.",
+  "fix": "Flip the chorus to 'her' after the man's verse, and give that verse a stronger last line.",
   "scores": {
-   "title": 4.0,
+   "title": 4.5,
    "genre": 4.0,
    "era": 4.0,
-   "artist": 5.0,
-   "idea": 4.0,
+   "artist": 4.5,
+   "idea": 3.5,
    "detail": 4.0,
    "craft": 4.0,
-   "hook": 4.0
+   "hook": 3.0
   },
   "ratings": [
-   4.1,
+   3.7,
    4.1
   ]
  },
@@ -12456,24 +12456,24 @@
   "fix": "Let the bridge turn on the last coin running out instead of stating a sentiment about love."
  },
  "s0740_blanket_fort_headquarters": {
-  "total": 3.8,
-  "best": "A very small spoon",
-  "worst": "Bought her (bought her)",
-  "note": "Sneering luxury satire with funny objects and a biting group chant.",
-  "fix": "Sharpen the bridge so the gift-buying man is the clear target.",
+  "total": 3.3,
+  "best": "I like your face when you think you won",
+  "worst": "(You sweated like your pants caught fire)",
+  "note": "A sparring couple with good interplay, undercut by a childish taunt.",
+  "fix": "Replace the pants line with an adult jab about his poker face.",
   "scores": {
-   "title": 4.0,
-   "genre": 4.0,
-   "era": 4.0,
+   "title": 3.0,
+   "genre": 3.0,
+   "era": 3.5,
    "artist": 4.0,
-   "idea": 3.5,
-   "detail": 4.5,
-   "craft": 4.0,
-   "hook": 3.0
+   "idea": 3.0,
+   "detail": 3.5,
+   "craft": 3.0,
+   "hook": 3.5
   },
   "ratings": [
-   3.8,
-   3.8
+   3.3,
+   3.3
   ]
  },
  "s0741_postcards_to_grandmother": {
@@ -12901,24 +12901,24 @@
   ]
  },
  "s0765_last_quarter_in_my_pocket": {
-  "total": 4.15,
-  "best": "You've run out of paper",
-  "worst": "A hundred damp men",
-  "note": "A commuter flirtation with real comic detail and a frank woman's dare in the hook.",
-  "fix": "Let the last chorus change when the doors open.",
+  "total": 3.55,
+  "best": "He bought a second boat last night",
+  "worst": "Baby, what is that about",
+  "note": "A cheerful money-trouble love song with a decent punch line, though some lines are filler rhymes.",
+  "fix": "Replace 'Baby, what is that about' with her answer to why he need not take her out.",
   "scores": {
    "title": 4.0,
-   "genre": 4.0,
+   "genre": 3.0,
    "era": 4.0,
-   "artist": 5.0,
-   "idea": 4.0,
-   "detail": 4.5,
-   "craft": 4.0,
-   "hook": 4.0
+   "artist": 4.0,
+   "idea": 3.0,
+   "detail": 3.5,
+   "craft": 3.0,
+   "hook": 3.5
   },
   "ratings": [
-   4.1,
-   4.2
+   3.4,
+   3.7
   ]
  },
  "s0766_pay_me_friday": {
@@ -13562,24 +13562,24 @@
   "fix": "Replace And that's all anybody knows with a punch line about the mule that a crowd could shout."
  },
  "s0803_punching_in": {
-  "total": 3.65,
-  "best": "I bought a red drum kit",
-  "worst": "Hear me alone",
-  "note": "Spiteful joy with a great drum-kit verse, weakened by a filler bridge.",
-  "fix": "Write the bridge around what the neighbors or he hears.",
+  "total": 4.4,
+  "best": "You can eat out in the hall",
+  "worst": "We talked about old things",
+  "note": "A very clear, wicked breakup revenge with a title that is the whole joke.",
+  "fix": "Replace 'We talked about old things' with one gossip item that would hurt him.",
   "scores": {
-   "title": 4.0,
-   "genre": 3.5,
+   "title": 5.0,
+   "genre": 4.0,
    "era": 4.0,
-   "artist": 4.0,
-   "idea": 3.5,
+   "artist": 5.0,
+   "idea": 4.5,
    "detail": 4.0,
-   "craft": 3.5,
-   "hook": 3.0
+   "craft": 4.5,
+   "hook": 4.0
   },
   "ratings": [
-   3.7,
-   3.6
+   4.4,
+   4.4
   ]
  },
  "s0804_interstate_daydream": {
@@ -13604,24 +13604,24 @@
   ]
  },
  "s0805_umbrella_season": {
-  "total": 3.55,
-  "best": "He starts at my ankle",
-  "worst": "He walked right on through",
-  "note": "A sassy victory lap with a good sensual line, carried by a plain hook.",
-  "fix": "Name what each rival offered so the win costs something.",
+  "total": 3.85,
+  "best": "You drop it if a friend walks by",
+  "worst": "Hey, everybody, I've got it made",
+  "note": "A clear demand to go public, with good small details and a bold bridge.",
+  "fix": "Give the chorus one less generic second line than 'Now is the time'.",
   "scores": {
-   "title": 3.5,
-   "genre": 3.5,
+   "title": 4.0,
+   "genre": 4.0,
    "era": 4.0,
    "artist": 4.0,
    "idea": 3.5,
-   "detail": 3.0,
-   "craft": 3.5,
+   "detail": 4.0,
+   "craft": 4.0,
    "hook": 3.5
   },
   "ratings": [
-   3.9,
-   3.2
+   3.7,
+   4.0
   ]
  },
  "s0806_double_time_saturday": {
@@ -15687,24 +15687,24 @@
   ]
  },
  "s0925_request_line_romance": {
-  "total": 3.7,
-  "best": "Rope in his fingers",
-  "worst": "We've got drums and we've got air",
-  "note": "A sneering door-queue snub with good clipped verses, let down by a soft chorus line.",
-  "fix": "Replace drums and air with a boast that actually stings the doorman.",
+  "total": 3.4,
+  "best": "I might say no, I might say yes",
+  "worst": "You heard I bite, you heard I bark",
+  "note": "A clear flirting dare with good call and response, though it gets no further than the asking.",
+  "fix": "Give the second verse one concrete thing she does that earns her reputation.",
   "scores": {
-   "title": 3.5,
-   "genre": 4.0,
-   "era": 4.0,
+   "title": 3.0,
+   "genre": 3.5,
+   "era": 3.5,
    "artist": 4.0,
-   "idea": 3.5,
-   "detail": 4.0,
-   "craft": 3.5,
+   "idea": 3.0,
+   "detail": 3.0,
+   "craft": 4.0,
    "hook": 3.5
   },
   "ratings": [
-   4.0,
-   3.4
+   3.3,
+   3.5
   ]
  },
  "s0926_suitcase_by_the_door": {
@@ -18255,24 +18255,24 @@
   "fix": "Sharpen 'Saved by it all' into a more specific testimony."
  },
  "s1069_kaleidoscope_kitchen": {
-  "total": 3.75,
-  "best": "But that one I ain't",
-  "worst": "Every word I said",
-  "note": "Playful falsetto mischief, light and familiar.",
-  "fix": "Add a stranger, more particular misbehavior.",
+  "total": 4.1,
+  "best": "They send me cakes, a car or two",
+  "worst": "If you say stop, I'll stop right here",
+  "note": "A vain man denying he is chasing while chasing is full of character and suits the falsetto.",
+  "fix": "Tighten the bridge's last two lines so the backing voice's answer is plain.",
   "scores": {
    "title": 4.0,
-   "genre": 3.5,
+   "genre": 4.0,
    "era": 4.0,
-   "artist": 4.5,
-   "idea": 3.0,
+   "artist": 5.0,
+   "idea": 4.0,
    "detail": 4.0,
-   "craft": 3.5,
-   "hook": 3.5
+   "craft": 4.0,
+   "hook": 4.0
   },
   "ratings": [
-   3.5,
-   4.0
+   4.1,
+   4.1
   ]
  },
  "s1070_monday_is_cancelled": {
@@ -29073,24 +29073,24 @@
   ]
  },
  "s1705_skate_night_slipstream": {
-  "total": 3.5,
-  "best": "Your crown is tin",
-  "worst": "With a marching band",
-  "note": "A cocky quit-the-boss chant whose images feel arbitrary.",
-  "fix": "Keep to the job story and cut the cardboard and band extras.",
+  "total": 3.85,
+  "best": "I broke a lamp, then you broke two",
+  "worst": "(rewritten since)",
+  "note": "A lively pair of party wreckers with a warm bridge, though the chorus says they did not want to be there and want to try again.",
+  "fix": "Make the chorus end on where they go next and not on contradicting themselves.",
   "scores": {
-   "title": 3.5,
+   "title": 4.0,
    "genre": 3.5,
    "era": 4.0,
    "artist": 4.0,
-   "idea": 3.0,
-   "detail": 3.0,
+   "idea": 3.5,
+   "detail": 4.0,
    "craft": 3.5,
-   "hook": 3.5
+   "hook": 4.0
   },
   "ratings": [
-   3.8,
-   3.2
+   4.0,
+   3.7
   ]
  },
  "s1706_thrift_store_cardigan": {
@@ -29793,24 +29793,24 @@
   ]
  },
  "s1746_pennies_in_the_food_court": {
-  "total": 3.95,
-  "best": "We can fight again at eight",
-  "worst": "That'll do",
-  "note": "A crisp lovers' ceasefire that suits the duo exactly, with a chorus carried by its morning joke.",
-  "fix": "Put something more particular than a generic chair under the white flag.",
+  "total": 4.25,
+  "best": "So why's your foot against my feet",
+  "worst": "Your mother, well, we'll talk of that",
+  "note": "A grudging make-up in bed with a fresh title and real comic bite.",
+  "fix": "Land the mother couplet on a harder joke.",
   "scores": {
-   "title": 4.0,
+   "title": 5.0,
    "genre": 4.0,
    "era": 4.0,
    "artist": 4.5,
-   "idea": 3.5,
-   "detail": 3.5,
+   "idea": 4.0,
+   "detail": 4.0,
    "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
-   3.9,
-   4.0
+   4.2,
+   4.3
   ]
  },
  "s1747_dishwater_sky": {

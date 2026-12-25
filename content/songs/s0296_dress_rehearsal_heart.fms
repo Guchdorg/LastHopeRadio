@@ -1,6 +1,6 @@
-# red dress in july: 2026-12 mainstream rewrite, batch 5
+# you were looking: 2026-12 mainstream rewrite, batch 5
 id: s0296_dress_rehearsal_heart
-title: Red Dress in July
+title: You Were Looking
 artist: a075_mandy_kessler
 year: 1991
 genre: pop80s
@@ -10,45 +10,52 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, humor
+themes: love, humor, night
 vocal: f
 source: library
 bpm: 124
 key: E major
 style: Early 1990s adult pop hit single built on moody electric keyboards and a rolling bass. Hard programmed drums up front in a slinky, heavily syncopated groove, with busy hand percussion, strummed acoustic guitar and piano chords. A warm, frank woman sings with a smoky low register. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 11063
-form: chorus verse chorus verse2 chorus bridge solo chorus outro
+form: intro verse pre chorus verse2 pre chorus bridge chorus chorus outro
+
+[section intro]
+bars: 8
+
+[section verse]
+bars: 8
+lyrics: You say you're here to see the band
+lyrics: The band went home an hour ago
+lyrics: You say you came here with a friend
+lyrics: What friend is that? I'd love to know
+
+[section pre]
+bars: 4
+lyrics: Don't look away now
+lyrics: It's much too late
 
 [section chorus]
 bars: 12
-lyrics: You suit me, you suit me
-lyrics: Like a red dress in July
-lyrics: You suit me, you suit me
-lyrics: And I'm not even shy
-
-[section verse]
-bars: 12
-lyrics: I tried on clever
-lyrics: I tried on sweet
-lyrics: I tried a tall one
-lyrics: With two left feet
+lyrics: You were looking
+lyrics: (Who, me?)
+lyrics: You were looking
+lyrics: (Not me!)
+lyrics: I saw you and I liked it
+lyrics: You were looking
 
 [section verse2]
-bars: 12
-lyrics: Turn around, baby
-lyrics: Let me see
-lyrics: Every little angle
-lyrics: Looks good next to me
+bars: 8
+lyrics: You read the menu upside down
+lyrics: You drank from someone else's glass
+lyrics: You're the worst liar in this town
+lyrics: So stop pretending, come and dance
 
 [section bridge]
-bars: 12
-lyrics: No returns (no, no)
-lyrics: No exchange (no, no)
-lyrics: I like the fit
-lyrics: Don't you ever change
-
-[section solo]
-bars: 12
+bars: 8
+lyrics: You ask me, how would you know
+lyrics: Unless you watched me so
+lyrics: Okay, okay, you got me too
+lyrics: I was looking back at you
 
 [section outro]
-bars: 12
+bars: 8

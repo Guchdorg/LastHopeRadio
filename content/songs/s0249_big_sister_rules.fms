@@ -1,6 +1,6 @@
-# i threw the game: 2026-12 mainstream rewrite, batch 5
+# tell him i'm great: 2026-12 mainstream rewrite, batch 5
 id: s0249_big_sister_rules
-title: I Threw the Game
+title: Tell Him I'm Great
 artist: a070_kimi_laurent
 year: 1990
 genre: pop80s
@@ -10,7 +10,7 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: loss, memory
+themes: loss, love, friends
 vocal: f
 source: library
 bpm: 83
@@ -24,32 +24,32 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: I shrugged my shoulders
-lyrics: I checked my nails
-lyrics: I played it breezy
-lyrics: It never fails
+lyrics: If you see him, and you will
+lyrics: If he asks about me still
+lyrics: Don't say I cried in your car
+lyrics: Don't say I asked you how you are
+lyrics: And then asked about him
 
 [section chorus]
 bars: 8
-lyrics: I threw the game
-lyrics: I let you go
-lyrics: I said I don't mind
-lyrics: So you wouldn't know
-lyrics: I threw the game
+lyrics: Tell him I'm great
+lyrics: Tell him I'm new
+lyrics: Tell him I'm great
+lyrics: Make it sound true
 
 [section verse2]
 bars: 8
-lyrics: You took my lighter
-lyrics: My yellow ring
-lyrics: I kept the last word
-lyrics: It doesn't mean a thing
+lyrics: Say I've got plans all week long
+lyrics: Say I don't even know our song
+lyrics: Say there's a man, he's very tall
+lyrics: Don't say I made him up, that's all
 
 [section bridge]
 bars: 8
-lyrics: Deal me again
-lyrics: Deal me once more
-lyrics: This time I'd cheat
-lyrics: To keep you on my floor
+lyrics: But if he looks a little sad
+lyrics: If he says I'm the best he had
+lyrics: Then you can tell him
+lyrics: I'm home tonight
 
 [section outro]
 bars: 8

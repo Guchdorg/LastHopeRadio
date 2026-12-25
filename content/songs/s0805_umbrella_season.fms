@@ -1,6 +1,6 @@
-# look what i won: 2026-12 mainstream rewrite, batch 5
+# tell the whole room: 2026-12 mainstream rewrite, batch 5
 id: s0805_umbrella_season
-title: Look What I Won
+title: Tell the Whole Room
 artist: a070_kimi_laurent
 year: 1990
 genre: pop80s
@@ -10,50 +10,55 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, humor
+themes: love, night
 vocal: f
 source: library
 bpm: 125
 key: E major
 style: Early 1990s bright dance-pop hit single built on snappy drums and bright synth bells. Hard programmed drums up front in a slinky, heavily syncopated groove, with busy hand percussion, clean, clipped rhythm guitar, bright horn stabs, a saxophone answering the voice and a bold lead-synth hook. A light, sly young woman in her twenties sings with crisp, teasing rhythm. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 82229
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: The blonde had a plan
-lyrics: The redhead had two
-lyrics: The twins brought him cherries
-lyrics: He walked right on through
+lyrics: You hold my hand under the table
+lyrics: You drop it if a friend walks by
+lyrics: You're very sweet when we're alone
+lyrics: But out in public you go shy
+
+[section pre]
+bars: 4
+lyrics: Come on, stand up
+lyrics: (Stand up!)
 
 [section chorus]
 bars: 12
-lyrics: Look what I won
-lyrics: (look, look)
-lyrics: Eat your heart out, everyone
-lyrics: Look what I won
-lyrics: (look, look)
-lyrics: And the night's just begun
+lyrics: Tell the whole room
+lyrics: (Tell them!)
+lyrics: Say that you're mine
+lyrics: Tell the whole room
+lyrics: (Tell them!)
+lyrics: Now is the time
 
 [section verse2]
 bars: 8
-lyrics: He kisses like Sunday
-lyrics: With nothing to do
-lyrics: He starts at my ankle
-lyrics: And takes the slow route through
+lyrics: I wore this red so they would stare
+lyrics: I want them all to know you care
+lyrics: The waiter, and your boss, your ex
+lyrics: And then we'll see what happens next
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Hands off (hands off)
-lyrics: You had your try
-lyrics: Hands off (hands off)
-lyrics: Wave him goodbye
+lyrics: I'll go first, I'm not afraid
+lyrics: Hey, everybody, I've got it made
+lyrics: This one's mine, the one in blue
+lyrics: Your turn, baby, what will you do
 
 [section outro]
 bars: 8

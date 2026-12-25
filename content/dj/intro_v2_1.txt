@@ -493,13 +493,13 @@ They want to talk softly, in perfect harmony, with a drum machine.
 
 @intro_s0095_02
 #: category=intro for_song=s0095_sun_through_the_screen_door
-Come Back Honest, by Mandy Kessler.
-She isn't asking for flowers. She's asking for something harder.
+This is Mandy Kessler, putting it all on the table.
+I Come With a Past. I'd have pulled up a chair.
 
 @intro_s0096_02
 #: category=intro for_song=s0096_gym_floor_confetti
-Argue With Me.
-That's Pastel Riot being sweet. You have to listen sideways.
+Here's Pastel Riot, losing gracefully to each other.
+Admit You Missed Me. Neither one will go first, and I could listen all night.
 
 @intro_s0097_02
 #: category=intro for_song=s0097_quarter_in_the_payphone
@@ -1052,8 +1052,8 @@ Name Tag Summer. Hello, my name is Milo.
 
 @intro_s0205_02
 #: category=intro for_song=s0205_corner_office_someday
-Here's Your Loss.
-Kimi Laurent, sounding awfully cheerful about somebody's bad week.
+This is Kimi Laurent getting even.
+Now You Wait. Somebody's standing downstairs, and she knows it.
 
 @intro_s0206_02
 #: category=intro for_song=s0206_double_shift_dreams
@@ -1275,8 +1275,8 @@ I'm wearing two socks tonight. Same color, nearly.
 
 @intro_s0249_02
 #: category=intro for_song=s0249_big_sister_rules
-I Threw the Game, by Kimi Laurent.
-A soft one. Go easy on yourself during it.
+This is Tell Him I'm Great, Kimi Laurent.
+She is not great. But she's doing a very good job of saying it.
 
 @intro_s0250_02
 #: category=intro for_song=s0250_dad_dances_anyway
@@ -1285,9 +1285,8 @@ here's Both Feet.
 
 @intro_s0251_02
 #: category=intro for_song=s0251_before_mom_gets_home
-This one drives right along.
-The Whole of You, by Mandy Kessler.
-Hang on to something.
+Mandy Kessler, I'll Go First.
+Good. You go. I'll be right behind you, way behind.
 
 @intro_s0252_02
 #: category=intro for_song=s0252_grandma_still_gets_down
@@ -1503,9 +1502,8 @@ I'm not smooth at all, so I've got options.
 
 @intro_s0294_02
 #: category=intro for_song=s0294_i_asked_first
-Here's Kimi Laurent holding it together.
-Watch Me Smile.
-Nobody look too close.
+This is Not Your Spare by Kimi Laurent.
+Good for her. It sounds like it cost something.
 
 @intro_s0295_02
 #: category=intro for_song=s0295_who_blinks_first
@@ -1514,9 +1512,8 @@ He hesitates at the end. About an hour's worth. That seems reasonable.
 
 @intro_s0296_02
 #: category=intro for_song=s0296_dress_rehearsal_heart
-Here's Mandy Kessler, pleased with her choice.
-Red Dress in July.
-Good for both of them, I say.
+This is You Were Looking, Mandy Kessler.
+I wasn't. I was checking the exit, which happened to be near her.
 
 @intro_s0297_02
 #: category=intro for_song=s0297_take_your_time_with_me
@@ -1742,8 +1739,8 @@ Lighter Without You.
 
 @intro_s0341_02
 #: category=intro for_song=s0341_bus_station_boy
-Warmer, from Mandy Kessler.
-She sings it low. I turned my collar up for no reason.
+Here's Mandy Kessler making a man wait.
+Not Yet, Sugar. I hope he brought a sandwich.
 
 @intro_s0342_02
 #: category=intro for_song=s0342_cross_that_bridge_tonight tod=evening

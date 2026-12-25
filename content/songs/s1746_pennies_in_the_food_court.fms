@@ -1,6 +1,6 @@
-# truce till morning: 2026-12 mainstream rewrite, batch 5
+# half a sorry: 2026-12 mainstream rewrite, batch 5
 id: s1746_pennies_in_the_food_court
-title: Truce Till Morning
+title: Half a Sorry
 artist: a076_pastel_riot
 year: 1988
 genre: pop80s
@@ -10,7 +10,7 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, humor
 vocal: group
 source: library
 bpm: 118
@@ -24,36 +24,36 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: You threw a word
-lyrics: I threw it back
-lyrics: We're both too good
-lyrics: At the attack
+lyrics: You're on your side of the bed
+lyrics: I'm on mine, no more gets said
+lyrics: The room is cold, we will not speak
+lyrics: So why's your foot against my feet
 
 [section chorus]
 bars: 12
-lyrics: Truce till morning
-lyrics: Put it down
-lyrics: Truce till morning
-lyrics: Come on around
-lyrics: We can fight again at eight
-lyrics: Truce till morning
+lyrics: Here's half a sorry
+lyrics: (Just half?)
+lyrics: That's all I've got
+lyrics: Here's half a sorry
+lyrics: (Just half?)
+lyrics: It's quite a lot
 
 [section verse2]
 bars: 8
-lyrics: You're still the worst
-lyrics: I'm worse than you
-lyrics: Kiss me quiet
-lyrics: That'll do
+lyrics: I may have said a thing or two
+lyrics: About your mother and your shoes
+lyrics: The shoes are fine, I take that back
+lyrics: Your mother, well, we'll talk of that
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: White flag (white flag)
-lyrics: On the chair
-lyrics: White flag (white flag)
-lyrics: I don't care who's right there
+lyrics: You give your half, I'll give mine
+lyrics: That makes one, and one is fine
+lyrics: Come here
+lyrics: (Come here)
 
 [section outro]
 bars: 8

@@ -1,6 +1,6 @@
-# everything you hated: 2026-12 mainstream rewrite, batch 5
+# your mother still likes me: 2026-12 mainstream rewrite, batch 5
 id: s0803_punching_in
-title: Everything You Hated
+title: Your Mother Still Likes Me
 artist: a075_mandy_kessler
 year: 1991
 genre: pop80s
@@ -10,50 +10,47 @@ tod: morning
 weather: any
 season: any
 phase: any
-themes: freedom, night
+themes: humor, freedom, family
 vocal: f
 source: library
 bpm: 119
 key: D major
 style: Early 1990s adult pop hit single built on moody electric keyboards and a rolling bass. A crisp drum machine in a straight, driving beat, with clean, clipped rhythm guitar and soft, atmospheric synth pads. A warm, frank woman sings with a smoky low register. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 82227
-form: intro verse chorus verse2 chorus solo bridge chorus outro
+form: intro chorus verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
-[section verse]
-bars: 8
-lyrics: You hated my laugh
-lyrics: You hated this dress
-lyrics: You hated me barefoot
-lyrics: Hair in a mess
-
 [section chorus]
 bars: 12
-lyrics: Everything you hated
-lyrics: (one, two)
-lyrics: I'm doing it twice
-lyrics: Everything you hated
-lyrics: (three, four)
-lyrics: And it feels so nice
+lyrics: Your mother still likes me
+lyrics: (She told me so!)
+lyrics: She likes me more than you
+lyrics: Your mother still likes me
+lyrics: (She told me so!)
+lyrics: She says you're a fool, it's true
+
+[section verse]
+bars: 8
+lyrics: You left me in the winter
+lyrics: You took the car, the cat
+lyrics: But your mother calls on Sundays
+lyrics: Now what do you think of that?
 
 [section verse2]
 bars: 8
-lyrics: I bought a red drum kit
-lyrics: I can't play at all
-lyrics: I hit it at midnight
-lyrics: I hope that you call
-
-[section solo]
-bars: 8
+lyrics: She says the new one's boring
+lyrics: She says she never sings
+lyrics: We had a lovely dinner
+lyrics: We talked about old things
 
 [section bridge]
 bars: 8
-lyrics: Hey, hey
-lyrics: Hold up the phone
-lyrics: Boom, boom
-lyrics: Hear me alone
+lyrics: I'm over you, I promise
+lyrics: I don't need you at all
+lyrics: But I'll be there for Christmas
+lyrics: You can eat out in the hall
 
 [section outro]
 bars: 8

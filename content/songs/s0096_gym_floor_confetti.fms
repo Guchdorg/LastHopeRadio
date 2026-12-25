@@ -1,6 +1,6 @@
-# argue with me: 2026-12 mainstream rewrite, batch 5
+# admit you missed me: 2026-12 mainstream rewrite, batch 5
 id: s0096_gym_floor_confetti
-title: Argue With Me
+title: Admit You Missed Me
 artist: a076_pastel_riot
 year: 1988
 genre: pop80s
@@ -17,37 +17,41 @@ bpm: 105
 key: Bb major
 style: Late 1980s sharp-edged synth-pop hit single built on stabbing keyboards and choppy guitar. A crisp drum machine in a bouncing, danceable groove, with a bold lead-synth hook. A sneering woman and a cool man spit the verses and chant the hooks. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 9601
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: You say it's Monday
-lyrics: I say it's not
-lyrics: You like it chilly
-lyrics: I like it hot
+lyrics: You're back in town, how very sad
+lyrics: (I hoped you'd be a little glad)
+lyrics: You cut your hair, it's not your best
+lyrics: (You noticed, though, I'm so impressed)
 
 [section chorus]
-bars: 12
-lyrics: Argue with me
-lyrics: All night long
-lyrics: Argue with me
-lyrics: Tell me I'm wrong
-lyrics: I love your mouth
-lyrics: When you disagree
-lyrics: Argue with me
+bars: 8
+lyrics: Admit you missed me
+lyrics: (You first, you first)
+lyrics: Admit you missed me
+lyrics: (I've heard you're worse)
 
 [section verse2]
 bars: 8
-lyrics: Don't you say "sure, dear"
-lyrics: Don't you say "fine"
-lyrics: Pick up your end
-lyrics: And I'll pick up mine
+lyrics: I never thought of you at all
+lyrics: (Then why's my picture on your wall?)
+lyrics: It covers up a nasty crack
+lyrics: (With a heart around it? Explain that)
 
 [section solo]
 bars: 8
+
+[section bridge]
+bars: 8
+lyrics: Fine. A little. Now and then
+lyrics: (Me too. All day. Don't ask again)
+lyrics: Say that once more
+lyrics: (Make me)
 
 [section outro]
 bars: 8

@@ -1,6 +1,6 @@
-# prove it: 2026-12 mainstream rewrite, batch 5
+# only i call him that: 2026-12 mainstream rewrite, batch 5
 id: s0701_quarter_in_the_jukebox_light
-title: Prove It
+title: Only I Call Him That
 artist: a076_pastel_riot
 year: 1988
 genre: pop80s
@@ -10,45 +10,47 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love
+themes: love, friends
 vocal: group
 source: library
 bpm: 130
 key: C minor
 style: Late 1980s sharp-edged synth-pop hit single built on stabbing keyboards and choppy guitar. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion and a bold lead-synth hook. A sneering woman and a cool man spit the verses and chant the hooks. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 70047
-form: chorus verse chorus verse2 chorus bridge chorus outro
+form: intro chorus verse chorus verse2 chorus bridge chorus chorus outro
+
+[section intro]
+bars: 8
 
 [section chorus]
 bars: 12
-lyrics: Prove it, prove it
-lyrics: Big words, big eyes
-lyrics: Prove it, prove it
-lyrics: I've heard those lies
-lyrics: Don't say it, do it
-lyrics: Prove it
+lyrics: Only I call him that
+lyrics: (Only her!)
+lyrics: Take it back
+lyrics: Only I call him that
+lyrics: (Only her!)
+lyrics: You watch your mouth
 
 [section verse]
 bars: 8
-lyrics: You'd cross the ocean
-lyrics: You'd fight a bear
-lyrics: You won't cross the room
-lyrics: To pull out a chair
+lyrics: You said my man's a useless clown
+lyrics: Now wait a minute, sit back down
+lyrics: It's true he cannot park a car
+lyrics: It's true he thinks that he's a star
 
 [section verse2]
 bars: 8
-lyrics: You're all announcement
-lyrics: You're all parade
-lyrics: I want to touch
-lyrics: Whatever you made
+lyrics: I call her trouble, that's my right
+lyrics: I call her worse most every night
+lyrics: But you don't know her, not at all
+lyrics: Say one bad word and that is all
 
 [section bridge]
-bars: 12
-lyrics: Talk is cheap
-lyrics: (cheap, cheap)
-lyrics: Talk is loud
-lyrics: Show me one thing
-lyrics: And lose the crowd
+bars: 8
+lyrics: We fight a lot, we fight for fun
+lyrics: But try to touch us, either one
+lyrics: And there are two of us
+lyrics: (Two of us)
 
 [section outro]
 bars: 8

@@ -1,6 +1,6 @@
-# warmer: 2026-12 mainstream rewrite, batch 5
+# not yet, sugar: 2026-12 mainstream rewrite, batch 5
 id: s0341_bus_station_boy
-title: Warmer
+title: Not Yet, Sugar
 artist: a075_mandy_kessler
 year: 1991
 genre: pop80s
@@ -10,50 +10,50 @@ tod: day, evening
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, night, humor
 vocal: f
 source: library
 bpm: 111
 key: B minor
 style: Early 1990s adult pop hit single built on moody electric keyboards and a rolling bass. A crisp drum machine in a slinky, heavily syncopated groove, with a bright overdriven guitar line and a bold lead-synth hook. A warm, frank woman sings with a smoky low register. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 6266
-form: intro verse chorus verse2 chorus solo bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: You're by the door
-lyrics: Ice in your glass
-lyrics: Playing it careful
-lyrics: Letting me pass
+lyrics: You lean in close, I turn my cheek
+lyrics: You've been so charming all this week
+lyrics: You brought me flowers, very nice
+lyrics: You even laughed at my advice
 
 [section chorus]
 bars: 12
-lyrics: Warmer, warmer
-lyrics: (there, there)
-lyrics: Cold at my elbow
-lyrics: Hot in my hair
-lyrics: Warmer, warmer
-lyrics: Don't you stop there
+lyrics: Not yet, sugar
+lyrics: (Not yet)
+lyrics: I like you wanting
+lyrics: Not yet, sugar
+lyrics: (Not yet)
+lyrics: Keep on trying
 
 [section verse2]
 bars: 8
-lyrics: Try the left shoulder
-lyrics: Try the low back
-lyrics: Now you're a student
-lyrics: Getting the knack
+lyrics: I know you're used to quick success
+lyrics: One little smile and they say yes
+lyrics: But I enjoy you just like this
+lyrics: All nervous, waiting for a kiss
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Close your eyes
-lyrics: Open your hand
-lyrics: Find me by mouth
-lyrics: And I'll know where you land
+lyrics: How long? Not long
+lyrics: How long? We'll see
+lyrics: You're cute when you're counting
+lyrics: The minutes with me
 
 [section outro]
 bars: 8

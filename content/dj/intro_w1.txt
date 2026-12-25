@@ -279,15 +279,13 @@ Mine got quiet. I turn things up to make up for it.
 
 @intro_s0095_w1_01
 #: category=intro for_song=s0095_sun_through_the_screen_door tod=morning
-Morning, if you're up. This is Mandy Kessler.
-Come Back Honest.
-I'll start. I did not sleep well and I look it.
+Good morning. Mandy Kessler, I Come With a Past.
+Mine is mostly soup and bad haircuts.
 
 @intro_s0096_w1_01
 #: category=intro for_song=s0096_gym_floor_confetti
-Pastel Riot, with a love song, their way.
-Argue With Me.
-I'd rather not. See, there I go.
+Pastel Riot, Admit You Missed Me.
+I'd admit it right away. That's probably why nobody asks.
 
 @intro_s0098_w1_01
 #: category=intro for_song=s0098_slow_down_sunrise tod=morning
@@ -616,9 +614,8 @@ I wore a name tag every day of my first job. Hello, my name is Milo, and I'm sti
 
 @intro_s0205_w1_01
 #: category=intro for_song=s0205_corner_office_someday
-Kimi Laurent has done the arithmetic.
-Your Loss.
-It comes out in her favor.
+Kimi Laurent, Now You Wait.
+I have never been late. I'm usually so early I go home.
 
 @intro_s0207_w1_01
 #: category=intro for_song=s0207_fade_and_fix
@@ -748,9 +745,8 @@ Every family has a book somewhere with the numbers nobody wants to look at. Here
 
 @intro_s0249_w1_01
 #: category=intro for_song=s0249_big_sister_rules
-This is Kimi Laurent with her guard down.
-I Threw the Game.
-I let people win at checkers. Not on purpose.
+Kimi Laurent has a message to send. Tell Him I'm Great.
+I've sent that one. Nobody delivered it.
 
 @intro_s0250_w1_01
 #: category=intro for_song=s0250_dad_dances_anyway tod=evening
