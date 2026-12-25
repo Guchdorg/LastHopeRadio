@@ -89,7 +89,8 @@ def split_long(text, width=MAX_LINE):
 def sentences(text):
     """Split DJ text into sentences, then split sentences longer than MAX_LINE. Returns [(line, ends_sentence)]."""
     out = []
-    for sen in re.split(r"(?<=[.!?])\s+", " ".join(text.split())):
+    # a sentence also ends after a closing quote: ..."Merry Christmas, everybody." | That was Hal.
+    for sen in re.split(r'(?<=[.!?])\s+|(?<=[.!?]")\s+(?=[A-Z(])', " ".join(text.split())):
         if not sen:
             continue
         parts = split_long(sen)

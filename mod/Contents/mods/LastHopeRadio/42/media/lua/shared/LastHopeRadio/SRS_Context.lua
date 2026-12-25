@@ -106,6 +106,18 @@ function X.water()
     return on and "on" or "off"
 end
 
+-- The real-life holiday on this computer's own calendar (local time; in multiplayer the server's), or nil.
+-- The game date plays no part. To test: SRS_Context.testHoliday = "christmas" in the debug console.
+function X.holiday()
+    if X.testHoliday then return X.testHoliday end
+    local md = try(function()
+        local c = Calendar.getInstance()                       -- as in vanilla ISRunningDebugUI
+        return (c:get(Calendar.MONTH) + 1) * 100 + c:get(Calendar.DAY_OF_MONTH)      -- MONTH is 0-based
+    end, nil) or try(function() return tonumber(os.date("%m")) * 100 + tonumber(os.date("%d")) end, 0)
+    if md == 1225 then return "christmas" end
+    return nil
+end
+
 -- md.ctx = {power=, water=, storm=, snowSeen=bool, started=bool}; md.fired = {name=true}; md.pending = {names}
 local function ensure(md)
     md.ctx = md.ctx or {}
@@ -162,6 +174,7 @@ function X.build(md)
         power = X.power(),
         water = X.water(),
         events = events,
+        holiday = X.holiday(),
         talk = SRS_Config.talk(),
         sleepMode = SRS_Config.sleepMode(),
     }

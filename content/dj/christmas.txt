@@ -1,0 +1,54 @@
+# Last Hope Radio: Milo's Christmas story. Airs only on December 25 by the computer's own (real) calendar, whatever the
+# date is in the game, at most once per game day. So it never says what month or season it is in the game.
+# Five chained parts; the first carries event=christmas. Milo is ten here (1973).
+
+@christmas_01_a
+#: category=event event=christmas days=3-
+Okay. Before the next record, I have to say something, and I need you to not check the calendar.
+But uh, Merry Christmas?
+I know. I know what the calendar might say. I've looked at mine, and my heart disagrees today.
+But I woke up this morning and it was Christmas. I can't explain it. It just was.
+So I'm calling it. I have a microphone, and nobody's here to stop me.
+And if it's Christmas, then I get to tell my Christmas story. I only have the one.
+It's a long one. Get a blanket. Get a can of something.
+
+@christmas_01_b
+#: category=longform after=christmas_01_a
+I was ten. It was Christmas Eve, and the whole county had turned to ice.
+Not snow. Snow is friendly. This was ice, on every branch and every wire, and the lights had been out since supper.
+My dad drove a truck for the bakery, and Christmas Eve was his biggest day. Everybody wanted rolls.
+He was supposed to be home by five.
+Five went by. Then six. Then eight.
+My mom lit a candle and put it in the front window, and she didn't say why.
+And I had this little radio that ran on batteries. So I turned it on, very low, just so the kitchen wouldn't be so quiet.
+
+@christmas_01_c
+#: category=longform after=christmas_01_b
+And there was a man on it. Just one man. He'd sent everybody else home before the roads went bad.
+He was playing carols and reading the closings, and in between, he just talked. Like he was sitting at our table.
+My mom listened for a while. Then she picked up the phone and called him.
+I couldn't believe it. You could just call him?
+She said, "My husband drives the bread truck, and he's late." That's all she said.
+And a minute later, it came out of my little radio.
+He said, "Folks, we've got a bread truck out there tonight, trying to get home. If you see him go by, give me a call."
+
+@christmas_01_d
+#: category=longform after=christmas_01_c
+And they called.
+The lady at the diner called. She said he'd left at six, and he'd made her take an extra dozen.
+Then an old man at a gas station. He'd seen the truck go by, slow as a parade, and he'd waved.
+Then a farmer. Then somebody's grandmother, watching from her porch in two coats.
+My dad knew every one of them by name. It turned out they all knew his.
+My mom got out the road map, and I moved a button across it, one phone call at a time.
+A whole county of people, sitting in the dark, walking my dad home.
+At twenty minutes to midnight, there were headlights on our street.
+
+@christmas_01_e
+#: category=longform after=christmas_01_d lead=yes
+He came in with ice in his eyebrows and one bag of rolls, and he said, "Why's everybody up?"
+(laugh) My mom called the station back. And the man on the radio said, "The bread truck is home. Merry Christmas, everybody."
+That was Hal. The one you know, who worked at this station for many, many years. At this microphone.
+I worked down the hall from him all summer, and I never told him I was that kid. I was saving it. I thought I had time.
+So, that's my story. If there's somebody you've been meaning to tell, tell them.
+And if you're the one out on the road tonight, there's a candle in the window here.
+Go slow. We're all watching for you. Merry Christmas.

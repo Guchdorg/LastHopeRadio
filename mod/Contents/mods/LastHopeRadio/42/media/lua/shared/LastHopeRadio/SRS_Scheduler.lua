@@ -114,6 +114,7 @@ local CFG = {
     deadSongs = 3,              -- songs with no DJ after the lot, before Milo's first words
     milo0Gap = { 1.5, 3.0 },    -- game hours after the previous milo0 beat before steps 2 and 3
               -- the station becomes Last Hope Radio; "era=hometown" jingles air only before it
+    holidays = { "christmas" }, -- real-life dates the station knows (SRS_Context.holiday); clips tagged event=<name>
     internLastDay = 2,          -- days 1..2: only DJ clips tagged days=..-N with N <= 2 (plus event clips)
     rookieLastDay = 6,          -- days 3..6: clips whose days tag ends <= 6 get rookieBoost
     rookieBoost = 4.0,
@@ -823,6 +824,11 @@ local function absorbEvents(S, ctx)
         end
         if not have then st.pendingEvents[#st.pendingEvents + 1] = e end
     end
+    -- Real-life holidays (ctx.holiday): pending only while the real date lasts, and at most once per game day.
+    for _, h in ipairs(CFG.holidays) do
+        removeValue(st.pendingEvents, h)
+        if ctx.holiday == h and st.last[h] ~= S.view.day then st.pendingEvents[#st.pendingEvents + 1] = h end
+    end
     S.pend = {}
     for _, p in ipairs(st.pendingEvents) do S.pend[p] = true end
 end
@@ -1301,6 +1307,9 @@ local function commit(S, u)
             st.last.signon = v.t; st.lastTod = v.tod
         elseif cat == "event" and u.ev then
             removeValue(st.pendingEvents, u.ev)
+            for _, h in ipairs(CFG.holidays) do
+                if u.ev == h then st.last[h] = v.day end
+            end
         end
         if cat ~= "automation_id" then st.songsSinceBreak = 0 end
     end

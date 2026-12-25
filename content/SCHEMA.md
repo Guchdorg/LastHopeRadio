@@ -88,7 +88,7 @@ Tag keys (all optional except `category`):
 | `power` | `on` `off` `any` | grid power state |
 | `water` | `on` `off` `any` | water mains state |
 | `days` | `N-M` or `N-` | inclusive range of game days (the first day is 1); days 1-2 = intern, 3-6 = rookie |
-| `event` | `power_off` `water_off` `first_snow` `storm_over` `day3` `day7` `day30` `day100` `helicopter` | fires once, right after the event |
+| `event` | `power_off` `water_off` `first_snow` `storm_over` `day3` `day7` `day30` `day100` `helicopter` | fires once, right after the event. `christmas` is different: it airs while the computer's real date is December 25 (any game date), at most once per game day |
 | `weight` | number, default 1 | relative pick weight |
 | `once` | `yes` | play at most once per save |
 | `arc` / `step` | arc name / integer | story beats, played in step order, at most one per game day |

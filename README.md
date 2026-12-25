@@ -80,6 +80,7 @@ If you start on a later date, you tune in to a station already in progress.
 - **Hip-hop, rewritten:** 39 songs have new lyrics that fit the artist and the period better, most of them with new
   titles too. Milo has new introductions to match.
 - **New lyrics** for dozens of songs in other genres.
+- Added a little holiday cheer.
 - Existing saves carry on where they were. The download is about 2 GB.
 
 ## New in version 1.2

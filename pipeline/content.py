@@ -32,7 +32,8 @@ VOCAL = {"m", "f", "duet", "group", "none"}
 SOURCE = {"library", "tape"}
 CATEGORIES = ["station_id", "greeting", "signon", "signoff_sleep", "break_out", "break_back", "weather", "tip", "intro",
               "backsell", "banter", "roof_report", "ham", "lore", "story", "event", "humor", "dedication", "automation_id", "trading_post", "kitchen", "donation", "milo_minute", "mm_open", "mm_close", "mm_promo", "longform", "bulletin", "handoff"]
-EVENTS = {"power_off", "water_off", "first_snow", "storm_over", "day3", "day7", "day30", "day100", "helicopter"}
+EVENTS = {"power_off", "water_off", "first_snow", "storm_over", "day3", "day7", "day30", "day100", "helicopter",
+          "christmas"}    # christmas = December 25 in real life (ctx.holiday), not in the game
 ONOFF = {"on", "off", "any"}
 DJ_KEYS = {"category", "tod", "weather", "season", "phase", "power", "water", "days", "event", "weight", "once",
            "arc", "step", "for_song", "after", "lead", "match", "voice"}

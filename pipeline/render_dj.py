@@ -49,6 +49,9 @@ def norm_words(t):
 
 def resolve_instruction(d, dirs):
     r = d.raw_tags
+    for prefix, text in dirs.get("clip", {}).items():      # a whole multi-part piece, by the start of its clip ids
+        if d.id.startswith(prefix):
+            return text
     if r.get("arc"):
         hit = dirs.get("arc_step", {}).get(f"{r['arc']}:{r.get('step', '')}") or dirs.get("arc", {}).get(r["arc"])
         if hit:

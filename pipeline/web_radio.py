@@ -47,6 +47,7 @@ def _clean_ctx(c):
             "season": c.get("season") if c.get("season") in ("spring", "summer", "fall", "winter") else "summer",
             "power": "off" if c.get("power") == "off" else "on", "water": "off" if c.get("water") == "off" else "on",
             "events": [e for e in (c.get("events") or []) if e in _EV][:8],
+            "holiday": "christmas" if time.strftime("%m-%d") == "12-25" else None,     # real date, as in the game
             "talk": min(1.5, max(0.6, float(c.get("talk", 1.0)))),
             "sleepMode": c.get("sleepMode") if c.get("sleepMode") in ("automation", "deadair", "mix") else "automation"}
 
