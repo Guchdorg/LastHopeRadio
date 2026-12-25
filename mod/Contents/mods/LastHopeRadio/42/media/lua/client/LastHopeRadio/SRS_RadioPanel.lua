@@ -1,13 +1,10 @@
--- Last Hope Radio on-screen player: a small panel that stays up until it is closed.
---   Normally it works the radio at hand (held, car, or placed nearby; SRS_Player.pickRadio) with the game's own radio
---   actions, so power, batteries and distance count, and a placed radio is walked to.
---   With sandbox AlwaysOnRadio it is itself the radio (SRS_Player.virtual). Then hiding the panel also stops the sound,
---   so nothing ever plays without its controls in sight.
--- Shown or hidden from a radio's right-click menu ("Keep on screen") or with a key (Options > Mods; no key by default).
+-- Last Hope Radio on-screen radio: a small panel that is itself a radio (SRS_Player.virtual). It plays the station wherever
+-- the player is, with no radio item, battery or power, and stays up until it is closed. Closing it also stops the sound.
+-- Sandbox OnScreenRadio: off / players turn it on (default) / on from the start.
+-- Shown or hidden from a radio's right-click menu ("On-screen radio") or with a key (Options > Mods; no key by default).
 -- Position, volume and on/off are kept with the character. First local player only.
 require "ISUI/ISPanel"
 require "ISUI/ISButton"
-require "RadioCom/ISRadioAction"
 require "LastHopeRadio/SRS_Config"
 require "LastHopeRadio/SRS_Player"
 require "LastHopeRadio/SRS_RadioMenu"
@@ -65,44 +62,21 @@ local function attach(p)
     owner = p
     state = p:getModData()[KEY]
     if type(state) ~= "table" then
-        state = { shown = C.alwaysOn(), on = false, vol = 0.5 }
+        local start = C.onScreen() == 3
+        state = { shown = start, on = start, vol = 0.5 }
         if old then for k, v in pairs(old) do state[k] = v end end
     end
 end
 
--- ---------------------------------------------------------------- working a real radio
-local function radioAction(mode, value)
-    local p, dd = getPlayer(), W.instance and W.instance.radio
-    if not p or not dd then return end
-    local parent = dd:getParent()
-    if not dd:isInventoryDevice() and not dd:isVehicleDevice() then
-        if not luautils.walkAdj(p, parent:getSquare(), true) then return end
-    end
-    ISTimedActionQueue.add(ISRadioAction:new(mode, p, parent, value))
-end
-
 function W:onPower()
-    if C.alwaysOn() then
-        state.on = not state.on
-        save()
-    elseif self.status == "channel" then
-        radioAction("SetChannel", P.freq())
-    else
-        radioAction("ToggleOnOff")
-    end
+    state.on = not state.on
+    save()
     self.nextRefresh = 0
 end
 
 function W:changeVolume(by)
-    local v = C.alwaysOn() and state.vol or (self.radio and self.radio:getDeviceVolume())
-    if not v then return end
-    v = math.max(0, math.min(1, math.floor((v + by) * 10 + 0.5) / 10))
-    if C.alwaysOn() then
-        state.vol = v
-        save()
-    else
-        radioAction("SetVolume", v)
-    end
+    state.vol = math.max(0, math.min(1, math.floor((state.vol + by) * 10 + 0.5) / 10))
+    save()
     self.nextRefresh = 0
 end
 function W:onQuieter() self:changeVolume(-VOL_STEP) end
@@ -128,8 +102,8 @@ function W:createChildren()
     self.closeBtn = self:button(self.width - PAD - bh, PAD / 2, bh, bh, "X", W.onClose)
     self.textY = PAD / 2 + bh + 4
     self.captionY = self.textY + lh * 2 + 2
-    local y = self.captionY + (C.alwaysOn() and lh * CAPTION_ROWS or 0) + 4
-    local pw = math.max(measure(tr("PanelOn")), measure(tr("PanelOff")), measure(tr("PanelTune"))) + 12
+    local y = self.captionY + lh * CAPTION_ROWS + 4
+    local pw = math.max(measure(tr("PanelOn")), measure(tr("PanelOff"))) + 12
     local x = PAD
     self.power = self:button(x, y, pw, bh, tr("PanelOn"), W.onPower); x = x + pw + 4
     self.quieter = self:button(x, y, bh, bh, "-", W.onQuieter); x = x + bh + 4
@@ -146,22 +120,12 @@ end
 
 -- work out what to show; a few times per second is plenty
 function W:refresh()
-    local always = C.alwaysOn()
-    local status, vol
-    if always then
-        self.radio = nil
-        status, vol = P.stateOf(nil), state.vol
-    else
-        self.radio = P.pickRadio(getPlayer(), self.radio)
-        if self.radio then status, vol = P.stateOf(self.radio), self.radio:getDeviceVolume() end
-    end
+    local status, vol = P.virtualState(), state.vol
     self.status = status
     local maxW = self.width - PAD * 2
 
     local top, sub = "", ""
-    if not status then
-        top, sub = tr("PanelNoRadio"), tr("PanelHint")
-    elseif status == "nostation" then
+    if status == "nostation" then
         top = tr("InfoWaiting")
     elseif status == "playing" or status == "elsewhere" then
         local title, artist = P.nowPlaying()
@@ -173,21 +137,18 @@ function W:refresh()
     self.top, self.sub = fit(top, maxW), fit(sub, maxW)
 
     local head = tr("PanelTitle", string.format("%.1f", P.freq() / 1000))
-    self.volText = vol and tr("PanelVol", tostring(math.floor(vol * 100 + 0.5))) or ""
+    self.volText = tr("PanelVol", tostring(math.floor(vol * 100 + 0.5)))
     self.head = fit(head, self.closeBtn:getX() - PAD * 3 - measure(self.volText))
 
-    local text = always and status == "playing" and P.virtual.line or nil
+    local text = status == "playing" and P.virtual.line or nil
     if text ~= self.captionText then
         self.captionText = text
         self.caption = text and wrap((string.gsub(text, "%[img=music%]", "")), maxW, CAPTION_ROWS) or {}
     end
 
-    local on = status and status ~= "off" and status ~= "nopower" and status ~= "noemitter"
-    self.power:setTitle(tr(status == "channel" and "PanelTune" or on and "PanelOff" or "PanelOn"))
-    self.power:setEnable(status ~= nil and status ~= "nopower")
-    local canVol = vol ~= nil and (always or on == true)
-    self.quieter:setEnable(canVol and vol > 0)
-    self.louder:setEnable(canVol and vol < 1)
+    self.power:setTitle(tr(state.on and "PanelOff" or "PanelOn"))
+    self.quieter:setEnable(vol > 0)
+    self.louder:setEnable(vol < 1)
     self.next:setVisible(SRS_RadioMenu.allowed(getPlayer()))
     self.next:setEnable(P.cur ~= nil)
 
@@ -203,7 +164,7 @@ function W:prerender()
     if t < (self.nextRefresh or 0) and (self.nextRefresh - t) <= REFRESH_MS then return end
     self.nextRefresh = t + REFRESH_MS
     local ok, err = pcall(self.refresh, self)
-    if not ok and not W.errLogged then W.errLogged = true; C.log("on-screen player error: " .. tostring(err)) end
+    if not ok and not W.errLogged then W.errLogged = true; C.log("on-screen radio error: " .. tostring(err)) end
 end
 
 function W:render()
@@ -247,32 +208,32 @@ local function show()
     -- the screen may be smaller than when the position was saved
     win:setX(math.max(0, math.min(win:getX(), core:getScreenWidth() - win:getWidth())))
     win:setY(math.max(0, math.min(win:getY(), core:getScreenHeight() - win:getHeight())))
-    win.always = C.alwaysOn()
     win:addToUIManager()
     win:setVisible(true)
     W.instance = win
 end
 
-function W.isShown() return state ~= nil and state.shown == true end
+function W.isShown() return state ~= nil and state.shown == true and C.onScreen() ~= 1 end
 
 function W.setShown(yes)
     if not state then return end
     state.shown = yes and true or false
+    if yes then state.on = true end          -- bringing it up starts it: one click and it plays
     save()
 end
 
 function W.toggle() W.setShown(not W.isShown()) end
 
--- keeps the panel and the always-on radio in line with the saved state, the character and the sandbox option
+-- keeps the panel and its sound in line with the saved state, the character and the sandbox option
 local function onTick()
     local p = getPlayer()
     if not p then return end
     if p ~= owner then attach(p) end
-    local want = state.shown and not p:isDead()
+    local want = W.isShown() and not p:isDead()
     local w = W.instance
-    if want and (not w or w.always ~= C.alwaysOn()) then show()
+    if want and not w then show()
     elseif w and not want then hide() end
-    P.virtual.on = (want and state.on and C.alwaysOn()) == true
+    P.virtual.on = (want and state.on) == true
     P.virtual.vol = state.vol or 0.5
 end
 Events.OnTick.Add(onTick)
@@ -292,5 +253,5 @@ end)
 
 Events.OnKeyPressed.Add(function(key)
     local k = keyOption and keyOption:getValue()
-    if k and k ~= Keyboard.KEY_NONE and key == k then W.toggle() end
+    if k and k ~= Keyboard.KEY_NONE and key == k and C.onScreen() ~= 1 then W.toggle() end
 end)

@@ -93,7 +93,7 @@ local records = setmetatable({}, {__mode = "k"})    -- deviceData -> per-device 
 local recentText = setmetatable({}, {__mode = "k"}) -- deviceData -> last ms (C.now) a line on our freq was shown
 local candidates = {}
 
--- The always-on radio (sandbox AlwaysOnRadio, controlled by SRS_RadioPanel): a stand-in for a DeviceData that plays on the
+-- The on-screen radio (sandbox OnScreenRadio, controlled by SRS_RadioPanel): a stand-in for a DeviceData that plays on the
 -- local player's own emitter. While a real radio on the station is audible it keeps running at volume 0, so the two are
 -- never heard together and it takes over without a gap when the real one is out of range or switched off.
 local virtual = { on = false, vol = 0.5, muted = false }
@@ -218,7 +218,7 @@ local function deviceSquare(dd)
     return sq
 end
 
--- `sq`: the device's square; for the always-on radio the player (a character's emitter takes an IsoObject, not a square).
+-- `sq`: the device's square; for the on-screen radio the player (a character's emitter takes an IsoObject, not a square).
 local function playOn(em, name, sq)
     if not sq then log("no square for " .. name); return 0 end
     local ok, res = pcall(function() return em:playSoundImpl(name, sq) end)
@@ -491,7 +491,7 @@ end
 local function canJoinSong(rec)
     if not cur.whole or cur.kind ~= "song" or (cur.ms or 0) - elapsed() < LATE_SONG_MIN_MS then return false end
     for _, other in pairs(records) do
-        -- the always-on radio does not count: it is muted while a real radio is audible
+        -- the on-screen radio does not count: it is muted while a real radio is audible
         if other ~= rec and not rec.virtual and not other.virtual and other.seq == cur.seq and other.handle and other.handle ~= 0 then return false end
     end
     return true
@@ -703,7 +703,7 @@ end
 
 -- after the real radios: duck.audible then says whether one of them is heard
 local function stepVirtual(p)
-    if not virtual.on or not C.alwaysOn() or p:isDead() then
+    if not virtual.on or C.onScreen() == 1 or p:isDead() then
         virtual.muted, virtual.line = false, nil
         return                                   -- its record is stopped by onTick ("gone")
     end
@@ -715,55 +715,17 @@ local function stepVirtual(p)
         and rec.wasPlaying ~= false then duck.audible = true end
 end
 
--- ---------------------------------------------------------------- for the on-screen player (SRS_RadioPanel)
--- "off", "channel", "nopower", "mute", "noemitter", "nostation", "silence" (dead air), "tuning" (waiting for the next
--- segment), "elsewhere" (always-on radio muted because a real radio plays) or "playing"
-function P.stateOf(dd)
-    if not dd then
-        if not virtual.on then return "off" end
-    else
-        local active, why = evalDevice(dd)
-        if not active then return why end
-    end
+-- ---------------------------------------------------------------- for the panel (SRS_RadioPanel)
+-- what the on-screen radio is doing: "off", "nostation", "silence" (dead air), "elsewhere" (muted because a real radio
+-- plays), "tuning" (waiting for the next segment) or "playing"
+function P.virtualState()
+    if not virtual.on then return "off" end
     if not cur then return "nostation" end
     if cur.kind == "silence" or unplayable(cur) then return "silence" end
-    if not dd and virtual.muted then return "elsewhere" end
-    local rec = records[dd or vdev]
+    if virtual.muted then return "elsewhere" end
+    local rec = records[vdev]
     if not rec or rec.waiting or not rec.handle or rec.handle == 0 then return "tuning" end
     return "playing"
-end
-
--- can player `p` work this radio, as with the game's own radio window? -> a preference score, or nil
-local PANEL_RANGE = 12
-local function reach(p, dd)
-    if dd:getIsTelevision() then return nil end
-    local parent = dd:getParent()
-    if not parent then return nil end
-    if dd:isInventoryDevice() then
-        return parent:getEquipWornOrHotbarParent() == p and 40 or nil
-    elseif dd:isVehicleDevice() then
-        local v = p:getVehicle()
-        return v and parent:getVehicle() == v and parent:getInventoryItem() and 30 or nil
-    end
-    local sq = parent:getSquare()
-    if not sq or sq:getZ() ~= math.floor(p:getZ()) then return nil end
-    local dx, dy = sq:getX() + 0.5 - p:getX(), sq:getY() + 0.5 - p:getY()
-    local d = math.sqrt(dx * dx + dy * dy)
-    return d <= PANEL_RANGE and 20 - d or nil
-end
-
--- the radio the panel controls: one that plays the station first, then held, car, nearest. `last` wins near-ties.
-function P.pickRadio(p, last)
-    local best, bestScore
-    for _, dd in ipairs(candidates) do
-        local ok, s = pcall(reach, p, dd)
-        if ok and s then
-            if evalDevice(dd) then s = s + 100 end
-            if dd == last then s = s + 2 end
-            if not best or s > bestScore then best, bestScore = dd, s end
-        end
-    end
-    return best
 end
 
 -- title and artist of what is on the air; for talk and jingles nil
@@ -823,7 +785,7 @@ local function onTick()
         end)
     end
     local okV, errV = pcall(stepVirtual, p)
-    if not okV and not virtual.errLogged then virtual.errLogged = true; log("always-on radio error: " .. tostring(errV)) end
+    if not okV and not virtual.errLogged then virtual.errLogged = true; log("on-screen radio error: " .. tostring(errV)) end
     for dd, rec in pairs(records) do
         if not rec.activeTick and (rec.handle or rec.phStat or rec.phTalk or rec.seq) then stopAllOn(rec, "gone") end
     end

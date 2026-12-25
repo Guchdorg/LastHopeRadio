@@ -1,4 +1,4 @@
--- On-screen player and always-on radio (SRS_RadioPanel, SRS_Player) against a stub of the game.
+-- On-screen radio (SRS_RadioPanel, SRS_Player) against a stub of the game.
 -- Run from the repo root: luajit pipeline/sim_schedule/panel_test.lua
 local ROOT = "mod/Contents/mods/LastHopeRadio/42/media/lua/"
 local fails, n = 0, 0
@@ -147,44 +147,41 @@ local function run(ms)
     end
 end
 local seq = 0
-local function air(id, kind, seg, ms, el) seq = seq + 1; P.onNow({ seq = seq, id = id, kind = kind, seg = seg, ms = ms, elapsedMs = el or 0, freq = 100400 }) end
+local function air(id, kind, seg, ms, el) seq = seq + 1; P.onNow({ seq = seq, id = id, kind = kind, seg = seg, ms = ms, elapsedMs = el or 0, freq = 100400, ownN = 1708 }) end
 fire("OnGameStart")
 
-print("-- option off")
-run(200)
-check("no panel by default", not W.isShown() and not W.instance)
-W.toggle(); run(500)
-check("toggle shows it", W.instance ~= nil)
-check("no radio message", W.instance.top == "No radio in hand or nearby", W.instance.top)
-air("s1", "song", 1, 30000); run(2000)
-check("no sound without the option", player.em:heard() == nil)
-local r = placedRadio(3)
-run(2000)
-check("finds the placed radio", W.instance.radio == r)
-check("late join waits", W.instance.status == "tuning", W.instance.status)
+print("-- the right-click menu")
+local function menuFor(objs)
+    local m = { opts = {}, checked = {} }
+    function m:addOption(t, a, f, b, c) local o = { t = t, a = a, f = f, b = b, c = c }; self.opts[#self.opts + 1] = o; return o end
+    function m:getNew() local x = setmetatable({ opts = self.opts }, { __index = m }); return x end
+    function m:addSubMenu() end
+    function m:setOptionChecked(o, v) o.checked = v end
+    fire("OnFillWorldObjectContextMenu", 0, m, objs)
+    for _, o in ipairs(m.opts) do m[o.t] = o end
+    return m
+end
+local r = placedRadio(3); r.on = false; player.x = 60
+local radioObj = r:getParent()
+air("s1", "song", 1, 30000, 5000); run(500)
+check("nothing on screen by default", not W.isShown() and not W.instance)
+sb.OnScreenRadio = 1
+check("sandbox off: not in the menu", menuFor({ radioObj })["On-screen radio"] == nil)
+fire("OnKeyPressed", 38); run(200); check("sandbox off: key does nothing", W.instance == nil)
+sb.OnScreenRadio = nil
+check("no entry on bare ground", #menuFor({}).opts == 0)
+local o = menuFor({ radioObj })["On-screen radio"]
+check("in a radio's menu, unchecked", o ~= nil and not o.checked)
+o.f(o.a); run(500)
+check("one click: up and switched on, no radio near", W.instance ~= nil and P.virtual.on)
+check("checked now", menuFor({ radioObj })["On-screen radio"].checked)
+check("waits for the next segment", W.instance.status == "tuning" and player.em:heard() == nil, W.instance.status)
 air("s1", "song", 2, 30000); run(500)
 check("title and artist", W.instance.top == "Iron Road" and W.instance.sub == "Rust County Line", W.instance.top)
-W.instance.louder:click()
-check("louder queues the game's volume action", actions[1] and actions[1].mode == "SetVolume" and math.abs(actions[1].v - 0.7) < 1e-6 and actions[1].dev == r:getParent())
-W.instance.power:click()
-check("power queues the game's toggle action", actions[2] and actions[2].mode == "ToggleOnOff")
-r.ch = 98000; run(500)
-check("other station: Tune in", W.instance.power.title == "Tune in", W.instance.power.title)
-W.instance.power:click()
-check("tunes to the station", actions[3].mode == "SetChannel" and actions[3].v == 100400)
 W.instance.next:click(); check("next", skipped == 1)
-player.x = 60; run(3000)
-check("out of range: no radio", W.instance.radio == nil)
-fire("OnKeyPressed", 38); run(100)
-check("key hides it", W.instance == nil)
-fire("OnKeyPressed", 38); run(100)
-
-print("-- always-on")
-sb.AlwaysOnRadio = true; run(500)
-check("panel rebuilt for always-on", W.instance.always == true)
-check("silent until turned on", player.em:heard() == nil and W.instance.status == "off")
+W.instance.power:click(); run(200)
+check("turn off: silent, still on screen", player.em:heard() == nil and W.instance.status == "off" and W.instance.power.title == "Turn on")
 W.instance.power:click(); run(500)
-check("waits for the next segment", W.instance.status == "tuning" and player.em:heard() == nil, W.instance.status)
 air("d1", "dj", 0, 20000); run(1000)
 local s, v = player.em:heard()
 check("plays on the player", s == "D1" and v == 0.5, tostring(s) .. " " .. tostring(v))
@@ -196,8 +193,8 @@ air("s1", "song", 1, 30000); run(500)
 check("next unit follows", player.em:heard() == "S1a")
 run(2000)   -- past the join window, so the real radio has to wait
 print("-- hand-over")
-r.ch = 100400; player.x = 0; run(3000)
-check("real radio nearby still tuning: always-on keeps playing", player.em:heard() == "S1a")
+r.on = true; player.x = 0; run(3000)
+check("real radio nearby still tuning: on-screen keeps playing", player.em:heard() == "S1a")
 air("s1", "song", 2, 30000); run(500)
 check("real radio takes over", r.em:heard() == "S1b" and player.em:heard() == nil)
 check("panel says so", W.instance.status == "elsewhere", W.instance.status)
@@ -214,8 +211,16 @@ player = newPlayer(60); run(500)
 check("new character keeps the settings", W.instance ~= nil and P.virtual.on and P.virtual.vol == 0.4)
 air("s1", "song", 1, 30000); run(300)
 check("plays on the new character", player.em:heard() == "S1a")
-sb.AlwaysOnRadio = false; run(300)
-check("option switched off: silent", player.em:heard() == nil and W.instance.always == false)
+sb.OnScreenRadio = 1; run(300)
+check("sandbox switched off: gone", player.em:heard() == nil and W.instance == nil)
+print("-- on from the start")
+fire("OnMainMenuEnter"); sb.OnScreenRadio = 3; player = newPlayer(60); run(200)
+air("s1", "song", 1, 30000); run(300)
+check("up and playing by itself", W.instance ~= nil and player.em:heard() == "S1a")
+W.instance.closeBtn:click(); run(200)
+local again = menuFor({})["Show on-screen radio"]
+check("closed: can be reopened from the ground menu", again ~= nil)
+again.f(again.a); run(200); check("reopened", W.instance ~= nil and P.virtual.on)
 local ms = {}; for k in pairs(missing) do ms[#ms + 1] = k end
 check("all texts exist", #ms == 0, table.concat(ms, " "))
 print(n - fails .. " of " .. n .. " passed"); os.exit(fails == 0 and 0 or 1)

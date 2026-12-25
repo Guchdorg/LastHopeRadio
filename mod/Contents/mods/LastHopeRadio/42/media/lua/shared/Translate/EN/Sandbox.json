@@ -28,6 +28,9 @@
     "Sandbox_LastHopeRadio_Debug_tooltip": "Writes [LHR] lines to the console log and enables Shift+F7 (status) and Shift+F9 (skip).",
     "Sandbox_LastHopeRadio_EaseBoredom": "Listening eases boredom",
     "Sandbox_LastHopeRadio_EaseBoredom_tooltip": "Like any radio or TV broadcast, listening to the station slowly lowers boredom for players near the radio (or carrying it).",
-    "Sandbox_LastHopeRadio_AlwaysOnRadio": "Always-on radio (no radio needed)",
-    "Sandbox_LastHopeRadio_AlwaysOnRadio_tooltip": "Lets every player listen through the on-screen player anywhere, without a radio, battery or power. Only the listener hears it, and it does not ease boredom. Off: the on-screen player only controls real radios."
+    "Sandbox_LastHopeRadio_OnScreenRadio": "On-screen radio",
+    "Sandbox_LastHopeRadio_OnScreenRadio_tooltip": "A small radio on the screen that plays the station anywhere. It needs no radio, battery or power. Only the listener hears it, and it does not ease boredom.",
+    "Sandbox_LastHopeRadio_OnScreenRadio_option1": "Off",
+    "Sandbox_LastHopeRadio_OnScreenRadio_option2": "Players can turn it on (right-click any radio)",
+    "Sandbox_LastHopeRadio_OnScreenRadio_option3": "On from the start"
 }

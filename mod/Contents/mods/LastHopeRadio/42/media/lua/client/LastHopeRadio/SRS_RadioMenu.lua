@@ -5,7 +5,7 @@
 --   Overnight       Automation / Dead air / Mix     (sandbox OvernightMode)
 --   True Music mix  station only .. True Music only (sandbox TrueMusicShare). Without True Music the choice is kept, a
 --                   warning says no True Music songs were found, and only the station's songs play until they are.
---   Keep on screen  show or hide the on-screen player (SRS_RadioPanel; for everyone)
+--   On-screen radio show or hide the radio you carry on the screen (SRS_RadioPanel; for everyone, unless the sandbox has it off)
 --   Info            a window with the song counts (station songs, True Music songs per mod), the mix and the DJ options
 -- Shown once the station is on the air. Info is for everyone; in multiplayer the rest only for players allowed to change
 -- sandbox options (Capability.SandboxOptions), and the server checks again. Choices are kept in the save and win over the sandbox
@@ -93,8 +93,8 @@ local function addMenu(context, player, flat)
     if not cur then return end
     local menu = flat and context or addSub(context, context, getText("UI_LastHopeRadio_Menu"))
     menu:addOption(getText("UI_LastHopeRadio_Info"), player, onInfo)
-    if SRS_RadioPanel and player == getPlayer() then
-        local o = menu:addOption(getText("UI_LastHopeRadio_KeepOnScreen"), nil, SRS_RadioPanel.toggle)
+    if SRS_RadioPanel and C.onScreen() ~= 1 and player == getPlayer() then
+        local o = menu:addOption(getText("UI_LastHopeRadio_OnScreen"), nil, SRS_RadioPanel.toggle)
         if SRS_RadioPanel.isShown() then menu:setOptionChecked(o, true) end
     end
     if not allowed(player) then return end
@@ -144,8 +144,8 @@ Events.OnFillWorldObjectContextMenu.Add(function(playerNum, context, worldObject
                 return
             end
         end
-        -- always-on radio: there may be no radio to right-click, so a closed player can be reopened from anywhere
-        if C.alwaysOn() and SRS_RadioPanel and player == getPlayer() and not SRS_RadioPanel.isShown() then
+        -- on from the start: there may be no radio to right-click, so a closed one can be reopened from anywhere
+        if C.onScreen() == 3 and SRS_RadioPanel and player == getPlayer() and not SRS_RadioPanel.isShown() then
             context:addOption(getText("UI_LastHopeRadio_ShowPlayer"), nil, SRS_RadioPanel.toggle)
         end
     end)

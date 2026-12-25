@@ -77,9 +77,12 @@ function C.easeBoredom()
     return sv().EaseBoredom ~= false
 end
 
--- AlwaysOnRadio: the on-screen player may play the station without any radio (default off)
-function C.alwaysOn()
-    return sv().AlwaysOnRadio == true
+-- OnScreenRadio enum: the on-screen radio, which plays the station anywhere without a radio, battery or power.
+-- 1 Off, 2 Players can turn it on by right-clicking a radio (default), 3 On from the start
+function C.onScreen()
+    local v = sv().OnScreenRadio
+    if v == 1 or v == 3 then return v end
+    return 2
 end
 
 -- SubtitleColor enum (1 White, 2 Amber) -> r,g,b 0..255 (AddDeviceText uses the int overload; SayRadio wants /255)
