@@ -1,58 +1,58 @@
-# i won't move the seat: 2026-12-25 rewrite, batch 4
+# say it like you mean me: 2026-12 mainstream rewrite, batch 5
 id: s0402_pollen_count
-title: I Won't Move the Seat
+title: Say It Like You Mean Me
 artist: a130_angular_sunday
 year: 1986
 genre: new_wave
-mood: melancholy, tender
-energy: 2
+mood: tender, defiant
+energy: 3
 tod: day
 weather: any
 season: any
 phase: any
-themes: friends, loss, memory
+themes: love, night
 vocal: m
 source: library
-bpm: 88
-style: aching 1986 post-punk ballad, minor key, chiming echoed guitar, slow melodic bass, restrained drums, low string synth, plain yearning male vocal, raw and quiet
+bpm: 107
+key: G major
+style: Mid 1980s new wave guitar band hit single built on chiming, chorus-drenched electric guitar over a melodic, high-riding bass guitar. A crisp drum machine in a straight, driving beat, with a bold lead-synth hook. A cool, wistful young Englishman sings in a smooth, light, detached tenor with straight, held notes. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 40233
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:32
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
-bars: 4
+bars: 8
 
 [section verse]
 bars: 8
-lyrics: Carol signed me your truck on the hood of her car
-lyrics: She said, "Get it gone and I don't care how far"
-lyrics: You stood six foot five and I'm five foot eight
-lyrics: My toes barely reach and I'm shifting it late
-lyrics: There's the print of your back in the cloth of the seat
-lyrics: And I work the old pedals with the tips of my feet
+lyrics: Another train, another town
+lyrics: Another night comes falling down
+lyrics: You wear the dark like something borrowed
+lyrics: You won't be here tomorrow
 
 [section chorus]
-bars: 8
-lyrics: I won't move the seat, I won't move the seat
-lyrics: Grind every gear
-lyrics: Down Preston Street
-lyrics: I won't move the seat
+bars: 12
+lyrics: Say it like you mean me
+lyrics: Say it like I'm there
+lyrics: You look right through me
+lyrics: Like a light left on somewhere
+lyrics: Say it like you mean me
 
 [section verse2]
 bars: 8
-lyrics: You wanted to fish by the falls before light
-lyrics: I told you I had someone over that night
-lyrics: You went by yourself where the water runs white
-lyrics: And this truck sat there waiting two days and a night
-lyrics: She was gone by July and I can't see her face
-lyrics: I can still see you shrug at the door of my place
+lyrics: The room is loud, the room is blue
+lyrics: And every stranger looks like you
+lyrics: I learned your silence like a language
+lyrics: I speak it better than you do
+
+[section solo]
+bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Last week a nice woman climbed in at my side
-lyrics: She said, "You look silly," she laughed till she cried
-lyrics: She reached for the lever to help me get near
-lyrics: And God, how I yelled, and she walked home from here
+lyrics: Closer, closer
+lyrics: Further than before
+lyrics: Closer, closer
+lyrics: I don't know you any more
 
 [section outro]
-bars: 4
+bars: 8

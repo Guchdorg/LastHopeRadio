@@ -1,57 +1,55 @@
-# when the air quit: 2026-12-25 rewrite
+# slower is better: 2026-12 mainstream rewrite, batch 5
 id: s1459_superglue_summer
-title: When the Air Quit
+title: Slower Is Better
 artist: a067_dana_mercer
 year: 1988
 genre: pop80s
-mood: tense, tender
+mood: upbeat, tender
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, love, memory
+themes: love, night
 vocal: f
 source: library
-bpm: 100
-style: humid 1988 Latin pop groove, minor key, congas, slow heavy bass, drum machine, smoky saxophone, confident breathy adult female vocal, sweltering and hypnotic
+bpm: 123
+key: C major
+style: Late 1980s dance-pop hit single built on glossy synthesizers and a popping slap synth bass. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion, bright horn stabs, piano chords and sharp, robotic synth stabs. A confident, full-voiced woman sings with a knowing smile in her phrasing. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 54056
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:22
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
-bars: 16
-lyrics: Some time after one the big cooler died
-lyrics: The smart people ran for their cars outside
-lyrics: The windows went blind and the mirrors went gray
-lyrics: The trumpets packed up and they drifted away
-lyrics: I'd meant to be leaving, I had work at eight
-lyrics: But the man on the congas said, "Lady, just wait"
-lyrics: I'd seen him for months and I'd never said hi
-lyrics: He had drops on his chin and a dare in his eye
+bars: 8
+lyrics: I saw you looking, look again
+lyrics: I'm not in love, I'm not your friend
+lyrics: You've got the moves, you've got the nerve
+lyrics: Let's see how slow you take the curve
+
 [section chorus]
-bars: 8
-lyrics: When the air quit, we didn't quit
-lyrics: Slow down the drum, but don't you quit
-lyrics: Nobody sane would have stayed in it
-lyrics: When the air quit, we didn't quit
+bars: 12
+lyrics: Slower is better
+lyrics: Slower is sweet
+lyrics: I've got all night
+lyrics: And I own the beat
+lyrics: Slower is better
+
 [section verse2]
-bars: 16
-lyrics: I kicked off my shoes and I knotted my skirt
-lyrics: I danced till my stockings were ribbons and dirt
-lyrics: He slowed down his hands, and I slowed to the beat
-lyrics: There was nothing between us but a yard of wet heat
-lyrics: My dress weighed a ton and my mouth tasted of lime
-lyrics: Not a word had been said, we'd been talking the whole time
-[section solo]
 bars: 8
+lyrics: You talk so fast, you talk so sweet
+lyrics: I'll believe it when you keep the beat
+lyrics: Turn down the lights, turn up the sound
+lyrics: Show me you know your way around
+
 [section bridge]
 bars: 8
-lyrics: Then the cooler came roaring, the cold hit the room
-lyrics: Like an usher with a flashlight had broken the gloom
-lyrics: He reached for his jacket, I reached for my purse
-lyrics: We said, "Nice to meet you," and nothing was worse
+lyrics: Slow, slow, slower than that
+lyrics: Now you're here, don't you hold back
+lyrics: Slow, slow, slower than that
+lyrics: Give me a reason to ask you back
+
 [section outro]
 bars: 8
