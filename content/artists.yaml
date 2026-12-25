@@ -11,10 +11,10 @@
   name: "June Halloway"
   genre: pop80s
   vocal: f
-  hometown: "Louisville, Kentucky"
+  hometown: "Los Angeles, California"
   active: 1983-1992
   style: "sleek synth-pop, shimmering minor-key keys, driving drum machine, clear knowing female vocal"
-  dj_note: "Milo says June Halloway is a Louisville girl who made good, and he can't hear her without smiling."
+  dj_note: "Milo says June Halloway sings like she already knows how the evening ends, and he can't hear her without smiling."
 
 - id: a003_the_mason_street_crew
   name: "The Mason Street Crew"
@@ -659,7 +659,7 @@
   name: "Crystal Avenue"
   genre: pop80s
   vocal: group
-  hometown: "Nashville, Tennessee"
+  hometown: "Los Angeles, California"
   active: 1985-1990
   style: "polished nocturnal pop, layered synthesizers, clean guitar, electronic drums, close female harmonies"
   dj_note: "Milo says Crystal Avenue is what a mall sounded like on a good Saturday."
@@ -677,10 +677,10 @@
   name: "Pastel Riot"
   genre: pop80s
   vocal: group
-  hometown: "Louisville, Kentucky"
+  hometown: "New York, New York"
   active: 1986-1990
   style: "sharp-tongued synth-pop, stabbing keyboards, drum machine, jagged guitar, mixed group vocals"
-  dj_note: "Milo says Pastel Riot played his high school dance, and the sound system wasn't great."
+  dj_note: "Milo says Pastel Riot is what he put on when he wanted to win an argument with nobody."
 
 - id: a077_leon_whitfield
   name: "Leon Whitfield"
@@ -1163,10 +1163,10 @@
   name: "Angular Sunday"
   genre: new_wave
   vocal: group
-  hometown: "Louisville, Kentucky"
+  hometown: "Manchester, England"
   active: 1983-1989
   style: "moody post-punk, chiming minor-key guitar, melodic bass, danceable drums, yearning male vocal"
-  dj_note: "Milo says Angular Sunday was a local favorite, and he used to sneak into their shows."
+  dj_note: "Milo says Angular Sunday made him want to own a long coat and stare out of a train window."
 
 - id: a131_gloria_winslow
   name: "Gloria Winslow"
@@ -1613,16 +1613,16 @@
   name: "Kyle Brandon"
   genre: pop80s
   vocal: m
-  hometown: "Louisville, Kentucky"
+  hometown: "Atlanta, Georgia"
   active: 1986-1992
   style: "new jack swing and slow-jam pop, swung drum machine, deep synth bass, smooth sensual adult male vocal"
-  dj_note: "Milo says Kyle Brandon had posters on half the bedroom walls in Jefferson County."
+  dj_note: "Milo says Kyle Brandon had posters on half the bedroom walls in the country."
 
 - id: a181_moxie_rae
   name: "Moxie Rae"
   genre: pop80s
   vocal: f
-  hometown: "Nashville, Tennessee"
+  hometown: "New York, New York"
   active: 1988-1993
   style: "pop dance, hip drum machine, bright synth hooks, sassy female vocal, polished late-80s production"
   dj_note: "Milo says Moxie Rae is trouble in a leather jacket, set to a four-on-the-floor beat."
@@ -1802,7 +1802,7 @@
   name: "Plastic Meridian"
   genre: new_wave
   vocal: group
-  hometown: "Louisville, Kentucky"
+  hometown: "San Francisco, California"
   active: 1981-1985
   style: "jittery post-punk satire, angular guitar, buzzing synth, electronic drums, biting nasal male vocal"
   dj_note: "Milo says Plastic Meridian lasted four years and sounded like forty minutes of caffeine."
