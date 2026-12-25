@@ -1,68 +1,72 @@
-# glow of the late show: batch X
+# still warm: 2026-12-25 rewrite, batch 4
 id: s0858_glow_of_the_late_show
-title: Glow of the Late Show
+title: Still Warm
 artist: a130_angular_sunday
 year: 1986
 genre: new_wave
-mood: tense, wry
-energy: 2
+mood: melancholy, tender
+energy: 3
 tod: night
-weather: clear
+weather: cold
 season: winter
 phase: any
-themes: night, home
+themes: love, night, work
 vocal: group
-bpm: 94
-style: jangly new wave, bright guitar, bubbling synth, soft danceable drums, earnest male vocal, mid 1980s
-form: intro verse chorus verse2 chorus solo bridge verse3 chorus outro
-# est 3:04
 source: library
+bpm: 108
+style: nocturnal 1986 post-punk, minor key, chiming minor guitar, pulsing melodic bass, steady danceable drums, low synth drone, yearning male lead, chanted group chorus
 seed: 82282
+form: intro verse chorus verse2 chorus solo bridge chorus2 outro
+# est 2:40
 
 [section intro]
-bars: 4
+bars: 8
 
 [section verse]
 bars: 8
-lyrics: TV hums with the sound turned low
-lyrics: Cat on the cushion in a bluish glow
-lyrics: Host tells a joke and the people roar
-lyrics: He says, "Not you. You've heard it before"
+lyrics: I set out the dough around one
+lyrics: I work till the windows are steamed
+lyrics: You tap on the glass after three
+lyrics: As pale as a thing that I dreamed
+lyrics: You ask for the first of the rye
+lyrics: You count out the change in my hand
+lyrics: Your fingers are cold as the street
+lyrics: You stay just as long as you can
 
 [section chorus]
 bars: 8
-lyrics: In the glow of the late show
-lyrics: He knows my name
-lyrics: In the glow of the late show
-lyrics: He knows my name
-lyrics: "Stay in your chair,
-lyrics: don't go to bed"
-lyrics: In the glow of the late show
-lyrics: That's what he said
+lyrics: Still warm, still warm
+lyrics: Take it while it's still warm
+lyrics: Still warm, still warm
+lyrics: Don't go, it's still warm
 
 [section verse2]
 bars: 8
-lyrics: He asks a starlet where she's from
-lyrics: She talks for an hour and he sits there, numb
-lyrics: He writes on a card while the trumpets play
-lyrics: and holds it up: "Nice socks." Mine are gray
+lyrics: I know you've got nights on the ward
+lyrics: I know that there's someone at home
+lyrics: I know that he likes the end piece
+lyrics: I know that you eat yours alone
+lyrics: I've burned a whole tray on the hour
+lyrics: From watching the door for your coat
+lyrics: I've practiced a sentence for weeks
+lyrics: It's caught like a bone in my throat
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: She calls from the stairs, "Are you coming up?"
-lyrics: He shakes his head from behind his cup
-lyrics: I say, "In a minute." He gives me a wink
-lyrics: The bedroom door shuts. I don't stop to think
+lyrics: Tonight is the night you don't work
+lyrics: You're standing there, wearing no white
+lyrics: You haven't brought money for bread
+lyrics: You ask if I'm baking all night
 
-[section verse3]
+[section chorus2]
 bars: 8
-lyrics: Anthem and flag and the station's done
-lyrics: Test pattern staring, and I'm the one
-lyrics: Then low in the hiss as I reach for the light,
-lyrics: "Same chair tomorrow?" I say, "All right"
+lyrics: Still warm, still warm
+lyrics: And he's up around four
+lyrics: Still warm, still warm
+lyrics: And you're locking my door
 
 [section outro]
-bars: 4
+bars: 8

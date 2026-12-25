@@ -1,50 +1,65 @@
-# velvet rope weather: batch B14
+# don't translate: 2026-12-25 rewrite, batch 4
 id: s1675_velvet_rope_weather
-title: Velvet Rope Weather
+title: Don't Translate
 artist: a222_sapphire_embassy
 year: 1985
 genre: new_wave
-mood: tense, wry
-energy: 4
+mood: melancholy, tense
+energy: 3
 tod: night
-weather: rain
-season: fall
+weather: any
+season: any
 phase: any
-themes: night, love, humor
+themes: love, work, night
 vocal: m
 source: library
-bpm: 120
-style: 1980s glamorous British new romantic band, slap bass, shimmering synths, angular guitar, sleek male vocal, dramatic and stylish
+bpm: 100
+style: brooding 1985 British new romantic, minor key, gliding fretless bass, shimmering dark synths, soft drum machine, nylon guitar, close low male vocal, sensual and evasive
 seed: 72749
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:04
+# est 2:52
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: Doorman wears a silver coat
-lyrics: Rain on his black hat
-lyrics: Velvet rope across the night
-lyrics: And I'm shut out, just like that
+lyrics: One week every quarter I'm here, and I'm sent
+lyrics: To sell marine paint, and I don't make a cent
+lyrics: You've a room on the tramline, a bed made of brass
+lyrics: A birdcage, no bird, and two plates and one glass
+lyrics: You talk as you're tugging my tie from my shirt
+lyrics: You talk in the dark in a voice that could hurt
+lyrics: I've had seven years and I've not learned a word
+lyrics: I've been very careful of what I have heard
+
 [section chorus]
 bars: 8
-lyrics: Velvet rope weather, velvet rope weather
-lyrics: Hold me in the rain
-lyrics: Velvet rope weather, velvet rope weather
-lyrics: Waiting is my game
-[section verse2 < verse]
-lyrics: Taxi light bleeds on the street
-lyrics: Puddles hold the city
-lyrics: Someone laughs behind the glass
-lyrics: And the music's cold and pretty
+lyrics: Don't translate
+lyrics: Let it be the weather, let it be the date
+lyrics: Say it low and say it late
+lyrics: Say it in my ear, but don't translate
+
+[section verse2]
+bars: 8
+lyrics: It might be "I love you," it might be the rent
+lyrics: It might be the name of the man that you meant
+lyrics: It might be you're married, it might be you're bored
+lyrics: It might be, "He's dull, but he's paying my board"
+lyrics: Your neighbour looks at me too kindly by half
+lyrics: She hears through the wall and she's heard the other half
+lyrics: There's a phrase book at home that I never unwrapped
+lyrics: A man who learns Portuguese knows that he's trapped
+
 [section solo]
-bars: 32
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: Maybe I'll get in at last
-lyrics: Maybe I'll go home
-lyrics: The night is just a stage and I
-lyrics: Am just a man alone
+lyrics: Then last night in English, as clear as a bell
+lyrics: You said, "Take me with you," you said it so well
+lyrics: I smiled like a foreigner, stared at the floor
+lyrics: Said, "Sorry, I don't follow," and looked for the door
+
 [section outro]
 bars: 8

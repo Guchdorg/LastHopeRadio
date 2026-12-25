@@ -1,57 +1,63 @@
-# take a number, forty-two: batch O
-# est 2:40
+# they're making it nice: 2026-12-25 rewrite, batch 4
 id: s0491_take_a_number_forty_two
-title: Take a Number, Forty-Two
+title: They're Making It Nice
 artist: a130_angular_sunday
 year: 1986
 genre: new_wave
-mood: wry, tense
+mood: tense, wry
 energy: 4
 tod: day
 weather: any
-season: any
+season: spring
 phase: any
-themes: work, humor, small_town
+themes: work, small_town, home
 vocal: group
 source: library
 bpm: 108
+style: biting 1986 post-punk, minor key, stabbing guitar, prowling melodic bass, stiff danceable drums, cheap organ, sarcastic male lead, chanted group chorus
 seed: 45438
-style: jangly new wave, bright guitar, bubbling synth, danceable drums, earnest deadpan group vocals, 1980s, quick and nervous, handclap hook
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:40
 
 [section intro]
-bars: 4
+bars: 8
 
 [section verse]
 bars: 8
-lyrics: Plastic chairs in rows and a clock that doesn't move
-lyrics: A woman at the window who's got nothing left to prove
-lyrics: Take a number, take a number, hold it in your hand
-lyrics: Wait until it's called, and then you'll understand
+lyrics: A man in a blazer stood up on a crate
+lyrics: With a drawing of trees and a fountain. It's great
+lyrics: The people they drew there are thin as a pin
+lyrics: And they're walking a dog where the Dorseys lived in
+lyrics: He is knocking down brick that is older than him
+lyrics: To put up some new brick made old at the rim
 
 [section chorus]
 bars: 8
-lyrics: Take a number, forty-two
-lyrics: They're only on thirty-six, it's true
-lyrics: Take a number, forty-two
-lyrics: Hold on tight, it's not for you
+lyrics: They're making it nice, they're making it nice
+lyrics: Pack up your mother, they won't ask you twice
+lyrics: It's not for the likes of you, look at the price
+lyrics: Say thank you, say thank you, they're making it nice
 
 [section verse2]
 bars: 8
-lyrics: Fluorescent buzz and a pen on a chain
-lyrics: Forms in triplicate, and I'm filling them in vain
-lyrics: I've got a skill, I've got a past, I've got a hat
-lyrics: They said "We'll call you," and that was that
+lyrics: Mister Bell had a barber shop over on Clay
+lyrics: He got ninety days' notice, then thirty, then May
+lyrics: They will open a wine bar and keep the old pole
+lyrics: For the charm of the thing, for the flavor, the soul
+lyrics: And the mayor came down for the ribbon and cheers
+lyrics: In a haircut that Bell had been doing for years
+lyrics: And he called for some scissors to open the door
+lyrics: And they handed him Bell's from a box on the floor
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Thirty-seven, thirty-eight
-lyrics: Is it ever gonna be late
-lyrics: Thirty-nine and then the break
-lyrics: Oh, how long can we wait
+lyrics: I am hanging their drywall for seven an hour
+lyrics: I have tiled their bathrooms, I've plumbed in their shower
+lyrics: Now my landlord has sold and I'm out on the first
+lyrics: And I did a nice job there, and that is the worst
 
 [section outro]
-bars: 4
+bars: 8

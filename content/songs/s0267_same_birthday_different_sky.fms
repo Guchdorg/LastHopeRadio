@@ -1,51 +1,65 @@
-# same birthday, different sky: est 2:59
+# danny went in: 2026-12-25 rewrite, batch 4
 id: s0267_same_birthday_different_sky
-title: Same Birthday, Different Sky
+title: Danny Went In
 artist: a130_angular_sunday
 year: 1987
 genre: new_wave
-mood: upbeat, tender
-energy: 5
-tod: day, evening
-weather: any
-season: any
+mood: tense, melancholy
+energy: 4
+tod: morning
+weather: cold
+season: fall
 phase: any
-themes: family, friends
+themes: work, friends, loss
 vocal: group
-bpm: 134
-seed: 35477
 source: library
-style: jangly new wave, bright guitar, bubbling synth, danceable drums, quick group vocals, late 80s, twitchy and warm
+bpm: 124
+style: hard 1987 post-punk, minor key, pounding toms, clanging metal percussion, urgent melodic bass, ringing minor guitar, yearning male lead, shouted group chorus
+seed: 35477
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:59
+# est 2:50
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 8
-lyrics: We were born eleven minutes apart in a rainy April town
-lyrics: She came out first and never let me live it down
-lyrics: We finished each other's sentences, we shared a single dream
-lyrics: Then she moved out west, and nothing's what it seems
+bars: 16
+lyrics: Seventeen weeks at the distillery gate
+lyrics: A fire in a barrel, we stand and we wait
+lyrics: Me and Dan Mudd from the same narrow street
+lyrics: We drank from one thermos, we stood the same heat
+lyrics: His wife had the cancer, they cut off her card
+lyrics: The bills on the table came heavy and hard
+lyrics: On Monday he passed by the place where he stood
+lyrics: He pulled up his collar as high as he could
+
 [section chorus]
 bars: 8
-lyrics: Same birthday, different sky
-lyrics: Same birthday, don't ask why
-lyrics: Twins across the distance, we are two but we are one
-lyrics: Same birthday, different sky, and we're not done
+lyrics: Danny went in, Danny went in
+lyrics: Under the whistle, collar to chin
+lyrics: I hollered the word with the rest of the men
+lyrics: I was his brother, and Danny went in
+
 [section verse2]
-bars: 8
-lyrics: I wake up on the morning and I feel it in my chest
-lyrics: She's blowing out a candle somewhere far out in the west
-lyrics: I call her up and sing it, and we both are out of tune
-lyrics: Same birthday, same old laugh, under the same old moon
+bars: 16
+lyrics: We painted the word on the front of his door
+lyrics: The boys brought the paint, I don't know any more
+lyrics: I know that I held up the flashlight all right
+lyrics: I saw her bare head at the window that night
+lyrics: She didn't start screaming, she didn't ask why
+lyrics: She lifted her hand like she always said hi
+lyrics: I had mine halfway up before I could think
+lyrics: I scratched my ear with it and went for a drink
+
 [section solo]
-bars: 32
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: They say that twins can feel it when the other one is down
-lyrics: They say there's a wire that runs from town to town
-lyrics: I felt it Tuesday night, and I picked up the phone
-lyrics: And she said, "I was just calling," and we weren't alone
+lyrics: We won in October, a dime and a plan
+lyrics: We buried her Friday, I stood like a man
+lyrics: Way back by the door, and he saw me, he knew
+lyrics: And he waited a minute, and I waited too
+
 [section outro]
-bars: 12
+bars: 8

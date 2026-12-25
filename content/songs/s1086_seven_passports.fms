@@ -1,50 +1,60 @@
-# seven passports: batch AF tribute acts
+# halfway over: 2026-12-25 rewrite, batch 4
 id: s1086_seven_passports
-title: Seven Passports
+title: Halfway Over
 artist: a222_sapphire_embassy
 year: 1989
 genre: new_wave
-mood: wry, defiant
-energy: 5
-tod: day
-weather: any
-season: spring
+mood: melancholy, tense
+energy: 3
+tod: morning
+weather: cold
+season: winter
 phase: any
-themes: road, freedom
+themes: loss, love, river
 vocal: m
-bpm: 136
-style: late 1980s British new wave, punchy slap bass, bright synths, angular funky guitar, dramatic male vocal, jet-set energy, 1989
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:56
 source: library
+bpm: 92
+style: bleak 1989 synth new wave, minor key, slow throbbing sequenced bass, icy pads, gated snare, lone chorused guitar, deep male croon, cold war winter, restrained grief
 seed: 7913
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:36
 
 [section intro]
 bars: 4
+
 [section verse]
 bars: 8
-lyrics: Airport gate
-lyrics: Bags in tow
-lyrics: Names on cards
-lyrics: Where to go
+lyrics: Five in the morning, the river is grey
+lyrics: Two cars with their engines on over the way
+lyrics: They're trading you in for a man with a cough
+lyrics: Some chemist of ours that we want to show off
+lyrics: You're wearing the boots that you wore in July
+lyrics: The week at the lake when you didn't ask why
+lyrics: I walked to the call box at quarter to three
+lyrics: You said, "Come to bed," and made room for me
+
 [section chorus]
 bars: 8
-lyrics: Seven passports, one heart
-lyrics: Seven stamps, I can't stay
-lyrics: Seven passports, one heart
-lyrics: Wheels up, away
-[section verse2 < verse]
-lyrics: Jet lag grin
-lyrics: Cufflinks gleam
-lyrics: Life's a very
-lyrics: Fast moving dream
-[section solo]
-bars: 44
+lyrics: Halfway over, don't look round
+lyrics: Keep your eyes on the other town
+lyrics: Halfway over, don't go slow
+lyrics: There's a thing that I hope you will never know
+
+[section verse2]
+bars: 8
+lyrics: A little grey man said, "It's you or it's her"
+lyrics: He'd a desk and a pension he thought I'd prefer
+lyrics: I gave him your street and I gave him your name
+lyrics: I asked could they wait till the holiday came
+lyrics: You wrote from your cell on a paper so thin
+lyrics: "I'm glad that they never found you. Don't give in"
+lyrics: I read it in bed in my government flat
+lyrics: I've had a promotion. I got it for that
+
 [section bridge]
 bars: 8
-lyrics: Paris, noon
-lyrics: Rome by tea
-lyrics: Anywhere
-lyrics: Is home for me
+lyrics: At the line in the middle you turn in the snow
+lyrics: You shape with your mouth, "I said nothing," and go
+
 [section outro]
-bars: 4
+bars: 8

@@ -70,8 +70,9 @@ Somebody leaves, somebody comes home. I like songs where the trip has a second h
 
 @intro_s0312_01
 #: category=intro for_song=s0312_reverse_the_polarity_of_us
-This one's Angular Sunday, Reverse the Polarity of Us.
-A breakup explained by a guy who has clearly wired a few circuits. I respect that. I've also shorted a few.
+Angular Sunday sings Use the Front Door.
+A roofer, a lady, a very quiet alley.
+I, uh, hope that roof is fixed by now.
 
 @intro_s0314_01
 #: category=intro for_song=s0314_marry_me_on_a_tuesday
@@ -344,8 +345,9 @@ Banjo like a creek. Get your feet moving, wherever you are.
 
 @intro_s0402_01
 #: category=intro for_song=s0402_pollen_count
-Pollen Count, by Angular Sunday.
-Yellow dust on the car, the cat and the coffee. Spring is lovely until you have to breathe in it.
+I Won't Move the Seat, by Angular Sunday.
+He drives his friend's old truck.
+Call somebody you've been putting off, okay?
 
 @intro_s0404_01
 #: category=intro for_song=s0404_willow_hour

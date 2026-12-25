@@ -1,53 +1,58 @@
-# pollen count: est 2:58
+# i won't move the seat: 2026-12-25 rewrite, batch 4
 id: s0402_pollen_count
-title: Pollen Count
+title: I Won't Move the Seat
 artist: a130_angular_sunday
 year: 1986
 genre: new_wave
-mood: wry, upbeat
-energy: 4
-tod: morning, day
-weather: clear
-season: spring
+mood: melancholy, tender
+energy: 2
+tod: day
+weather: any
+season: any
 phase: any
-themes: humor, nature, love
+themes: friends, loss, memory
 vocal: m
 source: library
-bpm: 140
-style: jangly new wave, bright guitar, bubbling synth, danceable drums, earnest male vocal, mid 1980s, nervous and bouncy, quirky handclaps
+bpm: 88
+style: aching 1986 post-punk ballad, minor key, chiming echoed guitar, slow melodic bass, restrained drums, low string synth, plain yearning male vocal, raw and quiet
 seed: 40233
-form: intro verse chorus verse2 chorus solo bridge chorus chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:32
 
 [section intro]
-bars: 8
+bars: 4
+
 [section verse]
-bars: 12
-lyrics: Yellow dust on the windshield, yellow dust on the cat
-lyrics: yellow dust in my coffee, and I'm sneezing where I sat
-lyrics: radio says it's record high, the highest on the scale
-lyrics: And I'm sweet on a girl who sells the flowers by the pail
-lyrics: she's a florist at the corner, I'm allergic to it all
-lyrics: but I keep on walking by her door, and I keep on in the haul
+bars: 8
+lyrics: Carol signed me your truck on the hood of her car
+lyrics: She said, "Get it gone and I don't care how far"
+lyrics: You stood six foot five and I'm five foot eight
+lyrics: My toes barely reach and I'm shifting it late
+lyrics: There's the print of your back in the cloth of the seat
+lyrics: And I work the old pedals with the tips of my feet
+
 [section chorus]
 bars: 8
-lyrics: Pollen count, pollen count, tell me what it is
-lyrics: ah, ah, ah, choo, I think I'm in love
-lyrics: pollen count, pollen count, higher than my pulse
-lyrics: ah, ah, ah, choo, and I can't stop
-[section verse2 < verse]
-lyrics: Red nose, watery eyes, a handkerchief in hand
-lyrics: I wave across the window, and she waves, and it's grand
-lyrics: she says, you ought to see a doctor, and I say, I'll be fine
-lyrics: She hands me out a daisy, and I sneeze, and she says, mine
-lyrics: Birch and oak and ragweed in a swirl above the street
-lyrics: The only thing that's bothering me is the way she's sweet
-[section solo]
-bars: 16
+lyrics: I won't move the seat, I won't move the seat
+lyrics: Grind every gear
+lyrics: Down Preston Street
+lyrics: I won't move the seat
+
+[section verse2]
+bars: 8
+lyrics: You wanted to fish by the falls before light
+lyrics: I told you I had someone over that night
+lyrics: You went by yourself where the water runs white
+lyrics: And this truck sat there waiting two days and a night
+lyrics: She was gone by July and I can't see her face
+lyrics: I can still see you shrug at the door of my place
+
 [section bridge]
 bars: 8
-lyrics: Doctor, doctor, give me something strong
-lyrics: I can't love a girl if I can't get along
-lyrics: With the thing that makes the meadow and the garden grow
-lyrics: but she's worth every sneeze, so just let me be
+lyrics: Last week a nice woman climbed in at my side
+lyrics: She said, "You look silly," she laughed till she cried
+lyrics: She reached for the lever to help me get near
+lyrics: And God, how I yelled, and she walked home from here
+
 [section outro]
-bars: 8
+bars: 4

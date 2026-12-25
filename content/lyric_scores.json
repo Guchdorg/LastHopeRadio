@@ -1897,21 +1897,25 @@
   ]
  },
  "s0106_bus_stop_on_bardstown_road": {
-  "total": 3.2,
+  "total": 4.05,
+  "best": "You stood at the window, my socks on your feet",
+  "worst": "I say that I'm happy, I say that it's grand",
+  "note": "The mile of river between them makes a vivid, aching story, though its full-sentence narration leans toward heartland country.",
+  "fix": "Thin the mother's report in verse 2 to fragments so the song keeps some cool distance.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.5,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "I've got a quarter and a tape",
-  "worst": "at the corner and the top",
-  "note": "Likeable local color and youthful anticipation, but we never learn the thing he wants to do and the chorus just names the stop.",
-  "fix": "Reveal the errand, for example whose door the tape is meant for."
+  "ratings": [
+   4.2,
+   3.9
+  ]
  },
  "s0107_paper_cut_summer": {
   "total": 4.2,
@@ -4558,21 +4562,25 @@
   ]
  },
  "s0267_same_birthday_different_sky": {
-  "total": 3.3,
+  "total": 3.9,
+  "best": "I scratched my ear with it and went for a drink",
+  "worst": "We won in October, a dime and a plan",
+  "note": "The half-raised hand turned into an ear scratch is a great moment in a hard strike story that sounds closer to a rust-belt ballad than new wave.",
+  "fix": "Make the shouted word and the chorus more clipped, so the crowd chant carries the hook.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 3,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 4
+   "title": 4.0,
+   "genre": 3.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.5,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "We were born eleven minutes apart in a rainy April town",
-  "worst": "Twins across the distance, we are two but we are one",
-  "note": "A catchy title chorus on a plain twin story that has almost none of new wave's irony or machinery.",
-  "fix": "Use the phone wire as the central image with a clipped hook, and drop 'we are two but we are one'."
+  "ratings": [
+   4.0,
+   3.8
+  ]
  },
  "s0268_borrowed_lullaby": {
   "total": 3.9,
@@ -5317,21 +5325,25 @@
   ]
  },
  "s0312_reverse_the_polarity_of_us": {
-  "total": 3.8,
+  "total": 3.5,
+  "best": "While you told the whole table / You can't find a man",
+  "worst": "(rewritten since)",
+  "note": "A clear class-and-secrecy affair with a good turn to the front walk, but its plain porch-light language is more country than post-punk.",
+  "fix": "Give it a darker image than the porch light and neighbors, something watching the alley.",
   "scores": {
-   "title": 5,
-   "genre": 4,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 3.5,
+   "genre": 3.0,
+   "era": 4.0,
+   "artist": 3.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 3.5,
+   "hook": 3.5
   },
-  "best": "I've got a soldering iron and a manual for two",
-  "worst": "Nobody ever tells you how to understand",
-  "note": "A catchy electrical conceit that fits new wave well, though the metaphors pile up and go soft when they turn sincere.",
-  "fix": "Keep the last lines of verse 2 inside the machine image instead of 'how to understand'."
+  "ratings": [
+   3.7,
+   3.3
+  ]
  },
  "s0313_dont_close_the_piano_yet": {
   "total": 3.5,
@@ -6839,21 +6851,25 @@
   ]
  },
  "s0402_pollen_count": {
-  "total": 4.0,
+  "total": 3.65,
+  "best": "And God, how I yelled, and she walked home from here",
+  "worst": "(rewritten since)",
+  "note": "The unmoved truck seat is a fine, concrete grief image, but this is a country song in subject and diction.",
+  "fix": "Make the chorus sparer and drop 'it's the least I can do', which explains what the seat already shows.",
   "scores": {
-   "title": 5,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 3.5,
+   "genre": 3.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.5,
+   "detail": 5.0,
+   "craft": 3.5,
+   "hook": 3.0
   },
-  "best": "yellow dust on the windshield, yellow dust on the cat",
-  "worst": "She hands me out a daisy, and I sneeze, and she says, mine",
-  "note": "Loving a florist while allergic is a witty conceit with a sneeze hook, though several lines stumble.",
-  "fix": "Repair the 'keep on in the haul' line and the unrhymed end of the bridge."
+  "ratings": [
+   3.7,
+   3.6
+  ]
  },
  "s0403_october_smoke": {
   "total": 3.5,
@@ -8359,21 +8375,25 @@
   "fix": "Cut the moralizing bridge and let Ray's line close it."
  },
  "s0491_take_a_number_forty_two": {
-  "total": 3.8,
+  "total": 4.0,
+  "best": "In a haircut that Bell had been doing for years",
+  "worst": "With a drawing of trees and a fountain. It's great",
+  "note": "Sharp satire with real teeth about gentrification, especially the barber's scissors and the singer losing his own flat, though the verses are wordy like a music-hall number.",
+  "fix": "Cut the verse lines shorter and clipped, and replace the filler rhyme 'It's great' with something seen in the drawing.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 4.0,
+   "genre": 3.5,
+   "era": 4.5,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "They're only on thirtysix, it's true",
-  "worst": "Is it ever gonna be late",
-  "note": "A nervy waiting-room bit with a clever counting hook, undone a little by filler rhymes.",
-  "fix": "Replace 'it's true' and 'it's not for you' with sharper deadpan lines."
+  "ratings": [
+   4.2,
+   3.8
+  ]
  },
  "s0492_spare_parts_heart": {
   "total": 3.75,
@@ -13090,21 +13110,25 @@
   ]
  },
  "s0778_backyard_satellite": {
-  "total": 3.7,
+  "total": 3.45,
+  "best": "You blew her a kiss, you could open up now",
+  "worst": "(rewritten since)",
+  "note": "The family table and the woman waiting in the cold car are vivid, but it is a domestic country-folk plea more than new wave.",
+  "fix": "Cut the list of complaints against her and let the empty chairs and the cold window do the arguing.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 5,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 3.5,
+   "genre": 3.0,
+   "era": 4.0,
+   "artist": 3.5,
+   "idea": 3.5,
+   "detail": 4.5,
+   "craft": 3.5,
+   "hook": 3.0
   },
-  "best": "Dad bought a dish the size of a pool",
-  "worst": "It sits in the yard like a giant tool",
-  "note": "A funny, exact mid-eighties picture of the big dish, played as warm family comedy with little new wave distance.",
-  "fix": "Give it a strange edge, such as the family no longer looking at one another, and cut 'sing the blues'."
+  "ratings": [
+   3.5,
+   3.4
+  ]
  },
  "s0779_fox_hunt_morning": {
   "total": 3.3,
@@ -14491,24 +14515,24 @@
   "fix": "Write the dancers as machines being switched on and off by the strobe."
  },
  "s0858_glow_of_the_late_show": {
-  "total": 3.7,
-  "best": "and holds it up: \"Nice socks.\" Mine are gray",
-  "worst": "That's what he said",
-  "note": "A nicely creepy television host who talks back while a marriage waits upstairs, let down by a flat chorus.",
-  "fix": "End the chorus on a sharper command or threat from the host instead of 'That's what he said'.",
+  "total": 3.75,
+  "best": "You haven't brought money for bread",
+  "worst": "(rewritten since)",
+  "note": "The bakery affair is tender and the bridge turns it neatly, but it reads as a warm folk-pop story more than post-punk, and the chorus is slight.",
+  "fix": "Put something colder or guiltier into the chorus, such as the man at home, so 'still warm' carries a threat of going cold.",
   "scores": {
-   "title": 3.0,
-   "genre": 4.0,
+   "title": 4.0,
+   "genre": 3.5,
    "era": 4.0,
    "artist": 3.5,
-   "idea": 4.5,
+   "idea": 4.0,
    "detail": 4.0,
    "craft": 4.0,
-   "hook": 3.0
+   "hook": 3.5
   },
   "ratings": [
-   3.8,
-   3.6
+   4.0,
+   3.5
   ]
  },
  "s0859_faithful_as_the_creek_is_long": {
@@ -15876,24 +15900,24 @@
   "fix": "Settle who sends the postcards and replace the flying city with a colder machine image."
  },
  "s0938_antenna_friend": {
-  "total": 3.45,
+  "total": 4.0,
+  "best": "Then you shut the door and you lean against that",
+  "worst": "I've rehung your screen and I've salted your walk",
+  "note": "Tense, well-paced guilt and desire with a chorus that flips convincingly, if plainer and more country in diction than new wave.",
+  "fix": "Swap some of the handyman domesticity in verse one for a darker, sparer image that suits the hushed post-punk sound.",
   "scores": {
    "title": 4.0,
-   "genre": 3.5,
+   "genre": 4.0,
    "era": 4.0,
    "artist": 4.0,
-   "idea": 3.0,
-   "detail": 3.0,
-   "craft": 3.5,
-   "hook": 3.0
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Strung up from the eaves",
-  "worst": "Feels like someone's come",
-  "note": "An earnest, clear longing for contact that is more warm than cool, with a soft second verse.",
-  "fix": "Sharpen verse 2 with what the voice actually says, preferably something strange.",
   "ratings": [
-   3.3,
-   3.6
+   4.0,
+   4.0
   ]
  },
  "s0939_sleep_little_mountain_child": {
@@ -18469,80 +18493,88 @@
   "fix": "Carry the bridge's idea into verse two by naming the missing voice and the part he sang."
  },
  "s1083_postcard_from_the_riviera": {
-  "total": 4.6,
-  "best": "My yacht is shaped just like a swan",
-  "worst": "I can't recall a single name",
-  "note": "The glamour collapses into a Brighton waiter with a pedalo, and the last chorus turns the joke into longing.",
-  "fix": "Tighten the final chorus so the two pleas to write land on the hook melody.",
+  "total": 4.2,
+  "best": "God help me, darling, I made him for you",
+  "worst": "You offered me money, I told you, \"Put it by\"",
+  "note": "A forger building the perfect husband for the woman he loves is a brilliant, elegant jealous conceit with a real final turn.",
+  "fix": "Tighten the chorus's last line, which is crowded, into a shorter phrase that can be crooned and remembered.",
   "scores": {
-   "title": 5.0,
-   "genre": 5.0,
+   "title": 4.5,
+   "genre": 4.0,
    "era": 4.0,
    "artist": 5.0,
-   "idea": 5.0,
+   "idea": 4.5,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 3.5
+  },
+  "ratings": [
+   4.0,
+   4.4
+  ]
+ },
+ "s1084_stranger_in_the_white_tuxedo": {
+  "total": 3.8,
+  "best": "I've never had sauce on my tie",
+  "worst": "(rewritten since)",
+  "note": "A sly, sensual decadence song with a clipped chorus, though the appetite joke never gets much at stake.",
+  "fix": "Raise a consequence in the bridge and replace the comic geese with something that shows him coming undone.",
+  "scores": {
+   "title": 4.0,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 3.5
+  },
+  "ratings": [
+   4.0,
+   3.6
+  ]
+ },
+ "s1085_sunset_on_the_sultans_terrace": {
+  "total": 4.25,
+  "best": "No proof on this earth that you ever had me",
+  "worst": "The porter's gone missing, the driver's at large",
+  "note": "Burning the files means burning the only proof of the love, a tight cold-war idea with an urgent chant.",
+  "fix": "Bring the title's outside view of the smoke into a verse so the sense of being watched rises.",
+  "scores": {
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 5.0,
+   "idea": 4.5,
    "detail": 5.0,
    "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
-   4.6,
-   4.6
-  ]
- },
- "s1084_stranger_in_the_white_tuxedo": {
-  "total": 3.3,
-  "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
-  },
-  "best": "Gone by morning light",
-  "worst": "I know it all",
-  "note": "The most Sapphire Embassy idea possible, with foggy casino intrigue and a solid title chant, though the stranger never does anything.",
-  "fix": "Have the stranger leave or take something in verse two so the mystery moves."
- },
- "s1085_sunset_on_the_sultans_terrace": {
-  "total": 2.95,
-  "scores": {
-   "title": 2.5,
-   "genre": 3.0,
-   "era": 3.5,
-   "artist": 4.0,
-   "idea": 3.0,
-   "detail": 3.0,
-   "craft": 2.5,
-   "hook": 2.5
-  },
-  "best": "Where the strangers go",
-  "worst": "Just a bit",
-  "note": "Lush postcard exotica with no situation; the sultan in the title never appears and the chorus drifts.",
-  "fix": "Put the sultan or a specific guest on the terrace and give the singer something at stake by dark.",
-  "ratings": [
-   2.7,
-   3.2
+   4.2,
+   4.3
   ]
  },
  "s1086_seven_passports": {
-  "total": 3.3,
+  "total": 4.1,
+  "best": "I've had a promotion. I got it for that",
+  "worst": "Some chemist of ours that we want to show off",
+  "note": "A cold, grim betrayal at a prisoner exchange with devastating plain lines, held back a little by a mild title and chorus.",
+  "fix": "Sharpen the chorus's last line, which is limp and wordy, into the guilty fact itself.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 3.5,
+   "genre": 4.0,
+   "era": 4.5,
+   "artist": 4.5,
+   "idea": 4.5,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "Seven passports, one heart",
-  "worst": "Fast moving dream",
-  "note": "A sharp title and a brisk jet-set chorus, weakened by a flat second verse.",
-  "fix": "Replace the 'very fast moving dream' lines with a suspicious detail about why one man carries seven passports."
+  "ratings": [
+   3.9,
+   4.3
+  ]
  },
  "s1087_jump_up_sunshine": {
   "total": 2.9,
@@ -25078,24 +25110,24 @@
   "fix": "Give Alma and Roscoe a small quarrel or mishap on the climb that the second verse resolves."
  },
  "s1470_gold_lame_heartbreak": {
-  "total": 3.4,
+  "total": 4.0,
+  "best": "And I paid the wrong man for the first time in days",
+  "worst": "When the last of him's gone, will you stay for the help?",
+  "note": "A croupier longing for a gambler who leaves when the money does is elegant, specific and poised, with a chorus that pays off at the end.",
+  "fix": "Expand the two-line bridge and make its question less punny so it turns the song more sharply.",
   "scores": {
    "title": 4.0,
-   "genre": 3.5,
+   "genre": 4.0,
    "era": 4.0,
-   "artist": 4.0,
-   "idea": 3.0,
-   "detail": 3.0,
-   "craft": 3.0,
+   "artist": 4.5,
+   "idea": 4.5,
+   "detail": 5.0,
+   "craft": 4.0,
    "hook": 3.0
   },
-  "best": "I wear the jacket she once loved",
-  "worst": "Gold lame heartbreak, through the years",
-  "note": "Suitably glamorous ruin, though familiar and without much irony or odd angle.",
-  "fix": "Let the dramatic narrator betray some absurd vanity and cut 'through the years'.",
   "ratings": [
-   3.5,
-   3.3
+   4.0,
+   4.0
   ]
  },
  "s1471_satellite_dish_garden": {
@@ -26451,21 +26483,25 @@
   "fix": "Rewrite the cowshaped banks couplet as a concrete exchange at the counter, such as him circling a Thursday where she can see it."
  },
  "s1552_stranger_on_the_ferry_deck": {
-  "total": 3.3,
+  "total": 4.05,
+  "best": "So I gave you a submarine under the floe",
+  "worst": "I saw it quite clearly and wanted to stay",
+  "note": "Very funny and sharply imagined spy satire with teeth, though the patter is so dense that the chorus is wit more than hook.",
+  "fix": "Make the chorus land on a shorter repeated phrase built on the invented navy, so the listener has something to chant.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 3,
-   "artist": 4,
-   "idea": 4,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.5,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "You drop a matchbook on the rail",
-  "worst": "I'll follow you with a different air",
-  "note": "Glamorous mystery with a good matchbook clue, but the chorus ends on a phrase that means nothing and the mood is more soft-focus than sharp.",
-  "fix": "Replace the last chorus line with a concrete image of following, such as a second ticket or the wrong shore."
+  "ratings": [
+   4.0,
+   4.1
+  ]
  },
  "s1553_photocopy_love_letter": {
   "total": 4.0,
@@ -27129,21 +27165,25 @@
   "fix": "Quote one line from a letter and reveal what happened to the two of them."
  },
  "s1593_champagne_satellite": {
-  "total": 3.1,
+  "total": 3.8,
+  "best": "The court that would hang him / Would hang his right hand",
+  "worst": "(rewritten since)",
+  "note": "A deposed strongman dancing for his debts is a good sour picture with a nice self-implicating bridge, but the joke in verse 2 falls flat.",
+  "fix": "Rewrite the 'Not from a yard' exchange so the aide's reply plainly lands, and avoid rhyming 'yard' with itself.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 2
+   "title": 3.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 3.5,
+   "detail": 4.0,
+   "craft": 3.5,
+   "hook": 3.5
   },
-  "best": "And I am dressed for orbit",
-  "worst": "Champagne satellite, so long, goodbye",
-  "note": "It has the glamour and the dressed-up pose right, but it is pleasant moonlit vagueness without irony or a person on the other end.",
-  "fix": "Name who is being toasted and why they are gone."
+  "ratings": [
+   4.1,
+   3.5
+  ]
  },
  "s1594_kitchen_appliance_love": {
   "total": 3.7,
@@ -28465,21 +28505,25 @@
   "fix": "Replace 'Keeps the summer dream' with something the spring house actually keeps, such as Granny's butter or the milk from turning."
  },
  "s1675_velvet_rope_weather": {
-  "total": 3.3,
+  "total": 4.05,
+  "best": "A man who learns Portuguese knows that he's trapped",
+  "worst": "It might be you're married, it might be you're bored",
+  "note": "A superb conceit of a lover who stays safe by not understanding, paid off by the English plea in the bridge.",
+  "fix": "Tighten the list in verse 2 so every guess is as specific as the phrase book and the neighbour.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 2
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.5,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "Puddles hold the city",
-  "worst": "Am just a man alone",
-  "note": "A stylish scene at the club door, but the chorus says little and the bridge deflates into a plain statement.",
-  "fix": "Put the doorman or the stranger behind the glass into the chorus in place of 'Hold me in the rain' and 'Waiting is my game'."
+  "ratings": [
+   4.2,
+   3.9
+  ]
  },
  "s1676_lobby_guppy": {
   "total": 3.95,

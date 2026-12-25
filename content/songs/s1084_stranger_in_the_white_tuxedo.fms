@@ -1,50 +1,65 @@
-# stranger in the white tuxedo: batch AF tribute acts
+# eat with your hands: 2026-12-25 rewrite, batch 4
 id: s1084_stranger_in_the_white_tuxedo
-title: Stranger in the White Tuxedo
+title: Eat With Your Hands
 artist: a222_sapphire_embassy
 year: 1984
 genre: new_wave
 mood: tense, wry
 energy: 4
 tod: night
-weather: fog
-season: fall
+weather: hot
+season: summer
 phase: any
-themes: night, love
+themes: love, night
 vocal: m
-bpm: 132
-style: mid-1980s British new wave, funky slap bass, glassy synth arpeggios, angular jangling guitar, dramatic male vocal, 1984
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:55
 source: library
+bpm: 108
+style: sultry 1984 British new romantic, minor key, rubbery fretless bass, lush dark synth strings, sampled finger cymbals, slow hard drum machine, purring low male croon, decadent
 seed: 7899
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:40
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: Casino lights
-lyrics: Foggy quay
-lyrics: A man in white
-lyrics: Looks my way
+lyrics: The consuls have gone to their cars
+lyrics: The waiters have loosened their ties
+lyrics: You send all the silver away
+lyrics: With one little lift of your eyes
+lyrics: There's quail going cold on the plate
+lyrics: There's wax running over the lace
+lyrics: You tear a ripe fig with your thumbs
+lyrics: And hold it an inch from my face
+
 [section chorus]
 bars: 8
-lyrics: Stranger in the white tuxedo
-lyrics: Who are you tonight
-lyrics: Stranger in the white tuxedo
-lyrics: Gone by morning light
-[section verse2 < verse]
-lyrics: Fog rolls in
-lyrics: Ship horns call
-lyrics: He's gone before
-lyrics: I know it all
+lyrics: Eat with your hands
+lyrics: No knife, no fork
+lyrics: Eat with your hands
+lyrics: Don't talk
+
+[section verse2]
+bars: 8
+lyrics: I've spent twenty years on parade
+lyrics: I know where the fish fork should lie
+lyrics: I've bowed to a queen and a shah
+lyrics: I've never had sauce on my tie
+lyrics: Now honey runs into my cuff
+lyrics: You chase it along with a smile
+lyrics: The porter looks in from the hall
+lyrics: And lingers a very long while
+
 [section solo]
-bars: 40
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: Gold cigarette
-lyrics: Silver case
-lyrics: A secret smile
-lyrics: On his face
+lyrics: They're taking my post and my pension
+lyrics: They've heard from the man at the door
+lyrics: I stand there with fig on my collar
+lyrics: And all I can think of is more
+
 [section outro]
-bars: 4
+bars: 8

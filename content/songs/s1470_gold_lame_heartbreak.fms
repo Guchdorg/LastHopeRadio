@@ -1,48 +1,67 @@
-# gold lame heartbreak: batch B09
+# lose it slowly: 2026-12-25 rewrite, batch 4
 id: s1470_gold_lame_heartbreak
-title: Gold Lame Heartbreak
+title: Lose It Slowly
 artist: a222_sapphire_embassy
 year: 1985
 genre: new_wave
-mood: melancholy, wry
-energy: 3
+mood: melancholy, tense
+energy: 2
 tod: night
 weather: any
-season: winter
+season: any
 phase: any
-themes: love, night, loss
+themes: love, work, night
 vocal: m
 source: library
-bpm: 116
-style: 1980s glamorous British new romantic, slap bass, shimmering synths, dramatic male vocal, stylish drums
+bpm: 84
+style: smoky 1985 new romantic, minor key, fretless bass, soft cold synths, slow drum machine, late saxophone, intimate low male croon, casino after hours, decadent longing
 seed: 40340
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:02
+form: intro verse chorus verse2 chorus bridge chorus2 outro
+# est 2:51
 
 [section intro]
 bars: 8
+
 [section verse]
 bars: 8
-lyrics: Mirrored ballroom, empty chairs
-lyrics: Champagne gone flat in the glass
-lyrics: I wear the jacket she once loved
-lyrics: Waiting for the moment to pass
+lyrics: Table three, after one, and the curtains are drawn
+lyrics: You sit like a widow who's glad that he's gone
+lyrics: You push all his money on seventeen black
+lyrics: You don't even look when I'm raking it back
+lyrics: He's upstairs asleep, or he's upstairs with her
+lyrics: You never say which as you slip off your fur
+lyrics: He bought you with diamonds, then tired of the stones
+lyrics: So you're spending him down to the buttons and bones
+
 [section chorus]
 bars: 8
-lyrics: Gold lame heartbreak, shine on me
-lyrics: Gold lame heartbreak, set me free
-lyrics: Glitter on the floor like tears
-lyrics: Gold lame heartbreak, through the years
-[section verse2 < verse]
-lyrics: Chandelier flickers once and dies
-lyrics: Violins pack up and go
-lyrics: I dance alone on a polished floor
-lyrics: A king of nothing I know
-[section solo]
-bars: 24
+lyrics: Lose it slowly, madame, make it last
+lyrics: I'm off at four and the night goes fast
+lyrics: Lose it slowly, don't ever rush
+lyrics: I won't see you again when you've lost enough
+
+[section verse2]
+bars: 8
+lyrics: I'm paid to be wooden, I'm paid to be blind
+lyrics: To the chip where you scratched with a pin, "Are you kind?"
+lyrics: I've a room up in Kemptown where gulls never sleep
+lyrics: And a bed that I couldn't afford you to keep
+lyrics: Last Sunday you won and you looked so upset
+lyrics: You doubled and doubled to lose the whole bet
+lyrics: Then you touched my wrist where it rests on the baize
+lyrics: And I paid the wrong man for the first time in days
+
 [section bridge]
 bars: 8
-lyrics: Turn the lights back up for morning
-lyrics: Let the pretty ruin show
-[section outro]
+lyrics: When the last of him's gone, will you stay for the help?
+lyrics: Or find a new husband to spend on yourself?
+
+[section chorus2]
 bars: 8
+lyrics: Lose it slowly, madame, leave me some
+lyrics: Leave me a Friday, leave me one
+lyrics: Lose it slowly, your ring's still on
+lyrics: There's no one to lose to when it's gone
+
+[section outro]
+bars: 4

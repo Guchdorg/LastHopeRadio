@@ -311,8 +311,9 @@ I've made a tape loop once or twice. It never ended well for the tape.
 
 @intro_s0106_w1_01
 #: category=intro for_song=s0106_bus_stop_on_bardstown_road
-Angular Sunday sings about a bus stop on Bardstown Road.
-I waited at one like it for forty minutes once. Worth it.
+The Indiana Side, by Angular Sunday.
+Four minutes by car. He still can't get across.
+Some bridges are longer than the sign says.
 
 @intro_s0107_w1_01
 #: category=intro for_song=s0107_paper_cut_summer
@@ -809,8 +810,9 @@ Static just left the room, so I know it's a high one. Weddings are good news.
 
 @intro_s0267_w1_01
 #: category=intro for_song=s0267_same_birthday_different_sky
-Angular Sunday sings Same Birthday, Different Sky.
-If you're out there under another sky tonight, here's a candle.
+This one's Danny Went In, by Angular Sunday.
+Seventeen weeks at the distillery gate.
+Then one of them walks through it.
 
 @intro_s0269_w1_01
 #: category=intro for_song=s0269_uncle_teddy_at_the_piano tod=evening

@@ -564,8 +564,9 @@ I can't imagine what he's going through.
 
 @intro_s0106_02
 #: category=intro for_song=s0106_bus_stop_on_bardstown_road
-Number seventeen is late, a boy sells flowers, the street smells like coffee. Angular Sunday, eighty-seven.
-Bus Stop on Bardstown Road. I snuck into their shows, you know.
+Angular Sunday, eighty-seven, The Indiana Side.
+She moved one river away.
+I snuck into their shows, and this one hushed the room.
 
 @intro_s0107_02
 #: category=intro for_song=s0107_paper_cut_summer
@@ -1389,8 +1390,9 @@ Nobody's paid me two hundred dollars.
 
 @intro_s0267_02
 #: category=intro for_song=s0267_same_birthday_different_sky
-Born eleven minutes apart on a rainy April. Angular Sunday, eighty-seven.
-Same Birthday, Different Sky. Blow one out for somebody far away.
+Angular Sunday, with Danny Went In.
+A strike, a picket line, and an old friend.
+Be careful what you holler at people.
 
 @intro_s0268_02
 #: category=intro for_song=s0268_borrowed_lullaby tod=night
@@ -1620,8 +1622,9 @@ I wanted to be honest before the chorus.
 
 @intro_s0312_02
 #: category=intro for_song=s0312_reverse_the_polarity_of_us
-We used to be positive, then negative, and now there's no live wire. Angular Sunday, eighty-seven.
-Reverse the Polarity of Us. Soldering iron's in the drawer.
+Use the Front Door, from Angular Sunday.
+He's fine coming over late.
+He'd just like to be let in where people can see.
 
 @intro_s0313_02
 #: category=intro for_song=s0313_dont_close_the_piano_yet

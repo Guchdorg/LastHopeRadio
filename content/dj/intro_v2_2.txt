@@ -355,9 +355,9 @@ I've been folding can labels. It isn't the same.
 
 @intro_s0402_02
 #: category=intro for_song=s0402_pollen_count
-Yellow dust on the windshield and yellow dust on the cat.
-Angular Sunday, nineteen eighty-six, Pollen Count.
-I used to sneak into their shows. Sneezing was optional.
+Angular Sunday, nineteen eighty-six.
+The seat's set for a much taller man.
+This is I Won't Move the Seat.
 
 @intro_s0403_02
 #: category=intro for_song=s0403_october_smoke
@@ -889,9 +889,9 @@ Rocky Branch Express, nineteen eighty-nine, Pass the Hat Down Main Street.
 
 @intro_s0491_02
 #: category=intro for_song=s0491_take_a_number_forty_two
-Plastic chairs in rows, a pen on a chain, and forms in triplicate.
-Angular Sunday, nineteen eighty-six, Take a Number, Forty-Two.
-I snuck into their shows. I never had a number.
+They're Making It Nice, by Angular Sunday.
+New old bricks, and a mayor with a great haircut.
+Ask him who cut it.
 
 @intro_s0492_02
 #: category=intro for_song=s0492_spare_parts_heart

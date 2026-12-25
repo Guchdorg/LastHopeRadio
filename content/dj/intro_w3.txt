@@ -994,10 +994,9 @@ I'd do what she says.
 
 @intro_s0778_01
 #: category=intro for_song=s0778_backyard_satellite
-Angular Sunday, with Backyard Satellite.
-A backyard satellite dish.
-I wonder what it picks up.
-I'd settle for a clear channel.
+Angular Sunday, with Set Her a Place.
+Sunday dinner, and somebody waiting in the car.
+Let the lady in. It's cold out there.
 
 @intro_s0779_01
 #: category=intro for_song=s0779_fox_hunt_morning tod=morning

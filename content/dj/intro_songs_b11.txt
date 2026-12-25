@@ -200,9 +200,9 @@ I love a man who plans his romance around seed corn.
 
 @intro_s1552_01
 #: category=intro for_song=s1552_stranger_on_the_ferry_deck
-Sapphire Embassy, with Stranger on the Ferry Deck.
-There's fog, there's a phone number on a matchbook, and there's drama.
-I've never been that mysterious in my life.
+Sapphire Embassy, with A Fleet for Nadia.
+He's a clerk. She thinks he knows secrets.
+So he makes some up, and navies start moving.
 
 @intro_s1553_01
 #: category=intro for_song=s1553_photocopy_love_letter

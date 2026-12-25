@@ -1,51 +1,65 @@
-# bus stop on bardstown road: batch C song
+# the indiana side: 2026-12-25 rewrite, batch 4
 id: s0106_bus_stop_on_bardstown_road
-title: Bus Stop on Bardstown Road
+title: The Indiana Side
 artist: a130_angular_sunday
 year: 1987
 genre: new_wave
-mood: upbeat, hopeful
-energy: 4
-tod: day, evening
+mood: melancholy, tender
+energy: 3
+tod: evening
 weather: any
 season: any
 phase: any
-themes: small_town, friends, memory
+themes: loss, love, river
 vocal: group
 source: library
-bpm: 138
-style: jangly new wave, bright ringing guitar, bubbling synthesizer, danceable drums, earnest male vocal, 1987 Louisville college-radio sound
+bpm: 112
+style: moody 1987 Louisville post-punk, minor key, chiming guitar, high melodic bass, driving danceable drums, cold organ, yearning male lead vocal with group harmonies
 seed: 10601
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
-# est 2:46
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:08
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 8
-lyrics: The number seventeen is late
-lyrics: the sky is turning blue
-lyrics: I've got a quarter and a tape
-lyrics: and a thing I want to do
+bars: 16
+lyrics: You took the good lamp and you took the green chair
+lyrics: You signed for a place on the second floor there
+lyrics: One mile of water, a bridge made of steel
+lyrics: Four minutes by car if you're slow at the wheel
+lyrics: I get off at seven, I sit on the wharf
+lyrics: I smoke and I look and I look to the north
+lyrics: I know which is yours, I have counted the floors
+lyrics: I know when it's dark that he's locking the doors
+
 [section chorus]
 bars: 8
-lyrics: Bus stop on Bardstown Road
-lyrics: there's a song in my head
-lyrics: bus stop on Bardstown Road
-lyrics: I've got somewhere to be instead
+lyrics: On the Indiana side, the Indiana side
+lyrics: The river isn't much, it isn't very wide
+lyrics: I could be there before my cigarette died
+lyrics: And I can't get across to the Indiana side
+
 [section verse2]
-bars: 8
-lyrics: A girl in yellow boots walks by
-lyrics: a boy is selling flowers
-lyrics: the whole street smells of coffee
-lyrics: and we're waiting here for hours
+bars: 16
+lyrics: Your mother still calls me, God knows what it's for
+lyrics: She tells me you're working, you're not any more
+lyrics: She says that he's steady, she says that he's tall
+lyrics: She says that he's painting a crib in the hall
+lyrics: I say that I'm happy, I say that it's grand
+lyrics: And I hang up the phone with a glass in my hand
+lyrics: I told you that children could wait for a while
+lyrics: You waited six years with that very same smile
+
 [section solo]
-bars: 20
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: Everybody gets on eventually
-lyrics: everybody finds their stop
-lyrics: but this is my best moment
-lyrics: at the corner and the top
+lyrics: Last night I drove over and parked on your street
+lyrics: You stood at the window, my socks on your feet
+lyrics: You held your new belly, your hand on your side
+lyrics: Straight back at Kentucky, and I think you cried
+
 [section outro]
-bars: 12
+bars: 8

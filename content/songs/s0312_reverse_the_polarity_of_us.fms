@@ -1,47 +1,84 @@
-# reverse the polarity of us: est 3:00
+# use the front door: 2026-12-25 rewrite, batch 4
 id: s0312_reverse_the_polarity_of_us
-title: Reverse the Polarity of Us
+title: Use the Front Door
 artist: a130_angular_sunday
 year: 1987
 genre: new_wave
-mood: melancholy, wry
-energy: 3
+mood: tense, defiant
+energy: 4
 tod: night
 weather: any
-season: any
+season: summer
 phase: any
-themes: love, loss
+themes: love, work, night
 vocal: group
 source: library
-bpm: 128
-style: jangly new wave, bright guitar, bubbling synth, danceable drums, earnest male vocal, late 1980s new wave, cold arpeggiated synthesizers, crisp drum machine, melodic bass, deadpan male vocal, brittle and danceable
+bpm: 130
+style: nervy 1987 post-punk, minor key, fast melodic bass, chiming minor guitar, tight danceable drums, dark synth pad, urgent yearning male vocal, group chorus
 seed: 11655
-form: intro verse chorus verse2 chorus solo bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus2 outro
+# est 3:26
 
-[section verse]
-bars: 8
-lyrics: We used to be positive, then we were negative
-lyrics: Now we're a circuit with no live wire
-lyrics: I tried to be the current, you tried to be the ground
-lyrics: We tripped the breaker, and the lights went out
-[section chorus]
-bars: 8
-lyrics: Reverse the polarity of us
-lyrics: Flip the switch without a fuss
-lyrics: Reverse the polarity, make it right
-lyrics: Let the current run through tonight
-[section verse2 < verse]
-lyrics: The meter's running down and the fuse is going blue
-lyrics: I've got a soldering iron and a manual for two
-lyrics: But there's no repair for what we broke by hand
-lyrics: Nobody ever tells you how to understand
-[section bridge]
-bars: 8
-lyrics: Ohm, ohm, I can't take the strain
-lyrics: Let's blow the fuse and start again
 [section intro]
 bars: 8
+
+[section verse]
+bars: 16
+lyrics: I fixed your slate roof
+lyrics: In the first week of June
+lyrics: You brought me iced tea
+lyrics: In the late afternoon
+lyrics: Now it's half past eleven
+lyrics: Three nights out of four
+lyrics: And I come up the alley
+lyrics: To the little back door
+
+[section chorus]
+bars: 16
+lyrics: Let me use the front door
+lyrics: Not the alley, the bins
+lyrics: With the cat on the drainpipe
+lyrics: To watch me slink in
+lyrics: I've scrubbed both my hands
+lyrics: What are you hiding me for
+lyrics: Just once, just once
+lyrics: Let me use the front door
+
+[section verse2]
+bars: 16
+lyrics: You had people to dinner
+lyrics: A judge and his wife
+lyrics: You were carving the roast
+lyrics: With a very long knife
+lyrics: I was out by the roses
+lyrics: With my boots in my hand
+lyrics: While you told the whole table
+lyrics: You can't find a man
+
 [section solo]
-bars: 32
+bars: 8
+
+[section bridge]
+bars: 8
+lyrics: You say they'd be vicious
+lyrics: You say they'd be cruel
+lyrics: You say, "Keep it ours, hon"
+lyrics: You say, "Don't be a fool"
+lyrics: But it's not me they'd laugh at
+lyrics: We both know the score
+lyrics: It's you with the roofer
+lyrics: That you couldn't stand for
+
+[section chorus2]
+bars: 16
+lyrics: I'm not using the back door
+lyrics: I'm out on the walk
+lyrics: I've rung the bell two times
+lyrics: Let them look, let them talk
+lyrics: I've got on a clean shirt
+lyrics: I won't ask any more
+lyrics: It's tonight or it's never
+lyrics: Come and open the front door
+
 [section outro]
 bars: 8

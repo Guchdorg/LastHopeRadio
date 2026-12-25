@@ -1,76 +1,72 @@
-# postcard from the riviera: batch AF tribute acts
+# make him handsome: 2026-12-25 rewrite, batch 4
 id: s1083_postcard_from_the_riviera
-title: Postcard from the Riviera
+title: Make Him Handsome
 artist: a222_sapphire_embassy
 year: 1982
 genre: new_wave
-mood: wry, melancholy
+mood: tense, wry
 energy: 4
-tod: evening
-weather: clear
-season: summer
+tod: night
+weather: any
+season: any
 phase: any
-themes: work, love
+themes: love, work
 vocal: m
-bpm: 126
-style: early 1980s glamorous British new romantic, slap bass, shimmering synths, angular guitar, dramatic baritone male vocal, 1982
-form: intro verse chorus verse2 chorus solo bridge chorus chorus2 outro
-# est 2:40
 source: library
+bpm: 112
+style: dark 1982 British new romantic, minor key, stalking fretless bass, cold synth strings, dry drum machine, angular guitar, dramatic low male croon, jealous and elegant
 seed: 7892
+form: intro verse chorus verse2 chorus solo bridge chorus2 outro
+# est 3:08
 
 [section intro]
-bars: 4
+bars: 8
 
 [section verse]
-bars: 8
-lyrics: White tables, silver spoons
-lyrics: A little band, a paper moon
-lyrics: Champagne sweating by the sea
-lyrics: A lady's fan, a bow from me
-lyrics: A tan as deep as violin wood
-lyrics: I look, I'm told, extremely good
-lyrics: I kiss a hand, I light a flame
-lyrics: I can't recall a single name
+bars: 16
+lyrics: You knocked at the shop when the shutters were down
+lyrics: You'd not said a word for a year in this town
+lyrics: You laid out two photographs under the light
+lyrics: And said, "We need papers by Saturday night"
+lyrics: The first one was you with your hair dyed red
+lyrics: The second, a man. "He's my husband," you said
+lyrics: You offered me money, I told you, "Put it by"
+lyrics: You took off one glove and you didn't say why
 
 [section chorus]
 bars: 8
-lyrics: Postcard from the Riviera
-lyrics: I'm having a marvellous time
-lyrics: Postcard from the Riviera
-lyrics: You hardly cross my mind
+lyrics: Make him handsome, make him thirty-four
+lyrics: Born on an island that's not there anymore
+lyrics: Make him gentle, make him good to you
+lyrics: I've made better men than the men that you knew
 
 [section verse2]
-bars: 8
-lyrics: I met a countess, poured her wine
-lyrics: She spoke of diamonds, I said "Divine"
-lyrics: She snapped her fingers: "Boy! The bill!"
-lyrics: I brought it charmingly. I always will
-lyrics: My yacht is shaped just like a swan
-lyrics: It's fifty pence, you pedal on
-lyrics: We close at six. The sky goes pink
-lyrics: I leave her glass beside the sink
+bars: 16
+lyrics: I gave him a father who sailed with the fleet
+lyrics: A mother who played the piano on Sloane Street
+lyrics: A scar on the thumb and a talent for chess
+lyrics: Three stamps out of Cairo, a proper address
+lyrics: I wrote you his surname in copperplate blue
+lyrics: The thing that I never got round to with you
+lyrics: I worked until morning, I blew the page dry
+lyrics: A man with no faults and a very good tie
 
 [section solo]
-bars: 16
+bars: 8
 
 [section bridge]
 bars: 8
-lyrics: The Riviera, Marine Parade
-lyrics: Cream teas, hot pies and lemonade
-lyrics: The rain comes sideways off the pier
-lyrics: I've got an apron. Wish you were here
+lyrics: I could ruin him with one little flaw in the seal
+lyrics: They'd take him at Calais, you'd know how I feel
+lyrics: I had the fine needle an inch from his head
+lyrics: Then I thought of you waiting and straightened instead
 
 [section chorus2]
-bars: 12
-lyrics: Postcard from the Riviera
-lyrics: on the back of a bill
-lyrics: Postcard from the Riviera
-lyrics: I've got your address still
-lyrics: I'm having a marvellous time
-lyrics: I'm having a marvellous time
-lyrics: Please write
-lyrics: Please write
+bars: 8
+lyrics: Made him handsome, made him thirty-four
+lyrics: Born on an island that's not there anymore
+lyrics: Made him gentle, made him good to you
+lyrics: God help me, darling, I made him for you
 
 [section outro]
-bars: 4
+bars: 8

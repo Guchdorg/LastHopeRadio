@@ -1,44 +1,69 @@
-# antenna friend: batch Z
+# tell me to go home: 2026-12-25 rewrite, batch 4
 id: s0938_antenna_friend
-title: Antenna Friend
+title: Tell Me to Go Home
 artist: a130_angular_sunday
 year: 1986
 genre: new_wave
-mood: tender, wry
+mood: tense, melancholy
 energy: 3
 tod: night
 weather: any
-season: any
+season: winter
 phase: any
-themes: night, friends
+themes: love, friends, night
 vocal: group
-bpm: 118
-style: jangly new wave, bright guitar, bubbling synth, danceable drums, earnest male vocal, moody mid 80s new wave, chorused guitar, synthesizer, tight drums, deadpan male vocal
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:07
 source: library
+bpm: 76
+style: slow smouldering 1986 post-punk, minor key, deep melodic bass, sparse chiming guitar, brushed drum machine, dark synth, hushed yearning male vocal, close and guilty
 seed: 82362
+form: intro verse chorus verse2 chorus bridge chorus2 outro
+# est 2:44
 
 [section intro]
 bars: 4
+
 [section verse]
 bars: 8
-lyrics: I made an antenna out of wire
-lyrics: Strung up from the eaves
-lyrics: Somewhere there's a person
-lyrics: Who can hear what I believe
+lyrics: Ray's hauling to Tulsa, he's gone till the third
+lyrics: He asked me to look in, I gave him my word
+lyrics: I've rehung your screen and I've salted your walk
+lyrics: There's nothing left broken, we sit and we talk
+lyrics: You're barefoot, you're wearing his old flannel shirt
+lyrics: You ask if I'm happy, you ask if it hurts
+
 [section chorus]
 bars: 8
-lyrics: Antenna friend, are you out there
-lyrics: Antenna friend, I'm here
-lyrics: Send me a song or a sentence
-lyrics: Just something I can hear
-[section verse2 < verse]
-lyrics: I turn the dial a little
-lyrics: Past the static and the hum
-lyrics: And the voice that comes in clearly
-lyrics: Feels like someone's come
-[section solo]
-bars: 44
+lyrics: Tell me to go home
+lyrics: One of us has to, it's not gonna be me
+lyrics: Tell me to go home
+lyrics: Get up off that sofa and find me my key
+lyrics: Don't look at the clock and then look at me so
+lyrics: Tell me to go home
+lyrics: I won't if you don't say go
+
+[section verse2]
+bars: 8
+lyrics: I stood up beside him the day you were wed
+lyrics: I carried the ring and I meant what I said
+lyrics: He pulled me from under a car off its jack
+lyrics: He trusts me so much that he never looks back
+lyrics: Your foot's in my lap and it's been there a while
+lyrics: You know what you're doing, I know by the smile
+
+[section bridge]
+bars: 4
+lyrics: "Go home," you say, steady. I reach for my hat
+lyrics: Then you shut the door and you lean against that
+
+[section chorus2]
+bars: 8
+lyrics: Too late to go home
+lyrics: His truck is in Tulsa, your hand's on my sleeve
+lyrics: Too late to go home
+lyrics: We both know I'm able, we both know I won't leave
+lyrics: God help us on Friday, God help us, but oh
+lyrics: Too late to go home
+lyrics: And you never did mean go
+
 [section outro]
 bars: 4
