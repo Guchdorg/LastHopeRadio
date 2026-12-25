@@ -1,63 +1,60 @@
-# no last names: 2026-12-25 rewrite
+# i still dance like you: 2026-12 mainstream rewrite, batch 5
 id: s1331_busy_signal_boy
-title: No Last Names
+title: I Still Dance Like You
 artist: a181_moxie_rae
 year: 1990
 genre: pop80s
 mood: melancholy, tender
-energy: 2
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night, road
+themes: loss, love, memory
 vocal: f
 source: library
-bpm: 88
-style: smoky 1990 slow jam, minor key, lazy swung drum machine, round synth bass, soft electric piano, late saxophone, husky intimate adult female vocal
+bpm: 112
+key: E major
+style: Early 1990s street-smart pop dance hit single built on hard, hip beats and bright synth hooks. A crisp drum machine in a bouncing, danceable groove, with clean, clipped rhythm guitar, bright horn stabs, warm electric piano and a bold lead-synth hook. A sassy, rhythmic woman snaps the verses and sings the hooks. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 72166
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:44
+form: intro verse pre chorus verse2 pre chorus bridge chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: You said you're only here till eight
-lyrics: You drive to Denver, hauling freight
-lyrics: I said that's fine, that works for me
-lyrics: I like a man who has to leave
-lyrics: We laid the rules out in the booth
-lyrics: No promises, but tell the truth
-lyrics: You said you'd been divorced for two
-lyrics: I said I've walked through worse than you
+lyrics: You taught me where to put my feet
+lyrics: You taught me how to turn
+lyrics: I never thought I'd keep it
+lyrics: The one thing that I learned
+
+[section pre]
+bars: 4
+lyrics: Left, and slow
+lyrics: Left, and slow
+
 [section chorus]
-bars: 8
-lyrics: No last names
-lyrics: Tell me the rest
-lyrics: What keeps you up, who you loved best
-lyrics: No last names
-lyrics: Take off your watch
-lyrics: The clock on the wall is the only one we've got
+bars: 12
+lyrics: I still dance like you
+lyrics: Even when I try
+lyrics: Not to dance like you
+lyrics: With some other guy
+lyrics: I still dance like you
+
 [section verse2]
 bars: 8
-lyrics: Your hands were rough, your voice was low
-lyrics: You asked me where I'd like to go
-lyrics: I said the motor lodge, not far
-lyrics: We left the jukebox and the bar
-lyrics: You cried a little in the dark
-lyrics: And showed me where you got that mark
-lyrics: I told you things I've never said
-lyrics: Our jackets sliding off the bed
-[section solo]
-bars: 4
+lyrics: He asked me where I got that dip
+lyrics: He asked me who, he asked me when
+lyrics: I told him it was nothing
+lyrics: And then I did it once again
+
 [section bridge]
 bars: 8
-lyrics: At seven, you were half awake
-lyrics: You said, "My name is," my mistake
-lyrics: I kissed you quiet on the mouth
-lyrics: And took the highway heading south
-lyrics: Not that I didn't want to know
-lyrics: I did. That's why I had to go.
+lyrics: Turn me
+lyrics: No one turns me
+lyrics: Turn me
+lyrics: Like you turned me then
+
 [section outro]
-bars: 4
+bars: 8

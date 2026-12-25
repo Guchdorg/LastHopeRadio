@@ -1,56 +1,55 @@
-# i sold the ring: 2026-12-25 rewrite
+# one seat flies empty: 2026-12 mainstream rewrite, batch 5
 id: s1291_sunburn_in_march
-title: I Sold the Ring
+title: One Seat Flies Empty
 artist: a182_pleasure_cruise
 year: 1988
 genre: pop80s
-mood: upbeat, defiant
-energy: 5
+mood: upbeat, tender
+energy: 4
 tod: day, evening, night
 weather: any
 season: any
 phase: any
-themes: freedom, love, humor
+themes: love, hope
 vocal: group
 source: library
-bpm: 120
-style: joyous 1988 latin dance pop, major key, blazing congas, bright horns, piano montuno, slapping synth bass, exultant male lead, shouting group chorus
+bpm: 109
+key: C major
+style: Late 1980s latin-tinged pop hit single built on congas, timbales and shimmering keyboards. A crisp drum machine in a straight, driving beat, with clean, clipped rhythm guitar, warm electric piano and soft, atmospheric synth pads. A breezy mixed group sings in warm, easy unison. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 70825
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:40
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
 bars: 8
-lyrics: She mailed it back in a padded brown sack
-lyrics: No note, not a word, not a "Don't you come back"
-lyrics: Three months of wages, two years on the plan
-lyrics: I walked down to Flagler and found me a man
-lyrics: He squinted and weighed it, he offered me half
-lyrics: I took it so fast that the fellow had to laugh
-lyrics: I said, "Brother, this morning I wanted to die
-lyrics: Tonight I want trumpets and rum and a tie"
+lyrics: Your bag is yawning by the door
+lyrics: Your flight's at half past four
+lyrics: You're painting both your little toes
+lyrics: What are you waiting for
+
 [section chorus]
-bars: 8
-lyrics: I sold the ring, I sold the ring
-lyrics: Strike up the congas and let the man sing
-lyrics: The drinks are on her, I sold the ring
+bars: 12
+lyrics: One seat flies empty
+lyrics: (let it, let it)
+lyrics: Let them call your name
+lyrics: One seat flies empty
+lyrics: And I'll take the blame
+
 [section verse2]
 bars: 8
-lyrics: A widow from Tampa is showing me how
-lyrics: I couldn't cha-cha, but look at me now
-lyrics: The diamond's a round for the whole of the bar
-lyrics: The setting's a ride in a long yellow car
-lyrics: The gold's on the table in oysters and steak
-lyrics: She never gave me such a beautiful break
-[section solo]
-bars: 16
+lyrics: The mangoes aren't done
+lyrics: You haven't had your fill
+lyrics: You never learned to swim
+lyrics: I doubt you ever will
+
 [section bridge]
 bars: 8
-lyrics: Somebody tells me she's out at the door
-lyrics: She heard there's a party, she's asking what for
-lyrics: Send her a drink with a paper umbrella
-lyrics: Say it's on the house of a very lucky fella
+lyrics: Seven more mornings
+lyrics: Seven more nights
+lyrics: Then we can argue
+lyrics: About seven more
+
 [section outro]
 bars: 8

@@ -1,57 +1,61 @@
-# barefoot by midnight: 2026-12-25 rewrite
+# somebody go first: 2026-12 mainstream rewrite, batch 5
 id: s0092_sparklers
-title: Barefoot by Midnight
+title: Somebody Go First
 artist: a071_rocket_summer_club
 year: 1985
 genre: pop80s
-mood: upbeat
-energy: 5
+mood: tense, hopeful
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, freedom, friends
+themes: friends, hope, humor
 vocal: group
 source: library
-bpm: 130
-style: peak-hour 1985 dance-floor synth-pop, four on the floor drum machine, galloping synth bass, big keyboard riff, handclaps, male lead shouting with sweaty adult group chant
+bpm: 122
+key: F# minor
+style: Mid 1980s high-energy dance-floor synth-pop hit single built on galloping synth bass and huge stacked keyboards. Hard programmed drums up front in a straight, driving beat, with clean, clipped rhythm guitar and soft, atmospheric synth pads. A powerful man sings lead while the whole group shouts the hook. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 9201
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:27
+form: intro verse pre chorus verse2 pre chorus bridge chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Came in buttoned, came in pressed
-lyrics: Came in wearing Sunday best
-lyrics: Now the tie is round my head
-lyrics: Joanie's lipstick's mostly fled
-lyrics: Feel it thumping through the boards
-lyrics: Feel it climbing up the cords
-[section chorus]
-bars: 16
-lyrics: Barefoot by midnight!
-lyrics: Kick them in the pile!
-lyrics: Barefoot by midnight!
-lyrics: Stay down here a while
-lyrics: Joanie, Joanie, don't you go
-lyrics: Barefoot, barefoot by midnight!
-[section verse2]
-bars: 16
-lyrics: Joanie from accounts kicked free
-lyrics: Rolled her stockings on my knee
-lyrics: Said, "I'm leaving here at two
-lyrics: Unless somebody asks me to"
-lyrics: Now it's five to, and I'm slow
-lyrics: Ten bare toes and a yard to go
-[section solo]
 bars: 8
+lyrics: A thousand suits against the wall
+lyrics: All dying to dance, afraid to fall
+lyrics: There's one in green I'd like to ask
+lyrics: I'm hiding bravely in my glass
+
+[section pre]
+bars: 4
+lyrics: After you
+lyrics: No, after you
+
+[section chorus]
+bars: 12
+lyrics: Somebody go first
+lyrics: (go first)
+lyrics: Ask her to dance
+lyrics: Somebody go first
+lyrics: We'll all pile in
+lyrics: Somebody go first
+
+[section verse2]
+bars: 8
+lyrics: The band has played the same song twice
+lyrics: We're all so careful, all so nice
+lyrics: One little step is all it takes
+lyrics: We're thirty-five, for heaven's sakes
+
 [section bridge]
 bars: 8
-lyrics: Clap your hands! Now stamp the ground!
-lyrics: Turn your neighbor round and round!
-lyrics: Whose is this? And whose is that?
-lyrics: I've got one shoe and a stranger's hat
+lyrics: Is it you
+lyrics: (is it you)
+lyrics: Is it me
+lyrics: Oh, all right, it's me
+
 [section outro]
 bars: 8

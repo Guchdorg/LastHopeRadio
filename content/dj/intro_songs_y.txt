@@ -121,9 +121,8 @@ Check your calendar. Then check him.
 
 @intro_s0884_01
 #: category=intro for_song=s0884_scarecrow_disco
-Rocket Summer Club, Wednesday Is Our Friday.
-This one's for everybody who works nights.
-Go on. It's late for you.
+A platform, a clock, and Rocket Summer Club.
+Beat the Whistle.
 
 @intro_s0885_01
 #: category=intro for_song=s0885_hayride_slow_dance

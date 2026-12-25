@@ -1,57 +1,58 @@
-# wednesday is our friday: 2026-12-25 rewrite
+# beat the whistle: 2026-12 mainstream rewrite, batch 5
 id: s0884_scarecrow_disco
-title: Wednesday Is Our Friday
+title: Beat the Whistle
 artist: a071_rocket_summer_club
 year: 1985
 genre: pop80s
-mood: upbeat, wry
-energy: 5
+mood: melancholy, tender
+energy: 4
 tod: morning
 weather: any
 season: any
 phase: any
-themes: work, friends, humor
+themes: love, loss
 vocal: group
 source: library
-bpm: 126
-style: rowdy 1985 dance synth-pop, big keyboards, stomping drum machine, octave bass, sweaty adult group chant chorus, night shift party at dawn
+bpm: 136
+key: E minor
+style: Mid 1980s high-energy dance-floor synth-pop hit single built on galloping synth bass and huge stacked keyboards. Big, punchy drums in a straight, driving beat, with a bright overdriven guitar line, bright horn stabs, warm electric piano and a bold lead-synth hook. A powerful man sings lead while the whole group shouts the hook. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82308
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:33
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Seven in the morning, the shift lets out
-lyrics: Bakers and porters and nurses pour out
-lyrics: Flour in my eyebrows, grease on his sleeve
-lyrics: Everyone's beat and nobody leaves
-lyrics: Lou runs a bar with the curtains drawn
-lyrics: He keeps it midnight long past dawn
+bars: 8
+lyrics: Your train is humming on the line
+lyrics: Your eyes keep checking on the time
+lyrics: I've got a joke I haven't tried
+lyrics: I've got a mouth you liked last night
+
 [section chorus]
-bars: 16
-lyrics: Wednesday is our Friday
-lyrics: Morning is our night
-lyrics: Pull down all the window shades
-lyrics: Shut out all that light
-lyrics: Let them go to work, boys
-lyrics: Let them wear a tie
-lyrics: Wednesday is our Friday
-lyrics: Kiss your Thursday goodbye
+bars: 12
+lyrics: Beat the whistle
+lyrics: (beat it, beat it)
+lyrics: Get your hands on me
+lyrics: Beat the whistle
+lyrics: One, two, three
+
 [section verse2]
-bars: 16
-lyrics: Carla from the blood bank starts to shake
-lyrics: Tony smells of sugar from the cinnamon cake
-lyrics: She licks the sugar off his thumb
-lyrics: Tony forgets where he's from
+bars: 8
+lyrics: The porter coughs, we don't let go
+lyrics: You bite my lip to take it slow
+lyrics: You laugh too loud, I talk too long
+lyrics: We both know something's nearly gone
+
 [section solo]
 bars: 8
+
 [section bridge]
 bars: 8
-lyrics: Somebody opens the door at nine
-lyrics: Sun comes in like a parking fine
-lyrics: There goes a man with a briefcase and frown
-lyrics: We raise our glasses and boo him down
+lyrics: Not yet, not yet
+lyrics: The doors are open
+lyrics: Not yet, not yet
+lyrics: I'm still hoping
+
 [section outro]
 bars: 8

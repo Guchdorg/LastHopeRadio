@@ -1,54 +1,62 @@
-# who taught you that: 2026-12-25 rewrite
+# you can't turn us down: 2026-12 mainstream rewrite, batch 5
 id: s1744_garden_hose_summer
-title: Who Taught You That
+title: You Can't Turn Us Down
 artist: a071_rocket_summer_club
 year: 1985
 genre: pop80s
-mood: upbeat, wry
+mood: defiant, tense
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, love, humor
+themes: freedom, friends
 vocal: group
 source: library
-bpm: 108
-style: sultry 1985 dance-floor synth-pop, slinky synth bass, big keyboard stabs, crisp drum machine, hot male lead with sweaty adult group chant, slow burning groove
+bpm: 130
+key: G minor
+style: Mid 1980s high-energy dance-floor synth-pop hit single built on galloping synth bass and huge stacked keyboards. Hard programmed drums up front in a bouncing, danceable groove, with a saxophone answering the voice and a bold lead-synth hook. A powerful man sings lead while the whole group shouts the hook. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 15806
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:33
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
-bars: 4
-[section verse]
-bars: 16
-lyrics: You came in straight from the title firm
-lyrics: Glasses on and a sensible perm
-lyrics: Sensible heels and a sensible skirt
-lyrics: Sipping your soda like it might hurt
-lyrics: Then the bass came walking round
-lyrics: And you set those glasses down
-[section chorus]
-bars: 16
-lyrics: Who taught you that?
-lyrics: Who taught you that?
-lyrics: The way you go low
-lyrics: And you take your time coming back
-lyrics: Not in a class, not off a chart
-lyrics: Who taught you that?
-lyrics: You're stopping my heart
-[section verse2]
-bars: 16
-lyrics: I put roofs on, I've known heights
-lyrics: Never got dizzy on weeknights
-lyrics: You hooked one finger in my belt
-lyrics: And I felt the tar on my roof start to melt
-[section bridge]
 bars: 8
-lyrics: Glasses are gone and your perm's come undone
-lyrics: You're counting my buttons, you're down to one
-lyrics: You whisper the lesson's not nearly through
-lyrics: "Come to my place. There's homework to do."
+
+[section verse]
+bars: 8
+lyrics: You tap the ceiling
+lyrics: You tap your watch
+lyrics: You want us smaller
+lyrics: We like it large
+
+[section chorus]
+bars: 12
+lyrics: You can't turn us down
+lyrics: (no, no)
+lyrics: We're already loud
+lyrics: You can't turn us down
+lyrics: Try it on this crowd
+lyrics: You can't turn us down
+
+[section verse2]
+bars: 8
+lyrics: You cut the power
+lyrics: We clap our hands
+lyrics: The man downstairs
+lyrics: Is pounding with a broom
+lyrics: He's keeping time
+
+[section solo]
+bars: 8
+
+[section bridge]
+bars: 12
+lyrics: Shut it off
+lyrics: (no)
+lyrics: Shut us up
+lyrics: (no)
+lyrics: One more time
+lyrics: (go)
+
 [section outro]
-bars: 4
+bars: 8

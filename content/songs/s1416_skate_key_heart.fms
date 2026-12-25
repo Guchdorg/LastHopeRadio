@@ -1,58 +1,51 @@
-# i miss her more: 2026-12-25 rewrite
+# call it ours: 2026-12 mainstream rewrite, batch 5
 id: s1416_skate_key_heart
-title: I Miss Her More
+title: Call It Ours
 artist: a181_moxie_rae
 year: 1991
 genre: pop80s
-mood: melancholy, defiant
+mood: upbeat, tender
 energy: 3
 tod: morning
 weather: any
 season: any
 phase: any
-themes: friends, love, loss
+themes: love, home, hope
 vocal: f
 source: library
-bpm: 100
-style: moody 1991 house-pop, minor key, steady deep kick, sad piano chords, warm synth bass, plainspoken adult female vocal, swelling harmony chorus
+bpm: 88
+key: D minor
+style: Early 1990s street-smart pop dance hit single built on hard, hip beats and bright synth hooks. A crisp drum machine in a straight, driving beat, with clean, clipped rhythm guitar, warm electric piano and soft, atmospheric synth pads. A sassy, rhythmic woman snaps the verses and sings the hooks. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 64611
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:53
+form: intro verse chorus verse2 chorus solo chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
 bars: 8
-lyrics: Rhonda and I had a walk-up on Vine
-lyrics: Split down the middle, the rent and the wine
-lyrics: She cut my bangs, I did her books
-lyrics: She knew my moods, she knew my looks
-lyrics: She made my bail in 'eighty-six
-lyrics: She knew which men I couldn't fix
+lyrics: You keep a shirt here
+lyrics: I wear it best
+lyrics: Neither one says it
+lyrics: We skip the rest
+
 [section chorus]
 bars: 8
-lyrics: It isn't you
-lyrics: I miss her more
-lyrics: You're one pair of boots
-lyrics: On a bedroom floor
-lyrics: She's who I'd call
-lyrics: When a man walked out the door
-lyrics: I miss her more
+lyrics: The bed, the chair, the chipped blue cup
+lyrics: The stairs you sing on coming up
+lyrics: The window that we never shut
+lyrics: Why don't we call it ours
+lyrics: (call it ours)
+
 [section verse2]
 bars: 8
-lyrics: I found her earring in your sheets
-lyrics: The pair we bought on Second Street
-lyrics: I threw your shirts out in the yard
-lyrics: And whistled. It was not that hard.
-lyrics: Then I came on her reading glasses
-lyrics: And there I sat. It never passes.
+lyrics: Two toothbrushes leaning
+lyrics: On one small shelf
+lyrics: Your awful lampshade
+lyrics: I like myself
+
 [section solo]
 bars: 8
-[section bridge]
-bars: 8
-lyrics: She called to say you've moved along
-lyrics: A redhead now. She says she was wrong.
-lyrics: Could she come Friday, around nine?
-lyrics: It's Monday and I've bought the wine.
+
 [section outro]
 bars: 8

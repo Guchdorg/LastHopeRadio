@@ -1189,9 +1189,8 @@ I had to sit down for that part.
 
 @intro_s0884_02
 #: category=intro for_song=s0884_scarecrow_disco
-Wednesday Is Our Friday, nineteen eighty-five.
-Bakers and nurses dancing with the curtains drawn.
-Rocket Summer Club.
+This is Beat the Whistle.
+My goodbyes take forty minutes. I keep remembering things.
 
 @intro_s0885_02
 #: category=intro for_song=s0885_hayride_slow_dance
@@ -1422,9 +1421,8 @@ Hush, the Fireflies Are Out.
 
 @intro_s0923_02
 #: category=intro for_song=s0923_summer_starts_at_three_o_clock
-This is Pay the DJ, by Rocket Summer Club.
-Somebody put a wedding ring in the hat.
-I have questions. The song does not stop for them.
+Is He Any Good.
+I wouldn't ask. I'd just sit here wondering for a year.
 
 @intro_s0924_02
 #: category=intro for_song=s0924_neon_on_the_horizon
@@ -1672,9 +1670,8 @@ I'm going to go check on the generator.
 
 @intro_s0965_02
 #: category=intro for_song=s0965_busy_signal_heart
-Pleasure Cruise, from nineteen eighty-eight.
-One man, a house in Hialeah, and a fake captain's coat.
-Two Sets of Keys. It can't last.
+This is Pack Nothing.
+I've never owned a suitcase, so in a way I've been ready for years.
 
 @intro_s0966_02
 #: category=intro for_song=s0966_hand_me_down_the_porch_swing
@@ -1907,15 +1904,13 @@ Not in Those Shoes.
 
 @intro_s1004_02
 #: category=intro for_song=s1004_cash_it_and_dance
-Moxie Rae is trouble in a leather jacket.
-Nine thousand dollars, a club and a blonde.
-This is I Had Money on You, from nineteen ninety.
+This is Make Me an Offer, by Moxie Rae.
+I haggle badly. I usually end up paying extra to leave.
 
 @intro_s1005_02
 #: category=intro for_song=s1005_take_back_the_last_goodbye
-Moxie Rae again, nineteen ninety-one.
-She rides over at night with a spare helmet.
-I Kept the Helmet. He'd better hurry up and get on.
+This one's called Take Your Sorry Back.
+I've apologized to furniture. It never once sent it back.
 
 @intro_s1006_02
 #: category=intro for_song=s1006_forgive_me_monday_morning

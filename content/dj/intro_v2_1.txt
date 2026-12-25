@@ -465,9 +465,8 @@ Stand up. Shake it out. It's free.
 
 @intro_s0089_02
 #: category=intro for_song=s0089_locker_number_seven
-His wife cooks a lovely dinner on a Wednesday.
-That should've been his first clue.
-Chip Valentine, eighty-seven, How Was Tuesday.
+Say the Other Name.
+My other name was Sport. I never once did a sport.
 
 @intro_s0090_02
 #: category=intro for_song=s0090_midnight_platform tod=night
@@ -482,9 +481,8 @@ Crisp as a cracker and about as forgiving.
 
 @intro_s0092_02
 #: category=intro for_song=s0092_sparklers
-This is Barefoot by Midnight, from eighty-five.
-Rocket Summer Club.
-Loosen something. I've loosened my cardigan.
+Somebody Go First.
+I would, but I'm the only one here, and I've been stalling anyway.
 
 @intro_s0093_02
 #: category=intro for_song=s0093_second_wind
@@ -1278,9 +1276,8 @@ The Ledger in the Barn.
 
 @intro_s0248_02
 #: category=intro for_song=s0248_grounded_till_graduation
-Chip Valentine, eighty-eight, Every Red Light.
-I was fine until the sock.
-I'm still not discussing the sock.
+This is Dressed Up for You.
+I'm wearing two socks tonight. Same color, nearly.
 
 @intro_s0249_02
 #: category=intro for_song=s0249_big_sister_rules
@@ -1507,9 +1504,8 @@ Half the Records.
 
 @intro_s0293_02
 #: category=intro for_song=s0293_skating_rink_slow_song
-It's two in the morning and he's on her lawn.
-Chip Valentine, eighty-seven.
-Let the Sprinklers Run.
+Too Smooth to Cry.
+I'm not smooth at all, so I've got options.
 
 @intro_s0294_02
 #: category=intro for_song=s0294_i_asked_first

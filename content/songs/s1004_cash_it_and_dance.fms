@@ -1,64 +1,63 @@
-# i had money on you: 2026-12-25 rewrite
+# make me an offer: 2026-12 mainstream rewrite, batch 5
 id: s1004_cash_it_and_dance
-title: I Had Money on You
+title: Make Me an Offer
 artist: a181_moxie_rae
 year: 1990
 genre: pop80s
-mood: tense, defiant
+mood: upbeat, tender
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, work
+themes: love, night, humor
 vocal: f
 source: library
-bpm: 104
-style: hard 1990 new jack swing, minor key, swinging drum machine, punchy synth bass, orchestra hits, tough husky adult female vocal, shouted gang hook
+bpm: 118
+key: E minor
+style: Early 1990s street-smart pop dance hit single built on hard, hip beats and bright synth hooks. Hard programmed drums up front in a slinky, heavily syncopated groove, with busy hand percussion and a bold lead-synth hook. A sassy, rhythmic woman snaps the verses and sings the hooks. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82428
-form: intro verse pre-chorus chorus verse2 pre-chorus2 chorus solo bridge chorus outro
-# est 2:55
+form: intro verse pre chorus verse2 pre chorus solo chorus post outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: Nine thousand dollars in a coffee can
-lyrics: I dug it up for a singing man
-lyrics: You said a club on Union Street
-lyrics: A little stage and forty seats
-lyrics: I signed the paper, paid the rent
-lyrics: I didn't ask you where it went
-[section pre-chorus]
+lyrics: You lean in like you own the floor
+lyrics: Cute, but I've seen that move before
+lyrics: Flash that smile, it's a decent start
+lyrics: What else you got
+
+[section pre]
 bars: 4
-lyrics: My sister said you'd never run
-lyrics: I said, "Just watch him. He's the one."
+lyrics: Don't be shy
+lyrics: Don't be cheap
+
 [section chorus]
-bars: 8
-lyrics: I had money on you
-lyrics: I had money on you
-lyrics: You looked so good coming out of the gate
-lyrics: I bet it early and I bet it late
-lyrics: I had money on you
+bars: 12
+lyrics: Make me an offer
+lyrics: Something I can't refuse
+lyrics: Make me an offer
+lyrics: You've got nothing to lose
+lyrics: Make me an offer
+
 [section verse2]
 bars: 8
-lyrics: Now there's a blonde in a sequin vest
-lyrics: She gets your nights and she gets your best
-lyrics: You've got your arm around her chair
-lyrics: You bought those boots out of my share
-lyrics: You tell me, "Darling, that's how it goes"
-lyrics: You win a few, and you dust your clothes
-[section pre-chorus2]
-bars: 4
-lyrics: My sister's being very nice
-lyrics: She hasn't said it more than twice
+lyrics: I don't want diamonds, I don't want gold
+lyrics: I don't want stories you've already told
+lyrics: Give me your Friday, give me your nerve
+lyrics: I'll give you just what you deserve
+
 [section solo]
 bars: 8
-[section bridge]
+
+[section post]
 bars: 8
-lyrics: You never read past the second line
-lyrics: You signed it fast with your eyes on mine
-lyrics: Three months behind and the lease reverts
-lyrics: I own your stage. Go on, say it hurts.
+lyrics: Higher, higher
+lyrics: Is that all
+lyrics: Higher, higher
+lyrics: (make me an offer)
+
 [section outro]
 bars: 8

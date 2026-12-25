@@ -128,9 +128,8 @@ I have no doorman. Nobody's missing anything.
 
 @intro_s1744_01
 #: category=intro for_song=s1744_garden_hose_summer
-Rocket Summer Club, Who Taught You That.
-A quiet woman from a title office takes the floor.
-I've had to sit down, and I was already sitting.
+Rocket Summer Club, not taking requests to keep it down.
+You Can't Turn Us Down.
 
 @intro_s1745_01
 #: category=intro for_song=s1745_elevator_kiss

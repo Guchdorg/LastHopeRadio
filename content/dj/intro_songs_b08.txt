@@ -122,15 +122,13 @@ I check mine daily. It's mostly coupons.
 
 @intro_s1415_01
 #: category=intro for_song=s1415_neon_laundromat
-Moxie Rae, with Marry Somebody Else.
-There's a perfectly nice dentist in this one.
-Be kind to him. I'm still thinking about him.
+Moxie Rae isn't quitting anything. Here's My Favorite Habit.
+Mine is talking to this microphone. It's not as fun as hers.
 
 @intro_s1416_01
 #: category=intro for_song=s1416_skate_key_heart
-Moxie Rae, with I Miss Her More.
-She lost a man and a best friend together.
-Only one of them is worth a song, she says.
+Moxie Rae goes soft for a minute. Call It Ours.
+Don't tell anybody. She has a jacket to think of.
 
 @intro_s1417_01
 #: category=intro for_song=s1417_photobooth_strip

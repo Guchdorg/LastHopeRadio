@@ -1,59 +1,61 @@
-# every red light: 2026-12-25 rewrite
+# dressed up for you: 2026-12 mainstream rewrite, batch 5
 id: s0248_grounded_till_graduation
-title: Every Red Light
+title: Dressed Up for You
 artist: a068_chip_valentine
 year: 1988
 genre: pop80s
-mood: melancholy, tender
-energy: 3
+mood: upbeat, tender
+energy: 4
 tod: evening
 weather: any
 season: any
 phase: any
-themes: family, road, love
+themes: love, night, humor
 vocal: m
 source: library
-bpm: 92
-style: aching 1988 soul pop ballad, warm analog synth, deep round bass, brushed drum machine, late saxophone, tender adult male vocal, gentle gospel harmonies
+bpm: 124
+key: C major
+style: Late 1980s blue-eyed soul pop hit single built on warm synthesizers and a deep, round groove. Big, punchy drums in a bouncing, danceable groove, with busy hand percussion, clean, clipped rhythm guitar, bright horn stabs, a saxophone answering the voice and piano chords. A smooth, soulful grown man sings with easy charm. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 32988
-form: intro verse chorus verse2 solo bridge chorus outro
-# est 3:07
+form: intro verse pre chorus verse2 pre chorus solo chorus post outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
-bars: 16
-lyrics: We had pancakes for supper on a card table top
-lyrics: He beat me at checkers and he would not stop
-lyrics: I've got one pan, one chair and a mattress for two
-lyrics: He thinks it's camping, I let him think it's true
-lyrics: Now it's five forty-five and he's tying his shoe
-lyrics: He's slow with the bow, and that's fine, he's still new
-lyrics: I could knot it myself in a second or two
-lyrics: But I sit on my hands and I let him get through
+bars: 8
+lyrics: Got my good shoes shining
+lyrics: Got a silk scarf at my throat
+lyrics: Took an hour on my collar
+lyrics: And the night key in my coat
+
+[section pre]
+bars: 4
+lyrics: Look at me
+lyrics: Now look again
+
 [section chorus]
 bars: 8
-lyrics: I catch every red light on the way to your mom's
-lyrics: I let the old ladies cross, I wave the trucks on
-lyrics: I'm a careful driver, never been so polite
-lyrics: Lord, give me one more, give me one more red light
+lyrics: I got dressed up for you
+lyrics: All dressed up for you
+lyrics: Every button, every crease
+lyrics: Now what are you gonna do
+
 [section verse2]
-bars: 16
-lyrics: He's singing the song from a tire store ad
-lyrics: He's got my chin and the cowlick I had
-lyrics: He asks why my place only has the one chair
-lyrics: He says there's a Rick who leaves boots on the stair
-lyrics: He says Rick can whistle, he says Rick has a boat
-lyrics: He says Rick pulls quarters from the lining of his coat
-lyrics: I say that's terrific, I'm so happy for Rick
-lyrics: Then I sit at a green and think hard about Rick
+bars: 8
+lyrics: You can spin me on the sidewalk
+lyrics: You can wrinkle up my sleeve
+lyrics: You can ruin all this grooming
+lyrics: I'm not asking you to leave
+
 [section solo]
 bars: 8
-[section bridge]
+
+[section post]
 bars: 8
-lyrics: She'll open the door in my old college shirt
-lyrics: She'll ask did he eat and she'll check him for dirt
-lyrics: He'll run past her knees and he won't turn around
-lyrics: And I'll stand there holding one sock that I found
+lyrics: How do I look
+lyrics: (how do I look)
+lyrics: How do I look to you
+
 [section outro]
-bars: 4
+bars: 8

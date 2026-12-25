@@ -1,63 +1,62 @@
-# he got the house: 2026-12-25 rewrite
+# not on your terms: 2026-12 mainstream rewrite, batch 5
 id: s1373_midnight_at_the_tanning_salon
-title: He Got the House
+title: Not on Your Terms
 artist: a181_moxie_rae
 year: 1991
 genre: pop80s
-mood: upbeat, defiant
-energy: 5
+mood: defiant, upbeat
+energy: 4
 tod: day
 weather: any
 season: any
 phase: any
-themes: freedom, road, humor
+themes: freedom, rebuilding
 vocal: f
 source: library
-bpm: 118
-style: bright 1991 house-pop, rolling house piano, four-on-the-floor drum machine, bouncing synth bass, gospel backing shouts, joyful brassy adult female vocal, liberated
+bpm: 123
+key: A minor
+style: Early 1990s street-smart pop dance hit single built on hard, hip beats and bright synth hooks. Big, punchy drums in a straight, driving beat, with clean, clipped rhythm guitar, strummed acoustic guitar, sweeping strings and sharp, robotic synth stabs. A sassy, rhythmic woman snaps the verses and sings the hooks. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 29369
-form: intro verse pre-chorus chorus verse2 pre-chorus2 chorus solo bridge chorus outro
-# est 2:43
+form: intro verse pre chorus verse2 pre chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
 bars: 8
-lyrics: The judge was tired, it was half past four
-lyrics: He gave my husband the cedar door
-lyrics: The deck, the den, the davenport
-lyrics: I took a check and I left the court
-[section pre-chorus]
+lyrics: You want me Mondays
+lyrics: You want me quiet
+lyrics: You want the sugar
+lyrics: Without the riot
+
+[section pre]
 bars: 4
-lyrics: A secondhand motorbike, bright red
-lyrics: "She runs," was all the salesman said
+lyrics: I read the fine print
+lyrics: I read it twice
+
 [section chorus]
-bars: 8
-lyrics: He got the house
-lyrics: I got the road
-lyrics: He got the mortgage, I got the throttle
-lyrics: He got the lawn that he never once mowed
-lyrics: He can paint it any color, who cares
-lyrics: He can sit there all alone on the stairs
-lyrics: He got the house
-lyrics: I got the road
+bars: 12
+lyrics: Not on your terms
+lyrics: Not on your time
+lyrics: You want it your way
+lyrics: Go get it signed
+lyrics: By someone else
+lyrics: Not on your terms
+
 [section verse2]
 bars: 8
-lyrics: I poured for his boss and I kept it straight
-lyrics: I sat by the window and learned to wait
-lyrics: I had this jacket packed away
-lyrics: It zips as if I'd worn it yesterday
-[section pre-chorus2]
-bars: 4
-lyrics: So tell the neighbors, print it large
-lyrics: I'm thirty-four and I'm in charge
-[section solo]
-bars: 8
+lyrics: I like your shoulders
+lyrics: I like your mouth
+lyrics: I like it better
+lyrics: When I walk out
+
 [section bridge]
 bars: 8
-lyrics: I won't pretend, I cried a mile
-lyrics: I missed the dog, I missed his smile
-lyrics: Then somewhere south of Bowling Green
-lyrics: The wind had dried my face off clean
+lyrics: Cross it out
+lyrics: (cross it out)
+lyrics: Start again
+lyrics: (start again)
+lyrics: My turn to hold the pen
+
 [section outro]
 bars: 8

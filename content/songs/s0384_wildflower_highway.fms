@@ -1,59 +1,55 @@
-# i sold the red car: 2026-12-25 rewrite
+# your hair goes seven ways: 2026-12 mainstream rewrite, batch 5
 id: s0384_wildflower_highway
-title: I Sold the Red Car
+title: Your Hair Goes Seven Ways
 artist: a068_chip_valentine
 year: 1988
 genre: pop80s
-mood: hopeful, defiant
-energy: 4
+mood: upbeat, tender
+energy: 5
 tod: day
 weather: any
 season: any
 phase: any
-themes: love, road, hope
+themes: love, humor
 vocal: m
 source: library
-bpm: 118
-style: sunny 1988 soul pop, driving synth bass, handclaps, bright brass stabs, saxophone break, big grown-up male vocal with gospel style backing singers
+bpm: 138
+key: Bb major
+style: Late 1980s blue-eyed soul pop hit single built on warm synthesizers and a deep, round groove. Big, punchy drums in a straight, driving beat, with busy hand percussion, clean, clipped rhythm guitar, bright horn stabs and soft, atmospheric synth pads. A smooth, soulful grown man sings with easy charm. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 38415
-form: intro verse chorus verse2 chorus bridge solo chorus outro
-# est 2:58
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
-bars: 8
+bars: 12
+
 [section verse]
-bars: 16
-lyrics: You found her earring in the seat
-lyrics: A gold hoop down in the door
-lyrics: You didn't throw a fit in the street
-lyrics: You said, "I don't ride there anymore"
-lyrics: I waxed it each Sunday, I called it by name
-lyrics: I parked it across two spaces too
-lyrics: I drove with one wrist and I drove without shame
-lyrics: And look what that got me with you
+bars: 12
+lyrics: One eye is open, one eye stays
+lyrics: You grumble something to the sheet
+lyrics: A crease is running down your face
+lyrics: I never saw a thing so sweet
+
 [section chorus]
-bars: 8
-lyrics: I sold the red car, baby, I sold the red car
-lyrics: To a dentist from Tampa who paid me too low
-lyrics: I'm down in your driveway, come see where we are
-lyrics: I sold the red car, now where do you want to go
+bars: 12
+lyrics: Your hair goes seven ways
+lyrics: (seven, seven)
+lyrics: And I love every one
+lyrics: Your hair goes seven ways
+lyrics: Let's mess up number eight
+
 [section verse2]
-bars: 16
-lyrics: I drive a brown wagon with wood on the side
-lyrics: It smells like it used to haul hound
-lyrics: The tape deck is busted, the windows won't slide
-lyrics: It makes an embarrassing sound
-lyrics: There's nobody going to lean on that hood
-lyrics: No stranger will ask for a spin
-lyrics: It's the ugliest thing in the whole neighborhood
-lyrics: So honey, it's safe to get in
+bars: 12
+lyrics: You want your coffee, not my song
+lyrics: You throw a pillow, aim is wrong
+lyrics: I'll sing it louder, I don't care
+lyrics: You're smiling somewhere under there
+
 [section bridge]
-bars: 8
-lyrics: And I know that it wasn't the car
-lyrics: It was me with my hand on the wheel
-lyrics: But I had to give up the best thing I had
-lyrics: So you'd know that this time it's for real
-[section solo]
-bars: 8
+bars: 12
+lyrics: Stay in, stay in
+lyrics: Call it off
+lyrics: Stay in, stay in
+lyrics: The day can wait
+
 [section outro]
-bars: 8
+bars: 12

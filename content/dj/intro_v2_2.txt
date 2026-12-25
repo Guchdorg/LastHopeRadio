@@ -244,9 +244,8 @@ Somebody out there has earned it. Take a bow.
 
 @intro_s0384_02
 #: category=intro for_song=s0384_wildflower_highway
-Chip Valentine, nineteen eighty-eight, I Sold the Red Car.
-He was on a lot of bedroom walls in my school.
-Not mine. Mine had a map of the solar system.
+Your Hair Goes Seven Ways.
+Mine goes one way. Away.
 
 @intro_s0385_02
 #: category=intro for_song=s0385_ice_on_the_windshield
@@ -506,15 +505,13 @@ Screen door and a long summer. Kick your shoes off.
 
 @intro_s0428_02
 #: category=intro for_song=s0428_two_quarters_and_a_slice
-Chip Valentine, They Had Lunch, nineteen eighty-eight.
-Not on my wall, remember.
-I'm just saying he had it coming.
+This is I Gave Back Every Key.
+I have one key. I don't know what it opens.
 
 @intro_s0429_02
 #: category=intro for_song=s0429_talent_show_tonight
-Gone at Six-Ten, from nineteen eighty-five.
-Rocket Summer Club.
-Dance hard, and if you've got something to say, say it.
+This is Last Two Standing.
+I'm the last one standing here, but it's a different sort of thing.
 
 @intro_s0430_02
 #: category=intro for_song=s0430_prom_date_roulette
@@ -1041,9 +1038,8 @@ Granddad's cigarette never gets lit. I like that detail.
 
 @intro_s0518_02
 #: category=intro for_song=s0518_stay_up_past_midnight
-Chip Valentine, nineteen eighty-seven, Those Are My Lies.
-This is why I don't lie.
-That, and I'm terrible at it.
+Guilty of Charm.
+I was accused of it once. Turned out they meant somebody else.
 
 @intro_s0519_02
 #: category=intro for_song=s0519_glass_towers_after_dark
@@ -1649,9 +1645,8 @@ I'm just going to stand by the window a minute.
 
 @intro_s0621_02
 #: category=intro for_song=s0621_cannonball_day
-This is The Walls Are Sweating. Rocket Summer Club.
-Even the fire marshal gives in.
-I'm sweating and I'm only sitting here.
+Kick the Ceiling Out.
+I don't follow all of it, but my chin lifted on its own.
 
 @intro_s0622_02
 #: category=intro for_song=s0622_sunglasses_and_gasoline
@@ -1886,9 +1881,8 @@ Stand up. Shake a little. No signature needed.
 
 @intro_s0661_02
 #: category=intro for_song=s0661_buttercup_boulevard
-This is Closer Than That, from eighty-five.
-Rocket Summer Club has notes on your dancing.
-Mostly it's about the gap.
+This one's Louder Than Morning.
+I see most mornings from this chair. They're pretty quiet, so it's possible.
 
 @intro_s0662_02
 #: category=intro for_song=s0662_apology_on_thawed_ground

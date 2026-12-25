@@ -140,10 +140,8 @@ This is Once More Around the Block.
 
 @intro_s1124_01
 #: category=intro for_song=s1124_ceiling_fan_holiday
-Pleasure Cruise, Gone on Sunday.
-A bartender, a woman with seven nights, and no future.
-He says he's seen it all before.
-He hasn't.
+Pleasure Cruise, and the holiday's gone sideways.
+The Ferry Leaves at Ten.
 
 @intro_s1125_01
 #: category=intro for_song=s1125_cashier_number_four

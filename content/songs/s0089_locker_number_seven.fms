@@ -1,59 +1,54 @@
-# how was tuesday: 2026-12-25 rewrite
+# say the other name: 2026-12 mainstream rewrite, batch 5
 id: s0089_locker_number_seven
-title: How Was Tuesday
+title: Say the Other Name
 artist: a068_chip_valentine
 year: 1987
 genre: pop80s
-mood: tense, wry
+mood: melancholy, tender
 energy: 3
 tod: evening
 weather: any
 season: any
 phase: any
-themes: love, home, work
+themes: love, loss, memory
 vocal: m
 source: library
-bpm: 100
-style: smoky 1987 blue-eyed soul, minor key, deep slinking bass, tight drum machine, warm electric piano, saxophone, sweating adult male vocal, tense and groovy
+bpm: 96
+key: C major
+style: Late 1980s blue-eyed soul pop hit single built on warm synthesizers and a deep, round groove. A crisp drum machine in a straight, driving beat, with clean, clipped rhythm guitar, warm electric piano and soft, atmospheric synth pads. A smooth, soulful grown man sings with easy charm. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 8901
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:21
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: You made the pork chops, you lit the good light
-lyrics: You never cook like this on a Wednesday night
-lyrics: You poured my glass and you pulled out my chair
-lyrics: You asked about inventory, was Howard there
-lyrics: I said we counted till a quarter to one
-lyrics: Forty transmissions, I thought we'd never be done
-lyrics: You said, "Poor baby," as you salted your plate
-lyrics: You said, "That Howard sure works awful late"
+bars: 8
+lyrics: You're so polite to me
+lyrics: You ask me how I've been
+lyrics: You use my proper name
+lyrics: It cuts right through my skin
+
 [section chorus]
 bars: 8
-lyrics: So how was Tuesday, how was Tuesday night
-lyrics: Did you get your numbers, did they come out right
-lyrics: You're smiling so sweetly and you're holding that knife
-lyrics: "Honey, how was Tuesday?" said my wife
+lyrics: Say the other name
+lyrics: The one from the back stairs
+lyrics: Say the other name
+lyrics: As if nobody cares
+
 [section verse2]
-bars: 16
-lyrics: Then you said, "Funny, I was out your way
-lyrics: I brought you a sandwich, you'd had such a day
-lyrics: The lot was all dark and the gate had a chain
-lyrics: And the only thing moving, a moth on a pane"
-lyrics: I said that the power blew out on the main
-lyrics: We hauled it to Howard's, I sweated to explain
-lyrics: You let me go on till I ran out of track
-lyrics: Then you said, "Howard's in Denver. His wife called back."
-[section solo]
 bars: 8
+lyrics: It was a silly word
+lyrics: It never meant a thing
+lyrics: I'd trade my good right arm
+lyrics: To hear you let it ring
+
 [section bridge]
 bars: 8
-lyrics: You're not even crying, that's what scares me so
-lyrics: You've had the whole day to arrange what you know
-lyrics: So calm and so pretty, just cutting your meat
-lyrics: And is that my suitcase down there by your feet
+lyrics: Nobody's listening
+lyrics: Nobody has to know
+lyrics: Say it soft
+lyrics: Say it slow
+
 [section outro]
-bars: 4
+bars: 8

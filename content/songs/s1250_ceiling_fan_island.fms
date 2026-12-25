@@ -1,55 +1,56 @@
-# every august: 2026-12-25 rewrite
+# gold on everybody: 2026-12 mainstream rewrite, batch 5
 id: s1250_ceiling_fan_island
-title: Every August
+title: Gold on Everybody
 artist: a182_pleasure_cruise
 year: 1988
 genre: pop80s
-mood: melancholy, wry
+mood: upbeat, tender
 energy: 3
 tod: night, evening
 weather: any
 season: any
 phase: any
-themes: love, memory, road
+themes: hope, friends, love
 vocal: group
 source: library
-bpm: 100
-style: humid 1988 latin synth pop, minor key, soft congas, round synth bass, electric piano, wistful saxophone, tired male lead with sighing group harmonies
+bpm: 93
+key: Eb major
+style: Late 1980s latin-tinged pop hit single built on congas, timbales and shimmering keyboards. Big, punchy drums in a bouncing, danceable groove, with clean, clipped rhythm guitar, piano chords and soft, atmospheric synth pads. A breezy mixed group sings in warm, easy unison. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 76355
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:33
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: I've got a good job in Atlanta, I do
-lyrics: I've got a nice woman with no reason to
-lyrics: We're pricing a house with a lawn and a drive
-lyrics: And I've got a fake meeting in Miami at five
-lyrics: You don't look surprised when I stand at your gate
-lyrics: You've already bought limes, you've got out two plates
-lyrics: You ask how I've been, and before I get through
-lyrics: You're pulling my tie off the way that you do
+lyrics: You, with your collar buttoned tight
+lyrics: Counting your troubles left to right
+lyrics: Look at the banker, shoes in hand
+lyrics: Kissing the baker on the sand
+
 [section chorus]
 bars: 8
-lyrics: Every August, every August
-lyrics: Like a fool with a ticket, I come back to you
-lyrics: I swear that it's over, I swear it in June
-lyrics: Every August I'm here, and I'm leaving too soon
+lyrics: Gold on everybody
+lyrics: (everybody)
+lyrics: Gold on the backs of your knees
+lyrics: Gold on everybody
+lyrics: So what are you saving, please
+
 [section verse2]
 bars: 8
-lyrics: There's a man's silver wristwatch you slide out of view
-lyrics: I don't ask his month, and I don't want you to
-lyrics: You taste like the summer I should have stayed here
-lyrics: I say that out loud and you say, "Drink your beer"
-[section solo]
-bars: 8
+lyrics: The harbor's throwing coins around
+lyrics: The statue wants to lie right down
+lyrics: I'd share my towel, split my peach
+lyrics: I'd share whatever you can reach
+
 [section bridge]
 bars: 8
-lyrics: I saw your calendar by the back door
-lyrics: October says Julio, May says Salvador
-lyrics: And August says me with a circle in red
-lyrics: I tore up my ticket, then taped it instead
+lyrics: Unbutton one
+lyrics: (just one)
+lyrics: Unbutton two
+lyrics: The sky's been spending
+lyrics: All day on you
+
 [section outro]
-bars: 4
+bars: 8

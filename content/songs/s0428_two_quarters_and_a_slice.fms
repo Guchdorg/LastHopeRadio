@@ -1,57 +1,56 @@
-# they had lunch: 2026-12-25 rewrite
+# i gave back every key: 2026-12 mainstream rewrite, batch 5
 id: s0428_two_quarters_and_a_slice
-title: They Had Lunch
+title: I Gave Back Every Key
 artist: a068_chip_valentine
 year: 1988
 genre: pop80s
-mood: wry, upbeat
-energy: 4
+mood: tender, defiant
+energy: 3
 tod: day
 weather: any
 season: any
 phase: any
-themes: love, humor
+themes: love, faith
 vocal: m
 source: library
-bpm: 116
-style: snappy 1988 soul pop, slapping synth bass, hard snare, horn section stabs, saxophone, smooth adult male vocal, sassy female group answering back
+bpm: 109
+key: Eb major
+style: Late 1980s blue-eyed soul pop hit single built on warm synthesizers and a deep, round groove. Steady, uncluttered drums in a bouncing, danceable groove, with strummed acoustic guitar, piano chords and soft, atmospheric synth pads. A smooth, soulful grown man sings with easy charm. The delivery is close and breathy, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 42820
-form: intro verse chorus verse2 chorus bridge chorus chorus outro
-# est 3:02
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Tuesdays and Fridays I'd tell my Joanne
-lyrics: I was showing a condo till ten
-lyrics: Mondays I promised Marie I'm a man
-lyrics: Who would never be married again
-lyrics: I had two sets of keys and I had two combs
-lyrics: Two bottles of the same cologne
-lyrics: I never once mixed up their birthdays or homes
-lyrics: I was so proud of that. I should've known.
+bars: 8
+lyrics: Your friends are laying money
+lyrics: I'll be gone by spring
+lyrics: They've seen me keep a suitcase
+lyrics: Packed with everything
+
 [section chorus]
-bars: 8
-lyrics: They had lunch, oh no, they had lunch
-lyrics: They split the check and they shared a hunch
-lyrics: Two chef salads and a bottle of white
-lyrics: And neither one of them is home tonight
+bars: 12
+lyrics: I gave back every key
+lyrics: Every door in town
+lyrics: I gave back every key
+lyrics: I put the suitcase down
+lyrics: Yours is all I kept
+
 [section verse2]
-bars: 16
-lyrics: A waiter I know says they sat there till three
-lyrics: He says that they cried and guffawed
-lyrics: Marie did me begging on one bended knee
-lyrics: And the busboys stood up to applaud
-lyrics: They mailed me a package with both of my keys
-lyrics: And a note that said, "Yours, I believe"
-lyrics: With the bill for the lunch, if you please
-lyrics: And they tipped forty percent, on me
-[section bridge]
 bars: 8
-lyrics: I could've survived if they'd pulled out their hair
-lyrics: If they'd fought for me out in the lot
-lyrics: But they're off to Bermuda, they're splitting the fare
-lyrics: And they put it on the card that I got
+lyrics: The blonde one and the tall one
+lyrics: The flat above the bar
+lyrics: I walked there in the morning
+lyrics: I didn't take the car
+
+[section bridge]
+bars: 12
+lyrics: Let them double
+lyrics: What they bet
+lyrics: Let them wait up
+lyrics: I'm not leaving yet
+lyrics: Or ever
+
 [section outro]
 bars: 8

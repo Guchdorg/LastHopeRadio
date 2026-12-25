@@ -1,56 +1,55 @@
-# marry somebody else: 2026-12-25 rewrite
+# my favorite habit: 2026-12 mainstream rewrite, batch 5
 id: s1415_neon_laundromat
-title: Marry Somebody Else
+title: My Favorite Habit
 artist: a181_moxie_rae
 year: 1989
 genre: pop80s
-mood: melancholy, tender
-energy: 2
+mood: upbeat, tender
+energy: 3
 tod: evening
 weather: any
 season: any
 phase: any
-themes: love, loss, freedom
+themes: love, humor
 vocal: f
 source: library
-bpm: 78
-style: aching 1989 slow jam ballad, minor key, soft drum machine, long synth pads, mellow electric piano, raw adult female vocal, quiet verses, soaring chorus
+bpm: 104
+key: G minor
+style: Late 1980s street-smart pop dance hit single built on hard, hip beats and bright synth hooks. A crisp drum machine in a straight, driving beat, with clean, clipped rhythm guitar, bright horn stabs and a bold lead-synth hook. A sassy, rhythmic woman snaps the verses and sings the hooks. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 51462
 form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:52
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: You've got a ring in a little blue box
-lyrics: A house of brick with two good locks
-lyrics: You're a dentist, Paul, you're kind and clean
-lyrics: The nicest man I've ever seen
-lyrics: You drive me home and you kiss me slow
-lyrics: You never ask where else I go
+lyrics: I gave up sugar, gave up smoke
+lyrics: I gave up laughing at bad jokes
+lyrics: I'm clean, I'm good, I'm doing fine
+lyrics: Except for you at half past nine
+
 [section chorus]
-bars: 8
-lyrics: Marry somebody else
-lyrics: Somebody who stays
-lyrics: Who likes a quiet Sunday
-lyrics: Who'll be glad on rainy days
-lyrics: I want it loud, I want it late
-lyrics: I want a man who makes me wait
-lyrics: So marry somebody else
+bars: 12
+lyrics: You're my favorite habit
+lyrics: I don't wanna quit
+lyrics: You're my favorite habit
+lyrics: And I'm good at it
+lyrics: (so good at it)
+lyrics: My favorite habit
+
 [section verse2]
 bars: 8
-lyrics: Your mother likes me, that's the shame
-lyrics: She's tried my name out with your name
-lyrics: I'd smile through supper for a year
-lyrics: Then one warm night I'd disappear
-lyrics: You'd wait up with the hall light on
-lyrics: And blame yourself for what was wrong
+lyrics: My doctor says to get some air
+lyrics: I get it halfway up your stair
+lyrics: I swore on Monday I'd be strong
+lyrics: Monday didn't last that long
+
 [section bridge]
 bars: 8
-lyrics: So why am I crying on your sleeve
-lyrics: When I'm the one who wants to leave
-lyrics: Don't ask again, don't ask me twice
-lyrics: I might say yes, and you're too nice
+lyrics: Once more
+lyrics: Just once more
+lyrics: Then once more after that
+
 [section outro]
-bars: 4
+bars: 8

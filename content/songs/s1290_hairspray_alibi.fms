@@ -1,60 +1,51 @@
-# time served: 2026-12-25 rewrite
+# half a yes: 2026-12 mainstream rewrite, batch 5
 id: s1290_hairspray_alibi
-title: Time Served
+title: Half a Yes
 artist: a181_moxie_rae
 year: 1991
 genre: pop80s
-mood: tense, defiant
-energy: 5
+mood: melancholy, upbeat
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: freedom, road
+themes: love, hope, night
 vocal: f
 source: library
-bpm: 122
-style: driving 1991 house, minor key, pounding four-on-the-floor, snarling synth bass, sampled steel clank, piano stabs, tough low adult female vocal
+bpm: 94
+key: A major
+style: Early 1990s street-smart pop dance hit single built on hard, hip beats and bright synth hooks. Steady, uncluttered drums in a slow, swaying pulse, with busy hand percussion, clean, clipped rhythm guitar, strummed acoustic guitar and soft, atmospheric synth pads. A sassy, rhythmic woman snaps the verses and sings the hooks. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 70788
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:37
+form: intro chorus verse chorus verse2 chorus solo outro
 
 [section intro]
 bars: 8
-[section verse]
-bars: 16
-lyrics: It was your car, it was your load
-lyrics: I drove it down the county road
-lyrics: The trooper asked me whose it was
-lyrics: I said, "It's mine, sir," all because
-lyrics: You swore to God that you would wait
-lyrics: You'd have a lawyer at the gate
-lyrics: I did my fourteen months alone
-lyrics: You never wrote, you never phoned
+
 [section chorus]
 bars: 8
-lyrics: Time served
-lyrics: I paid it, I'm through
-lyrics: Time served
-lyrics: And none of it for you
-lyrics: I did the days, I did the nights
-lyrics: I learned to sleep with the hallway lights
-lyrics: Time served
-[section verse2]
-bars: 16
-lyrics: So here you come in a brand-new tie
-lyrics: With that old look and that old sigh
-lyrics: You say you thought of me each day
-lyrics: It must have been from far away
-lyrics: You've brought a package, taped up tight
-lyrics: Could I just hold it overnight?
-lyrics: A week or two, you'd be so glad
-lyrics: You say I'm the only friend you've had
-[section bridge]
+lyrics: Half a yes
+lyrics: I'll give you half a yes
+lyrics: The other half
+lyrics: Is anybody's guess
+lyrics: (half a yes)
+
+[section verse]
 bars: 8
-lyrics: My officer, a Mrs. Shaw
-lyrics: Says keep from friends outside the law
-lyrics: So hold your package, hold it tight
-lyrics: And hold it somewhere else tonight
+lyrics: You ask me will I stay
+lyrics: I like the way you ask
+lyrics: I've given all before
+lyrics: It didn't ever last
+
+[section verse2]
+bars: 8
+lyrics: So bring me something slow
+lyrics: And bring it back again
+lyrics: You might just get the rest
+lyrics: I couldn't tell you when
+
+[section solo]
+bars: 8
+
 [section outro]
 bars: 8

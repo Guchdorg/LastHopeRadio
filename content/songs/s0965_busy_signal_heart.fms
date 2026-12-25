@@ -1,59 +1,56 @@
-# two sets of keys: 2026-12-25 rewrite
+# pack nothing: 2026-12 mainstream rewrite, batch 5
 id: s0965_busy_signal_heart
-title: Two Sets of Keys
+title: Pack Nothing
 artist: a182_pleasure_cruise
 year: 1988
 genre: pop80s
-mood: tense, wry
+mood: upbeat, tender
 energy: 4
 tod: evening, night
 weather: any
 season: any
 phase: any
-themes: love, road, humor
+themes: freedom, love, humor
 vocal: group
 source: library
-bpm: 116
-style: tense 1988 latin synth pop, minor key, driving congas, funky synth bass, shimmering synth, muted guitar, sly male lead with group answers
+bpm: 139
+key: Eb major
+style: Late 1980s latin-tinged pop hit single built on congas, timbales and shimmering keyboards. A crisp drum machine in a bouncing, danceable groove, with a bold lead-synth hook. A breezy mixed group sings in warm, easy unison. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82389
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:45
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
 bars: 8
-lyrics: Monday I'm a husband out in Hialeah
-lyrics: I water the mango, I kiss my Maria
-lyrics: Wednesday I tell her they need me at the port
-lyrics: I change my shirt in a lot by the court
-lyrics: There's a redhead on the beach who believes that I fly
-lyrics: She irons my captain's coat, straightens my tie
-lyrics: I got it used from a costume man
-lyrics: I've never been higher than a ceiling fan
+lyrics: You looked so tired at five to eight
+lyrics: I bought two tickets, don't be late
+lyrics: Leave the calendar, leave the phone
+lyrics: Leave that face you wear at home
+
 [section chorus]
-bars: 8
-lyrics: Two sets of keys, two sets of keys
-lyrics: One in each pocket, I walk with such ease
-lyrics: Don't let 'em jingle, don't let 'em meet
-lyrics: Two sets of keys, and no time to sleep
+bars: 12
+lyrics: Pack nothing
+lyrics: (nothing at all)
+lyrics: Just come along
+lyrics: Pack nothing
+lyrics: The sun is strong
+lyrics: Pack nothing
+
 [section verse2]
 bars: 8
-lyrics: I murmured "Colleen" at my own kitchen sink
-lyrics: Maria kept washing and started to think
-lyrics: Colleen found a bib in the back of my car
-lyrics: I said it's a napkin they give at a bar
-lyrics: I've got two toothbrushes, two kinds of soap
-lyrics: Two anniversaries, one envelope
-lyrics: I'm thinner, I'm jumpy, I'm losing my hair
-lyrics: I lie in my sleep and I'm not even there
-[section solo]
-bars: 16
+lyrics: I'll lend you half a pair of shades
+lyrics: We'll live on limes and lemonades
+lyrics: If you get cold, and you might not
+lyrics: I've got two arms, they run quite hot
+
 [section bridge]
 bars: 8
-lyrics: Friday I come with a rose in each hand
-lyrics: Neither lock turns, and I don't understand
-lyrics: Then I see them on Collins, at lunch, those two
-lyrics: Splitting a flan, and they look up like, "Who?"
+lyrics: Say you can't
+lyrics: (you can)
+lyrics: Say you won't
+lyrics: (you will)
+
 [section outro]
 bars: 8

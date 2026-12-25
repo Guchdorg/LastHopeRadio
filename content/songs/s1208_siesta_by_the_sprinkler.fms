@@ -1,55 +1,50 @@
-# good on the boat: 2026-12-25 rewrite
+# the band forgot to play: 2026-12 mainstream rewrite, batch 5
 id: s1208_siesta_by_the_sprinkler
-title: Good on the Boat
+title: The Band Forgot to Play
 artist: a182_pleasure_cruise
 year: 1988
 genre: pop80s
-mood: wry, defiant
-energy: 3
+mood: upbeat, tender
+energy: 4
 tod: day
 weather: any
 season: any
 phase: any
-themes: work, love, humor
+themes: love, night, humor
 vocal: group
 source: library
-bpm: 108
-style: sleek satirical 1988 latin synth pop, slinky fretless bass, lazy congas, glassy synth, muted trumpet, smug male lead, mocking group chorus
+bpm: 110
+key: C minor
+style: Late 1980s latin-tinged pop hit single built on congas, timbales and shimmering keyboards. Hard programmed drums up front in a slinky, heavily syncopated groove, with a bright overdriven guitar line and sharp, robotic synth stabs. A breezy mixed group sings in warm, easy unison. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 94731
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:40
+form: intro chorus verse chorus verse2 chorus solo chorus outro
 
 [section intro]
 bars: 8
-[section verse]
-bars: 8
-lyrics: I used to park cars at a club on the bay
-lyrics: She looked me all over and asked what I weigh
-lyrics: Now I've got loafers, I've got a gold chain
-lyrics: She calls me Antonio, Dwayne is my name
-lyrics: Her friends ask my business, she answers for me
-lyrics: "He's in imports," she says, and she pats at my knee
+
 [section chorus]
 bars: 8
-lyrics: I look good on the boat
-lyrics: Oh, I look good on the boat
-lyrics: She signs for the lunches, I oil up and float
-lyrics: She paid for the teeth and the tan and the coat
+lyrics: And the band forgot to play
+lyrics: (forgot, forgot)
+lyrics: When you walked up wet like that
+lyrics: The band forgot to play
+
+[section verse]
+bars: 8
+lyrics: You came dripping up the stairs
+lyrics: In a towel and a grin
+lyrics: The trumpet lost his breath
+lyrics: And the drums fell in
+
 [section verse2]
 bars: 8
-lyrics: At night when she wants me, she rings a brass bell
-lyrics: I come down the ladder, I do it quite well
-lyrics: I asked for a paycheck, she laughed till she cried
-lyrics: I asked for a Sunday, she kept me inside
-lyrics: My mother thinks I've got a job with a view
-lyrics: I told her I'm crew, and it's partially true
+lyrics: Now the singer's lost his words
+lyrics: And the waiter's lost his tray
+lyrics: You pull me by the belt
+lyrics: And you let the towel stray
+
 [section solo]
 bars: 8
-[section bridge]
-bars: 8
-lyrics: There's a new kid hosing the deck at the slip
-lyrics: Twenty-five, shoulders, a nice lower lip
-lyrics: She's asking his weight, and I know what that means
-lyrics: I'd better learn cooking or go back to jeans
+
 [section outro]
 bars: 8

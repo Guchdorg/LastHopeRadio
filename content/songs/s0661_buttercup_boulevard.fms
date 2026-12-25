@@ -1,55 +1,62 @@
-# closer than that: 2026-12-25 rewrite
+# louder than morning: 2026-12 mainstream rewrite, batch 5
 id: s0661_buttercup_boulevard
-title: Closer Than That
+title: Louder Than Morning
 artist: a071_rocket_summer_club
 year: 1985
 genre: pop80s
-mood: upbeat
+mood: upbeat, tender
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, love, humor
+themes: love, night
 vocal: group
 source: library
-bpm: 104
-style: slinky 1985 dance-floor funk synth-pop, fat popping synth bass, slow heavy drum machine, cowbell, call and response between husky female lead and adult male group, grinning heat
+bpm: 133
+key: A major
+style: Mid 1980s high-energy dance-floor synth-pop hit single built on galloping synth bass and huge stacked keyboards. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion and sharp, robotic synth stabs. A powerful man sings lead while the whole group shouts the hook. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 60037
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:32
+form: intro verse pre chorus verse2 pre chorus solo chorus post outro
 
 [section intro]
-bars: 4
-[section verse]
-bars: 12
-lyrics: You've been dancing like a fence post
-lyrics: Like a man who's scared to spill
-lyrics: Honey, I don't bite on weekdays
-lyrics: And it's Saturday, but still
-lyrics: Put that glass down on the speaker
-lyrics: Put your hand there, hold it still
-[section chorus]
-bars: 16
-lyrics: How close? Closer than that!
-lyrics: How slow? Slower than that!
-lyrics: I can still see daylight
-lyrics: Where your buckle should be at
-lyrics: How close? Closer!
-lyrics: Closer than that!
-[section verse2]
-bars: 12
-lyrics: Now you're sweating through your collar
-lyrics: Now you're breathing in my hair
-lyrics: I can feel your heart a-knocking
-lyrics: Like a neighbor on the stair
-lyrics: There's a rumor you've got rhythm
-lyrics: Come and prove it if you dare
-[section bridge]
 bars: 8
-lyrics: Left hip, yes sir
-lyrics: Right hip, yes ma'am
-lyrics: Oh Lord, what's that?
-lyrics: That's me. Here I am
+
+[section verse]
+bars: 8
+lyrics: Roof coming off in the middle of May
+lyrics: Shirt like a flag and you wave it my way
+lyrics: Sweat on the ceiling, stars on the drum
+
+[section pre]
+bars: 4
+lyrics: Ten, nine
+lyrics: Stay
+
+[section chorus]
+bars: 12
+lyrics: Louder than morning
+lyrics: (louder, louder)
+lyrics: Louder than the sun
+lyrics: Louder than morning
+lyrics: We have just begun
+lyrics: Louder than morning
+
+[section verse2]
+bars: 8
+lyrics: Lipstick on cuffs and a heel in your hand
+lyrics: Kissing in time to the back of the band
+lyrics: Dawn's at the window, let the thing come
+
+[section solo]
+bars: 8
+
+[section post]
+bars: 8
+lyrics: Go home, moon
+lyrics: (No, no)
+lyrics: Go home, moon
+lyrics: (No, no, no)
+
 [section outro]
 bars: 8

@@ -1,59 +1,55 @@
-# he doesn't dance: 2026-12-25 rewrite
+# where your ring was: 2026-12 mainstream rewrite, batch 5
 id: s1166_deck_chair_weather
-title: He Doesn't Dance
+title: Where Your Ring Was
 artist: a182_pleasure_cruise
 year: 1989
 genre: pop80s
-mood: upbeat, wry
-energy: 4
+mood: melancholy, tender
+energy: 2
 tod: evening, night
 weather: any
 season: any
 phase: any
-themes: love, night, humor
+themes: loss, love, memory
 vocal: group
 source: library
 bpm: 112
-style: hot 1989 latin house pop, house piano, rolling congas, new jack swing drums, funky bass, brass stabs, suave male lead, group shouted hook
+key: E major
+style: Late 1980s latin-tinged pop hit single built on congas, timbales and shimmering keyboards. Hard programmed drums up front in a slow, swaying pulse, with clean, clipped rhythm guitar, warm electric piano and soft, atmospheric synth pads. A breezy mixed group sings in warm, easy unison. The delivery is close and breathy, with almost no harmonies. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 96162
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:34
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
 bars: 8
-lyrics: He's parked at the table with a club soda glass
-lyrics: Checking the ball scores and letting it pass
-lyrics: You're tapping your heel like a woman in need
-lyrics: Of a man on the floor who can follow your lead
-lyrics: You've been sitting since nine in that coral dress
-lyrics: While he talks about mortgages, more or less
-lyrics: I'm not here to wreck what you've got at home
-lyrics: I'm only here for the length of a song
+lyrics: We met again by the water
+lyrics: You ordered something blue
+lyrics: You kept your left hand hidden
+lyrics: The way that people do
+
 [section chorus]
-bars: 8
-lyrics: He doesn't dance, but you do
-lyrics: So what's a woman to do
-lyrics: Put your hand here, let the congas come through
-lyrics: He doesn't dance, but you do
+bars: 12
+lyrics: There's a pale little line
+lyrics: Where your ring was
+lyrics: A pale little line
+lyrics: In the sun
+lyrics: Where your ring was
+
 [section verse2]
 bars: 8
-lyrics: He waves from his chair and he asks for the check
-lyrics: You're breathing warm on the side of my neck
-lyrics: One song was the deal and we're working on four
-lyrics: Your shoes are somewhere at the edge of the floor
-lyrics: Your hips tell a story your mouth wouldn't say
-lyrics: You haven't moved like that since your wedding day
-lyrics: He'll drive you home and he'll ask was it fun
-lyrics: You'll yawn and you'll tell him your dancing is done
-[section solo]
-bars: 8
+lyrics: I shouldn't ask what happened
+lyrics: I shouldn't pull my chair
+lyrics: I shouldn't be this hopeful
+lyrics: With sorrow sitting there
+
 [section bridge]
 bars: 8
-lyrics: If he'd get up, if he'd only try
-lyrics: I'd shake his hand and I'd kiss you goodbye
-lyrics: But look at him, brother, as stiff as a post
-lyrics: So one more merengue, the one you like most
+lyrics: Take your time
+lyrics: The tide is slow
+lyrics: Take your time
+lyrics: I won't go
+
 [section outro]
 bars: 8

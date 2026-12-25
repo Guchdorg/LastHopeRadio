@@ -1,57 +1,60 @@
-# gone at six-ten: 2026-12-25 rewrite
+# last two standing: 2026-12 mainstream rewrite, batch 5
 id: s0429_talent_show_tonight
-title: Gone at Six-Ten
+title: Last Two Standing
 artist: a071_rocket_summer_club
 year: 1985
 genre: pop80s
-mood: upbeat, melancholy
-energy: 4
+mood: tender, defiant
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: friends, love, night
+themes: love, night
 vocal: group
 source: library
-bpm: 124
-style: bittersweet 1985 dance synth-pop, minor key, big chiming keyboards, steady drum machine, pulsing bass, male lead with sweaty adult group chant, last dance urgency
+bpm: 86
+key: Eb major
+style: Mid 1980s high-energy dance-floor synth-pop hit single built on galloping synth bass and huge stacked keyboards. Hard programmed drums up front in a bouncing, danceable groove, with clean, clipped rhythm guitar, a saxophone answering the voice, warm electric piano and a bold lead-synth hook. A powerful man sings lead while the whole group shouts the hook. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 42921
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:29
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 4
+
 [section verse]
-bars: 16
-lyrics: Gina's got a job back East
-lyrics: Two years at the very least
-lyrics: Suitcase sitting with the coats
-lyrics: We all stand up and clear our throats
-lyrics: Everybody drinks to her
-lyrics: Rudy's words come out a blur
+bars: 4
+lyrics: The chairs are up
+lyrics: The crowd has thinned
+lyrics: They dim the lights
+lyrics: We don't give in
+
 [section chorus]
-bars: 16
-lyrics: She's gone at six-ten
-lyrics: Rudy, it's now or it's never again
-lyrics: So spin her, spin her, spin her, friend
-lyrics: Say it before the night comes to an end
-lyrics: She's gone, gone
-lyrics: Gone at six-ten
+bars: 8
+lyrics: Last two standing
+lyrics: You and me
+lyrics: Last two standing
+lyrics: Sore feet, sweet grin
+lyrics: Worth the blisters we'll be in
+lyrics: Last two standing
+
 [section verse2]
-bars: 16
-lyrics: Rudy's loved her since the spring
-lyrics: Never said a single thing
-lyrics: Now he's sweating through his tie
-lyrics: Dancing like a man who'll cry
-lyrics: He buys her one, he buys her two
-lyrics: He tells her nothing that is true
+bars: 4
+lyrics: They bet we'd quit
+lyrics: By spring, by June
+lyrics: We're swaying still
+lyrics: Without a tune
+
 [section solo]
 bars: 4
+
 [section bridge]
-bars: 16
-lyrics: Somebody's calling a cab for the train
-lyrics: Rudy says one thing. She says, "Say it again"
-lyrics: He says it louder, she looks at the floor
-lyrics: She says, "You idiot, what was April for?"
+bars: 8
+lyrics: Hold me up
+lyrics: I'll hold you too
+lyrics: Nobody left
+lyrics: To send us through
+lyrics: The door
+
 [section outro]
 bars: 4

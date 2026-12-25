@@ -109,15 +109,14 @@ I'm wearing slippers, so I'm out.
 
 @intro_s1004_01
 #: category=intro for_song=s1004_cash_it_and_dance
-Moxie Rae, with I Had Money on You.
-She backed a singing man like a racehorse.
-Read things before you sign them. I'm only saying.
+Moxie Rae is taking bids. Make Me an Offer.
+All I have is half a sleeve of crackers.
+I don't think she'd go for it.
 
 @intro_s1005_01
 #: category=intro for_song=s1005_take_back_the_last_goodbye
-Moxie Rae, I Kept the Helmet.
-She got rid of everything of his but one thing.
-I kept a mug. It doesn't have the same pull.
+Moxie Rae, slowing down and standing firm.
+Take Your Sorry Back.
 
 @intro_s1006_01
 #: category=intro for_song=s1006_forgive_me_monday_morning

@@ -140,9 +140,8 @@ I haven't got a boss anymore, so I'm fine.
 
 @intro_s1208_01
 #: category=intro for_song=s1208_siesta_by_the_sprinkler
-Pleasure Cruise, Good on the Boat.
-A parking attendant finds a new line of work.
-I don't think there's a pension.
+Pleasure Cruise reports a work stoppage. The Band Forgot to Play.
+I'd have carried on. I can't see a thing from here.
 
 @intro_s1209_01
 #: category=intro for_song=s1209_dryer_lint_confessions

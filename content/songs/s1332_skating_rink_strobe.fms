@@ -1,65 +1,49 @@
-# that's my chorus: 2026-12-25 rewrite
+# one button at a time: 2026-12 mainstream rewrite, batch 5
 id: s1332_skating_rink_strobe
-title: That's My Chorus
+title: One Button at a Time
 artist: a181_moxie_rae
 year: 1992
 genre: pop80s
-mood: tense, wry
-energy: 5
+mood: upbeat, tender
+energy: 3
 tod: day
 weather: any
 season: any
 phase: any
-themes: work, love
+themes: love, night
 vocal: f
 source: library
-bpm: 128
-style: furious 1992 dance-pop house, minor key, hammering kick, sharp piano stabs, snapping snare, gritty belting adult female vocal, shouted chant hook
+bpm: 82
+key: F major
+style: Early 1990s street-smart pop dance hit single built on hard, hip beats and bright synth hooks. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion, clean, clipped rhythm guitar and a bold lead-synth hook. A sassy, rhythmic woman snaps the verses and sings the hooks. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 62262
-form: intro verse chorus verse2 chorus bridge chorus chorus outro
-# est 2:45
+form: intro verse chorus verse2 chorus solo chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Rolling down on Broadway
-lyrics: With the radio high
-lyrics: There's a man I cooked for
-lyrics: Singing, and it's mine
-lyrics: Word for word and note for note
-lyrics: That's the thing I wrote
-lyrics: Sitting on your bathtub
-lyrics: Wearing just your coat
+bars: 4
+lyrics: Door is closed, the clock can wait
+lyrics: I like you when you hesitate
+lyrics: No hurry in these hands of mine
+
 [section chorus]
 bars: 8
-lyrics: That's my chorus
-lyrics: Get it out your mouth
-lyrics: That's my chorus
-lyrics: I know what it's about
-lyrics: I wrote it crying
-lyrics: You sing it like a game
-lyrics: That's my chorus
-lyrics: With another name
+lyrics: One button at a time
+lyrics: One button at a time
+lyrics: Two down, and you're biting your lip
+lyrics: One button at a time
+lyrics: (one at a time)
+
 [section verse2]
-bars: 16
-lyrics: Now you've got a tall hat
-lyrics: Now you've got a bus
-lyrics: You tell the magazines
-lyrics: It was never about us
-lyrics: Say it came one evening
-lyrics: As a gift from up above
-lyrics: Honey, that was Tuesday
-lyrics: And we'd just made love
-[section bridge]
+bars: 4
+lyrics: Halfway down, you try to chat
+lyrics: Something, something, this and that
+lyrics: Your earring's caught, your shoe's gone flat
+
+[section solo]
 bars: 8
-lyrics: But I've got a cassette
-lyrics: And the date on it's clear
-lyrics: There's me and my guitar
-lyrics: There's you snoring, dear
-lyrics: My lawyer played it Monday
-lyrics: Three times and then four
-lyrics: He likes it when I'm singing
-lyrics: He loves it when you snore
+
 [section outro]
 bars: 8

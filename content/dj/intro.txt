@@ -225,9 +225,7 @@ Now she has the clipboard.
 
 @intro_s0089_01
 #: category=intro for_song=s0089_locker_number_seven
-Chip Valentine was on every bedroom wall in my school.
-Not mine. Okay, maybe mine.
-How Was Tuesday.
+Chip Valentine, hurting very smoothly. Say the Other Name.
 
 @intro_s0090_01
 #: category=intro for_song=s0090_midnight_platform
@@ -237,9 +235,8 @@ Last Car North.
 
 @intro_s0092_01
 #: category=intro for_song=s0092_sparklers
-Rocket Summer Club, Barefoot by Midnight.
-There's a pile of shoes by the dance floor.
-Nobody's going to find the right pair.
+Rocket Summer Club, with advice for a room full of shy people.
+Somebody Go First.
 
 @intro_s0097_01
 #: category=intro for_song=s0097_quarter_in_the_payphone
@@ -724,9 +721,7 @@ Harmonies help.
 
 @intro_s0248_01
 #: category=intro for_song=s0248_grounded_till_graduation
-This is Every Red Light, from Chip Valentine.
-A dad drives his boy back on a Sunday.
-Very slowly.
+Chip Valentine put real effort in. Dressed Up for You.
 
 @intro_s0251_01
 #: category=intro for_song=s0251_before_mom_gets_home
@@ -823,9 +818,8 @@ I Asked Her Daddy First, by Amos Tenney.
 
 @intro_s0293_01
 #: category=intro for_song=s0293_skating_rink_slow_song days=3-
-A man on his knees in a wet suit.
-Chip Valentine, Let the Sprinklers Run.
-Last Hope Radio. Bring a towel.
+Chip Valentine is completely fine. He'd like that known.
+Too Smooth to Cry.
 
 @intro_s0296_01
 #: category=intro for_song=s0296_dress_rehearsal_heart
@@ -1119,9 +1113,7 @@ That's a tough job.
 
 @intro_s0428_01
 #: category=intro for_song=s0428_two_quarters_and_a_slice
-Two women compare notes over salad.
-Chip Valentine, with They Had Lunch.
-It goes badly for one person.
+Chip Valentine, emptying his pockets. I Gave Back Every Key.
 
 @intro_s0431_01
 #: category=intro for_song=s0431_grocery_store_choreography
@@ -1321,9 +1313,8 @@ Tell Me What You Dreamed, from Dell and Josie Pardue.
 
 @intro_s0518_01
 #: category=intro for_song=s0518_stay_up_past_midnight
-She comes home late with a very good story.
-He knows it. He wrote it.
-Chip Valentine, Those Are My Lies.
+Chip Valentine pleads Guilty of Charm.
+The evidence is all over the record.
 
 @intro_s0521_01
 #: category=intro for_song=s0521_after_midnight_request_line days=3-
@@ -1542,9 +1533,8 @@ Dial Glowing Green, from Bonnie Jean Foxworth.
 
 @intro_s0621_01
 #: category=intro for_song=s0621_cannonball_day days=3-
-Rocket Summer Club, The Walls Are Sweating.
-Sixty tickets, ninety people, no air.
-Crack a door before you turn this up.
+Rocket Summer Club doing renovations. Kick the Ceiling Out.
+Ask your landlord. Or don't.
 
 @intro_s0623_01
 #: category=intro for_song=s0623_thunder_at_the_drive_in
@@ -1630,9 +1620,7 @@ One hundred point four.
 
 @intro_s0661_01
 #: category=intro for_song=s0661_buttercup_boulevard
-Rocket Summer Club, Closer Than That.
-She asks, the whole room answers.
-I answered too. I'm alone in here.
+Rocket Summer Club, arguing with the sunrise. Louder Than Morning.
 
 @intro_s0663_01
 #: category=intro for_song=s0663_swept_the_porch_for_nobody
