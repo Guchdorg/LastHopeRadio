@@ -1,52 +1,54 @@
-# till sunday at six: 2026-12-25 rewrite
+# red dress in july: 2026-12 mainstream rewrite, batch 5
 id: s0296_dress_rehearsal_heart
-title: Till Sunday at Six
+title: Red Dress in July
 artist: a075_mandy_kessler
 year: 1991
 genre: pop80s
-mood: melancholy, tender
-energy: 2
+mood: upbeat, tender
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: family, loss, home
+themes: love, humor
 vocal: f
 source: library
-bpm: 76
-style: 1991 slow jam ballad, minor key, soft drum machine, warm synth bass, lonely electric piano, frank aching adult female vocal, intimate and bare
+bpm: 124
+key: E major
+style: Early 1990s adult pop hit single built on moody electric keyboards and a rolling bass. Hard programmed drums up front in a slinky, heavily syncopated groove, with busy hand percussion, strummed acoustic guitar and piano chords. A warm, frank woman sings with a smoky low register. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 11063
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:57
+form: chorus verse chorus verse2 chorus bridge solo chorus outro
 
-[section intro]
-bars: 4
-[section verse]
-bars: 8
-lyrics: His father pulls up at six on the dot
-lyrics: I zip up his jacket, I check what he's got
-lyrics: One plastic dragon, two pairs of socks
-lyrics: I smile till the taillights are clear of the block
 [section chorus]
-bars: 8
-lyrics: Till Sunday at six
-lyrics: The quiet comes to call
-lyrics: Till Sunday at six
-lyrics: I hear the clock in the hall
-lyrics: I've been somebody's mother, I've been somebody's wife
-lyrics: Till Sunday at six
-lyrics: I go looking for my life
+bars: 12
+lyrics: You suit me, you suit me
+lyrics: Like a red dress in July
+lyrics: You suit me, you suit me
+lyrics: And I'm not even shy
+
+[section verse]
+bars: 12
+lyrics: I tried on clever
+lyrics: I tried on sweet
+lyrics: I tried a tall one
+lyrics: With two left feet
+
 [section verse2]
-bars: 8
-lyrics: The first one, I scrubbed every tile in the bath
-lyrics: The next one, I drove by their house, don't laugh
-lyrics: She'd put in petunias, he'd painted the door
-lyrics: He wouldn't paint nothing for me before
+bars: 12
+lyrics: Turn around, baby
+lyrics: Let me see
+lyrics: Every little angle
+lyrics: Looks good next to me
+
 [section bridge]
-bars: 8
-lyrics: This Friday I wore something red out to eat
-lyrics: A table for one, and I took the best seat
-lyrics: The waiter looked sorry, I said, "Don't be.
-lyrics: I've been dishing it out for eight years. Feed me."
+bars: 12
+lyrics: No returns (no, no)
+lyrics: No exchange (no, no)
+lyrics: I like the fit
+lyrics: Don't you ever change
+
+[section solo]
+bars: 12
+
 [section outro]
-bars: 4
+bars: 12

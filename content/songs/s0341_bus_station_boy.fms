@@ -1,53 +1,59 @@
-# he can count: 2026-12-25 rewrite
+# warmer: 2026-12 mainstream rewrite, batch 5
 id: s0341_bus_station_boy
-title: He Can Count
+title: Warmer
 artist: a075_mandy_kessler
 year: 1991
 genre: pop80s
-mood: defiant, wry
+mood: upbeat, tender
 energy: 4
 tod: day, evening
 weather: any
 season: any
 phase: any
-themes: love, humor, work
+themes: love, night
 vocal: f
 source: library
-bpm: 108
-style: sassy 1991 new jack swing pop, punchy drum machine, synth brass stabs, rolling bass, bright frank adult female vocal, spoken asides, confident and amused
+bpm: 111
+key: B minor
+style: Early 1990s adult pop hit single built on moody electric keyboards and a rolling bass. A crisp drum machine in a slinky, heavily syncopated groove, with a bright overdriven guitar line and a bold lead-synth hook. A warm, frank woman sings with a smoky low register. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 6266
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:33
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
-bars: 16
-lyrics: The girls at the claims desk are counting the years
-lyrics: They count them out loud so I'm sure that it's clear
-lyrics: He's twenty-seven, I'm thirty-nine
-lyrics: They say it the way that you'd say "a fine"
-lyrics: Donna's been married since God was a lad
-lyrics: To Earl and his chair, and she's hardly been glad
+bars: 8
+lyrics: You're by the door
+lyrics: Ice in your glass
+lyrics: Playing it careful
+lyrics: Letting me pass
+
 [section chorus]
-bars: 16
-lyrics: He can count, girls, he can count
-lyrics: He counted my birthdays, he's fine with the amount
-lyrics: He added it up and he checked it twice
-lyrics: He's back on my porch, so it must add up nice
+bars: 12
+lyrics: Warmer, warmer
+lyrics: (there, there)
+lyrics: Cold at my elbow
+lyrics: Hot in my hair
+lyrics: Warmer, warmer
+lyrics: Don't you stop there
+
 [section verse2]
-bars: 16
-lyrics: He fixes transmissions, he pays his own way
-lyrics: He cooks with real garlic, he calls when he'll say
-lyrics: He's got his own lease and he's got his own comb
-lyrics: He knows where I keep things and when to go home
-lyrics: He lets me get all of a sentence through
-lyrics: Donna, when did your Earl do that for you?
+bars: 8
+lyrics: Try the left shoulder
+lyrics: Try the low back
+lyrics: Now you're a student
+lyrics: Getting the knack
+
+[section solo]
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: Sure, there may come a day when he wants something new
-lyrics: Somebody smoother with no rent overdue
-lyrics: Maybe he will, girls, and maybe he won't
-lyrics: I married my own age, and look how that went
+lyrics: Close your eyes
+lyrics: Open your hand
+lyrics: Find me by mouth
+lyrics: And I'll know where you land
+
 [section outro]
-bars: 4
+bars: 8

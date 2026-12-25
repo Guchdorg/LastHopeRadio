@@ -1,59 +1,59 @@
-# four dollars an hour: 2026-12-25 rewrite
+# come back honest: 2026-12 mainstream rewrite, batch 5
 id: s0095_sun_through_the_screen_door
-title: Four Dollars an Hour
+title: Come Back Honest
 artist: a075_mandy_kessler
 year: 1991
 genre: pop80s
-mood: defiant, wry
-energy: 4
+mood: tender, defiant
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night, humor
+themes: love, hope
 vocal: f
 source: library
-bpm: 100
-style: sultry 1991 adult pop, new jack swing drum machine, rolling synth bass, warm electric piano, frank husky adult female vocal, stacked harmonies, grown and teasing
+bpm: 94
+key: C major
+style: Early 1990s adult pop hit single built on moody electric keyboards and a rolling bass. Big, punchy drums in a straight, driving beat, with clean, clipped rhythm guitar, a saxophone answering the voice, warm electric piano and soft, atmospheric synth pads. A warm, frank woman sings with a smoky low register. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 9501
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:02
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
-bars: 16
-lyrics: We're parked two houses down the street
-lyrics: You've got the heater on my feet
-lyrics: I told the sitter half past ten
-lyrics: It's ten fifteen, do that again
-lyrics: Mrs. Dudek knits and waits
-lyrics: She charges extra when I'm late
-lyrics: I've got nine dollars and a dime
-lyrics: Let's see how much that buys in time
+bars: 8
+lyrics: You can bring your coat
+lyrics: You can bring that grin
+lyrics: Leave the pretty story
+lyrics: Before you come in
+
 [section chorus]
 bars: 8
-lyrics: Four dollars an hour, and worth every cent
-lyrics: Kiss me like I'm not behind on the rent
-lyrics: The windows are fogging, the meter runs on
-lyrics: Four dollars an hour till the money's all gone
+lyrics: Come back honest
+lyrics: Or don't come back at all
+lyrics: I still want you
+lyrics: With your coat in my hall
+lyrics: Come back honest
+
 [section verse2]
-bars: 16
-lyrics: You're twenty-seven, you've got all night
-lyrics: You want to wait till the moment's right
-lyrics: Honey, this moment's on the clock
-lyrics: So hush a minute and check that lock
-lyrics: I haven't folded up like this
-lyrics: Since nineteen eighty, for a lesser kiss
-lyrics: There's a gearshift jabbing into me
-lyrics: And my kid's left sneaker under my knee
+bars: 8
+lyrics: You called from your pillow
+lyrics: With a band playing loud
+lyrics: Funny, that pillow
+lyrics: Sounded like a crowd
+
 [section solo]
-bars: 4
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: The porch light blinks, it blinks again
-lyrics: She's tapping on her watch, and then
-lyrics: I roll the window down and shout
-lyrics: "Another hour! I'm not coming out!"
+lyrics: Say it plain
+lyrics: (say it plain)
+lyrics: Say it slow
+lyrics: If you're staying
+lyrics: Take your watch off slow
+
 [section outro]
-bars: 4
+bars: 8

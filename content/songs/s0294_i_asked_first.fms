@@ -1,55 +1,56 @@
-# nice to meet you: 2026-12-25 rewrite
+# watch me smile: 2026-12 mainstream rewrite, batch 5
 id: s0294_i_asked_first
-title: Nice to Meet You
+title: Watch Me Smile
 artist: a070_kimi_laurent
 year: 1990
 genre: pop80s
-mood: tense, wry
+mood: melancholy, defiant
 energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, work, night
+themes: loss
 vocal: f
 source: library
-bpm: 88
-style: sly 1990 slow jam, minor key, snapping new jack drum machine, fat synth bass, glassy electric piano, close breathy adult female vocal, whispered asides, secretive heat
+bpm: 94
+key: C major
+style: Early 1990s bright dance-pop hit single built on snappy drums and bright synth bells. A crisp drum machine in a straight, driving beat, with busy hand percussion, strummed acoustic guitar and a bold lead-synth hook. A light, sly young woman in her twenties sings with crisp, teasing rhythm. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 10989
 form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:16
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: The trade dinner ballroom, table nine
-lyrics: There's blood between your firm and mine
-lyrics: Your chairman says, "Have you met Mr. Dane?"
-lyrics: And I put out my hand like I don't know your name
-lyrics: You say you have heard I am tough to beat
-lyrics: I say I've heard things, and I take my seat
-lyrics: I know why you're wearing your collar so high
-lyrics: I did that this morning. I look you in the eye
+bars: 8
+lyrics: There you are
+lyrics: With someone new
+lyrics: I've got a face
+lyrics: I made for you
+
 [section chorus]
 bars: 8
-lyrics: Nice to meet you, Mr. Dane
-lyrics: I hear you're ruthless, what a shame
-lyrics: Shake my hand and let it go
-lyrics: Nice to meet you. No one knows
+lyrics: Watch me smile
+lyrics: Watch me shine
+lyrics: Not one tear
+lyrics: Out of line
+lyrics: Go on and look a while
+lyrics: Watch me smile
+
 [section verse2]
-bars: 12
-lyrics: You toast my president, you praise our year
-lyrics: You ask for the salt and our fingers are near
-lyrics: You tell the whole table you live all alone
-lyrics: That there's no one who calls and there's no one at home
-lyrics: Somebody's wife wants to fix you up
-lyrics: With her sister in Rye, and I nearly stand up
+bars: 8
+lyrics: I toss my head
+lyrics: I laugh on cue
+lyrics: I've got on the earrings
+lyrics: I got from you
+
 [section bridge]
 bars: 8
-lyrics: In May there's a merger, it's coming, they say
-lyrics: One of our desks will be carried away
-lyrics: Would you still want me if I got your chair?
-lyrics: You're watching the exit. I'll meet you there
+lyrics: Oh, don't go
+lyrics: (don't go)
+lyrics: There, I said it
+lyrics: Now you know
+
 [section outro]
-bars: 4
+bars: 8

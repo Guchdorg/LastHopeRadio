@@ -1,55 +1,56 @@
-# i kept the key: 2026-12-25 rewrite
+# dip me low: 2026-12 mainstream rewrite, batch 5
 id: s0520_wish_on_a_blinking_plane
-title: I Kept the Key
+title: Dip Me Low
 artist: a070_kimi_laurent
 year: 1989
 genre: pop80s
-mood: melancholy, tense
-energy: 3
+mood: upbeat, tender
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, memory, night
+themes: love, night
 vocal: f
 source: library
-bpm: 96
-style: moody 1989 synth pop ballad, minor key, pulsing muted synth bass, gated snare, lonely saxophone, hushed confessional adult female vocal rising to full voice on the hook
+bpm: 121
+key: D minor
+style: Late 1980s bright dance-pop hit single built on snappy drums and bright synth bells. A crisp drum machine in a bouncing, danceable groove, with piano chords and sharp, robotic synth stabs. A light, sly young woman in her twenties sings with crisp, teasing rhythm. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 49922
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:00
+form: intro chorus verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 4
-[section verse]
-bars: 16
-lyrics: You're in Chicago till Friday, it says in the trades
-lyrics: So I walk to West Tenth when the office light fades
-lyrics: The super is sleeping, the third stair complains
-lyrics: I've been here in August, I've been when it rains
-lyrics: I don't light the lamp and I don't touch the mail
-lyrics: I sit in your armchair like someone on bail
-lyrics: I pour a short one from your second-best rye
-lyrics: I wash out the glass and I polish it dry
-[section chorus]
 bars: 8
-lyrics: I kept the key, I kept the key
-lyrics: Gave back the ring and the records, I kept the key
-lyrics: I'm doing so well, ask anybody but me
-lyrics: I kept the key
-[section verse2]
+
+[section chorus]
 bars: 12
-lyrics: There's tea in the cupboard, you never drink tea
-lyrics: And one silver earring where mine used to be
-lyrics: She's got better taste than I thought that you had
-lyrics: She folds up your sweaters. I'm trying to be glad
-lyrics: I hold it a minute, I think of the drain
-lyrics: Then I set it back gently. I'm not that insane
+lyrics: Dip me low
+lyrics: (low, low)
+lyrics: Till my hair sweeps the floor
+lyrics: Dip me low
+lyrics: (low, low)
+lyrics: Hold me there, hold me more
+
+[section verse]
+bars: 8
+lyrics: One arm under
+lyrics: All my weight
+lyrics: Your mouth above me
+lyrics: Making me wait
+
+[section verse2]
+bars: 8
+lyrics: They're stacking chairs
+lyrics: The band's gone home
+lyrics: I've got a sofa
+lyrics: You've got to be shown
+
 [section bridge]
 bars: 8
-lyrics: Tonight there's a footstep, it's you on the stair
-lyrics: A day and a half before you should be there
-lyrics: You stop in the doorway, you don't try the light
-lyrics: And you say, very softly, "I hoped that you might"
+lyrics: Don't let go
+lyrics: Don't you dare
+lyrics: Upside down
+lyrics: I like it there
+
 [section outro]
 bars: 8

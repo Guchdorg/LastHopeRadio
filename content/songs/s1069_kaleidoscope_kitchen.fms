@@ -1,53 +1,57 @@
-# till the needle lifts: 2026-12-25 rewrite
+# i don't behave: 2026-12 mainstream rewrite, batch 5
 id: s1069_kaleidoscope_kitchen
-title: Till the Needle Lifts
+title: I Don't Behave
 artist: a218_jericho_satin
 year: 1987
 genre: pop80s
-mood: tender, tense
-energy: 2
+mood: upbeat, defiant
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: humor, love
 vocal: m
-bpm: 76
-style: steamy 1987 Minneapolis slow jam, minor key, sparse drum machine, rubbery synth bass, muted scratch guitar, lush synth pads, aching falsetto male vocal, whispered lines
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:35
 source: library
+bpm: 108
+key: E major
+style: Late 1980s minimal funk-pop hit single built on a dry drum machine and scratchy funk guitar. A crisp drum machine in a bouncing, danceable groove, with piano chords and sharp, robotic synth stabs. A man sings in a teasing, airy falsetto. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 61015
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
-bars: 4
-[section verse]
-bars: 12
-lyrics: You sit on that end and I'll sit over here
-lyrics: I pour us two glasses of something clear
-lyrics: Five songs on this side, and I chose them all slow
-lyrics: I made us a rule, and I want you to know
-lyrics: No finger, no ankle, no innocent kiss
-lyrics: You laugh and you tell me there's nothing to this
-[section chorus]
 bars: 8
-lyrics: Not till the needle lifts
-lyrics: Ooh, not till the needle lifts
-lyrics: You can look, you can sigh, you can squirm in your seat
-lyrics: Not till the needle lifts
-[section verse2]
+
+[section verse]
+bars: 8
+lyrics: You patted the sofa
+lyrics: Said, sit like a saint
+lyrics: I'm good at a lot
+lyrics: But that one I ain't
+
+[section chorus]
 bars: 12
-lyrics: Song number two and you've kicked off a shoe
-lyrics: There's nothing against it, so I kick mine too
-lyrics: Song number three, you're unpinning your hair
-lyrics: You shake it out slow like I'm not even there
-lyrics: Song number four and I'm losing my mind
-lyrics: I'm sitting on both of these fingers of mine
+lyrics: I don't behave
+lyrics: (no, no)
+lyrics: Not when you look like that
+lyrics: I don't behave
+lyrics: (oh, no)
+lyrics: So make me pay for that
+lyrics: I don't behave
+
+[section verse2]
+bars: 8
+lyrics: I'll spill the champagne
+lyrics: I'll kiss your wrist
+lyrics: You've got a rule
+lyrics: I must have missed
+
 [section bridge]
 bars: 8
-lyrics: Last song is long and it goes on and on
-lyrics: I'd like to have words with whoever wrote that song
-lyrics: You kneel by the player, your hand near my knees
-lyrics: "What if I bumped it?" Oh, baby. Yes. Please
+lyrics: Scold me, scold me
+lyrics: Shake your head
+lyrics: You're smiling at
+lyrics: Every word I said
+
 [section outro]
 bars: 8

@@ -1,55 +1,59 @@
-# such a family man: 2026-12-25 rewrite
+# expensive nothing: 2026-12 mainstream rewrite, batch 5
 id: s0740_blanket_fort_headquarters
-title: Such a Family Man
+title: Expensive Nothing
 artist: a076_pastel_riot
 year: 1988
 genre: pop80s
-mood: tense, wry
+mood: upbeat, defiant
 energy: 4
 tod: any
 weather: any
 season: any
 phase: any
-themes: humor, small_town, family
+themes: humor
 vocal: group
 source: library
-bpm: 112
-style: satirical 1988 synth-pop, minor key, marching drum machine, stabbing organ keyboards, jagged guitar, deadpan male lead with a prim mocking group chorus
+bpm: 119
+key: D major
+style: Late 1980s sharp-edged synth-pop hit single built on stabbing keyboards and choppy guitar. Big, punchy drums in a bouncing, danceable groove, with bright horn stabs. A sneering woman and a cool man spit the verses and chant the hooks. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 81956
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:26
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
-bars: 16
-lyrics: His face on a billboard is ten yards wide
-lyrics: With the wife and the spaniel and kids at his side
-lyrics: He wants all the bars shut by ten every night
-lyrics: He says a good marriage is worth a good fight
-lyrics: On Monday he stands up at county hall
-lyrics: To weep for our morals and pray for us all
+bars: 8
+lyrics: A silver chair
+lyrics: You can't sit in
+lyrics: A crystal egg
+lyrics: A golden pin
+
 [section chorus]
-bars: 16
-lyrics: Such a family man
-lyrics: Such a family man
-lyrics: He liked it so well that he went and got two
-lyrics: One on this side and one over the bridge too
-lyrics: Such a family man
-lyrics: Vote for the family man
+bars: 12
+lyrics: Expensive nothing
+lyrics: (buy two, buy two)
+lyrics: Expensive nothing
+lyrics: (it's so you, so you)
+lyrics: Wrap it up, ring it through
+lyrics: Expensive nothing
+
 [section verse2]
-bars: 16
-lyrics: On Wednesdays and Fridays he's working so late
-lyrics: He's carving a roast on a Hoosier plate
-lyrics: One calls him Russell, one calls him Russ
-lyrics: He tells them both nightly the trouble's with us
-lyrics: He buys the same nightgown, he buys it times two
-lyrics: So he never forgets which one he gave to who
+bars: 8
+lyrics: A hat for your hat
+lyrics: A key to no door
+lyrics: A very small spoon
+lyrics: You've been waiting for
+
+[section solo]
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: My cousin does hair and she's had them both in
-lyrics: Each showing pictures, each one with his grin
-lyrics: She could blow it apart with one word from her chair
-lyrics: The election is Tuesday. She's taking great care
+lyrics: Bought her (bought her)
+lyrics: Boxed her (boxed her)
+lyrics: Not me, mister
+lyrics: I'm out of stock
+
 [section outro]
-bars: 4
+bars: 8

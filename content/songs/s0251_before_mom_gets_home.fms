@@ -1,57 +1,56 @@
-# not that tired: 2026-12-25 rewrite
+# the whole of you: 2026-12 mainstream rewrite, batch 5
 id: s0251_before_mom_gets_home
-title: Not That Tired
+title: The Whole of You
 artist: a075_mandy_kessler
 year: 1991
 genre: pop80s
-mood: defiant, wry
+mood: tender, defiant
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night, work
+themes: love
 vocal: f
 source: library
-bpm: 114
-style: 1991 house pop, pounding house piano, deep synth bass, crisp drum machine, frank warm adult female vocal, gospel backing voices, late night heat
+bpm: 133
+key: Eb major
+style: Early 1990s adult pop hit single built on moody electric keyboards and a rolling bass. Big, punchy drums in a straight, driving beat, with a bright overdriven guitar line and warm electric piano. A warm, frank woman sings with a smoky low register. The delivery is dry and direct, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 33381
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:31
+form: intro verse pre chorus verse2 pre chorus solo chorus outro
 
 [section intro]
-bars: 4
-[section verse]
-bars: 16
-lyrics: Ten hours on my feet on the surgical floor
-lyrics: I kicked off my shoes by the kitchen door
-lyrics: I signed for a field trip, I scrubbed out a pan
-lyrics: I ate standing up with a fork from the can
-lyrics: Then you call at nine with your sorry voice
-lyrics: Saying, "Get some sleep," like I've got no choice
-[section chorus]
-bars: 16
-lyrics: I'm tired, but I'm not that tired
-lyrics: Get over here before I'm through
-lyrics: I've still got one live wire
-lyrics: And it runs from me to you
-lyrics: I'm tired
-lyrics: But not that tired
-[section verse2]
-bars: 16
-lyrics: I might doze off on your shoulder at first
-lyrics: I've been called boring, I've been called worse
-lyrics: Just rub where it aches and we'll see who is beat
-lyrics: Start at my neck and work down to my feet
-lyrics: The alarm's set for five and it's quarter past one
-lyrics: And there's one thing tonight that I still haven't done
-[section solo]
-bars: 4
-[section bridge]
 bars: 8
-lyrics: My ex used to sigh when I yawned in his face
-lyrics: And roll to the wall with a hurt little face
-lyrics: But you only laugh, and you put on a pot
-lyrics: And you ask me what kind of tired I've got
-[section outro]
+
+[section verse]
+bars: 8
+lyrics: Half a smile
+lyrics: Half a yes
+lyrics: What's in your fist?
+lyrics: Go on, confess
+
+[section pre]
 bars: 4
+lyrics: I don't want a taste
+lyrics: I don't want a few
+
+[section chorus]
+bars: 12
+lyrics: I want the whole of you
+lyrics: The whole of you
+lyrics: The bad mood, the big talk
+lyrics: The three a.m. too
+lyrics: I want the whole of you
+
+[section verse2]
+bars: 8
+lyrics: Show me the temper
+lyrics: Show me the doubt
+lyrics: I've got the room
+lyrics: So let it all out
+
+[section solo]
+bars: 8
+
+[section outro]
+bars: 8

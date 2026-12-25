@@ -1,56 +1,53 @@
-# honk from the driveway: 2026-12-25 rewrite
+# who showed you that: 2026-12 mainstream rewrite, batch 5
 id: s0521_after_midnight_request_line
-title: Honk From the Driveway
+title: Who Showed You That
 artist: a075_mandy_kessler
 year: 1991
 genre: pop80s
-mood: tense, defiant
-energy: 4
+mood: tender, tense
+energy: 3
 tod: morning, day
 weather: any
 season: any
 phase: any
-themes: family, love, home
+themes: love, loss
 vocal: f
 source: library
-bpm: 104
-style: dark 1991 new jack swing pop, minor key, hard swinging drum machine, growling synth bass, sharp keyboard stabs, firm frank adult female vocal, shouted backing hook
+bpm: 70
+key: E minor
+style: Early 1990s adult pop hit single built on moody electric keyboards and a rolling bass. Steady, uncluttered drums in a slinky, heavily syncopated groove, with busy hand percussion, clean, clipped rhythm guitar, bright horn stabs, warm electric piano and soft, atmospheric synth pads. A warm, frank woman sings with a smoky low register. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 49923
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:23
+form: intro verse chorus verse2 chorus solo chorus outro
 
 [section intro]
 bars: 4
+
 [section verse]
-bars: 16
-lyrics: Saturday morning you're up on my porch
-lyrics: Wearing the aftershave I bought you, of course
-lyrics: You've got a new haircut, you've dropped a few pounds
-lyrics: You're asking if maybe you might come around
-lyrics: She moved to Fort Wayne and she took the good chairs
-lyrics: Now you're admiring the paint on my stairs
-lyrics: You say you've been thinking, you say you've been blue
-lyrics: That's a long stretch of thinking for someone like you
+bars: 4
+lyrics: You kiss me different
+lyrics: Slower on the end
+lyrics: A brand new habit
+lyrics: From a brand new friend
+
 [section chorus]
-bars: 16
-lyrics: Just honk from the driveway
-lyrics: Don't ring my bell
-lyrics: Keep both hands on the wheel
-lyrics: I wish you well
-lyrics: You had a key, you had a life
-lyrics: You had a home and you had a wife
-lyrics: Honk from the driveway
+bars: 8
+lyrics: Who showed you that
+lyrics: (who, who)
+lyrics: It wasn't me
+lyrics: Who showed you that
+lyrics: (who, who)
+lyrics: Don't say it came for free
+lyrics: Who showed you that
+
 [section verse2]
-bars: 8
-lyrics: I know that look, I've fallen for it twice
-lyrics: Once at the Speedway, once covered in rice
-lyrics: You talked of forever with your shirt hanging loose
-lyrics: Now you want a hot supper and a bed you can use
-[section bridge]
-bars: 8
-lyrics: And yes, for a second, with the sun on your neck
-lyrics: I thought about coffee, I thought, what the heck
-lyrics: But our boy just quit asking at night where you are
-lyrics: I won't start that again. Go wait in the car
+bars: 4
+lyrics: A turn of the wrist
+lyrics: A word in the dark
+lyrics: Some other perfume
+lyrics: Has left its mark
+
+[section solo]
+bars: 4
+
 [section outro]
 bars: 4

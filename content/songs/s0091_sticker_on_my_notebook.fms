@@ -1,61 +1,59 @@
-# you quoted me: 2026-12-25 rewrite
+# nice try: 2026-12 mainstream rewrite, batch 5
 id: s0091_sticker_on_my_notebook
-title: You Quoted Me
+title: Nice Try
 artist: a070_kimi_laurent
 year: 1990
 genre: pop80s
-mood: tense, wry
+mood: defiant, tender
 energy: 4
 tod: day
 weather: any
 season: any
 phase: any
-themes: love, work
+themes: love, humor
 vocal: f
 source: library
-bpm: 118
-style: biting 1990 house pop, minor key, stabbing house piano, punchy synth bass, crisp drum machine, sharp confident adult female vocal, gang shouts on the hook
+bpm: 105
+key: A minor
+style: Early 1990s bright dance-pop hit single built on snappy drums and bright synth bells. Hard programmed drums up front in a bouncing, danceable groove, with busy hand percussion and sharp, robotic synth stabs. A light, sly young woman in her twenties sings with crisp, teasing rhythm. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 9101
-form: intro verse pre-chorus chorus verse2 pre-chorus chorus bridge chorus outro
-# est 2:59
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Monday at ten in the glass-walled room
-lyrics: Adrian, you stand in your charcoal suit
-lyrics: You clear your throat and you turn the chart
-lyrics: And there is my line, and you've got it by heart
-lyrics: I said it Saturday, half asleep
-lyrics: With your chin on my shoulder under the sheet
-lyrics: You asked what a woman wants from a car
-lyrics: I told you the truth, now it's up on a card
-[section pre-chorus]
-bars: 4
-lyrics: You didn't even change a word
-lyrics: The dirtiest trick I ever heard
-[section chorus]
 bars: 8
-lyrics: You quoted me, you quoted me
-lyrics: Took it off the pillow to the company
-lyrics: They're clapping for you and you're taking a bow
-lyrics: You quoted me, so quote me now
+lyrics: Flowers at eleven
+lyrics: Sorry at noon
+lyrics: There's somebody's lipstick
+lyrics: Shaped like a moon
+
+[section chorus]
+bars: 12
+lyrics: Nice try, nice try
+lyrics: But I know that move
+lyrics: Nice try, nice try
+lyrics: And there's nothing you can prove
+lyrics: Not a thing, baby
+lyrics: Nice try
+
 [section verse2]
-bars: 16
-lyrics: Your roses came up to my desk at two
-lyrics: The card said, "Couldn't have done it without you"
-lyrics: That's the first honest thing you ever wrote
-lyrics: So I sent them to your mother with a little note
-lyrics: You want Friday dinner, you want it the same
-lyrics: The wine and the records, me saying your name
-lyrics: You can have the wine, I'm not made of stone
-lyrics: But my next big idea, I'll be thinking alone
+bars: 8
+lyrics: You say she's nobody
+lyrics: You say it twice
+lyrics: I count the pauses
+lyrics: You're not that precise
+
+[section solo]
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: I mumbled you another one, Tuesday in bed
-lyrics: The dumbest thing that I have ever said
-lyrics: You wrote it on your cuff while you thought I slept
-lyrics: Go on and pitch it. I'll sit on your left
+lyrics: Point for you
+lyrics: No, take it back
+lyrics: Point for me
+lyrics: I'm keeping track
+
 [section outro]
 bars: 8

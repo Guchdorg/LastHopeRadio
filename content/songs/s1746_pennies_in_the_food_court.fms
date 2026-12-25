@@ -1,59 +1,59 @@
-# let's not be friends: 2026-12-25 rewrite
+# truce till morning: 2026-12 mainstream rewrite, batch 5
 id: s1746_pennies_in_the_food_court
-title: Let's Not Be Friends
+title: Truce Till Morning
 artist: a076_pastel_riot
 year: 1988
 genre: pop80s
-mood: tense, defiant
+mood: upbeat, tender
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, freedom, night
+themes: love, night
 vocal: group
 source: library
-bpm: 116
-style: cool 1988 dance pop, minor key, sequenced synth bass, snapping drum machine, stabbing keyboards, jagged guitar, icy female lead with hard group shouts
+bpm: 118
+key: D major
+style: Late 1980s sharp-edged synth-pop hit single built on stabbing keyboards and choppy guitar. Big, punchy drums in a slinky, heavily syncopated groove, with bright horn stabs, a saxophone answering the voice and soft, atmospheric synth pads. A sneering woman and a cool man spit the verses and chant the hooks. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 22923
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:27
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
-bars: 16
-lyrics: You've got your grown-up voice tonight
-lyrics: The one that says we did it right
-lyrics: Two civil people, no one's mad
-lyrics: Let's cherish all the things we had
-lyrics: We'll meet for lunch on Market Street
-lyrics: You'll tell me all about who you meet
+bars: 8
+lyrics: You threw a word
+lyrics: I threw it back
+lyrics: We're both too good
+lyrics: At the attack
+
 [section chorus]
-bars: 16
-lyrics: Let's not be friends
-lyrics: Let's not be nice
-lyrics: I don't want your birthday card
-lyrics: I don't want your advice
-lyrics: You won't keep me on a shelf
-lyrics: For your lonely weekends
-lyrics: Let's not, let's not
-lyrics: Let's not be friends
+bars: 12
+lyrics: Truce till morning
+lyrics: Put it down
+lyrics: Truce till morning
+lyrics: Come on around
+lyrics: We can fight again at eight
+lyrics: Truce till morning
+
 [section verse2]
-bars: 16
-lyrics: I've seen your friends, you've got a few
-lyrics: There's Tina, Jo and Bonnie too
-lyrics: They all went friendly, just this way
-lyrics: They water your plants while you're away
-lyrics: They laugh too hard, they fix your tie
-lyrics: They hang around and don't ask why
+bars: 8
+lyrics: You're still the worst
+lyrics: I'm worse than you
+lyrics: Kiss me quiet
+lyrics: That'll do
+
 [section solo]
-bars: 4
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: I'd rather be the one you hate
-lyrics: The one who wouldn't sit and wait
-lyrics: The one you can't bring up at all
-lyrics: Than one more number on your wall
+lyrics: White flag (white flag)
+lyrics: On the chair
+lyrics: White flag (white flag)
+lyrics: I don't care who's right there
+
 [section outro]
-bars: 4
+bars: 8

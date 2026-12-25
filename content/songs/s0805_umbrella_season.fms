@@ -1,57 +1,59 @@
-# tags tucked in: 2026-12-25 rewrite
+# look what i won: 2026-12 mainstream rewrite, batch 5
 id: s0805_umbrella_season
-title: Tags Tucked In
+title: Look What I Won
 artist: a070_kimi_laurent
 year: 1990
 genre: pop80s
-mood: upbeat, wry
+mood: upbeat, tender
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: humor, love, night
+themes: love, humor
 vocal: f
-bpm: 104
-style: sassy 1990 new jack swing, hard swung drum machine, slap synth bass, orchestra hits, turntable scratches, brassy grown female vocal, half rapped asides, party swagger
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:55
 source: library
+bpm: 125
+key: E major
+style: Early 1990s bright dance-pop hit single built on snappy drums and bright synth bells. Hard programmed drums up front in a slinky, heavily syncopated groove, with busy hand percussion, clean, clipped rhythm guitar, bright horn stabs, a saxophone answering the voice and a bold lead-synth hook. A light, sly young woman in her twenties sings with crisp, teasing rhythm. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 82229
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
-bars: 4
-[section verse]
-bars: 16
-lyrics: Three hundred dollars of emerald silk
-lyrics: And I'm living on crackers and powdered milk
-lyrics: It's going back Monday as good as new
-lyrics: So I can't spill a thing and I can't even chew
-lyrics: The cardboard is scratching the small of my spine
-lyrics: I tell them it's Paris, I tell them it's mine
-lyrics: There's a man with a boat and a very nice chin
-lyrics: And I'm smiling like money with the tags tucked in
-[section chorus]
 bars: 8
-lyrics: Tags tucked in, tags tucked in
-lyrics: I've got eight dollars and I look like sin
-lyrics: Don't pour that near me, don't pull that pin
-lyrics: I'm rich till Monday with the tags tucked in
+
+[section verse]
+bars: 8
+lyrics: The blonde had a plan
+lyrics: The redhead had two
+lyrics: The twins brought him cherries
+lyrics: He walked right on through
+
+[section chorus]
+bars: 12
+lyrics: Look what I won
+lyrics: (look, look)
+lyrics: Eat your heart out, everyone
+lyrics: Look what I won
+lyrics: (look, look)
+lyrics: And the night's just begun
+
 [section verse2]
-bars: 16
-lyrics: He wants to go dancing, I dance from the knees
-lyrics: He offers spaghetti, I say, "No, please"
-lyrics: He says that he's tired of the girls with a price
-lyrics: He wants something real, and I tell him that's nice
-lyrics: Then he reaches around me to pull me in slow
-lyrics: And there's something that crackles, and now he must know
-lyrics: But he isn't angry, he blushes, he grins
-lyrics: He says, "Easy, lady, I've got mine tucked in"
+bars: 8
+lyrics: He kisses like Sunday
+lyrics: With nothing to do
+lyrics: He starts at my ankle
+lyrics: And takes the slow route through
+
+[section solo]
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: Two rented people on a Central Park bench
-lyrics: He sells office carpet, I temp and fake French
-lyrics: No boat and no Paris, just us, pretty thin
-lyrics: Kissing so carefully with the tags tucked in
+lyrics: Hands off (hands off)
+lyrics: You had your try
+lyrics: Hands off (hands off)
+lyrics: Wave him goodbye
+
 [section outro]
 bars: 8

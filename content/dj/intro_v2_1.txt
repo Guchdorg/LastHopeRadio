@@ -477,9 +477,8 @@ I've had that rule with the mailman for years.
 
 @intro_s0091_02
 #: category=intro for_song=s0091_sticker_on_my_notebook
-A word of advice from Kimi Laurent, ninety.
-Be careful what you say half asleep.
-This is You Quoted Me.
+Nice Try, by Kimi Laurent.
+Crisp as a cracker and about as forgiving.
 
 @intro_s0092_02
 #: category=intro for_song=s0092_sparklers
@@ -501,15 +500,13 @@ I'm rooting for him, against my better judgment.
 
 @intro_s0095_02
 #: category=intro for_song=s0095_sun_through_the_screen_door
-Mandy Kessler, Four Dollars an Hour.
-It's about what a sitter costs.
-The rest of it I'll let her explain.
+Come Back Honest, by Mandy Kessler.
+She isn't asking for flowers. She's asking for something harder.
 
 @intro_s0096_02
 #: category=intro for_song=s0096_gym_floor_confetti
-Pastel Riot, Table Nineteen.
-Every wedding has one, out by the kitchen.
-I usually get it. The beans are fine.
+Argue With Me.
+That's Pastel Riot being sweet. You have to listen sideways.
 
 @intro_s0097_02
 #: category=intro for_song=s0097_quarter_in_the_payphone
@@ -1064,9 +1061,8 @@ Name Tag Summer. Hello, my name is Milo.
 
 @intro_s0205_02
 #: category=intro for_song=s0205_corner_office_someday
-Vice president at a quarter to five,
-and eleven blocks in a four-inch shoe.
-Kimi Laurent, ninety-one. Be Happy for Me.
+Here's Your Loss.
+Kimi Laurent, sounding awfully cheerful about somebody's bad week.
 
 @intro_s0206_02
 #: category=intro for_song=s0206_double_shift_dreams
@@ -1288,9 +1284,8 @@ I'm still not discussing the sock.
 
 @intro_s0249_02
 #: category=intro for_song=s0249_big_sister_rules
-A tall man in linen has a cure for her.
-She's already had it, thank you.
-Kimi Laurent, nineteen ninety. Don't Cut In.
+I Threw the Game, by Kimi Laurent.
+A soft one. Go easy on yourself during it.
 
 @intro_s0250_02
 #: category=intro for_song=s0250_dad_dances_anyway
@@ -1300,9 +1295,9 @@ This one is for the rest of us.
 
 @intro_s0251_02
 #: category=intro for_song=s0251_before_mom_gets_home
-Not That Tired, Mandy Kessler, ninety-one.
-Somebody gets invited over very late.
-Bring the coffee. Don't ask me why.
+This one drives right along.
+The Whole of You, by Mandy Kessler.
+Hang on to something.
 
 @intro_s0252_02
 #: category=intro for_song=s0252_grandma_still_gets_down
@@ -1518,9 +1513,9 @@ Let the Sprinklers Run.
 
 @intro_s0294_02
 #: category=intro for_song=s0294_i_asked_first
-Two rival firms, one dinner, table nine.
-Kimi Laurent, ninety. Nice to Meet You.
-Please don't ask me to pass the salt.
+Here's Kimi Laurent holding it together.
+Watch Me Smile.
+Nobody look too close.
 
 @intro_s0295_02
 #: category=intro for_song=s0295_who_blinks_first
@@ -1530,9 +1525,9 @@ I'd leave the room, but I'm the one playing it.
 
 @intro_s0296_02
 #: category=intro for_song=s0296_dress_rehearsal_heart
-This is Till Sunday at Six, by Mandy Kessler.
-A plastic dragon, a painted door, a table for one.
-I'd have sat with her. Quietly.
+Here's Mandy Kessler, pleased with her choice.
+Red Dress in July.
+Good for both of them, I say.
 
 @intro_s0297_02
 #: category=intro for_song=s0297_take_your_time_with_me
@@ -1761,9 +1756,8 @@ I've had the same chair for quite a while.
 
 @intro_s0341_02
 #: category=intro for_song=s0341_bus_station_boy
-Mandy Kessler, nineteen ninety-one.
-This one is for Donna at the claims desk, I guess.
-He Can Count.
+Warmer, from Mandy Kessler.
+She sings it low. I turned my collar up for no reason.
 
 @intro_s0342_02
 #: category=intro for_song=s0342_cross_that_bridge_tonight tod=evening

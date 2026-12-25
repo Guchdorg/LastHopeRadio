@@ -1,61 +1,66 @@
-# i want denise: 2026-12-25 rewrite
+# keep your rope: 2026-12 mainstream rewrite, batch 5
 id: s0925_request_line_romance
-title: I Want Denise
+title: Keep Your Rope
 artist: a076_pastel_riot
 year: 1989
 genre: pop80s
-mood: upbeat, wry
-energy: 5
+mood: tense, hopeful
+energy: 4
 tod: evening
 weather: any
 season: any
 phase: any
-themes: friends, love, humor
+themes: night, freedom
 vocal: group
 source: library
-bpm: 128
-style: bright biting 1989 dance pop, house piano, slap bass, punchy drum machine, synth stabs, female lead with rowdy adult group chant chorus, furious good cheer
+bpm: 117
+key: A minor
+style: Late 1980s sharp-edged synth-pop hit single built on stabbing keyboards and choppy guitar. Hard programmed drums up front in a bouncing, danceable groove, with busy hand percussion and a bold lead-synth hook. A sneering woman and a cool man spit the verses and chant the hooks. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82349
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:30
+form: intro verse pre chorus verse2 pre chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Take the waterbed, take the chair
-lyrics: Take the painting of the bear
-lyrics: Take the plates your aunt passed down
-lyrics: Take the good side of this town
-lyrics: But there's a thing you can't divide
-lyrics: With some lawyer by your side
+bars: 8
+lyrics: Man at the door
+lyrics: King of the list
+lyrics: Rope in his fingers
+lyrics: Stamp on his wrist
+
+[section pre]
+bars: 4
+lyrics: He looks at my shoes
+lyrics: He looks at the sky
+
 [section chorus]
-bars: 16
-lyrics: You can have the couch
-lyrics: I want Denise
-lyrics: Take the car, take the cat
-lyrics: Take the silver and the lease
-lyrics: I'll sign where you like
-lyrics: I'll go in peace
-lyrics: You can have the couch, the couch
-lyrics: I want Denise
+bars: 12
+lyrics: Keep your rope, keep your rope
+lyrics: Keep your little velour chair
+lyrics: Keep your rope, keep your rope
+lyrics: We've got drums and we've got air
+lyrics: Hey, doorman
+lyrics: Keep your rope
+
 [section verse2]
-bars: 16
-lyrics: She held my hair back after gin
-lyrics: She told me not to let you in
-lyrics: She drove here in her robe at three
-lyrics: She's called you "that weasel" faithfully
-lyrics: So who's this dropping by your place
-lyrics: With a noodle bake and a friendly face?
+bars: 8
+lyrics: Trash can lid
+lyrics: Keys on a chain
+lyrics: Forty strangers
+lyrics: Shirtless in the rain
+
 [section solo]
 bars: 8
+
 [section bridge]
-bars: 8
-lyrics: Keith can go with you, he's no loss
-lyrics: Keith only talks about his boss
-lyrics: Take both the Lamberts, take Big Lou
-lyrics: Lou owes me money, he's all for you
-lyrics: But don't you dare make her laugh, of course
-lyrics: That's the one thing that I'd call a divorce
+bars: 12
+lyrics: Who's that knocking
+lyrics: (let me in)
+lyrics: Who's that pouting
+lyrics: (let me in)
+lyrics: Sorry, sweetheart
+lyrics: Where's your grin
+
 [section outro]
 bars: 8

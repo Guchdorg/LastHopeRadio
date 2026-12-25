@@ -1,54 +1,60 @@
-# call me at nine: 2026-12-25 rewrite
+# watch my mouth: 2026-12 mainstream rewrite, batch 5
 id: s0473_typed_up_and_ready
-title: Call Me at Nine
+title: Watch My Mouth
 artist: a075_mandy_kessler
 year: 1990
 genre: pop80s
-mood: tense, defiant
+mood: defiant, tender
 energy: 3
 tod: evening, night
 weather: any
 season: any
 phase: any
-themes: love, family, night
+themes: freedom
 vocal: f
 source: library
-bpm: 96
-style: smoky 1990 adult dance pop, minor key, slow new jack swing beat, deep synth bass, muted electric piano, low frank female vocal, soft harmonies, knowing and warm
+bpm: 82
+key: E major
+style: Early 1990s adult pop hit single built on moody electric keyboards and a rolling bass. Big, punchy drums in a straight, driving beat, with a bright overdriven guitar line, strummed acoustic guitar, piano chords and soft, atmospheric synth pads. A warm, frank woman sings with a smoky low register. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 45420
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:00
+form: intro verse pre chorus verse2 pre chorus bridge chorus chorus outro
 
 [section intro]
 bars: 4
+
 [section verse]
-bars: 16
-lyrics: The man at the bank says he's awfully impressed
-lyrics: The woman at church says I'm doing my best
-lyrics: They say it so softly, they tilt their heads
-lyrics: Like somebody's sick or like somebody's dead
-lyrics: But you at the lumber yard, sawdust and all
-lyrics: Watched me walk by and walked into a wall
-lyrics: You didn't say "single," you didn't say "mom"
-lyrics: You wrote your own number in ink on my palm
+bars: 4
+lyrics: Your hand on my knee
+lyrics: Means not so loud
+lyrics: So I climb on my chair
+lyrics: And I tell the whole crowd
+
+[section pre]
+bars: 4
+lyrics: Hush now, you tell me
+lyrics: Hush, be nice
+
 [section chorus]
 bars: 8
-lyrics: Don't call me brave, call me at nine
-lyrics: Talk to me low till you've melted the line
-lyrics: I don't want a medal for making it through
-lyrics: Don't call me brave
-lyrics: There are better things to do
+lyrics: Watch my mouth
+lyrics: It's painted and it's loaded
+lyrics: Watch my mouth
+lyrics: You can't fold it, you can't hold it
+lyrics: Watch my mouth
+
 [section verse2]
-bars: 16
-lyrics: Brave is for men who run into a blaze
-lyrics: It isn't for stretching one chicken three days
-lyrics: I've got a laugh that will rattle your spoon
-lyrics: I've got a free Saturday coming in June
+bars: 4
+lyrics: You cut me off
+lyrics: In the middle of a word
+lyrics: I finish it slow
+lyrics: So the back row heard
+
 [section bridge]
-bars: 8
-lyrics: If you say I'm a hero, I'll hang up the phone
-lyrics: Heroes, my darling, go to bed alone
-lyrics: So say I'm a handful, say I'm a mess
-lyrics: Say that you're wondering about this dress
+bars: 4
+lyrics: Kiss it (kiss it)
+lyrics: If you like what it said
+lyrics: Fear it (fear it)
+lyrics: If you don't, instead
+
 [section outro]
 bars: 4

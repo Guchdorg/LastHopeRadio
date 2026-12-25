@@ -1,53 +1,59 @@
-# that kitchen chair: 2026-12-25 rewrite
+# everything you hated: 2026-12 mainstream rewrite, batch 5
 id: s0803_punching_in
-title: That Kitchen Chair
+title: Everything You Hated
 artist: a075_mandy_kessler
 year: 1991
 genre: pop80s
-mood: melancholy, tender
-energy: 2
+mood: upbeat, defiant
+energy: 4
 tod: morning
 weather: any
 season: any
 phase: any
-themes: love, family, home
+themes: freedom, night
 vocal: f
 source: library
-bpm: 80
-style: 1991 quiet storm slow jam, minor key, brushed drum machine, round synth bass, glassy electric piano, close frank adult female vocal, breathy harmonies, careful and yearning
+bpm: 119
+key: D major
+style: Early 1990s adult pop hit single built on moody electric keyboards and a rolling bass. A crisp drum machine in a straight, driving beat, with clean, clipped rhythm guitar and soft, atmospheric synth pads. A warm, frank woman sings with a smoky low register. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 82227
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:48
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: Since August you've slipped out at quarter to five
-lyrics: Your boots in your hand so the floorboards stay quiet
-lyrics: This morning you're lazy, you stretch and you yawn
-lyrics: And you hook out a chair like you've always belonged
+lyrics: You hated my laugh
+lyrics: You hated this dress
+lyrics: You hated me barefoot
+lyrics: Hair in a mess
+
 [section chorus]
-bars: 8
-lyrics: Don't sit in that chair
-lyrics: Unless you can sit there in May
-lyrics: Don't pour him his milk
-lyrics: If you're only just passing this way
-lyrics: I can lose you, I've lost before
-lyrics: He's six, and he'll wait by the door
-lyrics: So think, baby, think, standing there
-lyrics: Before you sit down in that chair
+bars: 12
+lyrics: Everything you hated
+lyrics: (one, two)
+lyrics: I'm doing it twice
+lyrics: Everything you hated
+lyrics: (three, four)
+lyrics: And it feels so nice
+
 [section verse2]
 bars: 8
-lyrics: He'll ask if you whistle, he'll show you a scab
-lyrics: He'll want you to watch him, he'll reach out and grab
-lyrics: Your sleeve with his syrup, your heart if he can
-lyrics: He doesn't hold back, he's not that kind of man
+lyrics: I bought a red drum kit
+lyrics: I can't play at all
+lyrics: I hit it at midnight
+lyrics: I hope that you call
+
+[section solo]
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: You're young and you're honest, you mean what you say
-lyrics: But meaning it now isn't meaning to stay
-lyrics: I want you right there with your hair standing up
-lyrics: And God help me, I'm already filling your cup
+lyrics: Hey, hey
+lyrics: Hold up the phone
+lyrics: Boom, boom
+lyrics: Hear me alone
+
 [section outro]
-bars: 4
+bars: 8

@@ -1,57 +1,55 @@
-# don't cut in: 2026-12-25 rewrite
+# i threw the game: 2026-12 mainstream rewrite, batch 5
 id: s0249_big_sister_rules
-title: Don't Cut In
+title: I Threw the Game
 artist: a070_kimi_laurent
 year: 1990
 genre: pop80s
-mood: melancholy, defiant
-energy: 4
+mood: melancholy, tender
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, freedom, work
+themes: loss, memory
 vocal: f
-bpm: 116
-seed: 33119
 source: library
-style: hypnotic 1990 deep house pop, minor key, round rolling synth bass, dry drum machine, smoky house piano chords, cool low adult female vocal, late night basement club
+bpm: 83
+key: E major
+style: Early 1990s bright dance-pop hit single built on snappy drums and bright synth bells. A crisp drum machine in a straight, driving beat, with busy hand percussion, strummed acoustic guitar, sweeping strings and soft, atmospheric synth pads. A light, sly young woman in her twenties sings with crisp, teasing rhythm. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
+seed: 33119
 form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:46
 
 [section intro]
 bars: 8
+
+[section verse]
+bars: 8
+lyrics: I shrugged my shoulders
+lyrics: I checked my nails
+lyrics: I played it breezy
+lyrics: It never fails
+
 [section chorus]
 bars: 8
-lyrics: Don't cut in, don't cut in
-lyrics: Keep your drink and your line and your grin
-lyrics: Got what I came for right under my skin
-lyrics: This one's mine, don't cut in
-[section verse]
-bars: 16
-lyrics: Friday, I check my briefcase with my coat
-lyrics: Ray on the door doesn't ask for a note
-lyrics: All week I've been nodding, I've smiled till it hurt
-lyrics: At men with opinions on the length of my skirt
-lyrics: Down in the basement the kick drum is low
-lyrics: There's a yard of that floor that is mine, and they know
-lyrics: I shut both my eyes and I don't have a name
-lyrics: I came on my own and I'm leaving the same
+lyrics: I threw the game
+lyrics: I let you go
+lyrics: I said I don't mind
+lyrics: So you wouldn't know
+lyrics: I threw the game
+
 [section verse2]
-bars: 16
-lyrics: A tall one in linen says I look sad
-lyrics: Says he's got a cure, and it isn't half bad
-lyrics: I married your cure and I gave it back in June
-lyrics: It snored and it sulked and it hummed out of tune
-lyrics: So go take your cure where the pretty girls are
-lyrics: Or buy yourself something nice at the bar
-lyrics: I'm not playing hard and it isn't a game
-lyrics: So don't waste your cologne and don't ask for my name
+bars: 8
+lyrics: You took my lighter
+lyrics: My yellow ring
+lyrics: I kept the last word
+lyrics: It doesn't mean a thing
+
 [section bridge]
 bars: 8
-lyrics: Toward half past three there's a man by the wall
-lyrics: Glasses and shirtsleeves, not dancing at all
-lyrics: He lifts his chin once, then he looks at the floor
-lyrics: He's never come over. God, I like him more
+lyrics: Deal me again
+lyrics: Deal me once more
+lyrics: This time I'd cheat
+lyrics: To keep you on my floor
+
 [section outro]
 bars: 8

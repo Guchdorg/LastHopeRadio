@@ -1,57 +1,52 @@
-# the whole bed: 2026-12-25 rewrite
+# not yet: 2026-12 mainstream rewrite, batch 5
 id: s0386_bluebird_morning
-title: The Whole Bed
+title: Not Yet
 artist: a075_mandy_kessler
 year: 1991
 genre: pop80s
-mood: upbeat, defiant
-energy: 4
+mood: tender, tense
+energy: 2
 tod: any
 weather: any
 season: any
 phase: any
-themes: freedom, home, humor
+themes: love, night
 vocal: f
 source: library
-bpm: 118
-style: bright 1991 house pop, joyful house piano, bouncing synth bass, snapping drum machine, big frank adult female vocal, gospel backing voices, triumphant
+bpm: 86
+key: B minor
+style: Early 1990s adult pop hit single built on moody electric keyboards and a rolling bass. A crisp drum machine in a slow, swaying pulse, with sweeping strings, a saxophone answering the voice, piano chords and soft, atmospheric synth pads. A warm, frank woman sings with a smoky low register. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 38617
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:32
+form: intro verse chorus verse2 chorus solo chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
-bars: 16
-lyrics: I dragged our old mattress down two flights of stairs
-lyrics: With the dent on his side and the burns from cigars
-lyrics: I signed for a new one, twelve payments, no less
-lyrics: I lay down in my slip and I said to it, "Yes"
-lyrics: I'm thirty-six years old and I never knew
-lyrics: How far I could stretch if I wanted to
+bars: 8
+lyrics: You're looking for your shoes
+lyrics: I'm looking at the floor
+lyrics: The window's turning gray
+lyrics: You're halfway to the door
+
 [section chorus]
-bars: 16
-lyrics: I've got the whole bed
-lyrics: Corner to corner, foot to head
-lyrics: No one to snore and no one to please
-lyrics: Nobody's elbows, nobody's knees
-lyrics: I've got the whole bed
-lyrics: The whole, whole bed
+bars: 8
+lyrics: Not yet, not yet
+lyrics: The night's not through with us
+lyrics: Not yet, not yet
+lyrics: I've got your shirt on
+lyrics: Come and get it
+lyrics: Not yet
+
 [section verse2]
-bars: 16
-lyrics: Some Friday a fellow might visit, who knows
-lyrics: I'd lend him a pillow, I'd help with his clothes
-lyrics: He can borrow the left, but it's only a loan
-lyrics: Come morning he goes and it's back to my own
-lyrics: My sister says, "Carol, you'll end up alone"
-lyrics: I was lonelier, honey, with that man at home
+bars: 8
+lyrics: I won't ask for always
+lyrics: I won't ask for much
+lyrics: One more slow hour
+lyrics: One more lazy touch
+
 [section solo]
 bars: 8
-[section bridge]
-bars: 8
-lyrics: Eight years on the edge with one arm to the floor
-lyrics: Giving him room he could snore in, and more
-lyrics: Saying, "I'm fine," with my nose to the wall
-lyrics: I'm done with the edge. I'm the middle. That's all
+
 [section outro]
-bars: 4
+bars: 8

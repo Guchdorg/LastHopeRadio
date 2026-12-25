@@ -1,55 +1,54 @@
-# good enough for tuesdays: 2026-12-25 rewrite
+# prove it: 2026-12 mainstream rewrite, batch 5
 id: s0701_quarter_in_the_jukebox_light
-title: Good Enough for Tuesdays
+title: Prove It
 artist: a076_pastel_riot
 year: 1988
 genre: pop80s
-mood: melancholy, defiant
-energy: 3
+mood: defiant, tender
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night, loss
+themes: love
 vocal: group
 source: library
-bpm: 100
-style: dark 1988 synth-pop, minor key, throbbing synth bass, cold drum machine, jagged clean guitar, bruised adult female lead with low male group answers, bitter and sensual
+bpm: 130
+key: C minor
+style: Late 1980s sharp-edged synth-pop hit single built on stabbing keyboards and choppy guitar. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion and a bold lead-synth hook. A sneering woman and a cool man spit the verses and chant the hooks. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 70047
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:31
+form: chorus verse chorus verse2 chorus bridge chorus outro
 
-[section intro]
-bars: 4
-[section verse]
-bars: 16
-lyrics: You'd park round the corner and walk to my stair
-lyrics: You'd hang your good jacket with care on a chair
-lyrics: You liked the cracked ceiling, the gin in a cup
-lyrics: The smell of the tire shop drifting on up
-lyrics: You said I was real in a way they were not
-lyrics: You said it while winding the watch that you'd got
 [section chorus]
-bars: 16
-lyrics: Good enough for Tuesdays
-lyrics: Never on a Saturday night
-lyrics: Good enough to lie with
-lyrics: Not to stand beside in the light
-lyrics: I was good, I was good
-lyrics: You told me so yourself
-lyrics: Good enough for Tuesdays
-lyrics: And your Sundays somewhere else
+bars: 12
+lyrics: Prove it, prove it
+lyrics: Big words, big eyes
+lyrics: Prove it, prove it
+lyrics: I've heard those lies
+lyrics: Don't say it, do it
+lyrics: Prove it
+
+[section verse]
+bars: 8
+lyrics: You'd cross the ocean
+lyrics: You'd fight a bear
+lyrics: You won't cross the room
+lyrics: To pull out a chair
+
 [section verse2]
 bars: 8
-lyrics: You're there in the paper, the society spread
-lyrics: With a judge's daughter, a hat on her head
-lyrics: You still ring my buzzer, you say nothing's changed
-lyrics: You're marrying in autumn, but this can be arranged
+lyrics: You're all announcement
+lyrics: You're all parade
+lyrics: I want to touch
+lyrics: Whatever you made
+
 [section bridge]
-bars: 8
-lyrics: So come around Tuesday, climb up in the rain
-lyrics: Knock on my door and then knock once again
-lyrics: You'll see the lamp burning, you'll hear the song
-lyrics: And you can stand out there all Tuesday long
+bars: 12
+lyrics: Talk is cheap
+lyrics: (cheap, cheap)
+lyrics: Talk is loud
+lyrics: Show me one thing
+lyrics: And lose the crowd
+
 [section outro]
-bars: 4
+bars: 8

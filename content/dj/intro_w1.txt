@@ -264,9 +264,9 @@ Mine's been away for a while. No trouble at all.
 
 @intro_s0091_w1_01
 #: category=intro for_song=s0091_sticker_on_my_notebook
-Kimi Laurent, You Quoted Me.
-Her boyfriend borrows a line and takes the bow.
-I got that one from nobody. I checked.
+Kimi Laurent isn't buying it.
+Nice Try.
+I once told a story like that to a cat. Same result.
 
 @intro_s0093_w1_01
 #: category=intro for_song=s0093_second_wind
@@ -282,15 +282,15 @@ I took notes. I have no use for them.
 
 @intro_s0095_w1_01
 #: category=intro for_song=s0095_sun_through_the_screen_door tod=morning
-Four Dollars an Hour, by Mandy Kessler.
-A parked car, a porch light, a woman doing math.
-I'm going to look at the wall for this one.
+Morning, if you're up. This is Mandy Kessler.
+Come Back Honest.
+I'll start. I did not sleep well and I look it.
 
 @intro_s0096_w1_01
 #: category=intro for_song=s0096_gym_floor_confetti
-Table Nineteen, nineteen eighty-eight, Pastel Riot.
-Two exes, two place cards, one swinging door.
-I'd ask to be moved, but would they?
+Pastel Riot, with a love song, their way.
+Argue With Me.
+I'd rather not. See, there I go.
 
 @intro_s0098_w1_01
 #: category=intro for_song=s0098_slow_down_sunrise tod=morning
@@ -617,9 +617,9 @@ I wore a name tag every day of my first job. Hello, my name is Milo, and I'm sti
 
 @intro_s0205_w1_01
 #: category=intro for_song=s0205_corner_office_someday
-Be Happy for Me, Kimi Laurent.
-She got the big job and he's sulking.
-I'm happy for her. Somebody should be.
+Kimi Laurent has done the arithmetic.
+Your Loss.
+It comes out in her favor.
 
 @intro_s0207_w1_01
 #: category=intro for_song=s0207_fade_and_fix
@@ -748,9 +748,9 @@ Every family has a book somewhere with the numbers nobody wants to look at. Here
 
 @intro_s0249_w1_01
 #: category=intro for_song=s0249_big_sister_rules
-Kimi Laurent, Don't Cut In.
-She wants one square yard of floor to herself.
-I respect that. I feel that way about my chair.
+This is Kimi Laurent with her guard down.
+I Threw the Game.
+I let people win at checkers. Not on purpose.
 
 @intro_s0250_w1_01
 #: category=intro for_song=s0250_dad_dances_anyway tod=evening

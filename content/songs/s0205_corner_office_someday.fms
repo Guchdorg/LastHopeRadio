@@ -1,55 +1,54 @@
-# be happy for me: 2026-12-25 rewrite
+# your loss: 2026-12 mainstream rewrite, batch 5
 id: s0205_corner_office_someday
-title: Be Happy for Me
+title: Your Loss
 artist: a070_kimi_laurent
 year: 1991
 genre: pop80s
-mood: upbeat, defiant
-energy: 5
+mood: defiant, upbeat
+energy: 3
 tod: evening, night
 weather: any
 season: any
 phase: any
-themes: work, love, freedom
+themes: freedom, love
 vocal: f
-bpm: 122
-style: jubilant 1991 house pop, pounding house piano, warm synth bass, hard drum machine, hand claps, big powerful adult female vocal, soaring chorus, gospel backing voices
-seed: 18422
-form: intro verse chorus verse2 chorus bridge chorus outro
 source: library
-# est 3:17
+bpm: 122
+key: A major
+style: Early 1990s bright dance-pop hit single built on snappy drums and bright synth bells. A crisp drum machine in a straight, driving beat, with sharp, robotic synth stabs. A light, sly young woman in her twenties sings with crisp, teasing rhythm. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
+seed: 18422
+form: chorus verse chorus verse2 chorus bridge solo chorus chorus outro
 
-[section intro]
-bars: 8
-[section verse]
-bars: 16
-lyrics: I got the call at a quarter to five
-lyrics: Vice president. Me. At thirty-five
-lyrics: The corner one, Michael, the one with the door
-lyrics: The one you've been measuring since eighty-four
-lyrics: I ran eleven blocks in a four-inch shoe
-lyrics: The first face I wanted to tell was you
-lyrics: You said, "That's great," in a voice so small
-lyrics: And you hung up your jacket and stared at the wall
 [section chorus]
-bars: 16
-lyrics: Be happy for me, be happy for me
-lyrics: Kiss me like you mean it or give back your key
-lyrics: I'm not gonna shrink so that you can feel tall
-lyrics: Be happy for me, or don't be here at all
+bars: 8
+lyrics: Your loss, your loss
+lyrics: I'm the one that got away
+lyrics: Your loss, your loss
+lyrics: And I'm having a lovely day
+
+[section verse]
+bars: 8
+lyrics: You wanted options
+lyrics: You wanted air
+lyrics: Now you want Friday
+lyrics: I won't be there
+
 [section verse2]
-bars: 12
-lyrics: You say they like a skirt on the forty-first floor
-lyrics: You've been saying it since I walked in the door
-lyrics: I clapped for your raise till my palms were red
-lyrics: I cooked for your boss and I laughed at what he said
-lyrics: Nine years of late trains, I earned this seat
-lyrics: And you're sitting there like it's your own defeat
+bars: 8
+lyrics: You're home on Friday
+lyrics: Counting the cracks
+lyrics: I'm kissing strangers
+lyrics: Who kiss me right back
+
 [section bridge]
 bars: 8
-lyrics: I'm going out dancing with the whole tenth floor
-lyrics: The typists, the mail room, the man at the door
-lyrics: Come if you're coming, I'll save you a chair
-lyrics: But I won't look around to see if you're there
+lyrics: Count it up (count it)
+lyrics: What you had
+lyrics: Count it up (count it)
+lyrics: Ooh, too bad
+
+[section solo]
+bars: 8
+
 [section outro]
 bars: 8

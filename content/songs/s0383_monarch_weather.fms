@@ -1,57 +1,57 @@
-# i like it up here: 2026-12-25 rewrite
+# you're winning: 2026-12 mainstream rewrite, batch 5
 id: s0383_monarch_weather
-title: I Like It Up Here
+title: You're Winning
 artist: a070_kimi_laurent
 year: 1990
 genre: pop80s
-mood: defiant, hopeful
+mood: upbeat, tender
 energy: 4
 tod: night, evening
 weather: any
 season: any
 phase: any
-themes: work, love, freedom
+themes: love, humor
 vocal: f
 source: library
-bpm: 108
-style: gleaming 1990 new jack swing pop, swung drum machine, popping synth bass, bright synth brass stabs, proud assured adult female vocal, stacked harmonies, city night sheen
+bpm: 111
+key: E major
+style: Early 1990s bright dance-pop hit single built on snappy drums and bright synth bells. A crisp drum machine in a bouncing, danceable groove, with sweeping strings, warm electric piano and a bold lead-synth hook. A light, sly young woman in her twenties sings with crisp, teasing rhythm. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 38314
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:07
+form: intro verse pre chorus verse2 pre chorus solo chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Paul, you drew a house on the back of the bill
-lyrics: A porch and a maple, a lawn on a hill
-lyrics: You said I'd be happy, you said I could rest
-lyrics: You said that a woman like me must be stressed
-lyrics: Darling, I'm stressed, and I like how it feels
-lyrics: The late elevator, the click of my heels
-lyrics: A man in Osaka who's asking for me
-lyrics: At ten in the evening, and won't let me be
-[section chorus]
 bars: 8
-lyrics: I like it up here, I like it up here
-lyrics: I climbed every stair for this view, my dear
-lyrics: You want me downstairs where it's quiet and near
-lyrics: Sorry, I like it up here
-[section verse2]
+lyrics: I had a system
+lyrics: I had a plan
+lyrics: Never get silly
+lyrics: Over any man
+
+[section pre]
+bars: 4
+lyrics: Then you lean in
+lyrics: And raise me again
+
+[section chorus]
 bars: 12
-lyrics: You've got a good mouth and you've got a good heart
-lyrics: You iron your own shirts, I thought that was a start
-lyrics: I'd marry you Friday, I'd run to City Hall
-lyrics: If the ring didn't come with a fence and a wall
-lyrics: Somebody's waiting to water that tree
-lyrics: I bet she is lovely. She isn't me
+lyrics: You're winning, you're winning
+lyrics: I hate to admit
+lyrics: You're winning, you're winning
+lyrics: I like it a bit
+lyrics: Go on, keep grinning
+lyrics: You're winning
+
+[section verse2]
+bars: 8
+lyrics: Double the kisses
+lyrics: Raise me a key
+lyrics: Lose and you wake up
+lyrics: Right next to me
+
 [section solo]
 bars: 8
-[section bridge]
-bars: 8
-lyrics: Some nights around ten when the cleaners come through
-lyrics: I eat from a carton and I think about you
-lyrics: I'd give a whole lot for your mouth on my neck
-lyrics: But not all of this. Then I sign the next check
+
 [section outro]
 bars: 8

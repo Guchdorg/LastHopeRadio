@@ -730,9 +730,9 @@ Very slowly.
 
 @intro_s0251_01
 #: category=intro for_song=s0251_before_mom_gets_home
-Mandy Kessler has ten hours behind her and plans ahead.
-Not That Tired.
-I, personally, am that tired.
+Mandy Kessler wants the works.
+The Whole of You.
+Most folks would be happy with my good half. I'm still looking for it.
 
 @intro_s0253_01
 #: category=intro for_song=s0253_eight_pounds_two_ounces
@@ -829,9 +829,8 @@ Last Hope Radio. Bring a towel.
 
 @intro_s0296_01
 #: category=intro for_song=s0296_dress_rehearsal_heart
-Mandy Kessler, Till Sunday at Six.
-The house goes quiet, and she has to live in it.
-She does something about it, too.
+Red Dress in July, from Mandy Kessler.
+Nobody has said that to me. A sweater came close.
 
 @intro_s0298_01
 #: category=intro for_song=s0298_down_on_one_knee_in_the_lot
@@ -928,9 +927,9 @@ Nobody has asked how he is.
 
 @intro_s0341_01
 #: category=intro for_song=s0341_bus_station_boy
-He Can Count, by Mandy Kessler.
-Her coworkers have been doing arithmetic.
-So has the young man. He got the same answer.
+Mandy Kessler is playing hot and cold.
+Warmer.
+I'm by the space heater, so I'm way ahead.
 
 @intro_s0343_01
 #: category=intro for_song=s0343_checkout_time_at_noon
@@ -1021,15 +1020,15 @@ Last Hope Radio, one hundred point four.
 
 @intro_s0383_01
 #: category=intro for_song=s0383_monarch_weather
-He drew her a house on the back of the bill.
-Kimi Laurent, I Like It Up Here.
-I live on an upper floor too, so I get it.
+Kimi Laurent is losing, and happy about it.
+You're Winning.
+That's the best way to lose I know of.
 
 @intro_s0386_01
 #: category=intro for_song=s0386_bluebird_morning
-The Whole Bed, by Mandy Kessler.
-She bought a new mattress on the payment plan.
-I've never heard anyone this happy about springs.
+Somebody's trying to leave in this one.
+Mandy Kessler says Not Yet.
+I'd have sat right back down.
 
 @intro_s0388_01
 #: category=intro for_song=s0388_sparrow_in_the_snow
@@ -1126,9 +1125,9 @@ It goes badly for one person.
 
 @intro_s0431_01
 #: category=intro for_song=s0431_grocery_store_choreography
-Get New Material, by Pastel Riot.
-A man gives a beautiful speech at his wedding.
-Someone in the fourth row knows it by heart.
+Pastel Riot, filling out paperwork.
+Initial Here.
+I never read the small print. I just squint at it politely.
 
 @intro_s0433_01
 #: category=intro for_song=s0433_boogie_at_the_barbecue
@@ -1222,9 +1221,9 @@ Last Hope Radio.
 
 @intro_s0473_01
 #: category=intro for_song=s0473_typed_up_and_ready
-Mandy Kessler, Call Me at Nine.
-She's had all the admiration she can use.
-She'd like a phone call instead.
+Mandy Kessler, with her chin up.
+Watch My Mouth.
+I'm on the radio, so I'll have to take her word.
 
 @intro_s0476_01
 #: category=intro for_song=s0476_landing_on_my_feet
@@ -1328,9 +1327,9 @@ Chip Valentine, Those Are My Lies.
 
 @intro_s0521_01
 #: category=intro for_song=s0521_after_midnight_request_line days=3-
-Mandy Kessler has a message for a man on her porch.
-Honk From the Driveway.
-He doesn't need to get out of the car.
+Mandy Kessler noticed something.
+Who Showed You That.
+I'd have an answer ready, whoever you are.
 
 @intro_s0523_01
 #: category=intro for_song=s0523_graveyard_shift_groove

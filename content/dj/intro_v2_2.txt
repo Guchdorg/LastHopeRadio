@@ -239,9 +239,8 @@ Nineteen ninety. I'm proud of him, and he's never met me.
 
 @intro_s0383_02
 #: category=intro for_song=s0383_monarch_weather
-A porch, a maple, a lawn on a hill.
-She says no, thank you, very nicely.
-Kimi Laurent, nineteen ninety, I Like It Up Here.
+You're Winning, by Kimi Laurent.
+Somebody out there has earned it. Take a bow.
 
 @intro_s0384_02
 #: category=intro for_song=s0384_wildflower_highway
@@ -257,9 +256,8 @@ It's drafty out there, though.
 
 @intro_s0386_02
 #: category=intro for_song=s0386_bluebird_morning
-Mandy Kessler, ninety-one, The Whole Bed.
-One woman, every corner, no elbows.
-Stretch out if you've got the room.
+Not Yet, by Mandy Kessler.
+A slow one with a saxophone that takes its sweet time.
 
 @intro_s0387_02
 #: category=intro for_song=s0387_sweet_potato_love
@@ -526,9 +524,8 @@ It wasn't for the friend's own good.
 
 @intro_s0431_02
 #: category=intro for_song=s0431_grocery_store_choreography
-Pastel Riot, nineteen eighty-nine.
-Never sit your old girlfriend near the vows.
-This is Get New Material.
+This is Initial Here, by Pastel Riot.
+Don't sign anything until the sax is done.
 
 @intro_s0432_02
 #: category=intro for_song=s0432_sunday_best_on_saturday_night
@@ -776,9 +773,8 @@ A window, cracked open a little.
 
 @intro_s0473_02
 #: category=intro for_song=s0473_typed_up_and_ready
-Call Me at Nine, from nineteen ninety. Mandy Kessler.
-A man at a lumber yard walks into a wall.
-I understand him completely.
+This is Watch My Mouth.
+Turn it up. She'd want that, and so would I.
 
 @intro_s0474_02
 #: category=intro for_song=s0474_weekend_contractor
@@ -1057,15 +1053,13 @@ I work alone, and I've never felt so lucky.
 
 @intro_s0520_02
 #: category=intro for_song=s0520_wish_on_a_blinking_plane
-He's out of town, and she's in his armchair.
-Kimi Laurent, nineteen eighty-nine.
-I Kept the Key. Listen for the stairs.
+Pure good time from Kimi Laurent.
+This one is Dip Me Low.
 
 @intro_s0521_02
 #: category=intro for_song=s0521_after_midnight_request_line
-Honk From the Driveway, Mandy Kessler, ninety-one.
-He's got a new haircut and hopeful eyes.
-She has a door, and she knows how it works.
+Who Showed You That.
+Slow, low and suspicious. That's Mandy Kessler at midnight, or close to it.
 
 @intro_s0522_02
 #: category=intro for_song=s0522_sleep_don_t_come_easy

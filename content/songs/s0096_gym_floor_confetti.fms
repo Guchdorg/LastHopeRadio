@@ -1,57 +1,53 @@
-# table nineteen: 2026-12-25 rewrite
+# argue with me: 2026-12 mainstream rewrite, batch 5
 id: s0096_gym_floor_confetti
-title: Table Nineteen
+title: Argue With Me
 artist: a076_pastel_riot
 year: 1988
 genre: pop80s
-mood: defiant, wry
-energy: 4
+mood: upbeat, tender
+energy: 3
 tod: evening
 weather: any
 season: any
 phase: any
-themes: love, friends, humor
+themes: love, humor
 vocal: group
 source: library
-bpm: 122
-style: sharp 1988 synth-pop, stabbing keyboards, tight drum machine, jagged guitar, male and female adult vocals trading lines, shouted group chorus, champagne sarcasm
+bpm: 105
+key: Bb major
+style: Late 1980s sharp-edged synth-pop hit single built on stabbing keyboards and choppy guitar. A crisp drum machine in a bouncing, danceable groove, with a bold lead-synth hook. A sneering woman and a cool man spit the verses and chant the hooks. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 9601
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:32
+form: intro verse chorus verse2 chorus solo chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
-bars: 16
-lyrics: The bride split the rent with me, Cherokee Road
-lyrics: She wore all my sweaters, I heard what she owed
-lyrics: Now she's marrying money from out past the pike
-lyrics: And she's seated us all by how well we are liked
-lyrics: The doctors up front, then the cousins with land
-lyrics: Then the man from the bank and his second-wife tan
+bars: 8
+lyrics: You say it's Monday
+lyrics: I say it's not
+lyrics: You like it chilly
+lyrics: I like it hot
+
 [section chorus]
-bars: 16
-lyrics: Table nineteen, by the kitchen door
-lyrics: Where they put all the people they don't need anymore
-lyrics: A florist, an uncle asleep in the beans
-lyrics: And you and me, baby, at table nineteen
-lyrics: Table nineteen
-lyrics: Table nineteen
+bars: 12
+lyrics: Argue with me
+lyrics: All night long
+lyrics: Argue with me
+lyrics: Tell me I'm wrong
+lyrics: I love your mouth
+lyrics: When you disagree
+lyrics: Argue with me
+
 [section verse2]
-bars: 16
-lyrics: And there is your place card in gold beside mine
-lyrics: You cheated in April, you're looking just fine
-lyrics: You're brown from vacation, you're thin in that suit
-lyrics: You ask for the butter like nothing's in dispute
-lyrics: The woman you left for has left you, I hear
-lyrics: She's gone with a drummer. I'll drink to that. Cheers
+bars: 8
+lyrics: Don't you say "sure, dear"
+lyrics: Don't you say "fine"
+lyrics: Pick up your end
+lyrics: And I'll pick up mine
+
 [section solo]
 bars: 8
-[section bridge]
-bars: 8
-lyrics: They toast to a love that is faithful and pure
-lyrics: The groom winks at someone. The bride isn't sure
-lyrics: Then you slide your chair over, your knee to my knee
-lyrics: And God help me, nineteen looks all right to me
+
 [section outro]
 bars: 8
