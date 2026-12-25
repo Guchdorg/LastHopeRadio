@@ -31,7 +31,7 @@ The two criteria in brackets count double.
   suggestive, never explicit. National mainstream radio, not local: no Kentucky or small-town
   color, trucks, porches or country storytelling. Cute or childish subjects (rinks, malls, lockers, arcades, stationery) cost genre points. Bright is fine if grown-up.
 - **new_wave** (genre, hook): dark, edgy, ahead of its time: desire, guilt, power, faith, surveillance, alienation; cool distance; a clipped,
-  catchy phrase; images and mood more than a literal story. International and urban, never local, rural or country. Bubblegum quirk about gadgets and offices costs genre points; satire needs teeth.
+  catchy phrase; plain sentences about one clear situation, said coolly. International and urban, never local, rural or country. Bubblegum quirk about gadgets and offices costs genre points; satire needs teeth.
 - **alt_rock** (detail, genre): unease, sideways or fragmentary images, understatement; vague gloom scores low.
 - **folk** (detail, idea): a voice telling something true; place, weather, work; a story or a quiet argument; modest refrain.
 - **bluegrass** (genre, craft): home, hills, trains, loss, faith or mischief in short lines that sit on a fast beat, room for harmony.
@@ -48,7 +48,9 @@ The two criteria in brackets count double.
 - 1990 to 1993: irony, unease, plainer talk; beepers and VCRs are fine. No mobile phones in pockets, no web, nothing after 1993.
 
 ## Not faults
-In pop80s and new_wave: few words, short lines, heavy repetition, no story, no named people or places. Judge these as chart singles: does the hook
-land and stay, is the idea fresh, is every image clean, would an adult sing it? For `detail` count one striking image as enough.
+In pop80s and new_wave: few words, short lines, heavy repetition, plain words, a familiar subject (love, jealousy, a breakup), no named people or places.
+Judge these as chart singles heard once on a car radio anywhere in the world. **Sense comes first:** after one listen, can you say in one plain sentence who is
+singing to whom, what happened and what they want? Does each line follow from the one before? If not, `idea` and `craft` are 2 at most, however striking
+the images are. Then: does the hook land and stay, would an adult sing it? For `detail` one clear, real moment is enough.
 Clean language, plain words, Kentucky settings (except in pop80s and new_wave, see there), a line that could also fit an apocalypse, nonsense syllables that suit the
 genre, short songs. The words are what the singer was given, so "[Solo]" and similar marks are not part of the lyric.
