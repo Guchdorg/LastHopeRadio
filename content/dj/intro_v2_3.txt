@@ -554,9 +554,8 @@ Friday Night Scoreboard.
 
 @intro_s0777_02
 #: category=intro for_song=s0777_window_display
-Mara Vesper is the coolest name I've ever read aloud.
-This one is Sit Where I Can See You, from eighty-four.
-I moved my chair. I don't know why.
+Here's Your Side of the Glass.
+Mara Vesper, for two people in one room.
 
 @intro_s0778_02
 #: category=intro for_song=s0778_backyard_satellite
@@ -2000,9 +1999,8 @@ For everybody who's been very patient. I see you. Well, I don't. But I assume.
 
 @intro_s1018_02
 #: category=intro for_song=s1018_twenty_four_hour_diner_clock
-This is Before and After, from eighty-three.
-I looked at my own neck just now.
-I'm not buying anything.
+Here's Wide Awake for You.
+Plastic Meridian wrote it, I believe, without sitting down.
 
 @intro_s1019_02
 #: category=intro for_song=s1019_pardon_me_sweet_darlin

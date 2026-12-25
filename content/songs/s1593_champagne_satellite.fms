@@ -1,69 +1,56 @@
-# his excellency dances: 2026-12-25 rewrite, batch 4
+# nothing under us: 2026-12 mainstream rewrite, batch 5
 id: s1593_champagne_satellite
-title: His Excellency Dances
+title: Nothing Under Us
 artist: a222_sapphire_embassy
 year: 1984
 genre: new_wave
-mood: tense, wry
-energy: 4
+mood: melancholy, upbeat
+energy: 5
 tod: night
 weather: any
 season: summer
 phase: any
-themes: work, humor, night
+themes: love, night
 vocal: m
 source: library
-bpm: 126
-style: sardonic 1984 new romantic, minor key, stiff pumping synth bass, mock military drum machine, brass synth stabs, sneering theatrical male croon, decadent yacht party gone sour
+bpm: 141
+key: C major
+style: Mid 1980s glamorous new romantic pop hit single built on fretless bass and lush, wide synthesizer strings. A crisp drum machine in a bouncing, danceable groove, with a bold lead-synth hook. A suave young Englishman croons, then soars dramatically. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 15107
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:47
+form: intro verse pre chorus verse2 pre chorus solo chorus outro
 
 [section intro]
-bars: 8
+bars: 12
 
 [section verse]
-bars: 16
-lyrics: He left by the back door
-lyrics: With gold in a trunk
-lyrics: He's lived on this boat
-lyrics: Since his government sunk
-lyrics: He pins all his medals
-lyrics: To his dressing robe
-lyrics: He tangos with widows
-lyrics: All over the globe
+bars: 12
+lyrics: Over the railing, forty floors
+lyrics: Music leaking through the doors
+lyrics: Your heel is hanging off the ledge
+lyrics: You like your kisses near the edge
+
+[section pre]
+bars: 4
+lyrics: Don't look down
+lyrics: He's looking up
 
 [section chorus]
-bars: 8
-lyrics: Dance, Excellency, dance
-lyrics: The banker is clapping his hands
-lyrics: Dance with the wife of the man with the loan
-lyrics: Dance, for you can't go home
+bars: 12
+lyrics: There's nothing under us
+lyrics: (nothing, nothing)
+lyrics: Nothing but the drop
+lyrics: Kiss me like the band will never stop
+lyrics: There's nothing under us
 
 [section verse2]
-bars: 16
-lyrics: I carry his tablets
-lyrics: I carry his shoes
-lyrics: I scissor the pages
-lyrics: That carry the news
-lyrics: They've opened the cellars
-lyrics: They're cleaning the guns
-lyrics: He asks, "Will they miss me?"
-lyrics: I say, "Not the good ones"
+bars: 12
+lyrics: The one you came with has your wrap
+lyrics: He's got your ticket in his lap
+lyrics: The lift is rising, hear it climb
+lyrics: We've got one song, we've got no time
 
 [section solo]
-bars: 8
-
-[section bridge]
-bars: 8
-lyrics: I typed all those orders
-lyrics: I stamped them in red
-lyrics: He signed them at breakfast
-lyrics: In crumbs from his bread
-lyrics: So uncork the last crate
-lyrics: And strike up the band
-lyrics: The court that would hang him
-lyrics: Would hang his right hand
+bars: 12
 
 [section outro]
-bars: 8
+bars: 12

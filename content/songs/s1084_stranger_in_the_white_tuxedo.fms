@@ -1,10 +1,10 @@
-# eat with your hands: 2026-12-25 rewrite, batch 4
+# dressed to leave: 2026-12 mainstream rewrite, batch 5
 id: s1084_stranger_in_the_white_tuxedo
-title: Eat With Your Hands
+title: Dressed to Leave
 artist: a222_sapphire_embassy
 year: 1984
 genre: new_wave
-mood: tense, wry
+mood: melancholy, tender
 energy: 4
 tod: night
 weather: hot
@@ -13,53 +13,43 @@ phase: any
 themes: love, night
 vocal: m
 source: library
-bpm: 108
-style: sultry 1984 British new romantic, minor key, rubbery fretless bass, lush dark synth strings, sampled finger cymbals, slow hard drum machine, purring low male croon, decadent
+bpm: 105
+key: A minor
+style: Mid 1980s glamorous new romantic pop hit single built on fretless bass and lush, wide synthesizer strings. A crisp drum machine in a slinky, heavily syncopated groove, with busy hand percussion, a bright overdriven guitar line, bright horn stabs and sharp, robotic synth stabs. A suave young Englishman croons, then soars dramatically. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 7899
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:40
+form: intro chorus verse chorus verse2 bridge chorus outro
 
 [section intro]
 bars: 8
 
+[section chorus]
+bars: 12
+lyrics: You came dressed to leave
+lyrics: (dressed to leave)
+lyrics: Coat on your shoulder, ice up your sleeve
+lyrics: I should know better, I still believe
+lyrics: But you came dressed to leave
+
 [section verse]
 bars: 8
-lyrics: The consuls have gone to their cars
-lyrics: The waiters have loosened their ties
-lyrics: You send all the silver away
-lyrics: With one little lift of your eyes
-lyrics: There's quail going cold on the plate
-lyrics: There's wax running over the lace
-lyrics: You tear a ripe fig with your thumbs
-lyrics: And hold it an inch from my face
-
-[section chorus]
-bars: 8
-lyrics: Eat with your hands
-lyrics: No knife, no fork
-lyrics: Eat with your hands
-lyrics: Don't talk
+lyrics: White dinner jacket, borrowed grin
+lyrics: You cut across the floor and in
+lyrics: You take my hand like it was owed
+lyrics: One eye on me, one on the road
 
 [section verse2]
 bars: 8
-lyrics: I've spent twenty years on parade
-lyrics: I know where the fish fork should lie
-lyrics: I've bowed to a queen and a shah
-lyrics: I've never had sauce on my tie
-lyrics: Now honey runs into my cuff
-lyrics: You chase it along with a smile
-lyrics: The porter looks in from the hall
-lyrics: And lingers a very long while
-
-[section solo]
-bars: 8
+lyrics: I bought the night, you sold it on
+lyrics: I turn my head and half you're gone
+lyrics: Don't call it charm, don't call it art
+lyrics: You had a taxi from the start
 
 [section bridge]
 bars: 8
-lyrics: They're taking my post and my pension
-lyrics: They've heard from the man at the door
-lyrics: I stand there with fig on my collar
-lyrics: And all I can think of is more
+lyrics: Stay
+lyrics: One more number
+lyrics: Stay
+lyrics: Or don't pretend
 
 [section outro]
 bars: 8

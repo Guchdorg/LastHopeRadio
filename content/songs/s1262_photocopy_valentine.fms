@@ -1,55 +1,57 @@
-# while he's still breathing: 2026-12-25 rewrite
+# make another me: 2026-12 mainstream rewrite, batch 5
 id: s1262_photocopy_valentine
-title: While He's Still Breathing
+title: Make Another Me
 artist: a201_plastic_meridian
 year: 1983
 genre: new_wave
-mood: tense, wry
+mood: tense, hopeful
 energy: 4
 tod: evening
 weather: any
 season: winter
 phase: any
-themes: family, home, memory
+themes: humor, hope
 vocal: group
 source: library
-bpm: 116
-style: cold 1983 new wave, minor key, ticking percussion, prowling synth bass, organ stabs, icy guitar, nasal male lead, whispering male backing voices
+bpm: 138
+key: D minor
+style: Early 1980s jittery new wave hit single built on buzzing synthesizer and angular, choppy guitar. Big, punchy drums in a straight, driving beat, with sharp, robotic synth stabs. A biting, nasal young man half shouts, half sings. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 62587
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:46
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 12
-lyrics: Daddy is resting upstairs in the blue
-lyrics: The nurse says a week or it might be two
-lyrics: Curtis is measuring under the rug
-lyrics: Dean has his eye on the silver jug
-lyrics: Peggy says nothing, she's holding her purse
-lyrics: It clinked like a spoon when she hugged the nurse
+bars: 8
+lyrics: Face down on the plate
+lyrics: Green light, never late
+lyrics: Out slides number two
+lyrics: Slightly less than new
+
 [section chorus]
-bars: 8
-lyrics: While he's still breathing, while he's still warm
-lyrics: Put your name on it and fill out the form
-lyrics: Kiss him goodnight and go count all the spoons
-lyrics: While he's still breathing, it won't be too soon
+bars: 16
+lyrics: Make another me
+lyrics: (me, me)
+lyrics: Make another me
+lyrics: One to be polite
+lyrics: One to stay all night
+lyrics: You can have all three
+lyrics: Make another me
+
 [section verse2]
-bars: 12
-lyrics: I climb up to see him, I bring him his tea
-lyrics: I tell him the others are greedy, not me
-lyrics: He opens one eye and he asks what's the time
-lyrics: I've got it right here and I tell him it's fine
-lyrics: He smiles and he calls me his very best boy
-lyrics: It's ticking away in my own corduroy
-[section solo]
 bars: 8
+lyrics: Number three is pale
+lyrics: Number eight can't fail
+lyrics: Number twelve can dance
+lyrics: I won't get the chance
+
 [section bridge]
 bars: 8
-lyrics: He died on a Friday. By Saturday, men
-lyrics: Were tagging the sofa, the spoons and the den
-lyrics: The house is the bank's and the silver is plate
-lyrics: The watch is pure brass, and it runs very late
+lyrics: Which is the first?
+lyrics: Who is the worst?
+lyrics: Who gets the kiss?
+lyrics: Not this! Not this!
+
 [section outro]
 bars: 8

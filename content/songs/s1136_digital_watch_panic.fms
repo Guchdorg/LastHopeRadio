@@ -1,57 +1,56 @@
-# doctor said two: 2026-12-25 rewrite
+# sixty seconds short: 2026-12 mainstream rewrite, batch 5
 id: s1136_digital_watch_panic
-title: Doctor Said Two
+title: Sixty Seconds Short
 artist: a201_plastic_meridian
 year: 1983
 genre: new_wave
-mood: tense, wry
-energy: 5
+mood: melancholy, tense
+energy: 4
 tod: night, morning
 weather: any
 season: any
 phase: any
-themes: work, night
+themes: loss, memory
 vocal: group
 source: library
-bpm: 132
-style: frantic 1983 synth punk, minor key, racing sequencer, hammering electronic drums, sampled metal hits, slashing guitar, tight nasal male lead, clipped male chant
+bpm: 119
+key: F# minor
+style: Early 1980s jittery new wave hit single built on buzzing synthesizer and angular, choppy guitar. Steady, uncluttered drums in a bouncing, danceable groove, with busy hand percussion, strummed acoustic guitar, warm electric piano and sharp, robotic synth stabs. A biting, nasal young man half shouts, half sings. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 4530
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:33
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: I had a quota, I had a gut
-lyrics: I had a doctor whose pen never shut
-lyrics: Little pink tablet, the size of a tooth
-lyrics: Makes a man handsome and tells him the truth
-lyrics: Monday I sold every policy twice
-lyrics: Tuesday I shaved, and then shaved myself twice
-lyrics: Wednesday I alphabetized all the cans
-lyrics: Thursday I read all the lines on my hands
+bars: 8
+lyrics: Little numbers blink and climb
+lyrics: You were early all the time
+lyrics: Now I'm running, now I'm slow
+lyrics: Which way did the minute go?
+
 [section chorus]
-bars: 8
-lyrics: Doctor said two, I took four
-lyrics: Two for the ceiling and two for the floor
-lyrics: Doctor said stop, I said what for
-lyrics: Doctor said two, I took more
-[section verse2]
 bars: 12
-lyrics: My wife goes to bed and I watch her breathe
-lyrics: I count every one till it's time to leave
-lyrics: My boss says I'm golden, he says I'm a star
-lyrics: He's hung up my picture right over the bar
-lyrics: My belt has new holes and my jaw doesn't rest
-lyrics: There's a bird or a clock going off in my chest
-[section solo]
+lyrics: I'm sixty seconds short
+lyrics: (tick, tick)
+lyrics: Sixty seconds short
+lyrics: The lift light's falling floor by floor
+lyrics: Your red scarf twitching in the door
+lyrics: Sixty seconds short
+
+[section verse2]
 bars: 8
+lyrics: Set it forward, set it back
+lyrics: Every beep's a little crack
+lyrics: I could beat it, I could try
+lyrics: It keeps counting you goodbye
+
 [section bridge]
 bars: 8
-lyrics: Sunday she asked me the name of our street
-lyrics: She asked very gently, she asked me to eat
-lyrics: I gave her my sales for the quarter instead
-lyrics: She hid the brown bottle and cried on the bed
+lyrics: Fifty-seven
+lyrics: Fifty-eight
+lyrics: Fifty-nine
+lyrics: Too late
+
 [section outro]
 bars: 8

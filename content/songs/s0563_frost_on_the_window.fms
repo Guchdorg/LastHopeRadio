@@ -1,57 +1,58 @@
-# quiet costs extra: 2026-12-25 rewrite
+# you melt the north: 2026-12 mainstream rewrite, batch 5
 id: s0563_frost_on_the_window
-title: Quiet Costs Extra
+title: You Melt the North
 artist: a125_vera_lux
 year: 1984
 genre: new_wave
-mood: tense, wry
+mood: upbeat, tender
 energy: 3
 tod: day, evening
 weather: any
 season: any
 phase: any
-themes: love, work
+themes: love, hope
 vocal: f
 source: library
-bpm: 92
-style: sleek 1984 dark synth pop, minor key, slow sequenced synth bass, dry snapping drum machine, cold electric piano, cool low female vocal, half spoken, expensive and bitter
+bpm: 80
+key: Bb major
+style: Mid 1980s new wave synth-pop hit single built on pulsing sequenced synth bass and icy, glassy synthesizers. Big, punchy drums in a bouncing, danceable groove, with clean, clipped rhythm guitar and warm electric piano. A cool, low, smooth-voiced woman sings with clipped, commanding poise. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 43959
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:18
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 4
+
 [section verse]
-bars: 16
-lyrics: Your lawyer offers me ice in a glass
-lyrics: He slides me a folder the color of cream
-lyrics: Page one says we never met in the past
-lyrics: Page two says that summer was something I dreamed
-lyrics: Page three says no letters, no pictures, no name
-lyrics: Page four has a figure, it's decently round
-lyrics: You're running for mayor, you can't have a flame
-lyrics: So I cross out his number and write my own down
+bars: 4
+lyrics: I was marble
+lyrics: I was snow
+lyrics: I gave the orders
+lyrics: Stay or go
+
 [section chorus]
 bars: 8
-lyrics: Quiet costs extra
-lyrics: Put a zero on the end
-lyrics: Quiet costs extra
-lyrics: I was never just a friend
+lyrics: You melt the north
+lyrics: Who said you could?
+lyrics: You melt the north
+lyrics: Stand where you stood
+lyrics: No, come closer
+lyrics: You melt the north
+
 [section verse2]
-bars: 16
-lyrics: Two winters I sat on your bed in my coat
-lyrics: Waiting to hear you say you were free
-lyrics: I learned all your promises, learned them by rote
-lyrics: You practiced your speeches at midnight on me
-lyrics: The one about schools and the one about trust
-lyrics: The one where a family man looks in the eye
-lyrics: I taught you that pause and that catch, as discussed
-lyrics: You paused and they loved you. You're good. So am I.
+bars: 4
+lyrics: My floor is shining
+lyrics: Ankle deep
+lyrics: The clocks are swimming
+lyrics: I can't sleep
+
+[section solo]
+bars: 4
+
 [section bridge]
-bars: 8
-lyrics: Here is the part that I won't put in ink
-lyrics: I'd have been silent for nothing at all
-lyrics: One card at Christmas, one line, one drink
-lyrics: You sent me a lawyer. You could have called.
+bars: 4
+lyrics: I can't stop it
+lyrics: Don't stop
+lyrics: I can't stop it
+
 [section outro]
-bars: 8
+bars: 4

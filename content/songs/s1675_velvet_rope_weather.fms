@@ -1,65 +1,54 @@
-# don't translate: 2026-12-25 rewrite, batch 4
+# wear my colours: 2026-12 mainstream rewrite, batch 5
 id: s1675_velvet_rope_weather
-title: Don't Translate
+title: Wear My Colours
 artist: a222_sapphire_embassy
 year: 1985
 genre: new_wave
-mood: melancholy, tense
+mood: upbeat, tender
 energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, work, night
+themes: love, hope
 vocal: m
 source: library
-bpm: 100
-style: brooding 1985 British new romantic, minor key, gliding fretless bass, shimmering dark synths, soft drum machine, nylon guitar, close low male vocal, sensual and evasive
+bpm: 121
+key: B minor
+style: Mid 1980s glamorous new romantic pop hit single built on fretless bass and lush, wide synthesizer strings. Big, punchy drums in a straight, driving beat, with busy hand percussion, clean, clipped rhythm guitar, sweeping strings, bright horn stabs and soft, atmospheric synth pads. A suave young Englishman croons, then soars dramatically. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 72749
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:52
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: One week every quarter I'm here, and I'm sent
-lyrics: To sell marine paint, and I don't make a cent
-lyrics: You've a room on the tramline, a bed made of brass
-lyrics: A birdcage, no bird, and two plates and one glass
-lyrics: You talk as you're tugging my tie from my shirt
-lyrics: You talk in the dark in a voice that could hurt
-lyrics: I've had seven years and I've not learned a word
-lyrics: I've been very careful of what I have heard
+lyrics: Crimson ribbon at your throat
+lyrics: Not the diamonds off his boat
+lyrics: I saw him fasten them in place
+lyrics: I saw the boredom on your face
 
 [section chorus]
-bars: 8
-lyrics: Don't translate
-lyrics: Let it be the weather, let it be the date
-lyrics: Say it low and say it late
-lyrics: Say it in my ear, but don't translate
+bars: 16
+lyrics: Wear my colours
+lyrics: Wear them where they show
+lyrics: Wear my colours
+lyrics: Let him look and let him know
+lyrics: You can have no other
+lyrics: Wear my colours
 
 [section verse2]
 bars: 8
-lyrics: It might be "I love you," it might be the rent
-lyrics: It might be the name of the man that you meant
-lyrics: It might be you're married, it might be you're bored
-lyrics: It might be, "He's dull, but he's paying my board"
-lyrics: Your neighbour looks at me too kindly by half
-lyrics: She hears through the wall and she's heard the other half
-lyrics: There's a phrase book at home that I never unwrapped
-lyrics: A man who learns Portuguese knows that he's trapped
-
-[section solo]
-bars: 8
+lyrics: He has a yacht, he has a fleet
+lyrics: He has your chair, he has your seat
+lyrics: I have this ribbon, have this nerve
+lyrics: I want much more than I deserve
 
 [section bridge]
-bars: 8
-lyrics: Then last night in English, as clear as a bell
-lyrics: You said, "Take me with you," you said it so well
-lyrics: I smiled like a foreigner, stared at the floor
-lyrics: Said, "Sorry, I don't follow," and looked for the door
+bars: 4
+lyrics: Take his off
+lyrics: Put mine on
 
 [section outro]
 bars: 8

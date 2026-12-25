@@ -225,9 +225,8 @@ He is never invited anywhere again.
 
 @intro_s0640_01
 #: category=intro for_song=s0640_wallflower_under_the_mirrorball
-A private club, a roulette wheel, a man who keeps losing.
-Mara Vesper, nineteen eighty-four, No More Bets.
-She runs that table. I wouldn't argue.
+Off the Numbers. Mara Vesper's orders.
+I've had oatmeal nine mornings running, so this one's pointed.
 
 @intro_s0642_01
 #: category=intro for_song=s0642_plowing_day_hymn
@@ -406,9 +405,8 @@ Good for him. He sounds exactly as upset as a toaster.
 
 @intro_s0680_01
 #: category=intro for_song=s0680_radiator_static
-Forty-two stones, and a guard by the stair.
-Mara Vesper, nineteen eighty-four, On Loan.
-Try saying her name. It's my favorite thing to read aloud.
+Take My Pulse, Mara Vesper.
+I checked mine after saying that. Still here. A bit quick.
 
 @intro_s0681_01
 #: category=intro for_song=s0681_concrete_aquarium
@@ -985,9 +983,8 @@ Friday Night Scoreboard, by Bluff City Drive.
 
 @intro_s0777_01
 #: category=intro for_song=s0777_window_display
-Mara Vesper has some instructions for you.
-Sit Where I Can See You.
-I'd do what she says.
+Your Side of the Glass, by Mara Vesper.
+The glass up here is very thick. I talk to gulls through it.
 
 @intro_s0778_01
 #: category=intro for_song=s0778_backyard_satellite

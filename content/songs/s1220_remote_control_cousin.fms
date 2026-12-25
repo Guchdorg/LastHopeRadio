@@ -1,49 +1,64 @@
-# lay your hand there: 2026-12-25 rewrite
+# no undo: 2026-12 mainstream rewrite, batch 5
 id: s1220_remote_control_cousin
-title: Lay Your Hand There
+title: No Undo
 artist: a201_plastic_meridian
 year: 1984
 genre: new_wave
-mood: tense, melancholy
-energy: 3
+mood: upbeat, defiant
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: faith, home, love
+themes: humor, loss
 vocal: group
 source: library
-bpm: 84
-style: slow 1984 dark synth, minor key, church organ pad, heavy sequenced bass, tolling sampled metal, sparse drum machine, low grave male lead, solemn male choir
+bpm: 117
+key: A major
+style: Mid 1980s jittery new wave hit single built on buzzing synthesizer and angular, choppy guitar. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion and soft, atmospheric synth pads. A biting, nasal young man half shouts, half sings. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 92645
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:03
+form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
 bars: 8
-lyrics: The pastor on Channel Nineteen has a tan
-lyrics: A choir in peach and a ring on his hand
-lyrics: He says there's a sister in Louisville town
-lyrics: And June lays her dish towel carefully down
+lyrics: Chrome one hums and black one bites
+lyrics: Green one kills the city lights
+lyrics: I had a thumb, I had a whim
+lyrics: I had a button, round and slim
+
+[section pre]
+bars: 4
+lyrics: It said don't
+lyrics: So I did
+
 [section chorus]
-bars: 8
-lyrics: Lay your hand there, lay your hand on the glass
-lyrics: Send what you're able and the sorrow will pass
-lyrics: Sister, I feel you, I know that you care
-lyrics: Lay your hand there, lay your hand there
+bars: 12
+lyrics: There's no undo
+lyrics: (no, no)
+lyrics: There's no undo
+lyrics: I pressed it once and out went you
+lyrics: I'm pressing, pressing, nothing new
+lyrics: There's no undo
+
 [section verse2]
 bars: 8
-lyrics: She sent him the egg money, then the new roof
-lyrics: She sent him my pension, she didn't need proof
-lyrics: She kneels on the carpet in only her slip
-lyrics: She never once touched me with that kind of grip
+lyrics: You were laughing, then a dot
+lyrics: Was that your voice? I think it's not
+lyrics: The little lamp says all is well
+lyrics: It's selling me a new hotel
+
+[section solo]
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: I waited till Sunday, she'd fallen asleep
-lyrics: The set was still humming, the carpet was deep
-lyrics: I put my own hand where the print of hers shone
-lyrics: I asked him to send her. He asked for a loan.
+lyrics: Come back
+lyrics: Click
+lyrics: Come back
+lyrics: Click, click
+
 [section outro]
 bars: 8

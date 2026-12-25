@@ -1,67 +1,52 @@
-# lose it slowly: 2026-12-25 rewrite, batch 4
+# the ballroom is floating: 2026-12 mainstream rewrite, batch 5
 id: s1470_gold_lame_heartbreak
-title: Lose It Slowly
+title: The Ballroom Is Floating
 artist: a222_sapphire_embassy
 year: 1985
 genre: new_wave
-mood: melancholy, tense
-energy: 2
+mood: upbeat, defiant
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, work, night
+themes: night, freedom
 vocal: m
 source: library
-bpm: 84
-style: smoky 1985 new romantic, minor key, fretless bass, soft cold synths, slow drum machine, late saxophone, intimate low male croon, casino after hours, decadent longing
+bpm: 119
+key: Bb major
+style: Mid 1980s glamorous new romantic pop hit single built on fretless bass and lush, wide synthesizer strings. Big, punchy drums in a bouncing, danceable groove, with sweeping strings, bright horn stabs, a saxophone answering the voice, piano chords and soft, atmospheric synth pads. A suave young Englishman croons, then soars dramatically. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 40340
-form: intro verse chorus verse2 chorus bridge chorus2 outro
-# est 2:51
+form: intro chorus verse chorus verse2 chorus solo chorus outro
 
 [section intro]
 bars: 8
 
+[section chorus]
+bars: 12
+lyrics: The ballroom is floating
+lyrics: (floating away)
+lyrics: Nobody's steering
+lyrics: Nobody stays
+lyrics: Lift up your glasses, let go of the day
+lyrics: The ballroom is floating away
+
 [section verse]
 bars: 8
-lyrics: Table three, after one, and the curtains are drawn
-lyrics: You sit like a widow who's glad that he's gone
-lyrics: You push all his money on seventeen black
-lyrics: You don't even look when I'm raking it back
-lyrics: He's upstairs asleep, or he's upstairs with her
-lyrics: You never say which as you slip off your fur
-lyrics: He bought you with diamonds, then tired of the stones
-lyrics: So you're spending him down to the buttons and bones
-
-[section chorus]
-bars: 8
-lyrics: Lose it slowly, madame, make it last
-lyrics: I'm off at four and the night goes fast
-lyrics: Lose it slowly, don't ever rush
-lyrics: I won't see you again when you've lost enough
+lyrics: Chandelier swinging
+lyrics: Marble tide
+lyrics: Pearls on the staircase
+lyrics: No outside
 
 [section verse2]
 bars: 8
-lyrics: I'm paid to be wooden, I'm paid to be blind
-lyrics: To the chip where you scratched with a pin, "Are you kind?"
-lyrics: I've a room up in Kemptown where gulls never sleep
-lyrics: And a bed that I couldn't afford you to keep
-lyrics: Last Sunday you won and you looked so upset
-lyrics: You doubled and doubled to lose the whole bet
-lyrics: Then you touched my wrist where it rests on the baize
-lyrics: And I paid the wrong man for the first time in days
+lyrics: Water is kissing
+lyrics: The hem of your dress
+lyrics: The captain has vanished
+lyrics: The band couldn't care less
 
-[section bridge]
+[section solo]
 bars: 8
-lyrics: When the last of him's gone, will you stay for the help?
-lyrics: Or find a new husband to spend on yourself?
-
-[section chorus2]
-bars: 8
-lyrics: Lose it slowly, madame, leave me some
-lyrics: Leave me a Friday, leave me one
-lyrics: Lose it slowly, your ring's still on
-lyrics: There's no one to lose to when it's gone
 
 [section outro]
-bars: 4
+bars: 8

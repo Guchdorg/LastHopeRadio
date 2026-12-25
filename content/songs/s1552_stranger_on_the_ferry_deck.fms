@@ -1,65 +1,50 @@
-# a fleet for nadia: 2026-12-25 rewrite, batch 4
+# the shape of your hand: 2026-12 mainstream rewrite, batch 5
 id: s1552_stranger_on_the_ferry_deck
-title: A Fleet for Nadia
+title: The Shape of Your Hand
 artist: a222_sapphire_embassy
 year: 1986
 genre: new_wave
-mood: tense, wry
-energy: 4
+mood: melancholy, tender
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, work, night
+themes: loss, love
 vocal: m
 source: library
-bpm: 118
-style: dark 1986 British new wave, minor key, hard sequenced synth bass, clanking sampled percussion, angular guitar, sonar synth tones, arch dramatic male vocal, cold war intrigue
+bpm: 96
+key: G minor
+style: Mid 1980s glamorous new romantic pop hit single built on fretless bass and lush, wide synthesizer strings. Steady, uncluttered drums in a bouncing, danceable groove, with clean, clipped rhythm guitar and soft, atmospheric synth pads. A suave young Englishman croons, then soars dramatically. The delivery is close and breathy, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 72176
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:58
+form: intro verse chorus verse2 chorus solo chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
-bars: 16
-lyrics: You asked about harbours the very first night
-lyrics: You asked about convoys and held me so tight
-lyrics: I saw what you were by the end of the day
-lyrics: I saw it quite clearly and wanted to stay
-lyrics: I'm third clerk in charge of the pencils and string
-lyrics: I've never been trusted with one secret thing
-lyrics: But you looked at me then like a man who's in the know
-lyrics: So I gave you a submarine under the floe
+bars: 8
+lyrics: You stood beside me, salt and smoke
+lyrics: The engines shook, we never spoke
+lyrics: You bit the finger of your glove
+lyrics: And pulled it free, and that was love
 
 [section chorus]
 bars: 8
-lyrics: Ask me something, ask me more
-lyrics: I've got a missile base offshore
-lyrics: I'll build you a navy, I'll sink it too
-lyrics: Anything, Nadia, to go on seeing you
+lyrics: It keeps the shape of your hand
+lyrics: The glove you left me on the rail
+lyrics: It curls, it beckons, it's still warm
+lyrics: It keeps the shape of your hand
 
 [section verse2]
-bars: 16
-lyrics: Monday I gave you a tunnel in Wales
-lyrics: Thursday a bomber with invisible tails
-lyrics: I sit through my lunch with an atlas and pen
-lyrics: Inventing commanders, their wives and their men
-lyrics: You write it in lemon on picture-card views
-lyrics: You post it to someone who's thrilled with the news
-lyrics: You peel off your stockings, you kiss me and say
-lyrics: "Now tell me the thing about Anchovy Bay"
+bars: 8
+lyrics: The ramp came down, you didn't turn
+lyrics: There's lipstick where the white gulls churn
+lyrics: I should have called, I held my breath
+lyrics: I'll hold this little thing to death
 
 [section solo]
 bars: 8
-
-[section bridge]
-bars: 8
-lyrics: Now the papers say gunboats have sailed from the east
-lyrics: For a reef that I named for my landlady's niece
-lyrics: There's a general shouting, a premier awake
-lyrics: And you're lying here asking what else I can make
 
 [section outro]
 bars: 8

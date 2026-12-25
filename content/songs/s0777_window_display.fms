@@ -1,59 +1,56 @@
-# sit where i can see you: 2026-12-25 rewrite, model song
+# your side of the glass: 2026-12 mainstream rewrite, batch 5
 id: s0777_window_display
-title: Sit Where I Can See You
+title: Your Side of the Glass
 artist: a125_vera_lux
 year: 1984
 genre: new_wave
-mood: tense, defiant
+mood: melancholy, tender
 energy: 4
 tod: any
 weather: any
 season: any
 phase: any
-themes: night, love, work
+themes: loss, love
 vocal: f
 source: library
-bpm: 116
-style: cold 1984 synth new wave, minor key, hard pulsing sequencer bass, stark drum machine, icy synth stabs, cool commanding low female vocal, half spoken verses, sleek and dangerous
+bpm: 129
+key: C major
+style: Mid 1980s new wave synth-pop hit single built on pulsing sequenced synth bass and icy, glassy synthesizers. A crisp drum machine in a bouncing, danceable groove, with a bold lead-synth hook. A cool, low, smooth-voiced woman sings with clipped, commanding poise. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 82201
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:02
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Leave your card with the girl outside
-lyrics: Leave your watch and leave your pride
-lyrics: I have read your file, I know your name
-lyrics: I know the price and I know the game
-lyrics: You run a floor of forty men
-lyrics: You sign their checks with a golden pen
-lyrics: And every Thursday, ten past eight
-lyrics: You climb my stairs and you hate to wait
+bars: 8
+lyrics: I see you speaking
+lyrics: No words arrive
+lyrics: Perfect and quiet
+lyrics: Barely alive
+
 [section chorus]
-bars: 8
-lyrics: Sit where I can see you
-lyrics: Hands where I can see them
-lyrics: You give orders all day long
-lyrics: Tonight you're going to need them
-[section verse2]
 bars: 16
-lyrics: Not that chair, the one by the wall
-lyrics: I didn't ask you to talk at all
-lyrics: Loosen the tie, but leave it on
-lyrics: I'll tell you when the hour is gone
-lyrics: You like the sound of a turning key
-lyrics: You like that no one says no but me
-lyrics: Your hands are shaking, so are the lights
-lyrics: You've been in charge for too many nights
-[section solo]
+lyrics: On your side of the glass
+lyrics: It's another day
+lyrics: On your side of the glass
+lyrics: You are far away
+lyrics: I press my hand and ask
+lyrics: What is it like
+lyrics: On your side of the glass
+
+[section verse2]
 bars: 8
+lyrics: We share a table
+lyrics: We share a bed
+lyrics: I read your lips for
+lyrics: Things never said
+
 [section bridge]
 bars: 8
-lyrics: Here is a secret, free of charge
-lyrics: I wear your watch and it's much too large
-lyrics: When you go home and the stairs are clear
-lyrics: I sit in your chair and I wish you were here
+lyrics: Tap once
+lyrics: If you can hear me
+lyrics: Tap once
+
 [section outro]
 bars: 8

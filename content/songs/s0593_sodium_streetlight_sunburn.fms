@@ -1,59 +1,53 @@
-# the needle stays flat: 2026-12-25 rewrite
+# nobody waves: 2026-12 mainstream rewrite, batch 5
 id: s0593_sodium_streetlight_sunburn
-title: The Needle Stays Flat
+title: Nobody Waves
 artist: a125_vera_lux
 year: 1984
 genre: new_wave
-mood: tense, wry
-energy: 4
+mood: melancholy, tender
+energy: 2
 tod: any
 weather: any
 season: any
 phase: any
-themes: work, love
+themes: loss, faith
 vocal: f
 source: library
-bpm: 100
-style: tense 1984 minimal synth new wave, minor key, ticking sequencer pulse, stark drum machine, sampled metal clicks, icy synth drone, cool precise female vocal, clinical and sly
+bpm: 98
+key: D major
+style: Mid 1980s new wave synth-pop hit single built on pulsing sequenced synth bass and icy, glassy synthesizers. Big, punchy drums in a slow, swaying pulse, with a bright overdriven guitar line and soft, atmospheric synth pads. A cool, low, smooth-voiced woman sings with clipped, commanding poise. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 59549
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:12
+form: intro verse chorus verse2 chorus solo chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Strap on my ribs and a cuff on my arm
-lyrics: A man from the bank with a gray little case
-lyrics: He says, "Just relax, we don't mean any harm"
-lyrics: He watches the paper instead of my face
-lyrics: Did you move the money? I tell him no
-lyrics: Two million to Zurich? I tell him no
-lyrics: Did you sign his name for him? Not that I know
-lyrics: And the needle lies there with nothing to show
-[section chorus]
 bars: 8
-lyrics: Ask what you like
-lyrics: The needle stays flat
-lyrics: I don't even blink
-lyrics: What do you make of that
-lyrics: Ask what you like
-lyrics: Go on, I can wait
-lyrics: The needle stays flat
-lyrics: The needle stays straight
+lyrics: Ten thousand windows
+lyrics: Ten thousand lamps
+lyrics: Faces in transit
+lyrics: Like postage stamps
+
+[section chorus]
+bars: 12
+lyrics: Nobody waves
+lyrics: (nobody)
+lyrics: Nobody waves
+lyrics: So close we could touch
+lyrics: We don't ask for much
+lyrics: We pass, we behave
+lyrics: And nobody waves
+
 [section verse2]
 bars: 8
-lyrics: Did he talk of his wife? He would talk of his health
-lyrics: Did he leave you a key? I don't know what you mean
-lyrics: Did he buy you those earrings? I bought them myself
-lyrics: Did you drive him that evening? I read a magazine
+lyrics: I lifted my hand
+lyrics: Halfway, no more
+lyrics: What was it for?
+lyrics: What was it for?
+
 [section solo]
 bars: 8
-[section bridge]
-bars: 8
-lyrics: He is winding his wires, he is calling it a day
-lyrics: He says, by the way, as he reaches his hat
-lyrics: "We found him in Lisbon. He married in May."
-lyrics: You should have seen that needle. So much for flat.
+
 [section outro]
 bars: 8

@@ -186,15 +186,13 @@ This one is fast. Hold onto something. Not the radio.
 
 @intro_s1470_01
 #: category=intro for_song=s1470_gold_lame_heartbreak
-Here's Sapphire Embassy, Lose It Slowly.
-A croupier, and a lady spending somebody's money.
-I only ever played cards with my mom. She won.
+The Ballroom Is Floating, by Sapphire Embassy.
+My floor stays put. I've checked twice during this introduction.
 
 @intro_s1471_01
 #: category=intro for_song=s1471_satellite_dish_garden
-Plastic Meridian, I Just Mentioned It.
-He wants his best friend's promotion.
-Listen to how gently he does it.
+Through the Paint, by Plastic Meridian.
+I painted the stairwell once. An old word came right back up. It was "exit."
 
 @intro_s1472_01
 #: category=intro for_song=s1472_cufflink_confidential

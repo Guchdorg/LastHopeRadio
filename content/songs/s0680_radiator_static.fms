@@ -1,53 +1,61 @@
-# on loan: 2026-12-25 rewrite
+# take my pulse: 2026-12 mainstream rewrite, batch 5
 id: s0680_radiator_static
-title: On Loan
+title: Take My Pulse
 artist: a125_vera_lux
 year: 1984
 genre: new_wave
-mood: melancholy, wry
-energy: 2
+mood: upbeat, tender
+energy: 3
 tod: evening, night
 weather: any
 season: any
 phase: any
-themes: love, work, night
+themes: love, night
 vocal: f
 source: library
-bpm: 84
-style: glacial 1984 art new wave, minor key, slow sequenced bass pulse, church-like synth pads, sparse echoing drum machine, cool low female vocal, elegant and hollow
+bpm: 98
+key: D major
+style: Mid 1980s new wave synth-pop hit single built on pulsing sequenced synth bass and icy, glassy synthesizers. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion and soft, atmospheric synth pads. A cool, low, smooth-voiced woman sings with clipped, commanding poise. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 70026
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:02
+form: intro verse pre chorus verse2 pre chorus bridge chorus outro
 
 [section intro]
 bars: 4
+
 [section verse]
-bars: 16
-lyrics: Forty-two stones on a platinum string
-lyrics: A man from the insurers stands by the stair
-lyrics: He's paid by the hour to look after the thing
-lyrics: So he stares at my throat and he doesn't care
-lyrics: You turn me a little to catch the light
-lyrics: You tell all the gentlemen, "Please, have a look"
-lyrics: They study my neck for the rest of the night
-lyrics: And add up a figure they'll put in a book
+bars: 4
+lyrics: Your cuff is open
+lyrics: One button gone
+lyrics: The lamp is ticking
+lyrics: Leave it on
+
+[section pre]
+bars: 4
+lyrics: Two fingers
+lyrics: Right there
+
 [section chorus]
-bars: 8
-lyrics: I'm on loan, I'm on loan
-lyrics: I go back in the case at one
-lyrics: I'm on loan, I'm on loan
-lyrics: Look all you like till the night is done
+bars: 12
+lyrics: Take my pulse
+lyrics: (take it)
+lyrics: Take it slow
+lyrics: Count what you're doing
+lyrics: So you know
+lyrics: Lie to me after
+lyrics: But take my pulse
+
 [section verse2]
-bars: 8
-lyrics: You bought me the dress and you bought me the shoes
-lyrics: You paid for the teeth in this beautiful smile
-lyrics: You told me which one of your partners to amuse
-lyrics: I hold very still and I shine for a while
+bars: 4
+lyrics: Your breath arrives
+lyrics: Before your mouth
+lyrics: It moves me north
+lyrics: It moves me south
+
 [section bridge]
-bars: 8
-lyrics: At one the man comes and he opens the chain
-lyrics: He locks up the diamonds, he nods, and he's through
-lyrics: You look at me there with my neck bare and plain
-lyrics: And you haven't the faintest idea what to do
+bars: 4
+lyrics: Faster
+lyrics: You did that
+lyrics: Faster
+
 [section outro]
 bars: 4

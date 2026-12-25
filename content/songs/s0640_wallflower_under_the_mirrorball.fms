@@ -1,58 +1,56 @@
-# no more bets: 2026-12-25 rewrite
+# off the numbers: 2026-12 mainstream rewrite, batch 5
 id: s0640_wallflower_under_the_mirrorball
-title: No More Bets
+title: Off the Numbers
 artist: a125_vera_lux
 year: 1984
 genre: new_wave
-mood: tense, defiant
+mood: upbeat, defiant
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, work, night
+themes: freedom
 vocal: f
 source: library
-bpm: 120
-style: dark 1984 nightclub new wave, minor key, driving synth bass, hard drum machine, clattering sampled percussion, chorused guitar, cool commanding female vocal, smoky and relentless
+bpm: 117
+key: C major
+style: Mid 1980s new wave synth-pop hit single built on pulsing sequenced synth bass and icy, glassy synthesizers. Big, punchy drums in a bouncing, danceable groove, with a bold lead-synth hook. A cool, low, smooth-voiced woman sings with clipped, commanding poise. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 60016
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:40
+form: intro chorus verse chorus verse2 post chorus outro
 
 [section intro]
 bars: 8
-[section verse]
-bars: 16
-lyrics: Upstairs on Sixty-First, the blinds are drawn
-lyrics: I wear a black bow tie, I spin the wheel
-lyrics: You come at midnight and you stay till dawn
-lyrics: You lose like it's the only thing you feel
-lyrics: You never look to see where it comes down
-lyrics: You only look at me to hear me call
-lyrics: You've lost a warehouse on the edge of town
-lyrics: And two good ships, and still you want it all
+
 [section chorus]
+bars: 12
+lyrics: Step off the numbers
+lyrics: (off, off)
+lyrics: Kick through the chalk
+lyrics: Don't count, just walk
+lyrics: They can't call your name
+lyrics: If you step off the numbers
+
+[section verse]
 bars: 8
-lyrics: No more bets, no more bets
-lyrics: Take your hands off the table
-lyrics: No more bets, no more bets
-lyrics: Go home while you're able
-lyrics: I'm not something you win
-lyrics: I don't come with the bet
-lyrics: No more bets
+lyrics: White feet painted
+lyrics: One to nine
+lyrics: A man with a clicker
+lyrics: Walks the line
+
 [section verse2]
 bars: 8
-lyrics: You offered me a duplex on the park
-lyrics: A car, a driver and a Swiss account
-lyrics: I said I only see you after dark
-lyrics: You pushed your chips and doubled the amount
-[section solo]
+lyrics: Miss your circle
+lyrics: Lose your face
+lyrics: Someone quiet
+lyrics: Takes your place
+
+[section post]
 bars: 8
-[section bridge]
-bars: 8
-lyrics: Last night you put your wedding ring on black
-lyrics: I had the words, I had them in my mouth
-lyrics: I watched you watching me, I held them back
-lyrics: And God, I spun it. I enjoyed the doubt.
+lyrics: Click, click
+lyrics: He's counting me
+lyrics: Click, click
+lyrics: Let him see
+
 [section outro]
 bars: 8

@@ -200,15 +200,13 @@ I love a man who plans his romance around seed corn.
 
 @intro_s1552_01
 #: category=intro for_song=s1552_stranger_on_the_ferry_deck
-Sapphire Embassy, with A Fleet for Nadia.
-He's a clerk. She thinks he knows secrets.
-So he makes some up, and navies start moving.
+A slow one from Sapphire Embassy, The Shape of Your Hand.
+I've got one odd glove myself. Nothing this romantic. It's for the stove.
 
 @intro_s1553_01
 #: category=intro for_song=s1553_photocopy_love_letter
-Plastic Meridian, Five Friends.
-It's about a wonderful business opportunity.
-I'd join, but I only have the one friend. You.
+Everybody's Fabulous, by Plastic Meridian.
+I'm doing all right myself. Slightly under fabulous, over fine.
 
 @intro_s1554_01
 #: category=intro for_song=s1554_starch_and_satin

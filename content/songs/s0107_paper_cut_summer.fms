@@ -1,59 +1,59 @@
-# send it back: 2026-12-25 rewrite
+# leave the line open: 2026-12 mainstream rewrite, batch 5
 id: s0107_paper_cut_summer
-title: Send It Back
+title: Leave the Line Open
 artist: a125_vera_lux
 year: 1985
 genre: new_wave
-mood: tense, defiant
+mood: melancholy, tender
 energy: 4
 tod: day
 weather: any
 season: any
 phase: any
-themes: love, freedom
+themes: love, night
 vocal: f
 source: library
-bpm: 108
-style: cold 1985 synth new wave, minor key, clipped sequencer bass, sharp gated drum machine, glassy synth stabs, cool commanding low female vocal, poised and cutting
+bpm: 129
+key: B minor
+style: Mid 1980s new wave synth-pop hit single built on pulsing sequenced synth bass and icy, glassy synthesizers. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion, clean, clipped rhythm guitar and sharp, robotic synth stabs. A cool, low, smooth-voiced woman sings with clipped, commanding poise. The delivery is dry and direct, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 10701
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:15
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Monday morning, a string of pearls
-lyrics: A boy in a uniform at my door
-lyrics: He says, "The gentleman hopes you're well"
-lyrics: I know what he hopes. He's hoped it before
-lyrics: Wednesday, a fur in a long white box
-lyrics: The kind that a senator buys his wife
-lyrics: Friday, a key to a car downstairs
-lyrics: And a card that says, "For a better life"
-[section chorus]
 bars: 8
-lyrics: Send it back, send it back
-lyrics: I don't sign for what you send
-lyrics: Send it back, send it back
-lyrics: Tell him I'm not in again
+lyrics: Say nothing
+lyrics: Breathe in
+lyrics: Distance is
+lyrics: A second skin
+
+[section chorus]
+bars: 12
+lyrics: Leave the line open
+lyrics: Don't put me down
+lyrics: Leave the line open
+lyrics: I want the sound
+lyrics: Of you not speaking
+lyrics: Leave the line open
+
 [section verse2]
-bars: 16
-lyrics: You had me once on a quarterly plan
-lyrics: Dinner on Tuesdays, Sundays at three
-lyrics: Somewhere between your accountant and
-lyrics: Your boat, you would find a spare hour for me
-lyrics: You never asked me a thing back then
-lyrics: Now you keep asking at any price
-lyrics: You're not in love, you're a man who lost
-lyrics: And you can't stand losing the same thing twice
+bars: 8
+lyrics: Your city
+lyrics: My floor
+lyrics: One small click
+lyrics: And nothing more
+
 [section solo]
 bars: 8
+
 [section bridge]
 bars: 8
-lyrics: Thursday, nothing. I checked the hall
-lyrics: Saturday, nothing. I checked the stair
-lyrics: I did my face for the boy who calls
-lyrics: Damn you, send something that I can not wear
+lyrics: Sleep if you must
+lyrics: I will listen
+lyrics: Sleep if you must
+lyrics: I am listening
+
 [section outro]
 bars: 8

@@ -1,53 +1,57 @@
-# take forty: 2026-12-25 rewrite
+# turn the future up: 2026-12 mainstream rewrite, batch 5
 id: s1512_static_in_my_cereal
-title: Take Forty
+title: Turn the Future Up
 artist: a201_plastic_meridian
 year: 1983
 genre: new_wave
-mood: tense, melancholy
-energy: 3
+mood: defiant, hopeful
+energy: 4
 tod: morning
 weather: any
 season: any
 phase: any
-themes: work, loss, home
+themes: hope, freedom
 vocal: group
 source: library
-bpm: 96
-style: bleak 1983 new wave, minor key, brittle drum machine, pulsing synth bass, sour toy piano, wiry guitar, weary nasal male lead, bright hollow male jingle voices
+bpm: 124
+key: A major
+style: Early 1980s jittery new wave hit single built on buzzing synthesizer and angular, choppy guitar. Big, punchy drums in a bouncing, danceable groove, with bright horn stabs and sharp, robotic synth stabs. A biting, nasal young man half shouts, half sings. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 35980
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:00
+form: intro chorus verse chorus verse2 bridge chorus chorus outro
 
 [section intro]
 bars: 8
-[section verse]
-bars: 12
-lyrics: I play the husband who butters the bread
-lyrics: I've got a blonde wife that I never have wed
-lyrics: My own wife went Monday, she left me a note
-lyrics: She took the blue suitcase, she took the good coat
-lyrics: I had it in my pocket, I knew it by heart
-lyrics: They powdered my nose and they said we could start
+
 [section chorus]
-bars: 8
-lyrics: Take forty! Wider!
-lyrics: Smile at the spread!
-lyrics: Take forty! Happy!
-lyrics: Smile till you're dead!
-[section verse2]
 bars: 12
-lyrics: Take twenty-two, I was thinking of June
-lyrics: The way she would hum something low, out of tune
-lyrics: Take twenty-nine, I forgot what to say
-lyrics: The blonde took my hand in an everyday way
-lyrics: She said, "Are you married?" I said, "Ask the note."
-lyrics: The butter was plaster, it stuck in my throat
+lyrics: Turn the future up!
+lyrics: (up, up)
+lyrics: Turn the future up!
+lyrics: Crack the ceiling
+lyrics: Lose the feeling
+lyrics: Fill it till it pops
+lyrics: Turn the future up
+
+[section verse]
+bars: 8
+lyrics: Chrome for breakfast, glass for lunch
+lyrics: Hear the old cathedral crunch
+lyrics: Silver people, perfect teeth
+lyrics: Don't ask what they're standing on beneath
+
+[section verse2]
+bars: 8
+lyrics: Out goes the piano, legs and all
+lyrics: Out goes the moon, they've built a wall
+lyrics: I waved goodbye to my own face
+lyrics: They've got a better one in place
+
 [section bridge]
 bars: 8
-lyrics: They got it at forty, the client was thrilled
-lyrics: He said, "That's a man with a life that's fulfilled."
-lyrics: It runs every evening at seven or eight
-lyrics: I hope that she sees it. I hope she feels great.
+lyrics: Is it hurting?
+lyrics: Good!
+lyrics: Is it hurting?
+lyrics: Good!
+
 [section outro]
 bars: 8

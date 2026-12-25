@@ -50,27 +50,23 @@ The bass line walks around like it owns the curb. I have hummed it into a hairbr
 
 @intro_s1083_01
 #: category=intro for_song=s1083_postcard_from_the_riviera
-Sapphire Embassy, Make Him Handsome.
-She asks a forger for two passports.
-One is for her. The other one is not for him.
+Sapphire Embassy, and Send Me the Coast.
+I've never seen one. I'd take even a small piece.
 
 @intro_s1084_01
 #: category=intro for_song=s1084_stranger_in_the_white_tuxedo
-Sapphire Embassy, Eat With Your Hands.
-Dinner's over and the silver's been sent away.
-I, um, had crackers. With my hands. It's not the same.
+This one's Dressed to Leave, by Sapphire Embassy.
+I've only got the one outfit. I'm dressed to stay.
 
 @intro_s1085_01
 #: category=intro for_song=s1085_sunset_on_the_sultans_terrace
-Smoke Over the Embassy, from Sapphire Embassy.
-He has until Friday to burn the files.
-One of them has her name on it.
+Sapphire Embassy again. Let the Sun Wait.
+I asked it from the roof once. It went down anyway, very politely.
 
 @intro_s1086_01
 #: category=intro for_song=s1086_seven_passports
-Sapphire Embassy, Halfway Over, eighty-nine.
-A cold bridge and a trade at dawn.
-I wore a sweater to play this one.
+Which One Is You, from Sapphire Embassy.
+I have one name and one haircut. People find me very easy.
 
 @intro_s1087_01
 #: category=intro for_song=s1087_jump_up_sunshine

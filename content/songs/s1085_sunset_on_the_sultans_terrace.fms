@@ -1,65 +1,57 @@
-# smoke over the embassy: 2026-12-25 rewrite, batch 4
+# let the sun wait: 2026-12 mainstream rewrite, batch 5
 id: s1085_sunset_on_the_sultans_terrace
-title: Smoke Over the Embassy
+title: Let the Sun Wait
 artist: a222_sapphire_embassy
 year: 1986
 genre: new_wave
-mood: tense, melancholy
+mood: upbeat, tender
 energy: 4
 tod: evening
 weather: any
 season: any
 phase: any
-themes: love, work, loss
+themes: love, loss
 vocal: m
 source: library
-bpm: 124
-style: dark 1986 new romantic, minor key, driving synth bass, sampled metal hits, stark drum machine, swelling synth strings, anguished male croon, urgent and doomed
+bpm: 129
+key: F# minor
+style: Mid 1980s glamorous new romantic pop hit single built on fretless bass and lush, wide synthesizer strings. Big, punchy drums in a bouncing, danceable groove, with sweeping strings, a saxophone answering the voice and piano chords. A suave young Englishman croons, then soars dramatically. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 7906
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:50
+form: intro verse chorus solo verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
-bars: 16
-lyrics: The telex came in at a quarter to four
-lyrics: "Fly home on Friday. Leave nothing. No more"
-lyrics: I've rolled out the oil drum behind the garage
-lyrics: The porter's gone missing, the driver's at large
-lyrics: In go the cables, in go the maps
-lyrics: The lists of our friends, who are finished perhaps
-lyrics: You stand in your stockings with ash on your cheek
-lyrics: You've typed all my secrets five days of the week
+bars: 8
+lyrics: Gold is sliding off the stone
+lyrics: Your trunk is strapped, your gloves are on
+lyrics: A long white car is at the gate
 
 [section chorus]
-bars: 8
-lyrics: Burn it all, burn it all
-lyrics: Smoke over the embassy wall
-lyrics: Burn what I signed, burn what we said
-lyrics: Burn the green folder we took to bed
-
-[section verse2]
-bars: 16
-lyrics: There's one seat on the plane for a man with a seal
-lyrics: There's a wife down in Surrey who's planning a meal
-lyrics: You don't ask me to stay and you don't ask to go
-lyrics: You're feeding the fire and you're watching it glow
-lyrics: Then you hold up a file with your name on the side
-lyrics: It lists what we paid you, the times that you lied
-lyrics: It says I recruited you, April the third
-lyrics: It says that you loved me, I wrote every word
+bars: 12
+lyrics: Let the sun wait
+lyrics: Let it burn slow
+lyrics: When it goes down you go
+lyrics: He's sent the car
+lyrics: He's not so far
+lyrics: Let the sun wait
 
 [section solo]
 bars: 8
 
+[section verse2]
+bars: 8
+lyrics: You twist his ring, you sip my wine
+lyrics: You check the sky, you check the time
+lyrics: You kiss me like you're keeping score
+
 [section bridge]
 bars: 8
-lyrics: If I leave it, they'll find you and know what you've done
-lyrics: If I burn it, there's nothing to say you were one
-lyrics: No pension, no passport, no house by the sea
-lyrics: No proof on this earth that you ever had me
+lyrics: Slower, sun
+lyrics: Slower, please
+lyrics: I have not said it
+lyrics: I have not said it
 
 [section outro]
 bars: 8

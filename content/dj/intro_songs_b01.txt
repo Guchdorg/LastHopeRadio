@@ -212,9 +212,8 @@ My lamp's the same way. I've been holding this switch since spring.
 
 @intro_s1136_01
 #: category=intro for_song=s1136_digital_watch_panic
-Plastic Meridian, Doctor Said Two.
-He did not take two.
-Please listen to your doctor. And maybe sit down.
+Sixty Seconds Short, by Plastic Meridian.
+My clock runs slow, so I've been that way for a good while.
 
 @intro_s1137_01
 #: category=intro for_song=s1137_say_it_slow_say_it_twice

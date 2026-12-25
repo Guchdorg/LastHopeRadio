@@ -1,72 +1,56 @@
-# make him handsome: 2026-12-25 rewrite, batch 4
+# send me the coast: 2026-12 mainstream rewrite, batch 5
 id: s1083_postcard_from_the_riviera
-title: Make Him Handsome
+title: Send Me the Coast
 artist: a222_sapphire_embassy
 year: 1982
 genre: new_wave
-mood: tense, wry
-energy: 4
+mood: melancholy, upbeat
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, work
+themes: love, memory
 vocal: m
 source: library
-bpm: 112
-style: dark 1982 British new romantic, minor key, stalking fretless bass, cold synth strings, dry drum machine, angular guitar, dramatic low male croon, jealous and elegant
+bpm: 109
+key: E major
+style: Early 1980s glamorous new romantic pop hit single built on fretless bass and lush, wide synthesizer strings. Big, punchy drums in a straight, driving beat, with clean, clipped rhythm guitar and sharp, robotic synth stabs. A suave young Englishman croons, then soars dramatically. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 7892
-form: intro verse chorus verse2 chorus solo bridge chorus2 outro
-# est 3:08
+form: intro verse pre chorus verse2 pre chorus solo chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
-bars: 16
-lyrics: You knocked at the shop when the shutters were down
-lyrics: You'd not said a word for a year in this town
-lyrics: You laid out two photographs under the light
-lyrics: And said, "We need papers by Saturday night"
-lyrics: The first one was you with your hair dyed red
-lyrics: The second, a man. "He's my husband," you said
-lyrics: You offered me money, I told you, "Put it by"
-lyrics: You took off one glove and you didn't say why
+bars: 8
+lyrics: White hotel, a yellow sail
+lyrics: You in silk against the rail
+lyrics: I read it slowly, twice, again
+lyrics: You never say you're coming when
+
+[section pre]
+bars: 4
+lyrics: And the blue, the blue
+lyrics: It suits you
 
 [section chorus]
-bars: 8
-lyrics: Make him handsome, make him thirty-four
-lyrics: Born on an island that's not there anymore
-lyrics: Make him gentle, make him good to you
-lyrics: I've made better men than the men that you knew
+bars: 12
+lyrics: Send me the coast
+lyrics: Fold it up small
+lyrics: Send me the sun on the harbour wall
+lyrics: If I can't have you
+lyrics: Send me the coast
 
 [section verse2]
-bars: 16
-lyrics: I gave him a father who sailed with the fleet
-lyrics: A mother who played the piano on Sloane Street
-lyrics: A scar on the thumb and a talent for chess
-lyrics: Three stamps out of Cairo, a proper address
-lyrics: I wrote you his surname in copperplate blue
-lyrics: The thing that I never got round to with you
-lyrics: I worked until morning, I blew the page dry
-lyrics: A man with no faults and a very good tie
+bars: 8
+lyrics: Here the evening's thin and grey
+lyrics: You're a thousand miles of play
+lyrics: Kiss the paper, seal it tight
+lyrics: Let me borrow all that light
 
 [section solo]
 bars: 8
-
-[section bridge]
-bars: 8
-lyrics: I could ruin him with one little flaw in the seal
-lyrics: They'd take him at Calais, you'd know how I feel
-lyrics: I had the fine needle an inch from his head
-lyrics: Then I thought of you waiting and straightened instead
-
-[section chorus2]
-bars: 8
-lyrics: Made him handsome, made him thirty-four
-lyrics: Born on an island that's not there anymore
-lyrics: Made him gentle, made him good to you
-lyrics: God help me, darling, I made him for you
 
 [section outro]
 bars: 8

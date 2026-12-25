@@ -317,9 +317,8 @@ I tried making one for the station. It's mostly pillowcase.
 
 @intro_s0107_w1_01
 #: category=intro for_song=s0107_paper_cut_summer
-Mara Vesper, Send It Back.
-A man keeps sending her presents, and she keeps refusing.
-I once returned a sweater. It took me a month.
+Mara Vesper. Leave the Line Open.
+I practiced her name four times just now. Then I almost said Marvin.
 
 @intro_s0108_w1_01
 #: category=intro for_song=s0108_the_long_way_to_sleep tod=night

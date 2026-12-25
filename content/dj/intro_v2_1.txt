@@ -569,9 +569,8 @@ Stand up if you like. I won't tell anybody which way you faced.
 
 @intro_s0107_02
 #: category=intro for_song=s0107_paper_cut_summer
-Pearls, a fur, the key to a car.
-Mara Vesper says no to all of it, nineteen eighty-five.
-This one's called Send It Back.
+Here's Leave the Line Open.
+Mara Vesper tells you to, and I wouldn't argue with her.
 
 @intro_s0108_02
 #: category=intro for_song=s0108_the_long_way_to_sleep

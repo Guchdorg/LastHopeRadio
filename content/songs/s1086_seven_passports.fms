@@ -1,60 +1,60 @@
-# halfway over: 2026-12-25 rewrite, batch 4
+# which one is you: 2026-12 mainstream rewrite, batch 5
 id: s1086_seven_passports
-title: Halfway Over
+title: Which One Is You
 artist: a222_sapphire_embassy
 year: 1989
 genre: new_wave
-mood: melancholy, tense
-energy: 3
+mood: defiant, tense
+energy: 4
 tod: morning
 weather: cold
 season: winter
 phase: any
-themes: loss, love, river
+themes: love, night
 vocal: m
 source: library
-bpm: 92
-style: bleak 1989 synth new wave, minor key, slow throbbing sequenced bass, icy pads, gated snare, lone chorused guitar, deep male croon, cold war winter, restrained grief
+bpm: 117
+key: A minor
+style: Late 1980s glamorous new romantic pop hit single built on fretless bass and lush, wide synthesizer strings. A crisp drum machine in a bouncing, danceable groove, with piano chords and soft, atmospheric synth pads. A suave young Englishman croons, then soars dramatically. The delivery is dry and direct, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 7913
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:36
+form: intro verse pre chorus verse2 pre chorus bridge chorus chorus outro
 
 [section intro]
-bars: 4
+bars: 8
 
 [section verse]
 bars: 8
-lyrics: Five in the morning, the river is grey
-lyrics: Two cars with their engines on over the way
-lyrics: They're trading you in for a man with a cough
-lyrics: Some chemist of ours that we want to show off
-lyrics: You're wearing the boots that you wore in July
-lyrics: The week at the lake when you didn't ask why
-lyrics: I walked to the call box at quarter to three
-lyrics: You said, "Come to bed," and made room for me
+lyrics: A name in Vienna
+lyrics: A name in Rangoon
+lyrics: A different signature
+lyrics: A different perfume
+
+[section pre]
+bars: 4
+lyrics: I've been patient
+lyrics: I've been a fool
 
 [section chorus]
-bars: 8
-lyrics: Halfway over, don't look round
-lyrics: Keep your eyes on the other town
-lyrics: Halfway over, don't go slow
-lyrics: There's a thing that I hope you will never know
+bars: 12
+lyrics: Which one is you?
+lyrics: Which one is true?
+lyrics: The one who danced
+lyrics: Or the one who flew?
+lyrics: I want an answer
+lyrics: Which one is you?
 
 [section verse2]
 bars: 8
-lyrics: A little grey man said, "It's you or it's her"
-lyrics: He'd a desk and a pension he thought I'd prefer
-lyrics: I gave him your street and I gave him your name
-lyrics: I asked could they wait till the holiday came
-lyrics: You wrote from your cell on a paper so thin
-lyrics: "I'm glad that they never found you. Don't give in"
-lyrics: I read it in bed in my government flat
-lyrics: I've had a promotion. I got it for that
+lyrics: Dark hair on Monday
+lyrics: Gold hair by June
+lyrics: You laugh in three accents
+lyrics: And leave before noon
 
 [section bridge]
-bars: 8
-lyrics: At the line in the middle you turn in the snow
-lyrics: You shape with your mouth, "I said nothing," and go
+bars: 4
+lyrics: Open the case
+lyrics: Show me the face
+lyrics: Show me the face
 
 [section outro]
 bars: 8

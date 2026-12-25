@@ -1422,8 +1422,8 @@ Last Hope Radio, one hundred point four.
 
 @intro_s0563_01
 #: category=intro for_song=s0563_frost_on_the_window
-A lawyer, a folder, a very round number.
-Mara Vesper sings Quiet Costs Extra.
+You Melt the North, by Mara Vesper.
+My feet would like a word with her, if she has a minute.
 
 @intro_s0566_01
 #: category=intro for_song=s0566_splitting_kindling_for_two
@@ -1488,9 +1488,8 @@ I keep one lit too. Last Hope Radio, one hundred point four.
 
 @intro_s0593_01
 #: category=intro for_song=s0593_sodium_streetlight_sunburn
-She's hooked up to a lie detector and feeling fine.
-This is Mara Vesper.
-It's called The Needle Stays Flat.
+Mara Vesper, Nobody Waves.
+I wave at boats. One honked in August, and I still think about it.
 
 @intro_s0596_01
 #: category=intro for_song=s0596_moonlight_on_the_motel_pool

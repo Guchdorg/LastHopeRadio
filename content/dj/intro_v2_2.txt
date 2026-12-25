@@ -1318,9 +1318,8 @@ I don't care for Gary.
 
 @intro_s0563_02
 #: category=intro for_song=s0563_frost_on_the_window
-Mara Vesper, nineteen eighty-four, Quiet Costs Extra.
-Read before you sign. She certainly does.
-The coolest name I've ever read aloud. I practice it.
+A warm one from a cool customer.
+Mara Vesper, You Melt the North.
 
 @intro_s0564_02
 #: category=intro for_song=s0564_snowplow_parade
@@ -1499,9 +1498,8 @@ That's the frightening part.
 
 @intro_s0593_02
 #: category=intro for_song=s0593_sodium_streetlight_sunburn
-The man from the bank has one more question.
-Mara Vesper, nineteen eighty-four, The Needle Stays Flat.
-Try saying her name out loud. Mara Vesper. I practice.
+This is Nobody Waves.
+If you're out there, this is me waving. You can't see it. It's a good one.
 
 @intro_s0594_02
 #: category=intro for_song=s0594_mile_marker_fifty_five
@@ -1779,9 +1777,8 @@ You heard what happened to Dale.
 
 @intro_s0640_02
 #: category=intro for_song=s0640_wallflower_under_the_mirrorball
-He's lost a warehouse just to get her to look at him.
-I only ever lost a library card.
-No More Bets. That's Mara Vesper.
+Mara Vesper says get Off the Numbers.
+I moved my chair a foot to the left. It's been a lot.
 
 @intro_s0641_02
 #: category=intro for_song=s0641_greenhouse_transmission
@@ -2018,9 +2015,8 @@ For anyone who kept answering. You know who you are. So do they.
 
 @intro_s0680_02
 #: category=intro for_song=s0680_radiator_static
-Some necklaces have to be home by one o'clock.
-So do some people.
-Mara Vesper, with On Loan.
+Mara Vesper again, very close to the ear.
+This one's Take My Pulse.
 
 @intro_s0681_02
 #: category=intro for_song=s0681_concrete_aquarium

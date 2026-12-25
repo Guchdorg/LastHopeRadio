@@ -1,55 +1,56 @@
-# say i'm a winner: 2026-12-25 rewrite
+# too much of everything: 2026-12 mainstream rewrite, batch 5
 id: s1178_four_cups_before_noon
-title: Say I'm a Winner
+title: Too Much of Everything
 artist: a201_plastic_meridian
 year: 1983
 genre: new_wave
-mood: tense, wry
-energy: 5
+mood: upbeat, defiant
+energy: 4
 tod: day
 weather: any
 season: any
 phase: any
-themes: work, hope
+themes: humor
 vocal: group
 source: library
-bpm: 124
-style: aggressive 1983 new wave, minor key, stomping drum machine, gang chants, buzzing synth, angular guitar, sneering nasal male lead, rally crowd male voices
+bpm: 111
+key: D major
+style: Early 1980s jittery new wave hit single built on buzzing synthesizer and angular, choppy guitar. Hard programmed drums up front in a bouncing, danceable groove, with sharp, robotic synth stabs. A biting, nasal young man half shouts, half sings. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 96246
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:35
+form: intro chorus verse chorus verse2 bridge chorus outro
 
 [section intro]
 bars: 8
-[section verse]
-bars: 12
-lyrics: Four hundred dollars, a ballroom downtown
-lyrics: They locked up our watches, they wouldn't sit down
-lyrics: A man with a tan and a microphone cord
-lyrics: Said poverty's only a way to be bored
-lyrics: I wept on his loafers, I called him a king
-lyrics: He sold me the tapes and a genuine ring
+
 [section chorus]
-bars: 8
-lyrics: Say I'm a winner, stand on your chair
-lyrics: Gold paper crown in your thinning hair
-lyrics: Shout till the chandelier shakes on its chain
-lyrics: Say I'm a winner, say it again
-[section verse2]
 bars: 12
-lyrics: I came home on Sunday with fire in my eye
-lyrics: I told my old buddies I'm cutting the tie
-lyrics: I talk to my shaving like Caesar of old
-lyrics: I told my sweet Donna she's blocking my gold
-lyrics: I walked to the boss and I put up my feet
-lyrics: He gave me a box and a view of the street
-[section solo]
+lyrics: Too much of everything!
+lyrics: (everything!)
+lyrics: Too much of everything!
+lyrics: I want it, I got it, I can't sit still
+lyrics: Too much of everything
+lyrics: And I can't feel a thing
+
+[section verse]
 bars: 8
+lyrics: Seven flavors, forty shows
+lyrics: Ninety ways to strike a pose
+lyrics: Buy the big one, buy the pair
+lyrics: Rent a stranger, lease the air
+
+[section verse2]
+bars: 8
+lyrics: Talking faster, chewing gum
+lyrics: Both my legs are playing drums
+lyrics: Doctor says to take it light
+lyrics: So I took it twice last night
+
 [section bridge]
 bars: 8
-lyrics: Donna said, leaving, her coat on her arm,
-lyrics: "I liked the old loser. He kept the bed warm."
-lyrics: There's level two training, it's nine hundred more
-lyrics: I've pawned the good ring and I'm heading for the door
+lyrics: Here comes the bill
+lyrics: Here comes the floor
+lyrics: Here comes the bill
+lyrics: I ordered more
+
 [section outro]
 bars: 8

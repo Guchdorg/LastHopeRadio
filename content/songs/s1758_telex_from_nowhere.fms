@@ -1,58 +1,56 @@
-# gentlemen, stand up: 2026-12-25 rewrite
+# please remain attractive: 2026-12 mainstream rewrite, batch 5
 id: s1758_telex_from_nowhere
-title: Gentlemen, Stand Up
+title: Please Remain Attractive
 artist: a125_vera_lux
 year: 1983
 genre: new_wave
-mood: tense, defiant
+mood: defiant, hopeful
 energy: 4
 tod: day
 weather: any
 season: any
 phase: any
-themes: work, loss, freedom
+themes: humor, freedom
 vocal: f
 source: library
-bpm: 126
-style: biting 1983 synth new wave, minor key, stabbing sequencer bass, martial drum machine, sampled metal hits, brassy synth, cool commanding female vocal, mocking and severe
+bpm: 109
+key: G major
+style: Early 1980s new wave synth-pop hit single built on pulsing sequenced synth bass and icy, glassy synthesizers. Big, punchy drums in a bouncing, danceable groove, with clean, clipped rhythm guitar and soft, atmospheric synth pads. A cool, low, smooth-voiced woman sings with clipped, commanding poise. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 44913
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:32
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: He left me the house and he left me the dog
-lyrics: A painting the experts now tell me is fake
-lyrics: He left me just over one half of the stock
-lyrics: And you left me a card and a coffee cake
-lyrics: You patted my hand at the funeral home
-lyrics: You said, "Don't you trouble your head about shares
-lyrics: Just sign where we show you and leave it alone"
-lyrics: So I've come in my black to inspect your chairs
-[section chorus]
 bars: 8
-lyrics: Gentlemen, stand up
-lyrics: Leave your pencils where they lie
-lyrics: Gentlemen, stand up
-lyrics: No, there isn't time to cry
-lyrics: You have had a lovely run
-lyrics: Now the little woman's come
-lyrics: Gentlemen, stand up
+lyrics: Your number has been noted
+lyrics: Your posture has been scored
+lyrics: Your opinions have been sorted
+lyrics: Kindly do not look bored
+
+[section chorus]
+bars: 12
+lyrics: Please remain attractive
+lyrics: (we are watching)
+lyrics: Please remain attractive
+lyrics: Smile while you wait
+lyrics: Stand up straight
+lyrics: Never be late
+lyrics: Please remain attractive
+
 [section verse2]
 bars: 8
-lyrics: Mister Gaines, you have called me Elaine
-lyrics: For nineteen years. Mister Lowe, how's your niece?
-lyrics: I have read every ledger you hid on the plane
-lyrics: And I sign my own name now. The name is Denise.
-[section solo]
-bars: 8
+lyrics: The queue is for your comfort
+lyrics: The camera is your friend
+lyrics: A tear is not permitted
+lyrics: Till the quarter's end
+
 [section bridge]
-bars: 8
-lyrics: And you ask did I love him? I did. I did.
-lyrics: I was there that last April, I watched from the door
-lyrics: When you folded his hand round a pen on the bed
-lyrics: And he signed for you things he could not read anymore
+bars: 4
+lyrics: I will not shine
+lyrics: I will not pose
+lyrics: I'll wrinkle my nose
+
 [section outro]
 bars: 8
