@@ -1,6 +1,6 @@
-# form a committee: 2026-12 mainstream rewrite, batch 5
+# tell them i'm having fun: 2026-12 mainstream rewrite, batch 5
 id: s0592_back_row_static
-title: Form a Committee
+title: Tell Them I'm Having Fun
 artist: a126_the_parallel_aunts
 year: 1982
 genre: new_wave
@@ -10,55 +10,48 @@ tod: evening
 weather: any
 season: any
 phase: any
-themes: humor, work
+themes: friends, humor
 vocal: group
 source: library
 bpm: 135
 key: D major
 style: Early 1980s nervy art-pop new wave hit single built on jerky, dry guitar and wobbly organ-like keyboards. Hard programmed drums up front in a straight, driving beat, with sweeping strings, piano chords and soft, atmospheric synth pads. A wry, yelping young man trades lines with a chanting group. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 55992
-form: intro verse chorus verse2 chorus bridge verse3 chorus solo chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
-bars: 8
+bars: 12
 
 [section verse]
-bars: 8
-lyrics: The sky is coming open
-lyrics: The band is out of key
-lyrics: The future's at the doorway
-lyrics: It's asking us for tea
+bars: 12
+lyrics: A party full of clever people
+lyrics: They talk about their shiny cars
+lyrics: I nod my head, I say how nice
+lyrics: I wish I was on Mars
 
 [section chorus]
-bars: 8
-lyrics: Form a committee
-lyrics: (Aye, aye, aye)
-lyrics: Form a committee
-lyrics: We'll meet and wonder why
+bars: 12
+lyrics: Tell them I'm having fun
+lyrics: (He's having fun)
+lyrics: Look at me smile
+lyrics: Tell them I'm having fun
 
 [section verse2]
-bars: 8
-lyrics: I move that we are lonely
-lyrics: I second that with cheer
-lyrics: Let's table all the kissing
-lyrics: Until another year
-
-[section bridge]
-bars: 8
-lyrics: All in favor (me)
-lyrics: All opposed (me)
-lyrics: Motion carried
-lyrics: Carried where?
-
-[section verse3]
-bars: 8
-lyrics: The minutes of the meeting
-lyrics: Are longer than the night
-lyrics: We've formed a smaller body
-lyrics: To find the exit light
+bars: 12
+lyrics: She used to stand beside me
+lyrics: We'd laugh at all of this
+lyrics: Now she's gone and no one here
+lyrics: Can tell me what I miss
 
 [section solo]
-bars: 8
+bars: 12
+
+[section bridge]
+bars: 12
+lyrics: I could go home
+lyrics: To what? To who?
+lyrics: I'd rather be bored with them
+lyrics: Than sit and think of you
 
 [section outro]
-bars: 8
+bars: 12

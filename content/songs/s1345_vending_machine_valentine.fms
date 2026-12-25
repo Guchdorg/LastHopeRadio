@@ -1,6 +1,6 @@
-# let them stare: 2026-12 mainstream rewrite, batch 5
+# lose me in the crowd: 2026-12 mainstream rewrite, batch 5
 id: s1345_vending_machine_valentine
-title: Let Them Stare
+title: Lose Me in the Crowd
 artist: a200_marta_lindqvist
 year: 1984
 genre: new_wave
@@ -10,48 +10,48 @@ tod: evening, night
 weather: any
 season: any
 phase: any
-themes: freedom
+themes: night, freedom
 vocal: f
 source: library
 bpm: 112
 key: C minor
 style: Mid 1980s eerie art-pop hit single built on elastic bass and exotic sampled percussion. Big, punchy drums in a straight, driving beat, with clean, clipped rhythm guitar and sharp, robotic synth stabs. A strange, theatrical woman leaps from a whisper to a high, clear cry. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 42952
-form: intro chorus verse chorus verse2 bridge chorus solo chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
-[section chorus]
-bars: 8
-lyrics: Let them stare (let them)
-lyrics: Let them stare
-lyrics: I've got feathers in my voice
-lyrics: Let them stare
-
 [section verse]
 bars: 8
-lyrics: Tall men in the station
-lyrics: Thin mouths on the stair
-lyrics: I walk on like a heron
-lyrics: One knee in the air
+lyrics: All week I have to be polite
+lyrics: I have to be the same
+lyrics: I answer when they call me
+lyrics: I answer to my name
+
+[section chorus]
+bars: 8
+lyrics: Lose me in the crowd
+lyrics: Where the drums are loud
+lyrics: Nobody knows me
+lyrics: Lose me in the crowd
 
 [section verse2]
 bars: 8
-lyrics: They have a rule for walking
-lyrics: They have a rule for eyes
-lyrics: I stop and kiss a window
-lyrics: I sing until it cries
-
-[section bridge]
-bars: 8
-lyrics: Ah! (they look)
-lyrics: Ah! (they look)
-lyrics: You look longer
-lyrics: I take your tie
+lyrics: A thousand people dancing
+lyrics: Their arms are in the air
+lyrics: I'm dancing next to strangers
+lyrics: They don't know me, I don't care
 
 [section solo]
 bars: 8
+
+[section bridge]
+bars: 8
+lyrics: No one's daughter
+lyrics: No one's wife
+lyrics: Just a body in the music
+lyrics: Having the time of her life
 
 [section outro]
 bars: 8

@@ -1,6 +1,6 @@
-# down the long stairs: 2026-12 mainstream rewrite, batch 5
+# give me the good version: 2026-12 mainstream rewrite, batch 5
 id: s0357_rental_car_sunrise
-title: Down the Long Stairs
+title: Give Me the Good Version
 artist: a127_mirror_hotel
 year: 1985
 genre: new_wave
@@ -10,51 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: loss, love
+themes: love, faith
 vocal: group
 source: library
 bpm: 104
 key: Eb major
 style: Mid 1980s nocturnal new wave hit single built on dark glossy synthesizers and a driving, picked bass. Big, punchy drums in a straight, driving beat, with a bright overdriven guitar line, sweeping strings, warm electric piano and a bold lead-synth hook. A detached, elegant young man sings softly behind the beat. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 7114
-form: intro verse pre chorus verse2 pre chorus bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Pearl buttons, black gloves
-lyrics: You never turn your head
-lyrics: The whole room stops talking
-lyrics: For what you never said
-
-[section pre]
-bars: 4
-lyrics: And I could call you
-lyrics: But I only stare
+lyrics: You're home at half past four
+lyrics: You've got a story ready
+lyrics: Your car broke down, your friend was sick
+lyrics: Your eyes are very steady
 
 [section chorus]
 bars: 8
-lyrics: Down the long stairs (down, down)
-lyrics: You go without a sound
-lyrics: Down the long stairs
-lyrics: And you don't look around
-lyrics: Down the long stairs
+lyrics: Give me the good version
+lyrics: The one where you were true
+lyrics: Give me the good version
+lyrics: I want to believe in you
 
 [section verse2]
 bars: 8
-lyrics: The band forgets the music
-lyrics: The waiter holds his tray
-lyrics: I practiced something clever
-lyrics: It's sliding away
+lyrics: I saw you through the window
+lyrics: You kissed him in his car
+lyrics: Now tell me how you missed me
+lyrics: Tell me how good you are
+
+[section solo]
+bars: 8
 
 [section bridge]
 bars: 8
-lyrics: One step, your glove
-lyrics: Two steps, your pearls
-lyrics: Three steps, my name
-lyrics: You leave it where it fell
+lyrics: I'm not a fool
+lyrics: I know, I know
+lyrics: But if you tell me everything
+lyrics: I'll have to let you go
 
 [section outro]
 bars: 8

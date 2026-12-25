@@ -204,8 +204,8 @@ Hold onto something. I'm holding my mug.
 
 @intro_s1345_01
 #: category=intro for_song=s1345_vending_machine_valentine
-Marta Lindqvist would like your attention.
-Let Them Stare. I do what she says.
+Marta Lindqvist, Lose Me in the Crowd.
+My crowd is one lamp and a chair. I still try.
 
 @intro_s1346_01
 #: category=intro for_song=s1346_pocket_full_of_dimes

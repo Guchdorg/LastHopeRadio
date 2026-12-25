@@ -1,6 +1,6 @@
-# every floor: 2026-12 mainstream rewrite, batch 5
+# your job gets the best of you: 2026-12 mainstream rewrite, batch 5
 id: s0401_migration_grid
-title: Every Floor
+title: Your Job Gets the Best of You
 artist: a127_mirror_hotel
 year: 1984
 genre: new_wave
@@ -10,46 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: loss, love, memory
+themes: love, work
 vocal: m
 source: library
 bpm: 129
 key: E minor
 style: Mid 1980s nocturnal new wave hit single built on dark glossy synthesizers and a driving, picked bass. Big, punchy drums in a straight, driving beat, with a bright overdriven guitar line, bright horn stabs, warm electric piano and a bold lead-synth hook. A detached, elegant young man sings softly behind the beat. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 40132
-form: intro verse chorus verse2 chorus bridge chorus chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
-bars: 8
+bars: 12
 
 [section verse]
-bars: 8
-lyrics: Brass doors closing
-lyrics: Numbers in a row
-lyrics: I press all the buttons
-lyrics: I've nowhere to go
+bars: 12
+lyrics: You wake up and you're smiling
+lyrics: But you're smiling at the clock
+lyrics: You put on your best perfume
+lyrics: For a meeting down the block
 
 [section chorus]
 bars: 12
-lyrics: Every floor, every floor
-lyrics: I look for you on every floor
-lyrics: The doors slide open
-lyrics: You're not there anymore
-lyrics: Every floor
+lyrics: Your job gets the best of you
+lyrics: I get what's left at night
+lyrics: Your job gets the best of you
+lyrics: And I can't win that fight
 
 [section verse2]
-bars: 8
-lyrics: Second floor, your laughing
-lyrics: Third floor, your perfume
-lyrics: Fourth floor, a stranger
-lyrics: Fifth, an empty room
+bars: 12
+lyrics: You talk about your boss all day
+lyrics: You say his jokes are good
+lyrics: You never laugh like that with me
+lyrics: I really wish you would
+
+[section solo]
+bars: 12
 
 [section bridge]
-bars: 8
-lyrics: Going up (going up)
-lyrics: Going down (going down)
-lyrics: Say the word
-lyrics: I'll get out
+bars: 12
+lyrics: I know it's only work
+lyrics: I know you need the pay
+lyrics: But I'm jealous of a desk
+lyrics: That has you every day
 
 [section outro]
-bars: 8
+bars: 12

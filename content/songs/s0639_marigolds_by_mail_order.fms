@@ -1,6 +1,6 @@
-# yours sincerely: 2026-12 mainstream rewrite, batch 5
+# i carried your boxes: 2026-12 mainstream rewrite, batch 5
 id: s0639_marigolds_by_mail_order
-title: Yours Sincerely
+title: I Carried Your Boxes
 artist: a126_the_parallel_aunts
 year: 1981
 genre: new_wave
@@ -10,55 +10,48 @@ tod: day
 weather: any
 season: summer
 phase: any
-themes: loss, love
+themes: love, loss
 vocal: group
 source: library
 bpm: 106
 key: D minor
 style: Early 1980s nervy art-pop new wave hit single built on jerky, dry guitar and wobbly organ-like keyboards. Steady, uncluttered drums in a slow, swaying pulse, with busy hand percussion and sharp, robotic synth stabs. A wry, yelping young man trades lines with a chanting group. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 60015
-form: intro verse chorus verse2 chorus bridge verse3 chorus solo outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Dear you, I am well
-lyrics: Dear you, I am fine
-lyrics: I have been very busy
-lyrics: Not reading your last line
+lyrics: You asked me for a favor
+lyrics: You're moving in with him
+lyrics: You said you need somebody strong
+lyrics: I said, well, I've been to the gym
 
 [section chorus]
 bars: 8
-lyrics: Yours sincerely
-lyrics: (Sincerely, sincerely)
-lyrics: Yours, yours
-lyrics: Still yours sincerely
+lyrics: I carried your boxes
+lyrics: Up to his door
+lyrics: I carried your boxes
+lyrics: Don't ask me what for
 
 [section verse2]
 bars: 8
-lyrics: With reference to the evening
-lyrics: You gave me back my ring
-lyrics: I have the honor to report
-lyrics: I haven't done a thing
-
-[section bridge]
-bars: 8
-lyrics: P.S. (P.S.)
-lyrics: Come back
-lyrics: P.P.S.
-lyrics: Please
-
-[section verse3]
-bars: 8
-lyrics: I remain, as ever
-lyrics: The one who waits for post
-lyrics: I trust this finds you happy
-lyrics: (Not too happy, not the most)
+lyrics: I held the lamp I gave you
+lyrics: I put it by his bed
+lyrics: He thanked me and he gave me tea
+lyrics: I smiled at what he said
 
 [section solo]
 bars: 8
+
+[section bridge]
+bars: 8
+lyrics: The last box was a small one
+lyrics: My letters, tied with string
+lyrics: You kept them, and you're keeping them
+lyrics: That must mean something
 
 [section outro]
 bars: 8

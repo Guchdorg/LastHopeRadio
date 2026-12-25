@@ -1821,66 +1821,66 @@
   "fix": "Fix the unrhymed 'elsewhere' line with an image that rhymes with 'gum', and push the bridge past floor numbers."
  },
  "s0102_nobody_mows_on_tuesday": {
-  "total": 4.15,
-  "best": "And went to get their tea",
-  "worst": "I balanced on my pride",
-  "note": "The satire of lukewarm approval is witty, builds verse by verse and has a ready chant.",
-  "fix": "Make the last verse raise the stakes to something that should not be applauded.",
-  "scores": {
-   "title": 4.5,
-   "genre": 4.0,
-   "era": 4.0,
-   "artist": 4.5,
-   "idea": 4.5,
-   "detail": 4.0,
-   "craft": 4.0,
-   "hook": 4.0
-  },
-  "ratings": [
-   4.1,
-   4.2
-  ]
- },
- "s0103_room_four_twelve": {
-  "total": 3.6,
-  "best": "Your glove is in your teeth",
-  "worst": "We don't need any ending",
-  "note": "Stylish movie-pose mood, though the stakes blur between a kiss and a fall.",
-  "fix": "Decide what the long drop is and let the bridge show it.",
-  "scores": {
-   "title": 3.5,
-   "genre": 4.0,
-   "era": 4.0,
-   "artist": 4.0,
-   "idea": 3.5,
-   "detail": 3.5,
-   "craft": 3.5,
-   "hook": 3.0
-  },
-  "ratings": [
-   3.4,
-   3.8
-  ]
- },
- "s0104_tape_loop_heart": {
-  "total": 4.15,
-  "best": "I record its size",
-  "worst": "Label is not true",
-  "note": "A museum exhibit asking to be noticed is a fine alienation image with a clear hook.",
-  "fix": "Smooth the dropped articles in the label line.",
+  "total": 4.05,
+  "best": "And the doorman smiles as well",
+  "worst": "A lady wants to know my plan",
+  "note": "A sharp, funny class satire that is understood at once and pays off with the hat salesman.",
+  "fix": "Replace the rhyme-serving lady's plan with a second concrete thing people now do for the suit.",
   "scores": {
    "title": 4.0,
    "genre": 4.0,
    "era": 4.0,
    "artist": 4.5,
-   "idea": 4.5,
-   "detail": 4.5,
+   "idea": 4.0,
+   "detail": 4.0,
    "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
-   4.1,
-   4.2
+   4.0,
+   4.1
+  ]
+ },
+ "s0103_room_four_twelve": {
+  "total": 3.65,
+  "best": "But I would rather lose with you",
+  "worst": "If they win, they win",
+  "note": "A solid, clear defiance chorus built almost wholly from familiar betting phrases.",
+  "fix": "Add one concrete wager, such as who has put what on which date.",
+  "scores": {
+   "title": 4.0,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 3.0,
+   "detail": 2.5,
+   "craft": 4.0,
+   "hook": 4.0
+  },
+  "ratings": [
+   3.8,
+   3.5
+  ]
+ },
+ "s0104_tape_loop_heart": {
+  "total": 3.4,
+  "best": "I want to see you yawning",
+  "worst": "I call you from so far",
+  "note": "A clear long-distance picture with a lovely yawn detail, though it mostly restates the time difference.",
+  "fix": "Let the second call reveal something, such as a voice in her room or a date he cannot make.",
+  "scores": {
+   "title": 4.0,
+   "genre": 3.0,
+   "era": 4.0,
+   "artist": 3.0,
+   "idea": 3.0,
+   "detail": 3.0,
+   "craft": 4.0,
+   "hook": 3.5
+  },
+  "ratings": [
+   3.3,
+   3.5
   ]
  },
  "s0105_lamp_room_radio": {
@@ -4549,24 +4549,24 @@
   "fix": "Fix the chorus's last line so it addresses one person, and end verse three on a concrete gesture."
  },
  "s0266_mom_before_me": {
-  "total": 4.25,
-  "best": "Yours till checkout",
-  "worst": "A pistol and a bank",
-  "note": "A witty, cool invitation to lie that is one of the freshest ideas here.",
-  "fix": "Let verse two end on a lie that turns against him.",
+  "total": 3.25,
+  "best": "You caught it right there on your lip",
+  "worst": "I looked away and said I'm fine",
+  "note": "Clear and sweet, but it is cosy tea-and-sweater romance where a nocturnal band needs some risk.",
+  "fix": "Give them a reason the word is dangerous, such as someone else waiting at home.",
   "scores": {
-   "title": 5.0,
-   "genre": 4.0,
+   "title": 4.0,
+   "genre": 3.0,
    "era": 4.0,
-   "artist": 4.5,
-   "idea": 4.5,
-   "detail": 4.5,
-   "craft": 4.0,
-   "hook": 4.0
+   "artist": 3.5,
+   "idea": 3.0,
+   "detail": 3.0,
+   "craft": 3.0,
+   "hook": 3.0
   },
   "ratings": [
-   4.3,
-   4.2
+   3.2,
+   3.3
   ]
  },
  "s0267_same_birthday_different_sky": {
@@ -5312,24 +5312,24 @@
   "fix": "Tighten the chorus lines and cut 'nothing to do'."
  },
  "s0311_eye_contact_at_the_coat_check": {
-  "total": 3.95,
-  "best": "Your ring is in the ashtray",
-  "worst": "Be cruel to him, be late",
-  "note": "A tense affair shown entirely through objects, with a cool, cruel hook.",
-  "fix": "Add a bridge where the other man calls or knocks.",
+  "total": 3.65,
+  "best": "I didn't stop to get my coat",
+  "worst": "I never said goodbye",
+  "note": "The leaver who suffers is clear and well detailed, but the chorus and bridge use very familiar wording.",
+  "fix": "Find a chorus second line less worn than asking why he is the one who cries.",
   "scores": {
-   "title": 4.0,
-   "genre": 4.0,
+   "title": 3.0,
+   "genre": 3.5,
    "era": 4.0,
-   "artist": 4.0,
+   "artist": 3.5,
    "idea": 4.0,
-   "detail": 4.5,
-   "craft": 4.0,
-   "hook": 3.5
+   "detail": 3.5,
+   "craft": 3.5,
+   "hook": 4.0
   },
   "ratings": [
-   4.0,
-   3.9
+   3.5,
+   3.8
   ]
  },
  "s0312_reverse_the_polarity_of_us": {
@@ -6100,24 +6100,24 @@
   ]
  },
  "s0357_rental_car_sunrise": {
-  "total": 3.7,
-  "best": "The waiter holds his tray",
-  "worst": "It's sliding away",
-  "note": "Elegant cinematic watching with a modest hook.",
-  "fix": "Give the stairs exit a sharper chorus phrase.",
+  "total": 4.0,
+  "best": "Give me the good version",
+  "worst": "Tell me how good you are",
+  "note": "A sharp, instantly clear premise: he knows she cheated and asks to be lied to well.",
+  "fix": "Replace the 'good you are' line with one that asks for a specific false detail, keeping the cold tone.",
   "scores": {
-   "title": 3.5,
+   "title": 4.5,
    "genre": 4.0,
    "era": 4.0,
-   "artist": 4.5,
-   "idea": 3.5,
-   "detail": 4.0,
-   "craft": 3.5,
-   "hook": 3.0
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 3.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
   "ratings": [
-   3.6,
-   3.8
+   4.1,
+   3.9
   ]
  },
  "s0358_layover": {
@@ -6838,24 +6838,24 @@
   "fix": "Shorten the lines and give the chorus a plain shout in place of 'shadows throng'."
  },
  "s0401_migration_grid": {
-  "total": 4.0,
-  "best": "Fourth floor, a stranger",
-  "worst": "You're not there anymore",
-  "note": "Searching floor by floor in an elevator is a clean, haunting concept that builds well.",
-  "fix": "Let the last verse end on the lobby or the roof with a discovery.",
+  "total": 3.3,
+  "best": "You're smiling at the clock",
+  "worst": "I really wish you would",
+  "note": "Jealousy of a lover's job is clear and adult, though the wording is conversational and the title unwieldy.",
+  "fix": "Compress the chorus around the desk rival, which is the freshest image and currently waits for the bridge.",
   "scores": {
-   "title": 4.0,
-   "genre": 4.0,
+   "title": 3.0,
+   "genre": 3.0,
    "era": 4.0,
-   "artist": 4.0,
+   "artist": 3.0,
    "idea": 4.0,
-   "detail": 4.0,
-   "craft": 4.0,
-   "hook": 4.0
+   "detail": 3.5,
+   "craft": 3.5,
+   "hook": 3.0
   },
   "ratings": [
-   4.0,
-   4.0
+   3.3,
+   3.3
   ]
  },
  "s0402_pollen_count": {
@@ -7642,23 +7642,23 @@
  },
  "s0447_bowling_shoes_in_orbit": {
   "total": 3.4,
-  "best": "Keeper's glove left in the rain",
-  "worst": "Good, good, what comes next?",
-  "note": "Good cage imagery for a robot duet, but the title phrase is awkward and the chorus says little.",
-  "fix": "Give the chorus a command that the two voices can trade, not 'Look what you have done'.",
+  "best": "They drove away in long black cars",
+  "worst": "And left us in the cold",
+  "note": "A clear bank-closure protest with a shoutable refrain, told in stock phrases and blurred between worker and depositor.",
+  "fix": "Decide whether the singer works there or saved there, and have the second voice answer as the bank.",
   "scores": {
-   "title": 3.5,
+   "title": 3.0,
    "genre": 3.5,
    "era": 4.0,
-   "artist": 4.0,
+   "artist": 3.5,
    "idea": 3.0,
-   "detail": 4.0,
+   "detail": 3.0,
    "craft": 3.5,
-   "hook": 2.5
+   "hook": 3.5
   },
   "ratings": [
-   3.1,
-   3.7
+   3.3,
+   3.5
   ]
  },
  "s0448_cat_on_the_keys": {
@@ -8408,24 +8408,24 @@
   ]
  },
  "s0492_spare_parts_heart": {
-  "total": 4.3,
-  "best": "Something behind a cordon",
-  "worst": "Something just for show",
-  "note": "The white-gloved, museum-careful lover is an elegant, cool image with a real turn.",
-  "fix": "Replace the filler 'Something just for show'.",
+  "total": 4.05,
+  "best": "He only lives at night",
+  "worst": "She held him very tight",
+  "note": "A man jealous of the self he invented for a woman is a real new wave idea, told plainly and turned well by the bridge.",
+  "fix": "Make the invented name itself audible once, so the title and the morning-after question have something to grip.",
   "scores": {
-   "title": 4.5,
+   "title": 3.5,
    "genre": 4.0,
    "era": 4.0,
-   "artist": 5.0,
+   "artist": 4.5,
    "idea": 4.5,
-   "detail": 4.5,
-   "craft": 4.5,
+   "detail": 4.0,
+   "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
-   4.5,
-   4.1
+   3.9,
+   4.2
   ]
  },
  "s0493_broke_but_elegant": {
@@ -9179,24 +9179,24 @@
   ]
  },
  "s0537_night_cleaners": {
-  "total": 4.3,
-  "best": "You dress me in his manner",
-  "worst": "I don't say his things",
-  "note": "A stand-in lover refusing the part is a taut, adult idea with a clear hook.",
-  "fix": "Find a more exact phrase than 'say his things'.",
+  "total": 3.4,
+  "best": "And act like I'm okay",
+  "worst": "Like nothing happened at all",
+  "note": "A direct and believable refusal to be friends, but it could belong to any soft rock singer.",
+  "fix": "Add one cool, pointed image from the dinner he will not attend.",
   "scores": {
-   "title": 5.0,
-   "genre": 4.0,
+   "title": 3.5,
+   "genre": 3.0,
    "era": 4.0,
-   "artist": 4.0,
-   "idea": 5.0,
-   "detail": 4.5,
-   "craft": 4.5,
-   "hook": 4.0
+   "artist": 3.0,
+   "idea": 4.0,
+   "detail": 2.5,
+   "craft": 4.0,
+   "hook": 3.5
   },
   "ratings": [
-   4.4,
-   4.2
+   3.3,
+   3.5
   ]
  },
  "s0538_the_last_set_of_the_night": {
@@ -9594,24 +9594,24 @@
   "fix": "Aim it at one lonely 'you' and let the chorus call them down the stairs."
  },
  "s0562_boiler_pressure": {
-  "total": 3.6,
-  "best": "I want to kiss you sideways",
-  "worst": "Exactly at my side",
-  "note": "The level-and-crooked conceit is nervy and playful and pays off in the bridge.",
-  "fix": "Add one more physical thing that spills or tilts in verse two.",
+  "total": 3.7,
+  "best": "You're limping and you're laughing",
+  "worst": "I don't care what the whole room thinks",
+  "note": "A charming and clear dance-floor love song with a good title, but sweeter and tamer than nervy art-pop should be.",
+  "fix": "Give the group chant and the clumsiness a jerkier, more anxious edge in the second verse.",
   "scores": {
    "title": 4.0,
    "genre": 3.5,
    "era": 4.0,
    "artist": 3.5,
    "idea": 3.5,
-   "detail": 3.0,
+   "detail": 4.0,
    "craft": 4.0,
    "hook": 3.5
   },
   "ratings": [
-   3.9,
-   3.3
+   3.7,
+   3.7
   ]
  },
  "s0563_frost_on_the_window": {
@@ -9636,23 +9636,23 @@
   ]
  },
  "s0564_snowplow_parade": {
-  "total": 3.95,
-  "best": "Swallow first, then understand",
-  "worst": "Keep your tray",
-  "note": "A sinister media-diet satire with a hook that stays and robot voices that fit it.",
-  "fix": "Give the bridge a turn where the voices get hungry after all.",
+  "total": 3.55,
+  "best": "A man is pointing at a map",
+  "worst": "For a minute, let us be",
+  "note": "A clear and humane scene of war on the dinner-time news, but the back half softens into stock comfort and barely sounds robotic.",
+  "fix": "Give the bridge one cold, concrete image from the screen or the table in place of the generalities about fighting.",
   "scores": {
-   "title": 4.0,
-   "genre": 4.0,
+   "title": 3.5,
+   "genre": 3.5,
    "era": 4.0,
-   "artist": 4.0,
+   "artist": 3.5,
    "idea": 3.5,
-   "detail": 4.0,
-   "craft": 4.0,
-   "hook": 4.0
+   "detail": 3.5,
+   "craft": 3.5,
+   "hook": 3.5
   },
   "ratings": [
-   4.0,
+   3.2,
    3.9
   ]
  },
@@ -10058,24 +10058,24 @@
   "fix": "Replace 'quiet hub' and say who has gone and why."
  },
  "s0592_back_row_static": {
-  "total": 4.1,
-  "best": "Carried where?",
-  "worst": "To find the exit light",
-  "note": "Parliamentary procedure against the end of the world is genuinely funny satire.",
-  "fix": "Make the last verse's smaller body do something absurdly specific.",
+  "total": 3.8,
+  "best": "I'd rather be bored with them",
+  "worst": "I wish I was on Mars",
+  "note": "Faking fun at a party to avoid an empty home is a clear, rueful idea with a strong bridge.",
+  "fix": "Replace the Mars line with something from the party that reminds him of her.",
   "scores": {
    "title": 4.0,
    "genre": 4.0,
    "era": 4.0,
-   "artist": 4.5,
-   "idea": 4.5,
-   "detail": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 3.0,
    "craft": 4.0,
-   "hook": 4.0
+   "hook": 3.5
   },
   "ratings": [
-   4.1,
-   4.1
+   3.7,
+   3.9
   ]
  },
  "s0593_sodium_streetlight_sunburn": {
@@ -10100,24 +10100,24 @@
   ]
  },
  "s0594_mile_marker_fifty_five": {
-  "total": 4.1,
-  "best": "Alphabetically, by chart",
-  "worst": "It is standing where I stand",
-  "note": "A conformist android with real jokes and a malfunction that feels like freedom.",
-  "fix": "Strengthen the hobby line.",
+  "total": 3.9,
+  "best": "It knows how long I lie awake",
+  "worst": "I think that's going much too far",
+  "note": "A crisp machine-age joke with a strong chant, though the dance argument only arrives in the chorus and bridge.",
+  "fix": "Have the second verse end on someone dancing with him, so the one thing the machine cannot take is a person.",
   "scores": {
    "title": 4.0,
    "genre": 4.0,
    "era": 4.0,
    "artist": 4.5,
-   "idea": 4.5,
+   "idea": 3.0,
    "detail": 4.0,
-   "craft": 4.0,
+   "craft": 3.5,
    "hook": 4.0
   },
   "ratings": [
-   4.1,
-   4.1
+   3.8,
+   4.0
   ]
  },
  "s0595_heat_lightning_over_the_lot": {
@@ -10764,24 +10764,24 @@
   "fix": "Rewrite the frost couplet in natural order and give the bridge a sly lounge turn in place of 'ever been seen'."
  },
  "s0639_marigolds_by_mail_order": {
-  "total": 4.4,
-  "best": "I have the honor to report",
-  "worst": "I have been very busy",
-  "note": "Formal letter language cracking into a postscript plea is the best kind of wit.",
-  "fix": "Tighten the parenthesis about not too happy.",
+  "total": 4.1,
+  "best": "I held the lamp I gave you",
+  "worst": "I smiled at what he said",
+  "note": "Carrying her things into the new man's home is a vivid, wry and painful situation that moves all the way to the box of letters.",
+  "fix": "Tell us what the new man said, since that is the line the listener is waiting for.",
   "scores": {
-   "title": 5.0,
+   "title": 4.0,
    "genre": 4.0,
    "era": 4.0,
-   "artist": 4.5,
-   "idea": 5.0,
-   "detail": 4.5,
-   "craft": 5.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 5.0,
+   "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
-   4.4,
-   4.4
+   4.1,
+   4.1
   ]
  },
  "s0640_wallflower_under_the_mirrorball": {
@@ -10806,24 +10806,24 @@
   ]
  },
  "s0641_greenhouse_transmission": {
-  "total": 3.9,
-  "best": "They can read our letters",
-  "worst": "I will not get it wrong",
-  "note": "Secret signalling under surveillance is well suited but stays schematic.",
-  "fix": "Say what is at risk if the listeners break the code.",
+  "total": 3.2,
+  "best": "Is that your red bag?",
+  "worst": "It's getting very late",
+  "note": "A clean airport plea with a tense bridge, but the chorus phrase 'One way for two' is stiff and the verses are very plain.",
+  "fix": "Let the hook say outright that the tickets are one way, and have the two voices answer each other.",
   "scores": {
-   "title": 4.0,
-   "genre": 4.0,
+   "title": 3.5,
+   "genre": 3.0,
    "era": 4.0,
-   "artist": 4.0,
+   "artist": 3.0,
    "idea": 3.5,
-   "detail": 3.5,
-   "craft": 4.0,
-   "hook": 4.0
+   "detail": 3.0,
+   "craft": 3.0,
+   "hook": 3.0
   },
   "ratings": [
-   4.0,
-   3.8
+   3.3,
+   3.1
   ]
  },
  "s0642_plowing_day_hymn": {
@@ -11478,24 +11478,24 @@
   ]
  },
  "s0682_overtime_parade": {
-  "total": 3.5,
-  "best": "Now you're kissing your own lawyer",
-  "worst": "One man tried it",
-  "note": "An amusing dance-craze satire whose teeth only show in the lawyer lines.",
-  "fix": "Make the clockwise order come from someone who profits from it.",
+  "total": 3.7,
+  "best": "No, it's the man from next door",
+  "worst": "We can't hear you at all",
+  "note": "A lively, clear party-versus-neighbours gag with a nice turn, but it is comic bustle with no edge.",
+  "fix": "Give the bridge some bite, such as what the neighbour's sad night was like before he joined.",
   "scores": {
-   "title": 3.5,
+   "title": 3.0,
    "genre": 3.5,
    "era": 4.0,
    "artist": 4.0,
    "idea": 3.5,
-   "detail": 3.5,
+   "detail": 4.0,
    "craft": 3.5,
-   "hook": 3.0
+   "hook": 4.0
   },
   "ratings": [
    3.8,
-   3.2
+   3.6
   ]
  },
  "s0683_short_paycheck_blues": {
@@ -12087,24 +12087,24 @@
   "fix": "Swap the 'long road' line for a sharper conceit about what can and cannot be taken in or let out."
  },
  "s0719_smile_for_the_camera_timer": {
-  "total": 3.2,
-  "best": "So kiss me like a siren",
-  "worst": "He snips the ones who call",
-  "note": "A noise-ban satire with energy, but the expert and his jar of vowels are muddy.",
-  "fix": "Make the censor one clear figure with one clear rule.",
+  "total": 3.95,
+  "best": "But you still have your chair",
+  "worst": "More money and a window",
+  "note": "A pointed refusal of the boss's job with a memorable chair image that sharpens in the second verse.",
+  "fix": "Make the offer in the first verse as strange and specific as the warning that follows.",
   "scores": {
-   "title": 3.0,
-   "genre": 3.5,
+   "title": 3.5,
+   "genre": 4.0,
    "era": 4.0,
-   "artist": 3.5,
-   "idea": 3.5,
-   "detail": 3.0,
-   "craft": 3.0,
-   "hook": 2.5
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
   "ratings": [
-   3.5,
-   2.9
+   3.9,
+   4.0
   ]
  },
  "s0720_the_room_they_kept_the_same": {
@@ -14526,24 +14526,24 @@
   "fix": "Replace 'Furrows deep and now' and 'somehow' with what this crop has to pay off."
  },
  "s0857_strobe_and_shadow": {
-  "total": 4.05,
-  "best": "Window three is posed",
-  "worst": "There are others like you",
-  "note": "A bureaucratic queue that turns into quiet revolt at the bridge.",
-  "fix": "Make the first verse as concrete as the windows in the second.",
+  "total": 3.75,
+  "best": "He said it with a big balloon",
+  "worst": "We can fix a thing or two",
+  "note": "A catchy, clear gripe about broken promises whose satire is gentle and ends on a vague uplift.",
+  "fix": "Name one broken promise that hurts, such as the job that never came, and drop the pep talk.",
   "scores": {
    "title": 4.0,
-   "genre": 4.0,
-   "era": 4.0,
+   "genre": 3.5,
+   "era": 4.5,
    "artist": 4.0,
-   "idea": 4.5,
+   "idea": 3.0,
    "detail": 4.0,
    "craft": 4.0,
-   "hook": 4.0
+   "hook": 3.5
   },
   "ratings": [
-   4.1,
-   4.0
+   3.8,
+   3.7
   ]
  },
  "s0858_glow_of_the_late_show": {
@@ -15242,24 +15242,24 @@
   ]
  },
  "s0898_barometer_falling": {
-  "total": 4.1,
-  "best": "Falling from your bag",
-  "worst": "And too much to say",
-  "note": "A numbered key delivers infidelity coolly and completely.",
-  "fix": "Give the number on the tag.",
+  "total": 3.95,
+  "best": "And you turn around for more",
+  "worst": "They push to get a look at you",
+  "note": "An ex watching her turn famous and love it, with a quietly cutting bridge.",
+  "fix": "Change the floor line to past tense so the old snapshot is not mistaken for something happening now.",
   "scores": {
    "title": 4.0,
    "genre": 4.0,
    "era": 4.0,
-   "artist": 4.0,
-   "idea": 4.5,
-   "detail": 4.5,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 4.0,
    "craft": 4.0,
-   "hook": 4.0
+   "hook": 3.5
   },
   "ratings": [
-   4.2,
-   4.0
+   3.8,
+   4.1
   ]
  },
  "s0899_fox_in_the_henhouse_breakdown": {
@@ -15915,24 +15915,24 @@
   "fix": "Name the plant, the diner and one person still holding on, and drop the line about singing."
  },
  "s0937_skyline_postcards": {
-  "total": 3.95,
-  "best": "He's sharpening my ends",
-  "worst": "To make your pocket neat",
-  "note": "A paranoid, funny refusal to be folded with a sharp shouted hook.",
-  "fix": "Say what the man with silver thumbnails stands for by one more clue.",
+  "total": 4.0,
+  "best": "So dance with me on Wednesday",
+  "worst": "I don't think that they're going to last",
+  "note": "A very catchy end-of-the-world nerve song with a good turn when Friday might actually come.",
+  "fix": "Tighten the fourth line of the first verse, which crowds the meter and says little.",
   "scores": {
-   "title": 4.0,
+   "title": 4.5,
    "genre": 4.0,
    "era": 4.0,
-   "artist": 4.0,
-   "idea": 3.5,
-   "detail": 4.0,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 3.0,
    "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
-   4.0,
-   3.9
+   3.9,
+   4.1
   ]
  },
  "s0938_antenna_friend": {
@@ -16621,24 +16621,24 @@
   ]
  },
  "s0977_lamplight_and_distance": {
-  "total": 3.35,
-  "best": "You left me the sea",
-  "worst": "Pretend and hurry past",
-  "note": "Consistent sea-and-salt longing that stays static.",
-  "fix": "Let verse two show what she does differently when the tide stays out.",
+  "total": 3.85,
+  "best": "A man is holding flowers",
+  "worst": "To travel and be free",
+  "note": "The arrivals-gate picture and the wave from a stranger make loneliness land in one listen.",
+  "fix": "Sharpen the second verse with a particular city or postcard detail instead of stating the wish to be free.",
   "scores": {
-   "title": 3.5,
-   "genre": 3.5,
+   "title": 4.0,
+   "genre": 4.0,
    "era": 4.0,
-   "artist": 4.0,
-   "idea": 3.5,
-   "detail": 3.5,
-   "craft": 3.0,
-   "hook": 2.5
+   "artist": 3.5,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
   "ratings": [
-   3.6,
-   3.1
+   3.7,
+   4.0
   ]
  },
  "s0978_wishing_well_waiting": {
@@ -22974,24 +22974,24 @@
   "fix": "Give one verse to a named picker and a mishap in the curing barn."
  },
  "s1345_vending_machine_valentine": {
-  "total": 3.75,
-  "best": "One knee in the air",
-  "worst": "I take your tie",
-  "note": "Proud oddity with a lovely heron image, very her.",
-  "fix": "Let the bridge escalate the watchers' reaction more clearly.",
+  "total": 3.85,
+  "best": "No one's daughter",
+  "worst": "Having the time of her life",
+  "note": "A good escape-into-the-crowd song with a catchy phrase and a bridge that reveals who she is.",
+  "fix": "Replace the stock time-of-her-life ending with something stranger about the body in the music.",
   "scores": {
-   "title": 4.0,
+   "title": 3.5,
    "genre": 4.0,
    "era": 4.0,
-   "artist": 4.5,
-   "idea": 3.0,
-   "detail": 3.5,
-   "craft": 3.5,
-   "hook": 3.5
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 3.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
   "ratings": [
-   3.7,
-   3.8
+   3.8,
+   3.9
   ]
  },
  "s1346_pocket_full_of_dimes": {
@@ -23690,24 +23690,24 @@
   ]
  },
  "s1387_zipper_fashion_show": {
-  "total": 4.15,
-  "best": "Lose an arm on Monday",
-  "worst": "With nothing in my hair",
-  "note": "Regrowth after being cut down is a strange, strong idea suited to the singer.",
-  "fix": "Fix the hair line, which is there only for the rhyme.",
+  "total": 4.05,
+  "best": "I'd been waiting for",
+  "worst": "I bought a yellow jacket",
+  "note": "A bold breakup makeover with a clear before and after and a hook that would stick.",
+  "fix": "Give the chorus one extra line that changes on the last pass to show his reaction or her new name for herself.",
   "scores": {
-   "title": 4.5,
+   "title": 4.0,
    "genre": 4.0,
    "era": 4.0,
    "artist": 4.5,
    "idea": 4.0,
    "detail": 4.0,
-   "craft": 4.5,
+   "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
-   3.9,
-   4.4
+   4.0,
+   4.1
   ]
  },
  "s1388_sweet_potato_pie_philosophy": {
@@ -24409,45 +24409,45 @@
   "fix": "Let something happen on this morning, such as the woodpile running low, and cut the spring biscuits."
  },
  "s1428_escalator_to_nowhere_nice": {
-  "total": 3.15,
-  "best": "I caught it with my cheekbone",
-  "worst": "It wants us, it wants us",
-  "note": "Strange, sensual underground images suit the singer, but the hook never says what is humming.",
-  "fix": "Let the bridge or last chorus reveal one consequence of giving in to the hum.",
+  "total": 3.6,
+  "best": "A man in silver lipstick said",
+  "worst": "We got a week of warning",
+  "note": "A clear farewell to the club with one vivid memory, though it is plain nostalgia with little of the genre's edge or Marta's strangeness.",
+  "fix": "Let the second verse or bridge show something eerie that happened only in that room, so the loss is stranger than a closing notice.",
   "scores": {
    "title": 3.0,
-   "genre": 3.0,
+   "genre": 3.5,
    "era": 4.0,
-   "artist": 3.5,
-   "idea": 3.0,
+   "artist": 4.0,
+   "idea": 3.5,
    "detail": 4.0,
-   "craft": 3.0,
-   "hook": 2.5
+   "craft": 3.5,
+   "hook": 3.5
   },
   "ratings": [
-   3.2,
-   3.1
+   3.3,
+   3.9
   ]
  },
  "s1429_polaroid_weather": {
-  "total": 3.9,
-  "best": "Now I want it whole",
-  "worst": "That's the side I want the most",
-  "note": "A strange appetite image with a chantable chorus that suits Lindqvist well.",
-  "fix": "Give the second verse a rhyme and a sharper threat than candle and pearl.",
+  "total": 4.0,
+  "best": "Now look at me again",
+  "worst": "So they could talk of me",
+  "note": "A shameless, witty confession of vanity that suits a theatrical singer and turns nicely on the accuser.",
+  "fix": "Swap the flat talk-of-me line for one outrageous thing she wore or did to be seen.",
   "scores": {
    "title": 4.0,
    "genre": 4.0,
    "era": 4.0,
-   "artist": 4.0,
+   "artist": 4.5,
    "idea": 3.5,
-   "detail": 3.5,
+   "detail": 4.0,
    "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
    4.0,
-   3.8
+   4.0
   ]
  },
  "s1430_payday_promise": {
@@ -27908,24 +27908,24 @@
   "fix": "Replace 'the burr' with a real word that rhymes with her, or recast the line."
  },
  "s1634_calculator_romance": {
-  "total": 3.9,
-  "best": "That is me remembering",
-  "worst": "Now I'm out of sorts",
-  "note": "A machine discovering feeling is touching but a very well-worn robot romance.",
-  "fix": "Replace 'out of sorts' with a specific malfunction.",
+  "total": 3.45,
+  "best": "So dance the week away",
+  "worst": "I think that you would stay",
+  "note": "A tender countdown that is perfectly clear and moves day by day, but it is warm soft pop more than robotic new wave.",
+  "fix": "Let the clock or the ticket intrude coldly in the chorus instead of the stock dance-the-week-away phrase.",
   "scores": {
    "title": 3.5,
-   "genre": 3.5,
+   "genre": 3.0,
    "era": 4.0,
-   "artist": 4.5,
-   "idea": 4.0,
+   "artist": 3.0,
+   "idea": 3.5,
    "detail": 4.0,
-   "craft": 4.0,
-   "hook": 4.0
+   "craft": 3.5,
+   "hook": 3.5
   },
   "ratings": [
-   4.0,
-   3.8
+   3.2,
+   3.7
   ]
  },
  "s1635_streetlamp_semaphore": {
@@ -29268,23 +29268,23 @@
   "fix": "Spend the second verse on what Mama did the last night the bird sang."
  },
  "s1716_escalator_daydream": {
-  "total": 3.9,
-  "best": "No guidebook lists it",
-  "worst": "(Beautiful, beautiful)",
-  "note": "The specimen-study courtship flips nicely, though it is more playful than dark.",
-  "fix": "Give the field notes one detail that turns unsettling.",
+  "total": 3.75,
+  "best": "It kisses you at eight",
+  "worst": "I'm warm, I'm very warm",
+  "note": "A playful, instantly grasped jealousy of objects with a strong hook, slightly too cute to have much edge.",
+  "fix": "Let the jealousy turn a shade possessive or unsettling in the bridge.",
   "scores": {
-   "title": 3.5,
-   "genre": 3.5,
+   "title": 4.0,
+   "genre": 4.0,
    "era": 4.0,
-   "artist": 4.5,
-   "idea": 4.0,
-   "detail": 4.0,
+   "artist": 4.0,
+   "idea": 3.0,
+   "detail": 3.5,
    "craft": 4.0,
-   "hook": 4.0
+   "hook": 3.5
   },
   "ratings": [
-   4.0,
+   3.7,
    3.8
   ]
  },
@@ -29992,24 +29992,24 @@
   "fix": "Let the last verse show the grown boy holding the bird after the old man is gone."
  },
  "s1757_vending_machine_heart": {
-  "total": 3.65,
-  "best": "My pulse is an orange",
-  "worst": "(rewritten since)",
-  "note": "Lurid surreal desire that is vivid and odd, with images that pile up more than connect.",
-  "fix": "Keep to the tiger and honey and drop the orange.",
+  "total": 3.55,
+  "best": "We didn't check the name",
+  "worst": "And nothing there's the same",
+  "note": "A warm runaway-train scene that is easy to follow but has little tension or eeriness.",
+  "fix": "Hint at what they are leaving behind so that getting back on the train carries a risk.",
   "scores": {
    "title": 4.0,
-   "genre": 3.5,
+   "genre": 3.0,
    "era": 4.0,
-   "artist": 4.5,
+   "artist": 3.0,
    "idea": 3.5,
    "detail": 4.0,
-   "craft": 3.5,
-   "hook": 3.0
+   "craft": 4.0,
+   "hook": 3.5
   },
   "ratings": [
-   3.9,
-   3.4
+   3.4,
+   3.7
   ]
  },
  "s1758_telex_from_nowhere": {

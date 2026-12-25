@@ -1,6 +1,6 @@
-# hum under the city: 2026-12 mainstream rewrite, batch 5
+# they're closing the club: 2026-12 mainstream rewrite, batch 5
 id: s1428_escalator_to_nowhere_nice
-title: Hum Under the City
+title: They're Closing the Club
 artist: a200_marta_lindqvist
 year: 1983
 genre: new_wave
@@ -10,48 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: loss, hope
+themes: memory, friends
 vocal: f
 source: library
 bpm: 121
 key: A minor
 style: Early 1980s eerie art-pop hit single built on elastic bass and exotic sampled percussion. Big, punchy drums in a slinky, heavily syncopated groove, with clean, clipped rhythm guitar, a saxophone answering the voice and soft, atmospheric synth pads. A strange, theatrical woman leaps from a whisper to a high, clear cry. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 2148
-form: intro verse chorus verse2 chorus solo bridge chorus verse chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: A man in a silk tie
-lyrics: Is singing through his teeth
-lyrics: A widow taps her ring
-lyrics: On the iron rail beneath
+lyrics: They're going to build a bank here
+lyrics: They start on Monday morning
+lyrics: The band is playing one more time
+lyrics: We got a week of warning
 
 [section chorus]
 bars: 8
-lyrics: Hum under the city
-lyrics: (Mmm, mmm)
-lyrics: Hum under the city
-lyrics: It wants us, it wants us
+lyrics: They're closing the club
+lyrics: Where we learned who we are
+lyrics: They're closing the club
+lyrics: Dance with me one more hour
 
 [section verse2]
 bars: 8
-lyrics: You bit your lip so softly
-lyrics: It buzzed like a wire
-lyrics: I caught it with my cheekbone
-lyrics: And I carried it for hours
+lyrics: I came here when I knew no one
+lyrics: I stood against the wall
+lyrics: A man in silver lipstick said
+lyrics: You don't look strange at all
 
 [section solo]
 bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Stop the trains
-lyrics: Stop the talk
-lyrics: Hear it climbing
-lyrics: Up your throat
+lyrics: Where will we go on Saturday?
+lyrics: The ones who don't fit in
+lyrics: Where will we find each other
+lyrics: When they won't let us in?
 
 [section outro]
 bars: 8

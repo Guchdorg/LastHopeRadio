@@ -1,6 +1,6 @@
-# louder than advised: 2026-12 mainstream rewrite, batch 5
+# keep the big chair: 2026-12 mainstream rewrite, batch 5
 id: s0719_smile_for_the_camera_timer
-title: Louder Than Advised
+title: Keep the Big Chair
 artist: a126_the_parallel_aunts
 year: 1982
 genre: new_wave
@@ -10,53 +10,48 @@ tod: night
 weather: any
 season: summer
 phase: any
-themes: freedom, humor
+themes: work, freedom
 vocal: group
 source: library
 bpm: 123
 key: C major
 style: Early 1980s nervy art-pop new wave hit single built on jerky, dry guitar and wobbly organ-like keyboards. Big, punchy drums in a bouncing, danceable groove, with bright horn stabs and sharp, robotic synth stabs. A wry, yelping young man trades lines with a chanting group. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 80843
-form: intro verse chorus post verse2 chorus post bridge chorus solo outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: No laughing after seven
-lyrics: No moaning through the wall
-lyrics: The expert has his scissors
-lyrics: He snips the ones who call
+lyrics: You called me to your office
+lyrics: You offered me your place
+lyrics: More money and a window
+lyrics: A smile upon your face
 
 [section chorus]
 bars: 8
-lyrics: Louder! Louder than advised
-lyrics: (Hey! Hey!)
-lyrics: Louder than advised
-lyrics: (Hey! Hey!)
-
-[section post]
-bars: 4
-lyrics: Too loud! (good)
-lyrics: Too proud! (good)
+lyrics: Keep the big chair
+lyrics: Keep the key
+lyrics: I don't want to be you
+lyrics: Keep it away from me
 
 [section verse2]
 bars: 8
-lyrics: He took a tenor's vowels
-lyrics: He keeps them in a jar
-lyrics: So kiss me like a siren
-lyrics: And let him hear how far
-
-[section bridge]
-bars: 8
-lyrics: Shh (no)
-lyrics: Shh (no)
-lyrics: Shh (what?)
-lyrics: WHAT?
+lyrics: I've seen you eating at your desk
+lyrics: I've seen you sleeping there
+lyrics: Your wife has gone, your friends have gone
+lyrics: But you still have your chair
 
 [section solo]
 bars: 8
+
+[section bridge]
+bars: 8
+lyrics: I'm walking down the hall
+lyrics: I'm taking off my tie
+lyrics: I don't know where I'm going
+lyrics: But I'm going, so goodbye
 
 [section outro]
 bars: 8

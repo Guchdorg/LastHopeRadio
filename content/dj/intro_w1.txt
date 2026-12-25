@@ -297,13 +297,13 @@ I could give lessons. I'm very still until noon.
 
 @intro_s0103_w1_01
 #: category=intro for_song=s0103_room_four_twelve tod=night
-Late show, one man in the audience, and it's me.
-Mirror Hotel. Stay in the Picture.
+A late one for the night owls. Mirror Hotel, Bet Against Us.
+I never bet. I once lost a cookie to a cat.
 
 @intro_s0104_w1_01
 #: category=intro for_song=s0104_tape_loop_heart
-Digital Zoo. Tap on the Glass.
-I tapped on the dial here. Nothing tapped back, which is a relief, mostly.
+Digital Zoo, It's Morning Where You Are.
+It is not morning here. I checked. I looked very hard.
 
 @intro_s0106_w1_01
 #: category=intro for_song=s0106_bus_stop_on_bardstown_road

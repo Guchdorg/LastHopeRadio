@@ -85,8 +85,8 @@ If your boss is nearby, hum it quietly.
 
 @intro_s0357_02
 #: category=intro for_song=s0357_rental_car_sunrise
-Somebody is leaving, beautifully.
-Down the Long Stairs, by Mirror Hotel.
+Here's Give Me the Good Version, by Mirror Hotel.
+That fella knows everything. He just isn't ready to know it.
 
 @intro_s0358_02
 #: category=intro for_song=s0358_layover
@@ -344,8 +344,8 @@ Imagine them on my front porch. They sound like they are.
 
 @intro_s0401_02
 #: category=intro for_song=s0401_migration_grid
-This one looks very hard for somebody.
-Every Floor, by Mirror Hotel.
+For anybody waiting up for a hard worker.
+Your Job Gets the Best of You. Mirror Hotel says so.
 
 @intro_s0402_02
 #: category=intro for_song=s0402_pollen_count
@@ -615,8 +615,8 @@ Some calls you could just admire from across the room.
 
 @intro_s0447_02
 #: category=intro for_song=s0447_bowling_shoes_in_orbit
-Unlocked Animal, by Digital Zoo.
-The computer voices sound pleased about it. As pleased as they get.
+Here's We Won't Stand in Line.
+Two robot voices, and they are very upset with the bank.
 
 @intro_s0448_02
 #: category=intro for_song=s0448_cat_on_the_keys
@@ -880,8 +880,8 @@ Oh, buddy. Send a nice toaster.
 
 @intro_s0492_02
 #: category=intro for_song=s0492_spare_parts_heart
-For anyone handled a bit too politely.
-White Gloves, Mirror Hotel.
+This is A Better Name Than Mine.
+Mine is Milo. I've looked around and I think I'll keep it.
 
 @intro_s0493_02
 #: category=intro for_song=s0493_broke_but_elegant
@@ -1146,8 +1146,8 @@ Somebody please help him out.
 
 @intro_s0537_02
 #: category=intro for_song=s0537_night_cleaners
-Not Your Understudy. Mirror Hotel.
-I'd understudy for anybody. I don't recommend telling them that.
+If somebody asked you to stay friends, and you couldn't,
+here's Not Your Good Friend. Mirror Hotel has your back.
 
 @intro_s0538_02
 #: category=intro for_song=s0538_the_last_set_of_the_night
@@ -1295,8 +1295,8 @@ She sang at my cousin's wedding and the roof nearly lifted.
 
 @intro_s0562_02
 #: category=intro for_song=s0562_boiler_pressure
-Here's Perfectly Level, by The Parallel Aunts.
-My desk could stand to hear this.
+Here's Bad Dancer, Good Intentions.
+Please move your feet out of the way. For safety.
 
 @intro_s0563_02
 #: category=intro for_song=s0563_frost_on_the_window
@@ -1305,8 +1305,8 @@ Even Mara Vesper gets nervous. That's a comfort to the rest of us.
 
 @intro_s0564_02
 #: category=intro for_song=s0564_snowplow_parade
-Here's Feeding Time, by Digital Zoo,
-for people who like to ask what's in it.
+This one is called Turn the War Down.
+I turned it down. I turned this up. Seemed right.
 
 @intro_s0565_02
 #: category=intro for_song=s0565_eastbound_coal_drag
@@ -1474,8 +1474,8 @@ Keep one on for someone you're waiting for.
 
 @intro_s0592_02
 #: category=intro for_song=s0592_back_row_static
-Form a Committee, by The Parallel Aunts.
-I'm chairman here. Also secretary. Also the refreshments.
+For everybody stuck beside the snack table.
+Tell Them I'm Having Fun, by The Parallel Aunts.
 
 @intro_s0593_02
 #: category=intro for_song=s0593_sodium_streetlight_sunburn
@@ -1484,8 +1484,8 @@ I talk like the man at the feed store. I've made my peace.
 
 @intro_s0594_02
 #: category=intro for_song=s0594_mile_marker_fifty_five
-This is for everyone who nods along.
-Model Citizen, by Digital Zoo.
+The Machine Can't Dance.
+My old computer played this and did not take it well.
 
 @intro_s0595_02
 #: category=intro for_song=s0595_heat_lightning_over_the_lot
@@ -1750,8 +1750,8 @@ No words, just a stroll.
 
 @intro_s0639_02
 #: category=intro for_song=s0639_marigolds_by_mail_order
-Yours Sincerely, by The Parallel Aunts.
-Read the part at the bottom. That's where people put the truth.
+Here's I Carried Your Boxes.
+He's a good man. He needs a friend and a nap.
 
 @intro_s0640_02
 #: category=intro for_song=s0640_wallflower_under_the_mirrorball
@@ -1760,8 +1760,8 @@ Mara Vesper means it. I answer to nearly anything, including "hey, you."
 
 @intro_s0641_02
 #: category=intro for_song=s0641_greenhouse_transmission
-Answer in Code, by Digital Zoo.
-I knocked twice on the desk in reply. I hope that isn't rude.
+Here's One Way for Two.
+I've never been on a plane. I once stood on a chair for a while.
 
 @intro_s0642_02
 #: category=intro for_song=s0642_plowing_day_hymn
@@ -2001,8 +2001,8 @@ I'd warn you, but look how that went.
 
 @intro_s0682_02
 #: category=intro for_song=s0682_overtime_parade
-Clockwise, by The Parallel Aunts.
-I've got one swivel chair and I'm ready.
+Here's Bang on the Wall.
+If you have a wall, be gentle. It has done nothing to you.
 
 @intro_s0683_02
 #: category=intro for_song=s0683_short_paycheck_blues

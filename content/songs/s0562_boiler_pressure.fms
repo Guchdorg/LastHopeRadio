@@ -1,6 +1,6 @@
-# perfectly level: 2026-12 mainstream rewrite, batch 5
+# bad dancer, good intentions: 2026-12 mainstream rewrite, batch 5
 id: s0562_boiler_pressure
-title: Perfectly Level
+title: Bad Dancer, Good Intentions
 artist: a126_the_parallel_aunts
 year: 1982
 genre: new_wave
@@ -10,48 +10,48 @@ tod: night
 weather: any
 season: winter
 phase: any
-themes: love
+themes: love, humor
 vocal: group
 source: library
 bpm: 109
 key: F major
 style: Early 1980s nervy art-pop new wave hit single built on jerky, dry guitar and wobbly organ-like keyboards. A crisp drum machine in a straight, driving beat, with busy hand percussion, sweeping strings, bright horn stabs and soft, atmospheric synth pads. A wry, yelping young man trades lines with a chanting group. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 43951
-form: intro verse chorus verse2 chorus bridge chorus solo outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: I used to walk at angles
-lyrics: I used to lean and slide
-lyrics: Then you came and stood there
-lyrics: Exactly at my side
+lyrics: You love to go out dancing
+lyrics: I'd rather hold the drinks
+lyrics: But you took my hand and pulled me
+lyrics: I don't care what the whole room thinks
 
 [section chorus]
 bars: 8
-lyrics: Now I'm perfectly level
-lyrics: Level with you
-lyrics: Perfectly level
-lyrics: (Is it true? It's true)
+lyrics: Bad dancer, good intentions
+lyrics: I'm doing this for you
+lyrics: Bad dancer, good intentions
+lyrics: It's the best that I can do
 
 [section verse2]
 bars: 8
-lyrics: One cough and we are crooked
-lyrics: One glance and we will spill
-lyrics: I want to kiss you sideways
-lyrics: I'm aching, holding still
-
-[section bridge]
-bars: 8
-lyrics: Up a bit (up a bit)
-lyrics: Down a bit (down)
-lyrics: There, there
-lyrics: Don't breathe
+lyrics: I stepped on your left foot
+lyrics: I stepped on your right
+lyrics: You're limping and you're laughing
+lyrics: We may be here all night
 
 [section solo]
 bars: 8
+
+[section bridge]
+bars: 8
+lyrics: Those smooth men can move
+lyrics: They spin you like a star
+lyrics: But would they look this stupid
+lyrics: Just to be where you are?
 
 [section outro]
 bars: 8

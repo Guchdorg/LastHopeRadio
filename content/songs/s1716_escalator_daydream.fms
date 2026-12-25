@@ -1,6 +1,6 @@
-# rare species: 2026-12 mainstream rewrite, batch 5
+# jealous of your coat: 2026-12 mainstream rewrite, batch 5
 id: s1716_escalator_daydream
-title: Rare Species
+title: Jealous of Your Coat
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
@@ -17,43 +17,41 @@ bpm: 117
 key: F major
 style: Early 1980s robotic electro new wave hit single built on stiff sequenced synthesizers and a bare drum machine. Hard programmed drums up front in a slinky, heavily syncopated groove, with busy hand percussion, clean, clipped rhythm guitar and sharp, robotic synth stabs. Flat, robotic male and female voices answer each other, with vocoder. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 52012
-form: intro verse chorus verse2 chorus bridge chorus chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
-bars: 12
-lyrics: Observe how you dance
-lyrics: (Very unusual)
-lyrics: Elbow, knee, elbow
-lyrics: (Beautiful, beautiful)
-lyrics: No guidebook lists it
-lyrics: No scientist knows
+bars: 8
+lyrics: It goes with you to dinner
+lyrics: It goes with you to dance
+lyrics: It holds you when it's cold outside
+lyrics: I never get the chance
 
 [section chorus]
 bars: 8
-lyrics: You're a rare species
-lyrics: (Rare, rare)
-lyrics: I found you, I found you
-lyrics: A rare species
-lyrics: (There, there)
+lyrics: I'm jealous of your coat
+lyrics: It's always close to you
+lyrics: I'm jealous of your coat
+lyrics: I want to hold you too
 
 [section verse2]
-bars: 12
-lyrics: You eat only olives
-lyrics: (Very unusual)
-lyrics: You sleep until evening
-lyrics: (Beautiful, beautiful)
-lyrics: I take many pictures
-lyrics: I write in my book
+bars: 8
+lyrics: I'm jealous of your coffee cup
+lyrics: It kisses you at eight
+lyrics: I'm jealous of your pillow
+lyrics: It has you when it's late
+
+[section solo]
+bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Come closer (slowly)
-lyrics: Closer (slowly)
-lyrics: You are studying me
-lyrics: Oh
+lyrics: I know that this is silly
+lyrics: I know it's just some wool
+lyrics: But take it off and take my arms
+lyrics: I'm warm, I'm very warm
 
 [section outro]
 bars: 8

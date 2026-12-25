@@ -1,6 +1,6 @@
-# take a number: 2026-12 mainstream rewrite, batch 5
+# the future is running late: 2026-12 mainstream rewrite, batch 5
 id: s0857_strobe_and_shadow
-title: Take a Number
+title: The Future Is Running Late
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
@@ -17,38 +17,38 @@ bpm: 121
 key: C major
 style: Early 1980s robotic electro new wave hit single built on stiff sequenced synthesizers and a bare drum machine. A crisp drum machine in a bouncing, danceable groove, with piano chords and sharp, robotic synth stabs. Flat, robotic male and female voices answer each other, with vocoder. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82281
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 12
 
 [section verse]
 bars: 12
-lyrics: Want to be happy?
-lyrics: Please stand in the queue
-lyrics: Want to be heard?
-lyrics: There are others like you
+lyrics: They said we'd fly to work by now
+lyrics: They said that no one would be poor
+lyrics: They said a robot in the house
+lyrics: Would bring our slippers to the door
 
 [section chorus]
 bars: 12
-lyrics: Take a number (take a number)
-lyrics: Sit, sit down
-lyrics: Take a number
-lyrics: We will call you around
+lyrics: The future is running late
+lyrics: (Running late)
+lyrics: How long do we have to wait?
+lyrics: The future is running late
 
 [section verse2]
 bars: 12
-lyrics: Window one is resting
-lyrics: Window two is closed
-lyrics: Window three is smiling
-lyrics: Window three is posed
+lyrics: The man in charge is on TV
+lyrics: He says it's coming very soon
+lyrics: He said the same thing last year
+lyrics: He said it with a big balloon
 
 [section bridge]
 bars: 12
-lyrics: I tore my ticket (tore it)
-lyrics: I stood up (stood up)
-lyrics: You stood too
-lyrics: Look how many stood
+lyrics: So don't wait for him
+lyrics: Don't wait for the date
+lyrics: We can fix a thing or two
+lyrics: While the future's running late
 
 [section outro]
 bars: 12

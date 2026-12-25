@@ -1,6 +1,6 @@
-# do not fold: 2026-12 mainstream rewrite, batch 5
+# the world ends thursday: 2026-12 mainstream rewrite, batch 5
 id: s0937_skyline_postcards
-title: Do Not Fold
+title: The World Ends Thursday
 artist: a126_the_parallel_aunts
 year: 1982
 genre: new_wave
@@ -10,45 +10,48 @@ tod: day
 weather: any
 season: any
 phase: any
-themes: humor, hope
+themes: humor, love
 vocal: group
 source: library
 bpm: 145
 key: D minor
 style: Early 1980s nervy art-pop new wave hit single built on jerky, dry guitar and wobbly organ-like keyboards. Big, punchy drums in a bouncing, danceable groove. A wry, yelping young man trades lines with a chanting group. The delivery is dry and direct, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82361
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 12
 
 [section verse]
 bars: 12
-lyrics: A man with silver thumbnails
-lyrics: Is creasing all my friends
-lyrics: He wants me in an envelope
-lyrics: He's sharpening my ends
+lyrics: A man said on the news tonight
+lyrics: The end is coming very fast
+lyrics: I had a lot of plans for June
+lyrics: I don't think that they're going to last
 
 [section chorus]
 bars: 12
-lyrics: Do not fold (do not!)
-lyrics: Do not fold me
-lyrics: Do not fold (do not!)
-lyrics: I bite, you'll see
+lyrics: The world ends Thursday
+lyrics: (Thursday, Thursday)
+lyrics: So dance with me on Wednesday
+lyrics: The world ends Thursday
 
 [section verse2]
 bars: 12
-lyrics: I am a single surface
-lyrics: I am a perfect sheet
-lyrics: I will not be made smaller
-lyrics: To make your pocket neat
+lyrics: I always was too shy to ask
+lyrics: I thought that I had years and years
+lyrics: But now there isn't time to wait
+lyrics: And I don't care who sees or hears
+
+[section solo]
+bars: 12
 
 [section bridge]
 bars: 12
-lyrics: Crease (ah!)
-lyrics: Crease (ah!)
-lyrics: I'm still flat
-lyrics: I'm still me
+lyrics: And if he's wrong
+lyrics: And Friday comes
+lyrics: I'll have to look you in the eye
+lyrics: (Oh no, oh my)
 
 [section outro]
 bars: 12

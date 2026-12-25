@@ -51,13 +51,13 @@ Under the Brush Arbor, by Sister Odell Barnett.
 
 @intro_s0592_01
 #: category=intro for_song=s0592_back_row_static
-The Parallel Aunts call the meeting to order.
-Form a Committee.
+The Parallel Aunts, Tell Them I'm Having Fun.
+I'm having fun. This is my face when I do.
 
 @intro_s0594_01
 #: category=intro for_song=s0594_mile_marker_fifty_five
-Digital Zoo. Model Citizen.
-I returned a library book early once. The power went to my head.
+Digital Zoo, The Machine Can't Dance.
+I can't either. So don't get any ideas about me.
 
 @intro_s0595_01
 #: category=intro for_song=s0595_heat_lightning_over_the_lot
@@ -217,8 +217,8 @@ I'd give this song a window seat.
 
 @intro_s0639_01
 #: category=intro for_song=s0639_marigolds_by_mail_order
-The Parallel Aunts, sounding quite formal and very sad.
-Yours Sincerely.
+The Parallel Aunts, I Carried Your Boxes.
+Never help anyone move if you still like their hair.
 
 @intro_s0640_01
 #: category=intro for_song=s0640_wallflower_under_the_mirrorball
@@ -412,8 +412,8 @@ He simply chose the other thing.
 
 @intro_s0682_01
 #: category=intro for_song=s0682_overtime_parade
-The Parallel Aunts want us all going one direction.
-Clockwise.
+The Parallel Aunts, Bang on the Wall.
+My neighbors are very far away. I'm going to be loud.
 
 @intro_s0683_01
 #: category=intro for_song=s0683_short_paycheck_blues
@@ -634,8 +634,8 @@ Take your coat off and stay.
 
 @intro_s0719_01
 #: category=intro for_song=s0719_smile_for_the_camera_timer
-The Parallel Aunts ignore all instructions.
-Louder Than Advised.
+The Parallel Aunts, Keep the Big Chair.
+My chair is small and it squeaks. No one has tried to take it.
 
 @intro_s0720_01
 #: category=intro for_song=s0720_the_room_they_kept_the_same

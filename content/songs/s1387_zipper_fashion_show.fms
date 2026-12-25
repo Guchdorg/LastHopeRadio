@@ -1,6 +1,6 @@
-# i grow back: 2026-12 mainstream rewrite, batch 5
+# i cut it all off: 2026-12 mainstream rewrite, batch 5
 id: s1387_zipper_fashion_show
-title: I Grow Back
+title: I Cut It All Off
 artist: a200_marta_lindqvist
 year: 1985
 genre: new_wave
@@ -10,45 +10,48 @@ tod: day, evening
 weather: any
 season: any
 phase: any
-themes: hope, rebuilding
+themes: freedom, rebuilding
 vocal: f
 source: library
 bpm: 99
 key: G major
 style: Mid 1980s eerie art-pop hit single built on elastic bass and exotic sampled percussion. A crisp drum machine in a straight, driving beat, with clean, clipped rhythm guitar and sharp, robotic synth stabs. A strange, theatrical woman leaps from a whisper to a high, clear cry. The delivery is dry and direct, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 82080
-form: intro verse chorus verse2 chorus bridge chorus chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Cut me like a willow
-lyrics: Peel me like a pear
-lyrics: Leave me in the winter
-lyrics: With nothing in my hair
+lyrics: You loved my long hair
+lyrics: You told me it should stay
+lyrics: You liked it when I whispered
+lyrics: And let you have your way
 
 [section chorus]
 bars: 8
-lyrics: I grow back
-lyrics: Green and strange
-lyrics: I grow back
-lyrics: I grow, I grow
+lyrics: I cut it all off
+lyrics: I cut it all off
+lyrics: Look at me now
+lyrics: I cut it all off
 
 [section verse2]
 bars: 8
-lyrics: Lizard knows the secret
-lyrics: Starfish wrote it down
-lyrics: Lose an arm on Monday
-lyrics: Friday wear a crown
+lyrics: I bought a yellow jacket
+lyrics: I painted my mouth red
+lyrics: I say the things I'm thinking
+lyrics: Not the things you would have said
+
+[section solo]
+bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Small (small)
-lyrics: Small shoot
-lyrics: Tall (tall)
-lyrics: Look up
+lyrics: I cried a little
+lyrics: When it hit the floor
+lyrics: Then I looked and saw a woman
+lyrics: I'd been waiting for
 
 [section outro]
 bars: 8

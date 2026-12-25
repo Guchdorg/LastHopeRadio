@@ -1,6 +1,6 @@
-# unlocked animal: 2026-12 mainstream rewrite, batch 5
+# we won't stand in line: 2026-12 mainstream rewrite, batch 5
 id: s0447_bowling_shoes_in_orbit
-title: Unlocked Animal
+title: We Won't Stand in Line
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
@@ -10,53 +10,48 @@ tod: night, evening
 weather: any
 season: any
 phase: any
-themes: freedom, rebuilding
+themes: freedom, friends
 vocal: group
 source: library
 bpm: 120
 key: G major
 style: Early 1980s robotic electro new wave hit single built on stiff sequenced synthesizers and a bare drum machine. Big, punchy drums in a bouncing, danceable groove, with clean, clipped rhythm guitar, sweeping strings and a bold lead-synth hook. Flat, robotic male and female voices answer each other, with vocoder. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 44739
-form: intro chorus verse chorus verse2 bridge chorus solo chorus post outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
-[section chorus]
-bars: 8
-lyrics: Unlocked animal
-lyrics: (Run, run)
-lyrics: Unlocked animal
-lyrics: Look what you have done
-
 [section verse]
 bars: 8
-lyrics: Bent bar, warm chain
-lyrics: Keeper's glove left in the rain
-lyrics: I still pace the same six steps
-lyrics: Even with the door away
+lyrics: The bank has shut its doors today
+lyrics: They say our money's gone
+lyrics: Two hundred people stand and wait
+lyrics: The guards say, move along
+
+[section chorus]
+bars: 8
+lyrics: We won't stand in line
+lyrics: (We won't stand in line)
+lyrics: You can shout all day
+lyrics: We won't stand in line
 
 [section verse2]
 bars: 8
-lyrics: You show me your wrist mark
-lyrics: I show you my neck
-lyrics: Nobody will feed us now
-lyrics: Good, good, what comes next?
-
-[section bridge]
-bars: 8
-lyrics: Claw (mine)
-lyrics: Jaw (mine)
-lyrics: Night (mine)
-lyrics: You (if you want)
+lyrics: I worked for them for twenty years
+lyrics: I did what I was told
+lyrics: They drove away in long black cars
+lyrics: And left us in the cold
 
 [section solo]
 bars: 8
 
-[section post]
-bars: 4
-lyrics: Seven steps, eight steps, nine
-lyrics: Seven steps, eight steps, nine
+[section bridge]
+bars: 8
+lyrics: Open the door
+lyrics: We know you're there
+lyrics: Open the door
+lyrics: And make it fair
 
 [section outro]
 bars: 8

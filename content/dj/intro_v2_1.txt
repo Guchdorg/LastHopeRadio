@@ -529,18 +529,18 @@ Elevator Weather.
 
 @intro_s0102_02
 #: category=intro for_song=s0102_nobody_mows_on_tuesday
-Polite Applause, by The Parallel Aunts.
-I've received it. I still think about it.
+Here's It's Only a Suit.
+Nobody can see what you're wearing on the radio. I'm very powerful.
 
 @intro_s0103_02
 #: category=intro for_song=s0103_room_four_twelve
-Mirror Hotel. Stay in the Picture.
-I turned my collar up for this one. Nobody noticed. I did.
+Mirror Hotel again. Bet Against Us.
+He sings it so calm. I would be sweating through my shirt.
 
 @intro_s0104_02
 #: category=intro for_song=s0104_tape_loop_heart
-A very lonely machine, I think.
-Tap on the Glass, by Digital Zoo.
+For two people a long way apart.
+It's Morning Where You Are, from Digital Zoo.
 
 @intro_s0105_02
 #: category=intro for_song=s0105_lamp_room_radio
@@ -1361,8 +1361,8 @@ Little Sister's Wedding Day.
 
 @intro_s0266_02
 #: category=intro for_song=s0266_mom_before_me
-Here's Mirror Hotel, open to suggestions.
-This one is Invent Me.
+This one is for two people who know who they are.
+We Never Use the Word. Somebody please use it.
 
 @intro_s0267_02
 #: category=intro for_song=s0267_same_birthday_different_sky
@@ -1590,8 +1590,8 @@ Gone to Cincinnati and Back. Home was fine the whole time.
 
 @intro_s0311_02
 #: category=intro for_song=s0311_eye_contact_at_the_coat_check
-This is Mirror Hotel, speaking softly.
-Sign on the Door. I'll keep my voice down too.
+A quiet one now. I Was the One Who Left.
+If you're holding the phone, I understand. It's heavy.
 
 @intro_s0312_02
 #: category=intro for_song=s0312_reverse_the_polarity_of_us

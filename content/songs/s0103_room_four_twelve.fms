@@ -1,6 +1,6 @@
-# stay in the picture: 2026-12 mainstream rewrite, batch 5
+# bet against us: 2026-12 mainstream rewrite, batch 5
 id: s0103_room_four_twelve
-title: Stay in the Picture
+title: Bet Against Us
 artist: a127_mirror_hotel
 year: 1984
 genre: new_wave
@@ -10,45 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, hope
 vocal: group
 source: library
 bpm: 141
 key: D major
 style: Mid 1980s nocturnal new wave hit single built on dark glossy synthesizers and a driving, picked bass. Big, punchy drums in a bouncing, danceable groove, with clean, clipped rhythm guitar and a bold lead-synth hook. A detached, elegant young man sings softly behind the beat. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 10301
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 12
 
 [section verse]
 bars: 12
-lyrics: Your heel is on the top stair
-lyrics: Your glove is in your teeth
-lyrics: One more step and you're a rumor
-lyrics: With a long drop underneath
+lyrics: Your friends say I will leave you
+lyrics: My friends say you're too good for me
+lyrics: They give us till the summer
+lyrics: Some of them give us a week
 
 [section chorus]
 bars: 12
-lyrics: Stay in the picture
-lyrics: Don't walk out of the light
-lyrics: Stay in the picture
-lyrics: Stay, stay with me
+lyrics: So let them bet against us
+lyrics: Let them put their money down
+lyrics: I'm holding you, I'm staying
+lyrics: Let them bet against us now
 
 [section verse2]
 bars: 12
-lyrics: I'll play the quiet stranger
-lyrics: You play the one who knows
-lyrics: We don't need any ending
-lyrics: We only need the pose
+lyrics: I never stayed with anyone
+lyrics: I know the things they say are true
+lyrics: But I was never scared to lose
+lyrics: Until the day that I met you
+
+[section solo]
+bars: 12
 
 [section bridge]
 bars: 12
-lyrics: Hold it (hold it)
-lyrics: Just like that (like that)
-lyrics: Don't look back
-lyrics: Look at me
+lyrics: If they win, they win
+lyrics: If I fall, I fall
+lyrics: But I would rather lose with you
+lyrics: Than never play at all
 
 [section outro]
 bars: 12

@@ -1,6 +1,6 @@
-# polite applause: 2026-12 mainstream rewrite, batch 5
+# it's only a suit: 2026-12 mainstream rewrite, batch 5
 id: s0102_nobody_mows_on_tuesday
-title: Polite Applause
+title: It's Only a Suit
 artist: a126_the_parallel_aunts
 year: 1981
 genre: new_wave
@@ -10,55 +10,48 @@ tod: day
 weather: any
 season: summer
 phase: any
-themes: humor, friends
+themes: humor, work
 vocal: group
 source: library
 bpm: 120
 key: C major
 style: Early 1980s nervy art-pop new wave hit single built on jerky, dry guitar and wobbly organ-like keyboards. Steady, uncluttered drums in a straight, driving beat, with soft, atmospheric synth pads. A wry, yelping young man trades lines with a chanting group. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 10201
-form: intro verse chorus verse2 chorus bridge verse3 chorus solo chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: I brought a new idea
-lyrics: I wore it on my sleeve
-lyrics: I showed it to the party
-lyrics: They asked me not to leave
+lyrics: I bought a suit on Saturday
+lyrics: It's black, it fits me well
+lyrics: Now waiters call me mister
+lyrics: And the doorman smiles as well
 
 [section chorus]
 bars: 8
-lyrics: Polite applause
-lyrics: (Clap, clap, very nice)
-lyrics: Polite applause
-lyrics: (Clap, clap, once or twice)
+lyrics: It's only a suit
+lyrics: (Only a suit)
+lyrics: But they think I'm someone
+lyrics: It's only a suit
 
 [section verse2]
 bars: 8
-lyrics: I juggled my opinions
-lyrics: I balanced on my pride
-lyrics: They said it's very modern
-lyrics: And kindly looked aside
-
-[section bridge]
-bars: 8
-lyrics: Louder! (no thank you)
-lyrics: Wilder! (no thank you)
-lyrics: Stand up! (we're sitting)
-lyrics: Cheer! (we are)
-
-[section verse3]
-bars: 8
-lyrics: I tried a little weeping
-lyrics: I tried it on one knee
-lyrics: They said the form was lovely
-lyrics: And went to get their tea
+lyrics: A banker wants to shake my hand
+lyrics: A lady wants to know my plan
+lyrics: I tell them buy, I tell them sell
+lyrics: They say, oh what a clever man
 
 [section solo]
 bars: 8
+
+[section bridge]
+bars: 8
+lyrics: Don't look at my shoes
+lyrics: Don't ask about my flat
+lyrics: Don't ask me what I really do
+lyrics: (He sells hats, he sells hats)
 
 [section outro]
 bars: 8

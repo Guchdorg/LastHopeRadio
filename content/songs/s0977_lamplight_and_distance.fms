@@ -1,6 +1,6 @@
-# salt on my tongue: 2026-12 mainstream rewrite, batch 5
+# nobody waits at my gate: 2026-12 mainstream rewrite, batch 5
 id: s0977_lamplight_and_distance
-title: Salt on My Tongue
+title: Nobody Waits at My Gate
 artist: a200_marta_lindqvist
 year: 1984
 genre: new_wave
@@ -10,48 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: loss, love, memory
+themes: road, loss
 vocal: f
 source: library
 bpm: 120
 key: D major
 style: Mid 1980s eerie art-pop hit single built on elastic bass and exotic sampled percussion. Hard programmed drums up front in a bouncing, danceable groove, with clean, clipped rhythm guitar and a bold lead-synth hook. A strange, theatrical woman leaps from a whisper to a high, clear cry. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 82401
-form: intro verse chorus verse2 chorus bridge chorus solo chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: I kissed you like an ocean
-lyrics: You drank me like a glass
-lyrics: The people on the pavement
-lyrics: Pretend and hurry past
+lyrics: I land in one more city
+lyrics: The people run and kiss
+lyrics: A man is holding flowers
+lyrics: For someone he has missed
 
 [section chorus]
 bars: 8
-lyrics: Salt on my tongue
-lyrics: Salt, salt
-lyrics: You left me the sea
-lyrics: And salt on my tongue
+lyrics: Nobody waits at my gate
+lyrics: Nobody looks for my face
+lyrics: I walk right past the flowers
+lyrics: Nobody waits at my gate
 
 [section verse2]
 bars: 8
-lyrics: The tide will not come back now
-lyrics: I shake it from my hair
-lyrics: I pour it on the pavement
-lyrics: And lie down anywhere
-
-[section bridge]
-bars: 8
-lyrics: Low tide (low)
-lyrics: Low, low
-lyrics: Come in
-lyrics: Come in again
+lyrics: I wanted this, I chose it
+lyrics: To travel and be free
+lyrics: I send a lot of postcards
+lyrics: But no one writes to me
 
 [section solo]
 bars: 8
+
+[section bridge]
+bars: 8
+lyrics: So once I stopped and waved
+lyrics: At a stranger in the hall
+lyrics: And he waved back, he waved back
+lyrics: He didn't know me at all
 
 [section outro]
 bars: 8

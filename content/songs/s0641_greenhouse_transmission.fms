@@ -1,6 +1,6 @@
-# answer in code: 2026-12 mainstream rewrite, batch 5
+# one way for two: 2026-12 mainstream rewrite, batch 5
 id: s0641_greenhouse_transmission
-title: Answer in Code
+title: One Way for Two
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
@@ -10,45 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: hope, love
+themes: road, hope
 vocal: group
 source: library
 bpm: 138
 key: E minor
 style: Early 1980s robotic electro new wave hit single built on stiff sequenced synthesizers and a bare drum machine. Steady, uncluttered drums in a bouncing, danceable groove, with clean, clipped rhythm guitar and a bold lead-synth hook. Flat, robotic male and female voices answer each other, with vocoder. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 60017
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 12
 
 [section verse]
 bars: 12
-lyrics: Long night in the circuit
-lyrics: I send one small tone
-lyrics: Somewhere there is someone
-lyrics: Sending one alone
+lyrics: The plane leaves in an hour
+lyrics: I'm standing by the gate
+lyrics: You said that you would be here
+lyrics: It's getting very late
 
 [section chorus]
 bars: 12
-lyrics: Answer in code
-lyrics: Short and long
-lyrics: Answer in code
-lyrics: I will not get it wrong
+lyrics: One way for two
+lyrics: Two tickets in my hand
+lyrics: One way for two
+lyrics: I'm hoping that you understand
 
 [section verse2]
 bars: 12
-lyrics: They can read our letters
-lyrics: They can hear us speak
-lyrics: They can not decipher
-lyrics: Two clicks and a beep
+lyrics: You have a good job here
+lyrics: You have a nice address
+lyrics: I only have these tickets
+lyrics: I hope that you say yes
+
+[section solo]
+bars: 12
 
 [section bridge]
 bars: 12
-lyrics: One for yes (yes)
-lyrics: Two for no (no)
-lyrics: Three for wait
-lyrics: Three, three, three
+lyrics: Is that you running?
+lyrics: Is that your red bag?
+lyrics: Is that you waving?
+lyrics: Tell me that it's you
 
 [section outro]
 bars: 12

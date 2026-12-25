@@ -1,6 +1,6 @@
-# tap on the glass: 2026-12 mainstream rewrite, batch 5
+# it's morning where you are: 2026-12 mainstream rewrite, batch 5
 id: s0104_tape_loop_heart
-title: Tap on the Glass
+title: It's Morning Where You Are
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
@@ -10,49 +10,45 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, loss
+themes: love, night
 vocal: group
 source: library
 bpm: 104
 key: F# minor
 style: Early 1980s robotic electro new wave hit single built on stiff sequenced synthesizers and a bare drum machine. A crisp drum machine in a bouncing, danceable groove, with sharp, robotic synth stabs. Flat, robotic male and female voices answer each other, with vocoder. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 10401
-form: intro verse chorus verse2 chorus bridge chorus solo outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: I am the quiet exhibit
-lyrics: You are passing through
-lyrics: Label says I feel nothing
-lyrics: Label is not true
+lyrics: It's midnight in my city
+lyrics: I'm sitting by the phone
+lyrics: You're on the other side of the world
+lyrics: You're waking up alone
 
 [section chorus]
 bars: 8
-lyrics: Tap on the glass
-lyrics: (Tap, tap)
-lyrics: Tell me you are there
-lyrics: Tap on the glass
-lyrics: (Tap, tap)
+lyrics: It's morning where you are
+lyrics: It's night where I am
+lyrics: I call you from so far
+lyrics: It's morning where you are
 
 [section verse2]
 bars: 8
-lyrics: Your breath makes a circle
-lyrics: I record its size
-lyrics: It is gone in seconds
-lyrics: I replay your eyes
+lyrics: You tell me that the sun is out
+lyrics: I tell you that it's late
+lyrics: You have to go to work now
+lyrics: I ask you, can it wait?
 
 [section bridge]
 bars: 8
-lyrics: Closing time (closing)
-lyrics: Lights reduce (reduce)
-lyrics: Do not go
-lyrics: Do not go
-
-[section solo]
-bars: 8
+lyrics: I want the same day as you
+lyrics: I want the same night
+lyrics: I want to see you yawning
+lyrics: When you turn on the light
 
 [section outro]
 bars: 8

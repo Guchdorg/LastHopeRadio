@@ -1,6 +1,6 @@
-# not your understudy: 2026-12 mainstream rewrite, batch 5
+# not your good friend: 2026-12 mainstream rewrite, batch 5
 id: s0537_night_cleaners
-title: Not Your Understudy
+title: Not Your Good Friend
 artist: a127_mirror_hotel
 year: 1985
 genre: new_wave
@@ -10,45 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, freedom
+themes: love, loss
 vocal: group
 source: library
 bpm: 111
 key: Bb major
 style: Mid 1980s nocturnal new wave hit single built on dark glossy synthesizers and a driving, picked bass. Steady, uncluttered drums in a straight, driving beat, with busy hand percussion, a bright overdriven guitar line, piano chords and sharp, robotic synth stabs. A detached, elegant young man sings softly behind the beat. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 49939
-form: intro verse chorus verse2 chorus bridge chorus chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: You call when he's not coming
-lyrics: You want me in his chair
-lyrics: You dress me in his manner
-lyrics: You like me standing there
+lyrics: You say we should have dinner
+lyrics: You say there's no one else to call
+lyrics: You want to tell me all your news
+lyrics: Like nothing happened at all
 
 [section chorus]
 bars: 8
-lyrics: I'm not your understudy
-lyrics: Waiting in the wings
-lyrics: I'm not your understudy
-lyrics: I don't say his things
+lyrics: I'm not your good friend
+lyrics: Don't ask me to pretend
+lyrics: I loved you, I still love you
+lyrics: I'm not your good friend
 
 [section verse2]
 bars: 8
-lyrics: I learned the way he pauses
-lyrics: I learned the way he leans
-lyrics: I did it very nicely
-lyrics: I know what nicely means
+lyrics: You want me to be happy
+lyrics: When you say you've met a man
+lyrics: You ask me what I think of him
+lyrics: I don't think that I can
+
+[section solo]
+bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Say my name (my name)
-lyrics: Not the other one
-lyrics: Say my name
-lyrics: Or the play is done
+lyrics: I'd take you back tonight
+lyrics: I'd take you back today
+lyrics: But I won't sit across from you
+lyrics: And act like I'm okay
 
 [section outro]
 bars: 8

@@ -1,6 +1,6 @@
-# someone else's key: 2026-12 mainstream rewrite, batch 5
+# everybody wants your picture: 2026-12 mainstream rewrite, batch 5
 id: s0898_barometer_falling
-title: Someone Else's Key
+title: Everybody Wants Your Picture
 artist: a127_mirror_hotel
 year: 1985
 genre: new_wave
@@ -10,48 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: loss, night
+themes: love, loss
 vocal: group
 source: library
 bpm: 107
 key: E minor
 style: Mid 1980s nocturnal new wave hit single built on dark glossy synthesizers and a driving, picked bass. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion, clean, clipped rhythm guitar, piano chords and sharp, robotic synth stabs. A detached, elegant young man sings softly behind the beat. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 82322
-form: intro verse chorus verse2 chorus bridge chorus solo outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: You come in at seven
-lyrics: Fresh as a bouquet
-lyrics: You've a perfect story
-lyrics: And too much to say
+lyrics: I knew you when you had one dress
+lyrics: You sang for twenty people
+lyrics: Now there's a crowd outside the door
+lyrics: They push to get a look at you
 
 [section chorus]
 bars: 8
-lyrics: You've got someone else's key
-lyrics: In your pocket, in your hand
-lyrics: Someone else's key
-lyrics: And it isn't meant for me
+lyrics: Everybody wants your picture
+lyrics: Everybody calls your name
+lyrics: Everybody wants your picture
+lyrics: And you love it all the same
 
 [section verse2]
 bars: 8
-lyrics: Little piece of metal
-lyrics: Little number tag
-lyrics: Turning in your fingers
-lyrics: Falling from your bag
-
-[section bridge]
-bars: 8
-lyrics: Which door? (which door?)
-lyrics: What time? (what time?)
-lyrics: Don't tell me
-lyrics: Don't
+lyrics: You tell me that you're tired
+lyrics: You tell me it's a bore
+lyrics: Then someone takes a photograph
+lyrics: And you turn around for more
 
 [section solo]
 bars: 8
+
+[section bridge]
+bars: 8
+lyrics: I had a picture of you
+lyrics: You're laughing on my floor
+lyrics: Nobody wants to buy it
+lyrics: You don't look like that anymore
 
 [section outro]
 bars: 8

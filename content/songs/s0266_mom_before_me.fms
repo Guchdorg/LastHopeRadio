@@ -1,6 +1,6 @@
-# invent me: 2026-12 mainstream rewrite, batch 5
+# we never use the word: 2026-12 mainstream rewrite, batch 5
 id: s0266_mom_before_me
-title: Invent Me
+title: We Never Use the Word
 artist: a127_mirror_hotel
 year: 1985
 genre: new_wave
@@ -10,48 +10,45 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: night, love
+themes: love, night
 vocal: group
 source: library
 bpm: 117
 key: C minor
 style: Mid 1980s nocturnal new wave hit single built on dark glossy synthesizers and a driving, picked bass. A crisp drum machine in a bouncing, danceable groove, with sharp, robotic synth stabs. A detached, elegant young man sings softly behind the beat. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 35346
-form: intro chorus verse chorus verse2 bridge chorus chorus solo outro
+form: intro chorus verse verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 8
+bars: 12
 
 [section chorus]
-bars: 8
-lyrics: Invent me, invent me
-lyrics: Make me up tonight
-lyrics: Invent me, invent me
-lyrics: Lie, and get it right
+bars: 12
+lyrics: We never use the word
+lyrics: We never say it out loud
+lyrics: But I know, and you know
+lyrics: We never use the word
 
 [section verse]
-bars: 8
-lyrics: Give me a dueling scar
-lyrics: Give me a yacht that sank
-lyrics: A countess who still writes me
-lyrics: A pistol and a bank
+bars: 12
+lyrics: You left your razor by my sink
+lyrics: I didn't ask you what you think
+lyrics: You drive me to my work at eight
+lyrics: You keep me dinner when I'm late
 
 [section verse2]
-bars: 8
-lyrics: Give me a foreign accent
-lyrics: A reason to be sought
-lyrics: I'll swear to every detail
-lyrics: Especially when caught
+bars: 12
+lyrics: Last night you almost let it slip
+lyrics: You caught it right there on your lip
+lyrics: You laughed and asked me for the time
+lyrics: I looked away and said I'm fine
 
 [section bridge]
-bars: 8
-lyrics: (Who am I?) Someone wanted
-lyrics: (Who am I?) Say it slow
-lyrics: (Who am I?) Yours till checkout
-lyrics: Then you'll never know
-
-[section solo]
-bars: 8
+bars: 12
+lyrics: Say it first
+lyrics: No, you say it first
+lyrics: It's only one small word
+lyrics: (The word is love)
 
 [section outro]
-bars: 8
+bars: 12

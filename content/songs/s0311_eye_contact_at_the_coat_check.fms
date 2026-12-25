@@ -1,6 +1,6 @@
-# sign on the door: 2026-12 mainstream rewrite, batch 5
+# i was the one who left: 2026-12 mainstream rewrite, batch 5
 id: s0311_eye_contact_at_the_coat_check
-title: Sign on the Door
+title: I Was the One Who Left
 artist: a127_mirror_hotel
 year: 1984
 genre: new_wave
@@ -10,41 +10,48 @@ tod: evening, night
 weather: any
 season: any
 phase: any
-themes: love, loss
+themes: love, memory
 vocal: group
 source: library
 bpm: 100
 key: A major
 style: Mid 1980s nocturnal new wave hit single built on dark glossy synthesizers and a driving, picked bass. A crisp drum machine in a straight, driving beat, with busy hand percussion and a bold lead-synth hook. A detached, elegant young man sings softly behind the beat. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 11618
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Your ring is in the ashtray
-lyrics: Your train is booked for eight
-lyrics: You talk about the weather
-lyrics: So I won't ask his name
+lyrics: You were sleeping when I went
+lyrics: I didn't even leave a note
+lyrics: I took one bag, I took the stairs
+lyrics: I didn't stop to get my coat
 
 [section chorus]
 bars: 8
-lyrics: Leave the sign on the door
-lyrics: Let him stand and wait
-lyrics: Leave the sign on the door
-lyrics: Be cruel to him, be late
+lyrics: I was the one who left
+lyrics: So why am I the one who cries?
+lyrics: I was the one who left
+lyrics: I never said goodbye
 
 [section verse2]
 bars: 8
-lyrics: Your suitcase by the window
-lyrics: Already fastened tight
-lyrics: You say it's only Tuesday
-lyrics: I say it's still last night
+lyrics: I have a room across the town
+lyrics: I have the freedom that I planned
+lyrics: I pick the phone up every night
+lyrics: And then I put it down again
 
 [section solo]
 bars: 8
+
+[section bridge]
+bars: 8
+lyrics: Don't feel sorry for me
+lyrics: I did this on my own
+lyrics: I wanted to be free
+lyrics: I didn't want to be alone
 
 [section outro]
 bars: 8

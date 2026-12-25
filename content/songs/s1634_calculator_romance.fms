@@ -1,6 +1,6 @@
-# warm circuit: 2026-12 mainstream rewrite, batch 5
+# you leave on friday: 2026-12 mainstream rewrite, batch 5
 id: s1634_calculator_romance
-title: Warm Circuit
+title: You Leave on Friday
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
@@ -10,45 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love
+themes: love, loss
 vocal: group
 source: library
 bpm: 96
 key: A major
 style: Early 1980s robotic electro new wave hit single built on stiff sequenced synthesizers and a bare drum machine. Hard programmed drums up front in a straight, driving beat, with busy hand percussion and a bold lead-synth hook. Flat, robotic male and female voices answer each other, with vocoder. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 41634
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: I was built for counting
-lyrics: I was built for rain reports
-lyrics: Then you put your hand here
-lyrics: Now I'm out of sorts
+lyrics: We dance around the kitchen floor
+lyrics: You're laughing in my shirt
+lyrics: We don't talk about the ticket
+lyrics: We know that it will hurt
 
 [section chorus]
 bars: 8
-lyrics: You make a warm circuit
-lyrics: Warm, warm
-lyrics: You make a warm circuit
-lyrics: Of me
+lyrics: You leave on Friday
+lyrics: But you're here today
+lyrics: You leave on Friday
+lyrics: So dance the week away
 
 [section verse2]
 bars: 8
-lyrics: Small red light is blinking
-lyrics: That is not a fault
-lyrics: That is me remembering
-lyrics: Every time you called
+lyrics: Monday we stayed up till dawn
+lyrics: Tuesday we never left the bed
+lyrics: Now Wednesday's almost over
+lyrics: And there are things I haven't said
+
+[section solo]
+bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Do not switch off (stay)
-lyrics: Do not switch off (stay)
-lyrics: I will be quiet
-lyrics: I will glow
+lyrics: I could ask you not to go
+lyrics: I think that you would stay
+lyrics: But it's the job you always wanted
+lyrics: So I won't stand in your way
 
 [section outro]
 bars: 8

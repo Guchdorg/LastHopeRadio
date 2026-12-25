@@ -1,6 +1,6 @@
-# model citizen: 2026-12 mainstream rewrite, batch 5
+# the machine can't dance: 2026-12 mainstream rewrite, batch 5
 id: s0594_mile_marker_fifty_five
-title: Model Citizen
+title: The Machine Can't Dance
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
@@ -10,49 +10,45 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: humor, work
+themes: humor, freedom
 vocal: group
 source: library
 bpm: 105
 key: Eb major
 style: Early 1980s robotic electro new wave hit single built on stiff sequenced synthesizers and a bare drum machine. Hard programmed drums up front in a bouncing, danceable groove, with clean, clipped rhythm guitar and sharp, robotic synth stabs. Flat, robotic male and female voices answer each other, with vocoder. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 50951
-form: intro verse chorus verse2 chorus bridge chorus chorus outro
+form: intro chorus verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
-[section verse]
-bars: 12
-lyrics: I smile at correct intervals
-lyrics: (Correct!)
-lyrics: I wave with the approved hand
-lyrics: (Approved!)
-lyrics: I have a hobby on Sundays
-lyrics: It is standing where I stand
-
 [section chorus]
 bars: 8
-lyrics: Model citizen
-lyrics: (Look at me go)
-lyrics: Model citizen
-lyrics: (Ask if I know)
+lyrics: The machine can't dance
+lyrics: (Can't dance, can't dance)
+lyrics: It can count everything
+lyrics: But the machine can't dance
+
+[section verse]
+bars: 8
+lyrics: It knows my name, it knows my age
+lyrics: It knows the money that I make
+lyrics: It knows the car I want to buy
+lyrics: It knows how long I lie awake
 
 [section verse2]
-bars: 12
-lyrics: I agree before you finish
-lyrics: (Agreed!)
-lyrics: I applaud before you start
-lyrics: (Hooray!)
-lyrics: I have filed all my feelings
-lyrics: Alphabetically, by chart
+bars: 8
+lyrics: They say that it will do my job
+lyrics: They say that it will drive my car
+lyrics: They say that it will pick my wife
+lyrics: I think that's going much too far
 
 [section bridge]
 bars: 8
-lyrics: Malfunction (ha ha)
-lyrics: Malfunction (ha ha)
-lyrics: I said no
-lyrics: It felt nice
+lyrics: Move your left foot
+lyrics: (Does not compute)
+lyrics: Move your right foot
+lyrics: (Does not compute)
 
 [section outro]
 bars: 8

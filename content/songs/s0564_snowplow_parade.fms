@@ -1,6 +1,6 @@
-# feeding time: 2026-12 mainstream rewrite, batch 5
+# turn the war down: 2026-12 mainstream rewrite, batch 5
 id: s0564_snowplow_parade
-title: Feeding Time
+title: Turn the War Down
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
@@ -10,48 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: humor, faith
+themes: love, hope
 vocal: group
 source: library
 bpm: 153
 key: C major
 style: Early 1980s robotic electro new wave hit single built on stiff sequenced synthesizers and a bare drum machine. A crisp drum machine in a slinky, heavily syncopated groove, with clean, clipped rhythm guitar and sharp, robotic synth stabs. Flat, robotic male and female voices answer each other, with vocoder. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 43967
-form: intro verse chorus verse2 chorus bridge chorus solo outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 12
 
 [section verse]
 bars: 12
-lyrics: Bell at noon, form a line
-lyrics: Everybody looks the same
-lyrics: Open mouth, closed mind
-lyrics: Answer to a number name
+lyrics: Dinner in front of the news
+lyrics: Soldiers on the screen
+lyrics: A man is pointing at a map
+lyrics: You ask me what it means
 
 [section chorus]
 bars: 12
-lyrics: Feeding time, feeding time
-lyrics: Open wide and love the hand
-lyrics: Feeding time, feeding time
-lyrics: Swallow first, then understand
+lyrics: Turn the war down
+lyrics: Turn and look at me
+lyrics: Turn the war down
+lyrics: For a minute, let us be
 
 [section verse2]
 bars: 12
-lyrics: Pellet of good news
-lyrics: Pellet of applause
-lyrics: Chew it very slowly
-lyrics: Never ask the cause
-
-[section bridge]
-bars: 12
-lyrics: Not hungry (not hungry)
-lyrics: Not today (not today)
-lyrics: Keep your spoon
-lyrics: Keep your tray
+lyrics: We watch it every evening
+lyrics: And then we lie awake
+lyrics: We used to laugh at dinner
+lyrics: How much more can we take?
 
 [section solo]
 bars: 12
+
+[section bridge]
+bars: 12
+lyrics: I can't stop them fighting
+lyrics: I can't make them see
+lyrics: But I can hold you here tonight
+lyrics: So stay here close to me
 
 [section outro]
 bars: 12

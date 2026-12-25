@@ -1,6 +1,6 @@
-# white gloves: 2026-12 mainstream rewrite, batch 5
+# a better name than mine: 2026-12 mainstream rewrite, batch 5
 id: s0492_spare_parts_heart
-title: White Gloves
+title: A Better Name Than Mine
 artist: a127_mirror_hotel
 year: 1985
 genre: new_wave
@@ -10,45 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, loss
+themes: night, freedom
 vocal: group
 source: library
 bpm: 124
 key: Eb major
 style: Mid 1980s nocturnal new wave hit single built on dark glossy synthesizers and a driving, picked bass. Steady, uncluttered drums in a straight, driving beat, with soft, atmospheric synth pads. A detached, elegant young man sings softly behind the beat. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 45439
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 12
 
 [section verse]
 bars: 12
-lyrics: Careful with the silver
-lyrics: Careful with the glass
-lyrics: Careful with the evening
-lyrics: Careful, it will pass
+lyrics: A woman asked me what I do
+lyrics: I didn't want to say
+lyrics: I told her that I fly a plane
+lyrics: And I leave for Rome today
 
 [section chorus]
 bars: 12
-lyrics: You touch me with white gloves
-lyrics: White gloves, white gloves
-lyrics: Never leave a mark
-lyrics: With your white gloves
+lyrics: I gave a better name than mine
+lyrics: A better life, a better smile
+lyrics: I gave a better name than mine
+lyrics: And I was him for a while
 
 [section verse2]
 bars: 12
-lyrics: A museum manner
-lyrics: A very gentle no
-lyrics: Something behind a cordon
-lyrics: Something just for show
+lyrics: She liked the man I made up
+lyrics: She held him very tight
+lyrics: He's funny and he's fearless
+lyrics: He only lives at night
+
+[section solo]
+bars: 12
 
 [section bridge]
 bars: 12
-lyrics: Take them off (take them off)
-lyrics: Break something (break me)
-lyrics: Take them off
-lyrics: Or let me go
+lyrics: In the morning she will ask for him
+lyrics: And I don't know what to do
+lyrics: I want to be that man so much
+lyrics: I almost think it's true
 
 [section outro]
 bars: 12

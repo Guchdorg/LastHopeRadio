@@ -1,6 +1,6 @@
-# tiger in the honey: 2026-12 mainstream rewrite, batch 5
+# wake me when we're there: 2026-12 mainstream rewrite, batch 5
 id: s1757_vending_machine_heart
-title: Tiger in the Honey
+title: Wake Me When We're There
 artist: a200_marta_lindqvist
 year: 1984
 genre: new_wave
@@ -10,45 +10,48 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love
+themes: road, love
 vocal: f
 source: library
 bpm: 93
 key: Eb major
 style: Mid 1980s eerie art-pop hit single built on elastic bass and exotic sampled percussion. Big, punchy drums in a bouncing, danceable groove, with sharp, robotic synth stabs. A strange, theatrical woman leaps from a whisper to a high, clear cry. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 60622
-form: intro verse chorus verse2 chorus bridge chorus chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Gold on your knuckle
-lyrics: Gold on my chin
-lyrics: You tip the jar slowly
-lyrics: And the stripes pour in
+lyrics: We took the night train
+lyrics: We didn't check the name
+lyrics: We only know it's far away
+lyrics: And nothing there's the same
 
 [section chorus]
 bars: 8
-lyrics: Tiger in the honey
-lyrics: Sweet, sweet teeth
-lyrics: Tiger in the honey
-lyrics: Stripes above me, stripes beneath
+lyrics: Wake me when we're there
+lyrics: Wherever that may be
+lyrics: Wake me when we're there
+lyrics: And be there next to me
 
 [section verse2]
 bars: 8
-lyrics: My pulse is an orange
-lyrics: You peel it in one
-lyrics: Your laugh has four paws
-lyrics: And it wants me to run
+lyrics: My head is on your shoulder
+lyrics: Your hand is in my hair
+lyrics: We haven't got a hotel
+lyrics: And I don't really care
+
+[section solo]
+bars: 8
 
 [section bridge]
 bars: 8
-lyrics: Lick (growl)
-lyrics: Lick (growl)
-lyrics: I could get away
-lyrics: I won't
+lyrics: Maybe there's an ocean
+lyrics: Maybe only rain
+lyrics: If you don't like it, darling
+lyrics: We'll get back on the train
 
 [section outro]
 bars: 8

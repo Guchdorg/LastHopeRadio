@@ -202,8 +202,8 @@ A truckload of coal, a hundred miles to go. And a banjo that's trying to beat th
 
 @intro_s0357_01
 #: category=intro for_song=s0357_rental_car_sunrise
-Mirror Hotel, with strings.
-Down the Long Stairs. I have four stairs, and I've never once looked that good on them.
+Mirror Hotel. Give Me the Good Version.
+When I burn dinner, I also prefer the good version.
 
 @intro_s0359_01
 #: category=intro for_song=s0359_scenic_route
@@ -472,8 +472,8 @@ Old Man Hargis has won nine years running. A new challenger steps up. Take your 
 
 @intro_s0447_01
 #: category=intro for_song=s0447_bowling_shoes_in_orbit
-Digital Zoo lets somebody out.
-Unlocked Animal. Watch where you step.
+Digital Zoo, We Won't Stand in Line.
+I will stand in line for pie. I have limits.
 
 @intro_s0449_01
 #: category=intro for_song=s0449_my_parakeet_sings_standards
@@ -608,8 +608,8 @@ Ray's been out of work all year and the town passes the hat. That's the kind of 
 
 @intro_s0492_01
 #: category=intro for_song=s0492_spare_parts_heart
-Mirror Hotel. White Gloves.
-Please don't touch the song. It's on loan.
+Mirror Hotel, A Better Name Than Mine.
+I tried being a Rick once. I lasted four minutes.
 
 @intro_s0494_01
 #: category=intro for_song=s0494_convalescent_swing
@@ -744,8 +744,8 @@ A track that's been dead since nineteen sixty, and every foggy midnight you can 
 
 @intro_s0537_01
 #: category=intro for_song=s0537_night_cleaners
-Mirror Hotel has had enough, politely.
-Not Your Understudy.
+Mirror Hotel, Not Your Good Friend.
+Very honest man. He still isn't getting dessert.
 
 @intro_s0539_01
 #: category=intro for_song=s0539_the_blue_hour
@@ -815,13 +815,13 @@ Fried chicken, greens and cornbread at the lodge. My mother learned to dance in 
 
 @intro_s0562_01
 #: category=intro for_song=s0562_boiler_pressure
-The Parallel Aunts are in love, and it's measurable.
-Perfectly Level.
+The Parallel Aunts, Bad Dancer, Good Intentions.
+Finally. A song with me in it.
 
 @intro_s0564_01
 #: category=intro for_song=s0564_snowplow_parade
-Digital Zoo. Feeding Time.
-I ate crackers over the control board again. Don't tell the control board.
+Digital Zoo, Turn the War Down.
+Some nights the best thing you can do is sit close to somebody.
 
 @intro_s0565_01
 #: category=intro for_song=s0565_eastbound_coal_drag
