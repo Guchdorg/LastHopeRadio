@@ -48,5 +48,7 @@ The two criteria in brackets count double.
 - 1990 to 1993: irony, unease, plainer talk; beepers and VCRs are fine. No mobile phones in pockets, no web, nothing after 1993.
 
 ## Not faults
+In pop80s and new_wave: few words, short lines, heavy repetition, no story, no named people or places. Judge these as chart singles: does the hook
+land and stay, is the idea fresh, is every image clean, would an adult sing it? For `detail` count one striking image as enough.
 Clean language, plain words, Kentucky settings (except in pop80s and new_wave, see there), a line that could also fit an apocalypse, nonsense syllables that suit the
 genre, short songs. The words are what the singer was given, so "[Solo]" and similar marks are not part of the lyric.
