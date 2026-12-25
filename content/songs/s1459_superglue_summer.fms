@@ -1,55 +1,67 @@
-# slower is better: 2026-12 mainstream rewrite, batch 5
+# you should have called: 2026-12 mainstream rewrite, batch 5
 id: s1459_superglue_summer
-title: Slower Is Better
+title: You Should Have Called
 artist: a067_dana_mercer
 year: 1988
 genre: pop80s
-mood: upbeat, tender
+mood: defiant, upbeat
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, humor
 vocal: f
 source: library
-bpm: 123
-key: C major
-style: Late 1980s dance-pop hit single built on glossy synthesizers and a popping slap synth bass. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion, bright horn stabs, piano chords and sharp, robotic synth stabs. A confident, full-voiced woman sings with a knowing smile in her phrasing. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
+bpm: 114
+key: A minor
+style: Late 1980s dance-pop hit single built on glossy synthesizers and a popping slap synth bass. Hard programmed drums up front in a slinky, heavily syncopated groove, with busy hand percussion, a bright overdriven guitar line and sharp, robotic synth stabs. A confident, full-voiced woman sings with a knowing smile in her phrasing. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 54056
-form: intro verse chorus verse2 chorus bridge chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
-bars: 8
-lyrics: I saw you looking, look again
-lyrics: I'm not in love, I'm not your friend
-lyrics: You've got the moves, you've got the nerve
-lyrics: Let's see how slow you take the curve
+bars: 12
+lyrics: Friday night, I did my hair
+lyrics: I wore the dress you like
+lyrics: I looked too good, I looked too good
+lyrics: To sit at home all night
+lyrics: So I called myself a taxi
+lyrics: And I danced till half past three
+lyrics: Now look who's found my number
+lyrics: Look who's calling me
 
 [section chorus]
-bars: 12
-lyrics: Slower is better
-lyrics: Slower is sweet
-lyrics: I've got all night
-lyrics: And I own the beat
-lyrics: Slower is better
+bars: 16
+lyrics: You should have called!
+lyrics: (Should have called!)
+lyrics: When I was in the mood
+lyrics: You should have called!
+lyrics: (Should have called!)
+lyrics: Now, baby, I'm not being rude
+lyrics: But I'm busy, busy, busy
+lyrics: And it isn't with you
+lyrics: You should have called!
 
 [section verse2]
-bars: 8
-lyrics: You talk so fast, you talk so sweet
-lyrics: I'll believe it when you keep the beat
-lyrics: Turn down the lights, turn up the sound
-lyrics: Show me you know your way around
+bars: 12
+lyrics: You tell me that you lost it
+lyrics: Oh, what a tragedy
+lyrics: The man I met on Friday
+lyrics: Learned it instantly
+lyrics: He called me in the morning
+lyrics: He called me up at noon
+lyrics: He's standing in my doorway
+lyrics: So make it quick, I'm leaving soon
 
 [section bridge]
 bars: 8
-lyrics: Slow, slow, slower than that
-lyrics: Now you're here, don't you hold back
-lyrics: Slow, slow, slower than that
-lyrics: Give me a reason to ask you back
+lyrics: Ring, ring! (Who is it?)
+lyrics: Ring, ring! (Oh, it's you)
+lyrics: Ring, ring! (She's not home)
+lyrics: Ring, ring! (We're through)
 
 [section outro]
 bars: 8

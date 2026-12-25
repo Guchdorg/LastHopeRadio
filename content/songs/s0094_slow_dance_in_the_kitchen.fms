@@ -1,21 +1,21 @@
-# the world is so loud: 2026-12 mainstream rewrite, batch 5
+# we can still fix this: 2026-12 mainstream rewrite, batch 5
 id: s0094_slow_dance_in_the_kitchen
-title: The World Is So Loud
+title: We Can Still Fix This
 artist: a073_jordan_and_vee
 year: 1989
 genre: pop80s
-mood: melancholy, tense
+mood: melancholy, tender
 energy: 3
 tod: evening, night
 weather: any
 season: any
 phase: any
-themes: love, hope
+themes: love, humor
 vocal: duet
 source: library
-bpm: 109
-key: B minor
-style: Late 1980s romantic pop duet hit single built on soft electric keyboards and a slow, warm pulse. A crisp drum machine in a straight, driving beat, with clean, clipped rhythm guitar and a bold lead-synth hook. A smooth man and a velvety woman sing a duet, first in turn, then in close harmony. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
+bpm: 84
+key: D minor
+style: Late 1980s romantic pop duet hit single built on soft electric keyboards and a slow, warm pulse. Steady, uncluttered drums in a bouncing, danceable groove, with clean, clipped rhythm guitar, strummed acoustic guitar, sweeping strings, bright horn stabs, piano chords, warm electric piano and a bold lead-synth hook. A smooth man and a velvety woman sing a duet, first in turn, then in close harmony. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 9401
 form: intro verse chorus verse2 chorus bridge chorus outro
 
@@ -24,33 +24,35 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: Kill the news and pull the phone
-lyrics: Drop the blinds on all that noise
-lyrics: Leave the shouting men alone
-lyrics: Let me hear your sleepy voice
+lyrics: That's my shirt you're packing
+lyrics: Well, I look better in it
+lyrics: The taxi's here already
+lyrics: Then he can wait a minute
 
 [section chorus]
 bars: 12
-lyrics: The world is so loud
-lyrics: Come speak to me low
-lyrics: The world is so loud
-lyrics: Turn it off and go slow
-lyrics: Kiss me out loud
-lyrics: The world is so loud
+lyrics: We can still fix this
+lyrics: Don't you walk out that door
+lyrics: We can still fix this
+lyrics: We've been worse than this before
+lyrics: You're impossible (so are you)
+lyrics: But nobody else will do
+lyrics: We can still fix this
+lyrics: Me and you
 
 [section verse2]
 bars: 8
-lyrics: Men in suits are keeping score
-lyrics: Someone's marching in the street
-lyrics: I can't take it any more
-lyrics: Only you can slow my feet
+lyrics: You never say you're sorry
+lyrics: You never let me speak
+lyrics: I'm sorry (what?), I'm sorry
+lyrics: Say it again, it's been a week
 
 [section bridge]
 bars: 8
-lyrics: Whisper (whisper)
-lyrics: Only to me
-lyrics: Whisper (whisper)
-lyrics: Quiet as can be
+lyrics: So send the taxi home now
+lyrics: Put that suitcase down
+lyrics: Kiss me like you're leaving
+lyrics: And then don't leave town
 
 [section outro]
 bars: 8

@@ -1,10 +1,10 @@
-# nice try: 2026-12 mainstream rewrite, batch 5
+# i'm not your type: 2026-12 mainstream rewrite, batch 5
 id: s0091_sticker_on_my_notebook
-title: Nice Try
+title: I'm Not Your Type
 artist: a070_kimi_laurent
 year: 1990
 genre: pop80s
-mood: defiant, tender
+mood: upbeat, defiant
 energy: 4
 tod: day
 weather: any
@@ -13,47 +13,51 @@ phase: any
 themes: love, humor
 vocal: f
 source: library
-bpm: 105
-key: A minor
-style: Early 1990s bright dance-pop hit single built on snappy drums and bright synth bells. Hard programmed drums up front in a bouncing, danceable groove, with busy hand percussion and sharp, robotic synth stabs. A light, sly young woman in her twenties sings with crisp, teasing rhythm. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
+bpm: 118
+key: B minor
+style: Late 1980s bright dance-pop hit single built on snappy drums and bright synth bells. Hard programmed drums up front in a slow, swaying pulse, with a bright overdriven guitar line, sweeping strings and sharp, robotic synth stabs. A light, sly young woman in her twenties sings with crisp, teasing rhythm. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 9101
-form: intro verse chorus verse2 chorus solo bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
-bars: 8
-lyrics: Flowers at eleven
-lyrics: Sorry at noon
-lyrics: There's somebody's lipstick
-lyrics: Shaped like a moon
+bars: 16
+lyrics: You told your friend beside you
+lyrics: I'm not your type at all
+lyrics: So why'd you cross a crowded room
+lyrics: To lean here on my wall?
+lyrics: You bought me one, you bought me two
+lyrics: You laughed at every joke
+lyrics: You haven't looked away from me
+lyrics: Since the first word that I spoke
 
 [section chorus]
-bars: 12
-lyrics: Nice try, nice try
-lyrics: But I know that move
-lyrics: Nice try, nice try
-lyrics: And there's nothing you can prove
-lyrics: Not a thing, baby
-lyrics: Nice try
+bars: 16
+lyrics: I'm not your type
+lyrics: (Oh no, oh no)
+lyrics: So why are you still here?
+lyrics: I'm not your type
+lyrics: (Oh no, oh no)
+lyrics: You said it loud and clear
+lyrics: But you're dancing close
+lyrics: And you're holding tight
+lyrics: For a man who says I'm not his type
 
 [section verse2]
 bars: 8
-lyrics: You say she's nobody
-lyrics: You say it twice
-lyrics: I count the pauses
-lyrics: You're not that precise
-
-[section solo]
-bars: 8
+lyrics: You like them sweet and quiet
+lyrics: You like them shy, you said
+lyrics: Well, I am loud, I'm always late
+lyrics: And I'm stuck inside your head
 
 [section bridge]
 bars: 8
-lyrics: Point for you
-lyrics: No, take it back
-lyrics: Point for me
-lyrics: I'm keeping track
+lyrics: There's the door (I know)
+lyrics: There's your coat (I know)
+lyrics: Say good night (Good night)
+lyrics: So go! (No)
 
 [section outro]
 bars: 8

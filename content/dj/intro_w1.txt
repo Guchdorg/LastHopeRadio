@@ -262,9 +262,8 @@ If you've forgot a date lately, I'd start moving now.
 
 @intro_s0091_w1_01
 #: category=intro for_song=s0091_sticker_on_my_notebook
-Kimi Laurent isn't buying it.
-Nice Try.
-I once told a story like that to a cat. Same result.
+Kimi Laurent, I'm Not Your Type.
+Somebody hand that man his coat. He isn't going to take it.
 
 @intro_s0093_w1_01
 #: category=intro for_song=s0093_second_wind
@@ -273,9 +272,8 @@ Before I Lose My Nerve. Come on, Brent.
 
 @intro_s0094_w1_01
 #: category=intro for_song=s0094_slow_dance_in_the_kitchen tod=evening
-Jordan and Vee for the evening.
-The World Is So Loud.
-Mine got quiet. I turn things up to make up for it.
+Jordan and Vee, We Can Still Fix This.
+I'm rooting for them. I'm also rooting for the taxi driver.
 
 @intro_s0095_w1_01
 #: category=intro for_song=s0095_sun_through_the_screen_door tod=morning

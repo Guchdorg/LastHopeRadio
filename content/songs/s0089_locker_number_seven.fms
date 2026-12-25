@@ -1,21 +1,21 @@
-# say the other name: 2026-12 mainstream rewrite, batch 5
+# not jealous at all: 2026-12 mainstream rewrite, batch 5
 id: s0089_locker_number_seven
-title: Say the Other Name
+title: Not Jealous at All
 artist: a068_chip_valentine
 year: 1987
 genre: pop80s
-mood: melancholy, tender
+mood: upbeat, tender
 energy: 3
 tod: evening
 weather: any
 season: any
 phase: any
-themes: love, loss, memory
+themes: love, humor
 vocal: m
 source: library
-bpm: 96
-key: C major
-style: Late 1980s blue-eyed soul pop hit single built on warm synthesizers and a deep, round groove. A crisp drum machine in a straight, driving beat, with clean, clipped rhythm guitar, warm electric piano and soft, atmospheric synth pads. A smooth, soulful grown man sings with easy charm. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
+bpm: 108
+key: E major
+style: Late 1980s blue-eyed soul pop hit single built on warm synthesizers and a deep, round groove. Steady, uncluttered drums in a bouncing, danceable groove, with strummed acoustic guitar, piano chords and soft, atmospheric synth pads. A smooth, soulful grown man sings with easy charm. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 8901
 form: intro verse chorus verse2 chorus bridge chorus outro
 
@@ -23,32 +23,41 @@ form: intro verse chorus verse2 chorus bridge chorus outro
 bars: 8
 
 [section verse]
-bars: 8
-lyrics: You're so polite to me
-lyrics: You ask me how I've been
-lyrics: You use my proper name
-lyrics: It cuts right through my skin
+bars: 16
+lyrics: I'm happy that you're happy
+lyrics: I'm glad you're doing fine
+lyrics: He seems like such a nice man
+lyrics: He's got a suit like mine
+lyrics: I didn't see you dancing
+lyrics: I didn't count the songs
+lyrics: It was four, and two were slow ones
+lyrics: And he held you way too long
 
 [section chorus]
-bars: 8
-lyrics: Say the other name
-lyrics: The one from the back stairs
-lyrics: Say the other name
-lyrics: As if nobody cares
+bars: 16
+lyrics: I'm not jealous
+lyrics: (He's not jealous)
+lyrics: Not jealous at all
+lyrics: I just want to know his name
+lyrics: And if he's really that tall
+lyrics: I'm not jealous
+lyrics: (He's not jealous)
+lyrics: Not jealous at all
 
 [section verse2]
 bars: 8
-lyrics: It was a silly word
-lyrics: It never meant a thing
-lyrics: I'd trade my good right arm
-lyrics: To hear you let it ring
+lyrics: I only came to say hello
+lyrics: I'm only passing through
+lyrics: I've only told eleven people
+lyrics: I'm completely over you
 
 [section bridge]
 bars: 8
-lyrics: Nobody's listening
-lyrics: Nobody has to know
-lyrics: Say it soft
-lyrics: Say it slow
+lyrics: All right, I'm jealous
+lyrics: (We knew it!)
+lyrics: All right, it's true
+lyrics: I'd give up all my cool
+lyrics: For one slow dance with you
 
 [section outro]
 bars: 8
