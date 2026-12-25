@@ -1,54 +1,59 @@
-# stay up past midnight: est 2:47 (168s)
+# those are my lies: 2026-12-25 rewrite
 id: s0518_stay_up_past_midnight
-title: Stay Up Past Midnight
+title: Those Are My Lies
 artist: a068_chip_valentine
 year: 1987
 genre: pop80s
-mood: upbeat, wry
-energy: 4
-tod: evening, night
+mood: tense, melancholy
+energy: 3
+tod: night
 weather: any
-season: summer
+season: any
 phase: any
-themes: friends, night, freedom
+themes: love, night, home
 vocal: m
 source: library
-bpm: 126
-style: teen pop, shiny synthesizers, bouncy drum machine, sugary male vocal, big hooks, sparkling and cheerful, mid 80s production
+bpm: 96
+style: dark 1987 blue-eyed soul, minor key, brooding synth bass, slow hard snare, electric piano, moaning saxophone, wounded adult male vocal, falsetto cries
 seed: 49920
-form: intro verse chorus verse2 chorus solo verse3 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:30
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Mom says nine o'clock, but it's the middle of July
-lyrics: There's a million fireflies and a big old sky
-lyrics: We've got a bag of chips and a radio on low
-lyrics: And nobody's saying it's time to go
+[section verse]
+bars: 16
+lyrics: You came in at one with your shoes in your hand
+lyrics: You said that the girls wouldn't leave
+lyrics: You said it so easy, so perfectly planned
+lyrics: With a yawn and a tug at your sleeve
+lyrics: You said, "Don't wait up," and you patted my hair
+lyrics: You said you were dead on your feet
+lyrics: There was a wreck on the causeway, you sat and sat there
+lyrics: And you already had a bite to eat
 [section chorus]
 bars: 8
-lyrics: Let's stay up past midnight
-lyrics: Where everything's a little more all right
-lyrics: Nobody's the boss of the stars tonight
-lyrics: Let's stay up past midnight
+lyrics: Those are my lies, those are my lies
+lyrics: I broke 'em in, I know their size
+lyrics: The yawn, the kiss, the tired eyes
+lyrics: Baby, you're wearing my lies
 [section verse2]
-bars: 8
-lyrics: Jimmy's got a tent and the tent's got a hole
-lyrics: We're telling ghost stories with a flashlight, bold
-lyrics: Lisa knows a legend about the lake out back
-lyrics: Says there's a light that follows you down the track
+bars: 16
+lyrics: I taught you that walk and you learned it from me
+lyrics: You studied me, taking notes in your head
+lyrics: You throw in one detail for someone to see
+lyrics: And you shower before you come to bed
+lyrics: I hear the water, I sit by the door
+lyrics: Your purse is right there on the chair
+lyrics: I know that you sat on this carpet before
+lyrics: And you wanted so bad not to care
 [section solo]
-bars: 20
-[section verse3]
 bars: 8
-lyrics: Danny's fast asleep with a marshmallow stick
-lyrics: Lisa's telling secrets and they're coming thick
-lyrics: We swear we'll remember every second of the night
-lyrics: And the stars say, Sure, kids, you'll be all right
 [section bridge]
-bars: 4
-lyrics: One more story, one more song
-lyrics: One more hour, it won't be long
+bars: 8
+lyrics: You told me on the beach that you'd let it all go
+lyrics: You held me, you said we were new
+lyrics: Is this only to teach me, so now that I know
+lyrics: Or is somebody waiting for you
 [section outro]
 bars: 4

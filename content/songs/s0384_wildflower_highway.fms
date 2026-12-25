@@ -1,53 +1,59 @@
-# wildflower highway: est 2:52
+# i sold the red car: 2026-12-25 rewrite
 id: s0384_wildflower_highway
-title: Wildflower Highway
+title: I Sold the Red Car
 artist: a068_chip_valentine
 year: 1988
 genre: pop80s
-mood: upbeat, hopeful
+mood: hopeful, defiant
 energy: 4
 tod: day
-weather: clear
-season: spring
+weather: any
+season: any
 phase: any
-themes: road, nature, freedom
+themes: love, road, hope
 vocal: m
 source: library
-bpm: 128
-style: teen pop, shiny synthesizers, bouncy drum machine, sugary male vocal, big hooks, late 1980s, windows-down brightness, handclap beat
+bpm: 118
+style: sunny 1988 soul pop, driving synth bass, handclaps, bright brass stabs, saxophone break, big grown-up male vocal with gospel style backing singers
 seed: 38415
-form: intro verse prechorus chorus verse2 prechorus chorus bridge solo chorus chorus outro
+form: intro verse chorus verse2 chorus bridge solo chorus outro
+# est 2:58
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: Roll the windows down on a Saturday in May
-lyrics: ditches full of daisies, there's a sweet and purple haze
-lyrics: Mom said take the long way, and you know I'm gonna do it
-lyrics: I got a tank of gas and a day to run right through it
-[section prechorus]
-bars: 4
-lyrics: Painted by the sunshine, painted by the rain
-lyrics: nobody had to plant them, they just came back again
+bars: 16
+lyrics: You found her earring in the seat
+lyrics: A gold hoop down in the door
+lyrics: You didn't throw a fit in the street
+lyrics: You said, "I don't ride there anymore"
+lyrics: I waxed it each Sunday, I called it by name
+lyrics: I parked it across two spaces too
+lyrics: I drove with one wrist and I drove without shame
+lyrics: And look what that got me with you
 [section chorus]
 bars: 8
-lyrics: Wildflower highway, take me anywhere
-lyrics: yellow, blue and scarlet blowing in my hair
-lyrics: wildflower highway, nothing in my way
-lyrics: it's a wildflower highway kind of day
-[section verse2 < verse]
-lyrics: Stopped to pick a bouquet by a gravel county sign
-lyrics: wrapped it in a napkin for a girl I wanna find
-lyrics: I'm not sure she's waiting, I'm not sure she's home
-lyrics: but I've got a hundred blossoms and a road to roam
+lyrics: I sold the red car, baby, I sold the red car
+lyrics: To a dentist from Tampa who paid me too low
+lyrics: I'm down in your driveway, come see where we are
+lyrics: I sold the red car, now where do you want to go
+[section verse2]
+bars: 16
+lyrics: I drive a brown wagon with wood on the side
+lyrics: It smells like it used to haul hound
+lyrics: The tape deck is busted, the windows won't slide
+lyrics: It makes an embarrassing sound
+lyrics: There's nobody going to lean on that hood
+lyrics: No stranger will ask for a spin
+lyrics: It's the ugliest thing in the whole neighborhood
+lyrics: So honey, it's safe to get in
 [section bridge]
 bars: 8
-lyrics: Bumblebees are buzzing in the clover and the clay
-lyrics: a pickup passes, waving, and I wave back all the way
-lyrics: sun is on the dashboard and it's warm against my knee
-lyrics: this is what it feels like when you're nineteen and free
+lyrics: And I know that it wasn't the car
+lyrics: It was me with my hand on the wheel
+lyrics: But I had to give up the best thing I had
+lyrics: So you'd know that this time it's for real
+[section solo]
+bars: 8
 [section outro]
 bars: 8
-[section solo]
-bars: 12

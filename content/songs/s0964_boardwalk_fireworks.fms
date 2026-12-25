@@ -1,44 +1,59 @@
-# boardwalk fireworks: batch AA
+# top of the covers: 2026-12-25 rewrite
 id: s0964_boardwalk_fireworks
-title: Boardwalk Fireworks
+title: Top of the Covers
 artist: a180_kyle_brandon
 year: 1991
 genre: pop80s
-mood: upbeat, hopeful
-energy: 4
+mood: tender, wry
+energy: 2
 tod: night
-weather: clear
-season: summer
+weather: any
+season: any
 phase: any
-themes: night, love, freedom
+themes: love, night
 vocal: m
-bpm: 120
-style: teen-idol pop, glossy synth pads, drum machine, sparkling guitar riff, smooth male vocal
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:56
 source: library
+bpm: 78
+style: silky 1991 slow jam, swung drum machine, deep synth bass, soft bell keys, finger snaps, smooth sensual adult male vocal, whispered asides, layered harmonies
 seed: 82388
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:04
 
 [section intro]
 bars: 4
 [section verse]
 bars: 8
-lyrics: Salt air and a cotton candy hand
-lyrics: Fireworks over the water stand
-lyrics: You lean close for the finale glow
-lyrics: I whisper something low
+lyrics: You asked me to stay and you asked me to swear
+lyrics: That nothing would happen tonight
+lyrics: You've been hurried before and you've had your share
+lyrics: And the chain's on the door, that's all right
+lyrics: So I'm hanging my jacket up over the chair
+lyrics: I'm taking my watch off real slow
+lyrics: You slide under the sheet with a clip in your hair
+lyrics: And you watch to see how far I'll go
 [section chorus]
 bars: 8
-lyrics: Boardwalk fireworks, light up the sky
-lyrics: Boardwalk fireworks, you and I
-lyrics: Every spark is a promise to keep
-lyrics: Boardwalk fireworks, don't sleep
-[section verse2 < verse]
-lyrics: The crowd goes oh and the kids go wow
-lyrics: Your hair catches the colors now
-lyrics: A hundred bangs and a final boom
-lyrics: Summer fills the room
-[section solo]
-bars: 40
+lyrics: I'll stay on top of the covers
+lyrics: One blanket between you and me
+lyrics: I know you've had hurrying lovers
+lyrics: I've got all night, wait and see
+lyrics: I'll stay on top of the covers
+lyrics: Till you tell me different, I'll be
+[section verse2]
+bars: 8
+lyrics: It's three and you're talking about your divorce
+lyrics: And the dog that he got in the deal
+lyrics: I say that's a shame, and I mean it, of course
+lyrics: With your knee close enough I can feel
+lyrics: The sheet slid an inch, it was likely the fan
+lyrics: I am looking real hard at the wall
+lyrics: I am trying to be an exceptional man
+lyrics: And I'm not enjoying it at all
+[section bridge]
+bars: 8
+lyrics: Around five you lift up the side
+lyrics: And you hold it there, letting in air
+lyrics: I say, "Are you sure?" and you sigh
+lyrics: And you say, "Ask me from under here"
 [section outro]
-bars: 4
+bars: 8

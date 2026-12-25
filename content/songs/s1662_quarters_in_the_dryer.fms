@@ -1,50 +1,58 @@
-# quarters in the dryer: batch B14
+# he fixed the gate: 2026-12-25 rewrite
 id: s1662_quarters_in_the_dryer
-title: Quarters in the Dryer
+title: He Fixed the Gate
 artist: a217_cole_prentiss
 year: 1987
 genre: pop80s
-mood: melancholy, tender
-energy: 2
-tod: night
-weather: rain
-season: fall
+mood: melancholy, wry
+energy: 3
+tod: day
+weather: any
+season: any
 phase: any
-themes: night, loss, memory
+themes: love, home, loss
 vocal: m
 source: library
 bpm: 92
-style: mid-1980s moody synth ballad, atmospheric synth pads, drum machine, gated reverb snare, male vocal, late-night and rainy
+style: driving 1987 synth power ballad, minor key, steady synth bass, chiming chorused guitar, big gated snare, gritty emotional adult male vocal, bitter and wide
 seed: 72060
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:57
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:18
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Quarters spin in the dryer drum
-lyrics: Neon hums in pink
-lyrics: I watch our shirts go round
-lyrics: And I try not to think
+[section verse]
+bars: 16
+lyrics: I don't go by there, I just happen through
+lyrics: It's only nine miles out of my way
+lyrics: I wanted to see if the maple still grew
+lyrics: And I saw what he did Saturday
+lyrics: He had on a tool belt, he had a new level
+lyrics: He had a flat pencil stuck over his ear
+lyrics: He went at that thing like he went at the devil
+lyrics: I'd been meaning to get to it for years
 [section chorus]
 bars: 8
-lyrics: Quarters in the dryer, quarters in the dryer
-lyrics: Warm and lonely light
-lyrics: Quarters in the dryer, quarters in the dryer
-lyrics: Tumbling through the night
-[section verse2 < verse]
-lyrics: Rain runs down the front glass
-lyrics: A stranger folds a sheet
-lyrics: The soap machine is out of change
-lyrics: And I'm out of defeat
-[section solo]
-bars: 8
+lyrics: He fixed the gate
+lyrics: It swings and it latches, it hangs nice and straight
+lyrics: Six years you asked me, I told you to wait
+lyrics: It took him one morning
+lyrics: He fixed the gate
+[section verse2]
+bars: 16
+lyrics: The porch has been painted, the gutters are clean
+lyrics: The step I stepped over is solid as stone
+lyrics: You came out with two glasses, in faded old jeans
+lyrics: And you laughed in a way I had thought was my own
+lyrics: You put your cold glass to the back of his neck
+lyrics: He jumped and he grabbed you, you let yourself fall
+lyrics: I had the truck running, I had the thing in reverse
+lyrics: And I sat there and couldn't back up at all
 [section bridge]
 bars: 8
-lyrics: Soon your shirt will be dry
-lyrics: And I'll fold it with care
-lyrics: Place it on a shelf somewhere
-lyrics: And pretend you're still there
+lyrics: He saw me there idling, he walked to the truck
+lyrics: A nice enough fellow, not terribly tall
+lyrics: He asked did I know where the water shuts off
+lyrics: And I told him. God help me, I told him it all
 [section outro]
-bars: 8
+bars: 4

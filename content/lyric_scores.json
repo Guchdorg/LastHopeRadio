@@ -1536,21 +1536,25 @@
   "fix": "Cut 'no wait' and write one clean image to close the bridge."
  },
  "s0089_locker_number_seven": {
-  "total": 4.0,
+  "total": 4.3,
+  "best": "Then you said, \"Howard's in Denver. His wife called back.\"",
+  "worst": "And the only thing moving, a moth on a pane",
+  "note": "A dinner-table interrogation that tightens line by line until the suitcase, with a title that drips menace.",
+  "fix": "Cut the moth and give her a plainer, colder observation about the dark lot.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 5,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 4.5,
+   "genre": 4.5,
+   "era": 4.0,
+   "artist": 3.5,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "I'll say hey, can I walk with you",
-  "worst": "if you'll look at me and say hi",
-  "note": "A convincing teen-idol crush with a title you remember, but the chorus ends without its rhyme and goes slack.",
-  "fix": "Rework the last chorus line to rhyme with 'math book' or to resolve on the 'be' sound."
+  "ratings": [
+   4.3,
+   4.3
+  ]
  },
  "s0090_midnight_platform": {
   "total": 4.1,
@@ -4159,21 +4163,25 @@
   "fix": "Shorten the chorus and end it on one entry from the book."
  },
  "s0248_grounded_till_graduation": {
-  "total": 3.7,
+  "total": 4.2,
+  "best": "I catch every red light on the way to your mom's",
+  "worst": "He says Rick pulls quarters from the lining of his coat",
+  "note": "A custody drop-off told through red lights is moving and precise, but it is a gentle story song more than a pop radio single.",
+  "fix": "Let the narrator's want for her surface before the bridge so there is some adult heat under the father-son detail.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 4
+   "title": 4.5,
+   "genre": 3.0,
+   "era": 4.0,
+   "artist": 3.5,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.5,
+   "hook": 4.0
   },
-  "best": "Mom slides a plate of cookies underneath the door",
-  "worst": "Grounded till graduation, in a very sulky style",
-  "note": "A bright teen-pop title hook with a sweet bridge, undercut by a weak chorus ending and a muddled curfew time.",
-  "fix": "Replace 'in a very sulky style' with a punchier last line about what he is missing."
+  "ratings": [
+   4.0,
+   4.4
+  ]
  },
  "s0249_big_sister_rules": {
   "total": 3.95,
@@ -4914,21 +4922,25 @@
   "fix": "Name an actual song or sleeve in verse 1 in place of the generic dancing and park lines."
  },
  "s0293_skating_rink_slow_song": {
-  "total": 3.8,
+  "total": 4.3,
+  "best": "I buried that pipe in the Florida sun",
+  "worst": "And she's taking it up with God",
+  "note": "A drenched husband pleading on the lawn gives a raspy soul singer a vivid, funny and sincere showcase.",
+  "fix": "Put her name or the plea into the chorus to make it ache as much as it amuses.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.5,
+   "era": 4.0,
+   "artist": 5.0,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.5
   },
-  "best": "I'm standing by the wall in my rented shoes",
-  "worst": "We're just two wheels in the glow",
-  "note": "Bright, instantly hooky teen pop with a well-chosen setting, though the chorus closes on a vague image.",
-  "fix": "Replace 'two wheels in the glow' with something from the rink, since skaters have eight wheels apiece."
+  "ratings": [
+   4.1,
+   4.5
+  ]
  },
  "s0294_i_asked_first": {
   "total": 3.7,
@@ -6441,21 +6453,25 @@
   ]
  },
  "s0384_wildflower_highway": {
-  "total": 3.7,
+  "total": 4.0,
+  "best": "It's the ugliest thing in the whole neighborhood",
+  "worst": "It smells like it used to haul hound",
+  "note": "Trading the red car for an ugly wagon is a likeable, concrete apology with a big singable title.",
+  "fix": "Mend the hound line so it sounds like something a man would say.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 3.5,
+   "hook": 4.0
   },
-  "best": "wrapped it in a napkin for a girl I wanna find",
-  "worst": "ditches full of daisies, there's a sweet and purple haze",
-  "note": "Cheerful windows-down teen pop with a serviceable hook and very little at stake.",
-  "fix": "Let the bouquet reach the girl, or fail to, in the bridge."
+  "ratings": [
+   3.9,
+   4.1
+  ]
  },
  "s0385_ice_on_the_windshield": {
   "total": 4.0,
@@ -7191,21 +7207,25 @@
   "fix": "Name the hall and the fiddler and let something actually break by the last verse."
  },
  "s0428_two_quarters_and_a_slice": {
-  "total": 4.0,
+  "total": 4.15,
+  "best": "Two chef salads and a bottle of white",
+  "worst": "If they'd fought for me out in the lot",
+  "note": "A crisp comic comeuppance with a title that pays off and room for the backing women to enjoy it.",
+  "fix": "Make the bridge turn on what he now feels, not just more of what they are doing.",
   "scores": {
-   "title": 5,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 4,
-   "hook": 3
+   "title": 4.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "two quarters and a slice, that's all I've got tonight",
-  "worst": "and if she says it's not too much,",
-  "note": "A charming, specific teen-crush record with a great title, though the back half of the chorus sags.",
-  "fix": "Make the chorus's last two lines as punchy as the first and drop 'no fuss'."
+  "ratings": [
+   4.2,
+   4.1
+  ]
  },
  "s0429_talent_show_tonight": {
   "total": 3.0,
@@ -8692,21 +8712,25 @@
   ]
  },
  "s0518_stay_up_past_midnight": {
-  "total": 3.6,
+  "total": 4.55,
+  "best": "I broke 'em in, I know their size",
+  "worst": "Is this only to teach me, so now that I know",
+  "note": "A cheater recognising his own alibis on his lover is a first-rate 80s conceit with a title that pays off.",
+  "fix": "Straighten the bridge's third line, whose tangled syntax muddies the one real question.",
   "scores": {
-   "title": 3,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 5.0,
+   "genre": 5.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 5.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.5
   },
-  "best": "We've got a bag of chips and a radio on low",
-  "worst": "We're telling ghost stories with a flashlight, bold",
-  "note": "A cheerful kids'-summer anthem with an easy hook, though rhyme filler shows and it lacks any teen-pop crush.",
-  "fix": "Add a crush on Lisa to give it stakes and remove the tacked-on 'bold'."
+  "ratings": [
+   4.4,
+   4.7
+  ]
  },
  "s0519_glass_towers_after_dark": {
   "total": 4.2,
@@ -16128,21 +16152,25 @@
   ]
  },
  "s0964_boardwalk_fireworks": {
-  "total": 3.2,
+  "total": 4.1,
+  "best": "I am trying to be an exceptional man",
+  "worst": "And the dog that he got in the deal",
+  "note": "A witty, patient slow jam where the man's restraint is the seduction and the woman's invitation ends it.",
+  "fix": "Give the chorus's last line a full landing, since 'I'll be' hangs unfinished.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 3,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 5.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Your hair catches the colors now",
-  "worst": "Summer fills the room",
-  "note": "A tidy teen-idol kiss-under-fireworks song that works, though it could be any singer and puts a room on an open boardwalk.",
-  "fix": "Fix the outdoor 'room' line and tell us what he whispers."
+  "ratings": [
+   4.1,
+   4.1
+  ]
  },
  "s0965_busy_signal_heart": {
   "total": 3.3,
@@ -17640,76 +17668,88 @@
   "fix": "Fix the first verse's last line with a true rhyme and one more sight, such as a plate kept warm."
  },
  "s1050_neon_over_the_parking_lot": {
-  "total": 3.0,
+  "total": 3.9,
+  "best": "You look at him. You almost smile.",
+  "worst": "There's nine more lines to the text",
+  "note": "Stalling over divorce papers is vivid and painful, but the chorus is cramped and awkward for a huge power ballad.",
+  "fix": "Simplify the chorus to the title and the stall, dropping the ink and line-count business.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 2,
-   "hook": 3
+   "title": 4.0,
+   "genre": 3.0,
+   "era": 4.0,
+   "artist": 3.5,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 3.5,
+   "hook": 3.5
   },
-  "best": "I've counted every car",
-  "worst": "Through the open door ajar",
-  "note": "A serviceable waiting-in-the-rain scene, but the chorus never uses the title's image sharply and repeats generic neon and rain.",
-  "fix": "Put the parking lot into the chorus and cut 'open door ajar'."
+  "ratings": [
+   3.7,
+   4.1
+  ]
  },
  "s1051_waiting_on_the_wire": {
-  "total": 4.1,
+  "total": 3.8,
+  "best": "I bought me a motorboat, mostly in parts",
+  "worst": "(rewritten since)",
+  "note": "A fine story about shame over an unpaid loan, but it is a country song about a friend, far from a pop80s power ballad's hook or heat.",
+  "fix": "Rebuild the chorus around a singable phrase without the clumsy 'not a word' repetition.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 5,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 4,
-   "hook": 4
+   "title": 4.0,
+   "genre": 2.5,
+   "era": 4.0,
+   "artist": 3.5,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 3.0
   },
-  "best": "The coffee's gone to ice",
-  "worst": "And hung up in the light",
-  "note": "The stretched cord and cold coffee make an eighties telephone ballad with a clear hook.",
-  "fix": "Replace 'in the light' with what actually made him hang up."
+  "ratings": [
+   3.9,
+   3.7
+  ]
  },
  "s1052_glass_between_us": {
-  "total": 3.95,
-  "best": "I had one up at supper, and in bed",
-  "worst": "(rewritten since)",
-  "note": "The bridge turning the bus window into the glass he always kept up lifts a familiar farewell scene well above the usual.",
-  "fix": "Cut the redundant waving-with-your-hand line and let the two palms on the pane stay unexplained in fewer words.",
+  "total": 4.0,
+  "best": "A man would've hollered. I said, \"Looks like a storm.\"",
+  "worst": "I ought to take a broom and go thump on the beam",
+  "note": "An excellent idea, envying the neighbors' fight, with a devastating second verse, though it reads more like a country story than an instant pop title.",
+  "fix": "Put the envy in the title and chorus opening, something that names the fight he never had.",
   "scores": {
    "title": 3.5,
-   "genre": 4.0,
+   "genre": 3.5,
    "era": 4.0,
    "artist": 4.0,
-   "idea": 4.5,
+   "idea": 5.0,
    "detail": 4.5,
-   "craft": 3.5,
+   "craft": 4.0,
    "hook": 4.0
   },
   "ratings": [
    4.1,
-   3.8
+   3.9
   ]
  },
  "s1053_last_bus_out_of_your_town": {
-  "total": 3.4,
+  "total": 4.5,
+  "best": "I leave you a bar like I did before",
+  "worst": "He's twenty-eight, sober, and sharp as they said",
+  "note": "A drummer still counting in his dead singer is a devastating idea that fits Prentiss exactly, if not the usual pop80s subjects.",
+  "fix": "Keep it as is but trim the new singer's resume to one telling fact.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 5.0,
+   "genre": 3.0,
+   "era": 4.0,
+   "artist": 5.0,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.5
   },
-  "best": "It's the last bus out of your town",
-  "worst": "With one hand raised, soft and low",
-  "note": "A strong title and a real decision at the bus door, weakened by slack rhymes and a chorus that will not land its last line.",
-  "fix": "Make the final verse or chorus show him stepping off or staying."
+  "ratings": [
+   4.4,
+   4.6
+  ]
  },
  "s1054_midnight_won_t_wait": {
   "total": 4.1,
@@ -18935,21 +18975,25 @@
   "fix": "Make the bridge the couples' skate moment where the singer finally takes the hand, and drop the sand."
  },
  "s1123_seventeen_thirty_two_eleven": {
-  "total": 3.4,
+  "total": 3.95,
+  "best": "Your shoes are off and in your lap",
+  "worst": "Like he's wondering what's up",
+  "note": "A charming will-she-get-out situation that builds nicely, though its cozy humor is gentler than a new jack swing lover man would usually sing.",
+  "fix": "Replace the old man's 'wondering what's up' filler with something he does, and give the chorus one line of heat.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 2,
-   "hook": 3
+   "title": 4.0,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "I wrote a note and I folded it small",
-  "worst": "It was the bravest thing I ever came",
-  "note": "A clever locker-combination crush whose chorus forgets the numbers and goes generic, with a broken line in verse two.",
-  "fix": "Sing the numbers in the chorus and fix the line to 'the bravest I ever became' or a full rewrite."
+  "ratings": [
+   4.0,
+   3.9
+  ]
  },
  "s1124_ceiling_fan_holiday": {
   "total": 3.9,
@@ -19627,20 +19671,24 @@
  },
  "s1165_locker_combination": {
   "total": 4.1,
+  "best": "I'd cut it off on purpose, and I think you understand",
+  "worst": "I said the shop was stuffy, she said, \"Isn't it? It's nice.\"",
+  "note": "A tailor's fitting played as slow seduction is playful and suggestive with a clear chant and a neat button payoff.",
+  "fix": "Tighten the measured-twice exchange so her reply flirts more crisply.",
   "scores": {
-   "title": 5,
-   "genre": 4,
-   "era": 4,
-   "artist": 5,
-   "idea": 4,
-   "detail": 4,
-   "craft": 4,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "I know your locker combination",
-  "worst": "I check it, then once more",
-  "note": "A very good teen-pop title and crush scenario, though who taped whose picture where gets muddled.",
-  "fix": "Clarify the first verse and explain how he came to know the combination."
+  "ratings": [
+   4.1,
+   4.1
+  ]
  },
  "s1166_deck_chair_weather": {
   "total": 3.0,
@@ -20313,21 +20361,25 @@
   "fix": "Put the key in a verse, say worn on a shoelace and handed to someone at the slow skate."
  },
  "s1207_stuck_locker_door": {
-  "total": 3.9,
+  "total": 3.95,
+  "best": "You slap it like it owes you cash",
+  "worst": "Has sprung a leak or given out",
+  "note": "A playful bedroom-morning groove with good jokes, but the chicken truck tips it toward novelty.",
+  "fix": "Trim the excuse list and let verse two raise the temperature instead of piling up alibis.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 3.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Dropped it, forgot my own name",
-  "worst": "I'm just a boy with a stuckup grudge",
-  "note": "A real teen-idol scene with a combination, a girl two lockers down and a clear crush, weakened by a few forced lines.",
-  "fix": "Trade 'stuckup grudge' for something shy, and fix 'The numbers on my face say so', which makes no sense."
+  "ratings": [
+   4.0,
+   3.9
+  ]
  },
  "s1208_siesta_by_the_sprinkler": {
   "total": 3.4,
@@ -21008,21 +21060,25 @@
   "fix": "Swap 'leave the world behind' for a rink image that carries the rewind idea."
  },
  "s1249_gym_locker_numbers": {
-  "total": 3.6,
+  "total": 3.65,
+  "best": "I get the after, go ahead and dance",
+  "worst": "(rewritten since)",
+  "note": "A lively club hook on a premise the Drifters already owned, with a muddled second verse.",
+  "fix": "Give him a move or a stake of his own beyond waiting to drive her home, and replace the roach-stomping line.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 3.0,
+   "genre": 4.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 3.5,
+   "detail": 3.5,
+   "craft": 3.0,
+   "hook": 4.0
   },
-  "best": "I've got the numbers but not the nerve",
-  "worst": "Gym locker numbers, left, and light",
-  "note": "A sweet shy-boy premise with one excellent line, muddied by a chorus that half makes sense.",
-  "fix": "Build the chorus on the nerve line and cut 'left, and light' and 'what I deserve'."
+  "ratings": [
+   3.5,
+   3.8
+  ]
  },
  "s1250_ceiling_fan_island": {
   "total": 3.7,
@@ -22402,21 +22458,25 @@
   ]
  },
  "s1333_gym_locker_crush": {
-  "total": 3.8,
+  "total": 3.95,
+  "best": "He was looking round to see who else came in",
+  "worst": "I take it slow",
+  "note": "The watch-checking rich man against the broke man with all night is a sharp, grown-up rivalry, but the chorus trails off where it should land.",
+  "fix": "Replace 'I take it slow' with a last line that names the offer, so the chorus closes on the seduction and not on a shrug.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.5,
+   "era": 4.0,
+   "artist": 3.5,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "I drop my books and you pick them up",
-  "worst": "My cheeks are red like a ketchup cup",
-  "note": "A well-built teen-idol crush song with a goofy, memorable chorus, though a few rhymes are childish and it never gets past wishing.",
-  "fix": "Let the bridge or a last verse have him actually say hello, and lose the ketchup cup."
+  "ratings": [
+   3.7,
+   4.2
+  ]
  },
  "s1334_remnant_carpet": {
   "total": 3.8,
@@ -27912,21 +27972,25 @@
   "fix": "Tighten 'But I hope you'll want to be' into a complete thought."
  },
  "s1662_quarters_in_the_dryer": {
-  "total": 3.4,
+  "total": 4.3,
+  "best": "And I told him. God help me, I told him it all",
+  "worst": "He had a flat pencil stuck over his ear",
+  "note": "The unfixed gate carries six years of neglect beautifully, though it reads closer to a country record than an 80s pop one.",
+  "fix": "Tighten the chorus around the title so it hits like a power-ballad hook instead of a narrated list.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.5,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 5.0,
+   "detail": 5.0,
+   "craft": 4.5,
+   "hook": 4.0
   },
-  "best": "And pretend you're still there",
-  "worst": "And I'm out of defeat",
-  "note": "A moody laundromat scene with a good late reveal, but the chorus only lists its props and one line is nonsense.",
-  "fix": "Fix 'out of defeat' and put the missing person into the chorus."
+  "ratings": [
+   4.3,
+   4.3
+  ]
  },
  "s1663_rink_lights_and_skate_keys": {
   "total": 3.1,

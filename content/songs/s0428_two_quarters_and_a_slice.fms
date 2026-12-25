@@ -1,52 +1,57 @@
-# two quarters and a slice: batch N song
-# est 3:06
+# they had lunch: 2026-12-25 rewrite
 id: s0428_two_quarters_and_a_slice
-title: Two Quarters and a Slice
+title: They Had Lunch
 artist: a068_chip_valentine
 year: 1988
 genre: pop80s
-mood: upbeat, tender
+mood: wry, upbeat
 energy: 4
-tod: evening
+tod: day
 weather: any
 season: any
 phase: any
-themes: love, humor, friends
+themes: love, humor
 vocal: m
 source: library
-bpm: 124
-style: bright late-80s pop, punchy synth bass, gated snare, sparkling keyboard hooks, chorus guitar, energetic male lead with layered backing vocals
+bpm: 116
+style: snappy 1988 soul pop, slapping synth bass, hard snare, horn section stabs, saxophone, smooth adult male vocal, sassy female group answering back
 seed: 42820
 form: intro verse chorus verse2 chorus bridge chorus chorus outro
+# est 3:02
 
 [section intro]
-bars: 4
+bars: 8
 [section verse]
-bars: 24
-lyrics: Friday at the arcade, I've got two quarters in my hand
-lyrics: she's in the corner playing like she's got a master plan
-lyrics: I watch her beat the high score and I forget my name
-lyrics: I've got no moves, I've got no lines, but I'm in the game
+bars: 16
+lyrics: Tuesdays and Fridays I'd tell my Joanne
+lyrics: I was showing a condo till ten
+lyrics: Mondays I promised Marie I'm a man
+lyrics: Who would never be married again
+lyrics: I had two sets of keys and I had two combs
+lyrics: Two bottles of the same cologne
+lyrics: I never once mixed up their birthdays or homes
+lyrics: I was so proud of that. I should've known.
 [section chorus]
 bars: 8
-lyrics: Two quarters and a slice, that's all I've got tonight
-lyrics: a pocketful of nerve and a hopeful appetite
-lyrics: two quarters and a slice, I'll buy it for the two of us
-lyrics: and if she says it's not too much,
-lyrics: I'll know it's love, no fuss
+lyrics: They had lunch, oh no, they had lunch
+lyrics: They split the check and they shared a hunch
+lyrics: Two chef salads and a bottle of white
+lyrics: And neither one of them is home tonight
 [section verse2]
-bars: 24
-lyrics: She turns around, she's got a
-lyrics: smile that cracks the neon light
-lyrics: she says, you play the second one,
-lyrics: I'll watch you lose the fight
-lyrics: I put my coin in, shaking, and I lose in thirty seconds flat
-lyrics: she laughs, and says, it's all right, I like you for that
+bars: 16
+lyrics: A waiter I know says they sat there till three
+lyrics: He says that they cried and guffawed
+lyrics: Marie did me begging on one bended knee
+lyrics: And the busboys stood up to applaud
+lyrics: They mailed me a package with both of my keys
+lyrics: And a note that said, "Yours, I believe"
+lyrics: With the bill for the lunch, if you please
+lyrics: And they tipped forty percent, on me
 [section bridge]
 bars: 8
-lyrics: The jukebox plays a slow one now
-lyrics: the cheese is stretching everywhere
-lyrics: we're sitting on the curb outside
-lyrics: and nobody's keeping score
+lyrics: I could've survived if they'd pulled out their hair
+lyrics: If they'd fought for me out in the lot
+lyrics: But they're off to Bermuda, they're splitting the fare
+lyrics: And they put it on the card that I got
 [section outro]
-bars: 4
+bars: 8

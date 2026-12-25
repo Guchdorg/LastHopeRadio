@@ -1,48 +1,61 @@
-# neon over the parking lot: batch AD love ballads
+# sign by the x: 2026-12-25 rewrite
 id: s1050_neon_over_the_parking_lot
-title: Neon Over the Parking Lot
+title: Sign by the X
 artist: a217_cole_prentiss
 year: 1985
 genre: pop80s
 mood: melancholy, tender
 energy: 2
-tod: night
-weather: rain
+tod: day
+weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, loss
 vocal: m
-bpm: 72
-style: mid-1980s moody synth ballad, atmospheric synth pads, drum machine, huge gated reverb drums enter late, emotional male vocal, 1985
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:07
 source: library
+bpm: 72
+style: huge lonely 1985 synth power ballad, minor key, cold wide synth pads, sparse drum machine, giant gated drums in the final chorus, aching adult male vocal
 seed: 42011
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:53
 
 [section intro]
 bars: 4
 [section verse]
 bars: 8
-lyrics: The diner sign is flickering
-lyrics: I'm sitting in my car
-lyrics: The rain is running down the glass
-lyrics: I'm thinking where you are
+lyrics: The lawyer keeps a candy dish
+lyrics: He keeps a clock that's running fast
+lyrics: You nod at me the way you'd nod
+lyrics: At someone from your distant past
+lyrics: He slides the pages to my side
+lyrics: He shows me with his fingernail
+lyrics: You've signed it with your daddy's name
+lyrics: As easy as you'd sign for mail
 [section chorus]
 bars: 8
-lyrics: Under the neon, under the rain
-lyrics: I'm calling out your name
-lyrics: Under the neon, I'm here again
-lyrics: And I'm waiting just the same
-[section verse2 < verse]
-lyrics: You said you'd meet me after work
-lyrics: I've counted every car
-lyrics: The jukebox plays our favorite song
-lyrics: Through the open door ajar
-[section bridge]
+lyrics: "Sign by the X," he says
+lyrics: "Sign by the X"
+lyrics: I've got the pen, I've got it hovering
+lyrics: And what comes next
+lyrics: As long as it's dry, I'm your husband
+lyrics: There's nine more lines to the text
+lyrics: Don't rush me, I'm still reading
+lyrics: Sign by the X
+[section verse2]
 bars: 8
-lyrics: If you come, I'll hold you tight
-lyrics: If you don't, I'll understand
-lyrics: But I'll be here till the light turns white
-lyrics: With your picture in my hand
+lyrics: I ask him what's "the party
+lyrics: Of the second part" to mean
+lyrics: I ask him for a glass of water
+lyrics: I admire his magazine
+lyrics: I ask him who gets Sunday mornings
+lyrics: He says that isn't in the file
+lyrics: I ask if you still sing while driving
+lyrics: You look at him. You almost smile.
+[section bridge]
+bars: 4
+lyrics: He's got a two o'clock outside
+lyrics: Your sister's looking for her keys
+lyrics: And then you put your hand on mine
+lyrics: And say, "Go on now. Honey, please."
 [section outro]
 bars: 4

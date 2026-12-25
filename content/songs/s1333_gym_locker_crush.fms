@@ -1,48 +1,63 @@
-# gym locker crush: batch B06
+# he checks his watch: 2026-12-25 rewrite
 id: s1333_gym_locker_crush
-title: Gym Locker Crush
+title: He Checks His Watch
 artist: a180_kyle_brandon
 year: 1988
 genre: pop80s
-mood: upbeat, tender
-energy: 3
-tod: morning
-weather: clear
-season: fall
+mood: tense, tender
+energy: 2
+tod: night
+weather: any
+season: any
 phase: any
-themes: love, small_town, humor
+themes: love, night, work
 vocal: m
 source: library
-bpm: 108
-style: teen-idol pop, glossy synth pads, drum machine, sparkling guitar riff, smooth male vocal, late 1980s, sweet and bouncy
+bpm: 84
+style: brooding 1988 slow jam, minor key, slow swung drum machine, deep sub bass, glassy keyboards, intimate smooth adult male vocal, falsetto, aching and patient
 seed: 80600
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:58
+form: intro verse chorus verse2 solo bridge chorus outro
+# est 3:25
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Slip a note under the locker door
-lyrics: Spin the combination one more time before
-lyrics: The bell rings and you're coming down the hall
-lyrics: I forget my name and my number and all
+bars: 16
+lyrics: He picks you up in something long and gray
+lyrics: He keeps a sailboat up above the dam
+lyrics: He knows the wine to order, what to say
+lyrics: He's got a bottle older than I am
+lyrics: I lay carpet for a living on my knees
+lyrics: I'm behind on the truck and on the rent
+lyrics: I've got nothing he can't buy with perfect ease
+lyrics: But I never once asked where the evening went
 [section chorus]
 bars: 8
-lyrics: Gym locker crush, gym locker crush
-lyrics: My heart goes thump and my knees go mush
-lyrics: Left, right, left, I'm turning the dial
-lyrics: Gym locker crush, stay a while
-[section verse2 < verse]
-lyrics: You smile at me like we're the only two
-lyrics: Notebook on your hip and a ribbon of blue
-lyrics: I drop my books and you pick them up
-lyrics: My cheeks are red like a ketchup cup
+lyrics: He checks his watch while you're talking
+lyrics: He checks his watch when you kiss
+lyrics: A man with that much money
+lyrics: Ought to know what he'd miss
+lyrics: I've got no watch, I sold it
+lyrics: I've got no place to go
+lyrics: Baby, he checks his watch
+lyrics: I take it slow
+[section verse2]
+bars: 16
+lyrics: I saw you Friday at the river ball
+lyrics: With his diamonds lying cold against your skin
+lyrics: You were telling how your mama learned to drive
+lyrics: He was looking round to see who else came in
+lyrics: You quit halfway, and he clapped as if you'd done
+lyrics: So come and tell me if the car survived
+lyrics: Tell it slow, tell it wrong, tell every one
+lyrics: I've got all night, and then I've got the sun
 [section solo]
-bars: 24
+bars: 8
 [section bridge]
 bars: 8
-lyrics: One of these days I'll say hello
-lyrics: One of these days I'll let it show
+lyrics: It's not that I'm a better man than him
+lyrics: I'd take the boat, I'd take the money too
+lyrics: I'd learn to sail, I'd even learn to swim
+lyrics: And I'd still have all night to look at you
 [section outro]
 bars: 4

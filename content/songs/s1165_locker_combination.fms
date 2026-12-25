@@ -1,44 +1,57 @@
-# locker combination: batch B02
+# hold still: 2026-12-25 rewrite
 id: s1165_locker_combination
-title: Locker Combination
+title: Hold Still
 artist: a180_kyle_brandon
 year: 1989
 genre: pop80s
-mood: upbeat, tender
-energy: 4
-tod: morning
-weather: clear
-season: fall
+mood: tense, wry
+energy: 3
+tod: day
+weather: any
+season: any
 phase: any
-themes: love, small_town
+themes: love, work, humor
 vocal: m
 source: library
-bpm: 116
-style: teen-idol pop, glossy synth pads, drum machine, sparkling guitar riff, smooth male vocal, bright and eager, late 1980s
+bpm: 90
+style: steamy 1989 new jack slow groove, minor key, heavy swung drum machine, rubbery synth bass, breathy sampled hits, low sensual adult male vocal, female whisper
 seed: 96155
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:53
+form: intro verse chorus verse2 solo bridge chorus outro
+# est 3:12
 
 [section intro]
 bars: 4
 [section verse]
-bars: 8
-lyrics: Left to twelve and right to nine
-lyrics: Back to thirty-four
-lyrics: Your picture's taped inside the door
-lyrics: I check it, then once more
+bars: 16
+lyrics: My brother's getting married on the twenty-first of May
+lyrics: I needed one good suit and I'd been putting off the day
+lyrics: I went in on my lunch hour to a shop on Market Street
+lyrics: She flipped the sign and said, "Get up there on your feet"
+lyrics: A yellow tape around her neck, a pencil in her bun
+lyrics: Three pins between her lips and I had nowhere left to run
+lyrics: She said, "I start up at the top, I like to take my time
+lyrics: Then I work on down until I'm sure of every line"
 [section chorus]
 bars: 8
-lyrics: I know your locker combination
-lyrics: But I don't know what to say
-lyrics: I know your locker combination
-lyrics: Maybe I'll walk your way
-[section verse2 < verse]
-lyrics: Bell rings fast, the halls are loud
-lyrics: Sneakers squeak and fly
-lyrics: You smile at me across the crowd
-lyrics: And I forget to say hi
+lyrics: "Hold still," she said, "hold still
+lyrics: I can take all afternoon, and I believe I will
+lyrics: Lift your arm and raise your chin and don't you move until
+lyrics: I'm finished. Hold still."
+[section verse2]
+bars: 16
+lyrics: She went wrist to shoulder and from shoulder down to chest
+lyrics: She wrote my collar on her hand and memorized the rest
+lyrics: She knelt to do the inseam and I studied on the fan
+lyrics: I figured up my taxes like a reasonable man
+lyrics: She said, "You're running warm," and then she measured twice
+lyrics: I said the shop was stuffy, she said, "Isn't it? It's nice."
 [section solo]
-bars: 36
+bars: 8
+[section bridge]
+bars: 8
+lyrics: On Monday I was back there with a button in my hand
+lyrics: I'd cut it off on purpose, and I think you understand
+lyrics: She saw how I had cut the thread, she looked me up and down
+lyrics: She didn't say a word, she just turned the sign around
 [section outro]
 bars: 4

@@ -1,48 +1,58 @@
-# last bus out of your town: batch AD love ballads
+# i still count four: 2026-12-25 rewrite
 id: s1053_last_bus_out_of_your_town
-title: Last Bus Out of Your Town
+title: I Still Count Four
 artist: a217_cole_prentiss
 year: 1988
 genre: pop80s
-mood: melancholy, hopeful
+mood: melancholy, tender
 energy: 2
 tod: night
-weather: cold
-season: fall
+weather: any
+season: any
 phase: any
-themes: love, road
+themes: loss, memory, friends
 vocal: m
-bpm: 74
-style: mid-1980s moody synth ballad, atmospheric synth pads, drum machine, huge gated reverb drums enter late, emotional male vocal, late 1980s
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:02
 source: library
+bpm: 68
+style: vast 1988 power ballad, minor key, mournful synth pads, lone piano, slow huge gated drums, drumstick count in, raw aching adult male vocal, grand final chorus
 seed: 42014
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 3:03
 
 [section intro]
 bars: 4
 [section verse]
 bars: 8
-lyrics: The station's empty, the lights are low
-lyrics: There's one more bus to go
-lyrics: I've got a ticket in my hand
-lyrics: And a heart that's moving slow
+lyrics: Eight years of roadhouses, eight years of vans
+lyrics: You out in front with the mike in your hands
+lyrics: Me at the back on a three-legged stool
+lyrics: Watching your neck, that was always the rule
+lyrics: You never could find your way in on your own
+lyrics: You'd sway there and grin till I gave you the sign
+lyrics: I clicked it off soft so it couldn't be known
+lyrics: And you'd come in like the idea was mine
 [section chorus]
 bars: 8
-lyrics: It's the last bus out of your town
-lyrics: And I don't want to go
-lyrics: It's the last bus out of your town
-lyrics: Say the word and I will stay
-[section verse2 < verse]
-lyrics: The driver's checking on his watch
-lyrics: The engine's running slow
-lyrics: You're standing at the other end
-lyrics: With one hand raised, soft and low
-[section bridge]
+lyrics: And I still count four
+lyrics: One, two, three, four
+lyrics: I leave you a bar like I did before
+lyrics: I know you're not coming through any door
+lyrics: God help me, I still count four
+[section verse2]
 bars: 8
-lyrics: I watch you through the window glass
-lyrics: Is that a tear I see
-lyrics: If I step off, it's for good
-lyrics: Tell me, is it you and me
+lyrics: They buried you Monday, Del, in your yellow coat
+lyrics: I drummed on my knee through whatever they read
+lyrics: The band got a new one who hits every note
+lyrics: He's twenty-eight, sober, and sharp as they said
+lyrics: He comes in on time and he doesn't need me
+lyrics: He's never been late and he's never got lost
+lyrics: I play for him clean, just as clean as can be
+lyrics: And I'd pay him to miss one, whatever it cost
+[section bridge]
+bars: 4
+lyrics: Tonight in the back with the chairs on the floor
+lyrics: I counted it off to a man with a mop
+lyrics: I counted, I waited, I counted some more
+lyrics: He leaned on the handle and asked me to stop
 [section outro]
 bars: 4

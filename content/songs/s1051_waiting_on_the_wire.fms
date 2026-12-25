@@ -1,48 +1,60 @@
-# waiting on the wire: batch AD love ballads
+# he never brings it up: 2026-12-25 rewrite
 id: s1051_waiting_on_the_wire
-title: Waiting on the Wire
+title: He Never Brings It Up
 artist: a217_cole_prentiss
 year: 1986
 genre: pop80s
-mood: tense, tender
+mood: melancholy, tender
 energy: 2
-tod: night
+tod: any
 weather: any
 season: any
 phase: any
-themes: love, loss
+themes: friends, work, loss
 vocal: m
-bpm: 76
-style: mid-1980s moody synth ballad, atmospheric synth pads, drum machine, huge gated reverb drums enter late, emotional male vocal, 1986, urgent but slow
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:57
 source: library
+bpm: 80
+style: brooding 1986 power ballad, minor key, low synth drone, lonely electric piano, huge gated drums, crying guitar, weathered emotional adult male vocal
 seed: 42012
+form: intro verse chorus verse2 solo bridge chorus outro
+# est 2:48
 
 [section intro]
 bars: 4
 [section verse]
 bars: 8
-lyrics: The phone is sitting on the floor
-lyrics: The cord is stretched so tight
-lyrics: I've dialed your number twice tonight
-lyrics: And hung up in the light
+lyrics: The winter the foundry cut half of the line
+lyrics: Gil wrote me a check on the hood of his truck
+lyrics: Three thousand dollars. He said, "Take your time."
+lyrics: He folded it over and wished me good luck
+lyrics: That's two years ago on the second of March
+lyrics: I've been working since June and I'm doing all right
+lyrics: And I bought an old boat, and he helped with the parts
+lyrics: And I've sat at his table most Saturday nights
 [section chorus]
 bars: 8
-lyrics: I'm waiting on the wire
-lyrics: Waiting for your call
-lyrics: I'm waiting on the wire
-lyrics: My heart against the wall
-[section verse2 < verse]
-lyrics: The clock above the stove ticks on
-lyrics: The coffee's gone to ice
-lyrics: I'd say the words if you were here
-lyrics: But I can't say them twice
+lyrics: And he never brings it up
+lyrics: He just asks about my mother and he fills my cup
+lyrics: I wish that he would holler, throw me in the dirt
+lyrics: But he's so damn kind, and the kindness hurts
+lyrics: He never brings it up
+[section verse2]
+bars: 8
+lyrics: There's a blue plastic tarp where his shingles should be
+lyrics: His wife's taken nights at a counter downtown
+lyrics: He still gets the tab when he's eating with me
+lyrics: And I sit there and let him, and look at the ground
+lyrics: I drove there on Sunday with half in my coat
+lyrics: I practiced a speech at the glass of the door
+lyrics: He asked, "Are you hungry?" and passed me the roast
+lyrics: And I ate it, and I couldn't talk any more
+[section solo]
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Ring, ring, ring me back
-lyrics: Say that it's not too late
-lyrics: I'll pick it up on the first ring
-lyrics: I won't ask you where you've been
+lyrics: I've crossed the street when I saw him ahead
+lyrics: I've let him keep knocking and sat where I sit
+lyrics: I've told him I'm busy, I've told him I'm dead
+lyrics: I'm losing the one friend I've got over it
 [section outro]
 bars: 4

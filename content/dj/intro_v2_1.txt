@@ -462,8 +462,9 @@ Clock-Out Dance. The clock's off. Move.
 
 @intro_s0089_02
 #: category=intro for_song=s0089_locker_number_seven
-Second period, books against your chest, and a speech you practiced at the bathroom mirror.
-Chip Valentine, Locker Number Seven.
+His wife cooks a lovely dinner on a Wednesday.
+That should've been his first clue.
+Chip Valentine, eighty-seven, How Was Tuesday.
 
 @intro_s0090_02
 #: category=intro for_song=s0090_midnight_platform tod=night
@@ -1277,8 +1278,9 @@ The Ledger in the Barn.
 
 @intro_s0248_02
 #: category=intro for_song=s0248_grounded_till_graduation
-Home at half past one with a lecture waiting and Dad trying not to laugh. Chip Valentine, eighty-eight.
-Grounded Till Graduation.
+Chip Valentine, eighty-eight, Every Red Light.
+I was fine until the sock.
+I'm still not discussing the sock.
 
 @intro_s0249_02
 #: category=intro for_song=s0249_big_sister_rules
@@ -1506,8 +1508,9 @@ Half the Records.
 
 @intro_s0293_02
 #: category=intro for_song=s0293_skating_rink_slow_song
-Couples only, says the DJ, and I'm by the wall in rented skates. Chip Valentine, eighty-seven.
-Skating Rink Slow Song.
+It's two in the morning and he's on her lawn.
+Chip Valentine, eighty-seven.
+Let the Sprinklers Run.
 
 @intro_s0294_02
 #: category=intro for_song=s0294_i_asked_first

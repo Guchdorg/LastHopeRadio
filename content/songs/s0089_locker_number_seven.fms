@@ -1,54 +1,59 @@
-# locker number seven: batch C song
+# how was tuesday: 2026-12-25 rewrite
 id: s0089_locker_number_seven
-title: Locker Number Seven
+title: How Was Tuesday
 artist: a068_chip_valentine
 year: 1987
 genre: pop80s
-mood: upbeat, hopeful
-energy: 4
-tod: day
+mood: tense, wry
+energy: 3
+tod: evening
 weather: any
 season: any
 phase: any
-themes: love, small_town
+themes: love, home, work
 vocal: m
 source: library
-bpm: 132
-style: teen pop, shiny synthesizers, bouncy drum machine, sugary male vocal, big sing-along hooks, handclaps, 1987 sound
+bpm: 100
+style: smoky 1987 blue-eyed soul, minor key, deep slinking bass, tight drum machine, warm electric piano, saxophone, sweating adult male vocal, tense and groovy
 seed: 8901
-form: intro verse pre chorus verse2 pre chorus solo bridge chorus chorus outro
-# est 2:54
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:21
 
 [section intro]
 bars: 8
 [section verse]
-bars: 8
-lyrics: Second period, I see you there
-lyrics: with your books against your chest
-lyrics: you smiled at me in the hall today
-lyrics: and I forgot the rest
-[section pre]
-bars: 4
-lyrics: Lost my words in the crowd
+bars: 16
+lyrics: You made the pork chops, you lit the good light
+lyrics: You never cook like this on a Wednesday night
+lyrics: You poured my glass and you pulled out my chair
+lyrics: You asked about inventory, was Howard there
+lyrics: I said we counted till a quarter to one
+lyrics: Forty transmissions, I thought we'd never be done
+lyrics: You said, "Poor baby," as you salted your plate
+lyrics: You said, "That Howard sure works awful late"
 [section chorus]
 bars: 8
-lyrics: Locker number seven, that's where I'll be
-lyrics: locker number seven, come stand next to me
-lyrics: I'll put a note in your math book
-lyrics: if you'll look at me and say hi
+lyrics: So how was Tuesday, how was Tuesday night
+lyrics: Did you get your numbers, did they come out right
+lyrics: You're smiling so sweetly and you're holding that knife
+lyrics: "Honey, how was Tuesday?" said my wife
 [section verse2]
-bars: 8
-lyrics: I practiced what to say all week
-lyrics: in front of the bathroom glass
-lyrics: I'll say hey, can I walk with you
-lyrics: if I don't trip on the grass
-[section solo]
 bars: 16
+lyrics: Then you said, "Funny, I was out your way
+lyrics: I brought you a sandwich, you'd had such a day
+lyrics: The lot was all dark and the gate had a chain
+lyrics: And the only thing moving, a moth on a pane"
+lyrics: I said that the power blew out on the main
+lyrics: We hauled it to Howard's, I sweated to explain
+lyrics: You let me go on till I ran out of track
+lyrics: Then you said, "Howard's in Denver. His wife called back."
+[section solo]
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Bell rings out and everyone runs
-lyrics: but I stand frozen still
-lyrics: if you don't look I won't ever know
-lyrics: and I guess I never will
+lyrics: You're not even crying, that's what scares me so
+lyrics: You've had the whole day to arrange what you know
+lyrics: So calm and so pretty, just cutting your meat
+lyrics: And is that my suitcase down there by your feet
 [section outro]
-bars: 8
+bars: 4

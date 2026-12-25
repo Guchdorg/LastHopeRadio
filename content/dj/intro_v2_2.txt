@@ -247,9 +247,9 @@ Kimi Laurent, nineteen ninety, I Like It Up Here.
 
 @intro_s0384_02
 #: category=intro for_song=s0384_wildflower_highway
-Roll the windows down. Ditches full of daisies.
-Chip Valentine, nineteen eighty-eight, Wildflower Highway.
-Someone's bedroom wall just got a little warmer.
+Chip Valentine, nineteen eighty-eight, I Sold the Red Car.
+He was on a lot of bedroom walls in my school.
+Not mine. Mine had a map of the solar system.
 
 @intro_s0385_02
 #: category=intro for_song=s0385_ice_on_the_windshield
@@ -511,9 +511,9 @@ Screen door and a long summer. Kick your shoes off.
 
 @intro_s0428_02
 #: category=intro for_song=s0428_two_quarters_and_a_slice
-She turns around with a smile that cracks the neon light.
-Chip Valentine, Two Quarters and a Slice, nineteen eighty-eight.
-Not on my wall, remember. I'm just saying it's catchy.
+Chip Valentine, They Had Lunch, nineteen eighty-eight.
+Not on my wall, remember.
+I'm just saying he had it coming.
 
 @intro_s0429_02
 #: category=intro for_song=s0429_talent_show_tonight
@@ -1052,9 +1052,9 @@ Granddad's cigarette never gets lit. I like that detail.
 
 @intro_s0518_02
 #: category=intro for_song=s0518_stay_up_past_midnight
-Mom says nine o'clock, but there are a million fireflies and a big old sky.
-Chip Valentine, nineteen eighty-seven, Stay Up Past Midnight.
-Ghost stories with a flashlight. I remember.
+Chip Valentine, nineteen eighty-seven, Those Are My Lies.
+This is why I don't lie.
+That, and I'm terrible at it.
 
 @intro_s0519_02
 #: category=intro for_song=s0519_glass_towers_after_dark

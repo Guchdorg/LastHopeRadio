@@ -1,50 +1,58 @@
-# seventeen, thirty-two, eleven: est 2:57
+# once more around the block: 2026-12-25 rewrite
 id: s1123_seventeen_thirty_two_eleven
-title: Seventeen, Thirty-Two, Eleven
+title: Once More Around the Block
 artist: a180_kyle_brandon
 year: 1989
 genre: pop80s
-mood: hopeful, upbeat
+mood: hopeful, tender
 energy: 3
-tod: morning
-weather: clear
-season: fall
+tod: night
+weather: any
+season: any
 phase: any
-themes: love, memory
+themes: love, night, friends
 vocal: m
 source: library
-bpm: 108
-style: teen-idol pop, glossy synth pads, drum machine, sparkling guitar riff, smooth male vocal, late 1980s teen-idol pop, glossy synth pads, drum machine, sparkling guitar riff, smooth male vocal, bright and bouncy
+bpm: 106
+style: warm 1989 new jack swing pop, swung drum machine, bouncing synth bass, glowing keyboard chords, smooth flirtatious adult male vocal, stacked harmonies, late night drive
 seed: 69103
-form: intro verse chorus verse2 chorus bridge solo chorus outro
-# est 2:57
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
+# est 3:19
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Seventeen, thirty-two, eleven turns
-lyrics: You spin the dial and my heart burns
-lyrics: You smile at me in the hallway rush
-lyrics: And I forget my own name in the crush
+[section verse]
+bars: 16
+lyrics: Well, there's your building, there's your stoop
+lyrics: I ought to pull up to the curb
+lyrics: You've had your key out since the loop
+lyrics: And you haven't said a word
+lyrics: We've been friends since I sold cars
+lyrics: You've cried on me through two or three
+lyrics: I've heard about your men in bars
+lyrics: Tonight you danced like that with me
 [section chorus]
 bars: 8
-lyrics: Combination, tell me yours
-lyrics: Open up the door to something more
-lyrics: Combination, one two three
-lyrics: Maybe you could open up to me
-[section verse2 < verse]
-lyrics: I wrote a note and I folded it small
-lyrics: Slipped it in the slot, down the hall
-lyrics: It said hey, and it said what's your name
-lyrics: It was the bravest thing I ever came
+lyrics: So once more around the block
+lyrics: Don't say pull over, don't say stop
+lyrics: If I park it, one of us has to say
+lyrics: If it's goodnight or if I stay
+lyrics: So once more around the block
+[section verse2]
+bars: 16
+lyrics: Same blue mailbox, same bare tree
+lyrics: Same old man with the same old pup
+lyrics: He keeps peering in at me
+lyrics: Like he's wondering what's up
+lyrics: Ninth time by, he tips his cap
+lyrics: I think he's onto what it's about
+lyrics: Your shoes are off and in your lap
+lyrics: You don't look like you're getting out
 [section bridge]
 bars: 8
-lyrics: Bell's gonna ring, I've got to go
-lyrics: But tomorrow I'll be here, and so
-lyrics: If the number's wrong, I'll try again
-lyrics: Seventeen, thirty-two, and then
-[section solo]
-bars: 24
+lyrics: The needle's lying down on E
+lyrics: We're rolling on a prayer and fumes
+lyrics: And what a shame, it looks to me
+lyrics: We'd have to walk up to your rooms
 [section outro]
-bars: 4
+bars: 8

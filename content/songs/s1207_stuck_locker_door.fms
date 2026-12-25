@@ -1,50 +1,59 @@
-# stuck locker door: batch B03
+# call in late: 2026-12-25 rewrite
 id: s1207_stuck_locker_door
-title: Stuck Locker Door
+title: Call In Late
 artist: a180_kyle_brandon
 year: 1989
 genre: pop80s
 mood: upbeat, wry
-energy: 3
+energy: 4
 tod: morning
 weather: any
-season: fall
+season: any
 phase: any
-themes: love, humor, small_town
+themes: love, work, humor
 vocal: m
-bpm: 108
-style: late 80s teen-idol pop, glossy synth pads, drum machine, sparkling guitar riff, smooth male vocal, bright and bouncy
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:57
 source: library
+bpm: 104
+style: bouncing 1989 new jack swing, crisp swung drum machine, popping synth bass, house style piano chords, smooth teasing adult male vocal, group shouts
 seed: 38105
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 3:13
 
 [section intro]
-bars: 4
-[section verse]
 bars: 8
-lyrics: Thirty-six, twelve, eight, I know it by heart
-lyrics: Thirty-six, twelve, eight, but the door won't budge
-lyrics: She's two lockers down with a notebook full of stars
-lyrics: I'm just a boy with a stuck-up grudge
+[section verse]
+bars: 16
+lyrics: It's six-fifteen, the clock goes off
+lyrics: You slap it like it owes you cash
+lyrics: You've got a desk, you've got a boss
+lyrics: You've got to make the downtown dash
+lyrics: You're hunting for your other shoe
+lyrics: I know exactly where it went
+lyrics: I kicked it clean back out of view
+lyrics: And that's a second nicely spent
 [section chorus]
 bars: 8
-lyrics: Stuck locker door, open up my heart
-lyrics: Stuck locker door, give me a start
-lyrics: Turn it left, turn it right, hit it just right
-lyrics: Stuck locker door, say hi tonight
-[section verse2 < verse]
-lyrics: Pep rally banner is hanging crooked
-lyrics: Band's tuning up for the game
-lyrics: I wrote her a note in my best handwriting
-lyrics: Dropped it, forgot my own name
+lyrics: Call in late, call in late
+lyrics: Say a truck of chickens overturned across the interstate
+lyrics: Say the feathers are still flying, and he'll have to wait
+lyrics: Come on back here, baby, call in late
+[section verse2]
+bars: 16
+lyrics: You're buttoned up and halfway gone
+lyrics: You say they're counting, and they are
+lyrics: You've got your lipstick halfway on
+lyrics: You're asking where you left the car
+lyrics: You've buried Grandma twice since spring
+lyrics: You've had the flu, you've had the gout
+lyrics: Your radiator, everything
+lyrics: Has sprung a leak or given out
 [section solo]
-bars: 24
+bars: 8
 [section bridge]
 bars: 8
-lyrics: And the bell rings loud in the empty hall
-lyrics: And she smiles, and I forget it all
-lyrics: Thirty-six, twelve, eight, and maybe she knows
-lyrics: The numbers on my face say so
+lyrics: I make the eggs, I make them slow
+lyrics: I bring them to you on a tray
+lyrics: You say, "One bite and then I go"
+lyrics: It's Wednesday noon. You took the day.
 [section outro]
 bars: 4

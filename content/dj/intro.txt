@@ -226,7 +226,7 @@ Neon Carousel, Rollerskate Radio.
 #: category=intro for_song=s0089_locker_number_seven
 Chip Valentine was on every bedroom wall in my school.
 Not mine. Okay, maybe mine.
-Locker Number Seven.
+How Was Tuesday.
 
 @intro_s0090_01
 #: category=intro for_song=s0090_midnight_platform
@@ -725,8 +725,9 @@ Harmonies help.
 
 @intro_s0248_01
 #: category=intro for_song=s0248_grounded_till_graduation
-Grounded till graduation. I was grounded for a week once. Felt like a decade.
-Chip Valentine, with Grounded Till Graduation.
+This is Every Red Light, from Chip Valentine.
+A dad drives his boy back on a Sunday.
+Very slowly.
 
 @intro_s0251_01
 #: category=intro for_song=s0251_before_mom_gets_home
@@ -822,9 +823,9 @@ I Asked Her Daddy First, by Amos Tenney.
 
 @intro_s0293_01
 #: category=intro for_song=s0293_skating_rink_slow_song days=3-
-Roller rink, lights down, slow song. Everybody paired up but me.
-Chip Valentine, with Skating Rink Slow Song.
-Last Hope Radio.
+A man on his knees in a wet suit.
+Chip Valentine, Let the Sprinklers Run.
+Last Hope Radio. Bring a towel.
 
 @intro_s0296_01
 #: category=intro for_song=s0296_dress_rehearsal_heart
@@ -1119,8 +1120,9 @@ That's a tough job.
 
 @intro_s0428_01
 #: category=intro for_song=s0428_two_quarters_and_a_slice
-Two quarters and a slice, and a hopeful appetite.
-Chip Valentine, with Two Quarters and a Slice.
+Two women compare notes over salad.
+Chip Valentine, with They Had Lunch.
+It goes badly for one person.
 
 @intro_s0431_01
 #: category=intro for_song=s0431_grocery_store_choreography
@@ -1321,8 +1323,9 @@ Tell Me What You Dreamed, from Dell and Josie Pardue.
 
 @intro_s0518_01
 #: category=intro for_song=s0518_stay_up_past_midnight
-Let's stay up past midnight, where everything's all right.
-Chip Valentine, with Stay Up Past Midnight.
+She comes home late with a very good story.
+He knows it. He wrote it.
+Chip Valentine, Those Are My Lies.
 
 @intro_s0521_01
 #: category=intro for_song=s0521_after_midnight_request_line days=3-

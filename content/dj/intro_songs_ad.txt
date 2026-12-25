@@ -32,27 +32,27 @@ This is one of my karaoke songs, and I do the strings part too.
 
 @intro_s1050_01
 #: category=intro for_song=s1050_neon_over_the_parking_lot
-Cole Prentiss, with Neon Over the Parking Lot.
-This one has synthesizers and a very big drum at the end.
-The drum is the best part. Wait for it.
+Cole Prentiss, Sign by the X.
+A man takes a very long time with a pen.
+Big drum at the end. He needs it.
 
 @intro_s1051_01
 #: category=intro for_song=s1051_waiting_on_the_wire
-Waiting on the Wire is Cole Prentiss.
-It's about a phone cord and a lot of nerve.
-I've been that man by a phone.
+Cole Prentiss owes a friend some money.
+The friend is being very nice about it.
+He Never Brings It Up.
 
 @intro_s1052_01
 #: category=intro for_song=s1052_glass_between_us
-Cole Prentiss, Glass Between Us.
-She's on the bus, and now he wants to talk.
-Men. I include myself.
+Cole Prentiss is listening to the neighbors.
+He's rooting for the argument.
+Go On and Fight.
 
 @intro_s1053_01
 #: category=intro for_song=s1053_last_bus_out_of_your_town
-Cole Prentiss is next, with Last Bus Out of Your Town.
-He used to be a drummer, and you can hear it.
-He hits those drums like he's leaving the station.
+Cole Prentiss started out as a drummer.
+This one's for his singer.
+I Still Count Four.
 
 @intro_s1054_01
 #: category=intro for_song=s1054_midnight_won_t_wait
