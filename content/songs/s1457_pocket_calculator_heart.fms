@@ -1,57 +1,56 @@
-# since when do you jog: 2026-12-25 rewrite
+# go on and wonder: 2026-12 mainstream rewrite, batch 5
 id: s1457_pocket_calculator_heart
-title: Since When Do You Jog
+title: Go On And Wonder
 artist: a002_june_halloway
 year: 1984
 genre: pop80s
-mood: wry, defiant
-energy: 5
+mood: upbeat, defiant
+energy: 4
 tod: morning, day
 weather: any
 season: any
 phase: any
-themes: love, humor, home
+themes: freedom, humor
 vocal: f
 source: library
-bpm: 126
-style: brash 1984 synth-pop, punchy drum machine, octave synth bass, sharp keyboard stabs, handclaps, clear knowing adult female vocal, teasing spoken asides, chanted hook
+bpm: 118
+key: D major
+style: Mid 1980s sleek synth-pop hit single built on shimmering keyboards over a soft, driving pulse. A crisp drum machine in a bouncing, danceable groove, with clean, clipped rhythm guitar, sweeping strings, bright horn stabs and a bold lead-synth hook. A clear, knowing woman sings with quiet, confiding ease. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 10191
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:48
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Twelve years of Sundays in a leather chair
-lyrics: Now you're up at dawn and you're combing your hair
-lyrics: Shoes with a stripe and a band on your head
-lyrics: You used to need a crane just to get out of bed
-lyrics: You bought a tight shirt and you're holding your breath
-lyrics: You're eating plain yogurt like it's life or death
+bars: 8
+lyrics: They want to know who bought the dress
+lyrics: They want to know who drove me home
+lyrics: They've got a theory, more or less
+lyrics: They work it on the telephone
+
 [section chorus]
-bars: 8
-lyrics: Since when do you jog
-lyrics: Since when, since when
-lyrics: Since when do you jog
-lyrics: And come home fresher than you went
-lyrics: You're not that healthy, you're not that keen
-lyrics: Nobody runs five miles and comes home clean
+bars: 12
+lyrics: Go on and wonder
+lyrics: Wonder all you please
+lyrics: Who's got my number
+lyrics: Who's got my keys
+lyrics: Go on and wonder
+lyrics: (wonder, wonder)
+
 [section verse2]
-bars: 16
-lyrics: There's a redhead on Willow who walks a big dog
-lyrics: Out every morning at the hour that you jog
-lyrics: I'm not a detective, I type for a vet
-lyrics: But I've washed all your socks, and they've never been wet
-lyrics: You stretch on the lawn where the whole street can see
-lyrics: Then you limp round the corner as slow as can be
-[section solo]
 bars: 8
+lyrics: I'll wear my red on Saturday
+lyrics: I'll leave as early as I like
+lyrics: I'll give them something new to say
+lyrics: I'll blow a kiss and say goodnight
+
 [section bridge]
 bars: 8
-lyrics: So I've taken up French with a man named Luc
-lyrics: Mondays and Fridays, we don't use a book
-lyrics: You ask what I've learned, and you're looking quite pale
-lyrics: I say, "Oui, oui, oui," while I'm painting my nails
+lyrics: Maybe he's a sailor
+lyrics: Maybe he's a king
+lyrics: Maybe I've got no one
+lyrics: And I love the thing
+
 [section outro]
 bars: 8

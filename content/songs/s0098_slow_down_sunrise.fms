@@ -1,55 +1,52 @@
-# leave the light on: 2026-12-25 rewrite, model song
+# teach me to be still: 2026-12 mainstream rewrite, batch 5
 id: s0098_slow_down_sunrise
-title: Leave the Light On
+title: Teach Me To Be Still
 artist: a067_dana_mercer
 year: 1990
 genre: pop80s
-mood: tense, defiant
-energy: 4
+mood: melancholy, tender
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, hope
 vocal: f
 source: library
-bpm: 106
-style: sensual 1990 dance pop, new jack swing drum machine, deep rolling synth bass, warm electric piano, breathy confident adult female vocal, stacked harmonies, late night club groove, minor key
+bpm: 88
+key: G major
+style: Early 1990s dance-pop hit single built on glossy synthesizers and a popping slap synth bass. Big, punchy drums in a bouncing, danceable groove, with a bright overdriven guitar line, strummed acoustic guitar, sweeping strings and warm electric piano. A confident, full-voiced woman sings with a knowing smile in her phrasing. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 9801
-form: intro verse pre-chorus chorus verse2 chorus bridge chorus outro
-# est 3:28
+form: intro verse chorus verse2 chorus solo chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
 bars: 8
-lyrics: You reach for the switch like you always do
-lyrics: Like the dark's gonna hide what I came here to do
-lyrics: I'm thirty-one, I know what I've got
-lyrics: Some of it's gravity, some of it's not
-[section pre-chorus]
-bars: 4
-lyrics: So put down your hand, turn around slow
-lyrics: There's something I want you to know
+lyrics: I've been running all my life
+lyrics: Out the door before the light
+lyrics: Never let a morning stay
+lyrics: Shoes in hand, I slipped away
+
 [section chorus]
-bars: 16
-lyrics: Leave the light on, I want to see your face
-lyrics: When I find that spot, when I set the pace
-lyrics: Leave the light on, I've got nothing to hide
-lyrics: I want you to look when you're on my side
-lyrics: Leave the light on, baby, take your time
-lyrics: Take a good look, all of this is mine
+bars: 8
+lyrics: Teach me to be still
+lyrics: I don't know how
+lyrics: Teach me to be still
+lyrics: Beside you now
+lyrics: I think I will
+lyrics: If you teach me to be still
+
 [section verse2]
 bars: 8
-lyrics: My last man loved me with his eyes shut tight
-lyrics: Six long years and he never got it right
-lyrics: He couldn't have told you the scar on my knee
-lyrics: He was somewhere else and he was calling it me
-[section bridge]
+lyrics: You hum off key and butter two
+lyrics: Nothing that I need to do
+lyrics: My feet keep looking for the floor
+lyrics: I don't want them to anymore
+
+[section solo]
 bars: 8
-lyrics: Now you've gone quiet, now you've gone shy
-lyrics: A big strong man who can't meet my eye
-lyrics: Here's a little secret, I was scared to death
-lyrics: Look at me, baby, and catch your breath
+
 [section outro]
 bars: 8

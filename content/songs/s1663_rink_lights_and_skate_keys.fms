@@ -1,58 +1,58 @@
-# it zips in back: 2026-12-25 rewrite
+# stripes on checks: 2026-12 mainstream rewrite, batch 5
 id: s1663_rink_lights_and_skate_keys
-title: It Zips in Back
+title: Stripes On Checks
 artist: a179_chrome_parade
 year: 1987
 genre: pop80s
-mood: upbeat, wry
-energy: 5
+mood: upbeat, defiant
+energy: 4
 tod: evening, night
 weather: any
 season: any
 phase: any
-themes: night, love, humor
+themes: freedom, humor
 vocal: group
 source: library
-bpm: 124
-style: sassy 1987 dance pop, bouncing slap synth bass, electronic handclaps and drums, shiny synth stabs, sultry female lead, shouting group chant chorus, major key
+bpm: 125
+key: F major
+style: Late 1980s funky dance-pop hit single built on slap bass and shiny, brassy synth stabs. Steady, uncluttered drums in a straight, driving beat, with clean, clipped rhythm guitar, sweeping strings, bright horn stabs and sharp, robotic synth stabs. A tight mixed group chants and sings in unison. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 72113
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:34
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
 bars: 8
-lyrics: I got myself in with a hanger and wire
-lyrics: It took me an hour and I started to perspire
-lyrics: Black leather, tight, and it isn't a trick
-lyrics: I live by myself and that zipper will stick
-lyrics: So somebody here has to see me back home
-lyrics: I can't sleep in this and I can't peel alone
-lyrics: I'm checking the lineup, the suits and the slacks
-lyrics: Which one of you's careful, and which one just yaks?
+lyrics: The doorman winced
+lyrics: He shut one eye
+lyrics: My ex turned green
+lyrics: To match my tie
+
 [section chorus]
 bars: 8
-lyrics: It zips in back, it zips in back
-lyrics: Snag it once and you don't come back
-lyrics: Who's got the nerve?
-lyrics: Who's coming with me?
-lyrics: It zips in back
+lyrics: Stripes on checks
+lyrics: Checks on dots
+lyrics: If it hurts
+lyrics: Wear a lot
+lyrics: Stripes on checks
+
 [section verse2]
 bars: 8
-lyrics: Not you with the rings, you'd be snagging the thread
-lyrics: Not you who keeps talking about money instead
-lyrics: But there by the speaker, so shy and so tall
-lyrics: He fixes old clocks and he won't rush at all
-lyrics: He's careful with small things, he's patient, he's clean
-lyrics: He blushes like no one I've ever seen
+lyrics: Miss Good Taste
+lyrics: In beige and pearls
+lyrics: Hold your drink
+lyrics: Here comes my world
+
 [section solo]
-bars: 16
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: He got it down slowly, he hung up the dress
-lyrics: He cooked me some eggs and he cleaned up the mess
-lyrics: Now I own nothing that buttons in front
-lyrics: I bought three more zippers, I know what I want
+lyrics: Lime on scarlet
+lyrics: (call a doctor)
+lyrics: Pink on orange
+lyrics: (call her twice)
+
 [section outro]
 bars: 8

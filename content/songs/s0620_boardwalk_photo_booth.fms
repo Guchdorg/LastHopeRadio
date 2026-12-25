@@ -1,63 +1,58 @@
-# slower than that: 2026-12-25 rewrite
+# you get me going: 2026-12 mainstream rewrite, batch 5
 id: s0620_boardwalk_photo_booth
-title: Slower Than That
+title: You Get Me Going
 artist: a067_dana_mercer
 year: 1988
 genre: pop80s
-mood: tense, defiant
+mood: upbeat, tender
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, freedom, love
+themes: love, humor
 vocal: f
 source: library
-bpm: 108
-style: heavy 1988 Miami club groove, minor key, fat slap bass, congas, booming drum machine, sparse synth stabs, low commanding breathy adult female vocal, chanted hook
+bpm: 117
+key: A major
+style: Late 1980s dance-pop hit single built on glossy synthesizers and a popping slap synth bass. Big, punchy drums in a straight, driving beat, with bright horn stabs, a saxophone answering the voice and warm electric piano. A confident, full-voiced woman sings with a knowing smile in her phrasing. The delivery is dry and direct, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 54745
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:58
+form: intro chorus verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
-[section verse]
-bars: 16
-lyrics: You dance like you're late
-lyrics: Like you've got a train
-lyrics: All elbows and hurry
-lyrics: All sugar, no cane
-lyrics: Put your hand on my hip
-lyrics: Let it ride, let it rest
-lyrics: I'll tell you when
-lyrics: I know the tempo best
+
 [section chorus]
 bars: 8
-lyrics: Slower, slower
-lyrics: Slower than that
-lyrics: Slower, slower
-lyrics: Slick down your back
-lyrics: I've got all night and I know where it's at
-lyrics: Slower, baby, slower than that
+lyrics: You get me going
+lyrics: From zero to shameless
+lyrics: You get me going
+lyrics: My knees are famous
+lyrics: Oh, you get me going
+
+[section verse]
+bars: 8
+lyrics: I came in a lady
+lyrics: I sat like a queen
+lyrics: You loosened your tie
+lyrics: And I spilled my drink
+
 [section verse2]
-bars: 16
-lyrics: Now you're learning, honey
-lyrics: Now your collar's wet
-lyrics: You think that's heat
-lyrics: You haven't felt it yet
-lyrics: Your knee against my knee
-lyrics: And your breath by my ear
-lyrics: Don't you dare speed up
-lyrics: Just because we're here
+bars: 8
+lyrics: You drop to the floor
+lyrics: You come up slow
+lyrics: You wink at my earring
+lyrics: And off it goes
+
+[section solo]
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: Bass, come down
-lyrics: Drummer, take your time
-lyrics: His back to the wall
-lyrics: And his hips to mine
-lyrics: I say when it's over
-lyrics: I say when it's on
-lyrics: You'll be holding the railing
-lyrics: In the Florida dawn
+lyrics: One shoe (gone)
+lyrics: Two shoes (gone)
+lyrics: My good manners
+lyrics: Long, long gone
+
 [section outro]
 bars: 8

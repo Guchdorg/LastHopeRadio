@@ -1,60 +1,57 @@
-# say i look good: 2026-12-25 rewrite
+# gold heels: 2026-12 mainstream rewrite, batch 5
 id: s1122_roller_rink_rendezvous
-title: Say I Look Good
+title: Gold Heels
 artist: a179_chrome_parade
 year: 1986
 genre: pop80s
-mood: defiant, tense
-energy: 5
+mood: upbeat, tense
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, love, freedom
+themes: night, freedom
 vocal: group
 source: library
-bpm: 118
-style: hard 1986 club dance, minor key, thumping slap synth bass, big electronic drums, cowbell, synth stabs, brazen female lead, chanting group hook
+bpm: 124
+key: C minor
+style: Mid 1980s funky dance-pop hit single built on slap bass and shiny, brassy synth stabs. Big, punchy drums in a slinky, heavily syncopated groove, with busy hand percussion, strummed acoustic guitar, bright horn stabs and piano chords. A tight mixed group chants and sings in unison. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82672
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:42
+form: intro chorus verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
-[section verse]
-bars: 8
-lyrics: Friday at ten and I'm poured in blue
-lyrics: Sprayed and painted, good as new
-lyrics: I don't need a drink, I don't need a chair
-lyrics: I need your eyes, and I need them there
-lyrics: Watch the hem when I turn around
-lyrics: Lose your place when the beat comes down
-lyrics: You've been talking to your friends all night
-lyrics: Shut your mouth, boy, and look at me right
+
 [section chorus]
 bars: 8
-lyrics: Say I look good
-lyrics: Say it, say it
-lyrics: Say I look good
-lyrics: Louder than the record can play it
-lyrics: Say I look good
+lyrics: Gold heels, gold heels
+lyrics: Kicking up the club
+lyrics: Gold heels, gold heels
+lyrics: Watch the men look up
+
+[section verse]
+bars: 8
+lyrics: Past the rope at midnight
+lyrics: Champagne on the floor
+lyrics: Honey, if you're married
+lyrics: Stop looking at the door
+
 [section verse2]
 bars: 8
-lyrics: Now you're closer, your collar's wet
-lyrics: You haven't said what I want to yet
-lyrics: There's a blonde by the speakers who's calling your name
-lyrics: You can go to her, honey, it won't be the same
-lyrics: But I spent two hours getting like this
-lyrics: So you'll use your words before you get a kiss
+lyrics: Someone's buying bottles
+lyrics: Someone's lost his tie
+lyrics: I could stop the dancing
+lyrics: I don't even try
+
 [section solo]
-bars: 16
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: Whisper it
-lyrics: (Good)
-lyrics: Spell it out
-lyrics: (So good)
-lyrics: Then he leans in close to my ear
-lyrics: "Nobody's told you in a year"
+lyrics: Click (click)
+lyrics: Spin (spin)
+lyrics: Buy me one
+lyrics: And I might let you in
+
 [section outro]
 bars: 8

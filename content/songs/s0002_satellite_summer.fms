@@ -1,57 +1,54 @@
-# try it again, slower: 2026-12-25 rewrite
+# i called it first: 2026-12 mainstream rewrite, batch 5
 id: s0002_satellite_summer
-title: Try It Again, Slower
+title: I Called It First
 artist: a002_june_halloway
 year: 1986
 genre: pop80s
-mood: tense, wry
-energy: 4
+mood: tender, defiant
+energy: 3
 tod: evening, night
 weather: any
 season: any
 phase: any
-themes: love, humor, home
+themes: love, humor
 vocal: f
 source: library
-bpm: 118
-style: sly 1986 synth-pop, minor key, snapping drum machine, round synth bass, glassy keys, clear knowing adult female vocal, dry asides, big chorus
+bpm: 112
+key: Eb major
+style: Mid 1980s sleek synth-pop hit single built on shimmering keyboards over a soft, driving pulse. Big, punchy drums in a straight, driving beat, with clean, clipped rhythm guitar and a bold lead-synth hook. A clear, knowing woman sings with quiet, confiding ease. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 21
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:59
+form: intro chorus verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
-[section verse]
-bars: 16
-lyrics: You came in whistling, that was your first mistake
-lyrics: You never whistle, not for heaven's sake
-lyrics: You kissed my forehead like a man on the stage
-lyrics: Then praised a supper that I hadn't made in an age
-lyrics: Then out it came, a buyer from Duluth
-lyrics: A flat on the parkway, and you swore it was truth
+
 [section chorus]
+bars: 12
+lyrics: I called it first
+lyrics: I called it, baby
+lyrics: You and me
+lyrics: Pay up, maybe
+lyrics: I called it first
+
+[section verse]
 bars: 8
-lyrics: Try it again, slower
-lyrics: I liked the part about the spare
-lyrics: Try it again, slower
-lyrics: Now do that sad sigh with your hand in your hair
-lyrics: I've heard you practice, I know the score
-lyrics: It sounded better through the bathroom door
+lyrics: You played it cool across the floor
+lyrics: You looked at everything but me
+lyrics: I've seen that kind of look before
+lyrics: I know the way it's gonna be
+
 [section verse2]
-bars: 16
-lyrics: You run the water and you think it's loud
-lyrics: You take a little bow for an empty crowd
-lyrics: "A flat tire, Carol," and you try it sweet
-lyrics: "Carol, a flat tire," with a shuffle of your feet
-lyrics: I should be crying, I should throw a shoe
-lyrics: But I can't leave now, I've got to see act two
-[section solo]
 bars: 8
+lyrics: Go on and tell me I was wrong
+lyrics: Go on and try to walk away
+lyrics: You're blushing and you've lost your song
+lyrics: You'll come around to what I say
+
 [section bridge]
 bars: 8
-lyrics: Here's what I practiced while you practiced that
-lyrics: I packed your suitcase and I kept the cat
-lyrics: I don't need a buyer, I don't need a line
-lyrics: Just one little word, and I nailed it first time
+lyrics: Didn't I say (you said it)
+lyrics: Didn't I know (you knew it)
+lyrics: Didn't I say so
+
 [section outro]
 bars: 8

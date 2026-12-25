@@ -7,9 +7,8 @@ This is Iron Road, by Rust County Line.
 
 @intro_s0002_01
 #: category=intro for_song=s0002_satellite_summer
-June Halloway, Try It Again, Slower.
-A husband rehearses in the shower here.
-I only rehearse the weather. Still counts.
+June Halloway, I Called It First.
+I have never called anything first. I call it about a week later.
 
 @intro_s0003_01
 #: category=intro for_song=s0003_brick_by_brick
@@ -240,9 +239,9 @@ Somebody Go First.
 
 @intro_s0097_01
 #: category=intro for_song=s0097_quarter_in_the_payphone
-June Halloway is getting married on her lunch hour.
-It's called With My Eyes Open, from eighty-nine.
-She read the fine print first. I like her so much.
+This one goes very softly.
+June Halloway, Before You Say It.
+I'll stop talking before I say something.
 
 @intro_s0099_01
 #: category=intro for_song=s0099_carousel_horses_at_closing_time days=3-

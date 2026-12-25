@@ -1,53 +1,60 @@
-# put your wallet away: 2026-12-25 rewrite
+# watch me move on: 2026-12 mainstream rewrite, batch 5
 id: s0088_clock_out_dance
-title: Put Your Wallet Away
+title: Watch Me Move On
 artist: a067_dana_mercer
 year: 1987
 genre: pop80s
 mood: defiant, upbeat
-energy: 5
+energy: 4
 tod: evening, night
 weather: any
 season: any
 phase: any
-themes: freedom, night, humor
+themes: freedom, loss
 vocal: f
 source: library
-bpm: 124
-style: strutting 1987 Miami dance-pop, slap bass, punchy drum machine, timbales, brassy synth hits, confident adult female vocal, shouted hook, sassy
+bpm: 108
+key: B minor
+style: Late 1980s dance-pop hit single built on glossy synthesizers and a popping slap synth bass. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion, clean, clipped rhythm guitar and a bold lead-synth hook. A confident, full-voiced woman sings with a knowing smile in her phrasing. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 8801
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:35
+form: intro verse pre chorus verse2 pre chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Friday I got paid and I got paid well
-lyrics: I closed on a duplex they swore wouldn't sell
-lyrics: So when you slide up with your shirt open wide
-lyrics: With a chain in your chest hair, all teeth and pride
-lyrics: And you snap at the barman for two of the same
-lyrics: Save it, sugar, I didn't ask your name
+bars: 8
+lyrics: You thought I'd sit and waste away
+lyrics: You thought I'd beg you, babe, to stay
+lyrics: I've got new color on my lips
+lyrics: I've got a new swing in my hips
+
+[section pre]
+bars: 4
+lyrics: Look now
+lyrics: Look how
+
 [section chorus]
 bars: 8
-lyrics: Put your wallet away
-lyrics: I can pay for my own gin
-lyrics: If I want you, I'll say so, and you won't have to pay
-lyrics: So dance if you're dancing, put your wallet away
+lyrics: Watch me move on
+lyrics: Watch me move
+lyrics: One look, I'm gone
+lyrics: Smooth as you like
+lyrics: Watch me move on
+
 [section verse2]
-bars: 16
-lyrics: I had a man who bought me every little thing
-lyrics: He bought me my shoes and he bought me a ring
-lyrics: Then he figured that he'd bought my opinions too
-lyrics: And the hours that I kept and the people I knew
-lyrics: I gave back the diamond, I gave back the fur
-lyrics: And I rode home in a taxi I paid for, sir
+bars: 8
+lyrics: It hurt for about a day and a half
+lyrics: I cried until I had to laugh
+lyrics: Now there's a stranger keeping time
+lyrics: He's clumsy, but he's cute, so that's fine
+
 [section bridge]
 bars: 8
-lyrics: Now you look wounded, you don't know what to do
-lyrics: With your money turned down, what's a fellow to do
-lyrics: Well, you've got nice shoulders, you move pretty slow
-lyrics: This round is on me, and we'll see how you go
+lyrics: Left foot, forget you
+lyrics: Right foot, goodbye
+lyrics: Both feet, I let you
+lyrics: Watch me fly
+
 [section outro]
 bars: 8

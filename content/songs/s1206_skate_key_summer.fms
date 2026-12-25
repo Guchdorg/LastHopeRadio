@@ -1,59 +1,50 @@
-# out by fall: 2026-12-25 rewrite
+# second skin: 2026-12 mainstream rewrite, batch 5
 id: s1206_skate_key_summer
-title: Out by Fall
+title: Second Skin
 artist: a179_chrome_parade
 year: 1986
 genre: pop80s
-mood: wry, tense
-energy: 4
+mood: upbeat, tender
+energy: 3
 tod: evening, night
 weather: any
 season: any
 phase: any
-themes: love, night, humor
+themes: love, night
 vocal: group
 source: library
-bpm: 120
-style: icy glamorous 1986 dance pop, minor key, slap synth bass, tight electronic drums, shiny synth stabs, bored cool female lead, group chant chorus
+bpm: 85
+key: A minor
+style: Mid 1980s funky dance-pop hit single built on slap bass and shiny, brassy synth stabs. A crisp drum machine in a straight, driving beat, with clean, clipped rhythm guitar, warm electric piano and soft, atmospheric synth pads. A tight mixed group chants and sings in unison. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 55021
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:40
+form: intro verse chorus verse2 chorus solo chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
 bars: 8
-lyrics: You've got a good jaw and it goes with my coat
-lyrics: I like how that chain lies low on your throat
-lyrics: I'll take you to openings, walk you around
-lyrics: I'll say when to smile and I'll say to sit down
-lyrics: I had a drummer, he lasted till May
-lyrics: I had a sculptor, I gave him away
-lyrics: I had a broker in charcoal gray
-lyrics: He's boxed up for charity, leaving today
+lyrics: Low light on satin
+lyrics: Slow hand on a sleeve
+lyrics: Whatever happens
+lyrics: I don't want to leave
+
 [section chorus]
 bars: 8
-lyrics: You're in for the summer, you look good on my arm
-lyrics: Wear me while you can, don't get attached at all
-lyrics: You're in for the summer
-lyrics: And out by fall
+lyrics: Wear me like a second skin
+lyrics: Close as you have ever been
+lyrics: Let the evening pull us in
+lyrics: Wear me like a second skin
+
 [section verse2]
 bars: 8
-lyrics: Now you keep asking me where I was born
-lyrics: You've left your razor, you've mended what's torn
-lyrics: You show up plain in an old flannel shirt
-lyrics: You look like a person, and that's gonna hurt
-lyrics: You know that I snore and I sleep on my face
-lyrics: You know that my hair comes from more than one place
-lyrics: That wasn't the deal, you were buttons and thread
-lyrics: You were something to wear, not to hold me in bed
+lyrics: Button by button
+lyrics: The world slips away
+lyrics: Say something wicked
+lyrics: Or breathe it my way
+
 [section solo]
-bars: 16
-[section bridge]
 bars: 8
-lyrics: It's the end of October, you're still on my chair
-lyrics: Wearing that flannel and drying your hair
-lyrics: I should take you back, but I lost the receipt
-lyrics: I keep on not doing it, week after week
+
 [section outro]
 bars: 8

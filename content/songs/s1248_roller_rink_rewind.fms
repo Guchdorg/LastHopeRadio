@@ -1,57 +1,55 @@
-# she wore it better: 2026-12-25 rewrite
+# collar up: 2026-12 mainstream rewrite, batch 5
 id: s1248_roller_rink_rewind
-title: She Wore It Better
+title: Collar Up
 artist: a179_chrome_parade
 year: 1986
 genre: pop80s
-mood: tense, wry
+mood: tense, hopeful
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, love, friends
+themes: freedom, rebuilding
 vocal: group
 source: library
-bpm: 108
-style: brooding 1986 dance pop, minor key, deep slap bass synth, slow hard electronic drums, sharp synth stabs, bitter female lead, group chant chorus
+bpm: 118
+key: A minor
+style: Mid 1980s funky dance-pop hit single built on slap bass and shiny, brassy synth stabs. Hard programmed drums up front in a bouncing, danceable groove, with a bright overdriven guitar line and sharp, robotic synth stabs. A tight mixed group chants and sings in unison. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 94725
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:40
+form: intro chorus verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
+
+[section chorus]
+bars: 12
+lyrics: Collar up, collar up
+lyrics: Face the wind and go
+lyrics: Collar up, collar up
+lyrics: Never let it show
+lyrics: (collar up)
+
 [section verse]
 bars: 8
-lyrics: Gold with no back and a slit past the knee
-lyrics: I saved up since Easter, I bought it for me
-lyrics: He left in the winter, he said he was bored
-lyrics: He said that I dressed like the back of a drawer
-lyrics: So I came to be seen, and he saw me all right
-lyrics: With somebody new in the same thing tonight
-lyrics: Same gold, same slit, same nothing in back
-lyrics: She wears it like water, I wear it like a sack
-[section chorus]
-bars: 8
-lyrics: She wore it better
-lyrics: God, she wore it better
-lyrics: Stare if you want to, I stared when I met her
-lyrics: And she wore it better
+lyrics: Knocked you flat on Monday
+lyrics: Laughed and kept your shoe
+lyrics: Button up your best one
+lyrics: Walk right past him new
+
 [section verse2]
 bars: 8
-lyrics: We met by the towels, she looked at the floor
-lyrics: She said, "He picked it, he drove to the store"
-lyrics: He once showed me that dress in a window downtown
-lyrics: I told him I couldn't, I turned the thing down
-lyrics: She said, "I feel silly, it's tight and it's thin"
-lyrics: I said, "Honey, I'd kill to look that good in my skin"
-[section solo]
-bars: 8
+lyrics: Polish on the leather
+lyrics: Iron in the crease
+lyrics: Pull yourself together
+lyrics: Piece by shining piece
+
 [section bridge]
 bars: 8
-lyrics: So we fixed up our straps and we walked out as twins
-lyrics: Right by his table, two ladies, two grins
-lyrics: We left him three drinks and a sizable tab
-lyrics: And posed on the curb like a sister act for a cab
+lyrics: Lipstick (lipstick)
+lyrics: War paint (war paint)
+lyrics: He waves (who?)
+lyrics: Sail on by him
+
 [section outro]
 bars: 8

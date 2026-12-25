@@ -1,57 +1,54 @@
-# go home, martin: 2026-12-25 rewrite
+# i know this ending: 2026-12 mainstream rewrite, batch 5
 id: s0619_sunburn_on_my_shoulder_strap
-title: Go Home, Martin
+title: I Know This Ending
 artist: a002_june_halloway
 year: 1987
 genre: pop80s
-mood: tense, wry
-energy: 4
+mood: melancholy, upbeat
+energy: 2
 tod: evening, night
 weather: any
 season: any
 phase: any
-themes: work, love, night
+themes: love, memory
 vocal: f
 source: library
-bpm: 106
-style: smoky 1987 synth-pop, minor key, pulsing bass, tight drum machine, muted saxophone, shimmering dark keys, clear knowing adult female vocal, hushed verses, urgent chorus
+bpm: 100
+key: Eb major
+style: Late 1980s sleek synth-pop hit single built on shimmering keyboards over a soft, driving pulse. Steady, uncluttered drums in a slow, swaying pulse, with clean, clipped rhythm guitar, sweeping strings and piano chords. A clear, knowing woman sings with quiet, confiding ease. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 52182
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:19
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Nine o'clock and the cleaners have gone
-lyrics: Twelfth floor, the two of us, one desk lamp on
-lyrics: You've had your tie off since a quarter to eight
-lyrics: You've read me one column, and you read it like a date
-lyrics: There's a woman in Anchorage keeping your plate
-lyrics: You called her at seven, you told her don't wait
+bars: 8
+lyrics: The band is playing something slow
+lyrics: Your hand is warm against my back
+lyrics: I know the place where this will go
+lyrics: I'm not about to give it back
+
 [section chorus]
 bars: 8
-lyrics: Go home, Martin
-lyrics: Get your coat and go
-lyrics: Go home, Martin
-lyrics: Don't make me say no
-lyrics: She's in a frame looking my way
-lyrics: So go home, Martin, before I ask you to stay
+lyrics: I know this ending
+lyrics: I've known it from the start
+lyrics: I know this ending
+lyrics: But I love the middle part
+
 [section verse2]
-bars: 16
-lyrics: I'm up for an office when Kessler retires
-lyrics: And I've read what gets scribbled in stalls about hires
-lyrics: I've seen how it ends, and it ends with one chair
-lyrics: The man keeps his corner, the woman's not there
-lyrics: You've taken your ring off, I saw that first hand
-lyrics: And I've got a career and a shaking right hand
-[section solo]
 bars: 8
+lyrics: You'll promise June, you'll promise May
+lyrics: You'll mean it when you say it, too
+lyrics: And I'll be smiling all the way
+lyrics: Because I like believing you
+
 [section bridge]
 bars: 8
-lyrics: You stood with your hand on the switch by the door
-lyrics: You asked me just once, and you won't ask me more
-lyrics: I said good night in my business voice
-lyrics: Then I sat in the dark and I hated my choice
+lyrics: So turn me once
+lyrics: And turn me twice
+lyrics: Don't tell me lies
+lyrics: But tell me nice
+
 [section outro]
 bars: 8

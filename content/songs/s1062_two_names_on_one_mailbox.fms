@@ -1,57 +1,51 @@
-# somebody goes home: 2026-12-25 rewrite
+# save my side: 2026-12 mainstream rewrite, batch 5
 id: s1062_two_names_on_one_mailbox
-title: Somebody Goes Home
+title: Save My Side
 artist: a073_jordan_and_vee
 year: 1989
 genre: pop80s
-mood: melancholy, tense
-energy: 2
+mood: upbeat, tender
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night, loss
+themes: love, home
 vocal: duet
 source: library
-bpm: 76
-style: dark 1989 slow jam duet, minor key, warm sub bass, sparse drum machine, lonely saxophone, weary male and aching female adult voices, close and hushed
+bpm: 95
+key: E major
+style: Late 1980s romantic pop duet hit single built on soft electric keyboards and a slow, warm pulse. Steady, uncluttered drums in a bouncing, danceable groove, with busy hand percussion, clean, clipped rhythm guitar, strummed acoustic guitar, a saxophone answering the voice, warm electric piano and soft, atmospheric synth pads. A smooth man and a velvety woman sing a duet, first in turn, then in close harmony. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 45011
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:56
+form: intro verse chorus verse2 chorus solo chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: It's almost eleven, I'm missing a shoe
-lyrics: It's under the chair where I hid it from you
-lyrics: Don't make this harder, she's waiting up late
-lyrics: He's gone till the twelfth, so let her wait
-lyrics: We said we'd be careful, we said we'd be smart
-lyrics: We were very smart people when sitting apart
+lyrics: Your pillow's wearing my old shirt
+lyrics: I dressed it up, it couldn't hurt
+lyrics: I tell it all about my day
+lyrics: It has your knack for nothing to say
+
 [section chorus]
 bars: 8
-lyrics: Somebody goes home, somebody stays
-lyrics: Somebody rinses the glass and the tray
-lyrics: Somebody lies with the lamp still on
-lyrics: Somebody's warm and somebody's gone
-lyrics: Somebody goes home
-lyrics: And it's always you
+lyrics: Save my side
+lyrics: Don't let it get cold
+lyrics: Save my side
+lyrics: I've got you to hold
+lyrics: Baby, save my side
+
 [section verse2]
 bars: 8
-lyrics: You knew I was married, you knew from the first
-lyrics: Knowing's not water, it won't stop a thirst
-lyrics: What would you have me do, burn the thing down?
-lyrics: I'd have you quit winding your watch with that frown
-lyrics: I've got two children
-lyrics: I know both their names
-lyrics: I ask how the boy did in math, all the same
-[section bridge]
+lyrics: I call you from a hotel bed
+lyrics: I hear the sheet, I hear your head
+lyrics: You say you sprawl from edge to edge
+lyrics: I say move over, keep your pledge
+
+[section solo]
 bars: 8
-lyrics: All right, I'll stay here, I'll cook up a lie
-lyrics: No, I'm the one getting dressed, say goodbye
-lyrics: But this is your place
-lyrics: Then I'll drive till you're gone
-lyrics: I won't be a lamp you switch off and on
+
 [section outro]
-bars: 4
+bars: 8

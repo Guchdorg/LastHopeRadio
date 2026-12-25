@@ -1,66 +1,55 @@
-# not so fast: 2026-12-25 rewrite
+# let them whisper: 2026-12 mainstream rewrite, batch 5
 id: s0843_saturday_starts_at_eight
-title: Not So Fast
+title: Let Them Whisper
 artist: a073_jordan_and_vee
 year: 1989
 genre: pop80s
-mood: wry, tense
-energy: 4
+mood: defiant, hopeful
+energy: 2
 tod: evening, night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, faith
 vocal: duet
 source: library
-bpm: 96
-style: steamy 1989 new jack swing duet, minor key, hard swung drum machine, fat synth bass, orchestra hits, breathy commanding female and eager male voices
+bpm: 86
+key: G major
+style: Late 1980s romantic pop duet hit single built on soft electric keyboards and a slow, warm pulse. Big, punchy drums in a slow, swaying pulse, with clean, clipped rhythm guitar, sweeping strings, piano chords and soft, atmospheric synth pads. A smooth man and a velvety woman sing a duet, first in turn, then in close harmony. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 82267
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:40
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: Door's not shut
-lyrics: So shut the door
-lyrics: Shoes are off
-lyrics: I'll need some more
-lyrics: Three weeks in Tulsa, I thought of this room
-lyrics: Then don't you go spending it all too soon
-lyrics: I ran two stairs at a time to get here
-lyrics: Sit and get your breath back, dear
+lyrics: They give us till the first of June
+lyrics: They say we rose too fast, too soon
+lyrics: Your sister's counting on her hand
+lyrics: Their money's down, we understand
+
 [section chorus]
 bars: 8
-lyrics: Not so fast
-lyrics: (Come on, come on)
-lyrics: Not so fast
-lyrics: (The night's half gone)
-lyrics: If you want it good, then make it last
-lyrics: Uh-uh, baby
-lyrics: Not so fast
+lyrics: Let them whisper
+lyrics: We'll ring like bells
+lyrics: Let them whisper
+lyrics: Wish them well
+lyrics: And kiss me where they see
+
 [section verse2]
 bars: 8
-lyrics: One button down
-lyrics: And five to go
-lyrics: You're killing me
-lyrics: I'm killing you slow
-lyrics: Let me put the record on the other side
-lyrics: You can flip it over when you've learned to glide
-lyrics: I drove from the airport and ran every light
-lyrics: Then you've made good time, and we've got all night
-[section solo]
-bars: 8
+lyrics: We walk in late, we take the floor
+lyrics: The talking stops beside the door
+lyrics: You wear my ring, you lift your chin
+lyrics: I hope they bet the mortgage in
+
 [section bridge]
 bars: 8
-lyrics: Now I'm in no hurry at all
-lyrics: Is that so?
-lyrics: I could read the paper, I could paint the hall
-lyrics: Don't you go
-lyrics: You said slow
-lyrics: I know what I said
-lyrics: Then why are you pulling me?
-lyrics: It's been three weeks, go ahead
+lyrics: June (June)
+lyrics: Came and went
+lyrics: July (July)
+lyrics: Pay up, my friend
+
 [section outro]
-bars: 4
+bars: 8

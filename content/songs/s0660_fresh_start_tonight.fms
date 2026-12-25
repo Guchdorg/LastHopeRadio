@@ -1,55 +1,61 @@
-# final at four: 2026-12-25 rewrite
+# sweat it out: 2026-12 mainstream rewrite, batch 5
 id: s0660_fresh_start_tonight
-title: Final at Four
+title: Sweat It Out
 artist: a067_dana_mercer
 year: 1989
 genre: pop80s
-mood: upbeat, defiant
-energy: 5
+mood: melancholy, upbeat
+energy: 3
 tod: evening, night
 weather: any
 season: any
 phase: any
-themes: freedom, hope, night
+themes: loss, night
 vocal: f
 source: library
-bpm: 122
-style: joyful 1989 house pop, pounding house piano, four on the floor drum machine, rolling synth bass, big confident adult female vocal, gospel style backing shouts
+bpm: 97
+key: E minor
+style: Late 1980s dance-pop hit single built on glossy synthesizers and a popping slap synth bass. Hard programmed drums up front in a slinky, heavily syncopated groove, with busy hand percussion, a saxophone answering the voice, warm electric piano and sharp, robotic synth stabs. A confident, full-voiced woman sings with a knowing smile in her phrasing. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 60036
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:37
+form: intro verse pre chorus verse2 pre chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: The judge had a cold and he hurried it through
-lyrics: He sneezed on the paper that finished off you
-lyrics: Your lawyer was sweating, my lawyer was tan
-lyrics: I thanked them, and then I kissed the bailiff, Stan
-lyrics: I stood in the sun on the courthouse stairs
-lyrics: And I shook ten years of pins out of my hair
+bars: 8
+lyrics: Your name is sitting on my skin
+lyrics: I came to lose it, let me in
+lyrics: The drummer's got a heavy hand
+lyrics: He hits the way I understand
+
+[section pre]
+bars: 4
+lyrics: Out of my blood
+lyrics: Out of my bones
+
 [section chorus]
 bars: 8
-lyrics: Final at four
-lyrics: I was dancing by five
-lyrics: Final at four
-lyrics: Now look who's alive
-lyrics: I got back my name and I got back the floor
-lyrics: I'm nobody's missus, it's final at four
+lyrics: Sweat it out
+lyrics: I'm gonna sweat you out
+lyrics: Cry and shout
+lyrics: And turn myself about
+lyrics: Sweat it out
+lyrics: (sweat it out)
+
 [section verse2]
-bars: 16
-lyrics: Ten years I was careful, I danced in my chair
-lyrics: You hated my laughing, you said people stare
-lyrics: You drove me home early, you said I'd had two
-lyrics: Tonight I'm not counting, and I'm not with you
-lyrics: There's a drummer from Tampa, a waiter named Paul
-lyrics: I might kiss the one, and I might kiss 'em all
+bars: 8
+lyrics: I'm smiling with my eyes shut tight
+lyrics: I'm not all better, but I might
+lyrics: Another body, not the same
+lyrics: I almost call him by your name
+
 [section bridge]
 bars: 8
-lyrics: Then some time round midnight they put on that one
-lyrics: The song from our wedding, and I came undone
-lyrics: I cried for a minute, I'd earned it, it's true
-lyrics: Then I hollered, "All right, now play something new"
+lyrics: Higher, hotter
+lyrics: Till it's gone
+lyrics: Till it's water
+lyrics: Till it's dawn
+
 [section outro]
 bars: 8

@@ -1,55 +1,59 @@
-# her sink again: 2026-12-25 rewrite
+# your move, darling: 2026-12 mainstream rewrite, batch 5
 id: s1498_food_court_wishes
-title: Her Sink Again
+title: Your Move, Darling
 artist: a002_june_halloway
 year: 1986
 genre: pop80s
-mood: wry, tender
-energy: 4
+mood: tender, defiant
+energy: 3
 tod: evening
 weather: any
 season: any
 phase: any
-themes: love, home, humor
+themes: love, humor
 vocal: f
 source: library
-bpm: 112
-style: wry 1986 synth-pop, bouncing synth bass, crisp drum machine, marimba synth, clear knowing adult female vocal, sweet sarcastic delivery, singalong chorus
+bpm: 125
+key: A major
+style: Mid 1980s sleek synth-pop hit single built on shimmering keyboards over a soft, driving pulse. Steady, uncluttered drums in a bouncing, danceable groove, with busy hand percussion, clean, clipped rhythm guitar, a saxophone answering the voice and warm electric piano. A clear, knowing woman sings with quiet, confiding ease. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 27423
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:51
 
 [section intro]
-bars: 4
-[section verse]
-bars: 16
-lyrics: Phone rings at supper and I know that ring
-lyrics: You're reaching for your wrench before she says a thing
-lyrics: A pipe in the kitchen, a fuse in the hall
-lyrics: A bat in the attic, a crack in the wall
-lyrics: We've been married since April, you swore you were free
-lyrics: So why does she get you on Thursdays from me
-[section chorus]
 bars: 8
-lyrics: Is it her sink again
-lyrics: Her sink again
-lyrics: Funny how it waits till you're back in town
-lyrics: Who puts on cologne to take a drain pipe down
+
+[section verse]
+bars: 8
+lyrics: I've been as obvious as rain
+lyrics: I've brushed your sleeve and brushed again
+lyrics: I know you want to, so do I
+lyrics: What are you waiting for, and why
+
+[section chorus]
+bars: 12
+lyrics: Your move, darling
+lyrics: Your move now
+lyrics: You know you want it
+lyrics: You know how
+lyrics: Your move, darling
+lyrics: (your move)
+
 [section verse2]
-bars: 16
-lyrics: She's so sorry to bother, she says it to me
-lyrics: In a peach colored robe at a quarter to three
-lyrics: She bakes you a pie that I never could bake
-lyrics: And you carry it home like a dog with a steak
-lyrics: You tell me she's helpless, she can't work a key
-lyrics: That woman sells houses, she closed twenty-three
+bars: 8
+lyrics: I could reach over, take your hand
+lyrics: I could explain the little plan
+lyrics: But it's so pretty when you try
+lyrics: I'll let a minute wander by
+
 [section solo]
 bars: 8
+
 [section bridge]
 bars: 8
-lyrics: So Saturday morning I drove over there
-lyrics: With my own set of wrenches, a rag in my hair
-lyrics: I fixed every washer, she thanked me, and then
-lyrics: She kicked out her screen, so you're needed again
+lyrics: One step
+lyrics: I'll take two
+lyrics: One word
+lyrics: I'm with you
+
 [section outro]
-bars: 4
+bars: 8

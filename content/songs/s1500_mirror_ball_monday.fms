@@ -1,57 +1,51 @@
-# table by the kitchen: 2026-12-25 rewrite
+# closer than careful: 2026-12 mainstream rewrite, batch 5
 id: s1500_mirror_ball_monday
-title: Table by the Kitchen
+title: Closer Than Careful
 artist: a067_dana_mercer
 year: 1989
 genre: pop80s
-mood: defiant, wry
+mood: tender, tense
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: work, freedom, humor
+themes: love, night
 vocal: f
 source: library
-bpm: 108
-style: swaggering 1989 new jack swing pop, swung drum machine, fat synth bass, orchestra hits, confident adult female vocal, spoken put-downs, gleeful revenge
+bpm: 119
+key: D minor
+style: Late 1980s dance-pop hit single built on glossy synthesizers and a popping slap synth bass. A crisp drum machine in a slinky, heavily syncopated groove, with warm electric piano and sharp, robotic synth stabs. A confident, full-voiced woman sings with a knowing smile in her phrasing. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 89394
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:58
+form: intro verse chorus verse2 chorus solo chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Five years ago in a very nice tie
-lyrics: You looked at my papers and let out a sigh
-lyrics: You said that a woman who sang for her rent
-lyrics: Couldn't borrow a dime and know where it went
-lyrics: You patted my hand and you showed me the street
-lyrics: So I worked double shifts and I stayed on my feet
-lyrics: I saved in a shoe box, I sold my sedan
-lyrics: Now they line round the block for my room and my band
+bars: 8
+lyrics: We said we'd only dance
+lyrics: A friendly little turn
+lyrics: I gave your hand a glance
+lyrics: Some people never learn
+
 [section chorus]
-bars: 8
-lyrics: Give him the table by the kitchen
-lyrics: Where the door swings wide
-lyrics: Give him the table by the kitchen
-lyrics: Where the busboys collide
-lyrics: My name's on the awning, my name's on the lease
-lyrics: So give him the table that smells of the grease
+bars: 12
+lyrics: Closer than careful
+lyrics: Warmer than wise
+lyrics: Closer than careful
+lyrics: Look at your eyes
+lyrics: We're closer than careful
+
 [section verse2]
-bars: 16
-lyrics: I hear that your bank's gotten into a fix
-lyrics: Some fellows with badges are counting the bricks
-lyrics: You're wearing that tie, but it's frayed at the knot
-lyrics: You asked for the owner. Look what you've got
-lyrics: "I remember you fondly," is how you begin
-lyrics: It's funny, I don't, but I'm glad you got in
-[section bridge]
 bars: 8
-lyrics: You wrote on a napkin, you slid it to me
-lyrics: A few thousand, till spring, possibly
-lyrics: I looked at your figures, I let out a sigh
-lyrics: I said, "Find a nice wife," and I kissed you goodbye
+lyrics: Your breath is on my ear
+lyrics: My count is coming wrong
+lyrics: There's no more room in here
+lyrics: Between us and the song
+
+[section solo]
+bars: 8
+
 [section outro]
 bars: 8

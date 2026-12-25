@@ -8,9 +8,9 @@ Iron Road. Turn it up, but not too far.
 
 @intro_s0002_02
 #: category=intro for_song=s0002_satellite_summer
-If you're working on an excuse, do it quietly.
-June Halloway heard every word through the door.
-This one's called Try It Again, Slower.
+She knew how this would go.
+I Called It First.
+June, if you're listening, how does my evening end?
 
 @intro_s0003_02
 #: category=intro for_song=s0003_brick_by_brick
@@ -459,9 +459,8 @@ Him or the House.
 
 @intro_s0088_02
 #: category=intro for_song=s0088_clock_out_dance
-She sold a duplex and she'd like to dance.
-Dana Mercer, Put Your Wallet Away.
-Stand up. Shake it out. It's free.
+This is Watch Me Move On.
+Some folks get over things by dancing. I alphabetize, and it's slower.
 
 @intro_s0089_02
 #: category=intro for_song=s0089_locker_number_seven
@@ -491,10 +490,8 @@ If you're slamming a door tonight, check your tail light first.
 
 @intro_s0094_02
 #: category=intro for_song=s0094_slow_dance_in_the_kitchen
-Jordan and Vee, from eighty-nine.
-This one is called I've Heard That One.
-The man sells flood insurance.
-I'm rooting for him, against my better judgment.
+Here's The World Is So Loud.
+They want to talk softly, in perfect harmony, with a drum machine.
 
 @intro_s0095_02
 #: category=intro for_song=s0095_sun_through_the_screen_door
@@ -508,15 +505,14 @@ That's Pastel Riot being sweet. You have to listen sideways.
 
 @intro_s0097_02
 #: category=intro for_song=s0097_quarter_in_the_payphone
-This is for anybody trying it a second time.
-June Halloway, With My Eyes Open.
-Socks, snoring and all.
+Before You Say It.
+June can tell what's coming. I can't tell what's in this can until I open it.
 
 @intro_s0098_02
 #: category=intro for_song=s0098_slow_down_sunrise tod=morning
-Dana Mercer has a request about the lamp.
-Leave the Light On, from nineteen ninety.
-These days I'd say close the curtains first.
+Here's a gentle one to start the day.
+Teach Me To Be Still, by Dana Mercer.
+Don't get up yet.
 
 @intro_s0099_02
 #: category=intro for_song=s0099_carousel_horses_at_closing_time
@@ -1515,9 +1511,8 @@ Nobody look too close.
 
 @intro_s0295_02
 #: category=intro for_song=s0295_who_blinks_first
-You Started It, Jordan and Vee, eighty-nine.
-A married couple comes home from a party.
-I'd leave the room, but I'm the one playing it.
+You Go, I Go.
+He hesitates at the end. About an hour's worth. That seems reasonable.
 
 @intro_s0296_02
 #: category=intro for_song=s0296_dress_rehearsal_heart

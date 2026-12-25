@@ -1,53 +1,55 @@
-# smarter than this: 2026-12-25 rewrite
+# keep your postcard: 2026-12 mainstream rewrite, batch 5
 id: s1539_mixtape_maybe
-title: Smarter Than This
+title: Keep Your Postcard
 artist: a002_june_halloway
 year: 1986
 genre: pop80s
-mood: tense, defiant
-energy: 4
+mood: melancholy, defiant
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night, humor
+themes: loss, memory
 vocal: f
 source: library
-bpm: 108
-style: dark 1986 synth-pop, minor key, throbbing sequenced bass, gated drum machine, icy keyboard chords, clear knowing adult female vocal, breathless build into a huge hook
+bpm: 86
+key: Bb major
+style: Mid 1980s sleek synth-pop hit single built on shimmering keyboards over a soft, driving pulse. Steady, uncluttered drums in a straight, driving beat, with strummed acoustic guitar and piano chords. A clear, knowing woman sings with quiet, confiding ease. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 72007
-form: intro verse pre-chorus chorus verse2 pre-chorus chorus bridge chorus outro
-# est 2:40
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
 bars: 8
-lyrics: I've got a degree and a desk with my name
-lyrics: I've got a condo and a head for the game
-lyrics: I read you like a contract, right from the start
-lyrics: I found every clause where you'd take me apart
-[section pre-chorus]
-bars: 4
-lyrics: Then it's one in the morning and I'm warming the car
-lyrics: And I don't need a map to remember where you are
+lyrics: You swore you'd only go till spring
+lyrics: You kissed my wrist and left your ring
+lyrics: Now here's a palm tree, here's a bay
+lyrics: And three bright words with nothing to say
+
 [section chorus]
 bars: 8
-lyrics: I'm smarter than this
-lyrics: I'm so much smarter than this
-lyrics: Then you lean in the doorway and I think of your kiss
-lyrics: And I'm smarter than this
+lyrics: Keep your postcard
+lyrics: Keep your blue sea
+lyrics: Keep your postcard
+lyrics: Don't wish you were me
+lyrics: Keep your postcard
+
 [section verse2]
 bars: 8
-lyrics: You don't ask me nothing, you just move aside
-lyrics: You've set out two glasses, you don't even hide
-lyrics: There's a stranger's barrette by the bed, and it stays
-lyrics: I see it, I count it, and I look away
+lyrics: You wrote it big to fill the space
+lyrics: You never asked about my face
+lyrics: I stood it up beside the clock
+lyrics: Then turned the ocean to the wall
+
 [section bridge]
 bars: 8
-lyrics: At six I'll be leaving with my shoes in my hand
-lyrics: I'll swear on the stairs this was never the plan
-lyrics: I'll be brilliant all day, I'll be sharp, I'll be fine
-lyrics: And I'll have the car warm by a quarter to nine
+lyrics: The stamp was crooked
+lyrics: I know that tongue
+lyrics: You licked it laughing
+lyrics: With someone young
+
 [section outro]
 bars: 8

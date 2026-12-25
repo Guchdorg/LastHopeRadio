@@ -1,59 +1,68 @@
-# shoulders first: 2026-12-25 rewrite
+# tomorrow's cut: 2026-12 mainstream rewrite, batch 5
 id: s1164_wear_it_loud
-title: Shoulders First
+title: Tomorrow's Cut
 artist: a179_chrome_parade
 year: 1987
 genre: pop80s
-mood: defiant, upbeat
-energy: 5
+mood: tense, hopeful
+energy: 4
 tod: evening, night
 weather: any
 season: any
 phase: any
-themes: work, freedom, night
+themes: hope, night
 vocal: group
 source: library
-bpm: 122
-style: triumphant 1987 dance pop, pounding electronic drums, slap synth bass, huge synth stabs, fierce female lead, stomping group chant chorus, major key
+bpm: 123
+key: D minor
+style: Late 1980s funky dance-pop hit single built on slap bass and shiny, brassy synth stabs. A crisp drum machine in a bouncing, danceable groove, with clean, clipped rhythm guitar, sweeping strings and bright horn stabs. A tight mixed group chants and sings in unison. The delivery is dry and direct, with almost no harmonies. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 96148
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:37
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 8
-lyrics: Nine years of beige and a bow at my neck
-lyrics: Nine years of "Sweetie, go run for the check"
-lyrics: They gave the big office to Kevin from sales
-lyrics: I taught him the job while he cleaned his nails
-lyrics: So I went to a counter on Vine and I said
-lyrics: "Give me the sharpest, and make it in red"
-lyrics: I've got the padding, I've got the heel
-lyrics: I click on the sidewalk like money is real
+bars: 12
+lyrics: Silver seam
+lyrics: Open back
+lyrics: She walks in
+lyrics: The talk goes slack
+lyrics: Zip it, clip it
+lyrics: Let it show
+lyrics: High and narrow
+lyrics: Bright and low
+
 [section chorus]
-bars: 8
-lyrics: Shoulders first, shoulders first
-lyrics: I hit the floor with my shoulders first
-lyrics: You've had my best, now you get my worst
-lyrics: Shoulders first, shoulders first
+bars: 12
+lyrics: Tomorrow's cut
+lyrics: She's got it today
+lyrics: Tomorrow's cut
+lyrics: What would you pay
+lyrics: Tomorrow's cut
+lyrics: (tomorrow's cut)
+lyrics: You want tomorrow's cut
+
 [section verse2]
-bars: 8
-lyrics: And look who's out dancing, it's Kevin himself
-lyrics: Sweating his collar and needing some help
-lyrics: He says, "You look different," I say, "I look paid"
-lyrics: He asks how the quarterly budget gets made
-lyrics: I walk him back slowly, I pin him in place
-lyrics: I fix up his necktie an inch from his face
-lyrics: He's hoping I'll kiss him, he's hoping I'll tell
-lyrics: I leave him there hoping, and hoping like hell
+bars: 12
+lyrics: Rich man stares
+lyrics: His date does too
+lyrics: One wants her
+lyrics: One wants the shoe
+lyrics: Fold it, hold it
+lyrics: Never slow
+lyrics: Look all evening
+lyrics: Then she'll go
+
 [section solo]
-bars: 16
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: Monday I open a shop on the hill
-lyrics: I've got three of his clients, they're paying the bill
-lyrics: Kevin can keep the big chair and the key
-lyrics: The business walks out in this jacket with me
+lyrics: Turn
+lyrics: Sigh
+lyrics: Turn
+lyrics: Buy
+
 [section outro]
 bars: 8

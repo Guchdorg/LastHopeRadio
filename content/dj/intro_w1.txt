@@ -258,9 +258,8 @@ I'd like to hear more about this tub.
 
 @intro_s0088_w1_01
 #: category=intro for_song=s0088_clock_out_dance
-Dana Mercer is buying her own drinks tonight.
-Put Your Wallet Away, from eighty-seven.
-Mine's been away for a while. No trouble at all.
+Dana Mercer, Watch Me Move On.
+Up you get. I'm moving too. It's mostly the left knee.
 
 @intro_s0091_w1_01
 #: category=intro for_song=s0091_sticker_on_my_notebook
@@ -276,9 +275,9 @@ That's about my limit too, and I don't own a car.
 
 @intro_s0094_w1_01
 #: category=intro for_song=s0094_slow_dance_in_the_kitchen tod=evening
-I've Heard That One, by Jordan and Vee.
-He tries every line. She scores them all.
-I took notes. I have no use for them.
+Jordan and Vee for the evening.
+The World Is So Loud.
+Mine got quiet. I turn things up to make up for it.
 
 @intro_s0095_w1_01
 #: category=intro for_song=s0095_sun_through_the_screen_door tod=morning
@@ -294,9 +293,9 @@ I'd rather not. See, there I go.
 
 @intro_s0098_w1_01
 #: category=intro for_song=s0098_slow_down_sunrise tod=morning
-Leave the Light On, by Dana Mercer.
-I'm going to look at the ceiling for four minutes.
-Don't mind me.
+Good morning. Dana Mercer slows all the way down.
+Teach Me To Be Still.
+I could give lessons. I'm very still until noon.
 
 @intro_s0103_w1_01
 #: category=intro for_song=s0103_room_four_twelve tod=night

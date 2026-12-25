@@ -1,55 +1,58 @@
-# more than a little: 2026-12-25 rewrite
+# blood up: 2026-12 mainstream rewrite, batch 5
 id: s1541_shoulder_pad_revolution
-title: More Than a Little
+title: Blood Up
 artist: a067_dana_mercer
 year: 1989
 genre: pop80s
-mood: upbeat, defiant
-energy: 5
+mood: upbeat, tender
+energy: 4
 tod: any
 weather: any
 season: any
 phase: any
-themes: work, freedom, love
+themes: night, freedom
 vocal: f
 source: library
-bpm: 126
-style: bright driving 1989 house pop, house piano riff, four on the floor, rubbery synth bass, soaring confident adult female vocal, huge joyful chorus
+bpm: 119
+key: A minor
+style: Late 1980s dance-pop hit single built on glossy synthesizers and a popping slap synth bass. Big, punchy drums in a slinky, heavily syncopated groove, with sharp, robotic synth stabs. A confident, full-voiced woman sings with a knowing smile in her phrasing. The delivery is dry and direct, with almost no harmonies. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 72033
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:32
+form: intro chorus verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
 bars: 8
-[section verse]
-bars: 16
-lyrics: You worked it all out on the back of a check
-lyrics: A house in Hialeah, a chain for my neck
-lyrics: A week in Key Largo, a bowling league card
-lyrics: A job till the babies, then a fence round the yard
-lyrics: A little allowance for Saturday night
-lyrics: A nice little life with the lid screwed on tight
+
 [section chorus]
+bars: 12
+lyrics: Get your blood up
+lyrics: Blue suit, I mean you
+lyrics: Get your blood up
+lyrics: See what it can do
+lyrics: Get your blood up
+
+[section verse]
 bars: 8
-lyrics: I want more than a little
-lyrics: I was raised not to say
-lyrics: I want the top floor
-lyrics: With a view of the bay
-lyrics: I want you beside me, I want the sky too
-lyrics: I want more than a little, a little won't do
+lyrics: You've been holding that wall
+lyrics: Like it's going to fall
+lyrics: You've been nursing one beer
+lyrics: Since I got here
+
 [section verse2]
-bars: 16
-lyrics: Monday I asked for the Coral Way branch
-lyrics: They laughed, and they told me I hadn't a chance
-lyrics: They offered a plaque and a raise in the fall
-lyrics: I said, "Make me manager, or nothing at all"
-lyrics: I've got me an office, I've got my own key
-lyrics: I get home after nine, and I'm proud as can be
+bars: 8
+lyrics: I wore this dress to be a crime
+lyrics: You checked your watch a second time
+lyrics: Loosen that knot, unbutton a cuff
+lyrics: Looking polite is not enough
+
+[section solo]
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: You asked very softly, "Then what am I for?"
-lyrics: With your shoulders let down and your eyes on the floor
-lyrics: Not money, not shelter, not butter and bread
-lyrics: I want you there waiting, awake, in my bed
+lyrics: Is that a foot (tapping)
+lyrics: Is that a grin (cracking)
+lyrics: Too late, mister
+lyrics: I'm pulling you in
+
 [section outro]
 bars: 8

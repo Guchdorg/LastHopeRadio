@@ -467,9 +467,8 @@ Ferry at Dawn.
 
 @intro_s0763_02
 #: category=intro for_song=s0763_roller_rink_heartbeat
-He sat for three years. Now he's doing a mambo.
-Dana Mercer, Now You Want to Dance, eighty-seven.
-You can hold her drink.
+My Body Remembers.
+Mine mostly remembers that floor I slept on. Dana's memory is nicer.
 
 @intro_s0764_02
 #: category=intro for_song=s0764_mixtape_monday
@@ -944,9 +943,8 @@ Walk With Me to the Gate.
 
 @intro_s0843_02
 #: category=intro for_song=s0843_saturday_starts_at_eight
-This one is Not So Fast, from eighty-nine.
-Jordan and Vee, at a very patient pace.
-I opened a window. No reason.
+Here's Let Them Whisper.
+Put your chin up for this one. It's that sort of record.
 
 @intro_s0844_02
 #: category=intro for_song=s0844_polaroid_summer
@@ -1182,10 +1180,8 @@ Waters Over the Low Bridge.
 
 @intro_s0883_02
 #: category=intro for_song=s0883_postcards_from_the_midnight_express
-From eighty-nine, June Halloway.
-After the First of the Year.
-It's the one with the drive past on Christmas Eve.
-I had to sit down for that part.
+This is You Were Always Leaving.
+I always stay too long, so we'd have balanced out.
 
 @intro_s0884_02
 #: category=intro for_song=s0884_scarecrow_disco
@@ -1194,10 +1190,8 @@ My goodbyes take forty minutes. I keep remembering things.
 
 @intro_s0885_02
 #: category=intro for_song=s0885_hayride_slow_dance
-This is My Terms, from eighty-nine.
-Jordan and Vee, at the front door, after one.
-She painted it yellow while he was gone.
-That tells you a lot.
+I Almost Let You Go.
+He sings, then she sings, then they make up. I get a little misty at the second part.
 
 @intro_s0886_02
 #: category=intro for_song=s0886_let_her_go_slow
@@ -1898,9 +1892,8 @@ Kitchen Light at Four.
 
 @intro_s1003_02
 #: category=intro for_song=s1003_neon_taxi_wet_street
-Chrome Parade is a record you can wear.
-Nineteen eighty-six, a velvet rope and a very strict man.
-Not in Those Shoes.
+Straighten your collar for this one.
+Made To My Measure, by Chrome Parade.
 
 @intro_s1004_02
 #: category=intro for_song=s1004_cash_it_and_dance

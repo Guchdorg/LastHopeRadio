@@ -1,58 +1,57 @@
-# not in those shoes: 2026-12-25 rewrite
+# made to my measure: 2026-12 mainstream rewrite, batch 5
 id: s1003_neon_taxi_wet_street
-title: Not in Those Shoes
+title: Made To My Measure
 artist: a179_chrome_parade
 year: 1986
 genre: pop80s
-mood: wry, tense
+mood: upbeat, tender
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, work, humor
+themes: love, humor
 vocal: group
 source: library
-bpm: 118
-style: cold satirical 1986 dance pop, minor key, slap synth bass, hard electronic drums, stabbing synths, haughty male lead, barked group chant chorus
+bpm: 106
+key: E major
+style: Mid 1980s funky dance-pop hit single built on slap bass and shiny, brassy synth stabs. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion, clean, clipped rhythm guitar and a bold lead-synth hook. A tight mixed group chants and sings in unison. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82427
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:42
 
 [section intro]
 bars: 8
+
 [section verse]
 bars: 8
-lyrics: By day I file claims on the seventh floor
-lyrics: By night I'm the man with the rope at the door
-lyrics: My boss came on Friday, he waved and he grinned
-lyrics: He had on brown loafers, he didn't get in
-lyrics: I carry a list, it's a menu, in fact
-lyrics: I run my thumb down it and send people back
-lyrics: I don't raise my voice and I don't crack a smile
-lyrics: I look at their ankles and wait for a while
+lyrics: I tried on a smooth one
+lyrics: I tried on a rich one
+lyrics: I tried on a cool one
+lyrics: And one with the tags on
+
 [section chorus]
 bars: 8
-lyrics: Not in those shoes
-lyrics: Not in those shoes
-lyrics: Go home and apologize, both of you
-lyrics: Not in those shoes
-lyrics: No, not in those shoes
+lyrics: Made to my measure
+lyrics: Snug where it counts
+lyrics: Made to my measure
+lyrics: No refunds allowed
+lyrics: Ooh, made to my measure
+
 [section verse2]
 bars: 8
-lyrics: A banker, a lawyer, a man from the state
-lyrics: They fold me up fifties, I tell them to wait
-lyrics: There's a tall girl in silver I've wanted since May
-lyrics: She says she's off at two and she's walking my way
-lyrics: Then she looks at the pavement, she looks down long
-lyrics: "Where did you get those?" And something is wrong
+lyrics: You fit at the shoulder
+lyrics: You fit at the waist
+lyrics: You never get older
+lyrics: You're just to my taste
+
 [section solo]
-bars: 16
-[section bridge]
 bars: 8
-lyrics: They came from my cousin who works at a store
-lyrics: Marked down to nine-ninety in a bin on the floor
-lyrics: And at two she walks out, while I stand with the news
-lyrics: On the arm of my boss in his brown loafer shoes
+
+[section bridge]
+bars: 4
+lyrics: No returns (no returns)
+lyrics: No exchange (no exchange)
+lyrics: Keep the change (keep the change)
+
 [section outro]
 bars: 8

@@ -1,56 +1,59 @@
-# after the first of the year: 2026-12-25 rewrite
+# you were always leaving: 2026-12 mainstream rewrite, batch 5
 id: s0883_postcards_from_the_midnight_express
-title: After the First of the Year
+title: You Were Always Leaving
 artist: a002_june_halloway
 year: 1989
 genre: pop80s
-mood: melancholy, defiant
-energy: 3
+mood: melancholy, tender
+energy: 2
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, loss, night
+themes: loss, love
 vocal: f
 source: library
-bpm: 92
-style: bruised 1989 pop ballad with new jack swing drums, minor key, heavy synth bass, cold bell keys, clear knowing adult female vocal, restrained then soaring
+bpm: 105
+key: E major
+style: Late 1980s sleek synth-pop hit single built on shimmering keyboards over a soft, driving pulse. Hard programmed drums up front in a slow, swaying pulse, with busy hand percussion, clean, clipped rhythm guitar and sharp, robotic synth stabs. A clear, knowing woman sings with quiet, confiding ease. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 82307
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:37
+form: intro chorus verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
+[section chorus]
+bars: 12
+lyrics: You were always leaving
+lyrics: Even when you stayed
+lyrics: One eye on the door
+lyrics: Through every move you made
+lyrics: You were always leaving
+lyrics: (always leaving)
+
 [section verse]
 bars: 8
-lyrics: In June you said you'd tell her when the lease was through
-lyrics: In August her sister was down with the flu
-lyrics: October was her birthday, now what kind of man
-lyrics: Walks out on a woman with her cake in his hand
-lyrics: Thanksgiving was your mother, and your mother's not strong
-lyrics: And a man doesn't leave with the turkey still on
-[section chorus]
-bars: 8
-lyrics: After the first of the year
-lyrics: After the first of the year
-lyrics: You'll have your own key and you'll hang your coat here
-lyrics: After the first of the year
+lyrics: You never took your jacket off
+lyrics: You never let the music end
+lyrics: You kissed me like a traveler
+lyrics: You called me darling, called me friend
+
 [section verse2]
 bars: 8
-lyrics: I do the books for a firm and I'm nobody's fool
-lyrics: I can smell a bad debt, and I'm cold as a rule
-lyrics: If a client had stalled me the way that you do
-lyrics: I'd have shown him the door by a quarter to two
-lyrics: But you bring me gardenias, you warm my cold feet
-lyrics: You're gone before midnight, you're careful, you're sweet
+lyrics: I saw it and I let it ride
+lyrics: I'm angry that I let it, too
+lyrics: I kept a light on deep inside
+lyrics: For someone only passing through
+
+[section solo]
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: Christmas Eve I drove by, just to see
-lyrics: A wreath on the door and a very tall tree
-lyrics: You were hanging the star, she was steadying you
-lyrics: No man's leaving a house that he's decorating too
+lyrics: So go, go
+lyrics: You're good at it
+lyrics: Go, go
+lyrics: You practiced it
+
 [section outro]
 bars: 8
-lyrics: After the first of the year
-lyrics: I've had the lock changed, my dear
-lyrics: After the first of the year

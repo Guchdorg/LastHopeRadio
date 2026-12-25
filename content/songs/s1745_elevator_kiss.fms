@@ -1,59 +1,55 @@
-# before you sign: 2026-12-25 rewrite
+# twice as good: 2026-12 mainstream rewrite, batch 5
 id: s1745_elevator_kiss
-title: Before You Sign
+title: Twice As Good
 artist: a073_jordan_and_vee
 year: 1989
 genre: pop80s
-mood: melancholy, tender
-energy: 2
+mood: upbeat, tender
+energy: 4
 tod: day, evening
 weather: any
 season: any
 phase: any
-themes: love, loss, memory
+themes: love, humor
 vocal: duet
 source: library
-bpm: 88
-style: 1989 adult pop power ballad duet, minor key, wide synth pads, gated drums, mournful saxophone, strained male voice and clear stubborn female voice
+bpm: 123
+key: F major
+style: Late 1980s romantic pop duet hit single built on soft electric keyboards and a slow, warm pulse. A crisp drum machine in a straight, driving beat, with clean, clipped rhythm guitar, bright horn stabs, warm electric piano and a bold lead-synth hook. A smooth man and a velvety woman sing a duet, first in turn, then in close harmony. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 49175
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:32
+form: intro chorus verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
+[section chorus]
+bars: 12
+lyrics: Twice as good
+lyrics: Twice as sweet
+lyrics: Twice the rhythm
+lyrics: In my feet
+lyrics: With you it's twice as good
+
 [section verse]
 bars: 8
-lyrics: The lawyer stepped out and he left us the pen
-lyrics: Don't start with that voice, Curtis, don't start again
-lyrics: Page number seven, you're keeping my name
-lyrics: It's on all my cards, it's a pain to rename
-lyrics: Page number nine says I'm getting the bed
-lyrics: I don't want it, it still has the dent from your head
-[section chorus]
-bars: 8
-lyrics: Before you sign, before you sign
-lyrics: Look up from that paper one more time
-lyrics: If all you see's that driveway, then it's fine
-lyrics: But look at me before you sign
+lyrics: Every color comes in new
+lyrics: Mondays aren't so hard to do
+lyrics: I can parallel park the car
+lyrics: I can tango, au revoir
+
 [section verse2]
 bars: 8
-lyrics: You had eight years to look up from your plate
-lyrics: I'm looking now
-lyrics: Well, now's pretty late
-lyrics: I sat in the driveway an hour or more
-lyrics: You never once came out to open the door
-lyrics: I thought you were hunting around for your keys
-lyrics: I was hunting for one reason not to leave
-lyrics: I told you in June, do you even recall?
-lyrics: You turned up the ballgame and walked down the hall
+lyrics: I can whistle through my teeth
+lyrics: I look dangerous in a wreath
+lyrics: I can flirt in perfect French
+lyrics: I can charm a parking bench
+
 [section bridge]
 bars: 8
-lyrics: My hand isn't steady
-lyrics: Then put the thing down
-lyrics: And if I do that, will you still be around
-lyrics: Next winter, when pipes freeze and money is low?
-lyrics: I want to, I'll try, that's as much as I know
-lyrics: That's more than I had
-lyrics: Tell the man he can go
+lyrics: One is fine
+lyrics: (one is fine)
+lyrics: Two is better
+lyrics: (so much better)
+
 [section outro]
-bars: 4
+bars: 8

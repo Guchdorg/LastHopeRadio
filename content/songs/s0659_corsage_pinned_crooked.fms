@@ -1,53 +1,60 @@
-# only what i paid for: 2026-12-25 rewrite
+# your eyes talk: 2026-12 mainstream rewrite, batch 5
 id: s0659_corsage_pinned_crooked
-title: Only What I Paid For
+title: Your Eyes Talk
 artist: a002_june_halloway
 year: 1987
 genre: pop80s
-mood: defiant, wry
-energy: 5
+mood: upbeat, tender
+energy: 4
 tod: day
 weather: any
 season: any
 phase: any
-themes: freedom, home, humor
+themes: love, humor
 vocal: f
 source: library
-bpm: 120
-style: bright triumphant 1987 synth-pop, driving drum machine, punchy synth bass, brassy synth stabs, clear knowing adult female vocal, gang shouted hook, gleeful payback
+bpm: 118
+key: A minor
+style: Late 1980s sleek synth-pop hit single built on shimmering keyboards over a soft, driving pulse. A crisp drum machine in a straight, driving beat, with clean, clipped rhythm guitar, strummed acoustic guitar and a bold lead-synth hook. A clear, knowing woman sings with quiet, confiding ease. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 60035
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:40
+form: intro verse pre chorus verse2 pre chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Saturday morning you're out with the men
-lyrics: Two fellows from Shively are loading by ten
-lyrics: The sofa's your mother's, so that one can stay
-lyrics: The golf clubs I bought you are leaving today
-lyrics: I've got the receipts in a blue shoe box
-lyrics: An upstairs on Bardstown with brand new locks
+bars: 8
+lyrics: You tell me you're just passing through
+lyrics: You say there's nothing you would do
+lyrics: Your mouth is careful, cool and dry
+lyrics: But something's going on up high
+
+[section pre]
+bars: 4
+lyrics: Blink, blink
+lyrics: There it goes
+
 [section chorus]
 bars: 8
-lyrics: I'm only taking what I paid for
-lyrics: Count it up and weep
-lyrics: I'm only taking what I paid for
-lyrics: You can keep what's cheap
+lyrics: Your eyes talk
+lyrics: They talk all night
+lyrics: Your eyes talk
+lyrics: They don't talk light
+lyrics: Oh, your eyes talk
+
 [section verse2]
-bars: 16
-lyrics: You'll come home sunburnt and you'll holler my name
-lyrics: It's going to echo, it won't sound the same
-lyrics: You'll find one fork and a chair with three legs
-lyrics: A note on the counter, your half of the eggs
-lyrics: You told all your buddies my job was for fun
-lyrics: Well, look at the living room, look what it's done
+bars: 8
+lyrics: They mention how you like my dress
+lyrics: They ask me for my new address
+lyrics: I'd stop and let you play it shy
+lyrics: But I've been answering with mine
+
 [section bridge]
 bars: 8
-lyrics: The night of my raise at your boss's buffet
-lyrics: You laughed, and you told me to put it away
-lyrics: That won't fit a carton, it won't fit a crate
-lyrics: So keep it, it's yours, and it's long out of date
+lyrics: Close them
+lyrics: I still hear
+lyrics: Open
+lyrics: Loud and clear
+
 [section outro]
 bars: 8

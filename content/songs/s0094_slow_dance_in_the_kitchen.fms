@@ -1,61 +1,56 @@
-# i've heard that one: 2026-12-25 rewrite
+# the world is so loud: 2026-12 mainstream rewrite, batch 5
 id: s0094_slow_dance_in_the_kitchen
-title: I've Heard That One
+title: The World Is So Loud
 artist: a073_jordan_and_vee
 year: 1989
 genre: pop80s
-mood: wry, tense
+mood: melancholy, tense
 energy: 3
 tod: evening, night
 weather: any
 season: any
 phase: any
-themes: love, night, humor
+themes: love, hope
 vocal: duet
 source: library
-bpm: 92
-style: sultry 1989 new jack swing slow groove, minor key, swung drum machine, deep synth bass, smoky saxophone, husky male and dry female duet
+bpm: 109
+key: B minor
+style: Late 1980s romantic pop duet hit single built on soft electric keyboards and a slow, warm pulse. A crisp drum machine in a straight, driving beat, with clean, clipped rhythm guitar and a bold lead-synth hook. A smooth man and a velvety woman sing a duet, first in turn, then in close harmony. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 9401
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:46
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: I never talk to strangers, but
-lyrics: You talked to three, I watched you strut
-lyrics: There's something special in your face
-lyrics: You told that blonde the same about her face
-lyrics: I keep a sailboat on the bay
-lyrics: You keep a room above Ray's Tire, they say
-lyrics: I feel like I've known you all my life
-lyrics: You felt that Tuesday with the dentist's wife
+lyrics: Kill the news and pull the phone
+lyrics: Drop the blinds on all that noise
+lyrics: Leave the shouting men alone
+lyrics: Let me hear your sleepy voice
+
 [section chorus]
-bars: 8
-lyrics: I've heard that one, I've heard that one
-lyrics: You've run that line on half of Houston
-lyrics: Say something true before the night is done
-lyrics: 'Cause honey, I've heard that one
+bars: 12
+lyrics: The world is so loud
+lyrics: Come speak to me low
+lyrics: The world is so loud
+lyrics: Turn it off and go slow
+lyrics: Kiss me out loud
+lyrics: The world is so loud
+
 [section verse2]
 bars: 8
-lyrics: All right, I sell insurance, flood and fire
-lyrics: Well, look at that, a man who's not a liar
-lyrics: I'm forty-two, I've got a clicking knee
-lyrics: Careful now, you're getting close to me
-lyrics: I eat my supper standing by the sink
-lyrics: Keep talking, sugar, I might buy this drink
-lyrics: Nobody's kissed me since the Fourth of July
-lyrics: Now that one's good, and did you even try?
-[section solo]
-bars: 8
+lyrics: Men in suits are keeping score
+lyrics: Someone's marching in the street
+lyrics: I can't take it any more
+lyrics: Only you can slow my feet
+
 [section bridge]
 bars: 8
-lyrics: I was gonna say you're like the moon
-lyrics: Don't you dare
-lyrics: I was gonna say I'd call you soon
-lyrics: Call me where?
-lyrics: Then I've got nothing, not a word, not one
-lyrics: Thank God, go get your coat, the talking's done
+lyrics: Whisper (whisper)
+lyrics: Only to me
+lyrics: Whisper (whisper)
+lyrics: Quiet as can be
+
 [section outro]
-bars: 4
+bars: 8

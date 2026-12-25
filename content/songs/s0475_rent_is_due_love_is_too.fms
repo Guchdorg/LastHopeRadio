@@ -1,53 +1,58 @@
-# one drink, two liars: 2026-12-25 rewrite, model song
+# two lit windows: 2026-12 mainstream rewrite, batch 5
 id: s0475_rent_is_due_love_is_too
-title: One Drink, Two Liars
+title: Two Lit Windows
 artist: a073_jordan_and_vee
 year: 1989
 genre: pop80s
-mood: wry, tender
-energy: 3
+mood: melancholy, upbeat
+energy: 2
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, memory, night
+themes: hope, friends
 vocal: duet
 source: library
-bpm: 98
-style: smoky 1989 pop duet, slow minor groove, late night saxophone, soft synths, snapping drum machine, alternating husky male and female adult vocals, flirtatious and tense
+bpm: 80
+key: Eb major
+style: Late 1980s romantic pop duet hit single built on soft electric keyboards and a slow, warm pulse. Big, punchy drums in a slow, swaying pulse, with busy hand percussion, sweeping strings and bright horn stabs. A smooth man and a velvety woman sing a duet, first in turn, then in close harmony. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 45422
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:36
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
 bars: 4
+
 [section verse]
-bars: 8
-lyrics: You look well, I heard you moved
-lyrics: I heard you married, I hoped it was good
-lyrics: He's very kind, he's home by six
-lyrics: That's not an answer, that's a list
+bars: 4
+lyrics: He sets the table just for one
+lyrics: Then sets another, just for fun
+lyrics: She lets the television stay
+lyrics: So there is someone with something to say
+
 [section chorus]
-bars: 16
-lyrics: One drink, two liars
-lyrics: In a hotel bar by a gas log fire
-lyrics: You say you're happy, I say me too
-lyrics: And your knee hasn't moved since a quarter to two
-lyrics: One drink, two liars
-lyrics: Nobody's leaving and nobody's tired
+bars: 8
+lyrics: Two lit windows
+lyrics: Across one street
+lyrics: Two lit windows
+lyrics: Too shy to meet
+lyrics: Oh, somebody wave
+
 [section verse2]
-bars: 8
-lyrics: What about you, is there someone new
-lyrics: There's a girl in Dallas who laughs like you
-lyrics: Then why are you here with your coat still on
-lyrics: In case you said that you had to be gone
+bars: 4
+lyrics: She wears her earrings to the hall
+lyrics: In case the telephone should call
+lyrics: He knows the hour she draws the shade
+lyrics: He's practiced hello, and he's still afraid
+
 [section solo]
-bars: 8
+bars: 4
+
 [section bridge]
-bars: 8
-lyrics: I've got a room and I've got a train
-lyrics: I kept your number, I kept your name
-lyrics: Say it's too late and I'll call you a car
-lyrics: Say it again, but from where you are
+bars: 4
+lyrics: Go down the stairs
+lyrics: (go down)
+lyrics: Cross in your slippers
+lyrics: (cross now)
+
 [section outro]
 bars: 4

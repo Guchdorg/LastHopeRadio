@@ -1,53 +1,56 @@
-# with my eyes open: 2026-12-25 rewrite
+# before you say it: 2026-12 mainstream rewrite, batch 5
 id: s0097_quarter_in_the_payphone
-title: With My Eyes Open
+title: Before You Say It
 artist: a002_june_halloway
 year: 1989
 genre: pop80s
-mood: tender, melancholy
+mood: tender, tense
 energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, hope, memory
+themes: love, loss
 vocal: f
 source: library
-bpm: 88
-style: warm 1989 slow jam, minor key, deep synth bass, soft swung drum machine, electric piano, clear knowing adult female vocal, layered harmonies, grown and tender
+bpm: 71
+key: D minor
+style: Late 1980s sleek synth-pop hit single built on shimmering keyboards over a soft, driving pulse. Steady, uncluttered drums in a slinky, heavily syncopated groove, with busy hand percussion, clean, clipped rhythm guitar, bright horn stabs, warm electric piano and soft, atmospheric synth pads. A clear, knowing woman sings with quiet, confiding ease. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 9701
-form: intro verse pre-chorus chorus verse2 chorus bridge chorus outro
-# est 2:44
+form: intro verse pre chorus verse2 pre chorus solo chorus outro
 
 [section intro]
 bars: 4
+
 [section verse]
-bars: 8
-lyrics: Friday on my lunch hour at the county clerk
-lyrics: In the navy suit I'm wearing back to work
-lyrics: Last time there were lilies and a twelve-piece band
-lyrics: I shut my eyes and gave that man my hand
-[section pre-chorus]
 bars: 4
-lyrics: You ask me am I sure, you ask me why I stare
-lyrics: I'm counting every fault, and I am marrying what's there
+lyrics: Your mouth is slow
+lyrics: Your coat stays on
+lyrics: The clock forgets
+lyrics: Which side it's on
+
+[section pre]
+bars: 4
+lyrics: I can read it
+lyrics: I can read it
+
 [section chorus]
 bars: 8
-lyrics: This time I do it with my eyes open
-lyrics: I see the temper, I see the thinning hair
-lyrics: This time I know that a thing can get broken
-lyrics: With my eyes open, I'm still standing there
+lyrics: Before you say it
+lyrics: Hold me like you won't
+lyrics: Before you say it
+lyrics: Kiss me, then don't
+lyrics: Before you say it
+
 [section verse2]
-bars: 8
-lyrics: You leave your socks like somebody will come
-lyrics: You tip too little and you chew your thumb
-lyrics: I've kept my lawyer's number, just in case
-lyrics: I can sulk for a week with a stone for a face
-[section bridge]
-bars: 8
-lyrics: Then you said, "Honey, you can shut them if you like
-lyrics: I'll watch the road for both of us tonight"
-lyrics: And I nearly did it, I was halfway gone
-lyrics: And I kissed you, looking, and the kiss went on
+bars: 4
+lyrics: A glass, a key
+lyrics: A turning head
+lyrics: I hear the things
+lyrics: You haven't said
+
+[section solo]
+bars: 4
+
 [section outro]
 bars: 4
