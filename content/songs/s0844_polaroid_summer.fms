@@ -1,63 +1,59 @@
-# keep the motor running: 2026-12-25 rewrite
+# what do you call me: 2026-12 mainstream rewrite, batch 5
 id: s0844_polaroid_summer
-title: Keep the Motor Running
+title: What Do You Call Me
 artist: a074_crystal_avenue
 year: 1987
 genre: pop80s
-mood: defiant, hopeful
-energy: 5
+mood: tender, tense
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: freedom, friends, road
+themes: love, friends
 vocal: group
-bpm: 128
-style: racing 1987 pop rock, pulsing synth bass, chiming clean guitar, driving electronic drums, urgent female lead, tight female harmonies, bright
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
-# est 3:00
 source: library
+bpm: 125
+key: A minor
+style: Late 1980s nocturnal vocal-group pop hit single built on layered glassy synthesizers and clean, liquid guitar. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion, strummed acoustic guitar, warm electric piano and soft, atmospheric synth pads. Three women sing in close, silky harmony with one airy lead. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 82268
+form: intro verse pre chorus verse2 pre chorus bridge chorus outro
 
 [section intro]
-bars: 8
+bars: 12
+
 [section verse]
-bars: 16
-lyrics: Pull up by the hedges
-lyrics: Cut the headlights low
-lyrics: He's asleep in his recliner
-lyrics: In the late show glow
-lyrics: I've packed a single suitcase
-lyrics: And my grandma's sewing tin
-lyrics: If I'm not out in ten, girl
-lyrics: Don't you dare come in
+bars: 12
+lyrics: You bring me to the party
+lyrics: Your hand is on my back
+lyrics: Somebody asks you who I am
+lyrics: And you lose the track
+
+[section pre]
+bars: 4
+lyrics: Is it darling?
+lyrics: Is it friend?
+
 [section chorus]
-bars: 8
-lyrics: Keep the motor running
-lyrics: If I waver, hit the horn
-lyrics: He can keep the silver
-lyrics: He can keep the lawn
-lyrics: Keep the motor running
-lyrics: By daylight I'll be gone
+bars: 12
+lyrics: What do you call me (call me)
+lyrics: When they want to know?
+lyrics: What do you call me (call me)
+lyrics: Say it soft and slow
+
 [section verse2]
-bars: 16
-lyrics: You told me at my wedding
-lyrics: I was making a mistake
-lyrics: And I didn't call you once
-lyrics: Till Easter, for his sake
-lyrics: Twelve years, and here you are
-lyrics: In your husband's overcoat
-lyrics: You don't say "I told you"
-lyrics: But it's sitting in your throat
-[section solo]
-bars: 8
+bars: 12
+lyrics: I know the way you kiss me
+lyrics: I know the way you sleep
+lyrics: I'd like a little something
+lyrics: A word that I can keep
+
 [section bridge]
-bars: 8
-lyrics: He mumbles from the armchair,
-lyrics: "Honey, is there any pie?"
-lyrics: I stand there with my suitcase
-lyrics: And I almost start to cry
-lyrics: Then I tell him, "In the freezer,"
-lyrics: And I kiss that life goodbye
+bars: 12
+lyrics: Not maybe
+lyrics: Not someone
+lyrics: Not nearly
+lyrics: Not for fun
+
 [section outro]
-bars: 8
+bars: 12

@@ -1,59 +1,54 @@
-# nobody call home: 2026-12-25 rewrite
+# never better: 2026-12 mainstream rewrite, batch 5
 id: s1704_answering_machine_tape
-title: Nobody Call Home
+title: Never Better
 artist: a074_crystal_avenue
 year: 1988
 genre: pop80s
-mood: hopeful, tender
-energy: 4
+mood: upbeat, defiant
+energy: 5
 tod: any
 weather: any
 season: any
 phase: any
-themes: friends, freedom, road
+themes: humor, freedom
 vocal: group
-bpm: 112
-style: breezy 1988 adult pop, chiming clean guitar, bright synthesizers, steady electronic drums, warm female lead, big gang harmony chant
-seed: 51928
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:09
 source: library
+bpm: 148
+key: G major
+style: Late 1980s nocturnal vocal-group pop hit single built on layered glassy synthesizers and clean, liquid guitar. Big, punchy drums in a straight, driving beat, with busy hand percussion and soft, atmospheric synth pads. Three women sing in close, silky harmony with one airy lead. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
+seed: 51928
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
-bars: 8
+bars: 12
+
 [section verse]
-bars: 16
-lyrics: Four of us in Bev's old wagon
-lyrics: Headed for the Gulf at dawn
-lyrics: Bev has left her man a casserole
-lyrics: Jo has left a note about the lawn
-lyrics: I said, "Ladies, here's the only law,"
-lyrics: And I put it to a vote
-lyrics: "For three whole days we're no one's wife."
-lyrics: I had practiced, so I cleared my throat
+bars: 12
+lyrics: You ask me how I'm doing
+lyrics: You tilt your pretty head
+lyrics: You're hoping for a teardrop
+lyrics: I'll give you this instead
+
 [section chorus]
-bars: 8
-lyrics: Nobody call home
-lyrics: Nobody, nobody
-lyrics: Nobody call home
-lyrics: Let 'em miss you till Monday
+bars: 12
+lyrics: Never better (never better)
+lyrics: Look how well I glide
+lyrics: Never better (never better)
+lyrics: Ask the other side
+
 [section verse2]
-bars: 16
-lyrics: Second night there's Jo out in the hallway
-lyrics: Whispering about a cough
-lyrics: Bev is in the closet with the motel phone
-lyrics: Telling Ray to turn the oven off
-lyrics: Patsy says she's only getting ice
-lyrics: She's been gone an hour and she's done it twice
-lyrics: I call them amateurs and pour a round
-lyrics: And I leave the TV going for the sound
-[section solo]
-bars: 8
+bars: 12
+lyrics: I sleep like a president
+lyrics: I shine like a spoon
+lyrics: I'm learning seven languages
+lyrics: I'm leasing the moon
+
 [section bridge]
-bars: 8
-lyrics: They say, "You're tough, you never fold,
-lyrics: How do you do it? Tell us how."
-lyrics: There's a dark apartment on Eighth Street
-lyrics: And there's no one in it now
+bars: 12
+lyrics: Sorry? Sorry?
+lyrics: Were you saying something?
+lyrics: Sorry? Sorry?
+lyrics: I was busy humming
+
 [section outro]
-bars: 8
+bars: 12

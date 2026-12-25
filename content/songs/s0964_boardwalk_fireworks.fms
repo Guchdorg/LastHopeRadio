@@ -1,59 +1,59 @@
-# top of the covers: 2026-12-25 rewrite
+# talk of the room: 2026-12 mainstream rewrite, batch 5
 id: s0964_boardwalk_fireworks
-title: Top of the Covers
+title: Talk Of The Room
 artist: a180_kyle_brandon
 year: 1991
 genre: pop80s
-mood: tender, wry
-energy: 2
+mood: upbeat, tense
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: night, love
 vocal: m
 source: library
-bpm: 78
-style: silky 1991 slow jam, swung drum machine, deep synth bass, soft bell keys, finger snaps, smooth sensual adult male vocal, whispered asides, layered harmonies
+bpm: 109
+key: F# minor
+style: Early 1990s new jack swing pop hit single built on swung drum machine and a deep synth bass. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion, clean, clipped rhythm guitar and soft, atmospheric synth pads. A silky, sensual grown man sings with agile runs. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 82388
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:04
+form: intro verse pre chorus verse2 pre chorus bridge chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: You asked me to stay and you asked me to swear
-lyrics: That nothing would happen tonight
-lyrics: You've been hurried before and you've had your share
-lyrics: And the chain's on the door, that's all right
-lyrics: So I'm hanging my jacket up over the chair
-lyrics: I'm taking my watch off real slow
-lyrics: You slide under the sheet with a clip in your hair
-lyrics: And you watch to see how far I'll go
+lyrics: You came in wearing yellow
+lyrics: The music lost its place
+lyrics: The men forgot their stories
+lyrics: The women watched your face
+
+[section pre]
+bars: 4
+lyrics: I hear them, I hear them
+lyrics: Wondering who you choose
+
 [section chorus]
 bars: 8
-lyrics: I'll stay on top of the covers
-lyrics: One blanket between you and me
-lyrics: I know you've had hurrying lovers
-lyrics: I've got all night, wait and see
-lyrics: I'll stay on top of the covers
-lyrics: Till you tell me different, I'll be
+lyrics: You're the talk of the room (talk, talk)
+lyrics: And I want to be the reason
+lyrics: Talk of the room (talk, talk)
+lyrics: Let them say you left with me
+
 [section verse2]
 bars: 8
-lyrics: It's three and you're talking about your divorce
-lyrics: And the dog that he got in the deal
-lyrics: I say that's a shame, and I mean it, of course
-lyrics: With your knee close enough I can feel
-lyrics: The sheet slid an inch, it was likely the fan
-lyrics: I am looking real hard at the wall
-lyrics: I am trying to be an exceptional man
-lyrics: And I'm not enjoying it at all
+lyrics: One says you're a dancer
+lyrics: One says you're from Rome
+lyrics: I only need one answer
+lyrics: Who's taking you home?
+
 [section bridge]
 bars: 8
-lyrics: Around five you lift up the side
-lyrics: And you hold it there, letting in air
-lyrics: I say, "Are you sure?" and you sigh
-lyrics: And you say, "Ask me from under here"
+lyrics: Whisper it to me
+lyrics: Softer than that
+lyrics: Whisper it to me
+lyrics: I'll never give it back
+
 [section outro]
 bars: 8

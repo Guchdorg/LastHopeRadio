@@ -1,59 +1,55 @@
-# twelve miles of pride: 2026-12-25 rewrite
+# before the ground gives: 2026-12 mainstream rewrite, batch 5
 id: s0093_second_wind
-title: Twelve Miles of Pride
+title: Before The Ground Gives
 artist: a072_brent_ashworth
 year: 1988
 genre: pop80s
-mood: defiant, hopeful
-energy: 5
+mood: tense, hopeful
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: road, love, home
+themes: hope, love
 vocal: m
 source: library
-bpm: 132
-style: driving 1988 pop rock, crunchy electric guitar, bright synth hooks, huge gated snare, clean strong adult male vocal, shouted anthem chorus, key change at the end
+bpm: 134
+key: C minor
+style: Late 1980s polished radio pop-rock hit single built on ringing electric guitar and wide synth chords. Big, punchy drums in a bouncing, danceable groove, with a bold lead-synth hook. A clean, strong man sings with open-hearted lift. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 9301
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:40
+form: intro verse pre chorus verse2 pre chorus solo chorus outro
 
 [section intro]
-bars: 8
+bars: 12
+
 [section verse]
-bars: 16
-lyrics: I slammed the screen so hard the hinges cried
-lyrics: Said, "Keep the house, Denise, I'm done inside"
-lyrics: I took my razor and my bowling shirt
-lyrics: I left her standing there to show her what I'm worth
-lyrics: I hit the bridge at ninety, windows down
-lyrics: I sang goodbye to every light in town
-lyrics: Kentucky opened up its arms to me
-lyrics: A single man, or what I thought I'd be
+bars: 12
+lyrics: You haven't said a word since Sunday
+lyrics: I have said too much
+lyrics: A crack across the table
+lyrics: Right between our cups
+
+[section pre]
+bars: 4
+lyrics: I can feel it tilting
+lyrics: Don't think, don't stall
+
 [section chorus]
-bars: 8
-lyrics: Twelve miles of pride, that's all I had
-lyrics: Twelve miles of pride, and it ran out bad
-lyrics: The road went on, but the nerve ran dry
-lyrics: Turn it around on twelve miles of pride
+bars: 12
+lyrics: Kiss me before the ground gives
+lyrics: Shout it, but stay
+lyrics: Kiss me before the ground gives
+lyrics: Before it gives way
+
 [section verse2]
-bars: 16
-lyrics: At the Florence exit I pulled in for gas
-lyrics: I practiced being happy in the glass
-lyrics: I thought of waitresses and motel beds
-lyrics: I thought about the last damn thing she said
-lyrics: She didn't say, "Don't go," she didn't cry
-lyrics: She said, "You've got a tail light out. Drive right."
-lyrics: A woman walking out on a man that's through
-lyrics: Does not care if his tail light's out. Would you?
+bars: 12
+lyrics: Throw your glass, I'll throw my pride
+lyrics: Watch them hit the wall
+lyrics: I would rather have you furious
+lyrics: Than not have you at all
+
 [section solo]
-bars: 8
-[section bridge]
-bars: 8
-lyrics: The porch was lit, she had a bulb in hand
-lyrics: A little one, the kind that fits a sedan
-lyrics: She never looked surprised, she checked the time
-lyrics: "That's fifty minutes. Last time you made nine."
+bars: 12
+
 [section outro]
-bars: 8
+bars: 12

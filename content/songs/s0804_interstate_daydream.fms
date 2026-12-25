@@ -1,55 +1,57 @@
-# pale stripe: 2026-12-25 rewrite
+# everyone looks small: 2026-12 mainstream rewrite, batch 5
 id: s0804_interstate_daydream
-title: Pale Stripe
+title: Everyone Looks Small
 artist: a072_brent_ashworth
 year: 1987
 genre: pop80s
-mood: tense, wry
-energy: 3
+mood: melancholy, upbeat
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night, work
+themes: hope, loss
 vocal: m
-bpm: 92
-style: smoky 1987 pop rock, minor key, slow strutting groove, chorused electric guitar, saxophone, big snare, guilty low adult male vocal, soaring chorus
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:47
 source: library
+bpm: 122
+key: D major
+style: Late 1980s polished radio pop-rock hit single built on ringing electric guitar and wide synth chords. Big, punchy drums in a slinky, heavily syncopated groove, with a saxophone answering the voice. A clean, strong man sings with open-hearted lift. The delivery is dry and direct, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 82228
+form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: Sales convention, Indianapolis
-lyrics: Third night running, and nobody to miss
-lyrics: That's what I told me, that's what I said
-lyrics: While I slid off the ring by the side of the bed
-lyrics: Down in the lounge there's a woman from Gary
-lyrics: Drinking it neat, and she isn't in a hurry
+lyrics: I took the glass elevator
+lyrics: To the top of the town
+lyrics: I wanted to feel mighty
+lyrics: While I was looking down
+
 [section chorus]
 bars: 8
-lyrics: You can take off the ring
-lyrics: You can't take off the pale stripe
-lyrics: Fifteen summers, clear as anything
-lyrics: White on your finger in the bar light
+lyrics: But everyone looks small
+lyrics: From way up here
+lyrics: Everyone looks small
+lyrics: And you're not near
+
 [section verse2]
 bars: 8
-lyrics: I gave her a story, I said I was free
-lyrics: She took up my hand like she's reading for me
-lyrics: She ran her thumb over, she ran it back slow
-lyrics: God, but I wanted her, I want you to know
-lyrics: She said, "I don't mind if you're married, my friend
-lyrics: I mind that you'd lie to me. What's her name, then?"
+lyrics: The big shots and their lunches
+lyrics: The sharks in pinstripe vests
+lyrics: Are crumbs upon a tablecloth
+lyrics: I'd brush off with the rest
+
 [section solo]
 bars: 8
+
 [section bridge]
 bars: 8
-lyrics: "Joanne," I said, and it came out all wrong
-lyrics: Like the first couple words of a very old song
-lyrics: I talked about Joanne till they stacked up the chairs
-lyrics: She went up to bed, and I took the back stairs
+lyrics: Take me to the street again
+lyrics: Where one face is your size
+lyrics: I'd trade the whole horizon
+lyrics: For the trouble in your eyes
+
 [section outro]
-bars: 4
+bars: 8

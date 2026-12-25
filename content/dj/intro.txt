@@ -624,9 +624,8 @@ I've been tapping the desk. No reply.
 
 @intro_s0206_01
 #: category=intro for_song=s0206_double_shift_dreams
-Her Name on the Door, by Brent Ashworth.
-His wife gets the promotion and he gets the grocery list.
-He takes it about as well as you'd guess.
+Thin Air, from Brent Ashworth.
+I get dizzy on a step stool, so I'll just listen to him.
 
 @intro_s0208_01
 #: category=intro for_song=s0208_overtime_don_t_love_you_back
@@ -1215,9 +1214,8 @@ I'm on the radio, so I'll have to take her word.
 
 @intro_s0476_01
 #: category=intro for_song=s0476_landing_on_my_feet
-Crystal Avenue, Start With the Earrings.
-Nineteen eighty-eight, and in no hurry at all.
-I'm going to turn the lamp down in here.
+Crystal Avenue again, and bring a handkerchief.
+This is You Let Go First.
 
 @intro_s0478_01
 #: category=intro for_song=s0478_we_been_through_worse

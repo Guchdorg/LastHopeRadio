@@ -1,59 +1,54 @@
-# she doesn't work here: 2026-12-25 rewrite
+# without my armor: 2026-12 mainstream rewrite, batch 5
 id: s1078_runway_after_midnight
-title: She Doesn't Work Here
+title: Without My Armor
 artist: a220_tavia_sterling
 year: 1991
 genre: pop80s
-mood: tense, wry
-energy: 4
+mood: melancholy, tender
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: work, freedom
+themes: love, faith
 vocal: f
 source: library
-bpm: 120
-style: sleek 1991 house-pop, minor key, deep four-on-the-floor kick, stabbing house piano, rubbery synth bass, icy breathy adult female vocal, half spoken verses
+bpm: 96
+key: Eb major
+style: Early 1990s superstar dance-pop hit single built on pumping synth bass and dramatic, bold synthesizers. Hard programmed drums up front in a bouncing, danceable groove, with busy hand percussion, sweeping strings and soft, atmospheric synth pads. A bold, magnetic woman sings with cool authority, sometimes just speaking. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 7857
 form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:40
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: You want the one from the first LP
-lyrics: Who giggled sweetly on TV
-lyrics: Who let a man in a linen suit
-lyrics: Choose what she wore and what was cute
-lyrics: Who starved herself because he said
-lyrics: Then signed her songs away instead
-lyrics: And curtsied when the tour was through
-lyrics: I used to know her. So did you.
+bars: 8
+lyrics: I took the rings off slowly
+lyrics: I washed away the paint
+lyrics: I'm not the queen of anything
+lyrics: I'm no one's plaster saint
+
 [section chorus]
 bars: 8
-lyrics: She doesn't work here
-lyrics: She turned in her smile
-lyrics: She doesn't work here
-lyrics: She hasn't for a while
-lyrics: You can wave your paper, you can call her name
-lyrics: The woman at the desk is not the same
+lyrics: Here I am without my armor
+lyrics: Do you like what you see?
+lyrics: Here without my armor
+lyrics: There is only me
+
 [section verse2]
-bars: 16
-lyrics: Now Mister Bell from the seventh floor
-lyrics: Is sweating through his shirt at my door
-lyrics: He says the public wants her sweet
-lyrics: He says a grown one can't compete
-lyrics: He brings me roses, brings me terms
-lyrics: I read the small print while he squirms
-lyrics: I bought my masters back in June
-lyrics: So sit there, sweat, and hum the tune
+bars: 8
+lyrics: You loved the way I ordered
+lyrics: You loved the way I swept
+lyrics: But could you love the woman
+lyrics: Who trembled while you slept?
+
 [section bridge]
 bars: 8
-lyrics: Some nights I miss her, I confess
-lyrics: The way she trusted, more or less
-lyrics: She really thought you loved her. Sweet.
-lyrics: She'd have believed you. Have a seat.
+lyrics: Say something (say something)
+lyrics: I'm cold
+lyrics: Say something (say something)
+lyrics: Or hold
+
 [section outro]
 bars: 8

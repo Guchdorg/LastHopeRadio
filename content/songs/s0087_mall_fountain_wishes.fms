@@ -1,53 +1,54 @@
-# him or the house: 2026-12-25 rewrite
+# watch me walk back in: 2026-12 mainstream rewrite, batch 5
 id: s0087_mall_fountain_wishes
-title: Him or the House
+title: Watch Me Walk Back In
 artist: a074_crystal_avenue
 year: 1988
 genre: pop80s
-mood: wry, tender
+mood: defiant, hopeful
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: friends, love, home
+themes: hope, night
 vocal: group
 source: library
-bpm: 104
-style: polished 1988 adult pop, layered synthesizers, clean guitar, electronic drums, close female harmonies, sly lead, big questioning chorus
+bpm: 125
+key: A major
+style: Late 1980s nocturnal vocal-group pop hit single built on layered glassy synthesizers and clean, liquid guitar. A crisp drum machine in a straight, driving beat, with a bold lead-synth hook. Three women sing in close, silky harmony with one airy lead. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 8701
 form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:46
 
 [section intro]
-bars: 8
+bars: 12
+
 [section verse]
 bars: 12
-lyrics: Five of us in the kitchen the night before
-lyrics: Your dress is on a hanger on the pantry door
-lyrics: He's fifty-one, he did well in tires
-lyrics: A house in Belle Meade with three gas fires
-lyrics: We drew straws to ask you, mine came up short
-lyrics: So raise your hand, this kitchen is a court
+lyrics: You thought I slipped away
+lyrics: You thought the night was through
+lyrics: I fixed my face, I found my nerve
+lyrics: I'm coming back for you
+
 [section chorus]
-bars: 8
-lyrics: Is it him, is it him, or is it the house?
-lyrics: Is it his heart or the hardwood in the house?
-lyrics: Go on and fib to the preacher and your spouse
-lyrics: But tell us, honey, is it him or the house?
+bars: 12
+lyrics: Watch me walk back in (walk back in)
+lyrics: Head up, eyes on you
+lyrics: Watch me walk back in (walk back in)
+lyrics: I'm not done, are you?
+
 [section verse2]
 bars: 12
-lyrics: You waited doubles till your arches fell
-lyrics: You loved a picker and you loved him well
-lyrics: He sold your silver, left for Santa Fe
-lyrics: You've lived on soup since the second of May
-lyrics: You've said "claw-foot tub," you've said "central heat"
-lyrics: You haven't once said "love," and we've listened, sweet
+lyrics: Last time I let it go
+lyrics: Last time I played it small
+lyrics: This time I'll cross the whole wide floor
+lyrics: Or I won't cross at all
+
 [section bridge]
-bars: 8
-lyrics: You set your glass down slowly
-lyrics: You looked us in the eye
-lyrics: "I'm thirty-eight and tired, girls.
-lyrics: It's the house." And God, we cheered
+bars: 12
+lyrics: Say the word, say the word
+lyrics: Or look away
+lyrics: Say the word, say the word
+lyrics: I'd rather stay
+
 [section outro]
-bars: 8
+bars: 12

@@ -1,6 +1,6 @@
-# you're going back to him: 2026-12-25 rewrite
+# almost touching: 2026-12 mainstream rewrite, batch 5
 id: s1664_fountain_penny
-title: You're Going Back to Him
+title: Almost Touching
 artist: a074_crystal_avenue
 year: 1989
 genre: pop80s
@@ -10,42 +10,45 @@ tod: evening
 weather: any
 season: any
 phase: any
-themes: friends, love
+themes: love, memory
 vocal: group
 source: library
-bpm: 92
-style: nocturnal 1989 new jack slow groove, minor key, swinging drum machine, deep synth bass, warm synthesizers, pleading female lead, close harmonies
+bpm: 81
+key: Eb major
+style: Late 1980s nocturnal vocal-group pop hit single built on layered glassy synthesizers and clean, liquid guitar. A crisp drum machine in a straight, driving beat, with sharp, robotic synth stabs. Three women sing in close, silky harmony with one airy lead. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 72166
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:47
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: Good perfume on a Tuesday night
-lyrics: "Just buying stamps," you say, too bright
-lyrics: You shaved your legs, put earrings on
-lyrics: Last time you wore that, you were gone
+lyrics: Your sleeve beside my sleeve
+lyrics: A table for a while
+lyrics: You stirred and stirred your coffee
+lyrics: I memorized your smile
+
 [section chorus]
 bars: 8
-lyrics: You're going back to him, you're going back
-lyrics: You've got that look, you've got your overnight sack
-lyrics: We've hid your car keys and we will not give them back
-lyrics: But look at us and say you're not going back
+lyrics: Almost touching
+lyrics: That's as far as we would go
+lyrics: Almost touching
+lyrics: And I wonder if you know
+
 [section verse2]
 bars: 8
-lyrics: In January you couldn't eat
-lyrics: We took shifts and we rubbed your feet
-lyrics: You made us swear to hold you tight
-lyrics: If he got sweet. Well, he's sweet tonight.
-[section solo]
-bars: 8
+lyrics: I could have moved my hand
+lyrics: I could have crossed it then
+lyrics: I play that little moment
+lyrics: Again, and then again
+
 [section bridge]
 bars: 8
-lyrics: I'm last to talk, I've got no right
-lyrics: I drove to Ray's on Saturday night
-lyrics: So go if you're going, I'll watch the door
-lyrics: And I'll make the sofa up like before
+lyrics: Next time (next time)
+lyrics: No table
+lyrics: Next time (next time)
+lyrics: I take your hand and keep it
+
 [section outro]
-bars: 4
+bars: 8

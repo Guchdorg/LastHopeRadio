@@ -1,55 +1,54 @@
-# her name on the door: 2026-12-25 rewrite
+# thin air: 2026-12 mainstream rewrite, batch 5
 id: s0206_double_shift_dreams
-title: Her Name on the Door
+title: Thin Air
 artist: a072_brent_ashworth
 year: 1990
 genre: pop80s
-mood: wry, hopeful
+mood: upbeat, tender
 energy: 3
 tod: evening
 weather: any
 season: any
 phase: any
-themes: work, love, home
+themes: love
 vocal: m
-bpm: 100
-style: 1990 adult pop rock, new jack swing drum groove, warm synth pads, clean electric guitar, round synth bass, wry earnest adult male vocal, big singalong chorus
-seed: 18423
-form: intro verse chorus verse2 chorus solo bridge chorus outro
 source: library
-# est 2:34
+bpm: 84
+key: Eb major
+style: Early 1990s polished radio pop-rock hit single built on ringing electric guitar and wide synth chords. Big, punchy drums in a straight, driving beat, with sweeping strings. A clean, strong man sings with open-hearted lift. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
+seed: 18423
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: Karen made vice president at Mutual Trust
-lyrics: I bought the champagne and I raised it because
-lyrics: A man ought to smile when his wife does well
-lyrics: I smiled till my face hurt, I think you could tell
-lyrics: Her window looks down upon Fountain Square
-lyrics: I've got her list and I'm still standing there
+lyrics: I used to walk so low
+lyrics: I never raised my eyes
+lyrics: Then you said my name
+lyrics: And I began to rise
+
 [section chorus]
 bars: 8
-lyrics: Her name's on the door, her name's on the door
-lyrics: Little gold letters on the seventeenth floor
-lyrics: I used to be somebody she waited up for
-lyrics: Now I wait up, and her name's on the door
+lyrics: You've got me up in thin air
+lyrics: Where I can hardly breathe
+lyrics: Up in thin air
+lyrics: And I don't want to leave
+
 [section verse2]
 bars: 8
-lyrics: I sell aluminum siding, and it's been a slow spring
-lyrics: She picks up the dinner, she picks everything
-lyrics: I told her boss a story, too loud and too long
-lyrics: She laughed at the finish so he wouldn't know it was wrong
-lyrics: Driving home after, she didn't say a word
-lyrics: I said, "You're ashamed of me," wishing she hadn't heard
-[section solo]
-bars: 8
+lyrics: The roofs are little pictures
+lyrics: The clouds are at my knees
+lyrics: You whisper with your teeth
+lyrics: And I forget to breathe
+
 [section bridge]
 bars: 8
-lyrics: She pulled the car over on Columbia Drive
-lyrics: Said, "Who do you think keeps this woman alive?
-lyrics: I don't need a big man, I need the one I chose
-lyrics: Now get in the back seat and help me off with these clothes"
+lyrics: Don't bring me down
+lyrics: Not now, not yet
+lyrics: Don't bring me down
+lyrics: To what I was before we met
+
 [section outro]
-bars: 4
+bars: 8

@@ -1,57 +1,54 @@
-# i'll get the check: 2026-12-25 rewrite
+# after the applause: 2026-12 mainstream rewrite, batch 5
 id: s1076_candy_wrapper_crush
-title: I'll Get the Check
+title: After The Applause
 artist: a220_tavia_sterling
 year: 1985
 genre: pop80s
-mood: upbeat, defiant
-energy: 4
+mood: melancholy, upbeat
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, work, freedom
+themes: love, loss
 vocal: f
 source: library
-bpm: 116
-style: glossy 1985 dance-pop, big synth hook, slap bass, gated drum machine, handclaps, sassy commanding adult female vocal, spoken asides, champagne nightclub swagger
+bpm: 75
+key: F major
+style: Mid 1980s superstar dance-pop hit single built on pumping synth bass and dramatic, bold synthesizers. Steady, uncluttered drums in a straight, driving beat, with a bright overdriven guitar line, piano chords and warm electric piano. A bold, magnetic woman sings with cool authority, sometimes just speaking. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 7843
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:19
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
 bars: 8
-lyrics: I closed the Baltimore account
-lyrics: You wouldn't ask me the amount
-lyrics: I booked a table, best they had
-lyrics: You read the menu and looked sad
-lyrics: You saw the prices, lost your nerve
-lyrics: And asked what kind of soup they serve
+lyrics: I know just how to stand
+lyrics: I know just where to glow
+lyrics: I give them all the woman
+lyrics: They paid to see and know
+
 [section chorus]
-bars: 16
-lyrics: I'll get the check, I'll get the wine
-lyrics: I worked all week and the night is mine
-lyrics: I'll get the car, you hold my fur
-lyrics: And let the waiter call you "sir"
-lyrics: I'll get the check, put your wallet down
-lyrics: You just be the best-looking man in town
+bars: 8
+lyrics: But after the applause
+lyrics: Who unpins my hair?
+lyrics: After the applause
+lyrics: I want you there
+
 [section verse2]
 bars: 8
-lyrics: You thought I was a darling thing
-lyrics: When you made twice what I could bring
-lyrics: Now there's an office where I sit
-lyrics: And you can't stand a bit of it
-lyrics: You drink it fast, you laugh too loud
-lyrics: You tell my friends you're oh so proud
-[section solo]
-bars: 8
+lyrics: A thousand hands are clapping
+lyrics: I only count to two
+lyrics: The flowers and the shouting
+lyrics: Were never really you
+
 [section bridge]
 bars: 8
-lyrics: Last night you packed your shaving case
-lyrics: You said a man should have his place
-lyrics: I could play poor, I could act small
-lyrics: I thought it over. Not at all.
+lyrics: Lights down, shoes off
+lyrics: Nothing left to sell
+lyrics: Lights down, shoes off
+lyrics: You know me very well
+
 [section outro]
 bars: 8

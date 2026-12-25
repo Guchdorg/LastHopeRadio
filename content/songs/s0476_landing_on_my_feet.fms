@@ -1,56 +1,57 @@
-# start with the earrings: 2026-12-25 rewrite
+# you let go first: 2026-12 mainstream rewrite, batch 5
 id: s0476_landing_on_my_feet
-title: Start With the Earrings
+title: You Let Go First
 artist: a074_crystal_avenue
 year: 1988
 genre: pop80s
-mood: tender, melancholy
-energy: 2
+mood: melancholy, tender
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: loss, love
 vocal: group
 source: library
-bpm: 74
+bpm: 97
+key: C minor
+style: Late 1980s nocturnal vocal-group pop hit single built on layered glassy synthesizers and clean, liquid guitar. Hard programmed drums up front in a bouncing, danceable groove, with a saxophone answering the voice, warm electric piano and a bold lead-synth hook. Three women sing in close, silky harmony with one airy lead. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 45423
-style: sensual 1988 slow jam ballad, minor key, warm electric piano, soft drum machine, deep synth bass, breathy female lead, close lush harmonies
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 3:28
+form: intro chorus verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
-bars: 4
-[section verse]
-bars: 12
-lyrics: Put down your glass and come behind my chair
-lyrics: Slow as you like, I'm not going anywhere
-lyrics: I've had these on since a quarter after eight
-lyrics: Smiling at strangers and standing up straight
-lyrics: They pinch a little and they catch the light
-lyrics: You've been watching them swing half the night
+bars: 8
+
 [section chorus]
 bars: 8
-lyrics: Start with the earrings
-lyrics: Slowly, slowly
-lyrics: Lay them on the table
-lyrics: Side by side
-lyrics: Start with the earrings
-lyrics: We've got all night
-lyrics: Careful all day, don't be polite
+lyrics: You let go first
+lyrics: I felt your fingers leave
+lyrics: You let go first
+lyrics: Now what do I do with me?
+
+[section verse]
+bars: 8
+lyrics: We stood there on the platform
+lyrics: Smiling like we meant it
+lyrics: You said a little something
+lyrics: I pretended that I kept it
+
 [section verse2]
-bars: 12
-lyrics: Now there's the necklace with the stubborn catch
-lyrics: You squint and you mutter, you've met your match
-lyrics: I feel you breathing where my hair was pinned
-lyrics: You put your mouth there and my knees give in
-lyrics: The ring I bought the morning that I signed
-lyrics: Ease it off gently, I don't really mind
+bars: 8
+lyrics: My hand is still half open
+lyrics: It hasn't got the news
+lyrics: It's waiting in my pocket
+lyrics: For something it can't use
+
+[section solo]
+bars: 8
+
 [section bridge]
 bars: 8
-lyrics: It's been two winters since another hand
-lyrics: Did this for me, so understand
-lyrics: If I hold your wrist a little tight
-lyrics: I'm counting on you staying past tonight
+lyrics: I would have held on (held on)
+lyrics: I would have held all night
+lyrics: I would have held on (held on)
+lyrics: Till you got it right
+
 [section outro]
-bars: 4
+bars: 8

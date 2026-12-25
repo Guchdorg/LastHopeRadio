@@ -1,11 +1,11 @@
-# what did they pay you: 2026-12-25 rewrite
+# one thing i can't command: 2026-12 mainstream rewrite, batch 5
 id: s1417_photobooth_strip
-title: What Did They Pay You
+title: One Thing I Can't Command
 artist: a220_tavia_sterling
 year: 1987
 genre: pop80s
-mood: melancholy, defiant
-energy: 3
+mood: melancholy, tender
+energy: 2
 tod: any
 weather: any
 season: any
@@ -13,49 +13,38 @@ phase: any
 themes: love, loss
 vocal: f
 source: library
-bpm: 92
-style: brooding 1987 pop, minor key, slow heavy drum machine, deep synth bass, glassy electric piano, wounded low adult female vocal, big echoing chorus
+bpm: 86
+key: E major
+style: Late 1980s superstar dance-pop hit single built on pumping synth bass and dramatic, bold synthesizers. Steady, uncluttered drums in a slow, swaying pulse, with a bright overdriven guitar line, piano chords, warm electric piano and soft, atmospheric synth pads. A bold, magnetic woman sings with cool authority, sometimes just speaking. The delivery is dry and direct, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 22415
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:47
+form: intro verse chorus verse2 chorus solo chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: I saw my face beside the gum
-lyrics: Across the counter, and went numb
-lyrics: "Her Secret Nights" in yellow print
-lyrics: Page four, a lover drops a hint
-lyrics: A hint? You gave them everything
-lyrics: The way I cry before I sing
-lyrics: The pills, the debt, my mother's ring
+lyrics: I raise a single eyebrow
+lyrics: The band begins to play
+lyrics: I tap one scarlet fingernail
+lyrics: And waiters run my way
+
 [section chorus]
 bars: 8
-lyrics: What did they pay you
-lyrics: For the little things I said
-lyrics: What did they pay you
-lyrics: For the left side of my bed
-lyrics: Did you count it, did you fold it
-lyrics: Were you smiling when you sold it
-lyrics: What did they pay you
+lyrics: One thing I can't command
+lyrics: I can make a diamond crack
+lyrics: One thing I can't command
+lyrics: I can't make you want me back
+
 [section verse2]
 bars: 8
-lyrics: The scar, the lie about my age
-lyrics: Were all laid out on the second page
-lyrics: I read it through, I read it twice
-lyrics: For one mistake. That would be nice.
-lyrics: There's nothing wrong, that's what I hate
-lyrics: You even got my coffee straight
-lyrics: You wrote I hum before I wake
-lyrics: You only learn that lying awake
+lyrics: I ordered you to miss me
+lyrics: I said it to the door
+lyrics: I sent a car at midnight
+lyrics: It drove home, nothing more
+
 [section solo]
 bars: 8
-[section bridge]
-bars: 8
-lyrics: My lawyer says we'll take him down
-lyrics: We'll say he lied all over town
-lyrics: I said, "You'd better let that lie.
-lyrics: The trouble is, he told no lie."
+
 [section outro]
-bars: 4
+bars: 8

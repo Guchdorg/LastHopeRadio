@@ -1,65 +1,57 @@
-# saturday hands: 2026-12-25 rewrite
+# you may stay: 2026-12 mainstream rewrite, batch 5
 id: s1077_every_voice_in_the_house
-title: Saturday Hands
+title: You May Stay
 artist: a220_tavia_sterling
 year: 1988
 genre: pop80s
-mood: tense, defiant
-energy: 4
+mood: upbeat, tender
+energy: 3
 tod: evening
 weather: any
 season: any
 phase: any
-themes: faith, love
+themes: love
 vocal: f
 source: library
-bpm: 108
-style: dark 1988 gospel-tinged dance-pop, minor key, church organ stabs, answering choir, heavy drum machine, growling synth bass, powerful smoldering adult female vocal
+bpm: 70
+key: D minor
+style: Late 1980s superstar dance-pop hit single built on pumping synth bass and dramatic, bold synthesizers. Steady, uncluttered drums in a straight, driving beat, with piano chords and soft, atmospheric synth pads. A bold, magnetic woman sings with cool authority, sometimes just speaking. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 7850
-form: intro verse pre-chorus chorus verse2 pre-chorus2 chorus solo bridge chorus outro
-# est 2:58
+form: intro verse chorus verse2 chorus bridge chorus solo chorus chorus outro
 
 [section intro]
-bars: 8
+bars: 4
+
 [section verse]
-bars: 8
-lyrics: Deacon Raymond passes the plate
-lyrics: Gray suit pressed and his tie on straight
-lyrics: He reads the lesson, soft and slow
-lyrics: On ladies' hemlines, row by row
-[section pre-chorus]
 bars: 4
-lyrics: I fan myself and cross my knees
-lyrics: He drops his page and says, "Excuse me, please"
+lyrics: I've shown a lot of people
+lyrics: The quickest way outside
+lyrics: I never liked a toothbrush
+lyrics: That wasn't mine inside
+
 [section chorus]
-bars: 8
-lyrics: You've got a Sunday mouth
-lyrics: And Saturday hands
-lyrics: One calls me a sinner
-lyrics: And one understands
-lyrics: I can stand before my Maker
-lyrics: Can you say that, my man?
-lyrics: With your Sunday mouth
-lyrics: And your Saturday hands
-[section verse2]
-bars: 8
-lyrics: Last night you stood outside my door
-lyrics: Your hat was off, your eyes on the floor
-lyrics: You said we had to be discreet
-lyrics: You parked your car on another street
-[section pre-chorus2]
 bars: 4
-lyrics: I never minded wanting, Ray
-lyrics: I mind the things you stand and say
-[section solo]
-bars: 8
+lyrics: You may stay
+lyrics: I have thought it through
+lyrics: You may stay
+lyrics: I made room for you
+
+[section verse2]
+bars: 4
+lyrics: You didn't try to win me
+lyrics: You didn't try to tame
+lyrics: You sat there being gentle
+lyrics: And softly said my name
+
 [section bridge]
-bars: 8
-lyrics: I've got the solo, second song
-lyrics: I've had this voice my whole life long
-lyrics: The Lord has never asked me to be small
-lyrics: He made these hips, he made it all
-lyrics: So when I hold that high note, Ray
-lyrics: You'd better look the other way
+bars: 4
+lyrics: Don't look so surprised
+lyrics: I can be kind
+lyrics: Don't look so surprised
+lyrics: I changed my mind
+
+[section solo]
+bars: 4
+
 [section outro]
-bars: 8
+bars: 4

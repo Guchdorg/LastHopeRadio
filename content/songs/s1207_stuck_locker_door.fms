@@ -1,59 +1,47 @@
-# call in late: 2026-12-25 rewrite
+# your side stays empty: 2026-12 mainstream rewrite, batch 5
 id: s1207_stuck_locker_door
-title: Call In Late
+title: Your Side Stays Empty
 artist: a180_kyle_brandon
 year: 1989
 genre: pop80s
-mood: upbeat, wry
-energy: 4
+mood: melancholy, tender
+energy: 3
 tod: morning
 weather: any
 season: any
 phase: any
-themes: love, work, humor
+themes: loss, love
 vocal: m
 source: library
-bpm: 104
-style: bouncing 1989 new jack swing, crisp swung drum machine, popping synth bass, house style piano chords, smooth teasing adult male vocal, group shouts
+bpm: 70
+key: Bb major
+style: Late 1980s new jack swing pop hit single built on swung drum machine and a deep synth bass. A crisp drum machine in a straight, driving beat, with soft, atmospheric synth pads. A silky, sensual grown man sings with agile runs. The delivery is close and breathy, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 38105
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:13
+form: intro verse chorus verse2 chorus chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: It's six-fifteen, the clock goes off
-lyrics: You slap it like it owes you cash
-lyrics: You've got a desk, you've got a boss
-lyrics: You've got to make the downtown dash
-lyrics: You're hunting for your other shoe
-lyrics: I know exactly where it went
-lyrics: I kicked it clean back out of view
-lyrics: And that's a second nicely spent
+bars: 8
+lyrics: I sleep the way I used to
+lyrics: Way over to the left
+lyrics: I guard a little country
+lyrics: For someone who has left
+
 [section chorus]
 bars: 8
-lyrics: Call in late, call in late
-lyrics: Say a truck of chickens overturned across the interstate
-lyrics: Say the feathers are still flying, and he'll have to wait
-lyrics: Come on back here, baby, call in late
+lyrics: Your side stays empty
+lyrics: I smooth it with my hand
+lyrics: Your side stays empty
+lyrics: In case you change your plans
+
 [section verse2]
-bars: 16
-lyrics: You're buttoned up and halfway gone
-lyrics: You say they're counting, and they are
-lyrics: You've got your lipstick halfway on
-lyrics: You're asking where you left the car
-lyrics: You've buried Grandma twice since spring
-lyrics: You've had the flu, you've had the gout
-lyrics: Your radiator, everything
-lyrics: Has sprung a leak or given out
-[section solo]
 bars: 8
-[section bridge]
-bars: 8
-lyrics: I make the eggs, I make them slow
-lyrics: I bring them to you on a tray
-lyrics: You say, "One bite and then I go"
-lyrics: It's Wednesday noon. You took the day.
+lyrics: The pillow holds its shape
+lyrics: I never turn it round
+lyrics: Some nights I say your name
+lyrics: To hear a friendly sound
+
 [section outro]
-bars: 4
+bars: 8

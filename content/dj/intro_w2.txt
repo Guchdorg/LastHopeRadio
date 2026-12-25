@@ -152,8 +152,8 @@ Every Light Turns Red.
 
 @intro_s0340_01
 #: category=intro for_song=s0340_top_down_to_taylorsville
-Keep the Gold Watch. That's Brent Ashworth.
-A man watches a retirement party and does some math.
+Lighter Without You, by Brent Ashworth.
+He sounds thrilled about it. Somebody somewhere is not.
 
 @intro_s0342_01
 #: category=intro for_song=s0342_cross_that_bridge_tonight
@@ -287,9 +287,8 @@ Your Hair Goes Seven Ways.
 
 @intro_s0385_01
 #: category=intro for_song=s0385_ice_on_the_windshield
-She's back, and the chain stays on.
-Brent Ashworth, Say It on the Porch, nineteen eighty-six.
-The neighbors are up. So am I.
+A gentle one from Brent Ashworth.
+Soft On Purpose.
 
 @intro_s0387_01
 #: category=intro for_song=s0387_sweet_potato_love
@@ -423,9 +422,8 @@ For the ones still on the floor. Rocket Summer Club, Last Two Standing.
 
 @intro_s0430_01
 #: category=intro for_song=s0430_prom_date_roulette
-Seven years of Fridays, and one thing unsaid.
-Crystal Avenue, nineteen eighty-eight.
-I Talked You Out of Him.
+Do Not Disturb Us, by Crystal Avenue.
+It's a slow one, so I'm swaying. The chair objects.
 
 @intro_s0432_01
 #: category=intro for_song=s0432_sunday_best_on_saturday_night
@@ -554,9 +552,8 @@ Some nights the words come slow, or they don't come. This is a song for those ni
 
 @intro_s0474_01
 #: category=intro for_song=s0474_weekend_contractor
-Brent Ashworth, nineteen eighty-six, Separate Checks.
-A husband and wife go to dinner like strangers.
-Watch what she does with the onions.
+Brent Ashworth, coming down the mountain.
+The Long Way Down.
 
 @intro_s0475_01
 #: category=intro for_song=s0475_rent_is_due_love_is_too

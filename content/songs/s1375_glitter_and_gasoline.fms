@@ -1,57 +1,57 @@
-# good girls get bored: 2026-12-25 rewrite, model song
+# who owns my face: 2026-12 mainstream rewrite, batch 5
 id: s1375_glitter_and_gasoline
-title: Good Girls Get Bored
+title: Who Owns My Face
 artist: a220_tavia_sterling
 year: 1989
 genre: pop80s
-mood: tense, defiant
+mood: melancholy, tense
 energy: 5
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, freedom, love
+themes: freedom
 vocal: f
 source: library
-bpm: 120
-style: provocative 1989 dance-pop, minor key, pumping synth bass, hard club drum machine, orchestra hits, funky guitar, bold sultry adult female vocal, spoken asides, nightclub heat
+bpm: 144
+key: D minor
+style: Late 1980s superstar dance-pop hit single built on pumping synth bass and dramatic, bold synthesizers. Hard programmed drums up front in a straight, driving beat, with a bright overdriven guitar line, bright horn stabs, a saxophone answering the voice and sharp, robotic synth stabs. A bold, magnetic woman sings with cool authority, sometimes just speaking. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 18482
-form: intro verse pre-chorus chorus verse2 pre-chorus chorus solo bridge chorus outro
-# est 3:20
+form: intro chorus verse chorus verse2 chorus solo bridge chorus outro
 
 [section intro]
-bars: 8
-[section verse]
-bars: 8
-lyrics: Ten years of casseroles, ten years of pearls
-lyrics: Ten years of lunch with the other good girls
-lyrics: He's at a conference, or so he said
-lyrics: I've got a black dress and a half-cold bed
-[section pre-chorus]
-bars: 4
-lyrics: I told the sitter I'd be home by one
-lyrics: I told the mirror I was only having fun
+bars: 12
+
 [section chorus]
-bars: 16
-lyrics: Good girls get bored
-lyrics: Good girls get bored
-lyrics: I kept every rule till I couldn't keep score
-lyrics: Good girls get bored
-lyrics: So don't call me angel when I walk through the door
-lyrics: You don't know what an angel has waited for
+bars: 12
+lyrics: Who owns my face? (who, who)
+lyrics: You've got it on a wall
+lyrics: Who owns my face?
+lyrics: It isn't me at all
+
+[section verse]
+bars: 12
+lyrics: A man who sells the future
+lyrics: A man who sells the past
+lyrics: They trim me and they light me
+lyrics: They want the pose to last
+
 [section verse2]
-bars: 8
-lyrics: You're twenty-eight and you move like a dare
-lyrics: You've got one hand on the back of my chair
-lyrics: You ask if I'm married, I ask if you dance
-lyrics: My ring's in the glove box, I'm taking a chance
+bars: 12
+lyrics: Ten thousand of me smiling
+lyrics: Above the traffic roar
+lyrics: And one of me is crying
+lyrics: Behind a dressing door
+
 [section solo]
-bars: 8
+bars: 12
+
 [section bridge]
-bars: 8
-lyrics: One slow song and I felt my skin
-lyrics: Like somebody turned the power on again
-lyrics: I kissed you once and I called a cab
-lyrics: It's the best bad night that I ever had
+bars: 12
+lyrics: Turn to the left
+lyrics: Now to the right
+lyrics: Give us the eyes
+lyrics: No. Not tonight.
+
 [section outro]
-bars: 4
+bars: 12

@@ -249,9 +249,8 @@ Mine goes one way. Away.
 
 @intro_s0385_02
 #: category=intro for_song=s0385_ice_on_the_windshield
-Brent Ashworth, Say It on the Porch.
-Pride is a fine thing to stand behind.
-It's drafty out there, though.
+Soft On Purpose.
+I'm soft by accident, mostly around the middle.
 
 @intro_s0386_02
 #: category=intro for_song=s0386_bluebird_morning
@@ -515,9 +514,9 @@ I'm the last one standing here, but it's a different sort of thing.
 
 @intro_s0430_02
 #: category=intro for_song=s0430_prom_date_roulette
-Crystal Avenue is here with I Talked You Out of Him.
-She gave her friend some advice.
-It wasn't for the friend's own good.
+Crystal Avenue hung a sign on the door.
+Do Not Disturb Us.
+I'll just leave the record here and go.
 
 @intro_s0431_02
 #: category=intro for_song=s0431_grocery_store_choreography
@@ -775,9 +774,8 @@ Turn it up. She'd want that, and so would I.
 
 @intro_s0474_02
 #: category=intro for_song=s0474_weekend_contractor
-Brent Ashworth, Separate Checks.
-Twenty years married, two bills on the table.
-I'm rooting for him, quietly, from over here.
+The Long Way Down.
+It's got a bounce to it, for a sad man. I admire that in him.
 
 @intro_s0475_02
 #: category=intro for_song=s0475_rent_is_due_love_is_too
@@ -786,9 +784,8 @@ I've practiced hello. It goes fine right up until there's a person.
 
 @intro_s0476_02
 #: category=intro for_song=s0476_landing_on_my_feet
-Start With the Earrings, by Crystal Avenue.
-There's a necklace with a stubborn catch.
-I've never been so nervous about jewelry.
+You Let Go First.
+I never know what to do with my hands anyway. This doesn't help.
 
 @intro_s0477_02
 #: category=intro for_song=s0477_laid_off_but_not_laid_down

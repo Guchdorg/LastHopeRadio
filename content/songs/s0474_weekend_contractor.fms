@@ -1,55 +1,57 @@
-# separate checks: 2026-12-25 rewrite
+# the long way down: 2026-12 mainstream rewrite, batch 5
 id: s0474_weekend_contractor
-title: Separate Checks
+title: The Long Way Down
 artist: a072_brent_ashworth
 year: 1986
 genre: pop80s
-mood: melancholy, tender
-energy: 2
+mood: melancholy, upbeat
+energy: 3
 tod: evening
 weather: any
 season: any
 phase: any
-themes: love, memory, loss
+themes: loss, love
 vocal: m
 source: library
-bpm: 80
+bpm: 112
+key: F major
+style: Mid 1980s polished radio pop-rock hit single built on ringing electric guitar and wide synth chords. Big, punchy drums in a bouncing, danceable groove, with piano chords and soft, atmospheric synth pads. A clean, strong man sings with open-hearted lift. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 45421
-style: 1986 pop rock power ballad, minor key, chorused clean guitar, warm synth pads, slow huge gated drums, aching clean male vocal, soaring last chorus
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:12
+form: intro verse chorus verse2 chorus bridge solo chorus chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: Ten weeks apart and I picked the old place
-lyrics: I shaved two times and I still nicked my face
-lyrics: You came in the blue dress, or maybe it's new
-lyrics: I used to know every last thing about you
-lyrics: We talked about gutters, we talked about your mom
-lyrics: We talked like two people who're keeping it calm
+lyrics: We kissed above the weather
+lyrics: As if we'd invented air
+lyrics: You called it our forever
+lyrics: Then you took the lift from there
+
 [section chorus]
 bars: 8
-lyrics: Separate checks, you told the man
-lyrics: Separate checks, and you moved your hand
-lyrics: Twenty years married, and what comes next
-lyrics: Is you counting out ones for separate checks
+lyrics: You took the lift, I got the stairs
+lyrics: It's the long way down
+lyrics: Every landing, you're not there
+lyrics: It's the long way down
+
 [section verse2]
 bars: 8
-lyrics: I told you I've started to cook for myself
-lyrics: I didn't say most of it comes off a shelf
-lyrics: You told me you're sleeping just fine by the lake
-lyrics: With the look of a woman who's mostly awake
-lyrics: Then you reached for my plate like you've done all your life
-lyrics: And you took all my onions, and stopped with the knife
-[section solo]
-bars: 8
+lyrics: That morning we were golden
+lyrics: Champagne in paper cups
+lyrics: Your lipstick on the skyline
+lyrics: And nobody looking up
+
 [section bridge]
 bars: 8
-lyrics: In the lot you were hunting around for your keys
-lyrics: I didn't get clever, I didn't say please
-lyrics: I said, "Friday?" You studied the sky for a while
-lyrics: "You can buy," you said. I grinned for a mile.
+lyrics: Step by step (step by step)
+lyrics: Stone by stone
+lyrics: Step by step (step by step)
+lyrics: On my own
+
+[section solo]
+bars: 8
+
 [section outro]
-bars: 4
+bars: 8

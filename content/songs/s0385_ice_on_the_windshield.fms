@@ -1,59 +1,57 @@
-# say it on the porch: 2026-12-25 rewrite
+# soft on purpose: 2026-12 mainstream rewrite, batch 5
 id: s0385_ice_on_the_windshield
-title: Say It on the Porch
+title: Soft On Purpose
 artist: a072_brent_ashworth
 year: 1986
 genre: pop80s
-mood: tense, defiant
-energy: 4
+mood: tender, defiant
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, home, night
+themes: love
 vocal: m
 source: library
-bpm: 116
-style: tough 1986 pop rock, clipped electric guitar, pulsing synth bass, gated drums, minor key verses, proud rasping clean male vocal, hooky shouted chorus
+bpm: 98
+key: F major
+style: Mid 1980s polished radio pop-rock hit single built on ringing electric guitar and wide synth chords. Hard programmed drums up front in a straight, driving beat, with a saxophone answering the voice and warm electric piano. A clean, strong man sings with open-hearted lift. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 38516
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:02
+form: intro verse chorus verse2 chorus bridge solo chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Forty-six nights and you're ringing my bell
-lyrics: A suitcase, a taxi, I know you too well
-lyrics: You want to come in and hang up your coat
-lyrics: Like you went for some bread and you left me a note
-lyrics: You've cut off your hair and you've got a new scent
-lyrics: You ask have I eaten, you don't say where you went
-lyrics: I've got the chain on, I'm blocking the light
-lyrics: Nobody walks in here for free tonight
+bars: 8
+lyrics: The hard men at the counter
+lyrics: Think I've lost my spine
+lyrics: I'm carrying your high heels
+lyrics: And I'm doing fine
+
 [section chorus]
 bars: 8
-lyrics: Say it on the porch
-lyrics: Say it where the whole damn block can hear
-lyrics: You don't get the stairs, you don't get the door
-lyrics: Till you say it, say it on the porch
+lyrics: I'm soft on purpose
+lyrics: Go on, have your fun
+lyrics: Soft on purpose
+lyrics: For the only one
+
 [section verse2]
-bars: 16
-lyrics: You say he was nothing, I say he had a name
-lyrics: You say you were lonely, well, I was the same
-lyrics: Mrs. Kowalski is up with her shade
-lyrics: She's waited for this like a Christmas parade
-lyrics: "I made a mistake," well, that's pretty thin
-lyrics: You could say that to the bank and they'd let you in
-lyrics: I want the big one, I want it out loud
-lyrics: I want it in front of this sweet nosy crowd
-[section solo]
 bars: 8
+lyrics: They keep their collars stiff
+lyrics: They keep their kisses small
+lyrics: I'd rather melt like butter
+lyrics: Than never melt at all
+
 [section bridge]
 bars: 8
-lyrics: Then you set down the suitcase and looked at my feet
-lyrics: "You've got your shoes on," you said, soft and sweet
-lyrics: "A man who's asleep doesn't answer in shoes
-lyrics: You say it first, baby, and then I will too"
+lyrics: Laugh it up (laugh it up)
+lyrics: Who goes home alone?
+lyrics: Laugh it up (laugh it up)
+lyrics: I have a sweeter one
+
+[section solo]
+bars: 8
+
 [section outro]
 bars: 8

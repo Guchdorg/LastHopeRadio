@@ -1,57 +1,54 @@
-# done singing ooh: 2026-12-25 rewrite
+# which way you leaning: 2026-12 mainstream rewrite, batch 5
 id: s0924_neon_on_the_horizon
-title: Done Singing Ooh
+title: Which Way You Leaning
 artist: a074_crystal_avenue
 year: 1988
 genre: pop80s
-mood: defiant, hopeful
-energy: 5
+mood: tender, tense
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: work, freedom, night
+themes: love, night
 vocal: group
-bpm: 114
-style: bright sassy 1988 pop, punchy synth horns, clean guitar, gated electronic drums, brassy female lead, call and response female harmonies
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:57
 source: library
+bpm: 99
+key: G minor
+style: Late 1980s nocturnal vocal-group pop hit single built on layered glassy synthesizers and clean, liquid guitar. Steady, uncluttered drums in a bouncing, danceable groove, with soft, atmospheric synth pads. Three women sing in close, silky harmony with one airy lead. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 82348
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 12
-lyrics: Ten years on Music Row behind a man
-lyrics: Matching dress and a tambourine in hand
-lyrics: He got the limousine, he got the gold
-lyrics: I got to sway and smile and do as told
-lyrics: I fixed his timing and I wrote his bridge
-lyrics: I kept his brand of mustard in my fridge
+bars: 8
+lyrics: You're half turned to the door
+lyrics: You're half turned to me
+lyrics: Your coat is in your hand
+lyrics: Your eyes don't quite agree
+
 [section chorus]
 bars: 8
-lyrics: I'm done singing ooh, done singing aah
-lyrics: Done standing two steps back against the wall
-lyrics: I've got a verse of my own and a high note too
-lyrics: Find another angel, I'm done singing ooh
+lyrics: Which way you leaning?
+lyrics: Tell me with your feet
+lyrics: Which way you leaning?
+lyrics: Is it stay or retreat?
+
 [section verse2]
-bars: 16
-lyrics: Tonight he grabbed the microphone and grinned
-lyrics: He reached for the high one, the high one caved in
-lyrics: The band looked at him and the room looked at me
-lyrics: I've nailed that note since eighty-three
-lyrics: So I walked out front in my matching blue
-lyrics: And I held it till the waiters couldn't get through
-lyrics: He mouthed, "You're fired," with his face turning red
-lyrics: I sang, "Too late, sugar," right over his head
-[section solo]
 bars: 8
+lyrics: A step, and then you stop
+lyrics: A breath, and then you stall
+lyrics: I'm trying to look easy
+lyrics: I'm not easy at all
+
 [section bridge]
 bars: 8
-lyrics: All you women humming for a fee
-lyrics: Swaying while some fellow hogs the key
-lyrics: There's room out front, the light is warm and free
-lyrics: Step on up and leave him wondering, "Me?"
+lyrics: If it's goodbye, go gently
+lyrics: If it's not, come here
+lyrics: If it's goodbye, go gently
+lyrics: If it's not, come here
+
 [section outro]
 bars: 8

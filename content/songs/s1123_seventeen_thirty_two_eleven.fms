@@ -1,58 +1,54 @@
-# once more around the block: 2026-12-25 rewrite
+# keep your version: 2026-12 mainstream rewrite, batch 5
 id: s1123_seventeen_thirty_two_eleven
-title: Once More Around the Block
+title: Keep Your Version
 artist: a180_kyle_brandon
 year: 1989
 genre: pop80s
-mood: hopeful, tender
-energy: 3
+mood: melancholy, defiant
+energy: 2
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night, friends
+themes: loss
 vocal: m
 source: library
-bpm: 106
-style: warm 1989 new jack swing pop, swung drum machine, bouncing synth bass, glowing keyboard chords, smooth flirtatious adult male vocal, stacked harmonies, late night drive
+bpm: 92
+key: Eb major
+style: Late 1980s new jack swing pop hit single built on swung drum machine and a deep synth bass. Steady, uncluttered drums in a slow, swaying pulse, with strummed acoustic guitar, piano chords and soft, atmospheric synth pads. A silky, sensual grown man sings with agile runs. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 69103
-form: intro verse chorus verse2 chorus bridge chorus chorus outro
-# est 3:19
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Well, there's your building, there's your stoop
-lyrics: I ought to pull up to the curb
-lyrics: You've had your key out since the loop
-lyrics: And you haven't said a word
-lyrics: We've been friends since I sold cars
-lyrics: You've cried on me through two or three
-lyrics: I've heard about your men in bars
-lyrics: Tonight you danced like that with me
+bars: 8
+lyrics: I hear you tell it different
+lyrics: I hear I never tried
+lyrics: I hear you were the lonely one
+lyrics: I hear I'm the one who lied
+
 [section chorus]
 bars: 8
-lyrics: So once more around the block
-lyrics: Don't say pull over, don't say stop
-lyrics: If I park it, one of us has to say
-lyrics: If it's goodnight or if I stay
-lyrics: So once more around the block
+lyrics: Keep your version, baby
+lyrics: Pass it all around
+lyrics: Keep your version, baby
+lyrics: I won't shout it down
+
 [section verse2]
-bars: 16
-lyrics: Same blue mailbox, same bare tree
-lyrics: Same old man with the same old pup
-lyrics: He keeps peering in at me
-lyrics: Like he's wondering what's up
-lyrics: Ninth time by, he tips his cap
-lyrics: I think he's onto what it's about
-lyrics: Your shoes are off and in your lap
-lyrics: You don't look like you're getting out
+bars: 8
+lyrics: I know who called at midnight
+lyrics: I know who didn't call
+lyrics: I know whose arms were open
+lyrics: I'm not telling them at all
+
 [section bridge]
 bars: 8
-lyrics: The needle's lying down on E
-lyrics: We're rolling on a prayer and fumes
-lyrics: And what a shame, it looks to me
-lyrics: We'd have to walk up to your rooms
+lyrics: You still sleep in my shirt
+lyrics: The blue one, torn
+lyrics: Tell them I was cold, love
+lyrics: You know I was warm
+
 [section outro]
 bars: 8
