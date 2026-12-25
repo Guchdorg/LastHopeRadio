@@ -1,44 +1,57 @@
-# roller rink rewind: batch B04
+# she wore it better: 2026-12-25 rewrite
 id: s1248_roller_rink_rewind
-title: Roller Rink Rewind
+title: She Wore It Better
 artist: a179_chrome_parade
 year: 1986
 genre: pop80s
-mood: upbeat, wry
-energy: 5
-tod: evening
+mood: tense, wry
+energy: 4
+tod: night
 weather: any
 season: any
 phase: any
-themes: friends, memory, humor
+themes: night, love, friends
 vocal: group
 source: library
-bpm: 118
-style: dance pop, slap bass synth, electronic drums, shiny synth stabs, group chant chorus, bright mid-80s production
+bpm: 108
+style: brooding 1986 dance pop, minor key, deep slap bass synth, slow hard electronic drums, sharp synth stabs, bitter female lead, group chant chorus
 seed: 94725
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:07
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:40
 
 [section intro]
-bars: 4
+bars: 8
 [section verse]
 bars: 8
-lyrics: Skate rental smells like popcorn and feet
-lyrics: Disco ball spinning to a four-on-the-floor beat
-lyrics: Tiffany's holding the wall like a friend
-lyrics: Round and round and we never end
+lyrics: Gold with no back and a slit past the knee
+lyrics: I saved up since Easter, I bought it for me
+lyrics: He left in the winter, he said he was bored
+lyrics: He said that I dressed like the back of a drawer
+lyrics: So I came to be seen, and he saw me all right
+lyrics: With somebody new in the same thing tonight
+lyrics: Same gold, same slit, same nothing in back
+lyrics: She wears it like water, I wear it like a sack
 [section chorus]
-bars: 12
-lyrics: Roll it back, roll it back, rewind
-lyrics: Roll it back, leave the world behind
-lyrics: Roll it back, roll it back, tonight
-lyrics: Skate the whole thing one more time
-[section verse2 < verse]
-lyrics: Lights go down for the couples' skate
-lyrics: I'm holding a hand and I'm holding my weight
-lyrics: DJ says it's the last one, come on
-lyrics: Wheels on the wood and the night's still young
+bars: 8
+lyrics: She wore it better
+lyrics: God, she wore it better
+lyrics: Stare if you want to, I stared when I met her
+lyrics: And she wore it better
+[section verse2]
+bars: 8
+lyrics: We met by the towels, she looked at the floor
+lyrics: She said, "He picked it, he drove to the store"
+lyrics: He once showed me that dress in a window downtown
+lyrics: I told him I couldn't, I turned the thing down
+lyrics: She said, "I feel silly, it's tight and it's thin"
+lyrics: I said, "Honey, I'd kill to look that good in my skin"
 [section solo]
-bars: 32
+bars: 8
+[section bridge]
+bars: 8
+lyrics: So we fixed up our straps and we walked out as twins
+lyrics: Right by his table, two ladies, two grins
+lyrics: We left him three drinks and a sizable tab
+lyrics: And posed on the curb like a sister act for a cab
 [section outro]
-bars: 4
+bars: 8

@@ -1,50 +1,58 @@
-# rink lights and skate keys: batch B14
+# it zips in back: 2026-12-25 rewrite
 id: s1663_rink_lights_and_skate_keys
-title: Rink Lights and Skate Keys
+title: It Zips in Back
 artist: a179_chrome_parade
 year: 1987
 genre: pop80s
-mood: upbeat
+mood: upbeat, wry
 energy: 5
-tod: evening
-weather: clear
-season: summer
+tod: evening, night
+weather: any
+season: any
 phase: any
-themes: friends, memory, freedom
+themes: night, love, humor
 vocal: group
 source: library
 bpm: 124
-style: 1980s dance pop, slap bass synth, electronic drums, shiny synth stabs, group chant vocals, bright and bouncy
+style: sassy 1987 dance pop, bouncing slap synth bass, electronic handclaps and drums, shiny synth stabs, sultry female lead, shouting group chant chorus, major key
 seed: 72113
 form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:58
+# est 2:34
 
 [section intro]
-bars: 4
+bars: 8
 [section verse]
 bars: 8
-lyrics: Skates tied up with double knots
-lyrics: Wheels all painted blue
-lyrics: Disco ball above the floor
-lyrics: Everybody's in the groove
+lyrics: I got myself in with a hanger and wire
+lyrics: It took me an hour and I started to perspire
+lyrics: Black leather, tight, and it isn't a trick
+lyrics: I live by myself and that zipper will stick
+lyrics: So somebody here has to see me back home
+lyrics: I can't sleep in this and I can't peel alone
+lyrics: I'm checking the lineup, the suits and the slacks
+lyrics: Which one of you's careful, and which one just yaks?
 [section chorus]
 bars: 8
-lyrics: Skate key, skate key, summer, summer
-lyrics: Round and round we go
-lyrics: Skate key, skate key, summer, summer
-lyrics: Never going slow
-[section verse2 < verse]
-lyrics: Boys in mirror sunglasses
-lyrics: Girls in satin shorts
-lyrics: Couple skating backward
-lyrics: Doing all the fancy sorts
+lyrics: It zips in back, it zips in back
+lyrics: Snag it once and you don't come back
+lyrics: Who's got the nerve?
+lyrics: Who's coming with me?
+lyrics: It zips in back
+[section verse2]
+bars: 8
+lyrics: Not you with the rings, you'd be snagging the thread
+lyrics: Not you who keeps talking about money instead
+lyrics: But there by the speaker, so shy and so tall
+lyrics: He fixes old clocks and he won't rush at all
+lyrics: He's careful with small things, he's patient, he's clean
+lyrics: He blushes like no one I've ever seen
 [section solo]
-bars: 32
+bars: 16
 [section bridge]
 bars: 8
-lyrics: Lights go down, the music slows
-lyrics: Hold my hand once more
-lyrics: Round the rink we float together
-lyrics: Like we've done before
+lyrics: He got it down slowly, he hung up the dress
+lyrics: He cooked me some eggs and he cleaned up the mess
+lyrics: Now I own nothing that buttons in front
+lyrics: I bought three more zippers, I know what I want
 [section outro]
 bars: 8

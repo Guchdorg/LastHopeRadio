@@ -1,48 +1,56 @@
-# sunburn in march: batch B05
+# i sold the ring: 2026-12-25 rewrite
 id: s1291_sunburn_in_march
-title: Sunburn in March
+title: I Sold the Ring
 artist: a182_pleasure_cruise
 year: 1988
 genre: pop80s
-mood: upbeat, hopeful
-energy: 4
-tod: day
-weather: hot
-season: spring
+mood: upbeat, defiant
+energy: 5
+tod: day, evening, night
+weather: any
+season: any
 phase: any
-themes: freedom, road, friends
+themes: freedom, love, humor
 vocal: group
 source: library
-bpm: 112
-style: latin-tinged synth pop, congas, shimmering synth, funky bass, breezy group vocals, sunny and danceable, 1988 production
+bpm: 120
+style: joyous 1988 latin dance pop, major key, blazing congas, bright horns, piano montuno, slapping synth bass, exultant male lead, shouting group chorus
 seed: 70825
-form: intro verse prechorus chorus verse2 prechorus chorus solo chorus chorus outro
-# est 3:00
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:40
 
+[section intro]
+bars: 8
 [section verse]
 bars: 8
-lyrics: Packed the trunk on Friday
-lyrics: Left the winter in the drive
-lyrics: Radio's got congas going
-lyrics: Every window's down, alive
-[section prechorus]
-bars: 4
-lyrics: Sun is on my shoulder
-lyrics: Hot, hot, hot
+lyrics: She mailed it back in a padded brown sack
+lyrics: No note, not a word, not a "Don't you come back"
+lyrics: Three months of wages, two years on the plan
+lyrics: I walked down to Flagler and found me a man
+lyrics: He squinted and weighed it, he offered me half
+lyrics: I took it so fast that the fellow had to laugh
+lyrics: I said, "Brother, this morning I wanted to die
+lyrics: Tonight I want trumpets and rum and a tie"
 [section chorus]
 bars: 8
-lyrics: Sunburn in March
-lyrics: Sunburn in March
-lyrics: Take me to the water
-lyrics: Take me to the sand
-[section verse2 < verse]
-lyrics: Shells upon the dashboard
-lyrics: Salt is on my skin
-lyrics: Everybody's laughing
-lyrics: Let the good times in
-[section intro]
-bars: 4
+lyrics: I sold the ring, I sold the ring
+lyrics: Strike up the congas and let the man sing
+lyrics: The drinks are on her, I sold the ring
+[section verse2]
+bars: 8
+lyrics: A widow from Tampa is showing me how
+lyrics: I couldn't cha-cha, but look at me now
+lyrics: The diamond's a round for the whole of the bar
+lyrics: The setting's a ride in a long yellow car
+lyrics: The gold's on the table in oysters and steak
+lyrics: She never gave me such a beautiful break
 [section solo]
-bars: 20
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Somebody tells me she's out at the door
+lyrics: She heard there's a party, she's asking what for
+lyrics: Send her a drink with a paper umbrella
+lyrics: Say it's on the house of a very lucky fella
 [section outro]
-bars: 4
+bars: 8

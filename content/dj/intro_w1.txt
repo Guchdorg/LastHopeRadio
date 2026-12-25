@@ -275,8 +275,9 @@ That's about my limit too, and I don't own a car.
 
 @intro_s0094_w1_01
 #: category=intro for_song=s0094_slow_dance_in_the_kitchen tod=evening
-Slow Dance in the Kitchen, by Jordan and Vee.
-Pull the table back. Put the pot down. It's worth the minute.
+I've Heard That One, by Jordan and Vee.
+He tries every line. She scores them all.
+I took notes. I have no use for them.
 
 @intro_s0095_w1_01
 #: category=intro for_song=s0095_sun_through_the_screen_door tod=morning

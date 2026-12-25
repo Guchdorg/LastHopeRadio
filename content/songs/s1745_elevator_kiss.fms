@@ -1,48 +1,59 @@
-# elevator kiss: batch B16
+# before you sign: 2026-12-25 rewrite
 id: s1745_elevator_kiss
-title: Elevator Kiss
+title: Before You Sign
 artist: a073_jordan_and_vee
 year: 1989
 genre: pop80s
-mood: tender, upbeat
-energy: 3
-tod: evening
+mood: melancholy, tender
+energy: 2
+tod: day, evening
 weather: any
-season: spring
+season: any
 phase: any
-themes: love, small_town, humor
+themes: love, loss, memory
 vocal: duet
 source: library
-bpm: 100
-style: romantic pop duet, late 1980s, soft synths, drum machine, saxophone, smooth male and female vocals
+bpm: 88
+style: 1989 adult pop power ballad duet, minor key, wide synth pads, gated drums, mournful saxophone, strained male voice and clear stubborn female voice
 seed: 49175
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:53
+form: intro verse chorus verse2 chorus bridge chorus outro
+# est 2:32
 
 [section intro]
 bars: 4
 [section verse]
 bars: 8
-lyrics: Seventh floor and we're stuck again
-lyrics: The music's playing something soft
-lyrics: You say hello, I say hello
-lyrics: Your eyes are what I'm after
+lyrics: The lawyer stepped out and he left us the pen
+lyrics: Don't start with that voice, Curtis, don't start again
+lyrics: Page number seven, you're keeping my name
+lyrics: It's on all my cards, it's a pain to rename
+lyrics: Page number nine says I'm getting the bed
+lyrics: I don't want it, it still has the dent from your head
 [section chorus]
 bars: 8
-lyrics: Elevator kiss, elevator kiss
-lyrics: Between the floors, I found my bliss
-lyrics: Elevator kiss, elevator kiss
-lyrics: Never knew that I could miss
-[section verse2 < verse]
-lyrics: Doors come open, lights come on
-lyrics: We walk out into the hall
-lyrics: Phone numbers on a matchbook cover
-lyrics: Best thing that happened to us all
-[section solo]
-bars: 16
+lyrics: Before you sign, before you sign
+lyrics: Look up from that paper one more time
+lyrics: If all you see's that driveway, then it's fine
+lyrics: But look at me before you sign
+[section verse2]
+bars: 8
+lyrics: You had eight years to look up from your plate
+lyrics: I'm looking now
+lyrics: Well, now's pretty late
+lyrics: I sat in the driveway an hour or more
+lyrics: You never once came out to open the door
+lyrics: I thought you were hunting around for your keys
+lyrics: I was hunting for one reason not to leave
+lyrics: I told you in June, do you even recall?
+lyrics: You turned up the ballgame and walked down the hall
 [section bridge]
 bars: 8
-lyrics: Go up, go down
-lyrics: I'm at the right level now
+lyrics: My hand isn't steady
+lyrics: Then put the thing down
+lyrics: And if I do that, will you still be around
+lyrics: Next winter, when pipes freeze and money is low?
+lyrics: I want to, I'll try, that's as much as I know
+lyrics: That's more than I had
+lyrics: Tell the man he can go
 [section outro]
 bars: 4

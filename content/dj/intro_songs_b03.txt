@@ -128,9 +128,9 @@ I was braced for a fight. They opened a jug.
 
 @intro_s1206_01
 #: category=intro for_song=s1206_skate_key_summer
-Chrome Parade, Skate Key Summer.
-I wore the key on a shoelace around my neck, like a very small, very optimistic dog tag.
-Anyway, roll.
+Chrome Parade, Out by Fall.
+She changes men the way you change a jacket.
+This one's still here in October. Good for him.
 
 @intro_s1207_01
 #: category=intro for_song=s1207_stuck_locker_door
@@ -140,9 +140,9 @@ I haven't got a boss anymore, so I'm fine.
 
 @intro_s1208_01
 #: category=intro for_song=s1208_siesta_by_the_sprinkler
-Pleasure Cruise with Siesta by the Sprinkler.
-It's a song with no worries in it, and that is a skill.
-I'd like to learn it. Lawn chair, anyone?
+Pleasure Cruise, Good on the Boat.
+A parking attendant finds a new line of work.
+I don't think there's a pension.
 
 @intro_s1209_01
 #: category=intro for_song=s1209_dryer_lint_confessions

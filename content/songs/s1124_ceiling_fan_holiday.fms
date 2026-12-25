@@ -1,50 +1,57 @@
-# ceiling fan holiday: est 3:00
+# gone on sunday: 2026-12-25 rewrite
 id: s1124_ceiling_fan_holiday
-title: Ceiling Fan Holiday
+title: Gone on Sunday
 artist: a182_pleasure_cruise
 year: 1988
 genre: pop80s
-mood: upbeat, peaceful
+mood: melancholy, tender
 energy: 3
-tod: day
-weather: hot
-season: summer
+tod: evening, night
+weather: any
+season: any
 phase: any
-themes: home, love, humor
+themes: love, memory, work
 vocal: group
 source: library
-bpm: 112
-style: latin-tinged synth pop, congas, shimmering synth, funky bass, breezy group vocals, latin-tinged 1980s synth pop, congas, shimmering synth, funky bass, breezy group vocals, lazy tropical groove
+bpm: 104
+style: moody 1988 latin pop, minor key, slow burning congas, liquid synth bass, nylon guitar, warm night synths, smoky male lead with close group harmonies
 seed: 94790
-form: intro verse chorus verse2 chorus bridge solo chorus outro
-# est 3:00
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:46
 
 [section intro]
-bars: 4
+bars: 8
 [section verse]
 bars: 8
-lyrics: Ninety-eight degrees and the screen door's stuck
-lyrics: Lemonade pitcher and a little bad luck
-lyrics: Ceiling fan turning like a lazy hand
-lyrics: Pretend that we're dancing on a tropical sand
+lyrics: You're in from Toledo, you've got seven nights
+lyrics: A ring in your handbag, a finger gone white
+lyrics: I'm shaking the daiquiris down by the pool
+lyrics: I've seen this a hundred times, I'm nobody's fool
+lyrics: You tip like a stranger, you kiss like a wife
+lyrics: Who saved for one week all the rest of her life
+lyrics: Room six-eleven, the curtains drawn tight
+lyrics: We sleep through the mornings and start up at night
 [section chorus]
 bars: 8
-lyrics: Ceiling fan holiday, spinning slow
-lyrics: Take me to the islands, but we don't go
-lyrics: Ceiling fan holiday, in the shade
-lyrics: Living on a dream that the breeze has made
-[section verse2 < verse]
-lyrics: Popsicle melting down my wrist
-lyrics: Ice cube circling in the list
-lyrics: Rolled-up newspaper for a fan
-lyrics: Island paradise in a card table plan
+lyrics: You're gone on Sunday, gone on Sunday
+lyrics: Don't say you'll write me, don't say you might stay
+lyrics: Hold me like Friday is all that we've got
+lyrics: You're gone on Sunday, ready or not
+[section verse2]
+bars: 8
+lyrics: Wednesday you asked what a bartender makes
+lyrics: I raised it a little, for both of our sakes
+lyrics: Thursday you cried and you blamed it on rum
+lyrics: Friday I showed you the street I come from
+lyrics: You stood on the sidewalk in white linen shoes
+lyrics: And looked at my window like reading bad news
+[section solo]
+bars: 8
 [section bridge]
 bars: 8
-lyrics: Palm trees painted on the wall
-lyrics: Radio playing a steel-drum call
-lyrics: We don't need a ticket, don't need a plane
-lyrics: Just a fan and the ceiling again
-[section solo]
-bars: 28
+lyrics: Sunday your taxi pulls out from the door
+lyrics: A new load of sunburns comes in like before
+lyrics: A brunette from Dayton sits down with a sigh
+lyrics: I ask what she's drinking and can't meet her eye
 [section outro]
-bars: 4
+bars: 8

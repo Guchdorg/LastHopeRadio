@@ -128,9 +128,9 @@ Thursday Woman. It got to me a bit.
 
 @intro_s1122_01
 #: category=intro for_song=s1122_roller_rink_rendezvous
-Chrome Parade is a record you can wear.
-This is Roller Rink Rendezvous.
-I fall a lot at roller rinks. I fall with style.
+Chrome Parade, Say I Look Good.
+She got dressed for two hours, and she wants a review.
+You look great. There, I've done my part.
 
 @intro_s1123_01
 #: category=intro for_song=s1123_seventeen_thirty_two_eleven
@@ -140,9 +140,10 @@ This is Once More Around the Block.
 
 @intro_s1124_01
 #: category=intro for_song=s1124_ceiling_fan_holiday
-Pleasure Cruise sounds like a vacation I've never taken.
-Ceiling Fan Holiday. My ceiling fan wobbles. It's a rumba.
-Here it is.
+Pleasure Cruise, Gone on Sunday.
+A bartender, a woman with seven nights, and no future.
+He says he's seen it all before.
+He hasn't.
 
 @intro_s1125_01
 #: category=intro for_song=s1125_cashier_number_four

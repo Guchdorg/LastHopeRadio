@@ -103,8 +103,9 @@ I am in mine. Hello.
 
 @intro_s1003_01
 #: category=intro for_song=s1003_neon_taxi_wet_street
-Chrome Parade, with Neon Taxi, Wet Street.
-It is raining on a city, there are lights, and there is a synthesizer. Nothing else is needed.
+Chrome Parade, with Not in Those Shoes.
+A file clerk runs the door of a nightclub.
+I'm wearing slippers, so I'm out.
 
 @intro_s1004_01
 #: category=intro for_song=s1004_cash_it_and_dance

@@ -128,9 +128,9 @@ It works, and that's the trouble.
 
 @intro_s1248_01
 #: category=intro for_song=s1248_roller_rink_rewind
-Chrome Parade, with Roller Rink Rewind.
-I fell down at every rink in Nelson County.
-This song is much better at staying upright than I am.
+Chrome Parade, She Wore It Better.
+Two women, one dress, one man who should worry.
+My shirt has never had a rival. It's safer.
 
 @intro_s1249_01
 #: category=intro for_song=s1249_gym_locker_numbers
@@ -140,9 +140,10 @@ Go Ahead and Dance.
 
 @intro_s1250_01
 #: category=intro for_song=s1250_ceiling_fan_island
-Pleasure Cruise, with Ceiling Fan Island.
-My fan has one speed, which is thinking about it.
-Close your eyes and pretend it's a tropical breeze.
+Pleasure Cruise, with Every August.
+He swears off her every June.
+Then August comes around.
+I've seen your calendar, sir. Stay home.
 
 @intro_s1251_01
 #: category=intro for_song=s1251_paper_cut_weather

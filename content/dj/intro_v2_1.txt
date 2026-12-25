@@ -491,8 +491,10 @@ If you're slamming a door tonight, check your tail light first.
 
 @intro_s0094_02
 #: category=intro for_song=s0094_slow_dance_in_the_kitchen
-Leave the dishes. Seriously. Jordan and Vee, Slow Dance in the Kitchen, eighty-nine.
-Yes, it's sappy. Yes, I'm playing it anyway.
+Jordan and Vee, from eighty-nine.
+This one is called I've Heard That One.
+The man sells flood insurance.
+I'm rooting for him, against my better judgment.
 
 @intro_s0095_02
 #: category=intro for_song=s0095_sun_through_the_screen_door
@@ -1522,8 +1524,9 @@ Please don't ask me to pass the salt.
 
 @intro_s0295_02
 #: category=intro for_song=s0295_who_blinks_first
-Counting looks across a crowded floor. Jordan and Vee, eighty-nine.
-Who Blinks First. Don't look away yet.
+You Started It, Jordan and Vee, eighty-nine.
+A married couple comes home from a party.
+I'd leave the room, but I'm the one playing it.
 
 @intro_s0296_02
 #: category=intro for_song=s0296_dress_rehearsal_heart

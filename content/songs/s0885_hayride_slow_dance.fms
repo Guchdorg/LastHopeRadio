@@ -1,59 +1,56 @@
-# just the slow one: batch Y
+# my terms: 2026-12-25 rewrite
 id: s0885_hayride_slow_dance
-title: Just the Slow One
+title: My Terms
 artist: a073_jordan_and_vee
 year: 1989
 genre: pop80s
-mood: tender, wry
+mood: tense, defiant
 energy: 3
-tod: evening
+tod: evening, night
 weather: any
 season: any
 phase: any
-themes: love, memory
+themes: love, home, night
 vocal: duet
-bpm: 104
-style: romantic pop duet, soft synths, drum machine, saxophone, smooth male and female vocals, late 1980s romantic pop duet, soft synths, drum machine, saxophone, smooth male and female vocals
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:05
 source: library
+bpm: 100
+style: dark 1989 synth pop duet, minor key, slow swung drum machine, brooding synth bass, cold electric piano, hard-edged female lead, pleading low male voice
 seed: 82309
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:33
 
 [section intro]
 bars: 4
 [section verse]
-bars: 16
-lyrics: I saw you by the wedding cake
-lyrics: In that blue dress I used to know
-lyrics: You're staring, that's your first mistake
-lyrics: I came to kiss the bride and go
-lyrics: It's been a year, you've lost the beard
-lyrics: You've learned to tie a decent tie
-lyrics: The band is worse than what I feared
-lyrics: Then dance with me and tell me why
+bars: 8
+lyrics: One in the morning, you've got nerve to knock
+lyrics: I sat in the car for an hour down the block
+lyrics: Eight months, Darrell, not a card, not a line
+lyrics: I drove by on Sundays, I could see you were fine
+lyrics: You saw the new paint and you saw the new lock
+lyrics: And you stood there a minute, and still you knocked
 [section chorus]
 bars: 8
-lyrics: Just the slow one, only the slow one
-lyrics: No talking about the lawyers or the car
-lyrics: Just the slow one, one little slow one
-lyrics: Then you go back to whoever you are
-[section verse2 < verse]
-bars: 16
-lyrics: Your hand still finds that very place
-lyrics: You still step only on my right
-lyrics: Don't put that look upon your face
-lyrics: Don't wear that same perfume tonight
-lyrics: You kept the dog, I kept the flat
-lyrics: I got the couch, you got the chairs
-lyrics: We signed our names and that was that
-lyrics: So why's your nose down in my hair
+lyrics: My terms, this time it's my terms
+lyrics: My bed and my rules till somebody learns
+lyrics: Take 'em or leave 'em, it's my terms
+[section verse2]
+bars: 8
+lyrics: I'll take the sofa, I'll take out the trash
+lyrics: You'll tell me her name and you'll tell me the cash
+lyrics: Her name doesn't matter, it was over by May
+lyrics: Then why did you wait till December to say?
+lyrics: I was ashamed, and that's all that I've got
+lyrics: Be ashamed here, it's the best thing you brought
 [section solo]
 bars: 8
 [section bridge]
 bars: 8
-lyrics: The song is done, the lights are up
-lyrics: They're stacking chairs around our feet
-lyrics: You haven't moved, I haven't stopped
-lyrics: We're dancing to the sweeper's beat
+lyrics: One more condition and I'm saying it low
+lyrics: Don't let me soften, don't let me go slow
+lyrics: I kept your side warm and I hate that you know
+lyrics: I didn't hear that
+lyrics: That's smart
+lyrics: Keep it so
 [section outro]
 bars: 4

@@ -1,44 +1,66 @@
-# saturday starts at eight: batch X
+# not so fast: 2026-12-25 rewrite
 id: s0843_saturday_starts_at_eight
-title: Saturday Starts at Eight
+title: Not So Fast
 artist: a073_jordan_and_vee
 year: 1989
 genre: pop80s
-mood: upbeat, hopeful
-energy: 5
-tod: evening
-weather: clear
-season: summer
+mood: wry, tense
+energy: 4
+tod: evening, night
+weather: any
+season: any
 phase: any
-themes: love, freedom
+themes: love, night
 vocal: duet
-bpm: 124
-style: romantic pop duet, soft synths, drum machine, saxophone, smooth male and female vocals, romantic pop duet, bouncy drum machine, bright saxophone and synth, smooth male and female vocals, late 1980s, dance floor
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:58
 source: library
+bpm: 96
+style: steamy 1989 new jack swing duet, minor key, hard swung drum machine, fat synth bass, orchestra hits, breathy commanding female and eager male voices
 seed: 82267
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:40
 
 [section intro]
 bars: 4
 [section verse]
 bars: 8
-lyrics: Hairspray, perfume, the car is warm
-lyrics: I'm in my heels, I'm out the door
-lyrics: Radio's up and the sky's on fire
-lyrics: We've got all night, and we won't tire
+lyrics: Door's not shut
+lyrics: So shut the door
+lyrics: Shoes are off
+lyrics: I'll need some more
+lyrics: Three weeks in Tulsa, I thought of this room
+lyrics: Then don't you go spending it all too soon
+lyrics: I ran two stairs at a time to get here
+lyrics: Sit and get your breath back, dear
 [section chorus]
 bars: 8
-lyrics: Saturday starts at eight
-lyrics: We can't be late
-lyrics: Saturday starts at eight
-lyrics: Dance with me, mate
-[section verse2 < verse]
-lyrics: Roller rink lights in the neon blue
-lyrics: Everybody's looking at me and you
-lyrics: Spin the chorus, spin it round
-lyrics: Feet don't touch the ground
+lyrics: Not so fast
+lyrics: (Come on, come on)
+lyrics: Not so fast
+lyrics: (The night's half gone)
+lyrics: If you want it good, then make it last
+lyrics: Uh-uh, baby
+lyrics: Not so fast
+[section verse2]
+bars: 8
+lyrics: One button down
+lyrics: And five to go
+lyrics: You're killing me
+lyrics: I'm killing you slow
+lyrics: Let me put the record on the other side
+lyrics: You can flip it over when you've learned to glide
+lyrics: I drove from the airport and ran every light
+lyrics: Then you've made good time, and we've got all night
 [section solo]
-bars: 44
+bars: 8
+[section bridge]
+bars: 8
+lyrics: Now I'm in no hurry at all
+lyrics: Is that so?
+lyrics: I could read the paper, I could paint the hall
+lyrics: Don't you go
+lyrics: You said slow
+lyrics: I know what I said
+lyrics: Then why are you pulling me?
+lyrics: It's been three weeks, go ahead
 [section outro]
 bars: 4

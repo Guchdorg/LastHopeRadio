@@ -1,47 +1,60 @@
-# who blinks first: est 2:58
+# you started it: 2026-12-25 rewrite
 id: s0295_who_blinks_first
-title: Who Blinks First
+title: You Started It
 artist: a073_jordan_and_vee
 year: 1989
 genre: pop80s
-mood: upbeat, wry
+mood: wry, defiant
 energy: 4
-tod: evening
+tod: evening, night
 weather: any
 season: any
 phase: any
-themes: love, humor
+themes: love, humor, night
 vocal: duet
 source: library
-bpm: 124
-style: romantic pop duet, soft synths, drum machine, saxophone, smooth male and female vocals, late 1980s dance pop duet, sparkly synth hooks, tight drum machine, funky bass, male and female voices playfully trading lines, bright and flirty
+bpm: 112
+style: bright 1989 new jack swing duet, house piano, snapping drum machine, punchy synth bass, orchestra hits, heated male and female adult voices trading lines
 seed: 11026
 form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:34
 
-[section verse]
-bars: 8
-lyrics: Across the crowded floor, I've been counting your looks
-lyrics: You've been checking me over like a stack of books
-lyrics: I'll look away if you will, I'll look back if you won't
-lyrics: Somebody's gonna cave, and I swear it won't be me
-[section chorus]
-bars: 8
-lyrics: Who blinks first, who blinks first
-lyrics: Who makes the move, who says it first
-lyrics: Who blinks first, who says hello
-lyrics: I'm counting down from three, here we go
-[section verse2 < verse]
-lyrics: Your friends are laughing, and my friends are too
-lyrics: I'm pretending I've got something to do
-lyrics: I fix my sleeve and I check the time
-lyrics: Then I take a breath, and I cross the line
-[section bridge]
-bars: 8
-lyrics: One, two, three
-lyrics: Hi, you and me
 [section intro]
 bars: 8
+[section verse]
+bars: 8
+lyrics: You laughed at every word that banker said
+lyrics: He's funny, Ray, he's funnier than you said
+lyrics: You touched his sleeve, I saw you, twice or more
+lyrics: You filled that redhead's glass, then filled some more
+lyrics: She's in accounting, someone had to be kind
+lyrics: You were so kind you nearly lost your mind
+lyrics: I drove us home and didn't say a word
+lyrics: You ran two lights, that's the loudest thing I've heard
+[section chorus]
+bars: 8
+lyrics: You started it, you started it
+lyrics: With your tie pulled loose, you started it
+lyrics: I was mad as hell till you kicked off your shoes
+lyrics: You started it
+[section verse2]
+bars: 8
+lyrics: I only danced because you wouldn't stand
+lyrics: You didn't ask me, you just stuck out your hand
+lyrics: Is that the dress you wore to start a war?
+lyrics: It's on the floor, so what's the fighting for?
+lyrics: Say that you're jealous, say it to my face
+lyrics: I'm jealous, Dana, come and plead your case
+lyrics: You think a kiss is gonna fix your crime?
+lyrics: It fixed it Sunday and it fixed it last time
 [section solo]
-bars: 28
+bars: 8
+[section bridge]
+bars: 8
+lyrics: We've had this fight since nineteen eighty-two
+lyrics: Same opening number, same ending too
+lyrics: I wouldn't trade it for a quiet life
+lyrics: Say that again
+lyrics: You heard me, wife
 [section outro]
 bars: 8

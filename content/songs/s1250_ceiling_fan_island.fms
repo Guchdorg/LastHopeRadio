@@ -1,44 +1,55 @@
-# ceiling fan island: batch B04
+# every august: 2026-12-25 rewrite
 id: s1250_ceiling_fan_island
-title: Ceiling Fan Island
+title: Every August
 artist: a182_pleasure_cruise
 year: 1988
 genre: pop80s
-mood: upbeat, wry
+mood: melancholy, wry
 energy: 3
-tod: day
-weather: hot
-season: summer
+tod: night, evening
+weather: any
+season: any
 phase: any
-themes: freedom, humor, home
+themes: love, memory, road
 vocal: group
 source: library
-bpm: 108
-style: latin-tinged synth pop, congas, shimmering synth, funky bass, breezy group vocals, hot-weather vacation feel, 1980s
+bpm: 100
+style: humid 1988 latin synth pop, minor key, soft congas, round synth bass, electric piano, wistful saxophone, tired male lead with sighing group harmonies
 seed: 76355
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:07
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:33
 
 [section intro]
 bars: 4
 [section verse]
 bars: 8
-lyrics: August in Kentucky, ninety-six degrees
-lyrics: The fan is spinning, and I'm on my knees
-lyrics: Lemonade ice cubes in a plastic cup
-lyrics: A picture of the ocean on the can
+lyrics: I've got a good job in Atlanta, I do
+lyrics: I've got a nice woman with no reason to
+lyrics: We're pricing a house with a lawn and a drive
+lyrics: And I've got a fake meeting in Miami at five
+lyrics: You don't look surprised when I stand at your gate
+lyrics: You've already bought limes, you've got out two plates
+lyrics: You ask how I've been, and before I get through
+lyrics: You're pulling my tie off the way that you do
 [section chorus]
 bars: 8
-lyrics: Ceiling fan island, let me stay
-lyrics: Ceiling fan island, far away
-lyrics: Ceiling fan island, spin it slow
-lyrics: Sand in my sock and nowhere to go
-[section verse2 < verse]
-lyrics: Paper umbrella in my iced tea
-lyrics: The cat on the couch is melting, like me
-lyrics: Tropical tape in the stereo
-lyrics: Palm trees waving in the cassette glow
-[section solo]
-bars: 32
-[section outro]
+lyrics: Every August, every August
+lyrics: Like a fool with a ticket, I come back to you
+lyrics: I swear that it's over, I swear it in June
+lyrics: Every August I'm here, and I'm leaving too soon
+[section verse2]
 bars: 8
+lyrics: There's a man's silver wristwatch you slide out of view
+lyrics: I don't ask his month, and I don't want you to
+lyrics: You taste like the summer I should have stayed here
+lyrics: I say that out loud and you say, "Drink your beer"
+[section solo]
+bars: 8
+[section bridge]
+bars: 8
+lyrics: I saw your calendar by the back door
+lyrics: October says Julio, May says Salvador
+lyrics: And August says me with a circle in red
+lyrics: I tore up my ticket, then taped it instead
+[section outro]
+bars: 4

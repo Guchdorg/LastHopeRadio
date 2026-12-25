@@ -1645,21 +1645,25 @@
   ]
  },
  "s0094_slow_dance_in_the_kitchen": {
-  "total": 3.9,
+  "total": 4.2,
+  "best": "You keep a room above Ray's Tire, they say",
+  "worst": "There's something special in your face",
+  "note": "The pickup lines knocked down one by one give the duet real wit and a clean arc to the point where he runs out of talk.",
+  "fix": "Smooth the chorus's 'You've run that line on half of Houston' so it sits on the beat as cleanly as the title does.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 3,
-   "detail": 4,
-   "craft": 4,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.5,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.5,
+   "hook": 4.0
   },
-  "best": "just the hum of the fridge and the warmth of your hand",
-  "worst": "but we're not in a hurry to meet",
-  "note": "The fridge-hum chorus and the savings-on-this-house bridge give a familiar domestic romance real warmth, though verse 2 drifts and nothing lets the two voices answer each other.",
-  "fix": "Rewrite verse 2 as a second voice's reply, replacing the passerby with something that happened in that kitchen."
+  "ratings": [
+   4.0,
+   4.4
+  ]
  },
  "s0095_sun_through_the_screen_door": {
   "total": 3.1,
@@ -4976,21 +4980,25 @@
   ]
  },
  "s0295_who_blinks_first": {
-  "total": 3.6,
+  "total": 4.0,
+  "best": "You ran two lights, that's the loudest thing I've heard",
+  "worst": "It fixed it Sunday and it fixed it last time",
+  "note": "A lively married quarrel that turns into bed, carried by good trade-off lines though it goes round rather than forward.",
+  "fix": "Let the bridge raise a stake that could actually end the marriage before the kiss settles it.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 4
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 3.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "You've been checking me over like a stack of books",
-  "worst": "Somebody's gonna cave, and I swear it won't be me",
-  "note": "A fun flirt-off with a catchy countdown, but it hardly sounds written for two voices trading lines.",
-  "fix": "Split the verses into clear his-and-hers answers and fix the unrhymed fourth line of verse 1."
+  "ratings": [
+   3.9,
+   4.1
+  ]
  },
  "s0296_dress_rehearsal_heart": {
   "total": 3.3,
@@ -14116,21 +14124,25 @@
   "fix": "Replace 'we'll make it great' with something a man from Berea would say and tell us where the friend is going."
  },
  "s0843_saturday_starts_at_eight": {
-  "total": 3.0,
+  "total": 3.4,
+  "best": "You can flip it over when you've learned to glide",
+  "worst": "(rewritten since)",
+  "note": "Heat and banter with no situation under it, so it stays on one note from the door to the last chorus.",
+  "fix": "Say why tonight matters, a week apart or a fight just ended, and let the bridge turn on it.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 2,
-   "hook": 3
+   "title": 3.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 3.5,
+   "idea": 2.5,
+   "detail": 3.5,
+   "craft": 3.5,
+   "hook": 3.5
   },
-  "best": "Hairspray, perfume, the car is warm",
-  "worst": "Dance with me, mate",
-  "note": "Bright and period-right, but 'mate' from a Houston duet sinks the chorus.",
-  "fix": "Replace 'Dance with me, mate' with a line in American voice, and give the male singer his own verse."
+  "ratings": [
+   3.1,
+   3.7
+  ]
  },
  "s0844_polaroid_summer": {
   "total": 3.7,
@@ -14841,24 +14853,24 @@
   "fix": "Give the dance a named move in the chorus instead of 'do the stuff'."
  },
  "s0885_hayride_slow_dance": {
-  "total": 4.25,
-  "best": "We're dancing to the sweeper's beat",
-  "worst": "You kept the dog, I kept the flat",
-  "note": "A divorced pair at a wedding, funny and tender, with a bridge that leaves them still dancing.",
-  "fix": "Change the British 'flat' to something a Houston couple would say.",
+  "total": 3.65,
+  "best": "I kept your side warm and I hate that you know",
+  "worst": "(rewritten since)",
+  "note": "A hard-edged reconciliation with real tension, but the unmarked trading of lines and clipped replies blur who says what.",
+  "fix": "Cut the knot around the painted lock and the knock so the first verse reads at one hearing.",
   "scores": {
-   "title": 4.0,
+   "title": 3.0,
    "genre": 4.0,
-   "era": 4.5,
+   "era": 4.0,
    "artist": 4.5,
-   "idea": 5.0,
-   "detail": 4.5,
-   "craft": 4.0,
-   "hook": 4.0
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 3.0,
+   "hook": 3.5
   },
   "ratings": [
-   4.4,
-   4.1
+   3.4,
+   3.9
   ]
  },
  "s0886_let_her_go_slow": {
@@ -16209,21 +16221,25 @@
   ]
  },
  "s0965_busy_signal_heart": {
-  "total": 3.3,
+  "total": 4.1,
+  "best": "I've never been higher than a ceiling fan",
+  "worst": "One in each pocket, I walk with such ease",
+  "note": "A farce with excellent particulars, from the rented pilot coat to the shared flan, that gets its comeuppance.",
+  "fix": "Replace 'I walk with such ease' with a line that shows him sweating.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Telephone cord stretched down the hall",
-  "worst": "Ring me up, don't be apart",
-  "note": "A catchy phone conceit with good 1988 cord-twirling, but the story mixes a mother, a message and a busy signal and the chorus strains.",
-  "fix": "Make the busy signal actually happen in the verses and replace 'don't be apart' and 'open doors'."
+  "ratings": [
+   4.1,
+   4.1
+  ]
  },
  "s0966_hand_me_down_the_porch_swing": {
   "total": 4.3,
@@ -16894,21 +16910,25 @@
   "fix": "Let one line of the unsent letter show through."
  },
  "s1003_neon_taxi_wet_street": {
-  "total": 3.1,
+  "total": 3.75,
+  "best": "And I'm out on Fourth Street with a rope and a suit",
+  "worst": "(rewritten since)",
+  "note": "A comic doorman with a neat comeuppance, though the satire is more sitcom than dance-floor bite.",
+  "fix": "Make the chorus's third line as specific and cruel as the verses.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 2,
-   "detail": 2,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 3.5,
+   "idea": 3.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "Wipers keeping time with the radio",
-  "worst": "We're the only ones about",
-  "note": "A good title over interchangeable night-out phrases that never decide whether they are riding or dancing.",
-  "fix": "Use the driver's story, promised in verse two, to give the ride a destination."
+  "ratings": [
+   3.8,
+   3.7
+  ]
  },
  "s1004_cash_it_and_dance": {
   "total": 4.0,
@@ -17936,21 +17956,25 @@
   ]
  },
  "s1062_two_names_on_one_mailbox": {
-  "total": 4.0,
+  "total": 4.05,
+  "best": "It's under the chair where I hid it from you",
+  "worst": "I ask how the boy did in math, all the same",
+  "note": "An adult affair told with plain hard detail and a chorus that counts the cost.",
+  "fix": "Rework the two-children exchange, whose last line is slack and unclear about who is speaking.",
   "scores": {
-   "title": 5,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 4,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "The letters aren't quite even",
-  "worst": "Could make my heart so high",
-  "note": "A lovely concrete title and crooked paint make a real duet, though verse two and the chorus tail go limp.",
-  "fix": "Rewrite 'Could make my heart so high' with what she does when she sees it."
+  "ratings": [
+   4.0,
+   4.1
+  ]
  },
  "s1063_meet_me_at_the_last_reel": {
   "total": 3.3,
@@ -18994,21 +19018,25 @@
   ]
  },
  "s1122_roller_rink_rendezvous": {
-  "total": 3.4,
+  "total": 3.75,
+  "best": "But I spent two hours getting like this",
+  "worst": "(rewritten since)",
+  "note": "A brazen club chant that works on the floor but has only one move.",
+  "fix": "Let verse two bring a rival or a refusal so her demand has something at stake.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 4,
-   "craft": 2,
-   "hook": 3
+   "title": 3.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 3.5,
+   "detail": 3.5,
+   "craft": 3.5,
+   "hook": 4.0
   },
-  "best": "Backwards boy with a heart on show",
-  "worst": "We'll skate forever, we'll skate on sand",
-  "note": "A cheerful chant-ready rink song with good detail but no development and a silly bridge.",
-  "fix": "Make the bridge the couples' skate moment where the singer finally takes the hand, and drop the sand."
+  "ratings": [
+   3.5,
+   4.0
+  ]
  },
  "s1123_seventeen_thirty_two_eleven": {
   "total": 3.95,
@@ -19032,21 +19060,25 @@
   ]
  },
  "s1124_ceiling_fan_holiday": {
-  "total": 3.9,
+  "total": 3.95,
+  "best": "You tip like a stranger, you kiss like a wife",
+  "worst": "Don't say you'll write me, don't say you might stay",
+  "note": "A bartender's holiday affair with class in it, strongest at the white linen shoes on his street.",
+  "fix": "Find a title image that is his own, since 'Gone on Sunday' only states the schedule.",
   "scores": {
-   "title": 5,
-   "genre": 4,
-   "era": 4,
-   "artist": 4,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 3.5,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Take me to the islands, but we don't go",
-  "worst": "Ice cube circling in the list",
-  "note": "A charming staycation idea with tactile heat-wave images that suits the group, let down by a few nonsense fillers.",
-  "fix": "Replace 'Ice cube circling in the list' with a clear image of the drink or the heat."
+  "ratings": [
+   3.8,
+   4.1
+  ]
  },
  "s1125_cashier_number_four": {
   "total": 3.3,
@@ -19689,21 +19721,25 @@
   ]
  },
  "s1164_wear_it_loud": {
-  "total": 3.0,
+  "total": 4.1,
+  "best": "He says, \"You look different,\" I say, \"I look paid\"",
+  "worst": "He asks how the quarterly budget gets made",
+  "note": "A very 1987 power-suit revenge story with a big shout of a title and a bridge that cashes it.",
+  "fix": "Swap the budget line for something he would plausibly blurt on a dance floor.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 2,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.5,
+   "era": 4.5,
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Every wheel a little star",
-  "worst": "We're making our mark",
-  "note": "A competent dance chant assembled from standard eighties props, with no angle of its own.",
-  "fix": "Replace 'Say it out loud' with a line that does not repeat 'loud' and names what they are wearing or defying."
+  "ratings": [
+   4.0,
+   4.2
+  ]
  },
  "s1165_locker_combination": {
   "total": 4.1,
@@ -19727,21 +19763,25 @@
   ]
  },
  "s1166_deck_chair_weather": {
-  "total": 3.0,
+  "total": 3.95,
+  "best": "He'll drive you home and he'll ask was it fun",
+  "worst": "So what's a woman to do",
+  "note": "A sly, danceable seduction with a clear title idea, seeing the husband from across the floor.",
+  "fix": "Replace the stock 'So what's a woman to do' with something only this man would say.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 2,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 3.5,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Lemonade is sweating on the rail",
-  "worst": "And my worries drift off with the breeze",
-  "note": "Agreeably sunny but static, and verse two rhymes 'breeze' with itself in an overlong line.",
-  "fix": "Rewrite the last line of verse two and add a touch of Miami to the scene."
+  "ratings": [
+   3.9,
+   4.0
+  ]
  },
  "s1167_dial_tone_apology": {
   "total": 3.7,
@@ -20380,21 +20420,25 @@
   ]
  },
  "s1206_skate_key_summer": {
-  "total": 3.0,
+  "total": 4.1,
+  "best": "You know that my hair comes from more than one place",
+  "worst": "I keep on not doing it, week after week",
+  "note": "The man-as-accessory conceit is kept up with cool wit until it cracks into real attachment.",
+  "fix": "Make 'don't get attached at all' scan and rhyme so the chorus snaps as hard as the verses.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 3,
-   "craft": 2,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.5,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
-  "best": "Slow it down for the couples now",
-  "worst": "Tonight we're gonna crack it",
-  "note": "It chants like a rink record but is a string of stock party commands, and the skate key of the title never appears.",
-  "fix": "Put the key in a verse, say worn on a shoelace and handed to someone at the slow skate."
+  "ratings": [
+   3.9,
+   4.3
+  ]
  },
  "s1207_stuck_locker_door": {
   "total": 3.95,
@@ -20418,21 +20462,25 @@
   ]
  },
  "s1208_siesta_by_the_sprinkler": {
-  "total": 3.4,
+  "total": 4.2,
+  "best": "She calls me Antonio, Dwayne is my name",
+  "worst": "She paid for the teeth and the tan and the coat",
+  "note": "A witty kept-man satire with concrete humiliations and a bridge that brings in his replacement.",
+  "fix": "Tighten the last chorus line into a sharper punch than a list of purchases.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 3,
-   "artist": 3,
-   "idea": 4,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.5,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Dog is on his side like a rug on the grass",
-  "worst": "Everything's easy, everything's cheap",
-  "note": "Good backyard images make the laziness felt, but nothing happens and little of it sounds Miami or latin.",
-  "fix": "Give verse two a person dozing beside the singer and a Miami touch."
+  "ratings": [
+   4.1,
+   4.3
+  ]
  },
  "s1209_dryer_lint_confessions": {
   "total": 3.1,
@@ -21079,21 +21127,25 @@
   ]
  },
  "s1248_roller_rink_rewind": {
-  "total": 3.9,
+  "total": 4.1,
+  "best": "She wears it like water, I wear it like a sack",
+  "worst": "And posed on the curb like a sister act for a cab",
+  "note": "The rival in the same dress becomes an ally, a real turn that lifts it above a jealousy song.",
+  "fix": "Recast the crowded curb line so it can be sung without tripping.",
   "scores": {
-   "title": 4,
-   "genre": 4,
-   "era": 4,
-   "artist": 5,
-   "idea": 4,
-   "detail": 4,
-   "craft": 4,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 4.5,
+   "detail": 4.5,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Skate rental smells like popcorn and feet",
-  "worst": "Roll it back, leave the world behind",
-  "note": "A vivid rink record with a chantable hook that sounds like a dance-pop group having fun.",
-  "fix": "Swap 'leave the world behind' for a rink image that carries the rewind idea."
+  "ratings": [
+   4.1,
+   4.1
+  ]
  },
  "s1249_gym_locker_numbers": {
   "total": 3.65,
@@ -21117,21 +21169,25 @@
   ]
  },
  "s1250_ceiling_fan_island": {
-  "total": 3.7,
+  "total": 4.15,
+  "best": "October says Julio, May says Salvador",
+  "worst": "I've got a nice woman with no reason to",
+  "note": "The calendar bridge turns a familiar yearly affair into something that stings.",
+  "fix": "Fix the second line, which breaks off at 'no reason to' and barely makes sense when sung.",
   "scores": {
-   "title": 5,
-   "genre": 4,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 5.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "The cat on the couch is melting, like me",
-  "worst": "A picture of the ocean on the can",
-  "note": "A witty stay-at-home vacation with a fine title, though the Kentucky setting sits oddly on a Miami group.",
-  "fix": "Move the heat wave to a Miami apartment with a broken air conditioner."
+  "ratings": [
+   4.1,
+   4.2
+  ]
  },
  "s1251_paper_cut_weather": {
   "total": 3.3,
@@ -21787,21 +21843,25 @@
   ]
  },
  "s1291_sunburn_in_march": {
-  "total": 3.3,
+  "total": 4.05,
+  "best": "I took it so fast that the fellow had to laugh",
+  "worst": "She never gave me such a beautiful break",
+  "note": "The pawned ring turned into rounds, a cab and oysters makes a jilting into a party with a real story, and her turning up at the door pays it off.",
+  "fix": "Replace the flat 'beautiful break' line with one more thing the ring money is buying right now.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 4,
-   "idea": 2,
-   "detail": 3,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 4.0
   },
-  "best": "Left the winter in the drive",
-  "worst": "Let the good times in",
-  "note": "Cheerful road-to-beach stock with a catchy title that the chorus only repeats and never builds on.",
-  "fix": "Add a punch line to the chorus after the title instead of 'Take me to the water'."
+  "ratings": [
+   4.0,
+   4.1
+  ]
  },
  "s1292_oatmeal_sky": {
   "total": 3.8,
@@ -28057,21 +28117,25 @@
   ]
  },
  "s1663_rink_lights_and_skate_keys": {
-  "total": 3.1,
+  "total": 3.8,
+  "best": "Now I own nothing that buttons in front",
+  "worst": "(rewritten since)",
+  "note": "A saucy, grown-up conceit that picks its man with wit, but the chorus rhymes are padded to fit.",
+  "fix": "Replace 'I've lost the knack' and 'all that you lack' with lines that dare the room.",
   "scores": {
-   "title": 3,
-   "genre": 3,
-   "era": 3,
-   "artist": 4,
-   "idea": 2,
-   "detail": 4,
-   "craft": 3,
-   "hook": 3
+   "title": 4.0,
+   "genre": 4.0,
+   "era": 4.0,
+   "artist": 4.0,
+   "idea": 3.5,
+   "detail": 4.0,
+   "craft": 3.5,
+   "hook": 3.5
   },
-  "best": "Couple skating backward",
-  "worst": "Doing all the fancy sorts",
-  "note": "A bright roller-rink snapshot with a muddled chant and no story.",
-  "fix": "Pick one skater to chase and make the chorus say something beyond 'skate key, summer'."
+  "ratings": [
+   3.9,
+   3.7
+  ]
  },
  "s1664_fountain_penny": {
   "total": 3.2,
@@ -29452,21 +29516,25 @@
   ]
  },
  "s1745_elevator_kiss": {
-  "total": 3.1,
+  "total": 3.8,
+  "best": "I don't want it, it still has the dent from your head",
+  "worst": "(rewritten since)",
+  "note": "A divorce signing played as a duet argument with sharp particulars, but the chorus is far plainer than the verses.",
+  "fix": "Give the chorus an image from the fight, such as the driveway or the ballgame, in place of 'draw your line'.",
   "scores": {
-   "title": 4,
-   "genre": 3,
-   "era": 4,
-   "artist": 3,
-   "idea": 3,
-   "detail": 2,
-   "craft": 2,
-   "hook": 3
+   "title": 3.5,
+   "genre": 3.5,
+   "era": 4.0,
+   "artist": 4.5,
+   "idea": 4.0,
+   "detail": 4.5,
+   "craft": 3.5,
+   "hook": 3.5
   },
-  "best": "Phone numbers on a matchbook cover",
-  "worst": "Best thing that happened to us all",
-  "note": "A good meet-cute title let down by forced rhymes and a duet that never sounds like two people answering each other.",
-  "fix": "Split verses into his and her lines and replace 'bliss' and 'to us all' with what actually happened between the floors."
+  "ratings": [
+   3.4,
+   4.2
+  ]
  },
  "s1746_pennies_in_the_food_court": {
   "total": 3.3,

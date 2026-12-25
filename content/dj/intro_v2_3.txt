@@ -951,9 +951,9 @@ Walk With Me to the Gate.
 
 @intro_s0843_02
 #: category=intro for_song=s0843_saturday_starts_at_eight
-Jordan and Vee are sappy, and I play them anyway, so there.
-Nineteen eighty-nine. Hairspray, perfume, a warm car and the radio up.
-This is Saturday Starts at Eight.
+This one is Not So Fast, from eighty-nine.
+Jordan and Vee, at a very patient pace.
+I opened a window. No reason.
 
 @intro_s0844_02
 #: category=intro for_song=s0844_polaroid_summer
@@ -1204,9 +1204,10 @@ Scarecrow Disco. It's real, and it's glorious.
 
 @intro_s0885_02
 #: category=intro for_song=s0885_hayride_slow_dance
-Jordan and Vee are sappy. I play them anyway, so there.
-One kept the chairs. One kept the dog.
-Just the Slow One, nineteen eighty-nine.
+This is My Terms, from eighty-nine.
+Jordan and Vee, at the front door, after one.
+She painted it yellow while he was gone.
+That tells you a lot.
 
 @intro_s0886_02
 #: category=intro for_song=s0886_let_her_go_slow
@@ -1685,9 +1686,9 @@ I'm going to go check on the generator.
 
 @intro_s0965_02
 #: category=intro for_song=s0965_busy_signal_heart
-Pleasure Cruise sounds like a vacation I've never taken.
-Seven digits on a spinning dial, a cord stretched down the hall, and a mother who says you're out.
-Busy Signal Heart, nineteen eighty-eight.
+Pleasure Cruise, from nineteen eighty-eight.
+One man, a house in Hialeah, and a fake captain's coat.
+Two Sets of Keys. It can't last.
 
 @intro_s0966_02
 #: category=intro for_song=s0966_hand_me_down_the_porch_swing
@@ -1916,8 +1917,8 @@ Kitchen Light at Four.
 @intro_s1003_02
 #: category=intro for_song=s1003_neon_taxi_wet_street
 Chrome Parade is a record you can wear.
-Nineteen eighty-six. Rain on the glass, a driver with a story, and neon on the pavement.
-Neon Taxi, Wet Street.
+Nineteen eighty-six, a velvet rope and a very strict man.
+Not in Those Shoes.
 
 @intro_s1004_02
 #: category=intro for_song=s1004_cash_it_and_dance

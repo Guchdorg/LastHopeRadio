@@ -1,44 +1,59 @@
-# wear it loud: batch B02
+# shoulders first: 2026-12-25 rewrite
 id: s1164_wear_it_loud
-title: Wear It Loud
+title: Shoulders First
 artist: a179_chrome_parade
 year: 1987
 genre: pop80s
-mood: upbeat, defiant
+mood: defiant, upbeat
 energy: 5
-tod: day
+tod: evening, night
 weather: any
-season: summer
+season: any
 phase: any
-themes: friends, freedom
+themes: work, freedom, night
 vocal: group
 source: library
 bpm: 122
-style: dance pop, slap bass synth, electronic drums, shiny synth stabs, group chant chorus, bright and bouncy, late 1980s
+style: triumphant 1987 dance pop, pounding electronic drums, slap synth bass, huge synth stabs, fierce female lead, stomping group chant chorus, major key
 seed: 96148
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 2:53
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:37
 
 [section intro]
-bars: 4
+bars: 8
 [section verse]
 bars: 8
-lyrics: Neon jacket, shoulder pads
-lyrics: Sunglasses after dark
-lyrics: Everybody's looking now
-lyrics: We're making our mark
+lyrics: Nine years of beige and a bow at my neck
+lyrics: Nine years of "Sweetie, go run for the check"
+lyrics: They gave the big office to Kevin from sales
+lyrics: I taught him the job while he cleaned his nails
+lyrics: So I went to a counter on Vine and I said
+lyrics: "Give me the sharpest, and make it in red"
+lyrics: I've got the padding, I've got the heel
+lyrics: I click on the sidewalk like money is real
 [section chorus]
 bars: 8
-lyrics: Wear it loud, wear it loud
-lyrics: Stand up in the crowd
-lyrics: Wear it loud, wear it loud
-lyrics: Say it out loud
-[section verse2 < verse]
-lyrics: Roller rink at half past eight
-lyrics: Ponytails and sparks
-lyrics: Every wheel a little star
-lyrics: Rolling through the dark
+lyrics: Shoulders first, shoulders first
+lyrics: I hit the floor with my shoulders first
+lyrics: You've had my best, now you get my worst
+lyrics: Shoulders first, shoulders first
+[section verse2]
+bars: 8
+lyrics: And look who's out dancing, it's Kevin himself
+lyrics: Sweating his collar and needing some help
+lyrics: He says, "You look different," I say, "I look paid"
+lyrics: He asks how the quarterly budget gets made
+lyrics: I walk him back slowly, I pin him in place
+lyrics: I fix up his necktie an inch from his face
+lyrics: He's hoping I'll kiss him, he's hoping I'll tell
+lyrics: I leave him there hoping, and hoping like hell
 [section solo]
-bars: 40
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Monday I open a shop on the hill
+lyrics: I've got three of his clients, they're paying the bill
+lyrics: Kevin can keep the big chair and the key
+lyrics: The business walks out in this jacket with me
 [section outro]
-bars: 4
+bars: 8

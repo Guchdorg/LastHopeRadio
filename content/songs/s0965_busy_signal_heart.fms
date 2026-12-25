@@ -1,44 +1,59 @@
-# busy signal heart: batch AA
+# two sets of keys: 2026-12-25 rewrite
 id: s0965_busy_signal_heart
-title: Busy Signal Heart
+title: Two Sets of Keys
 artist: a182_pleasure_cruise
 year: 1988
 genre: pop80s
-mood: wry, tender
+mood: tense, wry
 energy: 4
-tod: evening
-weather: clear
-season: summer
+tod: evening, night
+weather: any
+season: any
 phase: any
 themes: love, road, humor
 vocal: group
-bpm: 116
-style: latin-tinged synth pop, congas, shimmering synth, funky bass, breezy group vocals
-form: intro verse chorus verse2 chorus solo chorus outro
-# est 3:02
 source: library
+bpm: 116
+style: tense 1988 latin synth pop, minor key, driving congas, funky synth bass, shimmering synth, muted guitar, sly male lead with group answers
 seed: 82389
+form: intro verse chorus verse2 chorus solo bridge chorus outro
+# est 2:45
 
 [section intro]
-bars: 4
+bars: 8
 [section verse]
 bars: 8
-lyrics: Seven digits on a spinning dial
-lyrics: Waiting on a ring for a while
-lyrics: Your mother says you're out tonight
-lyrics: I leave a message, I'll be all right
+lyrics: Monday I'm a husband out in Hialeah
+lyrics: I water the mango, I kiss my Maria
+lyrics: Wednesday I tell her they need me at the port
+lyrics: I change my shirt in a lot by the court
+lyrics: There's a redhead on the beach who believes that I fly
+lyrics: She irons my captain's coat, straightens my tie
+lyrics: I got it used from a costume man
+lyrics: I've never been higher than a ceiling fan
 [section chorus]
 bars: 8
-lyrics: Busy signal heart, busy signal heart
-lyrics: Ring me up, don't be apart
-lyrics: Seven numbers and I'm all yours
-lyrics: Busy signal heart, open doors
-[section verse2 < verse]
-lyrics: Telephone cord stretched down the hall
-lyrics: Twirling it round, I lean on the wall
-lyrics: Your voice is sunshine on the line
-lyrics: Say you'll be mine
+lyrics: Two sets of keys, two sets of keys
+lyrics: One in each pocket, I walk with such ease
+lyrics: Don't let 'em jingle, don't let 'em meet
+lyrics: Two sets of keys, and no time to sleep
+[section verse2]
+bars: 8
+lyrics: I murmured "Colleen" at my own kitchen sink
+lyrics: Maria kept washing and started to think
+lyrics: Colleen found a bib in the back of my car
+lyrics: I said it's a napkin they give at a bar
+lyrics: I've got two toothbrushes, two kinds of soap
+lyrics: Two anniversaries, one envelope
+lyrics: I'm thinner, I'm jumpy, I'm losing my hair
+lyrics: I lie in my sleep and I'm not even there
 [section solo]
-bars: 40
+bars: 16
+[section bridge]
+bars: 8
+lyrics: Friday I come with a rose in each hand
+lyrics: Neither lock turns, and I don't understand
+lyrics: Then I see them on Collins, at lunch, those two
+lyrics: Splitting a flan, and they look up like, "Who?"
 [section outro]
-bars: 4
+bars: 8

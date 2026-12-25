@@ -128,9 +128,9 @@ Tell Me What I Did.
 
 @intro_s1164_01
 #: category=intro for_song=s1164_wear_it_loud
-Chrome Parade is a record you can wear.
-Here they are with Wear It Loud.
-I have a jacket like that. It lives in a box. Maybe today is the day.
+Chrome Parade, with Shoulders First.
+Nine years at a desk, and then a red suit.
+Get out of the doorway, is my advice.
 
 @intro_s1165_01
 #: category=intro for_song=s1165_locker_combination
@@ -140,9 +140,10 @@ Hold Still.
 
 @intro_s1166_01
 #: category=intro for_song=s1166_deck_chair_weather
-Pleasure Cruise sounds like a vacation I've never taken.
-Here's Deck Chair Weather.
-Close your eyes. Pretend the attic fan is an ocean breeze.
+Pleasure Cruise, with He Doesn't Dance.
+A husband stays in his chair all night.
+I also don't dance.
+I'm starting to see the risk.
 
 @intro_s1167_01
 #: category=intro for_song=s1167_dial_tone_apology
