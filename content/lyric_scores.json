@@ -4549,24 +4549,24 @@
   "fix": "Fix the chorus's last line so it addresses one person, and end verse three on a concrete gesture."
  },
  "s0266_mom_before_me": {
-  "total": 3.25,
-  "best": "You caught it right there on your lip",
-  "worst": "I looked away and said I'm fine",
-  "note": "Clear and sweet, but it is cosy tea-and-sweater romance where a nocturnal band needs some risk.",
-  "fix": "Give them a reason the word is dangerous, such as someone else waiting at home.",
+  "total": 3.8,
+  "best": "You left your razor by my sink",
+  "worst": "(The word is love)",
+  "note": "Two lovers dodging one word is cool and clear, until the song explains its own secret.",
+  "fix": "Cut the spoken answer and leave the word unsaid.",
   "scores": {
    "title": 4.0,
-   "genre": 3.0,
+   "genre": 3.5,
    "era": 4.0,
-   "artist": 3.5,
-   "idea": 3.0,
-   "detail": 3.0,
-   "craft": 3.0,
-   "hook": 3.0
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 4.0,
+   "hook": 3.5
   },
   "ratings": [
-   3.2,
-   3.3
+   3.8,
+   3.8
   ]
  },
  "s0267_same_birthday_different_sky": {
@@ -10806,24 +10806,24 @@
   ]
  },
  "s0641_greenhouse_transmission": {
-  "total": 3.2,
-  "best": "Is that your red bag?",
+  "total": 3.7,
+  "best": "There's one for me and one for you",
   "worst": "It's getting very late",
-  "note": "A clean airport plea with a tense bridge, but the chorus phrase 'One way for two' is stiff and the verses are very plain.",
-  "fix": "Let the hook say outright that the tickets are one way, and have the two voices answer each other.",
+  "note": "A plain, tense wait at the gate that suits robotic voices and ends on a good unanswered bridge.",
+  "fix": "Add one colder image of the airport, such as the departure board, to give it an edge.",
   "scores": {
-   "title": 3.5,
-   "genre": 3.0,
+   "title": 4.0,
+   "genre": 3.5,
    "era": 4.0,
-   "artist": 3.0,
-   "idea": 3.5,
+   "artist": 4.0,
+   "idea": 4.0,
    "detail": 3.0,
-   "craft": 3.0,
-   "hook": 3.0
+   "craft": 4.0,
+   "hook": 3.5
   },
   "ratings": [
-   3.3,
-   3.1
+   3.5,
+   3.9
   ]
  },
  "s0642_plowing_day_hymn": {
@@ -19464,24 +19464,24 @@
   ]
  },
  "s1136_digital_watch_panic": {
-  "total": 3.15,
-  "best": "I turned the pillow over",
-  "worst": "I'd get to sleep till five",
-  "note": "A clear insomnia song with a chantable time check, but the argument behind it is only one line and the sums in verse two are fuzzy.",
-  "fix": "Let verse two go back to the quarrel so we hear what was said and why it keeps him up.",
+  "total": 3.35,
+  "best": "If I could sleep this minute",
+  "worst": "(rewritten since)",
+  "note": "Sleepless regret is clear and twitchy, though the first verse's timing is muddy.",
+  "fix": "Replace 'back then' with 'at ten' or another line that says the quarrel was tonight.",
   "scores": {
    "title": 3.0,
    "genre": 3.0,
    "era": 4.0,
-   "artist": 3.5,
-   "idea": 3.0,
+   "artist": 4.0,
+   "idea": 3.5,
    "detail": 3.0,
    "craft": 3.0,
-   "hook": 3.0
+   "hook": 3.5
   },
   "ratings": [
-   3.1,
-   3.2
+   3.3,
+   3.4
   ]
  },
  "s1137_say_it_slow_say_it_twice": {
@@ -20874,24 +20874,24 @@
   ]
  },
  "s1220_remote_control_cousin": {
-  "total": 3.25,
+  "total": 3.05,
   "best": "I said, I wish I knew",
-  "worst": "And I like Monday today",
-  "note": "A clear, catchy walkout told with cheer, but it is office comedy without much bite.",
-  "fix": "Show what at that desk finally broke him, something nastier than a call.",
+  "worst": "His face was turning blue",
+  "note": "A man quits mid-call, told clearly but blandly, with no edge or satire in it.",
+  "fix": "Give the office or the boss something sinister, so walking out feels like escape from being watched.",
   "scores": {
    "title": 3.0,
-   "genre": 3.0,
-   "era": 4.0,
+   "genre": 2.5,
+   "era": 3.5,
    "artist": 3.0,
    "idea": 3.0,
    "detail": 3.0,
-   "craft": 3.5,
+   "craft": 3.0,
    "hook": 3.5
   },
   "ratings": [
-   3.3,
-   3.2
+   2.7,
+   3.4
   ]
  },
  "s1221_answering_machine_valentine": {
@@ -26539,24 +26539,24 @@
   "fix": "Rewrite the cowshaped banks couplet as a concrete exchange at the counter, such as him circling a Thursday where she can see it."
  },
  "s1552_stranger_on_the_ferry_deck": {
-  "total": 3.25,
-  "best": "I'll say come over",
-  "worst": "The sweater that you left",
-  "note": "The refusal to answer is clear and the bridge turns it well, but verse one muddles when the call was and verse two drops its rhyme.",
-  "fix": "Make the call happen tonight, a year after the breakup, and rhyme the sweater verse.",
+  "total": 3.95,
+  "best": "And you will leave me",
+  "worst": "(rewritten since)",
+  "note": "A restrained and grown-up refusal to answer an old lover, with a bridge that explains it beautifully.",
+  "fix": "Make clear how the message arrived and tighten the second verse so it rhymes.",
   "scores": {
    "title": 4.0,
-   "genre": 3.0,
+   "genre": 4.0,
    "era": 4.0,
-   "artist": 3.5,
-   "idea": 3.0,
-   "detail": 3.0,
-   "craft": 3.0,
-   "hook": 3.0
+   "artist": 4.0,
+   "idea": 4.0,
+   "detail": 4.0,
+   "craft": 3.5,
+   "hook": 4.0
   },
   "ratings": [
-   3.2,
-   3.3
+   4.0,
+   3.9
   ]
  },
  "s1553_photocopy_love_letter": {

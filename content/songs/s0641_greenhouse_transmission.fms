@@ -1,6 +1,6 @@
-# one way for two: 2026-12 mainstream rewrite, batch 5
+# these tickets don't come back: 2026-12 mainstream rewrite, batch 5
 id: s0641_greenhouse_transmission
-title: One Way for Two
+title: These Tickets Don't Come Back
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
@@ -31,10 +31,10 @@ lyrics: It's getting very late
 
 [section chorus]
 bars: 12
-lyrics: One way for two
-lyrics: Two tickets in my hand
-lyrics: One way for two
-lyrics: I'm hoping that you understand
+lyrics: These tickets don't come back
+lyrics: (They don't come back)
+lyrics: There's one for me and one for you
+lyrics: These tickets don't come back
 
 [section verse2]
 bars: 12
