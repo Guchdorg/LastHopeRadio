@@ -257,8 +257,8 @@ I left a party once and came back for my hat. Nobody sang about it.
 
 @intro_s0088_w1_01
 #: category=intro for_song=s0088_clock_out_dance
-Dana Mercer, Watch Me Move On.
-Up you get. I'm moving too. It's mostly the left knee.
+Dana Mercer, You Owe Me Big.
+If you've forgot a date lately, I'd start moving now.
 
 @intro_s0091_w1_01
 #: category=intro for_song=s0091_sticker_on_my_notebook
@@ -289,9 +289,8 @@ I'd admit it right away. That's probably why nobody asks.
 
 @intro_s0098_w1_01
 #: category=intro for_song=s0098_slow_down_sunrise tod=morning
-Good morning. Dana Mercer slows all the way down.
-Teach Me To Be Still.
-I could give lessons. I'm very still until noon.
+Good morning. If somebody slept on the couch, turn this up a little.
+Dana Mercer, I Was Wrong This Once.
 
 @intro_s0103_w1_01
 #: category=intro for_song=s0103_room_four_twelve tod=night

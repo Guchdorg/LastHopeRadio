@@ -1,6 +1,6 @@
-# gold heels: 2026-12 mainstream rewrite, batch 5
+# last one in pays: 2026-12 mainstream rewrite, batch 5
 id: s1122_roller_rink_rendezvous
-title: Gold Heels
+title: Last One In Pays
 artist: a179_chrome_parade
 year: 1986
 genre: pop80s
@@ -10,48 +10,47 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: night, freedom
+themes: friends, night, work
 vocal: group
 source: library
 bpm: 124
 key: C minor
 style: Mid 1980s funky dance-pop hit single built on slap bass and shiny, brassy synth stabs. Big, punchy drums in a slinky, heavily syncopated groove, with busy hand percussion, strummed acoustic guitar, bright horn stabs and piano chords. A tight mixed group chants and sings in unison. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82672
-form: intro chorus verse chorus verse2 chorus solo bridge chorus outro
+form: intro chorus verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section chorus]
-bars: 8
-lyrics: Gold heels, gold heels
-lyrics: Kicking up the club
-lyrics: Gold heels, gold heels
-lyrics: Watch the men look up
+bars: 12
+lyrics: Last one in pays!
+lyrics: (Pays! Pays!)
+lyrics: Run, don't stop, and don't be cool
+lyrics: Last one in pays!
+lyrics: (Pays! Pays!)
+lyrics: Every Friday, that's the rule
 
 [section verse]
 bars: 8
-lyrics: Past the rope at midnight
-lyrics: Champagne on the floor
-lyrics: Honey, if you're married
-lyrics: Stop looking at the door
+lyrics: We got our money Friday
+lyrics: We're running to the bar
+lyrics: The last one through the door must buy
+lyrics: The drinks for all there are
 
 [section verse2]
 bars: 8
-lyrics: Someone's buying bottles
-lyrics: Someone's lost his tie
-lyrics: I could stop the dancing
-lyrics: I don't even try
-
-[section solo]
-bars: 8
+lyrics: Marie is in high heels
+lyrics: She's passing us with ease
+lyrics: Danny stopped to fix his tie
+lyrics: So Danny's buying, please
 
 [section bridge]
 bars: 8
-lyrics: Click (click)
-lyrics: Spin (spin)
-lyrics: Buy me one
-lyrics: And I might let you in
+lyrics: No taxis (no!)
+lyrics: No short cuts (no!)
+lyrics: No crying to the man at the door
+lyrics: Get your wallet, here we go
 
 [section outro]
 bars: 8

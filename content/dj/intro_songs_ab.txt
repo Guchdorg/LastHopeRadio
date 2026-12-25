@@ -103,8 +103,8 @@ I am in mine. Hello.
 
 @intro_s1003_01
 #: category=intro for_song=s1003_neon_taxi_wet_street
-Chrome Parade, Made To My Measure.
-I own one jacket. It suits me because it's the one.
+Chrome Parade has a friend who needs a push.
+Walk Across the Floor.
 
 @intro_s1004_01
 #: category=intro for_song=s1004_cash_it_and_dance

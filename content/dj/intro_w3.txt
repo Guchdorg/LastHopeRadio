@@ -147,14 +147,13 @@ Verna Lee Banks, with Summer Stoop Serenade.
 
 @intro_s0619_01
 #: category=intro for_song=s0619_sunburn_on_my_shoulder_strap
-June Halloway. I Know This Ending.
-She still stays for the dance. That seems brave to me.
+June Halloway, Go On, I'll Be Fine.
+I have said those words. I was not fine. I ate crackers standing up.
 
 @intro_s0620_01
 #: category=intro for_song=s0620_boardwalk_photo_booth
-Dana Mercer and the horns.
-You Get Me Going.
-Very little gets me going. This does, about halfway.
+Dana Mercer, We've Still Got It.
+I never had it. I'm real happy for them.
 
 @intro_s0622_01
 #: category=intro for_song=s0622_sunglasses_and_gasoline
@@ -287,13 +286,13 @@ This is Sparking on the Gatepost, from The Lonesome Pike Ramblers.
 
 @intro_s0659_01
 #: category=intro for_song=s0659_corsage_pinned_crooked
-Here's June Halloway with Your Eyes Talk.
-Mine mostly say they're tired. Hers have better material.
+Here's June Halloway with a very short trip.
+Round the Block and Back.
 
 @intro_s0660_01
 #: category=intro for_song=s0660_fresh_start_tonight
-Dana Mercer, Sweat It Out.
-Doctors say something like this about colds. She means a man.
+Dana Mercer, Look at Me Having Fun.
+She's not having any. Don't tell her I said.
 
 @intro_s0662_01
 #: category=intro for_song=s0662_apology_on_thawed_ground
@@ -894,9 +893,8 @@ Ferry at Dawn. That's Lantern Creek.
 
 @intro_s0763_01
 #: category=intro for_song=s0763_roller_rink_heartbeat
-Here's Dana Mercer, quiet for once.
-My Body Remembers.
-It's a tender one. Take your time with it.
+Here's Dana Mercer, not waiting up.
+I Haven't Changed the Locks.
 
 @intro_s0764_01
 #: category=intro for_song=s0764_mixtape_monday

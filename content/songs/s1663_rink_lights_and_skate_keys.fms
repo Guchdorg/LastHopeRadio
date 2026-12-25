@@ -1,6 +1,6 @@
-# stripes on checks: 2026-12 mainstream rewrite, batch 5
+# louder than allowed: 2026-12 mainstream rewrite, batch 5
 id: s1663_rink_lights_and_skate_keys
-title: Stripes On Checks
+title: Louder Than Allowed
 artist: a179_chrome_parade
 year: 1987
 genre: pop80s
@@ -10,49 +10,49 @@ tod: evening, night
 weather: any
 season: any
 phase: any
-themes: freedom, humor
+themes: friends, freedom, humor
 vocal: group
 source: library
 bpm: 125
 key: F major
 style: Late 1980s funky dance-pop hit single built on slap bass and shiny, brassy synth stabs. Steady, uncluttered drums in a straight, driving beat, with clean, clipped rhythm guitar, sweeping strings, bright horn stabs and sharp, robotic synth stabs. A tight mixed group chants and sings in unison. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 72113
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: The doorman winced
-lyrics: He shut one eye
-lyrics: My ex turned green
-lyrics: To match my tie
+lyrics: The man at the hotel
+lyrics: Is knocking with his shoe
+lyrics: He says it's after midnight
+lyrics: We say, we know, come in too
 
 [section chorus]
-bars: 8
-lyrics: Stripes on checks
-lyrics: Checks on dots
-lyrics: If it hurts
-lyrics: Wear a lot
-lyrics: Stripes on checks
+bars: 16
+lyrics: We're louder than allowed
+lyrics: (Allowed! Allowed!)
+lyrics: We're a party, we're a crowd
+lyrics: Louder than allowed
+lyrics: (Allowed! Allowed!)
+lyrics: And we're really pretty proud
+lyrics: Write it down, call your boss
+lyrics: We're louder than allowed
 
 [section verse2]
 bars: 8
-lyrics: Miss Good Taste
-lyrics: In beige and pearls
-lyrics: Hold your drink
-lyrics: Here comes my world
-
-[section solo]
-bars: 8
+lyrics: He says he has a rule book
+lyrics: We ask him what it's for
+lyrics: He reads rule number seven
+lyrics: We dance to song number four
 
 [section bridge]
 bars: 8
-lyrics: Lime on scarlet
-lyrics: (call a doctor)
-lyrics: Pink on orange
-lyrics: (call her twice)
+lyrics: Shh, shh, he's leaving
+lyrics: Shh, he's down the hall
+lyrics: One, two, three, four
+lyrics: Wake them, wake them all!
 
 [section outro]
 bars: 8

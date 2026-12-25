@@ -1,6 +1,6 @@
-# keep your postcard: 2026-12 mainstream rewrite, batch 5
+# don't feel sorry for me: 2026-12 mainstream rewrite, batch 5
 id: s1539_mixtape_maybe
-title: Keep Your Postcard
+title: Don't Feel Sorry for Me
 artist: a002_june_halloway
 year: 1986
 genre: pop80s
@@ -10,7 +10,7 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: loss, memory
+themes: work, rebuilding, hope
 vocal: f
 source: library
 bpm: 86
@@ -24,32 +24,35 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: You swore you'd only go till spring
-lyrics: You kissed my wrist and left your ring
-lyrics: Now here's a palm tree, here's a bay
-lyrics: And three bright words with nothing to say
+lyrics: Yes, I lost the job
+lyrics: Yes, I lost it in the spring
+lyrics: You tilt your head to one side
+lyrics: And you ask me how I've been
 
 [section chorus]
-bars: 8
-lyrics: Keep your postcard
-lyrics: Keep your blue sea
-lyrics: Keep your postcard
-lyrics: Don't wish you were me
-lyrics: Keep your postcard
+bars: 12
+lyrics: Don't feel sorry for me
+lyrics: (Don't you, don't you)
+lyrics: I've been lower than this before
+lyrics: Don't feel sorry for me
+lyrics: (Don't you, don't you)
+lyrics: I won't take it anymore
+lyrics: Save it for somebody else
+lyrics: Don't feel sorry for me
 
 [section verse2]
 bars: 8
-lyrics: You wrote it big to fill the space
-lyrics: You never asked about my face
-lyrics: I stood it up beside the clock
-lyrics: Then turned the ocean to the wall
+lyrics: I sleep till nine, I walk a lot
+lyrics: I'm writing down a plan
+lyrics: Some days it looks like nothing
+lyrics: Some days I know I can
 
 [section bridge]
 bars: 8
-lyrics: The stamp was crooked
-lyrics: I know that tongue
-lyrics: You licked it laughing
-lyrics: With someone young
+lyrics: If you want to help me
+lyrics: Don't talk soft and slow
+lyrics: Tell me something funny
+lyrics: Then tell me who to know
 
 [section outro]
 bars: 8

@@ -1,6 +1,6 @@
-# i know this ending: 2026-12 mainstream rewrite, batch 5
+# go on, i'll be fine: 2026-12 mainstream rewrite, batch 5
 id: s0619_sunburn_on_my_shoulder_strap
-title: I Know This Ending
+title: Go On, I'll Be Fine
 artist: a002_june_halloway
 year: 1987
 genre: pop80s
@@ -10,45 +10,47 @@ tod: evening, night
 weather: any
 season: any
 phase: any
-themes: love, memory
+themes: love, loss, humor
 vocal: f
 source: library
 bpm: 100
 key: Eb major
 style: Late 1980s sleek synth-pop hit single built on shimmering keyboards over a soft, driving pulse. Steady, uncluttered drums in a slow, swaying pulse, with clean, clipped rhythm guitar, sweeping strings and piano chords. A clear, knowing woman sings with quiet, confiding ease. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 52182
-form: intro verse chorus verse2 chorus bridge chorus outro
+form: intro chorus verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
+[section chorus]
+bars: 12
+lyrics: Go on, I'll be fine
+lyrics: I've got plans, I've got friends
+lyrics: Go on, I'll be fine
+lyrics: Till the minute this month ends
+lyrics: Don't look at me like that
+lyrics: Go on, I'll be fine
+
 [section verse]
 bars: 8
-lyrics: The band is playing something slow
-lyrics: Your hand is warm against my back
-lyrics: I know the place where this will go
-lyrics: I'm not about to give it back
-
-[section chorus]
-bars: 8
-lyrics: I know this ending
-lyrics: I've known it from the start
-lyrics: I know this ending
-lyrics: But I love the middle part
+lyrics: They're sending you to Tokyo
+lyrics: It's just four weeks, you said
+lyrics: I said that's great, I need the time
+lyrics: I need the whole big bed
 
 [section verse2]
 bars: 8
-lyrics: You'll promise June, you'll promise May
-lyrics: You'll mean it when you say it, too
-lyrics: And I'll be smiling all the way
-lyrics: Because I like believing you
+lyrics: I'll paint the walls, I'll learn to dance
+lyrics: I'll read a book or two
+lyrics: I've cried through all your packing
+lyrics: But that's nothing to do with you
 
 [section bridge]
 bars: 8
-lyrics: So turn me once
-lyrics: And turn me twice
-lyrics: Don't tell me lies
-lyrics: But tell me nice
+lyrics: All right, I'm not so fine
+lyrics: All right, I'm kind of a mess
+lyrics: Call me when you land there
+lyrics: Say you miss me, more or less
 
 [section outro]
 bars: 8

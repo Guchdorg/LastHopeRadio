@@ -1,6 +1,6 @@
-# i called it first: 2026-12 mainstream rewrite, batch 5
+# i know what i've got: 2026-12 mainstream rewrite, batch 5
 id: s0002_satellite_summer
-title: I Called It First
+title: I Know What I've Got
 artist: a002_june_halloway
 year: 1986
 genre: pop80s
@@ -17,38 +17,45 @@ bpm: 112
 key: Eb major
 style: Mid 1980s sleek synth-pop hit single built on shimmering keyboards over a soft, driving pulse. Big, punchy drums in a straight, driving beat, with clean, clipped rhythm guitar and a bold lead-synth hook. A clear, knowing woman sings with quiet, confiding ease. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 21
-form: intro chorus verse chorus verse2 chorus bridge chorus outro
+form: intro verse pre chorus verse2 pre chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
-[section chorus]
-bars: 12
-lyrics: I called it first
-lyrics: I called it, baby
-lyrics: You and me
-lyrics: Pay up, maybe
-lyrics: I called it first
-
 [section verse]
 bars: 8
-lyrics: You played it cool across the floor
-lyrics: You looked at everything but me
-lyrics: I've seen that kind of look before
-lyrics: I know the way it's gonna be
+lyrics: My friends all took me out to lunch
+lyrics: They had a list of what you do
+lyrics: You're always late, you hog the bed
+lyrics: You think your jokes are new
+
+[section pre]
+bars: 4
+lyrics: I said, you missed a few
+lyrics: I said, I've got a longer list than you
+
+[section chorus]
+bars: 12
+lyrics: I know what I've got
+lyrics: (She knows, she knows)
+lyrics: He's trouble, and he's mine
+lyrics: I know what I've got
+lyrics: (She knows, she knows)
+lyrics: And I'm keeping him this time
 
 [section verse2]
 bars: 8
-lyrics: Go on and tell me I was wrong
-lyrics: Go on and try to walk away
-lyrics: You're blushing and you've lost your song
-lyrics: You'll come around to what I say
+lyrics: You sing the words all wrong
+lyrics: And you sing them all day through
+lyrics: But when I'm scared at night
+lyrics: The one I want is you
 
 [section bridge]
 bars: 8
-lyrics: Didn't I say (you said it)
-lyrics: Didn't I know (you knew it)
-lyrics: Didn't I say so
+lyrics: They say I could do better
+lyrics: Well, maybe so, maybe not
+lyrics: Better never made me laugh like that
+lyrics: I know what I've got
 
 [section outro]
 bars: 8

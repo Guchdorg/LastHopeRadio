@@ -8,9 +8,8 @@ Iron Road. Turn it up, but not too far.
 
 @intro_s0002_02
 #: category=intro for_song=s0002_satellite_summer
-She knew how this would go.
-I Called It First.
-June, if you're listening, how does my evening end?
+This one's for anybody who's late a lot and hogs the bed.
+Somebody's keeping you. June Halloway.
 
 @intro_s0003_02
 #: category=intro for_song=s0003_brick_by_brick
@@ -458,8 +457,8 @@ This one's Watch Me Walk Back In.
 
 @intro_s0088_02
 #: category=intro for_song=s0088_clock_out_dance
-This is Watch Me Move On.
-Some folks get over things by dancing. I alphabetize, and it's slower.
+He came back with root beer.
+I'd have been glad to get it. That's why nobody's mad at me. Dana Mercer.
 
 @intro_s0089_02
 #: category=intro for_song=s0089_locker_number_seven
@@ -503,14 +502,13 @@ Admit You Missed Me. Neither one will go first, and I could listen all night.
 
 @intro_s0097_02
 #: category=intro for_song=s0097_quarter_in_the_payphone
-Before You Say It.
-June can tell what's coming. I can't tell what's in this can until I open it.
+June Halloway. She isn't saying he was right.
+She's real clear on that part.
 
 @intro_s0098_02
 #: category=intro for_song=s0098_slow_down_sunrise tod=morning
-Here's a gentle one to start the day.
-Teach Me To Be Still, by Dana Mercer.
-Don't get up yet.
+Morning, everybody. Here's Dana Mercer saying sorry.
+It takes her a while. Go get your coffee.
 
 @intro_s0099_02
 #: category=intro for_song=s0099_carousel_horses_at_closing_time
@@ -1507,8 +1505,8 @@ Good for her. It sounds like it cost something.
 
 @intro_s0295_02
 #: category=intro for_song=s0295_who_blinks_first
-You Go, I Go.
-He hesitates at the end. About an hour's worth. That seems reasonable.
+If you're at a party and you've got a radio going, here's your signal.
+Let's Sneak Out Early.
 
 @intro_s0296_02
 #: category=intro for_song=s0296_dress_rehearsal_heart

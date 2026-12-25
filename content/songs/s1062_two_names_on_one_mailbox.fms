@@ -1,6 +1,6 @@
-# save my side: 2026-12 mainstream rewrite, batch 5
+# half the closet: 2026-12 mainstream rewrite, batch 5
 id: s1062_two_names_on_one_mailbox
-title: Save My Side
+title: Half the Closet
 artist: a073_jordan_and_vee
 year: 1989
 genre: pop80s
@@ -10,42 +10,50 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, home
+themes: love, home, humor
 vocal: duet
 source: library
 bpm: 95
 key: E major
 style: Late 1980s romantic pop duet hit single built on soft electric keyboards and a slow, warm pulse. Steady, uncluttered drums in a bouncing, danceable groove, with busy hand percussion, clean, clipped rhythm guitar, strummed acoustic guitar, a saxophone answering the voice, warm electric piano and soft, atmospheric synth pads. A smooth man and a velvety woman sing a duet, first in turn, then in close harmony. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 45011
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Your pillow's wearing my old shirt
-lyrics: I dressed it up, it couldn't hurt
-lyrics: I tell it all about my day
-lyrics: It has your knack for nothing to say
+lyrics: I brought my records over
+lyrics: I brought my winter clothes
+lyrics: You said, how many shoes
+lyrics: Does one person own?
 
 [section chorus]
-bars: 8
-lyrics: Save my side
-lyrics: Don't let it get cold
-lyrics: Save my side
-lyrics: I've got you to hold
-lyrics: Baby, save my side
+bars: 12
+lyrics: You said half the closet
+lyrics: (Half, half)
+lyrics: Half is what you'll get
+lyrics: You said half the closet
+lyrics: (Half, half)
+lyrics: I haven't seen it yet
+lyrics: I love you, move your shirts
+lyrics: You said half the closet
 
 [section verse2]
 bars: 8
-lyrics: I call you from a hotel bed
-lyrics: I hear the sheet, I hear your head
-lyrics: You say you sprawl from edge to edge
-lyrics: I say move over, keep your pledge
+lyrics: I never hung a shirt up
+lyrics: Till you came along
+lyrics: Now I'm down to one small hook
+lyrics: And I don't know what went wrong
 
-[section solo]
+[section bridge]
 bars: 8
+lyrics: Take the closet, take the drawers
+lyrics: Take the good side of the bed
+lyrics: You can have most anything
+lyrics: Since the night that you said
+lyrics: Move in
 
 [section outro]
 bars: 8

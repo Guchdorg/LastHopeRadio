@@ -1,6 +1,6 @@
-# before you say it: 2026-12 mainstream rewrite, batch 5
+# don't turn over yet: 2026-12 mainstream rewrite, batch 5
 id: s0097_quarter_in_the_payphone
-title: Before You Say It
+title: Don't Turn Over Yet
 artist: a002_june_halloway
 year: 1989
 genre: pop80s
@@ -10,47 +10,47 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, loss
+themes: love, night
 vocal: f
 source: library
 bpm: 71
 key: D minor
 style: Late 1980s sleek synth-pop hit single built on shimmering keyboards over a soft, driving pulse. Steady, uncluttered drums in a slinky, heavily syncopated groove, with busy hand percussion, clean, clipped rhythm guitar, bright horn stabs, warm electric piano and soft, atmospheric synth pads. A clear, knowing woman sings with quiet, confiding ease. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 9701
-form: intro verse pre chorus verse2 pre chorus solo chorus outro
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 4
 
 [section verse]
 bars: 4
-lyrics: Your mouth is slow
-lyrics: Your coat stays on
-lyrics: The clock forgets
-lyrics: Which side it's on
-
-[section pre]
-bars: 4
-lyrics: I can read it
-lyrics: I can read it
+lyrics: You said good night
+lyrics: Like you were closing a deal
+lyrics: You've got your back to me
+lyrics: I know how you feel
 
 [section chorus]
 bars: 8
-lyrics: Before you say it
-lyrics: Hold me like you won't
-lyrics: Before you say it
-lyrics: Kiss me, then don't
-lyrics: Before you say it
+lyrics: Don't turn over yet
+lyrics: (Not yet, not yet)
+lyrics: Don't go to sleep mad
+lyrics: Don't turn over yet
+lyrics: (Not yet, not yet)
+lyrics: I can't sleep when you're like that
 
 [section verse2]
 bars: 4
-lyrics: A glass, a key
-lyrics: A turning head
-lyrics: I hear the things
-lyrics: You haven't said
+lyrics: I'm not saying you were right
+lyrics: Let's not get carried away
+lyrics: I'm saying I was louder
+lyrics: Than the things I meant to say
 
-[section solo]
+[section bridge]
 bars: 4
+lyrics: I can hear you smiling
+lyrics: Don't pretend you're asleep
+lyrics: You never snore that sweetly
+lyrics: Come here, let's both admit defeat
 
 [section outro]
 bars: 4

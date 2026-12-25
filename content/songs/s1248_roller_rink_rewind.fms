@@ -1,6 +1,6 @@
-# collar up: 2026-12 mainstream rewrite, batch 5
+# we'll knock again: 2026-12 mainstream rewrite, batch 5
 id: s1248_roller_rink_rewind
-title: Collar Up
+title: We'll Knock Again
 artist: a179_chrome_parade
 year: 1986
 genre: pop80s
@@ -10,46 +10,50 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: freedom, rebuilding
+themes: hope, work, friends
 vocal: group
 source: library
 bpm: 118
 key: A minor
 style: Mid 1980s funky dance-pop hit single built on slap bass and shiny, brassy synth stabs. Hard programmed drums up front in a bouncing, danceable groove, with a bright overdriven guitar line and sharp, robotic synth stabs. A tight mixed group chants and sings in unison. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 94725
-form: intro chorus verse chorus verse2 chorus bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
-[section chorus]
-bars: 12
-lyrics: Collar up, collar up
-lyrics: Face the wind and go
-lyrics: Collar up, collar up
-lyrics: Never let it show
-lyrics: (collar up)
-
 [section verse]
 bars: 8
-lyrics: Knocked you flat on Monday
-lyrics: Laughed and kept your shoe
-lyrics: Button up your best one
-lyrics: Walk right past him new
+lyrics: We played our song for one man
+lyrics: He said, don't call, we'll call you
+lyrics: We waited by his office
+lyrics: He never called at all
+
+[section chorus]
+bars: 16
+lyrics: So we'll knock again
+lyrics: (Knock! Knock!)
+lyrics: Till you let us through
+lyrics: We'll knock again
+lyrics: (Knock! Knock!)
+lyrics: We've got nothing else to do
+lyrics: Say no, say no, and then
+lyrics: We'll knock again
 
 [section verse2]
 bars: 8
-lyrics: Polish on the leather
-lyrics: Iron in the crease
-lyrics: Pull yourself together
-lyrics: Piece by shining piece
+lyrics: We sold the car for speakers
+lyrics: We sleep four to a room
+lyrics: We're going to be famous
+lyrics: We'd like it to be soon
 
 [section bridge]
-bars: 8
-lyrics: Lipstick (lipstick)
-lyrics: War paint (war paint)
-lyrics: He waves (who?)
-lyrics: Sail on by him
+bars: 12
+lyrics: One yes, that's all
+lyrics: Just one, just try
+lyrics: We've played for soup
+lyrics: We've played for pie
+lyrics: Open up!
 
 [section outro]
 bars: 8

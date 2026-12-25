@@ -122,8 +122,8 @@ I'm rooting for them. I'm always rooting.
 
 @intro_s1498_01
 #: category=intro for_song=s1498_food_court_wishes
-June Halloway, Your Move, Darling.
-Nobody has to tell me twice. Somebody did once have to tell me five times.
+June Halloway, Stay In With Me.
+I have never needed asking. I'm very easy to keep home.
 
 @intro_s1499_01
 #: category=intro for_song=s1499_pay_phone_heartbeat
@@ -132,8 +132,8 @@ Closer Than Is Wise.
 
 @intro_s1500_01
 #: category=intro for_song=s1500_mirror_ball_monday
-Dana Mercer, Closer Than Careful.
-I am a careful man. I have checked the door twice during this introduction.
+Dana Mercer, You Say It First.
+I've waited on the other fella to say it before. We're both still waiting.
 
 @intro_s1501_01
 #: category=intro for_song=s1501_gutters_full_of_maybe

@@ -1,6 +1,6 @@
-# sweat it out: 2026-12 mainstream rewrite, batch 5
+# look at me having fun: 2026-12 mainstream rewrite, batch 5
 id: s0660_fresh_start_tonight
-title: Sweat It Out
+title: Look at Me Having Fun
 artist: a067_dana_mercer
 year: 1989
 genre: pop80s
@@ -10,52 +10,50 @@ tod: evening, night
 weather: any
 season: any
 phase: any
-themes: loss, night
+themes: loss, night, humor
 vocal: f
 source: library
 bpm: 97
 key: E minor
 style: Late 1980s dance-pop hit single built on glossy synthesizers and a popping slap synth bass. Hard programmed drums up front in a slinky, heavily syncopated groove, with busy hand percussion, a saxophone answering the voice, warm electric piano and sharp, robotic synth stabs. A confident, full-voiced woman sings with a knowing smile in her phrasing. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 60036
-form: intro verse pre chorus verse2 pre chorus bridge chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Your name is sitting on my skin
-lyrics: I came to lose it, let me in
-lyrics: The drummer's got a heavy hand
-lyrics: He hits the way I understand
-
-[section pre]
-bars: 4
-lyrics: Out of my blood
-lyrics: Out of my bones
+lyrics: I bought a brand new dress
+lyrics: I paid too much for it
+lyrics: I'm dancing with a dentist
+lyrics: I don't like him, not a bit
 
 [section chorus]
-bars: 8
-lyrics: Sweat it out
-lyrics: I'm gonna sweat you out
-lyrics: Cry and shout
-lyrics: And turn myself about
-lyrics: Sweat it out
-lyrics: (sweat it out)
+bars: 16
+lyrics: Look at me having fun
+lyrics: (Ha, ha, ha)
+lyrics: Look at me, I'm doing great
+lyrics: Look at me having fun
+lyrics: (Ha, ha, ha)
+lyrics: I've been smiling since eight
+lyrics: My makeup's on the run
+lyrics: Look at me having fun
 
 [section verse2]
 bars: 8
-lyrics: I'm smiling with my eyes shut tight
-lyrics: I'm not all better, but I might
-lyrics: Another body, not the same
-lyrics: I almost call him by your name
+lyrics: They played the one you liked
+lyrics: I said, I love this song
+lyrics: I cried into the dentist
+lyrics: And he asked me what was wrong
 
 [section bridge]
 bars: 8
-lyrics: Higher, hotter
-lyrics: Till it's gone
-lyrics: Till it's water
-lyrics: Till it's dawn
+lyrics: Are you here? Did you see?
+lyrics: Did you see me laugh?
+lyrics: I did it all for you
+lyrics: And you left at half past two
+lyrics: Oh, you left
 
 [section outro]
 bars: 8

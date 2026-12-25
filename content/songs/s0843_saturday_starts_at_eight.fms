@@ -1,6 +1,6 @@
-# let them whisper: 2026-12 mainstream rewrite, batch 5
+# they gave us a month: 2026-12 mainstream rewrite, batch 5
 id: s0843_saturday_starts_at_eight
-title: Let Them Whisper
+title: They Gave Us a Month
 artist: a073_jordan_and_vee
 year: 1989
 genre: pop80s
@@ -10,7 +10,7 @@ tod: evening, night
 weather: any
 season: any
 phase: any
-themes: love, faith
+themes: love, hope, memory
 vocal: duet
 source: library
 bpm: 86
@@ -24,32 +24,33 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: They give us till the first of June
-lyrics: They say we rose too fast, too soon
-lyrics: Your sister's counting on her hand
-lyrics: Their money's down, we understand
+lyrics: Your brother made a bet
+lyrics: My mother shook her head
+lyrics: She's much too loud for him
+lyrics: That's what your mother said
 
 [section chorus]
-bars: 8
-lyrics: Let them whisper
-lyrics: We'll ring like bells
-lyrics: Let them whisper
-lyrics: Wish them well
-lyrics: And kiss me where they see
+bars: 12
+lyrics: They gave us a month
+lyrics: We took ten years
+lyrics: They gave us a month
+lyrics: And look, we're still here
+lyrics: Somebody owes somebody money
+lyrics: They gave us a month
 
 [section verse2]
 bars: 8
-lyrics: We walk in late, we take the floor
-lyrics: The talking stops beside the door
-lyrics: You wear my ring, you lift your chin
-lyrics: I hope they bet the mortgage in
+lyrics: We had one pot, one blanket
+lyrics: We had a bed that fell
+lyrics: We had some awful winters
+lyrics: And some days you were hell
 
 [section bridge]
 bars: 8
-lyrics: June (June)
-lyrics: Came and went
-lyrics: July (July)
-lyrics: Pay up, my friend
+lyrics: I almost left in April
+lyrics: I know, I saw your face
+lyrics: You asked me for one more day
+lyrics: I've never found a better place
 
 [section outro]
 bars: 8

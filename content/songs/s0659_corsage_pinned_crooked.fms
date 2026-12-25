@@ -1,6 +1,6 @@
-# your eyes talk: 2026-12 mainstream rewrite, batch 5
+# round the block and back: 2026-12 mainstream rewrite, batch 5
 id: s0659_corsage_pinned_crooked
-title: Your Eyes Talk
+title: Round the Block and Back
 artist: a002_june_halloway
 year: 1987
 genre: pop80s
@@ -10,51 +10,49 @@ tod: day
 weather: any
 season: any
 phase: any
-themes: love, humor
+themes: love, home, night
 vocal: f
 source: library
 bpm: 118
 key: A minor
 style: Late 1980s sleek synth-pop hit single built on shimmering keyboards over a soft, driving pulse. A crisp drum machine in a straight, driving beat, with clean, clipped rhythm guitar, strummed acoustic guitar and a bold lead-synth hook. A clear, knowing woman sings with quiet, confiding ease. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 60035
-form: intro verse pre chorus verse2 pre chorus bridge chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: You tell me you're just passing through
-lyrics: You say there's nothing you would do
-lyrics: Your mouth is careful, cool and dry
-lyrics: But something's going on up high
-
-[section pre]
-bars: 4
-lyrics: Blink, blink
-lyrics: There it goes
+lyrics: I said that I was leaving
+lyrics: I said it loud and clear
+lyrics: I slammed the door behind me
+lyrics: Ten minutes, and I'm here
 
 [section chorus]
-bars: 8
-lyrics: Your eyes talk
-lyrics: They talk all night
-lyrics: Your eyes talk
-lyrics: They don't talk light
-lyrics: Oh, your eyes talk
+bars: 16
+lyrics: Round the block and back
+lyrics: (Around, around)
+lyrics: That's as far as I could go
+lyrics: Round the block and back
+lyrics: (Around, around)
+lyrics: And I missed you, now you know
+lyrics: I was gone for good
+lyrics: Round the block and back
 
 [section verse2]
 bars: 8
-lyrics: They mention how you like my dress
-lyrics: They ask me for my new address
-lyrics: I'd stop and let you play it shy
-lyrics: But I've been answering with mine
+lyrics: I had a speech about you
+lyrics: It sounded really strong
+lyrics: But somewhere past the corner
+lyrics: I got the ending wrong
 
 [section bridge]
 bars: 8
-lyrics: Close them
-lyrics: I still hear
-lyrics: Open
-lyrics: Loud and clear
+lyrics: Don't you dare look happy
+lyrics: Don't you say a word
+lyrics: Just move your feet and let me sit
+lyrics: And forget the things you heard
 
 [section outro]
 bars: 8

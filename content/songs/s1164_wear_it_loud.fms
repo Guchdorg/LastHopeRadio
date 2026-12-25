@@ -1,6 +1,6 @@
-# tomorrow's cut: 2026-12 mainstream rewrite, batch 5
+# wear the yellow one: 2026-12 mainstream rewrite, batch 5
 id: s1164_wear_it_loud
-title: Tomorrow's Cut
+title: Wear the Yellow One
 artist: a179_chrome_parade
 year: 1987
 genre: pop80s
@@ -10,59 +10,47 @@ tod: evening, night
 weather: any
 season: any
 phase: any
-themes: hope, night
+themes: friends, freedom, night
 vocal: group
 source: library
 bpm: 123
 key: D minor
 style: Late 1980s funky dance-pop hit single built on slap bass and shiny, brassy synth stabs. A crisp drum machine in a bouncing, danceable groove, with clean, clipped rhythm guitar, sweeping strings and bright horn stabs. A tight mixed group chants and sings in unison. The delivery is dry and direct, with almost no harmonies. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 96148
-form: intro verse chorus verse2 chorus solo bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
-bars: 12
-lyrics: Silver seam
-lyrics: Open back
-lyrics: She walks in
-lyrics: The talk goes slack
-lyrics: Zip it, clip it
-lyrics: Let it show
-lyrics: High and narrow
-lyrics: Bright and low
+bars: 8
+lyrics: You're standing in your gray suit
+lyrics: You say it's safe and neat
+lyrics: The other one's too bright, you say
+lyrics: They'll stare out in the street
 
 [section chorus]
-bars: 12
-lyrics: Tomorrow's cut
-lyrics: She's got it today
-lyrics: Tomorrow's cut
-lyrics: What would you pay
-lyrics: Tomorrow's cut
-lyrics: (tomorrow's cut)
-lyrics: You want tomorrow's cut
+bars: 16
+lyrics: Wear the yellow one
+lyrics: Let them stare, let them talk
+lyrics: Wear the yellow one
+lyrics: Put some trouble in your walk
+lyrics: You've been careful long enough
+lyrics: Wear the yellow one
 
 [section verse2]
-bars: 12
-lyrics: Rich man stares
-lyrics: His date does too
-lyrics: One wants her
-lyrics: One wants the shoe
-lyrics: Fold it, hold it
-lyrics: Never slow
-lyrics: Look all evening
-lyrics: Then she'll go
-
-[section solo]
 bars: 8
+lyrics: You bought it back in August
+lyrics: You've never had it on
+lyrics: You're waiting for a big day
+lyrics: And another week is gone
 
 [section bridge]
 bars: 8
-lyrics: Turn
-lyrics: Sigh
-lyrics: Turn
-lyrics: Buy
+lyrics: What if they laugh? (They might)
+lyrics: What if they point? (They will)
+lyrics: What if you love it?
+lyrics: Then you'll wear it still
 
 [section outro]
 bars: 8

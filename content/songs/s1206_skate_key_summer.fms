@@ -1,6 +1,6 @@
-# second skin: 2026-12 mainstream rewrite, batch 5
+# wake me when you're in: 2026-12 mainstream rewrite, batch 5
 id: s1206_skate_key_summer
-title: Second Skin
+title: Wake Me When You're In
 artist: a179_chrome_parade
 year: 1986
 genre: pop80s
@@ -10,41 +10,47 @@ tod: evening, night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: love, night, home
 vocal: group
 source: library
 bpm: 85
 key: A minor
 style: Mid 1980s funky dance-pop hit single built on slap bass and shiny, brassy synth stabs. A crisp drum machine in a straight, driving beat, with clean, clipped rhythm guitar, warm electric piano and soft, atmospheric synth pads. A tight mixed group chants and sings in unison. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 55021
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: Low light on satin
-lyrics: Slow hand on a sleeve
-lyrics: Whatever happens
-lyrics: I don't want to leave
+lyrics: Go and have your big night
+lyrics: I'm too tired to go
+lyrics: I'll say that I'll wait up
+lyrics: We both know that's not so
 
 [section chorus]
-bars: 8
-lyrics: Wear me like a second skin
-lyrics: Close as you have ever been
-lyrics: Let the evening pull us in
-lyrics: Wear me like a second skin
+bars: 12
+lyrics: Wake me when you're in
+lyrics: I don't care how late
+lyrics: Wake me when you're in
+lyrics: I'm not the kind to wait
+lyrics: But I like to know you're here
+lyrics: Wake me when you're in
 
 [section verse2]
 bars: 8
-lyrics: Button by button
-lyrics: The world slips away
-lyrics: Say something wicked
-lyrics: Or breathe it my way
+lyrics: Tell me who was dancing
+lyrics: Tell me who got loud
+lyrics: Tell me that you missed me
+lyrics: In the middle of the crowd
 
-[section solo]
+[section bridge]
 bars: 8
+lyrics: Your feet are always freezing
+lyrics: You talk too much at three
+lyrics: I wouldn't trade it for a full night's sleep
+lyrics: So come and bother me
 
 [section outro]
 bars: 8

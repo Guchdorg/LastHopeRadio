@@ -7,8 +7,8 @@ This is Iron Road, by Rust County Line.
 
 @intro_s0002_01
 #: category=intro for_song=s0002_satellite_summer
-June Halloway, I Called It First.
-I have never called anything first. I call it about a week later.
+June Halloway, I Know What I've Got.
+Her friends made a list. She'd already read ahead.
 
 @intro_s0003_01
 #: category=intro for_song=s0003_brick_by_brick
@@ -237,9 +237,8 @@ We're On The List. They are not on the list.
 
 @intro_s0097_01
 #: category=intro for_song=s0097_quarter_in_the_payphone
-This one goes very softly.
-June Halloway, Before You Say It.
-I'll stop talking before I say something.
+It's late, and somebody near you might still be a little sore.
+June Halloway, Don't Turn Over Yet.
 
 @intro_s0099_01
 #: category=intro for_song=s0099_carousel_horses_at_closing_time days=3-

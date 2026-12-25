@@ -1,6 +1,6 @@
-# you go, i go: 2026-12 mainstream rewrite, batch 5
+# let's sneak out early: 2026-12 mainstream rewrite, batch 5
 id: s0295_who_blinks_first
-title: You Go, I Go
+title: Let's Sneak Out Early
 artist: a073_jordan_and_vee
 year: 1989
 genre: pop80s
@@ -10,49 +10,49 @@ tod: evening, night
 weather: any
 season: any
 phase: any
-themes: love, humor
+themes: love, night, humor
 vocal: duet
 source: library
 bpm: 99
 key: D major
 style: Late 1980s romantic pop duet hit single built on soft electric keyboards and a slow, warm pulse. Steady, uncluttered drums in a straight, driving beat, with sweeping strings, a saxophone answering the voice and piano chords. A smooth man and a velvety woman sing a duet, first in turn, then in close harmony. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 11026
-form: intro chorus verse chorus verse2 chorus solo bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
-[section chorus]
-bars: 8
-lyrics: You go, I go
-lyrics: Off the high board
-lyrics: You go, I go
-lyrics: Hang the reward
-lyrics: You go, I go
-
 [section verse]
 bars: 8
-lyrics: If you rob a rose bed
-lyrics: I will hold the sack
-lyrics: If you swim in satin
-lyrics: I won't hold you back
+lyrics: You said you loved this party
+lyrics: I said I loved it too
+lyrics: I don't even like these people
+lyrics: I only came for you
+
+[section chorus]
+bars: 16
+lyrics: Let's sneak out early
+lyrics: (Early, early)
+lyrics: Before somebody makes a toast
+lyrics: Let's sneak out early
+lyrics: (Early, early)
+lyrics: You get the car, I'll get our coats
+lyrics: You and me and the door
+lyrics: Let's sneak out early
 
 [section verse2]
 bars: 8
-lyrics: If you quit on Friday
-lyrics: I will sell the car
-lyrics: If you sing in Spanish
-lyrics: I'll pretend guitar
-
-[section solo]
-bars: 8
+lyrics: That man has told his story
+lyrics: I've heard it more than twice
+lyrics: You start to cough, I'll say you're sick
+lyrics: (I feel fine!) Not now! Quick!
 
 [section bridge]
 bars: 8
-lyrics: Marry me Monday
-lyrics: (wait, Monday?)
-lyrics: Monday at nine
-lyrics: (make it ten, and fine)
+lyrics: Go now, while they're singing
+lyrics: Walk, don't run, stay low
+lyrics: I never love you more
+lyrics: Than when you say, let's go
 
 [section outro]
 bars: 8

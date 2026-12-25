@@ -1,6 +1,6 @@
-# made to my measure: 2026-12 mainstream rewrite, batch 5
+# walk across the floor: 2026-12 mainstream rewrite, batch 5
 id: s1003_neon_taxi_wet_street
-title: Made To My Measure
+title: Walk Across the Floor
 artist: a179_chrome_parade
 year: 1986
 genre: pop80s
@@ -10,48 +10,49 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, humor
+themes: friends, love, night
 vocal: group
 source: library
 bpm: 106
 key: E major
 style: Mid 1980s funky dance-pop hit single built on slap bass and shiny, brassy synth stabs. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion, clean, clipped rhythm guitar and a bold lead-synth hook. A tight mixed group chants and sings in unison. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82427
-form: intro verse chorus verse2 chorus solo bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: I tried on a smooth one
-lyrics: I tried on a rich one
-lyrics: I tried on a cool one
-lyrics: And one with the tags on
+lyrics: You've been looking at her all night
+lyrics: You've been standing by the wall
+lyrics: She's been looking back, you dummy
+lyrics: You don't notice things at all
 
 [section chorus]
-bars: 8
-lyrics: Made to my measure
-lyrics: Snug where it counts
-lyrics: Made to my measure
-lyrics: No refunds allowed
-lyrics: Ooh, made to my measure
+bars: 16
+lyrics: Walk across the floor
+lyrics: (Go on, go on)
+lyrics: The worst that she says is no
+lyrics: Say hello to her
+lyrics: (Go on, go on)
+lyrics: We'll be watching as you go
+lyrics: It's one little dance
+lyrics: Walk across the floor
 
 [section verse2]
 bars: 8
-lyrics: You fit at the shoulder
-lyrics: You fit at the waist
-lyrics: You never get older
-lyrics: You're just to my taste
-
-[section solo]
-bars: 8
+lyrics: You've signed a dozen contracts
+lyrics: You run a company
+lyrics: But one good-looking woman
+lyrics: And you're shaking like a leaf
 
 [section bridge]
-bars: 4
-lyrics: No returns (no returns)
-lyrics: No exchange (no exchange)
-lyrics: Keep the change (keep the change)
+bars: 8
+lyrics: She's coming over here
+lyrics: She's coming! Act cool!
+lyrics: She says she's tired of waiting
+lyrics: Look at you, you lucky fool
 
 [section outro]
 bars: 8

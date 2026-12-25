@@ -1,6 +1,6 @@
-# you get me going: 2026-12 mainstream rewrite, batch 5
+# we've still got it: 2026-12 mainstream rewrite, batch 5
 id: s0620_boardwalk_photo_booth
-title: You Get Me Going
+title: We've Still Got It
 artist: a067_dana_mercer
 year: 1988
 genre: pop80s
@@ -10,49 +10,50 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, humor
+themes: love, night, humor
 vocal: f
 source: library
 bpm: 117
 key: A major
 style: Late 1980s dance-pop hit single built on glossy synthesizers and a popping slap synth bass. Big, punchy drums in a straight, driving beat, with bright horn stabs, a saxophone answering the voice and warm electric piano. A confident, full-voiced woman sings with a knowing smile in her phrasing. The delivery is dry and direct, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 54745
-form: intro chorus verse chorus verse2 chorus solo bridge chorus outro
+form: intro chorus verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section chorus]
-bars: 8
-lyrics: You get me going
-lyrics: From zero to shameless
-lyrics: You get me going
-lyrics: My knees are famous
-lyrics: Oh, you get me going
+bars: 16
+lyrics: We've still got it
+lyrics: (Got it, got it)
+lyrics: Look at you and look at me
+lyrics: We've still got it
+lyrics: (Got it, got it)
+lyrics: Like we're only twenty-three
+lyrics: Well, a little slower, honey
+lyrics: But we've still got it
 
 [section verse]
 bars: 8
-lyrics: I came in a lady
-lyrics: I sat like a queen
-lyrics: You loosened your tie
-lyrics: And I spilled my drink
+lyrics: You pulled me to the floor
+lyrics: I said, my shoes are tight
+lyrics: You said, then take them off
+lyrics: And we stayed out half the night
 
 [section verse2]
 bars: 8
-lyrics: You drop to the floor
-lyrics: You come up slow
-lyrics: You wink at my earring
-lyrics: And off it goes
-
-[section solo]
-bars: 8
+lyrics: Those kids were staring at us
+lyrics: Let them look and learn
+lyrics: You dipped me like a movie
+lyrics: And, honey, what a turn
 
 [section bridge]
 bars: 8
-lyrics: One shoe (gone)
-lyrics: Two shoes (gone)
-lyrics: My good manners
-lyrics: Long, long gone
+lyrics: I know your every move
+lyrics: I know what you do next
+lyrics: And after all these years
+lyrics: It still works, I confess
+lyrics: Come here
 
 [section outro]
 bars: 8

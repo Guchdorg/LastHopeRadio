@@ -1,6 +1,6 @@
-# your move, darling: 2026-12 mainstream rewrite, batch 5
+# stay in with me: 2026-12 mainstream rewrite, batch 5
 id: s1498_food_court_wishes
-title: Your Move, Darling
+title: Stay In With Me
 artist: a002_june_halloway
 year: 1986
 genre: pop80s
@@ -10,50 +10,49 @@ tod: evening
 weather: any
 season: any
 phase: any
-themes: love, humor
+themes: love, home, night
 vocal: f
 source: library
 bpm: 125
 key: A major
 style: Mid 1980s sleek synth-pop hit single built on shimmering keyboards over a soft, driving pulse. Steady, uncluttered drums in a bouncing, danceable groove, with busy hand percussion, clean, clipped rhythm guitar, a saxophone answering the voice and warm electric piano. A clear, knowing woman sings with quiet, confiding ease. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 27423
-form: intro verse chorus verse2 chorus solo bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: I've been as obvious as rain
-lyrics: I've brushed your sleeve and brushed again
-lyrics: I know you want to, so do I
-lyrics: What are you waiting for, and why
+lyrics: You're looking for your good shoes
+lyrics: You're fixing up your hair
+lyrics: You say the whole town's going
+lyrics: Well, let the whole town be there
 
 [section chorus]
-bars: 12
-lyrics: Your move, darling
-lyrics: Your move now
-lyrics: You know you want it
-lyrics: You know how
-lyrics: Your move, darling
-lyrics: (your move)
+bars: 20
+lyrics: Stay in with me
+lyrics: (Stay in, stay in)
+lyrics: They can dance without you fine
+lyrics: Stay in with me
+lyrics: (Stay in, stay in)
+lyrics: The kitchen floor is yours and mine
+lyrics: I won't ask nicely twice
+lyrics: Stay in with me
 
 [section verse2]
 bars: 8
-lyrics: I could reach over, take your hand
-lyrics: I could explain the little plan
-lyrics: But it's so pretty when you try
-lyrics: I'll let a minute wander by
-
-[section solo]
-bars: 8
+lyrics: Your friends will tell the same old joke
+lyrics: The drinks will cost too much
+lyrics: You'll shout all night to talk to me
+lyrics: When here we're close enough to touch
 
 [section bridge]
 bars: 8
-lyrics: One step
-lyrics: I'll take two
-lyrics: One word
-lyrics: I'm with you
+lyrics: One song, and if you're bored
+lyrics: You're free to go
+lyrics: But I've seen you with your shoes off
+lyrics: And I don't think so
 
 [section outro]
 bars: 8

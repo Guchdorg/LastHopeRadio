@@ -1,6 +1,6 @@
-# watch me move on: 2026-12 mainstream rewrite, batch 5
+# you owe me big: 2026-12 mainstream rewrite, batch 5
 id: s0088_clock_out_dance
-title: Watch Me Move On
+title: You Owe Me Big
 artist: a067_dana_mercer
 year: 1987
 genre: pop80s
@@ -10,51 +10,49 @@ tod: evening, night
 weather: any
 season: any
 phase: any
-themes: freedom, loss
+themes: love, humor, night
 vocal: f
 source: library
 bpm: 108
 key: B minor
 style: Late 1980s dance-pop hit single built on glossy synthesizers and a popping slap synth bass. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion, clean, clipped rhythm guitar and a bold lead-synth hook. A confident, full-voiced woman sings with a knowing smile in her phrasing. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 8801
-form: intro verse pre chorus verse2 pre chorus bridge chorus chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: You thought I'd sit and waste away
-lyrics: You thought I'd beg you, babe, to stay
-lyrics: I've got new color on my lips
-lyrics: I've got a new swing in my hips
-
-[section pre]
-bars: 4
-lyrics: Look now
-lyrics: Look how
+lyrics: You walked in late on Friday
+lyrics: You said, hi, what's new?
+lyrics: I'm sitting here in diamonds
+lyrics: And you haven't got a clue
 
 [section chorus]
-bars: 8
-lyrics: Watch me move on
-lyrics: Watch me move
-lyrics: One look, I'm gone
-lyrics: Smooth as you like
-lyrics: Watch me move on
+bars: 16
+lyrics: You owe me big!
+lyrics: (Big, big, big)
+lyrics: Dinner, dancing, and a show
+lyrics: You owe me big!
+lyrics: (Big, big, big)
+lyrics: And we're taking it real slow
+lyrics: You forgot our day, baby
+lyrics: You owe me big!
 
 [section verse2]
 bars: 8
-lyrics: It hurt for about a day and a half
-lyrics: I cried until I had to laugh
-lyrics: Now there's a stranger keeping time
-lyrics: He's clumsy, but he's cute, so that's fine
+lyrics: You say you had it written
+lyrics: Then where's it written, dear?
+lyrics: You ran out for some flowers
+lyrics: You came back with root beer
 
 [section bridge]
 bars: 8
-lyrics: Left foot, forget you
-lyrics: Right foot, goodbye
-lyrics: Both feet, I let you
-lyrics: Watch me fly
+lyrics: Order the good stuff (yeah)
+lyrics: Tell the band to play (yeah)
+lyrics: Now look at me like that
+lyrics: And you might be okay
 
 [section outro]
 bars: 8

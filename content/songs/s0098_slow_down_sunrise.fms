@@ -1,6 +1,6 @@
-# teach me to be still: 2026-12 mainstream rewrite, batch 5
+# i was wrong this once: 2026-12 mainstream rewrite, batch 5
 id: s0098_slow_down_sunrise
-title: Teach Me To Be Still
+title: I Was Wrong This Once
 artist: a067_dana_mercer
 year: 1990
 genre: pop80s
@@ -10,43 +10,47 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: love, hope
+themes: love, humor, hope
 vocal: f
 source: library
 bpm: 88
 key: G major
 style: Early 1990s dance-pop hit single built on glossy synthesizers and a popping slap synth bass. Big, punchy drums in a bouncing, danceable groove, with a bright overdriven guitar line, strummed acoustic guitar, sweeping strings and warm electric piano. A confident, full-voiced woman sings with a knowing smile in her phrasing. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 9801
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: I've been running all my life
-lyrics: Out the door before the light
-lyrics: Never let a morning stay
-lyrics: Shoes in hand, I slipped away
+lyrics: The sun is up, you're on the couch
+lyrics: You didn't sleep, I know
+lyrics: I practiced in the mirror
+lyrics: It came out kind of slow
 
 [section chorus]
-bars: 8
-lyrics: Teach me to be still
-lyrics: I don't know how
-lyrics: Teach me to be still
-lyrics: Beside you now
-lyrics: I think I will
-lyrics: If you teach me to be still
+bars: 12
+lyrics: I was wrong this once
+lyrics: Write it down, it's something new
+lyrics: I was wrong this once
+lyrics: All the other times were you
+lyrics: But this one, this one's mine
+lyrics: I was wrong this once
 
 [section verse2]
 bars: 8
-lyrics: You hum off key and butter two
-lyrics: Nothing that I need to do
-lyrics: My feet keep looking for the floor
-lyrics: I don't want them to anymore
+lyrics: I said you never listen
+lyrics: You heard that pretty well
+lyrics: I said I didn't need you
+lyrics: That's a lie, as you can tell
 
-[section solo]
+[section bridge]
 bars: 8
+lyrics: I'm not good at sorry
+lyrics: It sticks here in my throat
+lyrics: But I'm worse at missing you
+lyrics: So I'm saying it. Don't gloat.
 
 [section outro]
 bars: 8

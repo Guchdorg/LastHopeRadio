@@ -1,6 +1,6 @@
-# blood up: 2026-12 mainstream rewrite, batch 5
+# marry me already: 2026-12 mainstream rewrite, batch 5
 id: s1541_shoulder_pad_revolution
-title: Blood Up
+title: Marry Me Already
 artist: a067_dana_mercer
 year: 1989
 genre: pop80s
@@ -10,49 +10,48 @@ tod: any
 weather: any
 season: any
 phase: any
-themes: night, freedom
+themes: love, humor
 vocal: f
 source: library
 bpm: 119
 key: A minor
 style: Late 1980s dance-pop hit single built on glossy synthesizers and a popping slap synth bass. Big, punchy drums in a slinky, heavily syncopated groove, with sharp, robotic synth stabs. A confident, full-voiced woman sings with a knowing smile in her phrasing. The delivery is dry and direct, with almost no harmonies. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 72033
-form: intro chorus verse chorus verse2 chorus solo bridge chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
-[section chorus]
-bars: 12
-lyrics: Get your blood up
-lyrics: Blue suit, I mean you
-lyrics: Get your blood up
-lyrics: See what it can do
-lyrics: Get your blood up
-
 [section verse]
 bars: 8
-lyrics: You've been holding that wall
-lyrics: Like it's going to fall
-lyrics: You've been nursing one beer
-lyrics: Since I got here
+lyrics: Five years you've had a ring
+lyrics: I found it in your sock
+lyrics: I've been acting so surprised
+lyrics: I've been watching the clock
+
+[section chorus]
+bars: 12
+lyrics: Marry me already
+lyrics: What are you waiting for?
+lyrics: Marry me already
+lyrics: I can't act surprised no more
+lyrics: I'm down here on one knee
+lyrics: Marry me already
 
 [section verse2]
 bars: 8
-lyrics: I wore this dress to be a crime
-lyrics: You checked your watch a second time
-lyrics: Loosen that knot, unbutton a cuff
-lyrics: Looking polite is not enough
-
-[section solo]
-bars: 8
+lyrics: You wanted perfect weather
+lyrics: You wanted the right band
+lyrics: You wanted some big moment
+lyrics: Well, here it is, here's my hand
 
 [section bridge]
-bars: 8
-lyrics: Is that a foot (tapping)
-lyrics: Is that a grin (cracking)
-lyrics: Too late, mister
-lyrics: I'm pulling you in
+bars: 12
+lyrics: Is that a yes? (Say yes!)
+lyrics: Are you crying? (He's crying!)
+lyrics: Go on, go get that sock
+lyrics: I love you, but I'm kneeling
+lyrics: And this floor is like a rock
 
 [section outro]
 bars: 8

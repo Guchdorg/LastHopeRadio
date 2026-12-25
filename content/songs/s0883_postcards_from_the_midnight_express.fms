@@ -1,6 +1,6 @@
-# you were always leaving: 2026-12 mainstream rewrite, batch 5
+# i know how this goes: 2026-12 mainstream rewrite, batch 5
 id: s0883_postcards_from_the_midnight_express
-title: You Were Always Leaving
+title: I Know How This Goes
 artist: a002_june_halloway
 year: 1989
 genre: pop80s
@@ -10,50 +10,54 @@ tod: night
 weather: any
 season: any
 phase: any
-themes: loss, love
+themes: love, loss
 vocal: f
 source: library
 bpm: 105
 key: E major
 style: Late 1980s sleek synth-pop hit single built on shimmering keyboards over a soft, driving pulse. Hard programmed drums up front in a slow, swaying pulse, with busy hand percussion, clean, clipped rhythm guitar and sharp, robotic synth stabs. A clear, knowing woman sings with quiet, confiding ease. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 82307
-form: intro chorus verse chorus verse2 chorus solo bridge chorus outro
+form: intro verse pre chorus verse2 pre chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
-[section chorus]
-bars: 12
-lyrics: You were always leaving
-lyrics: Even when you stayed
-lyrics: One eye on the door
-lyrics: Through every move you made
-lyrics: You were always leaving
-lyrics: (always leaving)
-
 [section verse]
 bars: 8
-lyrics: You never took your jacket off
-lyrics: You never let the music end
-lyrics: You kissed me like a traveler
-lyrics: You called me darling, called me friend
+lyrics: You're standing at my door again
+lyrics: With flowers and that smile
+lyrics: You say you've done some thinking
+lyrics: You say it's been a while
+
+[section pre]
+bars: 4
+lyrics: And I want to let you in
+lyrics: That's the trouble, I want to
+
+[section chorus]
+bars: 16
+lyrics: I know how this goes
+lyrics: (She knows how it goes)
+lyrics: You stay until you're bored
+lyrics: I know how this goes
+lyrics: (She knows how it goes)
+lyrics: And I'm crying on the floor
+lyrics: So take your pretty flowers
+lyrics: I know how this goes
 
 [section verse2]
 bars: 8
-lyrics: I saw it and I let it ride
-lyrics: I'm angry that I let it, too
-lyrics: I kept a light on deep inside
-lyrics: For someone only passing through
-
-[section solo]
-bars: 8
+lyrics: You'll be so sweet till Sunday
+lyrics: You'll be restless by July
+lyrics: You'll say it isn't my fault
+lyrics: And you'll never tell me why
 
 [section bridge]
 bars: 8
-lyrics: So go, go
-lyrics: You're good at it
-lyrics: Go, go
-lyrics: You practiced it
+lyrics: I still love you, there, I said it
+lyrics: It doesn't change a thing
+lyrics: I love you from this side of the door
+lyrics: So please don't ring
 
 [section outro]
 bars: 8

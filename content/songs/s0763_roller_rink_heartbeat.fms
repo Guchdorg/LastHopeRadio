@@ -1,6 +1,6 @@
-# my body remembers: 2026-12 mainstream rewrite, batch 5
+# i haven't changed the locks: 2026-12 mainstream rewrite, batch 5
 id: s0763_roller_rink_heartbeat
-title: My Body Remembers
+title: I Haven't Changed the Locks
 artist: a067_dana_mercer
 year: 1987
 genre: pop80s
@@ -10,7 +10,7 @@ tod: evening, night
 weather: any
 season: any
 phase: any
-themes: memory, love
+themes: love, loss, home
 vocal: f
 source: library
 bpm: 83
@@ -24,33 +24,33 @@ bars: 8
 
 [section verse]
 bars: 8
-lyrics: I can forget the things you said
-lyrics: The little fights, the words, the dates
-lyrics: I put the pictures out of my head
-lyrics: But something under the surface waits
+lyrics: You left in February
+lyrics: I said, good, that's fine
+lyrics: I threw away your toothbrush
+lyrics: I drank your fancy wine
 
 [section chorus]
-bars: 8
-lyrics: My body remembers
-lyrics: The weight of your arm
-lyrics: My body remembers
-lyrics: You, breathing and warm
-lyrics: I try to forget you
-lyrics: My body remembers
+bars: 12
+lyrics: I haven't changed the locks
+lyrics: I keep meaning to, you see
+lyrics: I haven't changed the locks
+lyrics: It's a lot of work for me
+lyrics: It doesn't mean a thing
+lyrics: I haven't changed the locks
 
 [section verse2]
 bars: 8
-lyrics: I turn to where you used to lie
-lyrics: I lean where you would stand
-lyrics: A song comes on, and by and by
-lyrics: I'm reaching for your hand
+lyrics: I hear a car at midnight
+lyrics: I fix my hair and wait
+lyrics: It's someone for the neighbors
+lyrics: And I tell myself, that's great
 
 [section bridge]
 bars: 8
-lyrics: Tell my shoulders
-lyrics: Tell my skin
-lyrics: Tell them it's over
-lyrics: They won't give in
+lyrics: I'm a very busy woman
+lyrics: I could do it any day
+lyrics: If you've still got your key
+lyrics: Well, I can't stop you, anyway
 
 [section outro]
 bars: 8

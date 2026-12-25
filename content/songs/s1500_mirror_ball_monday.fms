@@ -1,6 +1,6 @@
-# closer than careful: 2026-12 mainstream rewrite, batch 5
+# you say it first: 2026-12 mainstream rewrite, batch 5
 id: s1500_mirror_ball_monday
-title: Closer Than Careful
+title: You Say It First
 artist: a067_dana_mercer
 year: 1989
 genre: pop80s
@@ -17,35 +17,42 @@ bpm: 119
 key: D minor
 style: Late 1980s dance-pop hit single built on glossy synthesizers and a popping slap synth bass. A crisp drum machine in a slinky, heavily syncopated groove, with warm electric piano and sharp, robotic synth stabs. A confident, full-voiced woman sings with a knowing smile in her phrasing. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 89394
-form: intro verse chorus verse2 chorus solo chorus outro
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
 
 [section verse]
 bars: 8
-lyrics: We said we'd only dance
-lyrics: A friendly little turn
-lyrics: I gave your hand a glance
-lyrics: Some people never learn
+lyrics: I've asked my boss for money
+lyrics: I've yelled right at a bear
+lyrics: I'll sing in front of strangers
+lyrics: I'm never, ever scared
 
 [section chorus]
-bars: 12
-lyrics: Closer than careful
-lyrics: Warmer than wise
-lyrics: Closer than careful
-lyrics: Look at your eyes
-lyrics: We're closer than careful
+bars: 16
+lyrics: So you say it first
+lyrics: Come on, you say it first
+lyrics: Three little words
+lyrics: You say it first
+lyrics: I'll say it right back
+lyrics: I swear I will
+lyrics: You say it first
 
 [section verse2]
 bars: 8
-lyrics: Your breath is on my ear
-lyrics: My count is coming wrong
-lyrics: There's no more room in here
-lyrics: Between us and the song
+lyrics: You're looking at me funny
+lyrics: You're opening your mouth
+lyrics: You're asking if I'm hungry
+lyrics: Oh, honey, help me out
 
-[section solo]
-bars: 8
+[section bridge]
+bars: 12
+lyrics: Fine, I'll say it
+lyrics: No, I won't
+lyrics: Fine, I love you
+lyrics: There. Now don't
+lyrics: Don't you dare laugh
 
 [section outro]
 bars: 8

@@ -1,6 +1,6 @@
-# twice as good: 2026-12 mainstream rewrite, batch 5
+# old and loud: 2026-12 mainstream rewrite, batch 5
 id: s1745_elevator_kiss
-title: Twice As Good
+title: Old and Loud
 artist: a073_jordan_and_vee
 year: 1989
 genre: pop80s
@@ -10,7 +10,7 @@ tod: day, evening
 weather: any
 season: any
 phase: any
-themes: love, humor
+themes: love, humor, hope
 vocal: duet
 source: library
 bpm: 123
@@ -23,33 +23,37 @@ form: intro chorus verse chorus verse2 chorus bridge chorus outro
 bars: 8
 
 [section chorus]
-bars: 12
-lyrics: Twice as good
-lyrics: Twice as sweet
-lyrics: Twice the rhythm
-lyrics: In my feet
-lyrics: With you it's twice as good
+bars: 16
+lyrics: Promise me we'll get old and loud
+lyrics: (Old and loud!)
+lyrics: Fighting over the TV
+lyrics: Old and loud
+lyrics: (Old and loud!)
+lyrics: You still making eyes at me
+lyrics: Turn it up, I can't hear you
+lyrics: Promise me, old and loud
 
 [section verse]
 bars: 8
-lyrics: Every color comes in new
-lyrics: Mondays aren't so hard to do
-lyrics: I can parallel park the car
-lyrics: I can tango, au revoir
+lyrics: I want you gray and grumpy
+lyrics: I want you losing things
+lyrics: You'll look for your glasses
+lyrics: And they'll be on your head, poor thing
 
 [section verse2]
 bars: 8
-lyrics: I can whistle through my teeth
-lyrics: I look dangerous in a wreath
-lyrics: I can flirt in perfect French
-lyrics: I can charm a parking bench
+lyrics: You'll say I drive too slowly
+lyrics: I'll say you snore too much
+lyrics: You'll kiss me in the market
+lyrics: I'll say, sir, that's too much
+lyrics: (Do it again)
 
 [section bridge]
 bars: 8
-lyrics: One is fine
-lyrics: (one is fine)
-lyrics: Two is better
-lyrics: (so much better)
+lyrics: No quiet little couple
+lyrics: With nothing left to say
+lyrics: I want to argue with you
+lyrics: Till my very last day
 
 [section outro]
 bars: 8
