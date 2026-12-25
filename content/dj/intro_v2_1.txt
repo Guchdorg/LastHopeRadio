@@ -541,21 +541,18 @@ Elevator Weather.
 
 @intro_s0102_02
 #: category=intro for_song=s0102_nobody_mows_on_tuesday
-Here's a committee with concerns.
-We Noticed Your Grass, from nineteen eighty-one.
-Hang in there, Glen.
+Polite Applause, by The Parallel Aunts.
+I've received it. I still think about it.
 
 @intro_s0103_02
 #: category=intro for_song=s0103_room_four_twelve
-Two windows across a courtyard, and both people know it.
-Mirror Hotel, eighty-four, Don't Draw the Blind.
-I shut my curtains first. Habit.
+Mirror Hotel. Stay in the Picture.
+I turned my collar up for this one. Nobody noticed. I did.
 
 @intro_s0104_02
 #: category=intro for_song=s0104_tape_loop_heart
-This is On My Count, from eighty-three.
-One and two. Three.
-I'll wait until you say.
+A very lonely machine, I think.
+Tap on the Glass, by Digital Zoo.
 
 @intro_s0105_02
 #: category=intro for_song=s0105_lamp_room_radio
@@ -1379,9 +1376,8 @@ Little Sister's Wedding Day.
 
 @intro_s0266_02
 #: category=intro for_song=s0266_mom_before_me
-Mirror Hotel, nineteen eighty-five, Kiss the Double.
-People say I sound like a man on the radio.
-Nobody's paid me two hundred dollars.
+Here's Mirror Hotel, open to suggestions.
+This one is Invent Me.
 
 @intro_s0267_02
 #: category=intro for_song=s0267_same_birthday_different_sky
@@ -1610,9 +1606,8 @@ Gone to Cincinnati and Back. Home was fine the whole time.
 
 @intro_s0311_02
 #: category=intro for_song=s0311_eye_contact_at_the_coat_check
-Mirror Hotel, eighty-four, Say I'm a Pilot.
-For the record, I have never flown anything.
-I wanted to be honest before the chorus.
+This is Mirror Hotel, speaking softly.
+Sign on the Door. I'll keep my voice down too.
 
 @intro_s0312_02
 #: category=intro for_song=s0312_reverse_the_polarity_of_us

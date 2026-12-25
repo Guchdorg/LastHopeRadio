@@ -1,55 +1,58 @@
-# on my count: 2026-12-25 rewrite
+# tap on the glass: 2026-12 mainstream rewrite, batch 5
 id: s0104_tape_loop_heart
-title: On My Count
+title: Tap on the Glass
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
-mood: tense, defiant
+mood: melancholy, tender
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night, work
+themes: love, loss
 vocal: group
 source: library
-bpm: 118
-style: menacing 1983 electro, minor key, stark drum machine, sequenced synth bass, vocoder counting, sampled metal percussion, flat male commands, cool female-pitched vocoder answers
+bpm: 104
+key: F# minor
+style: Early 1980s robotic electro new wave hit single built on stiff sequenced synthesizers and a bare drum machine. A crisp drum machine in a bouncing, danceable groove, with sharp, robotic synth stabs. Flat, robotic male and female voices answer each other, with vocoder. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 10401
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:43
+form: intro verse chorus verse2 chorus bridge chorus solo outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 12
-lyrics: All week you're the one with the keys and the say
-lyrics: You hire at nine and you fire the same day
-lyrics: You tell them to sit and you tell them to stand
-lyrics: You come here on Friday to hold out your hand
-lyrics: You don't choose the record, you don't choose the pace
-lyrics: You don't choose the look that you wear on your face
+bars: 8
+lyrics: I am the quiet exhibit
+lyrics: You are passing through
+lyrics: Label says I feel nothing
+lyrics: Label is not true
+
 [section chorus]
 bars: 8
-lyrics: Move on my count, one and two
-lyrics: Stop on my count, three and you
-lyrics: Turn when I say it, hold when I don't
-lyrics: You want to decide, and you know that you won't
+lyrics: Tap on the glass
+lyrics: (Tap, tap)
+lyrics: Tell me you are there
+lyrics: Tap on the glass
+lyrics: (Tap, tap)
+
 [section verse2]
-bars: 12
-lyrics: Loosen your shoulders, you're thinking again
-lyrics: Forget about Monday, forget about then
-lyrics: Step to the left till the back of your knee
-lyrics: Finds something solid, and something is me
-lyrics: They're dancing around you, the strobe's on your skin
-lyrics: Your shirt's soaking through and you're drinking it in
-[section solo]
 bars: 8
+lyrics: Your breath makes a circle
+lyrics: I record its size
+lyrics: It is gone in seconds
+lyrics: I replay your eyes
+
 [section bridge]
 bars: 8
-lyrics: Now here is the part that I never let show
-lyrics: I count in my sleep and there's nowhere to go
-lyrics: If one night you turn and you walk off the floor
-lyrics: I don't know a number that comes after four
+lyrics: Closing time (closing)
+lyrics: Lights reduce (reduce)
+lyrics: Do not go
+lyrics: Do not go
+
+[section solo]
+bars: 8
+
 [section outro]
 bars: 8

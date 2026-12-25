@@ -1,57 +1,62 @@
-# property values: 2026-12-25 rewrite
+# clockwise: 2026-12 mainstream rewrite, batch 5
 id: s0682_overtime_parade
-title: Property Values
+title: Clockwise
 artist: a126_the_parallel_aunts
 year: 1982
 genre: new_wave
-mood: tense, wry
+mood: upbeat, defiant
 energy: 4
 tod: day, evening
 weather: any
 season: any
 phase: any
-themes: home, small_town, love
+themes: humor, friends
 vocal: group
 source: library
-bpm: 112
-style: angular 1982 art pop, minor key, pumping synth bass, sampled metal percussion, chiming guitar, sardonic male lead, stern male chorus
+bpm: 119
+key: C major
+style: Early 1980s nervy art-pop new wave hit single built on jerky, dry guitar and wobbly organ-like keyboards. Big, punchy drums in a slinky, heavily syncopated groove, with busy hand percussion, sweeping strings and piano chords. A wry, yelping young man trades lines with a chanting group. The delivery is dry and direct, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 70028
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:00
+form: intro chorus verse chorus verse2 bridge chorus solo chorus post outro
 
 [section intro]
 bars: 8
-[section verse]
-bars: 12
-lyrics: We told the neighbors we were through
-lyrics: They came that night, a dozen or two
-lyrics: A house with a quarrel is hard to sell
-lyrics: A house with a lawyer brings down ours as well
-lyrics: So kindly be married till spring, if you can
-lyrics: And kiss on the porch, like a woman and man
+
 [section chorus]
 bars: 8
-lyrics: Think of the price
-lyrics: Hold her and smile
-lyrics: Think of the price
-lyrics: Stay for a while
-[section verse2]
-bars: 16
-lyrics: At six she comes out in her apron and curls
-lyrics: I swing her around till the whole sidewalk whirls
-lyrics: She whispers, "Your breath is a terrible thing,"
-lyrics: I murmur, "I'm burning your mother's gold ring"
-lyrics: The Hendersons clap from behind their hedge
-lyrics: The widow takes notes from her window ledge
-lyrics: We've had more romance since we started to fake
-lyrics: Than twelve years of meaning it, for heaven's sake
-[section solo]
+lyrics: Clockwise, everybody
+lyrics: Clockwise, round we go
+lyrics: Clockwise, clockwise
+lyrics: Faster, faster, slow
+
+[section verse]
 bars: 8
+lyrics: Forward is a rumor
+lyrics: Backward is a crime
+lyrics: Everybody sideways
+lyrics: One hand at a time
+
+[section verse2]
+bars: 8
+lyrics: Trade your ring to the left side
+lyrics: Trade your alibi right
+lyrics: Now you're kissing your own lawyer
+lyrics: And he's billing for the night
+
 [section bridge]
 bars: 8
-lyrics: The sign went up, and it sold in a day
-lyrics: She's got her boxes, she's moving away
-lyrics: One last performance, they're watching the door
-lyrics: I kissed her, and neither was acting. What for?
+lyrics: Other way! (never)
+lyrics: Other way! (never)
+lyrics: One man tried it
+lyrics: He's a legend now
+
+[section solo]
+bars: 8
+
+[section post]
+bars: 4
+lyrics: Tick, tock, don't you stop
+lyrics: Tick, tock, don't you stop
+
 [section outro]
 bars: 8

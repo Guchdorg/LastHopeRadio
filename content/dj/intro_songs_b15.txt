@@ -200,9 +200,8 @@ Dwight sings what it would say, if it could.
 
 @intro_s1716_01
 #: category=intro for_song=s1716_escalator_daydream
-Digital Zoo, Twelve Dollars a Pint.
-He's paying for romance the hard way.
-Please eat the cookie. Eat two.
+Digital Zoo goes looking for wildlife.
+Rare Species. Hold very still, you might be one.
 
 @intro_s1717_01
 #: category=intro for_song=s1717_static_in_the_streetlamp

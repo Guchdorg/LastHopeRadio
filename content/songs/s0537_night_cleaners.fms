@@ -1,59 +1,54 @@
-# look up, darling: 2026-12-25 rewrite
+# not your understudy: 2026-12 mainstream rewrite, batch 5
 id: s0537_night_cleaners
-title: Look Up, Darling
+title: Not Your Understudy
 artist: a127_mirror_hotel
 year: 1985
 genre: new_wave
-mood: tense, wry
-energy: 4
+mood: defiant, melancholy
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, work
+themes: love, freedom
 vocal: group
 source: library
-bpm: 118
-style: predatory 1985 dance new wave, minor key, camera shutter percussion, throbbing sequencer bass, icy synth lead, sneering cool male vocal
+bpm: 111
+key: Bb major
+style: Mid 1980s nocturnal new wave hit single built on dark glossy synthesizers and a driving, picked bass. Steady, uncluttered drums in a straight, driving beat, with busy hand percussion, a bright overdriven guitar line, piano chords and sharp, robotic synth stabs. A detached, elegant young man sings softly behind the beat. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 49939
-form: intro verse chorus verse2 chorus solo verse3 chorus outro
-# est 2:51
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: I've been in the oleander since a quarter to nine
-lyrics: With a lens like your arm and a thermos of wine
-lyrics: My landlord wants eight hundred, my ex wants the rest
-lyrics: And you with your heartbreak are what I do best
-lyrics: Delia Marchetti, three pictures a year
-lyrics: Your husband has left you, the whole town can hear
-lyrics: You'll come to the door for a breath of the night
-lyrics: And I'll have you in focus and locked in my sight
+bars: 8
+lyrics: You call when he's not coming
+lyrics: You want me in his chair
+lyrics: You dress me in his manner
+lyrics: You like me standing there
+
 [section chorus]
 bars: 8
-lyrics: Look up, darling
-lyrics: Give me your eyes
-lyrics: Look up, darling
-lyrics: It pays when you cry
+lyrics: I'm not your understudy
+lyrics: Waiting in the wings
+lyrics: I'm not your understudy
+lyrics: I don't say his things
+
 [section verse2]
-bars: 16
-lyrics: Then out on the porch in a man's flannel shirt
-lyrics: No paint and no lashes, just you and the hurt
-lyrics: You folded down small on the second stone stair
-lyrics: I had my finger right there, right there
-lyrics: I thought of my mother the week that Dad went
-lyrics: I thought about that, then I thought of the rent
-lyrics: The shutter was louder than I'd ever known
-lyrics: You lifted your face and it wasn't your own
-[section solo]
 bars: 8
-[section verse3]
+lyrics: I learned the way he pauses
+lyrics: I learned the way he leans
+lyrics: I did it very nicely
+lyrics: I know what nicely means
+
+[section bridge]
 bars: 8
-lyrics: You turned to the left, where the porch light was good
-lyrics: You tipped up your chin like a professional would
-lyrics: You held till I got it, you let the tear fall
-lyrics: Then asked, "Did you catch it? I can't do them all"
+lyrics: Say my name (my name)
+lyrics: Not the other one
+lyrics: Say my name
+lyrics: Or the play is done
+
 [section outro]
-bars: 4
+bars: 8

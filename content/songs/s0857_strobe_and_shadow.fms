@@ -1,55 +1,54 @@
-# face the front: 2026-12-25 rewrite
+# take a number: 2026-12 mainstream rewrite, batch 5
 id: s0857_strobe_and_shadow
-title: Face the Front
+title: Take a Number
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
-mood: tense, defiant
-energy: 5
+mood: defiant, hopeful
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: night, freedom
+themes: humor, hope
 vocal: group
 source: library
-bpm: 126
-style: militant 1983 electro dance, minor key, pounding drum machine, marching sequenced bass, vocoder drill commands, sampled whistle and metal, flat barked male voices
+bpm: 121
+key: C major
+style: Early 1980s robotic electro new wave hit single built on stiff sequenced synthesizers and a bare drum machine. A crisp drum machine in a bouncing, danceable groove, with piano chords and sharp, robotic synth stabs. Flat, robotic male and female voices answer each other, with vocoder. The delivery is close and breathy, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 82281
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:32
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 8
+bars: 12
+
 [section verse]
 bars: 12
-lyrics: Three hundred people in matching black
-lyrics: Three hundred wrists with a stamp on the back
-lyrics: The man in the booth has a voice like a saw
-lyrics: He says to go left and it's practically law
-lyrics: I bend when they bend and I clap when they clap
-lyrics: It's the office again, with a drum and a clap
+lyrics: Want to be happy?
+lyrics: Please stand in the queue
+lyrics: Want to be heard?
+lyrics: There are others like you
+
 [section chorus]
-bars: 8
-lyrics: Face the front, face the front
-lyrics: Do what the others do, want what they want
-lyrics: Arms in the air when the red light is on
-lyrics: Face the front till the feeling is gone
+bars: 12
+lyrics: Take a number (take a number)
+lyrics: Sit, sit down
+lyrics: Take a number
+lyrics: We will call you around
+
 [section verse2]
 bars: 12
-lyrics: Then somewhere past one I got caught in my heel
-lyrics: I spun the wrong way and I saw something real
-lyrics: A woman was facing me, out of the line
-lyrics: Her arms by her sides, and her eyes into mine
-lyrics: She didn't touch me, she didn't need to
-lyrics: She mouthed, "Are you sure that you want what they do?"
-[section solo]
-bars: 8
+lyrics: Window one is resting
+lyrics: Window two is closed
+lyrics: Window three is smiling
+lyrics: Window three is posed
+
 [section bridge]
-bars: 8
-lyrics: The voice from the booth called us out by our shirt
-lyrics: Three hundred turned round and their faces were hurt
-lyrics: She took off for the exit, she held the door wide
-lyrics: I looked at the dark, and I stepped back inside
+bars: 12
+lyrics: I tore my ticket (tore it)
+lyrics: I stood up (stood up)
+lyrics: You stood too
+lyrics: Look how many stood
+
 [section outro]
-bars: 8
+bars: 12

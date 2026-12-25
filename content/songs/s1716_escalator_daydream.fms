@@ -1,53 +1,59 @@
-# twelve dollars a pint: 2026-12-25 rewrite
+# rare species: 2026-12 mainstream rewrite, batch 5
 id: s1716_escalator_daydream
-title: Twelve Dollars a Pint
+title: Rare Species
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
-mood: tense, wry
+mood: upbeat, tender
 energy: 4
 tod: morning, night
 weather: any
 season: any
 phase: any
-themes: work, love
+themes: love, humor
 vocal: group
 source: library
-bpm: 106
-style: grim 1983 industrial electro, minor key, clanking sampled percussion, throbbing synth bass, hissing drum machine, vocoder numbers, deadpan male lead, hypnotic
+bpm: 117
+key: F major
+style: Early 1980s robotic electro new wave hit single built on stiff sequenced synthesizers and a bare drum machine. Hard programmed drums up front in a slinky, heavily syncopated groove, with busy hand percussion, clean, clipped rhythm guitar and sharp, robotic synth stabs. Flat, robotic male and female voices answer each other, with vocoder. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 52012
-form: intro verse pre-chorus chorus verse2 pre-chorus chorus bridge chorus outro
-# est 2:43
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 8
-lyrics: I'm number three thousand and eighty and two
-lyrics: They prick me on Mondays and Wednesdays too
-lyrics: A cot and a cookie, a tube in my arm
-lyrics: The nurse never asks if I'm coming to harm
-[section pre-chorus]
-bars: 4
-lyrics: You like a tall glass and a steak with a bone
-lyrics: You like a man who can pay on his own
+bars: 12
+lyrics: Observe how you dance
+lyrics: (Very unusual)
+lyrics: Elbow, knee, elbow
+lyrics: (Beautiful, beautiful)
+lyrics: No guidebook lists it
+lyrics: No scientist knows
+
 [section chorus]
 bars: 8
-lyrics: Twelve dollars a pint, drain me some more
-lyrics: Dinner for two and a cab to your door
-lyrics: You say I look pale in a glamorous way
-lyrics: Twelve dollars a pint, and you're worth it, you say
+lyrics: You're a rare species
+lyrics: (Rare, rare)
+lyrics: I found you, I found you
+lyrics: A rare species
+lyrics: (There, there)
+
 [section verse2]
-bars: 8
-lyrics: I've sold on a Friday with somebody's card
-lyrics: I've sold under two names, the second was hard
-lyrics: I wobble up High Street with cash in my shoe
-lyrics: The sidewalk goes sideways, and sideways to you
+bars: 12
+lyrics: You eat only olives
+lyrics: (Very unusual)
+lyrics: You sleep until evening
+lyrics: (Beautiful, beautiful)
+lyrics: I take many pictures
+lyrics: I write in my book
+
 [section bridge]
 bars: 8
-lyrics: You found the small bruises all up on my skin
-lyrics: You counted them slowly, you knew where I'd been
-lyrics: I thought you would cry and you'd tell me to quit
-lyrics: You said, "Saturday's dancing. Can you manage a bit?"
+lyrics: Come closer (slowly)
+lyrics: Closer (slowly)
+lyrics: You are studying me
+lyrics: Oh
+
 [section outro]
 bars: 8

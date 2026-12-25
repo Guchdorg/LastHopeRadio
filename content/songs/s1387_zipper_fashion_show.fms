@@ -1,53 +1,54 @@
-# pins in my mouth: 2026-12-25 rewrite
+# i grow back: 2026-12 mainstream rewrite, batch 5
 id: s1387_zipper_fashion_show
-title: Pins in My Mouth
+title: I Grow Back
 artist: a200_marta_lindqvist
 year: 1985
 genre: new_wave
-mood: melancholy, tense
-energy: 3
+mood: defiant, hopeful
+energy: 4
 tod: day, evening
 weather: any
 season: any
 phase: any
-themes: love, work
+themes: hope, rebuilding
 vocal: f
 source: library
-bpm: 78
-style: haunted 1985 art-pop ballad, minor key, plucked synth strings, slow elastic bass, sampled scissors and sewing machine percussion, intimate theatrical female vocal, aching and sharp
+bpm: 99
+key: G major
+style: Mid 1980s eerie art-pop hit single built on elastic bass and exotic sampled percussion. A crisp drum machine in a straight, driving beat, with clean, clipped rhythm guitar and sharp, robotic synth stabs. A strange, theatrical woman leaps from a whisper to a high, clear cry. The delivery is dry and direct, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 82080
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:52
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: She comes on a Wednesday to stand on my stool
-lyrics: She's thirty, she teaches the cello, she's kind
-lyrics: I kneel with my chalk and I gather the tulle
-lyrics: She says that he's nervous. I tell her that's fine.
+lyrics: Cut me like a willow
+lyrics: Peel me like a pear
+lyrics: Leave me in the winter
+lyrics: With nothing in my hair
+
 [section chorus]
 bars: 8
-lyrics: I've got pins in my mouth
-lyrics: So I can't say a word
-lyrics: Hold still, pretty bride
-lyrics: Let me finish my work
-lyrics: I've got pins in my mouth
-lyrics: And his name on my tongue
-lyrics: I've got pins in my mouth
-lyrics: Till the sewing is done
+lyrics: I grow back
+lyrics: Green and strange
+lyrics: I grow back
+lyrics: I grow, I grow
+
 [section verse2]
 bars: 8
-lyrics: He came on a Monday to settle the bill
-lyrics: He stood in his raincoat, he wouldn't sit down
-lyrics: He said, "After June we could meet, if you will"
-lyrics: I should have said never. I said, "Come around."
+lyrics: Lizard knows the secret
+lyrics: Starfish wrote it down
+lyrics: Lose an arm on Monday
+lyrics: Friday wear a crown
+
 [section bridge]
 bars: 8
-lyrics: It's finished, it's perfect, it hangs by the door
-lyrics: The loveliest thing that these fingers have made
-lyrics: And deep in the hem where it brushes the floor
-lyrics: I've sewn a black hair of my own in the braid
+lyrics: Small (small)
+lyrics: Small shoot
+lyrics: Tall (tall)
+lyrics: Look up
+
 [section outro]
-bars: 4
+bars: 8

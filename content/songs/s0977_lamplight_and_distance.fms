@@ -1,57 +1,57 @@
-# every key but one: 2026-12-25 rewrite
+# salt on my tongue: 2026-12 mainstream rewrite, batch 5
 id: s0977_lamplight_and_distance
-title: Every Key But One
+title: Salt on My Tongue
 artist: a200_marta_lindqvist
 year: 1984
 genre: new_wave
-mood: tense, melancholy
-energy: 3
+mood: melancholy, tender
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, home, night
+themes: loss, love, memory
 vocal: f
 source: library
-bpm: 88
-style: eerie 1984 gothic art-pop, minor key, elastic synth bass, staccato synth strings, sampled iron percussion, music box keyboard, strange theatrical female vocal, hushed then soaring
+bpm: 120
+key: D major
+style: Mid 1980s eerie art-pop hit single built on elastic bass and exotic sampled percussion. Hard programmed drums up front in a bouncing, danceable groove, with clean, clipped rhythm guitar and a bold lead-synth hook. A strange, theatrical woman leaps from a whisper to a high, clear cry. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 82401
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:54
+form: intro verse chorus verse2 chorus bridge chorus solo chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
-bars: 16
-lyrics: He carried me in on a night in December
-lyrics: He gave me an iron ring heavy with keys
-lyrics: He named every one so that I would remember
-lyrics: He kissed them and laid them across my knees
-lyrics: "This is the attic and that is the garden
-lyrics: And this is the closet of all your new clothes
-lyrics: And that little black one, I beg your pardon,
-lyrics: That is a door that we like to keep closed"
+bars: 8
+lyrics: I kissed you like an ocean
+lyrics: You drank me like a glass
+lyrics: The people on the pavement
+lyrics: Pretend and hurry past
+
 [section chorus]
 bars: 8
-lyrics: Every key but one
-lyrics: Every door but mine
-lyrics: Take the house, it's yours
-lyrics: Take the silver and the wine
-lyrics: Walk in any room you like
-lyrics: Lie there in the sun
-lyrics: You may have, my bride,
-lyrics: Every key but one
+lyrics: Salt on my tongue
+lyrics: Salt, salt
+lyrics: You left me the sea
+lyrics: And salt on my tongue
+
 [section verse2]
 bars: 8
-lyrics: I slept in the blue room, I slept in the gold
-lyrics: At night he would rise and go padding downstairs
-lyrics: I heard the lock turn and I lay there so cold
-lyrics: And hated whoever he kept under there
+lyrics: The tide will not come back now
+lyrics: I shake it from my hair
+lyrics: I pour it on the pavement
+lyrics: And lie down anywhere
+
 [section bridge]
 bars: 8
-lyrics: I opened it Monday. No bones and no bride
-lyrics: A cot and a blanket, a lamp and a chair
-lyrics: A pillow still damp where a grown man had cried
-lyrics: And I'd rather have found any woman in there
+lyrics: Low tide (low)
+lyrics: Low, low
+lyrics: Come in
+lyrics: Come in again
+
+[section solo]
+bars: 8
+
 [section outro]
-bars: 4
+bars: 8

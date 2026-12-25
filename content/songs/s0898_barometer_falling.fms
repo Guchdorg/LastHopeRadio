@@ -1,57 +1,57 @@
-# you know this face: 2026-12-25 rewrite
+# someone else's key: 2026-12 mainstream rewrite, batch 5
 id: s0898_barometer_falling
-title: You Know This Face
+title: Someone Else's Key
 artist: a127_mirror_hotel
 year: 1985
 genre: new_wave
-mood: melancholy, wry
-energy: 2
+mood: melancholy, tense
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: memory, night, loss
+themes: loss, night
 vocal: group
 source: library
-bpm: 76
-style: bleak 1985 synth ballad, minor key, sparse slow drum machine, fretless bass, lonely synth piano, weary deep male vocal, late night decadence
+bpm: 107
+key: E minor
+style: Mid 1980s nocturnal new wave hit single built on dark glossy synthesizers and a driving, picked bass. A crisp drum machine in a bouncing, danceable groove, with busy hand percussion, clean, clipped rhythm guitar, piano chords and sharp, robotic synth stabs. A detached, elegant young man sings softly behind the beat. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 82322
-form: intro verse chorus verse2 chorus bridge chorus outro
-# est 2:57
+form: intro verse chorus verse2 chorus bridge chorus solo outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
 bars: 8
-lyrics: The stool by the register, Tuesday at two
-lyrics: I'm buying a round for a young navy crew
-lyrics: I turn to the light so they get the left side
-lyrics: I give them the grin that was once nationwide
-lyrics: I did ninety episodes, I had a white car
-lyrics: I had a real trailer, my name on a star
-lyrics: The bartender's heard it, he's wiping a glass
-lyrics: He lets me go on while the twenties go past
+lyrics: You come in at seven
+lyrics: Fresh as a bouquet
+lyrics: You've a perfect story
+lyrics: And too much to say
+
 [section chorus]
 bars: 8
-lyrics: You know this face
-lyrics: Come on, take your time
-lyrics: You know this face
-lyrics: You cried for it, prime time
+lyrics: You've got someone else's key
+lyrics: In your pocket, in your hand
+lyrics: Someone else's key
+lyrics: And it isn't meant for me
+
 [section verse2]
 bars: 8
-lyrics: The sailor says Pittsburgh, he thinks I sold cars
-lyrics: His buddy says no, I played drums in some bars
-lyrics: I hum them the theme and I point to my chin
-lyrics: I'm Lieutenant Jack Steele, and they order more gin
-lyrics: I tell them I kissed every girl on the set
-lyrics: I tell them there's talk of a comeback, not yet
-lyrics: At four they rerun me on channel nine
-lyrics: I say all his lines, and he beats me each time
+lyrics: Little piece of metal
+lyrics: Little number tag
+lyrics: Turning in your fingers
+lyrics: Falling from your bag
+
 [section bridge]
 bars: 8
-lyrics: A woman comes over with rain on her sleeve
-lyrics: She says, "I loved you," and I want to believe
-lyrics: She names a detective from some other show
-lyrics: I sign for him gladly and I don't let her know
+lyrics: Which door? (which door?)
+lyrics: What time? (what time?)
+lyrics: Don't tell me
+lyrics: Don't
+
+[section solo]
+bars: 8
+
 [section outro]
-bars: 4
+bars: 8

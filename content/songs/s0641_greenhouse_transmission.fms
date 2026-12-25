@@ -1,57 +1,54 @@
-# resting rate: 2026-12-25 rewrite
+# answer in code: 2026-12 mainstream rewrite, batch 5
 id: s0641_greenhouse_transmission
-title: Resting Rate
+title: Answer in Code
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
-mood: tense, defiant
-energy: 4
+mood: tense, hopeful
+energy: 5
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: hope, love
 vocal: group
 source: library
-bpm: 104
-style: hypnotic 1983 minimal electro, minor key, heartbeat kick drum, one throbbing sequenced bass, sparse cold synth, breathy low male and female voices trading numbers
+bpm: 138
+key: E minor
+style: Early 1980s robotic electro new wave hit single built on stiff sequenced synthesizers and a bare drum machine. Steady, uncluttered drums in a bouncing, danceable groove, with clean, clipped rhythm guitar and a bold lead-synth hook. Flat, robotic male and female voices answer each other, with vocoder. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 60017
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:32
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 8
+bars: 12
+
 [section verse]
 bars: 12
-lyrics: Two chairs, knees not touching
-lyrics: Two fingers on my wrist
-lyrics: The big red hand goes round the wall
-lyrics: The rules are just like this
-lyrics: Whoever's pulse gets higher
-lyrics: Does what the other wants
+lyrics: Long night in the circuit
+lyrics: I send one small tone
+lyrics: Somewhere there is someone
+lyrics: Sending one alone
+
 [section chorus]
 bars: 12
-lyrics: Sixty, sixty-five, seventy
-lyrics: Don't you look at me like that
-lyrics: Eighty, eighty-five, ninety
-lyrics: Tell me what your heart is at
-lyrics: One hundred, and the loser pays
-lyrics: One hundred, pay me back
+lyrics: Answer in code
+lyrics: Short and long
+lyrics: Answer in code
+lyrics: I will not get it wrong
+
 [section verse2]
 bars: 12
-lyrics: You slowly take your glasses off
-lyrics: You let one stocking slide
-lyrics: You tell me what you thought about
-lyrics: On the Number Seven ride
-lyrics: I recite my street address
-lyrics: It doesn't help at all
-[section solo]
-bars: 8
+lyrics: They can read our letters
+lyrics: They can hear us speak
+lyrics: They can not decipher
+lyrics: Two clicks and a beep
+
 [section bridge]
-bars: 8
-lyrics: Now it's my turn, I've got your wrist
-lyrics: I only say your name
-lyrics: I say it low, I say it twice
-lyrics: You're losing at your game
+bars: 12
+lyrics: One for yes (yes)
+lyrics: Two for no (no)
+lyrics: Three for wait
+lyrics: Three, three, three
+
 [section outro]
-bars: 8
+bars: 12

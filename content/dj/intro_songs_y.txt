@@ -213,10 +213,8 @@ Say it with your chin up. I'll wait.
 
 @intro_s0898_01
 #: category=intro for_song=s0898_barometer_falling
-Mirror Hotel.
-You Know This Face.
-I've been looking at the sleeve for a while.
-I don't, actually. Sorry, fellas.
+Mirror Hotel notices a small thing.
+Someone Else's Key. Small things are the worst ones.
 
 @intro_s0899_01
 #: category=intro for_song=s0899_fox_in_the_henhouse_breakdown

@@ -266,9 +266,8 @@ Elevator Weather.
 
 @intro_s0102_01
 #: category=intro for_song=s0102_nobody_mows_on_tuesday
-The Parallel Aunts, We Noticed Your Grass.
-The neighbors pay Glen a visit with a ruler.
-I don't have a lawn. I've never been so relieved.
+The Parallel Aunts, everybody. Polite Applause.
+Clap, clap. That's all I've got, I'm one man.
 
 @intro_s0105_01
 #: category=intro for_song=s0105_lamp_room_radio
@@ -765,8 +764,8 @@ Last Hope Radio, one hundred point four.
 
 @intro_s0266_01
 #: category=intro for_song=s0266_mom_before_me
-He looks just like a movie star, and he rents by the night.
-Mirror Hotel, with Kiss the Double.
+Invent Me, says Mirror Hotel.
+I tried inventing myself once. Came out about the same, with a hat.
 
 @intro_s0268_01
 #: category=intro for_song=s0268_borrowed_lullaby
@@ -864,8 +863,8 @@ That's love.
 
 @intro_s0311_01
 #: category=intro for_song=s0311_eye_contact_at_the_coat_check
-A man borrows a blazer and a whole career.
-Mirror Hotel, with Say I'm a Pilot.
+Sign on the Door. Mirror Hotel.
+Very elegant way of asking somebody not to leave yet.
 
 @intro_s0313_01
 #: category=intro for_song=s0313_dont_close_the_piano_yet days=3-
@@ -1060,9 +1059,8 @@ That's the Crawdad Hole Shuffle, from Tin Roof Shuffle.
 
 @intro_s0401_01
 #: category=intro for_song=s0401_migration_grid days=3-
-A driver, a rich lady, and no sleep for either one.
-Paid by the Mile, from Mirror Hotel.
-Last Hope Radio, still up, no charge.
+Mirror Hotel, riding the elevator.
+Every Floor. Bring a book, it stops a lot.
 
 @intro_s0403_01
 #: category=intro for_song=s0403_october_smoke
@@ -1590,9 +1588,8 @@ Pretty and light.
 
 @intro_s0641_01
 #: category=intro for_song=s0641_greenhouse_transmission days=3-
-Digital Zoo, Resting Rate.
-Two people, two chairs, and no touching. At first.
-I checked my pulse. I shouldn't have.
+Digital Zoo, sending something.
+Answer in Code. Listen for the little clicks.
 
 @intro_s0643_01
 #: category=intro for_song=s0643_write_me_back_by_planting_time

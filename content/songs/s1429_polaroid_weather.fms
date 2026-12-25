@@ -1,59 +1,54 @@
-# wolf in slippers: 2026-12-25 rewrite
+# bite the moon: 2026-12 mainstream rewrite, batch 5
 id: s1429_polaroid_weather
-title: Wolf in Slippers
+title: Bite the Moon
 artist: a200_marta_lindqvist
 year: 1986
 genre: new_wave
-mood: tense, wry
-energy: 5
+mood: tense, hopeful
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, home, humor
+themes: humor, night
 vocal: f
 source: library
-bpm: 132
-style: wild 1986 theatrical new wave, minor key, galloping synth bass, pounding sampled drums, stabbing staccato strings, howling synth, strange dramatic female vocal, hungry and fierce
+bpm: 130
+key: C minor
+style: Mid 1980s eerie art-pop hit single built on elastic bass and exotic sampled percussion. A crisp drum machine in a slinky, heavily syncopated groove, with clean, clipped rhythm guitar and sharp, robotic synth stabs. A strange, theatrical woman leaps from a whisper to a high, clear cry. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 5761
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:32
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 8
-[section verse]
-bars: 16
-lyrics: I was thirty-one, divorced, with a house on the hill
-lyrics: You had a yellow eye and a coat full of burrs
-lyrics: You drank from my good cup, you slept on the sill
-lyrics: And the neighbors all said, "That man isn't hers"
-lyrics: Now you've got a pension and a reading lamp
-lyrics: You've got a little belly and a trick left knee
-lyrics: You're working on a crossword, you're licking a stamp
-lyrics: And you ask if there is any more chamomile tea
-[section chorus]
-bars: 8
-lyrics: Wolf in slippers
-lyrics: Get up off the chair
-lyrics: Wolf in slippers
-lyrics: What became of your hair
-lyrics: Howl for me, growl for me
-lyrics: Scratch at the door
-lyrics: Wolf in slippers
-lyrics: You don't bite anymore
-[section verse2]
-bars: 8
-lyrics: I told you the woodsman was asking for me
-lyrics: The big one with the forearms who chops down the pine
-lyrics: You nodded and said he could look at our tree
-lyrics: He could come around Saturday, that would be fine
-[section solo]
 bars: 12
+
+[section verse]
+bars: 12
+lyrics: I have tasted little things
+lyrics: Little yes and little no
+lyrics: I have nibbled at the edges
+lyrics: Now I want it whole
+
+[section chorus]
+bars: 12
+lyrics: I'm going to bite the moon
+lyrics: (Ah! Ah!)
+lyrics: Bite, bite the moon
+lyrics: (Watch my teeth)
+
+[section verse2]
+bars: 12
+lyrics: Do not offer me a candle
+lyrics: Do not offer me a pearl
+lyrics: There's a black side it is hiding
+lyrics: That's the side I want the most
+
 [section bridge]
-bars: 8
-lyrics: Tonight there's a moon and I'm not going to wait
-lyrics: I'm hungry, I'm hungry, I'm hungry as sin
-lyrics: I'm out through the garden, I'm over the gate
-lyrics: Come hunt me, old man, or I'm not coming in
+bars: 12
+lyrics: Higher (higher)
+lyrics: Teeth (teeth)
+lyrics: Almost
+lyrics: Almost, ah!
+
 [section outro]
-bars: 8
+bars: 12

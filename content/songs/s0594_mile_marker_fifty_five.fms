@@ -1,53 +1,58 @@
-# yes or no: 2026-12-25 rewrite
+# model citizen: 2026-12 mainstream rewrite, batch 5
 id: s0594_mile_marker_fifty_five
-title: Yes or No
+title: Model Citizen
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
-mood: tense, defiant
+mood: upbeat, defiant
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: humor, work
 vocal: group
 source: library
-bpm: 110
-style: claustrophobic 1983 electro, minor key, pulsing synth, heartbeat drum machine, scratching needle percussion, vocoder refrain, flat interrogating male lead
+bpm: 105
+key: Eb major
+style: Early 1980s robotic electro new wave hit single built on stiff sequenced synthesizers and a bare drum machine. Hard programmed drums up front in a bouncing, danceable groove, with clean, clipped rhythm guitar and sharp, robotic synth stabs. Flat, robotic male and female voices answer each other, with vocoder. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 50951
-form: intro chorus verse chorus verse2 chorus bridge chorus outro
-# est 2:55
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
-[section chorus]
-bars: 8
-lyrics: Yes or no, yes or no
-lyrics: Watch the little needle go
-lyrics: Don't explain and don't go slow
-lyrics: Yes or no, yes or no
+
 [section verse]
 bars: 12
-lyrics: I said there was Martin, you said there was not
-lyrics: I said that your girlfriends had told me a lot
-lyrics: We rented the box, with a strap for your arm
-lyrics: You rolled up your sleeve and you said, "What's the harm?"
-lyrics: Is your name Ellen? The needle lay flat
-lyrics: Do you want Martin? It stayed just like that
+lyrics: I smile at correct intervals
+lyrics: (Correct!)
+lyrics: I wave with the approved hand
+lyrics: (Approved!)
+lyrics: I have a hobby on Sundays
+lyrics: It is standing where I stand
+
+[section chorus]
+bars: 8
+lyrics: Model citizen
+lyrics: (Look at me go)
+lyrics: Model citizen
+lyrics: (Ask if I know)
+
 [section verse2]
 bars: 12
-lyrics: Then you unbuckled and buckled on me
-lyrics: You said fair is fair and I had to agree
-lyrics: Is your name Walter? I passed that one fine
-lyrics: Do you hope Martin is real? Off the line
-lyrics: I said no, I said no, and the thing went berserk
-lyrics: You watched it and nodded and said, "So they work."
+lyrics: I agree before you finish
+lyrics: (Agreed!)
+lyrics: I applaud before you start
+lyrics: (Hooray!)
+lyrics: I have filed all my feelings
+lyrics: Alphabetically, by chart
+
 [section bridge]
 bars: 8
-lyrics: You packed up the wires, you called me a cab
-lyrics: You said, "There's no Martin. There's only what you had.
-lyrics: You wanted him real so you'd know what you know."
-lyrics: Do I still love you? Yes. Will you stay? No.
+lyrics: Malfunction (ha ha)
+lyrics: Malfunction (ha ha)
+lyrics: I said no
+lyrics: It felt nice
+
 [section outro]
 bars: 8

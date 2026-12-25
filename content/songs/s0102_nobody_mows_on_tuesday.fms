@@ -1,59 +1,64 @@
-# we noticed your grass: 2026-12-25 rewrite
+# polite applause: 2026-12 mainstream rewrite, batch 5
 id: s0102_nobody_mows_on_tuesday
-title: We Noticed Your Grass
+title: Polite Applause
 artist: a126_the_parallel_aunts
 year: 1981
 genre: new_wave
-mood: tense, wry
-energy: 4
+mood: upbeat, defiant
+energy: 3
 tod: day
 weather: any
 season: summer
 phase: any
-themes: home, small_town
+themes: humor, friends
 vocal: group
 source: library
-bpm: 126
-style: dark 1981 post-punk art pop, minor key, jerky clipped guitar, stark drum machine, queasy organ, icy male lead, cold male gang chorus
+bpm: 120
+key: C major
+style: Early 1980s nervy art-pop new wave hit single built on jerky, dry guitar and wobbly organ-like keyboards. Steady, uncluttered drums in a straight, driving beat, with soft, atmospheric synth pads. A wry, yelping young man trades lines with a chanting group. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 10201
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:48
+form: intro verse chorus verse2 chorus bridge verse3 chorus solo chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Good evening, Glen, we're from the block
-lyrics: We brought a ruler and we didn't knock
-lyrics: Your grass is standing at seven inches
-lyrics: Mrs. Doyle can't look, she flinches
-lyrics: We know that Carol took the car
-lyrics: We've seen the sofa moved out to the yard
-lyrics: We're very sorry, we're very fond
-lyrics: But Glen, your dandelions have spawned
+bars: 8
+lyrics: I brought a new idea
+lyrics: I wore it on my sleeve
+lyrics: I showed it to the party
+lyrics: They asked me not to leave
+
 [section chorus]
 bars: 8
-lyrics: We noticed, we noticed your grass
-lyrics: We're sure it's a phase and we're sure it'll pass
-lyrics: Cut it by Sunday and wave with a smile
-lyrics: Nobody comes apart on our side of the aisle
+lyrics: Polite applause
+lyrics: (Clap, clap, very nice)
+lyrics: Polite applause
+lyrics: (Clap, clap, once or twice)
+
 [section verse2]
-bars: 16
-lyrics: You used to edge it on your knees
-lyrics: You used to spray for all of these
-lyrics: You had a wife, you had a border
-lyrics: You had your mulch in perfect order
-lyrics: Now there's a bathrobe on the drive
-lyrics: Now you eat crackers to stay alive
-lyrics: Glen, we have voted, five to four
-lyrics: To send a man to mow your door
-[section solo]
 bars: 8
+lyrics: I juggled my opinions
+lyrics: I balanced on my pride
+lyrics: They said it's very modern
+lyrics: And kindly looked aside
+
 [section bridge]
 bars: 8
-lyrics: Speaking for myself, when the others have gone
-lyrics: I've seen my own wife looking past our lawn
-lyrics: If she backs out some Friday and leaves me the shears
-lyrics: I'd let it grow up to the tops of my ears
+lyrics: Louder! (no thank you)
+lyrics: Wilder! (no thank you)
+lyrics: Stand up! (we're sitting)
+lyrics: Cheer! (we are)
+
+[section verse3]
+bars: 8
+lyrics: I tried a little weeping
+lyrics: I tried it on one knee
+lyrics: They said the form was lovely
+lyrics: And went to get their tea
+
+[section solo]
+bars: 8
+
 [section outro]
 bars: 8

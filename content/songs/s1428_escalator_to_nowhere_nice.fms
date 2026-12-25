@@ -1,59 +1,57 @@
-# who is ilse: 2026-12-25 rewrite
+# hum under the city: 2026-12 mainstream rewrite, batch 5
 id: s1428_escalator_to_nowhere_nice
-title: Who Is Ilse
+title: Hum Under the City
 artist: a200_marta_lindqvist
 year: 1983
 genre: new_wave
-mood: tense, melancholy
+mood: melancholy, tender
 energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, night, home
+themes: loss, hope
 vocal: f
 source: library
-bpm: 96
-style: nocturnal 1983 art-pop new wave, minor key, pulsing elastic synth bass, sampled breath and glass percussion, staccato strings, whispering then wild female vocal, feverish and jealous
+bpm: 121
+key: A minor
+style: Early 1980s eerie art-pop hit single built on elastic bass and exotic sampled percussion. Big, punchy drums in a slinky, heavily syncopated groove, with clean, clipped rhythm guitar, a saxophone answering the voice and soft, atmospheric synth pads. A strange, theatrical woman leaps from a whisper to a high, clear cry. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 2148
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:00
+form: intro verse chorus verse2 chorus solo bridge chorus verse chorus outro
 
 [section intro]
-bars: 4
+bars: 8
+
 [section verse]
-bars: 16
-lyrics: Three in the morning, he turns on his side
-lyrics: He murmurs a name that I never have heard
-lyrics: I lie very still with my eyes open wide
-lyrics: And wait like a cat for the following word
-lyrics: He's a dentist, he's careful, he buttons his cuffs
-lyrics: He reads me the paper, he's home every night
-lyrics: He's never been sly and he's never been rough
-lyrics: He says, "Ilse, don't go," and he holds the sheet tight
+bars: 8
+lyrics: A man in a silk tie
+lyrics: Is singing through his teeth
+lyrics: A widow taps her ring
+lyrics: On the iron rail beneath
+
 [section chorus]
 bars: 8
-lyrics: Who is Ilse?
-lyrics: What does she do?
-lyrics: Does she laugh in your ear?
-lyrics: Does she wait up for you?
-lyrics: Who is Ilse?
-lyrics: Where does she stay?
-lyrics: You wake and you kiss me
-lyrics: And she goes away
+lyrics: Hum under the city
+lyrics: (Mmm, mmm)
+lyrics: Hum under the city
+lyrics: It wants us, it wants us
+
 [section verse2]
 bars: 8
-lyrics: I studied the women who work on his floor
-lyrics: He looked at them all like a man who does not
-lyrics: There's no Ilse in town, there's no Ilse next door
-lyrics: She lives in the one place where she can't be caught
+lyrics: You bit your lip so softly
+lyrics: It buzzed like a wire
+lyrics: I caught it with my cheekbone
+lyrics: And I carried it for hours
+
 [section solo]
 bars: 8
+
 [section bridge]
 bars: 8
-lyrics: So last night I leaned to him, close in the dark
-lyrics: I put on an accent, I said, "I am here"
-lyrics: He held me so hard and he lit like a spark
-lyrics: And I've answered to Ilse since the first of the year
+lyrics: Stop the trains
+lyrics: Stop the talk
+lyrics: Hear it climbing
+lyrics: Up your throat
+
 [section outro]
-bars: 4
+bars: 8

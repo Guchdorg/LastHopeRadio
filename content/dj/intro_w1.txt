@@ -300,15 +300,13 @@ Don't mind me.
 
 @intro_s0103_w1_01
 #: category=intro for_song=s0103_room_four_twelve tod=night
-Mirror Hotel, Don't Draw the Blind.
-Pretend you're in a movie. A grown-up one.
-I'll be over here, reading a seed catalog.
+Late show, one man in the audience, and it's me.
+Mirror Hotel. Stay in the Picture.
 
 @intro_s0104_w1_01
 #: category=intro for_song=s0104_tape_loop_heart
-Digital Zoo, On My Count.
-Somebody likes being told when to move.
-I'm not judging. I'm standing very still.
+Digital Zoo. Tap on the Glass.
+I tapped on the dial here. Nothing tapped back, which is a relief, mostly.
 
 @intro_s0106_w1_01
 #: category=intro for_song=s0106_bus_stop_on_bardstown_road

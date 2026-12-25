@@ -207,9 +207,8 @@ Hold onto something. I'm holding my mug.
 
 @intro_s1345_01
 #: category=intro for_song=s1345_vending_machine_valentine
-Marta Lindqvist, with Clean Your Plate.
-He says he already ate. That was a mistake.
-I've never been this nervous about lamb.
+Marta Lindqvist would like your attention.
+Let Them Stare. I do what she says.
 
 @intro_s1346_01
 #: category=intro for_song=s1346_pocket_full_of_dimes

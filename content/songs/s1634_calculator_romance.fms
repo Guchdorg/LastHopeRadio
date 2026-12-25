@@ -1,57 +1,54 @@
-# forty-one miles: 2026-12-25 rewrite
+# warm circuit: 2026-12 mainstream rewrite, batch 5
 id: s1634_calculator_romance
-title: Forty-One Miles
+title: Warm Circuit
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
-mood: tense, melancholy
-energy: 4
+mood: melancholy, upbeat
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, road, night
+themes: love
 vocal: group
 source: library
-bpm: 122
-style: paranoid 1983 electro new wave, minor key, motoric drum machine, relentless sequenced bass, lonely synth lead, vocoder mileage chant, low flat male lead
+bpm: 96
+key: A major
+style: Early 1980s robotic electro new wave hit single built on stiff sequenced synthesizers and a bare drum machine. Hard programmed drums up front in a straight, driving beat, with busy hand percussion and a bold lead-synth hook. Flat, robotic male and female voices answer each other, with vocoder. The delivery is smooth and controlled, with almost no harmonies. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 41634
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:45
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: You said it was cards with the Saturday pack
-lyrics: It's three miles to Joanie's, it's six there and back
-lyrics: I went to the driveway at quarter past two
-lyrics: I read the odometer after you're through
-lyrics: I've got a green notebook, I keep it by date
-lyrics: The gallons, the mileage, the minutes you're late
-lyrics: I never have followed, I never would pry
-lyrics: I only subtract, and the numbers don't lie
+bars: 8
+lyrics: I was built for counting
+lyrics: I was built for rain reports
+lyrics: Then you put your hand here
+lyrics: Now I'm out of sorts
+
 [section chorus]
 bars: 8
-lyrics: Forty-one miles, forty-one miles
-lyrics: Who do you see in your earrings and smiles
-lyrics: Out on the map I draw circles in red
-lyrics: Forty-one miles and you come to my bed
+lyrics: You make a warm circuit
+lyrics: Warm, warm
+lyrics: You make a warm circuit
+lyrics: Of me
+
 [section verse2]
-bars: 12
-lyrics: There's Delaware, Newark, there's Lancaster too
-lyrics: I've driven to each one, I looked there for you
-lyrics: I sat by the water, I sat by the bar
-lyrics: I asked a man softly if he'd seen your car
-lyrics: I come home at sunrise, my shoes full of sand
-lyrics: You're making the coffee, you reach for my hand
-[section solo]
 bars: 8
+lyrics: Small red light is blinking
+lyrics: That is not a fault
+lyrics: That is me remembering
+lyrics: Every time you called
+
 [section bridge]
 bars: 8
-lyrics: Last night you came in and you threw me the keys
-lyrics: You said, "Read it later, but look at me, please.
-lyrics: I drive twenty miles and I turn it around.
-lyrics: I just can't sit here being added and found."
+lyrics: Do not switch off (stay)
+lyrics: Do not switch off (stay)
+lyrics: I will be quiet
+lyrics: I will glow
+
 [section outro]
 bars: 8

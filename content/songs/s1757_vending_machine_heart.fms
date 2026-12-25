@@ -1,57 +1,54 @@
-# such a lovely couple: 2026-12-25 rewrite
+# tiger in the honey: 2026-12 mainstream rewrite, batch 5
 id: s1757_vending_machine_heart
-title: Such a Lovely Couple
+title: Tiger in the Honey
 artist: a200_marta_lindqvist
 year: 1984
 genre: new_wave
-mood: tense, wry
-energy: 4
+mood: upbeat, tender
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: love, friends, home
+themes: love
 vocal: f
 source: library
-bpm: 114
-style: sardonic 1984 cabaret new wave, minor key, strutting synth bass, brittle drum machine, clinking glass percussion, staccato strings, arch theatrical female vocal, glittering and vicious
+bpm: 93
+key: Eb major
+style: Mid 1980s eerie art-pop hit single built on elastic bass and exotic sampled percussion. Big, punchy drums in a bouncing, danceable groove, with sharp, robotic synth stabs. A strange, theatrical woman leaps from a whisper to a high, clear cry. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 60622
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:48
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: We get there at eight with a bottle of red
-lyrics: You take off my coat and you nuzzle my ear
-lyrics: The whole way in the car there was not a word said
-lyrics: We haven't had one that was real since New Year
-lyrics: You tell them the story of how we first met
-lyrics: I come in on cue with the part about rain
-lyrics: We're so good at the ending, they haven't guessed yet
-lyrics: And the hostess is begging to hear it again
+bars: 8
+lyrics: Gold on your knuckle
+lyrics: Gold on my chin
+lyrics: You tip the jar slowly
+lyrics: And the stripes pour in
+
 [section chorus]
 bars: 8
-lyrics: Such a lovely couple
-lyrics: Look how she holds his arm
-lyrics: Smile, darling, smile, they're looking
-lyrics: Squeeze my hand until it's numb
-lyrics: Such a lovely couple
-lyrics: Till it's time to drive home
+lyrics: Tiger in the honey
+lyrics: Sweet, sweet teeth
+lyrics: Tiger in the honey
+lyrics: Stripes above me, stripes beneath
+
 [section verse2]
 bars: 8
-lyrics: The wives want to know how I hang on to my man
-lyrics: The husbands keep asking you, what is the trick
-lyrics: You put your hand low on my back, where you can
-lyrics: And I lean into it, and I wish it would stick
-[section solo]
-bars: 8
+lyrics: My pulse is an orange
+lyrics: You peel it in one
+lyrics: Your laugh has four paws
+lyrics: And it wants me to run
+
 [section bridge]
 bars: 8
-lyrics: Last week in their hall, when they'd all gone inside
-lyrics: You kissed me, and there wasn't a soul there to see
-lyrics: I waited for you to remember and hide
-lyrics: You never did. Now what do you want from me?
+lyrics: Lick (growl)
+lyrics: Lick (growl)
+lyrics: I could get away
+lyrics: I won't
+
 [section outro]
 bars: 8

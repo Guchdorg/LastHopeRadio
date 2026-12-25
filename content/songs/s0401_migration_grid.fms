@@ -1,59 +1,55 @@
-# paid by the mile: 2026-12-25 rewrite
+# every floor: 2026-12 mainstream rewrite, batch 5
 id: s0401_migration_grid
-title: Paid by the Mile
+title: Every Floor
 artist: a127_mirror_hotel
 year: 1984
 genre: new_wave
-mood: tense, melancholy
-energy: 3
+mood: melancholy, tender
+energy: 4
 tod: night
 weather: any
 season: any
 phase: any
-themes: road, night, work
+themes: loss, love, memory
 vocal: m
 source: library
-bpm: 96
-style: gliding 1984 synth new wave, minor key, steady motorik sequenced bass, dry drum machine, dark string synths, low smooth detached male vocal
+bpm: 129
+key: E minor
+style: Mid 1980s nocturnal new wave hit single built on dark glossy synthesizers and a driving, picked bass. Big, punchy drums in a straight, driving beat, with a bright overdriven guitar line, bright horn stabs, warm electric piano and a bold lead-synth hook. A detached, elegant young man sings softly behind the beat. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Polished studio production.
 seed: 40132
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:20
+form: intro verse chorus verse2 chorus bridge chorus chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Mrs. Ostrander comes down in her furs
-lyrics: The long gray sedan and the hours are hers
-lyrics: She has three pictures and two former men
-lyrics: She hasn't slept since I don't know when
-lyrics: "Pico," she says, "and then down to the pier
-lyrics: Don't tell me the time and don't ask why we're here"
-lyrics: She pays me in fifties she folds into squares
-lyrics: And talks to the window as if no one's there
+bars: 8
+lyrics: Brass doors closing
+lyrics: Numbers in a row
+lyrics: I press all the buttons
+lyrics: I've nowhere to go
+
 [section chorus]
-bars: 8
-lyrics: Paid by the mile
-lyrics: Round till it's light
-lyrics: Paid by the mile
-lyrics: She's buying the night
+bars: 12
+lyrics: Every floor, every floor
+lyrics: I look for you on every floor
+lyrics: The doors slide open
+lyrics: You're not there anymore
+lyrics: Every floor
+
 [section verse2]
-bars: 16
-lyrics: By June I had given up sleeping by day
-lyrics: My wife pulled the curtains, I lay where I lay
-lyrics: I'd shine up the chrome about seven or so
-lyrics: And wait by the phone for the lady to go
-lyrics: She poured me a brandy out under the palms
-lyrics: She read me her notices, showed me her arms
-lyrics: She said, "You're the only man I never bored"
-lyrics: I said, "That's the meter," she said, "Drive on, Ford"
-[section solo]
 bars: 8
+lyrics: Second floor, your laughing
+lyrics: Third floor, your perfume
+lyrics: Fourth floor, a stranger
+lyrics: Fifth, an empty room
+
 [section bridge]
 bars: 8
-lyrics: Then Sunday near Malibu, quarter to five
-lyrics: The old girl was sleeping, I hurried my drive
-lyrics: The curtains my wife used to draw were all gone
-lyrics: Her key on the sill and the porch light still on
+lyrics: Going up (going up)
+lyrics: Going down (going down)
+lyrics: Say the word
+lyrics: I'll get out
+
 [section outro]
 bars: 8

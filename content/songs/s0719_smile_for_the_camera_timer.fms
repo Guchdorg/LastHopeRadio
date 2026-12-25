@@ -1,59 +1,62 @@
-# slide thirty-six: 2026-12-25 rewrite
+# louder than advised: 2026-12 mainstream rewrite, batch 5
 id: s0719_smile_for_the_camera_timer
-title: Slide Thirty-Six
+title: Louder Than Advised
 artist: a126_the_parallel_aunts
 year: 1982
 genre: new_wave
-mood: tense, wry
+mood: defiant, hopeful
 energy: 4
 tod: night
 weather: any
 season: summer
 phase: any
-themes: memory, friends, love
+themes: freedom, humor
 vocal: group
 source: library
-bpm: 132
-style: tense 1982 post-punk, minor key, clicking sampled percussion, fast sequenced bass, scratchy guitar, spoken-sung male lead, shouted male refrain
+bpm: 123
+key: C major
+style: Early 1980s nervy art-pop new wave hit single built on jerky, dry guitar and wobbly organ-like keyboards. Big, punchy drums in a bouncing, danceable groove, with bright horn stabs and sharp, robotic synth stabs. A wry, yelping young man trades lines with a chanting group. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Loud and bold, polished studio production.
 seed: 80843
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 2:40
+form: intro verse chorus post verse2 chorus post bridge chorus solo outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Pull down the shades and pass the dip
-lyrics: This is the story of our trip
-lyrics: Here is the airport, here is the plane
-lyrics: Here is my wife with a glass of champagne
-lyrics: Here is the lobby, here is the sand
-lyrics: Here I am boiled with a drink in my hand
-lyrics: Ted from next door had a week off too
-lyrics: Isn't it funny what neighbors will do
+bars: 8
+lyrics: No laughing after seven
+lyrics: No moaning through the wall
+lyrics: The expert has his scissors
+lyrics: He snips the ones who call
+
 [section chorus]
 bars: 8
-lyrics: Click, next slide, click, next slide
-lyrics: Look at the ocean, look how wide
-lyrics: Click, there's a palm tree, click, coconut sticks
-lyrics: Nobody move at slide thirty-six
+lyrics: Louder! Louder than advised
+lyrics: (Hey! Hey!)
+lyrics: Louder than advised
+lyrics: (Hey! Hey!)
+
+[section post]
+bars: 4
+lyrics: Too loud! (good)
+lyrics: Too proud! (good)
+
 [section verse2]
-bars: 16
-lyrics: I took this one from across the bay
-lyrics: I had the long lens on that day
-lyrics: That is our balcony, third from the end
-lyrics: That is my wife, and that is a friend
-lyrics: He's got her shoulder strap in his teeth
-lyrics: She's got a look that I'd call relief
-lyrics: Ted, you're so quiet, Ted, have a chair
-lyrics: Marge, don't get up, you've got sun in your hair
-[section solo]
 bars: 8
+lyrics: He took a tenor's vowels
+lyrics: He keeps them in a jar
+lyrics: So kiss me like a siren
+lyrics: And let him hear how far
+
 [section bridge]
 bars: 8
-lyrics: I've had it enlarged to the size of the wall
-lyrics: I've had it in color for one and all
-lyrics: I'm not an angry man, Ted, as you see
-lyrics: I only want someone to look there with me
+lyrics: Shh (no)
+lyrics: Shh (no)
+lyrics: Shh (what?)
+lyrics: WHAT?
+
+[section solo]
+bars: 8
+
 [section outro]
 bars: 8

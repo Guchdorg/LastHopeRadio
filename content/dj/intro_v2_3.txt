@@ -207,9 +207,8 @@ Homecoming Waltz. Take your coat off and stay.
 
 @intro_s0719_02
 #: category=intro for_song=s0719_smile_for_the_camera_timer
-I've sat through some slide shows.
-None like this.
-Slide Thirty-Six, from nineteen eighty-two.
+This is Louder Than Advised, by The Parallel Aunts.
+I've turned it up one notch. I feel reckless.
 
 @intro_s0720_02
 #: category=intro for_song=s0720_the_room_they_kept_the_same
@@ -1032,9 +1031,8 @@ Sunrise on the New Plow, nineteen eighty-five.
 
 @intro_s0857_02
 #: category=intro for_song=s0857_strobe_and_shadow
-This is Face the Front, from nineteen eighty-three.
-I'm facing the front.
-It's a wall, but I'm doing it.
+Digital Zoo at the service window.
+Take a Number.
 
 @intro_s0858_02
 #: category=intro for_song=s0858_glow_of_the_late_show
@@ -1278,9 +1276,8 @@ Nobody is, if you ask me. I've counted, and there's just the one of you.
 
 @intro_s0898_02
 #: category=intro for_song=s0898_barometer_falling
-Mirror Hotel, from nineteen eighty-five.
-You Know This Face.
-Be kind to anybody buying rounds at two in the morning.
+Here's Someone Else's Key, by Mirror Hotel.
+Very calm voice, very nervous piano.
 
 @intro_s0899_02
 #: category=intro for_song=s0899_fox_in_the_henhouse_breakdown
@@ -1513,9 +1510,8 @@ Hold the Line on Main Street. Three good years, and I love every one.
 
 @intro_s0937_02
 #: category=intro for_song=s0937_skyline_postcards
-A warm welcome from nineteen eighty-two.
-We Brought a Pie.
-Listen for the last verse. I got goose bumps.
+Do Not Fold, by The Parallel Aunts.
+I don't know what it means. I agree with it completely.
 
 @intro_s0938_02
 #: category=intro for_song=s0938_antenna_friend
@@ -1753,9 +1749,8 @@ Lost the Farm in Fifty-Six, with a swagger anyway.
 
 @intro_s0977_02
 #: category=intro for_song=s0977_lamplight_and_distance
-Marta Lindqvist is the odd one in the collection,
-and I'm very proud of her.
-Every Key But One, nineteen eighty-four.
+Salt on My Tongue, by Marta Lindqvist.
+Nobody else in my collection sings like the tide.
 
 @intro_s0978_02
 #: category=intro for_song=s0978_wishing_well_waiting

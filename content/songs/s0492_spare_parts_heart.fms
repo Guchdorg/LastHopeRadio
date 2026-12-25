@@ -1,59 +1,54 @@
-# you've got the wrong man: 2026-12-25 rewrite
+# white gloves: 2026-12 mainstream rewrite, batch 5
 id: s0492_spare_parts_heart
-title: You've Got the Wrong Man
+title: White Gloves
 artist: a127_mirror_hotel
 year: 1985
 genre: new_wave
-mood: tense, defiant
-energy: 4
+mood: melancholy, defiant
+energy: 3
 tod: night
 weather: any
 season: any
 phase: any
-themes: family, memory, night
+themes: love, loss
 vocal: group
 source: library
-bpm: 112
-style: nervous 1985 dark synth rock, minor key, hard driving bass, gated snare, stabbing keys, clipped cold male vocal, insistent group chorus
+bpm: 124
+key: Eb major
+style: Mid 1980s nocturnal new wave hit single built on dark glossy synthesizers and a driving, picked bass. Steady, uncluttered drums in a straight, driving beat, with soft, atmospheric synth pads. A detached, elegant young man sings softly behind the beat. The delivery is smooth and controlled, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 45439
-form: intro verse chorus verse2 chorus solo bridge chorus outro
-# est 3:00
+form: intro verse chorus verse2 chorus bridge chorus outro
 
 [section intro]
-bars: 8
+bars: 12
+
 [section verse]
-bars: 16
-lyrics: I'm Paul at the car lot on Sunset and Vine
-lyrics: I bought me a tan and some teeth with a shine
-lyrics: I've got a girlfriend who thinks I'm from Maine
-lyrics: I've read up on lobsters to back up the claim
-lyrics: Then in comes a woman in flat canvas shoes
-lyrics: She stares like she's reading a page of bad news
-lyrics: She doesn't want leather, she doesn't want chrome
-lyrics: She says, "Leonard Pruitt, your mother's at home"
+bars: 12
+lyrics: Careful with the silver
+lyrics: Careful with the glass
+lyrics: Careful with the evening
+lyrics: Careful, it will pass
+
 [section chorus]
-bars: 8
-lyrics: You've got the wrong man
-lyrics: I was born by the sea
-lyrics: You've got the wrong man
-lyrics: There's no Leonard in me
+bars: 12
+lyrics: You touch me with white gloves
+lyrics: White gloves, white gloves
+lyrics: Never leave a mark
+lyrics: With your white gloves
+
 [section verse2]
-bars: 16
-lyrics: She talks about Fresno, a hardware store
-lyrics: A wife with a key that still fits the front door
-lyrics: A kitchen half painted, a ladder still up
-lyrics: Eight years of coffee gone cold in a cup
-lyrics: I laugh for the salesmen, I offer my card
-lyrics: I tell her I'm sorry, I tell her that's hard
-lyrics: She says, "He was gentle, he just couldn't stay"
-lyrics: And I had to look hard at a car far away
-[section solo]
-bars: 8
+bars: 12
+lyrics: A museum manner
+lyrics: A very gentle no
+lyrics: Something behind a cordon
+lyrics: Something just for show
+
 [section bridge]
-bars: 8
-lyrics: She asked, at the curb, should she say that I'm dead
-lyrics: It might be a kindness, to put it to bed
-lyrics: I stood with the traffic all roaring by
-lyrics: And Paul told her yes, and then Leonard cried
+bars: 12
+lyrics: Take them off (take them off)
+lyrics: Break something (break me)
+lyrics: Take them off
+lyrics: Or let me go
+
 [section outro]
-bars: 4
+bars: 12

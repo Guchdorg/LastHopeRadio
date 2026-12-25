@@ -1,55 +1,62 @@
-# thirty-one percent: 2026-12-25 rewrite
+# unlocked animal: 2026-12 mainstream rewrite, batch 5
 id: s0447_bowling_shoes_in_orbit
-title: Thirty-One Percent
+title: Unlocked Animal
 artist: a128_digital_zoo
 year: 1983
 genre: new_wave
-mood: tense, wry
+mood: defiant, tender
 energy: 4
 tod: night, evening
 weather: any
 season: any
 phase: any
-themes: love, night
+themes: freedom, rebuilding
 vocal: group
 source: library
-bpm: 114
-style: sleek 1983 electro pop, minor key, bubbling sequenced bass, crisp drum machine, cold synth chords, vocoder refrain, flat male lead, detached male harmonies
+bpm: 120
+key: G major
+style: Early 1980s robotic electro new wave hit single built on stiff sequenced synthesizers and a bare drum machine. Big, punchy drums in a bouncing, danceable groove, with clean, clipped rhythm guitar, sweeping strings and a bold lead-synth hook. Flat, robotic male and female voices answer each other, with vocoder. The delivery is dry and direct, with stacked backing vocals answering every chorus line. The song is carried by a long, soaring vocal melody and a big, memorable chorus. Polished studio production.
 seed: 44739
-form: intro verse pre-chorus chorus verse2 pre-chorus chorus bridge chorus outro
-# est 2:57
+form: intro chorus verse chorus verse2 bridge chorus solo chorus post outro
 
 [section intro]
 bars: 8
+
+[section chorus]
+bars: 8
+lyrics: Unlocked animal
+lyrics: (Run, run)
+lyrics: Unlocked animal
+lyrics: Look what you have done
+
 [section verse]
 bars: 8
-lyrics: Name. Age. Sixty dollars. Form.
-lyrics: Likes a clean kitchen. Likes it warm.
-lyrics: The computer on Broad Street went through the file.
-lyrics: Match: one Carol. Ninety-four. Smile.
-[section pre-chorus]
-bars: 4
-lyrics: She's perfect on paper, she's perfect at tea
-lyrics: So what am I doing at Rita's at three
-[section chorus]
-bars: 12
-lyrics: Thirty-one percent!
-lyrics: Late with the rent!
-lyrics: Thirty-one percent!
-lyrics: And still I went!
-lyrics: The machine says run!
-lyrics: I want all thirty-one!
+lyrics: Bent bar, warm chain
+lyrics: Keeper's glove left in the rain
+lyrics: I still pace the same six steps
+lyrics: Even with the door away
+
 [section verse2]
 bars: 8
-lyrics: Carol: files taxes. January first.
-lyrics: Rita: throws dishes. Rita is worse.
-lyrics: Carol: says darling. Agrees. Agrees.
-lyrics: Rita: says nothing. Bites on her keys.
+lyrics: You show me your wrist mark
+lyrics: I show you my neck
+lyrics: Nobody will feed us now
+lyrics: Good, good, what comes next?
+
 [section bridge]
 bars: 8
-lyrics: I went back to Broad Street, I asked them to check
-lyrics: I said there's a card that's got loose from the deck
-lyrics: They ran it once more and the printer unspooled
-lyrics: She'd answered it lying. So had I. Who was fooled?
+lyrics: Claw (mine)
+lyrics: Jaw (mine)
+lyrics: Night (mine)
+lyrics: You (if you want)
+
+[section solo]
+bars: 8
+
+[section post]
+bars: 4
+lyrics: Seven steps, eight steps, nine
+lyrics: Seven steps, eight steps, nine
+
 [section outro]
 bars: 8

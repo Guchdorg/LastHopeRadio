@@ -206,9 +206,8 @@ A truckload of coal, a hundred miles to go. And a banjo that's trying to beat th
 
 @intro_s0357_01
 #: category=intro for_song=s0357_rental_car_sunrise
-Mirror Hotel, I Didn't Stop.
-He keeps going back to look for the bend.
-I don't have a joke for this one.
+Mirror Hotel, with strings.
+Down the Long Stairs. I have four stairs, and I've never once looked that good on them.
 
 @intro_s0359_01
 #: category=intro for_song=s0359_scenic_route
@@ -482,9 +481,8 @@ Old Man Hargis has won nine years running. A new challenger steps up. Take your 
 
 @intro_s0447_01
 #: category=intro for_song=s0447_bowling_shoes_in_orbit
-Digital Zoo has Thirty-One Percent.
-A computer picks him a perfect woman.
-He goes to see the other one.
+Digital Zoo lets somebody out.
+Unlocked Animal. Watch where you step.
 
 @intro_s0449_01
 #: category=intro for_song=s0449_my_parakeet_sings_standards
@@ -620,9 +618,8 @@ Ray's been out of work all year and the town passes the hat. That's the kind of 
 
 @intro_s0492_01
 #: category=intro for_song=s0492_spare_parts_heart
-You've Got the Wrong Man is by Mirror Hotel.
-A car salesman named Paul gets called Leonard.
-I'd have just sold her the sedan.
+Mirror Hotel. White Gloves.
+Please don't touch the song. It's on loan.
 
 @intro_s0494_01
 #: category=intro for_song=s0494_convalescent_swing
@@ -759,9 +756,8 @@ A track that's been dead since nineteen sixty, and every foggy midnight you can 
 
 @intro_s0537_01
 #: category=intro for_song=s0537_night_cleaners
-Look Up, Darling, by Mirror Hotel.
-He needs the rent, and she's had a bad week.
-One of them is very good at this.
+Mirror Hotel has had enough, politely.
+Not Your Understudy.
 
 @intro_s0539_01
 #: category=intro for_song=s0539_the_blue_hour
@@ -831,15 +827,13 @@ Fried chicken, greens and cornbread at the lodge. My mother learned to dance in 
 
 @intro_s0562_01
 #: category=intro for_song=s0562_boiler_pressure
-The Parallel Aunts have The Salad Bowl.
-It's a party where you put your car keys in.
-I'd like to say I'd just walk home.
+The Parallel Aunts are in love, and it's measurable.
+Perfectly Level.
 
 @intro_s0564_01
 #: category=intro for_song=s0564_snowplow_parade
-Digital Zoo, Life Table.
-He figures insurance, and then he figures her.
-It's cold and sweet, and it got me a little.
+Digital Zoo. Feeding Time.
+I ate crackers over the control board again. Don't tell the control board.
 
 @intro_s0565_01
 #: category=intro for_song=s0565_eastbound_coal_drag

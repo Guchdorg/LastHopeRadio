@@ -1,57 +1,64 @@
-# fine, thank you: 2026-12-25 rewrite
+# yours sincerely: 2026-12 mainstream rewrite, batch 5
 id: s0639_marigolds_by_mail_order
-title: Fine, Thank You
+title: Yours Sincerely
 artist: a126_the_parallel_aunts
 year: 1981
 genre: new_wave
-mood: tense, wry
-energy: 4
+mood: melancholy, tender
+energy: 3
 tod: day
 weather: any
 season: summer
 phase: any
-themes: small_town, friends
+themes: loss, love
 vocal: group
 source: library
-bpm: 120
-style: nervy 1981 new wave, minor key, wobbly analog synth, marching drum machine, angular guitar stabs, flat male lead, barked male gang refrain
+bpm: 106
+key: D minor
+style: Early 1980s nervy art-pop new wave hit single built on jerky, dry guitar and wobbly organ-like keyboards. Steady, uncluttered drums in a slow, swaying pulse, with busy hand percussion and sharp, robotic synth stabs. A wry, yelping young man trades lines with a chanting group. The delivery is close and breathy, with stacked backing vocals answering every chorus line. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 60015
-form: intro chorus verse chorus verse2 chorus bridge chorus outro
-# est 2:56
+form: intro verse chorus verse2 chorus bridge verse3 chorus solo outro
 
 [section intro]
 bars: 8
+
+[section verse]
+bars: 8
+lyrics: Dear you, I am well
+lyrics: Dear you, I am fine
+lyrics: I have been very busy
+lyrics: Not reading your last line
+
 [section chorus]
 bars: 8
-lyrics: How are you? Fine, thank you
-lyrics: How's the wife? Fine, thank you
-lyrics: How's your heart? How's your head?
-lyrics: Fine, thank you, that's what you said
-[section verse]
-bars: 16
-lyrics: Dale Pruitt at the Fourth of July
-lyrics: Holding a plate with a slice of pie
-lyrics: Somebody asked him, only for show
-lyrics: Dale set it down and he said, "Not so."
-lyrics: He said he wakes at a quarter to three
-lyrics: He said the mortgage sits on his knee
-lyrics: He said he hates what he does for pay
-lyrics: The tongs stopped turning, we all looked away
+lyrics: Yours sincerely
+lyrics: (Sincerely, sincerely)
+lyrics: Yours, yours
+lyrics: Still yours sincerely
+
 [section verse2]
-bars: 16
-lyrics: Nobody shouted, nobody swore
-lyrics: We just don't ring at his bell anymore
-lyrics: His name came off of the carpool sheet
-lyrics: His kind should go find them a different street
-lyrics: Joanne was told at the beauty shop
-lyrics: They'd love to have her, if he would stop
-lyrics: She's on the patio, laughing with Bill
-lyrics: Dale's at his window, he's standing there still
+bars: 8
+lyrics: With reference to the evening
+lyrics: You gave me back my ring
+lyrics: I have the honor to report
+lyrics: I haven't done a thing
+
 [section bridge]
 bars: 8
-lyrics: Last night he saw me taking the trash
-lyrics: He called me "Old buddy," I tried to get past
-lyrics: He asked how I was, and I wanted to say
-lyrics: I wake at three, too. I said, "Fine. Great day."
+lyrics: P.S. (P.S.)
+lyrics: Come back
+lyrics: P.P.S.
+lyrics: Please
+
+[section verse3]
+bars: 8
+lyrics: I remain, as ever
+lyrics: The one who waits for post
+lyrics: I trust this finds you happy
+lyrics: (Not too happy, not the most)
+
+[section solo]
+bars: 8
+
 [section outro]
 bars: 8

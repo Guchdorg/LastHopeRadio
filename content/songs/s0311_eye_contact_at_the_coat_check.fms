@@ -1,59 +1,50 @@
-# say i'm a pilot: 2026-12-25 rewrite
+# sign on the door: 2026-12 mainstream rewrite, batch 5
 id: s0311_eye_contact_at_the_coat_check
-title: Say I'm a Pilot
+title: Sign on the Door
 artist: a127_mirror_hotel
 year: 1984
 genre: new_wave
-mood: tense, wry
-energy: 4
+mood: melancholy, tender
+energy: 3
 tod: evening, night
 weather: any
 season: any
 phase: any
-themes: love, night, work
+themes: love, loss
 vocal: group
 source: library
-bpm: 124
-style: sleek 1984 synth new wave, minor key, pulsing bass, crisp drum machine, chorused guitar, smooth detached male vocal, seductive and uneasy
+bpm: 100
+key: A major
+style: Mid 1980s nocturnal new wave hit single built on dark glossy synthesizers and a driving, picked bass. A crisp drum machine in a straight, driving beat, with busy hand percussion and a bold lead-synth hook. A detached, elegant young man sings softly behind the beat. The delivery is smooth and controlled, with light harmonies on the chorus. The song is carried by a short instrumental riff that keeps returning and a big, memorable chorus. Intimate and spacious, polished studio production.
 seed: 11618
-form: intro verse chorus verse2 chorus solo bridge chorus chorus outro
-# est 3:06
+form: intro verse chorus verse2 chorus solo chorus outro
 
 [section intro]
 bars: 8
+
 [section verse]
-bars: 16
-lyrics: Friday I borrow a captain's blazer
-lyrics: Four gold stripes on a borrowed sleeve
-lyrics: I order something with a twist of lemon
-lyrics: I talk about Lisbon, I'm sorry to leave
-lyrics: By day I'm parking at a steakhouse cellar
-lyrics: I know every dent on La Brea Drive
-lyrics: But you've got your chin on your hand and you're asking
-lyrics: Do you ever get scared up at thirty-five
+bars: 8
+lyrics: Your ring is in the ashtray
+lyrics: Your train is booked for eight
+lyrics: You talk about the weather
+lyrics: So I won't ask his name
+
 [section chorus]
 bars: 8
-lyrics: Say I'm a pilot
-lyrics: Say it in my ear
-lyrics: Say I'm a pilot
-lyrics: And I fly out of here
+lyrics: Leave the sign on the door
+lyrics: Let him stand and wait
+lyrics: Leave the sign on the door
+lyrics: Be cruel to him, be late
+
 [section verse2]
-bars: 16
-lyrics: You tell me you're something in foreign banking
-lyrics: You kick off your shoes on my one good rug
-lyrics: You ask about engines, I make up an engine
-lyrics: I show you a landing right there on the rug
-lyrics: We land in Manila a little past midnight
-lyrics: We crash in Morocco a quarter to three
-lyrics: You whisper, "Captain, we're losing our cabin"
-lyrics: Nobody ever has talked that way to me
+bars: 8
+lyrics: Your suitcase by the window
+lyrics: Already fastened tight
+lyrics: You say it's only Tuesday
+lyrics: I say it's still last night
+
 [section solo]
 bars: 8
-[section bridge]
-bars: 8
-lyrics: Morning, you're dressing, you don't need a mirror
-lyrics: You fish in your bag and you drop me your keys
-lyrics: "It's the brown one you parked for me Tuesday, Captain
-lyrics: Bring it around, and be careful, please"
+
 [section outro]
 bars: 8
