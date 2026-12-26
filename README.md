@@ -72,20 +72,38 @@ Then he keeps going, one song at a time, for as long as there's someone listenin
 
 If you start on a later date, you tune in to a station already in progress.
 
+## The on-screen radio
+
+A small radio panel on your screen that plays the station wherever you go. You don't have to carry a radio, and it needs
+no battery or power.
+
+**How to open it:**
+
+1. Right-click **any radio**: placed, dropped, or in your inventory. In a car, right-click the radio icon on the dashboard.
+2. Choose **Last Hope Radio > On-screen radio**. (In a car, **On-screen radio** is right in the menu.)
+
+You only need the radio for that one click. After that, the panel stays with you.
+
+- **Open it with a key:** choose a show/hide key under **Options > Mods**. None is set at first.
+- **Have it from the start:** set the sandbox option **On-screen radio** to **On from the start**. **Off** disables it.
+- Drag it anywhere and change its volume. Closing it stops the sound.
+- It goes quiet while a real radio near you plays the station. It does not ease boredom.
+- In multiplayer each player has their own.
+
+## New in version 1.3.2
+
+- **New wave and 80s pop, redone:** 220 songs with new lyrics and new recordings, and new introductions from Milo to match.
+- **Easier to find the radio menu:** right-clicking the table, shelf or floor a radio is on now shows the
+  **Last Hope Radio** menu too.
+- Existing saves carry on where they were.
+
 ## New in version 1.3.1
 
 **Works with the Viewpoint mod.** In first person, right-clicking a placed or dropped radio now shows the **Last Hope Radio** menu.
 
-## New in version 1.3: the on-screen radio
+## New in version 1.3
 
-A small panel that plays the station wherever you go. It needs no radio, battery or power.
-
-- **Turn it on by right-clicking any radio:** **Last Hope Radio > On-screen radio**. You only need the radio for that one click.
-- **Or in the sandbox options:** set **On-screen radio** to **On from the start**, and new characters begin with it playing.
-  **Off** disables it.
-- Drag it anywhere, change the volume, or close it to stop the sound. A show/hide key can be set under Options > Mods.
-- It goes quiet while a real radio near you plays the station. It does not ease boredom.
-- In multiplayer each player has their own (not tested on a server yet).
+**[The on-screen radio](#the-on-screen-radio)**: the station on your screen, wherever you go.
 
 ## New in version 1.2.1
 
