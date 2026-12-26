@@ -26,30 +26,31 @@ bars: 8
 bars: 8
 lyrics: Good evening, my good man
 lyrics: I love the way you stand
-lyrics: You say I'm not invited
+lyrics: You say I'm not invited (You're not!)
 lyrics: But don't you understand?
 
 [section chorus]
 bars: 12
 lyrics: Check the list again
-lyrics: (Check it!)
-lyrics: I'm sure that I'm on there
+lyrics: (I checked it!)
+lyrics: I know I'm on there, man
 lyrics: Check the list again
-lyrics: Do you see this hair?
+lyrics: She's saving me a dance
 
 [section verse2]
 bars: 8
-lyrics: There's a lady in the red dress
-lyrics: She's waiting just for me
-lyrics: She doesn't know it yet, my friend
-lyrics: But let me in, you'll see
+lyrics: There's a lady in a red dress
+lyrics: And she's moving nice and slow
+lyrics: She keeps looking at the doorway
+lyrics: (Not at you!) Now how would you know?
 
 [section bridge]
-bars: 8
-lyrics: Okay, I'm not a singer
-lyrics: You haven't seen me on TV
-lyrics: But one day you'll tell people
-lyrics: "I made him wait till three"
+bars: 12
+lyrics: Okay, I'm not on your list
+lyrics: (I told you!)
+lyrics: But she just blew me a kiss
+lyrics: So step aside, my good man
+lyrics: You can't argue with this
 
 [section outro]
 bars: 8
