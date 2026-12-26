@@ -88,13 +88,13 @@ local function addEnum(context, parent, title, name, prefix, n, value, player)
 end
 
 -- `flat`: put the entries straight into `context` (the car dashboard's own right-click menu) instead of a submenu
--- `radios`: the world radios clicked on. Our functions ignore it; the Viewpoint mod's first-person menu only keeps a submenu
+-- `clicked`: the world objects clicked on. Our functions ignore it; the Viewpoint mod's first-person menu only keeps a submenu
 -- when one of its options is given the object looked at, and drops ours without it.
-local function addMenu(context, player, flat, radios)
+local function addMenu(context, player, flat, clicked)
     local cur = current()
     if not cur then return end
     local menu = flat and context or addSub(context, context, getText("UI_LastHopeRadio_Menu"))
-    menu:addOption(getText("UI_LastHopeRadio_Info"), player, onInfo, radios)
+    menu:addOption(getText("UI_LastHopeRadio_Info"), player, onInfo, clicked)
     if SRS_RadioPanel and C.onScreen() ~= 1 and player == getPlayer() then
         local o = menu:addOption(getText("UI_LastHopeRadio_OnScreen"), nil, SRS_RadioPanel.toggle)
         if SRS_RadioPanel.isShown() then menu:setOptionChecked(o, true) end
@@ -136,18 +136,36 @@ pcall(function() require "Vehicles/ISUI/ISVehicleDashboard" end)
 hookDashboard()
 Events.OnGameStart.Add(hookDashboard)
 
+local function isRadio(o)
+    if instanceof(o, "IsoWaveSignal") then return not (o:getDeviceData() and o:getDeviceData():getIsTelevision()) end
+    return instanceof(o, "IsoWorldInventoryObject") and instanceof(o:getItem(), "Radio")
+end
+
+-- The game hands over only the object under the mouse, often the table, shelf or floor the radio is on. Look at everything
+-- on its tile, as the game does for its own Device Options. Only what is on a radio's tile (or is one) is returned.
+local function clickedByRadio(worldObjects)
+    local found = {}
+    for _, o in ipairs(worldObjects) do
+        local hit = isRadio(o)
+        local sq = not hit and o:getSquare()
+        if sq then
+            local objs = sq:getObjects()
+            for i = 0, objs:size() - 1 do
+                if isRadio(objs:get(i)) then hit = true; break end
+            end
+        end
+        if hit then found[#found + 1] = o end
+    end
+    return found
+end
+
 Events.OnFillWorldObjectContextMenu.Add(function(playerNum, context, worldObjects, test)
     if test then return end
     local ok, err = pcall(function()
         local player = getSpecificPlayer(playerNum)
-        local radios = {}
-        for _, o in ipairs(worldObjects) do
-            if (instanceof(o, "IsoWaveSignal") and not (o:getDeviceData() and o:getDeviceData():getIsTelevision())) or (instanceof(o, "IsoWorldInventoryObject") and instanceof(o:getItem(), "Radio")) then
-                radios[#radios + 1] = o
-            end
-        end
-        if #radios > 0 then
-            addMenu(context, player, false, radios)
+        local clicked = clickedByRadio(worldObjects)
+        if #clicked > 0 then
+            addMenu(context, player, false, clicked)
             return
         end
         -- on from the start: there may be no radio to right-click, so a closed one can be reopened from anywhere

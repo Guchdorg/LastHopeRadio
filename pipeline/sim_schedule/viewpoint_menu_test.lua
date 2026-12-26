@@ -62,7 +62,14 @@ local function look(object, worldobjects)
     return out, byName, ctx
 end
 local function radio(tv)
-    return { cls = "IsoRadio", getDeviceData = function() return { getIsTelevision = function() return tv end } end }
+    return { cls = "IsoRadio", getDeviceData = function() return { getIsTelevision = function() return tv end } end, getSquare = function() end }
+end
+-- puts the objects on one tile
+local function tile(...)
+    local list = { ... }
+    local sq = { getObjects = function() return { size = function() return #list end, get = function(_, i) return list[i + 1] end } end }
+    for _, o in ipairs(list) do o.getSquare = function() return sq end end
+    return ...
 end
 
 local r = radio(false)
@@ -92,6 +99,22 @@ check("a television still gets no menu", ctx.numOptions == 1)
 local r2 = radio(false)
 out, by, ctx = look(r2, { r, r2 })
 check("two radios on a square: one submenu, kept for either", ctx.numOptions == 2 and by.UI_LastHopeRadio_OnScreen ~= nil)
+local tbl = tile({ cls = "IsoObject" }, radio(false))
+out, by, ctx = look(tbl, { tbl })
+check("the table under a radio: the normal menu has our submenu", ctx.numOptions == 2)
+check("the table under a radio: Viewpoint shows On-screen radio", by.UI_LastHopeRadio_OnScreen ~= nil)
+local floor = tile({ cls = "IsoObject" }, { cls = "IsoWorldInventoryObject", getItem = function() return { cls = "Radio" } end })
+out, by, ctx = look(floor, { floor })
+check("the floor under a dropped radio: On-screen radio in both", ctx.numOptions == 2 and by.UI_LastHopeRadio_OnScreen ~= nil)
+local bare = tile({ cls = "IsoObject" }, { cls = "IsoObject" })
+out, by, ctx = look(bare, { bare })
+check("a table without a radio gets no menu", ctx.numOptions == 1)
+local tvt = tile({ cls = "IsoObject" }, radio(true))
+out, by, ctx = look(tvt, { tvt })
+check("a table with only a television gets no menu", ctx.numOptions == 1)
+local nosq = { cls = "IsoObject", getSquare = function() end }
+out, by, ctx = look(nosq, { nosq })
+check("an object without a tile is fine", ctx.numOptions == 1)
 check("no menu errors logged", #errors == 0)
 for _, e in ipairs(errors) do print(e) end
 print(fails == 0 and "ALL PASSED" or (fails .. " FAILED"))
