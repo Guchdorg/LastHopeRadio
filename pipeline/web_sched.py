@@ -90,5 +90,5 @@ class Sched:
     def reset(self, seed):
         return self.ask({"cmd": "reset", "seed": int(seed)})
 
-    def next(self, ctx):
-        return self.ask({"cmd": "next", "ctx": ctx})
+    def next(self, ctx, genres=()):
+        return self.ask({"cmd": "next", "ctx": ctx, "genres": list(genres)})

@@ -88,7 +88,9 @@ def sched_call(req):
             r = S.reset(int(req.get("seed", 1)) % 2147483647)
         else:
             ctx = _clean_ctx(req.get("ctx"))
-            r = S.next(ctx)
+            known = {x["genre"] for x in _sched["data"].values() if "genre" in x}
+            want = req.get("genres")
+            r = S.next(ctx, sorted({g for g in want if isinstance(g, str)} & known) if isinstance(want, list) else [])
             _play_log(ctx, r)
             r["item"] = _sched["data"].get(r.get("id"))       # the page may have loaded before this song joined
         r["fresh"] = fresh
@@ -716,6 +718,7 @@ table.g td.n{text-align:right;font-family:ui-monospace,monospace;white-space:now
 .clk .live{font:700 15px ui-monospace,monospace;color:var(--amber)}.clk .ctl{margin-top:10px;gap:14px}
 .clk input[type=number],.clk input[type=time],.clk select{background:#2b251d;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:5px 7px;font:13px ui-monospace,monospace}
 .clk input[type=number]{width:70px}
+#genres button{padding:6px 11px;font-size:13px}#genres button[aria-pressed=true]{background:var(--amber);color:#1a140b;border-color:var(--amber);font-weight:700}#genres button span{opacity:.65;font-size:11px}
 @media(max-width:560px){.cards{grid-template-columns:1fr 1fr}}
 #scores{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}#scores summary{cursor:pointer;font-size:14px}
 #scores table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}#scores td,#scores th{padding:3px 6px 3px 0;text-align:left;vertical-align:middle}
@@ -769,6 +772,8 @@ table.g td.n{text-align:right;font-family:ui-monospace,monospace;white-space:now
     <label><input type="checkbox" id="skmusic"> Skip music</label>
     <label><input type="checkbox" id="skjing"> Skip jingles</label>
   </div></div>
+<div class="clk"><div id="gsum" role="status">Music: every genre</div>
+  <div class="ctl" id="genres" role="group" aria-label="Genres to play" style="gap:8px"></div></div>
 <h2>RECENTLY PLAYED · ⚑ flag anything: ↻ re-take for a fresh recording, ✕ remove to drop it for good</h2><ol id="hist"></ol>
 <h2>WHAT'S HAPPENING</h2><div class="prog" id="activity">loading…</div>
 <h2>PROGRESS TOWARD THE FULL STATION</h2><div class="prog" id="progress">loading…</div>
@@ -845,6 +850,25 @@ Object.values(SK).forEach(i=>$(i).onchange=()=>{const k={};for(const n in SK)k[n
   if(allSkipped()&&playing)stopAll()});
 function allSkipped(){return Object.values(SK).every(i=>$(i).checked)}
 function isSkipped(it){return $(it.kind==='dj'?'skmilo':it.kind==='song'||it.kind==='silence'?'skmusic':'skjing').checked}
+// ---- genre filter: the server's scheduler then picks only from these genres (none chosen = all)
+const GN={pop80s:'80s pop',new_wave:'New wave',hiphop:'Hip hop',soul_rnb:'Soul and R&B',jazz_lounge:'Jazz lounge',alt_rock:'Alt rock'};
+let GF=new Set();try{GF=new Set(JSON.parse(localStorage.getItem('lhrGenres')||'[]'))}catch(e){}
+function genreName(g){return GN[g]||(g[0].toUpperCase()+g.slice(1)).replace(/_/g,' ')}
+function genreOk(it){return !GF.size||it.kind!=='song'||GF.has(it.genre)}
+function paintGenres(){
+  if(!M)return;const n={};M.songs.forEach(s=>n[s.genre]=(n[s.genre]||0)+1);
+  for(const g of [...GF])if(!n[g])GF.delete(g);
+  const box=$('genres'),had=document.activeElement&&box.contains(document.activeElement)?document.activeElement.dataset.g:null;box.textContent='';
+  for(const g of ['',...Object.keys(n).sort((a,b)=>genreName(a).localeCompare(genreName(b)))]){
+    const b=document.createElement('button'),c=document.createElement('span');b.type='button';b.dataset.g=g;
+    b.textContent=(g?genreName(g):'All')+' ';c.textContent=g?n[g]:M.songs.length;b.append(c);
+    b.setAttribute('aria-pressed',g?GF.has(g):!GF.size);b.onclick=()=>pickGenre(g);box.append(b);if(g===had)b.focus()}
+  $('gsum').textContent=GF.size?`Music: ${[...GF].map(genreName).join(', ')} · ${[...GF].reduce((a,g)=>a+n[g],0)} songs`:'Music: every genre'}
+function pickGenre(g){
+  if(!g)GF.clear();else if(!GF.delete(g))GF.add(g);
+  localStorage.setItem('lhrGenres',JSON.stringify([...GF]));paintGenres();
+  queue=queue.filter(q=>q.resumed||genreOk(q));
+  if(playing&&!RP.on&&!planning&&cur&&!genreOk(cur))safeNext()}      // the song playing now is not wanted any more
 function stopAll(){playing=false;clockSet(false);$('play').textContent='▶ Play';audio.pause();$('kind').textContent='Everything is skipped';$('title').innerHTML='&nbsp;';$('artist').innerHTML='&nbsp;';$('lyric').textContent='Uncheck at least one of Skip Milo / music / jingles.'}
 function listHas(v,x){return !v||v==='any'||v.split(',').map(s=>s.trim()).includes(x)}
 function fits(c,song){const m=c.tags.match;return !m||(!!song&&m.split(',').every(k=>(song.feat||[]).includes(k)))}
@@ -858,8 +882,10 @@ function clipOk(c,ev){const t=c.tags;
   return true}
 function pickSong(){
   const n=M.songs.length, win=Math.floor(n*0.6), tod=todNow();
-  let pool=M.songs.filter(s=>!st.recentSongs.includes(s.id)&&!st.recentArtists.slice(-8).includes(s.artist_id));
-  if(!pool.length)pool=M.songs.filter(s=>!st.recentSongs.slice(-5).includes(s.id));
+  const all=M.songs.filter(s=>!GF.size||GF.has(s.genre));
+  let pool=all.filter(s=>!st.recentSongs.includes(s.id)&&!st.recentArtists.slice(-8).includes(s.artist_id));
+  if(!pool.length)pool=all.filter(s=>!st.recentSongs.slice(-5).includes(s.id));
+  if(!pool.length)pool=all;
   const w=pool.map(s=>(listHas(s.tod,tod)?(s.tod==='any'?1:2):0.25)*(tod==='night'?(s.energy<=3?1.5:0.6):tod==='day'?(s.energy>=3?1.3:0.9):1));
   let r=Math.random()*w.reduce((a,b)=>a+b,0),i=0;for(;i<pool.length-1;i++){r-=w[i];if(r<=0)break}
   const s=pool[i];st.recentSongs.push(s.id);st.recentSongs=st.recentSongs.slice(-win);
@@ -876,7 +902,7 @@ function pickClip(cats,extra,ev){
   if(c.tags.arc)st.arcs[c.tags.arc]=(st.arcs[c.tags.arc]||0)+1;
   st.recentClips.push(c.id);st.recentClips=st.recentClips.slice(-Math.floor(M.clips.length*0.5));return c}
 function chain(out,c){out.push(item('dj',c));const f=M.clips.filter(x=>x.tags.after===c.id);return f.length?chain(out,rnd(f)):c}
-function item(kind,x){return{kind,voice:(x.tags&&x.tags.voice)||'',era:x.era||'',ms:x.ms||0,title:x.title||'',artist:x.artist||'',sub:x.genre?`${x.genre.replace('_',' ')} · ${x.year}`:'',url:x.url,lines:x.lines||[],id:x.id}}
+function item(kind,x){return{kind,voice:(x.tags&&x.tags.voice)||'',era:x.era||'',ms:x.ms||0,title:x.title||'',artist:x.artist||'',genre:x.genre||'',sub:x.genre?`${x.genre.replace('_',' ')} · ${x.year}`:'',url:x.url,lines:x.lines||[],id:x.id}}
 // ---- the REAL in-game scheduler (server runs SRS_Scheduler.lua): one unit per call, like the station does
 const MILESTONES=[3,7,30,100];
 function schedReset(){st.sched={seed:Math.floor(Math.random()*1e9),needReset:true,fired:{},lastPower:null,lastWater:null};queue=[]}
@@ -898,7 +924,7 @@ async function planReal(){
   const ev=(st.pendingEv||[]).splice(0);paintPend();
   const g=gameNow(),wx={};wxNow().forEach(x=>wx[x]=true);
   const ctx={cal,hour:(((g%1440)+1440)%1440)/60,weather:wx,season:seasonNow(),power:p,water:w,events:ev,talk:+$('talkamt').value,sleepMode:$('sleepmode').value};
-  let u;try{u=await schedCall({cmd:'next',ctx})}catch(e){u={ok:false,error:String(e)}}
+  let u;try{u=await schedCall({cmd:'next',ctx,genres:[...GF]})}catch(e){u={ok:false,error:String(e)}}
   if(!u.ok){addNote('real scheduler failed ('+(u.error||'?')+'): simple planner for now');st.pendingEv=ev.concat(st.pendingEv||[]);return planNext()}
   if(u.fresh&&!S.needReset)addNote('catalog changed: scheduler restarted');
   S.mode=u.mode;S.story=u.story;
@@ -1036,7 +1062,7 @@ let prevItem=null,skipRun=0;
 async function next(){
   if(planning||RP.on)return;
   if(allSkipped()){stopAll();return}
-  if(!queue.length){planning=true;try{queue=await planReal()}finally{planning=false}}
+  if(!queue.length){planning=true;try{for(let i=0;i<4;i++){queue=await planReal();if(queue.every(genreOk))break}}finally{planning=false}}
   if(RP.on)return;   // a replay started while the scheduler was asked: the planned item waits in the queue
   const prev=prevItem;cur=queue.shift();prevItem=cur;if(cur)cur.t=gameNow();
   const fresh=!!cur&&!cur.resumed;if(cur){cur.resumed=false;if(fresh&&cur.kind!=='silence'){played.push(cur);if(played.length>300)played.shift()}}
@@ -1070,7 +1096,7 @@ audio.addEventListener('timeupdate',()=>{
   $('lyric').textContent=txt;
   if(audio.duration)$('prog').style.width=(100*audio.currentTime/audio.duration)+'%'});
 $('play').onclick=async()=>{
-  if(!M){M=await (await fetch('manifest.json')).json();
+  if(!M){M=await (await fetch('manifest.json')).json();paintGenres();
     $('stat').textContent=`${M.songs.length} songs · ${M.clips.length} DJ clips · ${M.jingles.length} jingles in rotation`}
   if(RP.on){if(audio.paused){audio.play();$('play').textContent='❚❚ Pause'}else{audio.pause();$('play').textContent='▶ Play'}return}
   if(!playing){if(allSkipped()){stopAll();return}playing=true;clockSet(true);$('play').textContent='❚❚ Pause';if(!cur)safeNext();else audio.play()}
@@ -1126,7 +1152,8 @@ async function loadProgress(){try{const p=await (await fetch('progress.json')).j
    ${row('Jingles',`${J.done} / ${J.written} / ${J.plan}`,J.secs/60,J.secs/60,J.plan_secs/60,'min')}</table>
    <h2 style="margin-top:14px">BY GENRE · songs rendered / written / planned</h2><table class="g">${rows}</table>`}catch(e){console.error(e)}}
 loadProgress();setInterval(loadProgress,5*60*1000);
-setInterval(async()=>{if(M){const m=await (await fetch('manifest.json')).json();M=m;$('stat').textContent=`${M.songs.length} songs · ${M.clips.length} DJ clips · ${M.jingles.length} jingles in rotation`}},15*60*1000);
+fetch('manifest.json').then(r=>r.json()).then(m=>{if(!M){M=m;paintGenres()}}).catch(()=>{$('gsum').textContent='The genre list loads when you press Play.'});
+setInterval(async()=>{if(M){const m=await (await fetch('manifest.json')).json();M=m;paintGenres();$('stat').textContent=`${M.songs.length} songs · ${M.clips.length} DJ clips · ${M.jingles.length} jingles in rotation`}},15*60*1000);
 </script></body></html>"""
 
 
