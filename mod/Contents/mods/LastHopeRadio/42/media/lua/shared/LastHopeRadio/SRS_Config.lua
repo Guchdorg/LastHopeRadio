@@ -9,6 +9,7 @@ C.UUID = "LAST-HOPE-RADIO-1004"
 C.EMRG_UUID = "EMRG-711984"         -- vanilla Automated Emergency Broadcast channel (random freq in 88000..108000)
 C.DEFAULT_FREQ = 100400
 C.SEGMENT_JOIN_TOL_MS = 1500        -- a device activating this far into a unit waits for the next one
+C.AWAY_MS = 120000                -- walk out of a radio's range and back within this: the song carries on, not from the top
 
 local function sv()
     local s = SandboxVars and SandboxVars.LastHopeRadio

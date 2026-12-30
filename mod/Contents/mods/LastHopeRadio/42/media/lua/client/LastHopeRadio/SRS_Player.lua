@@ -28,6 +28,8 @@ local CAR_WINDOWS = {Windshield = 0.35, WindshieldRear = 0.35, WindowFrontLeft =
                      WindowMiddleLeft = 0.15, WindowMiddleRight = 0.15, WindowRearLeft = 0.15, WindowRearRight = 0.15}
 local CAR_OUTSIDE_VOL = 0.45   -- stereo level when no local player is inside the car
 local CAR_RAMP_MS = 300
+local AWAY_MS = C.AWAY_MS    -- a radio we walked away from keeps following the station, silently, this long
+local HEAR_MAX, HEAR_FADE = 16, 4   -- tiles: the game cuts a radio off at 16; our sound fades out over the last 4
 local SIGNAL_HOLD_MS = 6000  -- keep the talk placeholder this long after our last doReceiveSignal
 
 local FREQ = nil   -- resolved lazily: station-announced frequency, else sandbox
@@ -184,6 +186,47 @@ local function scanRows(player)
     end
 end
 
+-- Is a radio we have a record for still in the world? Placed radio: still on its square. When its area was unloaded and
+-- loaded again the game has made a new DeviceData for it; returned second, so that the record can move over.
+local function stillThere(dd, rec)
+    if rec.car then
+        local ok, item = pcall(function() return dd:getParent():getInventoryItem() end)
+        return not (ok and item == nil)      -- stereo taken out
+    end
+    rec.unloaded = nil
+    if not rec.x then return true end
+    local sq = getCell():getGridSquare(math.floor(rec.x), math.floor(rec.y), rec.z)
+    if not sq then rec.unloaded = true; return true end
+    local objs, other = sq:getObjects(), nil
+    for i = 0, objs:size() - 1 do
+        local o = objs:get(i)
+        if instanceof(o, "IsoWaveSignal") then
+            local d = o:getDeviceData()
+            if d == dd then return true end
+            other = other or d
+        end
+    end
+    return false, other
+end
+
+-- Radios already playing stay candidates when the scan no longer sees them (further than SCAN_RADIUS, another floor).
+local function keepKnown(list, seen)
+    local known = {}
+    for dd, rec in pairs(records) do
+        if rec.world and rec.seq then known[#known + 1] = dd end
+    end
+    for _, dd in ipairs(known) do
+        local rec = records[dd]
+        local ok, there, other = pcall(stillThere, dd, rec)
+        if ok and there then
+            addCand(list, seen, dd)
+        elseif ok and other and not (records[other] and records[other].seq) then
+            records[dd], records[other] = nil, rec
+            addCand(list, seen, other)
+        end
+    end
+end
+
 local function rebuildCandidates(player, t)
     local list, seen = {}, {}
     inventoryDevices(player, list, seen)
@@ -191,6 +234,7 @@ local function rebuildCandidates(player, t)
     for dd, ts in pairs(recentText) do
         if t - ts < 10000 then addCand(list, seen, dd) end
     end
+    keepKnown(list, seen)
     candidates = list
 end
 
@@ -236,10 +280,13 @@ local function isPlaying(em, h)
     return ok and r
 end
 
+-- rec.emitter: the device's own emitter (placeholders). rec.out: the emitter our audio (rec.handle) plays on.
 local function stopHandle(rec, key)
     local h = rec[key]
-    if h and h ~= 0 and rec.emitter then
-        local ok, err = pcall(function() rec.emitter:stopSound(h) end)
+    local em = rec.emitter
+    if key == "handle" then em = rec.out end
+    if h and h ~= 0 and em then
+        local ok, err = pcall(function() em:stopSound(h) end)
         dlog("stop " .. key .. " handle=" .. tostring(h) .. " ok=" .. tostring(ok) .. (ok and "" or (" err=" .. tostring(err))))
     end
     rec[key] = nil
@@ -269,6 +316,58 @@ local function stopAllOn(rec, why)
     rec.carT = nil
     rec.zero = nil
     rec.wasPlaying = nil
+    rec.out = nil
+    rec.away = nil
+end
+
+-- the game has thrown the device's emitter away, and our placeholders with it
+local function forgetEmitter(rec)
+    rec.emitter, rec.phStat, rec.phTalk, rec.sigT, rec.lastArm = nil, nil, nil, nil, nil
+    rec.armed = false
+end
+
+-- Where our audio plays. The game destroys a device's emitter, and every sound on it, once the player is 16 tiles away, and
+-- Lua cannot restart a song in the middle. So placed radios and car stereos get an emitter of the world's for each sound.
+-- The world updates it, and takes it back when the sound ends: a sound must be started on it at once, and it must not be
+-- moved after the sound has ended. Handheld radios and the on-screen one are always at the player: their own emitter.
+local function outputFor(dd, rec, em)
+    if rec.world and rec.x then
+        local ok, w = pcall(function() return getWorld():getFreeEmitter(rec.x, rec.y, rec.z) end)
+        if ok and w then return w end
+        log("no world emitter: " .. tostring(w))
+    end
+    return em
+end
+
+-- keep rec.x/y/z up to date (they stay as they were when the radio's area is unloaded)
+local function locate(dd, rec)
+    pcall(function()
+        if rec.car then
+            local v = dd:getParent():getVehicle()
+            local x, y, z = v:getX(), v:getY(), math.floor(v:getZ())
+            rec.x, rec.y, rec.z = x, y, z
+        else
+            local sq = dd:getParent():getSquare()
+            local x, y, z = sq:getX() + 0.5, sq:getY() + 0.5, sq:getZ()
+            rec.x, rec.y, rec.z = x, y, z
+        end
+    end)
+end
+
+-- 1 near the radio, fading to 0 where the game would cut it off
+local function hearing(rec)
+    if not rec.x then return 1 end
+    local best = nil
+    for i = 0, 3 do
+        local pl = getSpecificPlayer(i)
+        if pl then
+            local dx, dy, dz = pl:getX() - rec.x, pl:getY() - rec.y, (pl:getZ() - rec.z) * 3
+            local d = math.sqrt(dx * dx + dy * dy + dz * dz)
+            if not best or d < best then best = d end
+        end
+    end
+    if not best then return 1 end
+    return math.max(0, math.min(1, (HEAR_MAX - best) / HEAR_FADE))
 end
 
 -- ---------------------------------------------------------------- placeholder suppression
@@ -409,7 +508,7 @@ local function tickSubtitles(dd, rec, t)
         idx = idx + 1
     end
     rec.lineIdx = idx
-    if due then showLine(dd, due.text) end
+    if due and not rec.away then showLine(dd, due.text) end
 end
 
 -- ---------------------------------------------------------------- per-device step
@@ -460,9 +559,14 @@ local function startUnitOn(dd, rec, em, t, joining)
     end
     if not name then log("no sound for unit id=" .. tostring(cur.id) .. " seg=" .. tostring(cur.seg)); return end
     -- vehicle stereos play the normal sound; the window score only sets the volume heard outside the car.
-    if rec.car == nil then rec.car = (flag(dd, "isVehicleDevice") == true) end
     if rec.car then pollCar(dd, rec, t) end
-    rec.handle = playOn(em, name, rec.virtual and getPlayer() or deviceSquare(dd))
+    rec.out = outputFor(dd, rec, em)
+    if not rec.out then return end
+    local at = rec.virtual and getPlayer() or nil
+    if not at and rec.world and rec.x and not rec.car then   -- away: deviceSquare could fall back to the player's square
+        at = getCell():getGridSquare(math.floor(rec.x), math.floor(rec.y), rec.z)
+    end
+    rec.handle = playOn(rec.out, name, at or deviceSquare(dd))
     rec.wasPlaying = nil
     if cur.whole then   -- True Music: debug log
         local known = nil
@@ -495,7 +599,8 @@ local function canJoinSong(rec)
     if not cur.whole or cur.kind ~= "song" or (cur.ms or 0) - elapsed() < LATE_SONG_MIN_MS then return false end
     for _, other in pairs(records) do
         -- the on-screen radio does not count: it is muted while a real radio is audible
-        if other ~= rec and not rec.virtual and not other.virtual and other.seq == cur.seq and other.handle and other.handle ~= 0 then return false end
+        -- nor does one we walked away from: it is silent
+        if other ~= rec and not rec.virtual and not other.virtual and not other.away and other.seq == cur.seq and other.handle and other.handle ~= 0 then return false end
     end
     return true
 end
@@ -513,11 +618,21 @@ local function statusText()
     return getText("UI_LastHopeRadio_StatusTM", own, tostring(cur.tmN), tostring(100 - cur.tmPct), tostring(cur.tmPct))
 end
 
+-- `em` nil: we are out of the radio's range (see outOfRange); it follows the station silently, so that it is still in the
+-- same place in the song when we come back.
 local function stepDevice(dd, em)
     local rec = records[dd]
-    if not rec then rec = {virtual = (dd == vdev)}; records[dd] = rec end
-    if rec.emitter and rec.emitter ~= em then stopAllOn(rec, "emitter changed") end
+    if not rec then
+        rec = {virtual = (dd == vdev), car = (flag(dd, "isVehicleDevice") == true)}
+        rec.world = not rec.virtual and (rec.car or flag(dd, "isInventoryDevice") == false)
+        records[dd] = rec
+    end
+    if rec.emitter and rec.emitter ~= em then
+        if rec.world then forgetEmitter(rec) else stopAllOn(rec, "emitter changed") end
+    end
     rec.emitter = em
+    if em then rec.away = nil end
+    if rec.world then locate(dd, rec) end
     rec.activeTick = true
     if not cur then return end
     local t = C.now()
@@ -578,17 +693,17 @@ local function stepDevice(dd, em)
     end
 
     local fresh = not rec.armed
-    rec.armed = true
-    if not rec.virtual then pcall(keepPlaceholders, dd, rec, em, t, fresh) end
+    rec.armed = em ~= nil
+    if not rec.virtual and em then pcall(keepPlaceholders, dd, rec, em, t, fresh) end
     if needPlay then startUnitOn(dd, rec, em, t, joining) end
     -- once per session, the first time the station is heard (and again after the mix changes): the song count and the mix
-    if cur.ownN and not statusShown and rec.handle and rec.handle ~= 0 then
+    if cur.ownN and not statusShown and not rec.away and rec.handle and rec.handle ~= 0 then
         statusShown = true
         showLine(dd, statusText())
     end
 
     if rec.handle and rec.handle ~= 0 then
-        local playing = isPlaying(em, rec.handle) and true or false
+        local playing = isPlaying(rec.out, rec.handle) and true or false
         if playing ~= rec.wasPlaying and cur.whole then
             dlog("TM handle " .. tostring(rec.handle) .. " playing=" .. tostring(playing) .. " at elapsed=" .. tostring(elapsed()))
         end
@@ -615,11 +730,21 @@ local function stepDevice(dd, em)
             rec.carF = f
             vol = vol * f
         end
-        pcall(function() em:setVolume(rec.handle, vol) end)
+        if rec.away then
+            vol = 0
+        elseif rec.world then
+            vol = vol * hearing(rec)
+        end
+        pcall(function()
+            rec.out:setVolume(rec.handle, vol)
+            if rec.car and playing and rec.x and rec.out ~= em then rec.out:setPos(rec.x, rec.y, rec.z) end   -- the car moves
+        end)
         -- keep vanilla's signal timer topped up so it never emits its own <bzzt>/<wzzt> text while our unit plays.
         -- DeviceData.doReceiveSignal(int) is public; the talk placeholder above absorbs the RadioTalk it enables.
-        pcall(function() dd:doReceiveSignal(-1) end)
-        rec.sigT = t
+        if em then
+            pcall(function() dd:doReceiveSignal(-1) end)
+            rec.sigT = t
+        end
     end
     pcall(tickSubtitles, dd, rec, t)
 end
@@ -759,6 +884,15 @@ local function requestSync(p, t)
     end
 end
 
+-- A radio that was following the station and now has no emitter: we are more than 16 tiles away (or its area is unloaded,
+-- where power cannot be checked). True for AWAY_MS from then on.
+local function outOfRange(rec, why, t)
+    if not rec or not rec.world or not rec.seq then return false end
+    if why ~= "noemitter" and not (why == "nopower" and rec.unloaded) then return false end
+    if not rec.away then rec.away = t; dlog("out of range: keeping our place for " .. AWAY_MS .. " ms") end
+    return t - rec.away < AWAY_MS
+end
+
 local function onTick()
     local p = getPlayer()
     if not p then return end
@@ -783,7 +917,9 @@ local function onTick()
                 markAudible(p, dd)
             else
                 local rec = records[dd]
-                if rec and (rec.handle or rec.phStat or rec.phTalk or rec.seq) then stopAllOn(rec, why) end
+                if outOfRange(rec, why, t) then
+                    stepDevice(dd, nil)
+                elseif rec and (rec.handle or rec.phStat or rec.phTalk or rec.seq) then stopAllOn(rec, why) end
             end
         end)
     end

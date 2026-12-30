@@ -25,10 +25,12 @@ description=[*]Drag it anywhere and change its volume. Closing it stops the soun
 description=[*]It goes quiet while a real radio near you plays the station, and it does not ease boredom.
 description=[/list]
 description=
-description=[h2]New in version 1.3.2[/h2]
+description=[h2]New in version 1.3.3[/h2]
 description=[list]
-description=[*][b]New wave and 80s pop, redone:[/b] 220 songs with new lyrics and new recordings, and new introductions from Milo to match.
-description=[*][b]Easier to find the radio menu:[/b] right-clicking the table, shelf or floor a radio is on now shows the Last Hope Radio menu too.
+description=[*][b]Songs no longer restart when you walk away:[/b] leave a radio's range and come back within 2 minutes, and the station has carried on without you. This works for True Music songs too.
+description=[*][b]Other floors:[/b] going up or down the stairs no longer cuts the radio off.
+description=[*][b]Car stereos[/b] keep playing when you step out of the car.
+description=[*][b]Smoother edges:[/b] the sound fades out as you walk away instead of stopping suddenly.
 description=[/list]
 description=Earlier versions: [url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3857731663]see the change notes[/url].
 description=

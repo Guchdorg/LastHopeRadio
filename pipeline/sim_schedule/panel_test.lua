@@ -93,8 +93,15 @@ local function emitter(wantObj)
     function e:stopSound(h) self.playing[h] = nil end
     function e:stopSoundByName() end
     function e:setVolume(h, v) self.vol[h] = v end
+    function e:setPos() end
     function e:heard() for h, s in pairs(self.playing) do if (self.vol[h] or 1) > 0 then return s, self.vol[h] end end end
     return e
+end
+-- the world's emitters: what the placed radios are heard on
+local worldEms = {}
+function getWorld() return { getFreeEmitter = function() local e = emitter(false); worldEms[#worldEms + 1] = e; return e end } end
+local function worldPlays(audible)
+    for _, e in ipairs(worldEms) do for h, s in pairs(e.playing) do if not audible or (e.vol[h] or 1) > 0 then return s, h, e end end end
 end
 local function newPlayer(x)
     local p = { class = "IsoPlayer", x = x, em = emitter(true), md = {}, dead = false }
@@ -196,10 +203,39 @@ print("-- hand-over")
 r.on = true; player.x = 0; run(3000)
 check("real radio nearby still tuning: on-screen keeps playing", player.em:heard() == "S1a")
 air("s1", "song", 2, 30000); run(500)
-check("real radio takes over", r.em:heard() == "S1b" and player.em:heard() == nil)
+check("real radio takes over", worldPlays(true) == "S1b" and player.em:heard() == nil)
 check("panel says so", W.instance.status == "elsewhere", W.instance.status)
 player.x = 60; run(3000)
 check("back at once when out of range", player.em:heard() == "S1b" and W.instance.status == "playing", W.instance.status)
+print("-- out of range and back")
+-- like the game: past 16 tiles the radio's emitter and all on it is gone, nearer there is a new one
+local function go(x) player.x = x; if math.abs(x - 3) > 16 then r.em = nil else r.em = r.em or emitter(false) end end
+local function song() seq = seq + 1; P.onNow({ seq = seq, id = "TM1", kind = "song", whole = true, title = "T", seg = 0, ms = 400000, elapsedMs = 0, freq = 100400 }) end
+GameSounds = { isKnownSound = function() return true end }
+go(0); song(); run(1000)
+local s0, h0, e0 = worldPlays(true)
+check("whole song plays on the radio", s0 == "TM1", s0)
+go(17); run(1000); check("14 tiles: quieter, same playback", select(2, worldPlays(true)) == h0 and e0.vol[h0] < 0.6 and e0.vol[h0] > 0, e0.vol[h0])
+go(60); run(60000)
+check("away: silent, still running", worldPlays(true) == nil and worldPlays() == "TM1")
+go(0); run(1000)
+local s1, h1, e1 = worldPlays(true)
+check("back after a minute: same playback, not from the top", s1 == "TM1" and h1 == h0 and e1 == e0)
+go(60); run(119000); check("still kept at 1:59", worldPlays() == "TM1")
+run(3000); check("given up after 2 minutes", worldPlays() == nil)
+go(0); run(3000); check("then it starts again", worldPlays(true) == "TM1")
+go(60); run(5000); r.on = false; run(200); check("switched off while away: stops", worldPlays() == nil); r.on = true
+go(0); air("s1", "song", 1, 30000); run(500); go(60); run(20000); air("s1", "song", 2, 30000); run(10000)
+check("our song: next segment runs silently", worldPlays() == "S1b" and worldPlays(true) == nil)
+go(0); run(500); check("our song: heard at once on return", worldPlays(true) == "S1b")
+go(60); run(5000)
+local obj = r:getParent(); local r2 = placedRadio(3); table.remove(worldObjs)   -- area reloaded: new object, new DeviceData
+local obj2 = r2:getParent(); for i, o in ipairs(worldObjs) do if o == obj then worldObjs[i] = obj2 end end
+r2.em = nil; run(1000); player.x = 0; r2.em = emitter(false); run(500)
+check("area reloaded: carries on", worldPlays(true) == "S1b")
+obj2.sq.getObjects = function() return { size = function() return 0 end } end   -- an empty square
+run(3000); check("radio picked up: stops", worldPlays() == nil)
+player.x = 60; air("s1", "song", 2, 30000); run(500)
 print("-- closing, saving, dying")
 W.instance.closeBtn:click(); run(200)
 check("closing stops the sound", player.em:heard() == nil and not W.instance)

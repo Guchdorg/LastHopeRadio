@@ -90,6 +90,15 @@ You only need the radio for that one click. After that, the panel stays with you
 - It goes quiet while a real radio near you plays the station. It does not ease boredom.
 - In multiplayer each player has their own.
 
+## New in version 1.3.3
+
+- **Songs no longer restart when you walk away:** leave a radio's range and come back within 2 minutes, and the station
+  has carried on without you. This works for True Music songs too.
+- **Other floors:** going up or down the stairs no longer cuts the radio off.
+- **Car stereos** keep playing when you step out of the car.
+- **Smoother edges:** the sound fades out as you walk away instead of stopping suddenly.
+- Existing saves carry on where they were.
+
 ## New in version 1.3.2
 
 - **New wave and 80s pop, redone:** 220 songs with new lyrics and new recordings, and new introductions from Milo to match.
